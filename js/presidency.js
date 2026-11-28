@@ -53,9 +53,10 @@
           <section class="pl-brief"><h2>In brief</h2>${brief(lead)}</section>
           <h3 class="pl-sh pr-sh">Coverage</h3>${cov(lead.rs)}
         </article>` : `<p class="po-note">No reports in this view yet.</p>`}
+        ${voices(s)}
         ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs)}</details>`).join("")}</section>` : ""}
-        <section class="pl-sec"><h3 class="pl-sh">All reports <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps)}</section>
-        ${voices(s)}`;
+        <section class="pl-sec"><h3 class="pl-sh">All reports <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps)}</section>`;
+
     }
     render();
     addEventListener("hashchange", render);
