@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-28",
-    "time": "18:55"
+    "time": "19:52"
   },
   "items": [
     {
@@ -2296,6 +2296,18 @@
       "src": "Cape Argus",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfMUFXakRuNWI5enlYSm5CcEFYUnlIMzdyX2t0RkE0ZU9oQ2h2V0hyTTB6WGc1dnIybGdnaElvZUM1a2xSczR6aFlRcGZaQ3hRM2ktczNGSTR5Q05VSURaOEJFbHBPdw?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-d6afe66013",
+      "j": "herman",
+      "d": "2026-11-28",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "Coalition partners agree on Mayoral Committee members: Mashaba",
+      "s": "SABC News reports Herman Mashaba says Johannesburg's coalition partners have agreed on the members of the mayoral committee.",
+      "src": "SABC News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtbkotVTVMeWJHZXhEcXh2YVBWZ2hZbDRoUC1jS1k3Z1Z0ZDMxYmJfdjJFS0ZuWnVkNEVfUVdMSW9HeTNzd0pxVzJDdV9OQngwQ0s2Tkt5OA?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -2349,7 +2361,8 @@
       "a-689557a3e5",
       "a-b136108dc9",
       "a-7377a3b2ff",
-      "a-d4f4fa7c85"
+      "a-d4f4fa7c85",
+      "a-d6afe66013"
     ],
     "actionsa": [
       "a-773fa265cd",
@@ -3503,6 +3516,24 @@
         "h": "Johannesburg picks Mashaba as mayor in ANC-backed deal",
         "d": "2026-11-27",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWwxMVhLOE5ObEJDZkNxZnY4elcta1V5LTZETWdMME5HTkExT2lYX3BpcVBkZHkyMXRKVHVGdzlOTVpEckVwa1VpNjkxLTEwZWY5OXprZm1rSGpWR0dXUTFlT3JPbGJUR0VtOWpkNDNrNXN0SXdnUzRDWTdTclIyNndQRVllME9yNGh0aEpUdWdQdw?oc=5"
+      },
+      {
+        "src": "Africanews English",
+        "h": "South Africa: New Johannesburg mayor elected in power-sharing deal with ANC",
+        "d": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObm9DUEJocDQ3clh5Tkh0YVNyWlNJS3VpSTVDWDlwNjBHNExEUEZnWjJmOEYtM0VZSUExUW5xaFFsUER3X1R4TzlFYWVEN2xRcTJiei1pbTE1eVBteVZzcmIyanZBTlQzSXdMcV9NT0VVM043bDZsVUVwaGdLUTQwb25yMGxlem1xTWlOOXpKazJyODRIeUd5OTNaTVhCcTE4RmpEWWdySzRWS285RHFIdXQ4bw?oc=5"
+      },
+      {
+        "src": "Inside Metros",
+        "h": "Mashaba starts Jozi turnaround with city manager meeting",
+        "d": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWGk1VGJaZDlTcXZ3bWhfNnpEZW5WU2dLNmhRdXp0cmdWYXNOZVJ5a29mOUxFdllkdmFsUDNiTHVPYTd3N3AwcW5tSGxDZG5aWG1tcWNBYjZpYWZWSVU0SXc0WExlSjZGMGxzeU9oeEh4dm5RZkVUN3dESkpwM0cya0RMOVM2M0NmWFcxQ3dfNTBEb2RlUFdnMWNYRQ?oc=5"
+      },
+      {
+        "src": "independentonsaturday.co.za",
+        "h": "Johannesburg councillors to elect mayor and other office-bearers on Friday",
+        "d": "2026-11-26",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWk4tRnRzeGhOR0RKdWtReHpzSW9TVy1sX0E1OGlLdkNlR3EwdWZ5bXgtYUl5MmdKbXJCdGc1RTJOUE9EYmhxdDNVUC1GTXZUcE1uRXdGUnVyN3hubm9OU21JUjdOXy13bEFqckFhYXpDaW9fcWUyZm5LUzE4SUFxcXdPLXVzN2x0UzVzOEtRQ2NoTWRnUzVJcXdZOE9qOEkwVTZrRnIwOFQzYmdoazVEM2htRTIydWNlUURfYnRZNDdKdUNvQ05NQ0JLZFZ3aDc3M0wweTJPMFZsRktkSlE?oc=5"
       }
     ],
     "councils": [
@@ -4437,6 +4468,12 @@
         "h": "Here are all the mayors in charge of South Africa’s 8 metros",
         "d": "2026-11-28",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRzZUWEZhVkxZZ29WNUhPcHBuSHZxUDV3aVBTZ3otNUpWMjVzaW01Z1JxMHVodWNvRWkwbXlvVnhWb3ZDY3RmSEVQM2R1WGNELXZ1bzhCUF9wSzN3dTY5TElBVWZ4Y0ZlckZITEJCUTk0bmI1Q25KRzhqS0RRbW5FZktyOG5jTFdaWXZPZml4UVp0bTZ0ZDZXZEhvMXQ0ZmUtdFozR2FQZl9uZw?oc=5"
+      },
+      {
+        "src": "Wisevoter",
+        "h": "ANC Wins Coalition Deals in Key Metros",
+        "d": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbXUtNkhXN25FcXJQMWFqcTMxLTc1aDRTTjdjZjFVSjlGYWZrbzBqbTJPSTNadzdUdUYxc052MkU0VmhoMUtQd2NJOEczR2xwZnVmVXhLQkszbkhkeXBxb2lqaWw0Y3FEc0VPNU9kUmhwajl0T2lmR2lWZjFiUnBGS08xaFhVTnlGSGc?oc=5"
       }
     ],
     "gnu": [
@@ -8876,6 +8913,13 @@
     "cb1a30989503",
     "77dfe70b7107",
     "c0ad9622ceef",
-    "fd6b7926dd1f"
+    "fd6b7926dd1f",
+    "a70c9b7d5be8",
+    "6de512eac529",
+    "ea520b6b86c7",
+    "d6afe66013a0",
+    "e69d92d1ef94",
+    "a89c963d7fab",
+    "a703b7764b7c"
   ]
 }
