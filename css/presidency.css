@@ -32,3 +32,5 @@
 .pr-story[open] summary b::after { content: " ▴"; }
 .pr-dek { font-size: 15.5px; line-height: 1.5; color: #333; }
 .pr-story .pr-brief { margin-top: 12px; }
+.pr-people { display: flex; flex-wrap: wrap; gap: 8px 36px; margin: 18px 0 4px; }
+.pr-people .pr-pres { margin: 0; }

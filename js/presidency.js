@@ -30,10 +30,10 @@
       const [lead, ...rest] = stories;
       root.innerHTML = `
         <header class="pl-ed pr-ed">
-          <h1 class="pl-date">The Presidency<span class="pl-infow"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-infopop" aria-label="About the Presidency Tracker">i</button><span class="pl-infopop" id="pr-infopop" role="note" hidden>Preamble’s Presidency Tracker gathers reporting on President Cyril Ramaphosa from established news outlets in South Africa and around the world. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official Presidency page.</span></span></h1>
+          <h1 class="pl-date">The Presidency<span class="pl-infow"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-infopop" aria-label="About the Presidency Tracker">i</button><span class="pl-infopop" id="pr-infopop" role="note" hidden>Preamble’s Presidency Tracker gathers reporting on President Cyril Ramaphosa and Deputy President Paul Mashatile from established news outlets in South Africa and around the world. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official Presidency page.</span></span></h1>
           <p class="pl-asof">Updated ${longDay(D.updated)} · ${reps.length} reports from ${outlets.length} outlets</p>
         </header>
-        <div class="pr-pres"><img src="${esc(P.img)}" alt="${esc(P.n)}"><span><b>${esc(P.n)}</b><span>${esc(P.role)}</span></span></div>
+        <div class="pr-people">${[P, D.deputy].filter(Boolean).map((x) => `<div class="pr-pres"><img src="${esc(x.img)}" alt="${esc(x.n)}"><span><b>${esc(x.n)}</b><span>${esc(x.role)}</span></span></div>`).join("")}</div>
         ${lead ? `<article class="pr-lead">
           <p class="pl-cat">${esc(lead.cat)} <span>updated ${day(updated(lead))}</span></p>
           <h2>${esc(lead.h)}</h2>

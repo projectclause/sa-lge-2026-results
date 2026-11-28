@@ -1,31 +1,187 @@
 {
   "note": "Presidency Tracker (preview): reporting on President Cyril Ramaphosa from South African and international outlets, grouped into stories. Headlines are each outlet's own; summaries are Preamble's.",
   "updated": "2026-11-28",
-  "president": { "n": "Cyril Ramaphosa", "role": "President of South Africa", "img": "assets/presidency/cyril-ramaphosa.webp" },
+  "president": {
+    "n": "Cyril Ramaphosa",
+    "role": "President of South Africa",
+    "img": "assets/presidency/cyril-ramaphosa.webp"
+  },
   "reports": [
-    { "id": "p1", "d": "2026-11-25", "scope": "International", "src": "Reuters", "logo": "reuters", "h": "South African leader wins reprieve in impeachment threat over cash in sofa", "url": "https://www.usnews.com/news/world/articles/2026-11-25/south-africas-ramaphosa-wins-court-case-to-overturn-farmgate-panel-report" },
-    { "id": "p2", "d": "2026-11-25", "scope": "International", "src": "Al Jazeera", "logo": "aljazeera", "h": "South Africa court repeals ‘farmgate’ impeachment threat against Ramaphosa", "url": "https://www.aljazeera.com/news/2026/11/25/south-africa-court-repeals-farmgate-impeachment-threat-against-ramaphosa" },
-    { "id": "p3", "d": "2026-11-25", "scope": "South Africa", "src": "Daily Maverick", "logo": "dailymaverick", "h": "Ramaphosa wins in court, but his political troubles linger", "url": "https://www.dailymaverick.co.za/article/2026-11-25-ramaphosa-wins-in-court-but-the-phala-phala-saga-is-by-no-means-over/" },
-    { "id": "p4", "d": "2026-11-25", "scope": "South Africa", "src": "The Witness", "logo": "witness", "h": "Ramaphosa wins legal battle over Phala Phala report", "url": "https://witness.co.za/news/2026/11/25/breaking-news-ramaphosa-wins-legal-battle-over-phala-phala-report/" },
-    { "id": "p5", "d": "2026-11-26", "scope": "South Africa", "src": "Business Day", "logo": "businessday", "h": "Ramaphosa survives biggest threat to his career", "url": "https://www.businessday.co.za/news/law/2026-11-26-ramaphosa-survives-biggest-threat-to-his-career/" },
-    { "id": "p6", "d": "2026-11-27", "scope": "South Africa", "src": "Explain", "h": "Phala Phala ruling: What comes next for Cyril Ramaphosa?", "url": "https://explain.co.za/2026/11/27/a-court-has-thrown-out-the-phala-phala-report-but-ramaphosa-isnt-out-of-the-woods-yet/" },
-    { "id": "p7", "d": "2026-11-26", "scope": "South Africa", "src": "TimesLIVE", "logo": "timeslive", "h": "Ramaphosa says he’s ‘not resigning’ after election setback", "url": "https://www.timeslive.co.za/politics/2026-11-26-ramaphosa-says-hes-not-resigning-after-election-setback/" },
-    { "id": "p8", "d": "2026-11-26", "scope": "South Africa", "src": "Mail & Guardian", "h": "Ramaphosa pledges to dismantle barriers holding back small businesses", "url": "https://mg.co.za/news/south-africa/2026-11-26-ramaphosa-s-pledge-to-end-barriers-hindering-small-business" },
-    { "id": "p9", "d": "2026-11-27", "scope": "South Africa", "src": "IOL", "logo": "iol", "h": "Ramaphosa gives police and NPA deadlines to audit unresolved GBVF cases", "url": "https://iol.co.za/capetimes/news/2026-11-27-ramaphosa-gives-police-and-npa-deadlines-to-audit-unresolved-gbvf-cases/" },
-    { "id": "p10", "d": "2026-11-28", "scope": "South Africa", "src": "TimesLIVE", "logo": "timeslive", "h": "Ramaphosa bullish on R1bn AI fund plans", "url": "https://www.timeslive.co.za/news/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/" }
+    {
+      "id": "p1",
+      "d": "2026-11-25",
+      "scope": "International",
+      "src": "Reuters",
+      "logo": "reuters",
+      "h": "South African leader wins reprieve in impeachment threat over cash in sofa",
+      "url": "https://www.usnews.com/news/world/articles/2026-11-25/south-africas-ramaphosa-wins-court-case-to-overturn-farmgate-panel-report"
+    },
+    {
+      "id": "p2",
+      "d": "2026-11-25",
+      "scope": "International",
+      "src": "Al Jazeera",
+      "logo": "aljazeera",
+      "h": "South Africa court repeals ‘farmgate’ impeachment threat against Ramaphosa",
+      "url": "https://www.aljazeera.com/news/2026/11/25/south-africa-court-repeals-farmgate-impeachment-threat-against-ramaphosa"
+    },
+    {
+      "id": "p3",
+      "d": "2026-11-25",
+      "scope": "South Africa",
+      "src": "Daily Maverick",
+      "logo": "dailymaverick",
+      "h": "Ramaphosa wins in court, but his political troubles linger",
+      "url": "https://www.dailymaverick.co.za/article/2026-11-25-ramaphosa-wins-in-court-but-the-phala-phala-saga-is-by-no-means-over/"
+    },
+    {
+      "id": "p4",
+      "d": "2026-11-25",
+      "scope": "South Africa",
+      "src": "The Witness",
+      "logo": "witness",
+      "h": "Ramaphosa wins legal battle over Phala Phala report",
+      "url": "https://witness.co.za/news/2026/11/25/breaking-news-ramaphosa-wins-legal-battle-over-phala-phala-report/"
+    },
+    {
+      "id": "p5",
+      "d": "2026-11-26",
+      "scope": "South Africa",
+      "src": "Business Day",
+      "logo": "businessday",
+      "h": "Ramaphosa survives biggest threat to his career",
+      "url": "https://www.businessday.co.za/news/law/2026-11-26-ramaphosa-survives-biggest-threat-to-his-career/"
+    },
+    {
+      "id": "p6",
+      "d": "2026-11-27",
+      "scope": "South Africa",
+      "src": "Explain",
+      "h": "Phala Phala ruling: What comes next for Cyril Ramaphosa?",
+      "url": "https://explain.co.za/2026/11/27/a-court-has-thrown-out-the-phala-phala-report-but-ramaphosa-isnt-out-of-the-woods-yet/"
+    },
+    {
+      "id": "p7",
+      "d": "2026-11-26",
+      "scope": "South Africa",
+      "src": "TimesLIVE",
+      "logo": "timeslive",
+      "h": "Ramaphosa says he’s ‘not resigning’ after election setback",
+      "url": "https://www.timeslive.co.za/politics/2026-11-26-ramaphosa-says-hes-not-resigning-after-election-setback/"
+    },
+    {
+      "id": "p8",
+      "d": "2026-11-26",
+      "scope": "South Africa",
+      "src": "Mail & Guardian",
+      "h": "Ramaphosa pledges to dismantle barriers holding back small businesses",
+      "url": "https://mg.co.za/news/south-africa/2026-11-26-ramaphosa-s-pledge-to-end-barriers-hindering-small-business"
+    },
+    {
+      "id": "p9",
+      "d": "2026-11-27",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Ramaphosa gives police and NPA deadlines to audit unresolved GBVF cases",
+      "url": "https://iol.co.za/capetimes/news/2026-11-27-ramaphosa-gives-police-and-npa-deadlines-to-audit-unresolved-gbvf-cases/"
+    },
+    {
+      "id": "p10",
+      "d": "2026-11-28",
+      "scope": "South Africa",
+      "src": "TimesLIVE",
+      "logo": "timeslive",
+      "h": "Ramaphosa bullish on R1bn AI fund plans",
+      "url": "https://www.timeslive.co.za/news/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/"
+    },
+    {
+      "id": "p11",
+      "d": "2026-11-26",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Mashatile acknowledges crime is a big challenge facing communities",
+      "url": "https://sabcnews.com/sabcnews/mashatile-acknowledges-crime-is-a-big-challenge-facing-communities"
+    },
+    {
+      "id": "p12",
+      "d": "2026-11-19",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Mashatile answers MPs’ questions on water, crime, municipal funding and investment",
+      "url": "https://iol.co.za/news/politics/2026-11-19-watch-mashatile-answers-mps-questions-on-water-crime-municipal-funding-and-investment/"
+    }
   ],
   "stories": [
-    { "id": "phala-phala", "cat": "Phala Phala", "h": "A court sets aside the Phala Phala panel report, halting the impeachment threat",
+    {
+      "id": "phala-phala",
+      "cat": "Phala Phala",
+      "h": "A court sets aside the Phala Phala panel report, halting the impeachment threat",
       "dek": "The Western Cape High Court set aside the 2022 Section 89 panel report that had found the President had a case to answer over the cash stolen from his Phala Phala farm. Reuters and Al Jazeera report the ruling removes the finding that exposed him to impeachment; South African outlets stress that his political troubles are not over.",
-      "brief": ["The Western Cape High Court ruled on Wednesday, 25 November, that the panel’s findings were unlawful, Reuters and Al Jazeera report", "Daily Maverick and Explain say the Phala Phala saga is not over and the President is not out of the woods yet", "Business Day calls it the biggest threat to his career, now survived", "Reuters reports his office said he would study the judgment"],
-      "r": ["p1", "p2", "p3", "p4", "p5", "p6"] },
-    { "id": "not-resigning", "cat": "ANC", "h": "Ramaphosa says he is not resigning after the ANC’s election setback",
+      "brief": [
+        "The Western Cape High Court ruled on Wednesday, 25 November, that the panel’s findings were unlawful, Reuters and Al Jazeera report",
+        "Daily Maverick and Explain say the Phala Phala saga is not over and the President is not out of the woods yet",
+        "Business Day calls it the biggest threat to his career, now survived",
+        "Reuters reports his office said he would study the judgment"
+      ],
+      "r": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "not-resigning",
+      "cat": "ANC",
+      "h": "Ramaphosa says he is not resigning after the ANC’s election setback",
       "dek": "After the ANC’s worst municipal result, the President dismissed speculation that he would step down as head of state or as ANC leader, TimesLIVE reports.",
-      "brief": ["He says he is not resigning as President or as ANC leader, TimesLIVE reports", "The ANC won 30.76% of the national vote on 4 November, its lowest in a municipal election"],
-      "r": ["p7"] },
-    { "id": "on-the-job", "cat": "Government", "h": "Small business, GBV deadlines and an AI fund: the President’s week",
+      "brief": [
+        "He says he is not resigning as President or as ANC leader, TimesLIVE reports",
+        "The ANC won 30.76% of the national vote on 4 November, its lowest in a municipal election"
+      ],
+      "r": [
+        "p7"
+      ]
+    },
+    {
+      "id": "on-the-job",
+      "cat": "Government",
+      "h": "Small business, GBV deadlines and an AI fund: the President’s week",
       "dek": "Away from the courts and the coalition talks, Ramaphosa pledged to cut red tape for small businesses, gave police and prosecutors deadlines on unresolved gender-based violence cases, and backed a planned R1bn AI fund.",
-      "brief": ["He pledged to dismantle barriers holding back small businesses, the Mail & Guardian reports", "He gave the police and the NPA deadlines to audit unresolved GBVF cases, IOL reports", "He is bullish on plans for a R1bn AI fund, TimesLIVE reports"],
-      "r": ["p8", "p9", "p10"] }
-  ]
+      "brief": [
+        "He pledged to dismantle barriers holding back small businesses, the Mail & Guardian reports",
+        "He gave the police and the NPA deadlines to audit unresolved GBVF cases, IOL reports",
+        "He is bullish on plans for a R1bn AI fund, TimesLIVE reports"
+      ],
+      "r": [
+        "p8",
+        "p9",
+        "p10"
+      ]
+    },
+    {
+      "id": "mashatile",
+      "cat": "Deputy President",
+      "h": "Mashatile tells Parliament crime is a big challenge as new councils take office",
+      "dek": "Deputy President Paul Mashatile acknowledged in Parliament that crime is a big challenge facing communities, SABC News reports, after answering MPs’ questions on water, crime, municipal funding and investment, IOL reports.",
+      "brief": [
+        "Mashatile acknowledged that crime is a big challenge facing communities, SABC News reports",
+        "He answered MPs’ questions on water, crime, municipal funding and investment on 19 November, IOL reports"
+      ],
+      "r": [
+        "p11",
+        "p12"
+      ]
+    }
+  ],
+  "deputy": {
+    "n": "Paul Mashatile",
+    "role": "Deputy President of South Africa",
+    "img": "assets/presidency/paul-mashatile.webp"
+  }
 }
