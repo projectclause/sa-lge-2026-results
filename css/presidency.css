@@ -80,3 +80,14 @@
 /* one card per row on every screen, so each opens into a full-width list */
 .pr-people { grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 901px) { .pr-people .pr-pres img, .pr-people .pr-ini { width: 60px; height: 60px; } .pr-people .pr-pres b { font-size: 17px; } .pr-people .pr-pres span span { font-size: 14px; } }
+/* voices open into a list of their articles about the President */
+.pr-vgrid { align-items: start; }
+.pr-vdet { border: 1px solid var(--rule2); background: #fff; min-width: 0; }
+.pr-vdet > summary.pr-voice { border: 0; cursor: pointer; list-style: none; }
+.pr-vdet > summary::-webkit-details-marker { display: none; }
+.pr-vdet[open] .pr-chev { transform: rotate(-135deg) translate(-2px, -2px); }
+.pr-vdet[open] > summary { border-bottom: 1px solid var(--rule2); }
+.pr-vdet .pr-cov { margin: 0; padding: 0 12px; }
+.pr-vdet .pr-cov li:last-child { border-bottom: 0; }
+.pr-vdet .pr-h { font-size: 14.5px; }
+@media (hover: hover) { .pr-vdet > summary:hover b { text-decoration: underline; text-underline-offset: 3px; } }
