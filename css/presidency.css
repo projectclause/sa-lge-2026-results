@@ -34,3 +34,20 @@
 .pr-story .pr-brief { margin-top: 12px; }
 .pr-people { display: flex; flex-wrap: wrap; gap: 8px 36px; margin: 18px 0 4px; }
 .pr-people .pr-pres { margin: 0; }
+.pr-keyh { margin: 20px 0 0; }
+/* key people: a card each, with their article count and when the latest report about them came out */
+.pr-people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.pr-people .pr-pres { padding: 10px 14px 10px 10px; border: 1px solid var(--rule2); }
+.pr-pres > span { flex: 1; min-width: 0; }
+.pr-last { display: block; margin-top: 3px; font-style: normal; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #d0021b; }
+.pr-cnt { flex: none; font-style: normal; font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; }
+@media (max-width: 720px) { .pr-people { grid-template-columns: minmax(0, 1fr); } }
+.pr-people { margin-top: 12px; }
+/* Voices: South Africa and International, two-up cards like the Coalitions Tracker */
+.pr-vgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+.pr-voice { display: flex; align-items: center; gap: 10px; padding: 8px 12px 8px 8px; border: 1px solid var(--rule2); background: #fff; min-width: 0; }
+.pr-voice img { width: 46px; height: 46px; flex: none; border-radius: 50%; object-fit: cover; object-position: top; background: var(--soft); filter: grayscale(1); }
+.pr-voice span { display: grid; gap: 2px; min-width: 0; }
+.pr-voice b { font-size: 15px; }
+.pr-voice span span { font-size: 13px; color: var(--muted2); }
+@media (max-width: 720px) { .pr-vgrid { grid-template-columns: minmax(0, 1fr); } }

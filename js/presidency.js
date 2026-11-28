@@ -10,6 +10,8 @@
   const day = (d) => { const [, m, dd] = d.split("-").map(Number); return `${dd} ${MON[m - 1]}`; };
   const longDay = (d) => { const [y, m, dd] = d.split("-").map(Number); return `${dd} ${LONG[m - 1]} ${y}`; };
   const logo = (r) => (r.logo ? `<img class="pr-logo" src="assets/logos-sm/${esc(r.logo)}.png" alt="${esc(r.src)}" title="${esc(r.src)}">` : `<b class="pr-src">${esc(r.src)}</b>`);
+  // "today", "yesterday", "3 days ago" or "12 Nov" for a report date (dates are days, not times)
+  const ago = (d) => { const t = new Date(d + "T12:00:00+02:00"), now = new Date(), n = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate())) / 864e5); return n <= 0 ? "today" : n === 1 ? "yesterday" : n < 7 ? `${n} days ago` : day(d); };
   const scopeOf = () => (location.hash === "#international" ? "intl" : location.hash === "#sa" ? "sa" : "all");
   const keep = (r, s) => s === "all" || (s === "intl") === (r.scope === "International");
 
@@ -17,6 +19,13 @@
     const R = new Map(D.reports.map((r) => [r.id, r]));
     const updated = (st) => st.r.map((id) => R.get(id).d).sort().pop();
 
+    // Voices: who covers the Presidency, South African and international, each in its own group
+    const vcard = (v) => `<div class="pr-voice"><img src="${esc(v.img)}" alt="" loading="lazy"><span><b>${esc(v.n)}</b><span>${esc(v.role)}</span></span></div>`;
+    const vgroup = (title, list) => list.length ? `<section class="pl-sec pr-voices"><h3 class="pl-sh">${title} <span class="pl-covn">${list.length}</span></h3><div class="pr-vgrid">${list.map(vcard).join("")}</div></section>` : "";
+    const voices = (s) => {
+      const V = D.voices || [], sa = V.filter((v) => v.scope !== "International"), intl = V.filter((v) => v.scope === "International");
+      return (s !== "intl" ? vgroup("Voices · South Africa", sa) : "") + (s !== "sa" ? vgroup("Voices · International", intl) : "");
+    };
     function render() {
       const s = scopeOf();
       document.querySelectorAll(".pr-scope a").forEach((a) => (a.dataset.s === s ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
@@ -33,7 +42,8 @@
           <h1 class="pl-date">The Presidency<span class="pl-infow"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-infopop" aria-label="About the Presidency Tracker">i</button><span class="pl-infopop" id="pr-infopop" role="note" hidden>Preamble’s Presidency Tracker gathers reporting on President Cyril Ramaphosa and Deputy President Paul Mashatile from established news outlets in South Africa and around the world. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official Presidency page.</span></span></h1>
           <p class="pl-asof">Updated ${longDay(D.updated)} · ${reps.length} reports from ${outlets.length} outlets</p>
         </header>
-        <div class="pr-people">${[P, D.deputy].filter(Boolean).map((x) => `<div class="pr-pres"><img src="${esc(x.img)}" alt="${esc(x.n)}"><span><b>${esc(x.n)}</b><span>${esc(x.role)}</span></span></div>`).join("")}</div>
+        <h3 class="pl-sh pr-keyh">Key people</h3>
+        <div class="pr-people">${[P, D.deputy].filter(Boolean).map((x) => { const mine = reps.filter((r) => (r.who || []).includes(x.k)); const last = mine.map((r) => r.d).sort().pop(); return `<div class="pr-pres"><img src="${esc(x.img)}" alt="${esc(x.n)}"><span><b>${esc(x.n)}</b><span>${esc(x.role)}</span>${last ? `<i class="pl-vlast pr-last">Latest ${ago(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles about them in this view">${mine.length}</em></div>`; }).join("")}</div>
         ${lead ? `<article class="pr-lead">
           <p class="pl-cat">${esc(lead.cat)} <span>updated ${day(updated(lead))}</span></p>
           <h2>${esc(lead.h)}</h2>
@@ -44,7 +54,7 @@
         </article>` : `<p class="po-note">No reports in this view yet.</p>`}
         ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs)}</details>`).join("")}</section>` : ""}
         <section class="pl-sec"><h3 class="pl-sh">All reports <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps)}</section>
-        <section class="pl-sec pr-voices"><h3 class="pl-sh">Voices</h3><p class="po-note">Journalists and commentators covering the Presidency will appear here, with their photos and outlets.</p></section>`;
+        ${voices(s)}`;
     }
     render();
     addEventListener("hashchange", render);

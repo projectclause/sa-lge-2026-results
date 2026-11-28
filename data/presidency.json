@@ -4,7 +4,8 @@
   "president": {
     "n": "Cyril Ramaphosa",
     "role": "President of South Africa",
-    "img": "assets/presidency/cyril-ramaphosa.webp"
+    "img": "assets/presidency/cyril-ramaphosa.webp",
+    "k": "cyril"
   },
   "reports": [
     {
@@ -14,7 +15,10 @@
       "src": "Reuters",
       "logo": "reuters",
       "h": "South African leader wins reprieve in impeachment threat over cash in sofa",
-      "url": "https://www.usnews.com/news/world/articles/2026-11-25/south-africas-ramaphosa-wins-court-case-to-overturn-farmgate-panel-report"
+      "url": "https://www.usnews.com/news/world/articles/2026-11-25/south-africas-ramaphosa-wins-court-case-to-overturn-farmgate-panel-report",
+      "who": [
+        "cyril"
+      ]
     },
     {
       "id": "p2",
@@ -23,7 +27,10 @@
       "src": "Al Jazeera",
       "logo": "aljazeera",
       "h": "South Africa court repeals ‘farmgate’ impeachment threat against Ramaphosa",
-      "url": "https://www.aljazeera.com/news/2026/11/25/south-africa-court-repeals-farmgate-impeachment-threat-against-ramaphosa"
+      "url": "https://www.aljazeera.com/news/2026/11/25/south-africa-court-repeals-farmgate-impeachment-threat-against-ramaphosa",
+      "who": [
+        "cyril"
+      ]
     },
     {
       "id": "p3",
@@ -32,7 +39,10 @@
       "src": "Daily Maverick",
       "logo": "dailymaverick",
       "h": "Ramaphosa wins in court, but his political troubles linger",
-      "url": "https://www.dailymaverick.co.za/article/2026-11-25-ramaphosa-wins-in-court-but-the-phala-phala-saga-is-by-no-means-over/"
+      "url": "https://www.dailymaverick.co.za/article/2026-11-25-ramaphosa-wins-in-court-but-the-phala-phala-saga-is-by-no-means-over/",
+      "who": [
+        "cyril"
+      ]
     },
     {
       "id": "p4",
@@ -41,7 +51,10 @@
       "src": "The Witness",
       "logo": "witness",
       "h": "Ramaphosa wins legal battle over Phala Phala report",
-      "url": "https://witness.co.za/news/2026/11/25/breaking-news-ramaphosa-wins-legal-battle-over-phala-phala-report/"
+      "url": "https://witness.co.za/news/2026/11/25/breaking-news-ramaphosa-wins-legal-battle-over-phala-phala-report/",
+      "who": [
+        "cyril"
+      ]
     },
     {
       "id": "p5",
@@ -50,7 +63,10 @@
       "src": "Business Day",
       "logo": "businessday",
       "h": "Ramaphosa survives biggest threat to his career",
-      "url": "https://www.businessday.co.za/news/law/2026-11-26-ramaphosa-survives-biggest-threat-to-his-career/"
+      "url": "https://www.businessday.co.za/news/law/2026-11-26-ramaphosa-survives-biggest-threat-to-his-career/",
+      "who": [
+        "cyril"
+      ]
     },
     {
       "id": "p6",
@@ -58,7 +74,10 @@
       "scope": "South Africa",
       "src": "Explain",
       "h": "Phala Phala ruling: What comes next for Cyril Ramaphosa?",
-      "url": "https://explain.co.za/2026/11/27/a-court-has-thrown-out-the-phala-phala-report-but-ramaphosa-isnt-out-of-the-woods-yet/"
+      "url": "https://explain.co.za/2026/11/27/a-court-has-thrown-out-the-phala-phala-report-but-ramaphosa-isnt-out-of-the-woods-yet/",
+      "who": [
+        "cyril"
+      ]
     },
     {
       "id": "p7",
@@ -67,7 +86,10 @@
       "src": "TimesLIVE",
       "logo": "timeslive",
       "h": "Ramaphosa says he’s ‘not resigning’ after election setback",
-      "url": "https://www.timeslive.co.za/politics/2026-11-26-ramaphosa-says-hes-not-resigning-after-election-setback/"
+      "url": "https://www.timeslive.co.za/politics/2026-11-26-ramaphosa-says-hes-not-resigning-after-election-setback/",
+      "who": [
+        "cyril"
+      ]
     },
     {
       "id": "p8",
@@ -75,7 +97,10 @@
       "scope": "South Africa",
       "src": "Mail & Guardian",
       "h": "Ramaphosa pledges to dismantle barriers holding back small businesses",
-      "url": "https://mg.co.za/news/south-africa/2026-11-26-ramaphosa-s-pledge-to-end-barriers-hindering-small-business"
+      "url": "https://mg.co.za/news/south-africa/2026-11-26-ramaphosa-s-pledge-to-end-barriers-hindering-small-business",
+      "who": [
+        "cyril"
+      ]
     },
     {
       "id": "p9",
@@ -84,7 +109,10 @@
       "src": "IOL",
       "logo": "iol",
       "h": "Ramaphosa gives police and NPA deadlines to audit unresolved GBVF cases",
-      "url": "https://iol.co.za/capetimes/news/2026-11-27-ramaphosa-gives-police-and-npa-deadlines-to-audit-unresolved-gbvf-cases/"
+      "url": "https://iol.co.za/capetimes/news/2026-11-27-ramaphosa-gives-police-and-npa-deadlines-to-audit-unresolved-gbvf-cases/",
+      "who": [
+        "cyril"
+      ]
     },
     {
       "id": "p10",
@@ -93,7 +121,10 @@
       "src": "TimesLIVE",
       "logo": "timeslive",
       "h": "Ramaphosa bullish on R1bn AI fund plans",
-      "url": "https://www.timeslive.co.za/news/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/"
+      "url": "https://www.timeslive.co.za/news/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/",
+      "who": [
+        "cyril"
+      ]
     },
     {
       "id": "p11",
@@ -102,7 +133,10 @@
       "src": "SABC News",
       "logo": "sabcnews",
       "h": "Mashatile acknowledges crime is a big challenge facing communities",
-      "url": "https://sabcnews.com/sabcnews/mashatile-acknowledges-crime-is-a-big-challenge-facing-communities"
+      "url": "https://sabcnews.com/sabcnews/mashatile-acknowledges-crime-is-a-big-challenge-facing-communities",
+      "who": [
+        "paul"
+      ]
     },
     {
       "id": "p12",
@@ -111,7 +145,10 @@
       "src": "IOL",
       "logo": "iol",
       "h": "Mashatile answers MPs’ questions on water, crime, municipal funding and investment",
-      "url": "https://iol.co.za/news/politics/2026-11-19-watch-mashatile-answers-mps-questions-on-water-crime-municipal-funding-and-investment/"
+      "url": "https://iol.co.za/news/politics/2026-11-19-watch-mashatile-answers-mps-questions-on-water-crime-municipal-funding-and-investment/",
+      "who": [
+        "paul"
+      ]
     }
   ],
   "stories": [
@@ -182,6 +219,209 @@
   "deputy": {
     "n": "Paul Mashatile",
     "role": "Deputy President of South Africa",
-    "img": "assets/presidency/paul-mashatile.webp"
-  }
+    "img": "assets/presidency/paul-mashatile.webp",
+    "k": "paul"
+  },
+  "voices": [
+    {
+      "k": "qaanitah-hunter",
+      "n": "Qaanitah Hunter",
+      "o": "News24",
+      "role": "Journalist, News24",
+      "img": "assets/journalists/qaanitah-hunter.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "karyn-maughan",
+      "n": "Karyn Maughan",
+      "o": "News24",
+      "role": "Journalist, News24",
+      "img": "assets/journalists/karyn-maughan.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "ferial",
+      "n": "Ferial Haffajee",
+      "o": "Daily Maverick",
+      "role": "Journalist, Daily Maverick",
+      "img": "assets/journalists/ferial-haffajee.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "omarjee",
+      "n": "Hajra Omarjee",
+      "o": "BD",
+      "role": "Political editor, Business Day",
+      "img": "assets/journalists/hajra-omarjee.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "adriaan",
+      "n": "Adriaan Basson",
+      "o": "News24",
+      "role": "Journalist, News24",
+      "img": "assets/journalists/adriaan-basson.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "pieter",
+      "n": "Pieter du Toit",
+      "o": "News24",
+      "role": "Journalist, News24",
+      "img": "assets/journalists/pieter-du-toit.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "grootes",
+      "n": "Stephen Grootes",
+      "o": "Daily Maverick",
+      "role": "Writer, Daily Maverick",
+      "img": "assets/journalists/stephen-grootes.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "makhanya",
+      "n": "Mondli Makhanya",
+      "o": "DM",
+      "role": "Journalist, Daily Maverick",
+      "img": "assets/journalists/mondli-makhanya.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "bruce",
+      "n": "Peter Bruce",
+      "o": "BD",
+      "role": "Columnist, Business Day and Sunday Times",
+      "img": "assets/journalists/peter-bruce.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "sefara",
+      "n": "Makhudu Sefara",
+      "o": "ST",
+      "role": "Editor, Sunday Times",
+      "img": "assets/journalists/makhudu-sefara.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "tshidi-madia",
+      "n": "Tshidi Madia",
+      "o": "EWN",
+      "role": "Journalist, EWN",
+      "img": "assets/journalists/tshidi-madia.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "maseko",
+      "n": "Samkele Maseko",
+      "o": "SABC News",
+      "role": "Reporter, SABC News",
+      "img": "assets/journalists/samkele-maseko.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "mandy",
+      "n": "Mandy Wiener",
+      "o": "702",
+      "role": "Presenter, 702’s Midday Report",
+      "img": "assets/journalists/mandy-wiener.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "mashele",
+      "n": "Prince Mashele",
+      "o": "Political analyst",
+      "role": "Political analyst and author",
+      "img": "assets/journalists/prince-mashele.jpg",
+      "scope": "South Africa"
+    },
+    {
+      "k": "cele",
+      "n": "S’thembile Cele",
+      "o": "Bloomberg",
+      "role": "Reporter, Bloomberg",
+      "img": "assets/journalists/sthembile-cele.jpg",
+      "scope": "International"
+    },
+    {
+      "k": "cohen",
+      "n": "Michael Cohen",
+      "o": "Bloomberg",
+      "role": "Reporter, Bloomberg",
+      "img": "assets/journalists/michael-cohen.jpg",
+      "scope": "International"
+    },
+    {
+      "k": "malala",
+      "n": "Justice Malala",
+      "o": "Bloomberg Opinion",
+      "role": "Columnist, Bloomberg Opinion",
+      "img": "assets/journalists/justice-malala.jpg",
+      "scope": "International"
+    },
+    {
+      "k": "pilling",
+      "n": "David Pilling",
+      "o": "Financial Times",
+      "role": "Journalist, Financial Times",
+      "img": "assets/journalists/david-pilling.jpg",
+      "scope": "International"
+    },
+    {
+      "k": "peyton",
+      "n": "Nellie Peyton",
+      "o": "Reuters",
+      "role": "Correspondent, Reuters",
+      "img": "assets/journalists/nellie-peyton.jpg",
+      "scope": "International"
+    },
+    {
+      "k": "magome",
+      "n": "Mogomotsi Magome",
+      "o": "AP",
+      "role": "Reporter, Associated Press",
+      "img": "assets/journalists/mogomotsi-magome.jpg",
+      "scope": "International"
+    },
+    {
+      "k": "imray",
+      "n": "Gerald Imray",
+      "o": "AP",
+      "role": "Reporter, Associated Press",
+      "img": "assets/journalists/gerald-imray.jpg",
+      "scope": "International"
+    },
+    {
+      "k": "eligon",
+      "n": "John Eligon",
+      "o": "The New York Times",
+      "role": "Journalist, The New York Times",
+      "img": "assets/journalists/john-eligon.jpg",
+      "scope": "International"
+    },
+    {
+      "k": "mkokeli",
+      "n": "Sam Mkokeli",
+      "o": "Semafor",
+      "role": "Journalist, Semafor",
+      "img": "assets/journalists/sam-mkokeli.jpg",
+      "scope": "International"
+    },
+    {
+      "k": "marsi",
+      "n": "Federica Marsi",
+      "o": "Al Jazeera",
+      "role": "Journalist, Al Jazeera",
+      "img": "assets/journalists/federica-marsi.jpg",
+      "scope": "International"
+    },
+    {
+      "k": "habershon",
+      "n": "Ed Habershon",
+      "o": "BBC",
+      "role": "Journalist, BBC",
+      "img": "assets/journalists/ed-habershon.jpg",
+      "scope": "International"
+    }
+  ]
 }
