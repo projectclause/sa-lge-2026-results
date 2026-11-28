@@ -33,7 +33,7 @@
       const arts = (v.arts || []).map((x) => ({ ...x, d: x.t.slice(0, 10) }));
       return arts.length ? `<details class="pr-vdet"><summary class="pr-voice">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(arts)}</details>` : `<div class="pr-voice">${card}</div>`;
     };
-    const vgroup = (title, list) => list.length ? `<section class="pl-sec pr-voices"><h3 class="pl-sh">${title} <span class="pl-covn">${list.length}</span></h3><div class="pr-vgrid">${list.map(vcard).join("")}</div></section>` : "";
+    const vgroup = (title, list) => list.length ? `<section class="pl-sec pr-voices"><h3 class="pl-sh">${title} <span class="pl-covn">${list.length}</span></h3><div class="pr-vgrid">${list.map((v, i) => (i < 8 ? vcard(v) : vcard(v).replace(/^<(details|div) class="/, '<$1 class="pr-vmore '))).join("")}</div>${list.length > 8 ? `<button type="button" class="pr-vbtn" aria-expanded="false">Show ${list.length - 8} more</button>` : ""}</section>` : "";
     const voices = (s) => {
       const V = D.voices || [], sa = V.filter((v) => v.scope !== "International"), intl = V.filter((v) => v.scope === "International");
       return (s !== "intl" ? vgroup("Voices · South Africa", sa) : "") + (s !== "sa" ? vgroup("Voices · International", intl) : "");
@@ -73,6 +73,12 @@
     }
     render();
     addEventListener("hashchange", render);
+    root.addEventListener("click", (e) => {
+      const b = e.target.closest(".pr-vbtn"); if (!b) return;
+      const sec = b.closest(".pr-voices"), open = sec.classList.toggle("pr-vall"), n = sec.querySelectorAll(".pr-vmore").length;
+      b.setAttribute("aria-expanded", open); b.textContent = open ? "Show fewer" : `Show ${n} more`;
+      if (!open) sec.scrollIntoView({ block: "start" });
+    });
     document.querySelector(".pr-scope").addEventListener("click", (e) => {
       const a = e.target.closest("a"); if (!a) return; e.preventDefault();
       const h = { all: "", sa: "#sa", intl: "#international" }[a.dataset.s];

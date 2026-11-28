@@ -91,3 +91,11 @@
 .pr-vdet .pr-cov li:last-child { border-bottom: 0; }
 .pr-vdet .pr-h { font-size: 14.5px; }
 @media (hover: hover) { .pr-vdet > summary:hover b { text-decoration: underline; text-underline-offset: 3px; } }
+/* phones: the first 8 voices in each group, then a button for the rest */
+.pr-vbtn { display: none; }
+@media (max-width: 720px) {
+  .pr-voices:not(.pr-vall) .pr-vmore { display: none; }
+  .pr-vbtn { display: block; width: 100%; margin-top: 8px; padding: 11px 12px; border: 1px solid var(--rule2); background: #fff; color: var(--text); font: 600 14px/1.2 var(--font); cursor: pointer; }
+  .pr-vbtn::after { content: ""; display: inline-block; width: 7px; height: 7px; margin-left: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); }
+  .pr-vall .pr-vbtn::after { transform: rotate(-135deg) translate(-2px, -1px); }
+}
