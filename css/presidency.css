@@ -2,11 +2,12 @@
 .pr-scope a { min-width: 0; }
 @media (min-width: 721px) { .pl-subnav .pr-scope a, .pl-subnav .pr-scope a:first-child { flex: 0 0 180px; } .pl-subnav .pr-scope::before { display: none; } .pl-subnav .pr-scope a + a { border-left: 1px solid var(--rule2); } }
 .po-note { margin: 10px 0 0; font-size: 14px; color: #6b6b6b; }
-.pr-ed { padding-bottom: 16px; text-align: center; }
-/* the Presidential Brief logo, centred at the top like a masthead, with the headline centred under it */
-.pr-mast { display: block; width: 170px; max-width: 50%; height: auto; margin: 4px auto 10px; }
-.pr-ed .pl-date { justify-content: center; }
-@media (max-width: 720px) { .pr-mast { width: 130px; margin-top: 2px; } }
+.pr-ed { padding-top: 14px; padding-bottom: 12px; text-align: center; }
+/* the Presidential Brief logo, centred at the top like a masthead, with a compact headline centred under it */
+.pr-mast { display: block; width: 130px; max-width: 40%; height: auto; margin: 0 auto 6px; }
+.pr-ed .pl-date { justify-content: center; font-size: 26px; line-height: 1.15; }
+.pr-ed .pl-asof { margin-top: 4px; font-size: 13px; }
+@media (max-width: 720px) { .pr-ed { padding-top: 10px; padding-bottom: 10px; } .pr-mast { width: 92px; margin-bottom: 4px; } .pr-ed .pl-date { font-size: 21px; } .pr-ed .pl-asof { font-size: 12px; } }
 .pr-pres { display: flex; align-items: center; gap: 14px; margin: 18px 0 4px; }
 .pr-pres img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--soft); }
 .pr-pres span { display: grid; gap: 2px; }
