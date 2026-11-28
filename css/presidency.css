@@ -65,3 +65,18 @@
 .pr-voice .pr-cnt { font-size: 19px; }
 .pr-vh { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 2px; font-size: 12.5px !important; line-height: 1.35; color: #444 !important; }
 @media (min-width: 901px) { .pr-people .pr-pres { gap: 10px; } .pr-people .pr-pres img, .pr-people .pr-ini { width: 52px; height: 52px; font-size: 17px; } .pr-people .pr-pres b { font-size: 15.5px; } .pr-people .pr-pres span span { font-size: 13px; } .pr-people .pr-cnt { padding-left: 4px; } }
+/* key people open into a list of the articles about them */
+.pr-people { align-items: start; }
+.pr-pdet { border: 1px solid var(--rule2); min-width: 0; }
+.pr-pdet > summary.pr-pres { margin: 0; border: 0; cursor: pointer; list-style: none; }
+.pr-pdet > summary::-webkit-details-marker { display: none; }
+.pr-chev { flex: none; width: 8px; height: 8px; margin: 0 2px 0 -2px; border-right: 2px solid var(--muted2); border-bottom: 2px solid var(--muted2); transform: rotate(45deg) translateY(-3px); font-style: normal; transition: transform .15s; }
+.pr-pdet[open] .pr-chev { transform: rotate(-135deg) translate(-2px, -2px); }
+.pr-pdet[open] > summary { border-bottom: 1px solid var(--rule2); }
+.pr-pdet .pr-cov { margin: 0; padding: 0 14px; }
+.pr-pdet .pr-cov li:last-child { border-bottom: 0; }
+.pr-pdet .pr-h { font-size: 15px; }
+@media (hover: hover) { .pr-pdet > summary:hover b { text-decoration: underline; text-underline-offset: 3px; } }
+/* one card per row on every screen, so each opens into a full-width list */
+.pr-people { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 901px) { .pr-people .pr-pres img, .pr-people .pr-ini { width: 60px; height: 60px; } .pr-people .pr-pres b { font-size: 17px; } .pr-people .pr-pres span span { font-size: 14px; } }
