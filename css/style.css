@@ -1521,3 +1521,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
 /* the home band is the same height as the Madlanga quick-links strip (58px) on every screen */
 .hm-links-row { box-sizing: border-box; min-height: 58px; padding-top: 10px; padding-bottom: 10px; }
 @media (max-width: 720px) { .hm-links-row { min-height: 58px; padding-top: 10px; padding-bottom: 10px; } }
+/* home grey band: Madlanga Commission, Presidency and SAFFA fit on one line on phones */
+@media (max-width: 720px) { .hm-links-row { gap: 8px 22px; } }
+@media (max-width: 430px) { .hm-links-row { justify-content: space-between; gap: 8px 12px; padding-left: 14px; padding-right: 14px; } .hm-links a { font-size: 14px; gap: 6px; } .hm-links a svg, .hm-links a img { width: 19px; height: 19px; } }
