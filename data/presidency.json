@@ -1,0 +1,456 @@
+{
+  "note": "Presidency Tracker (preview): reporting on President Cyril Ramaphosa from South African and international outlets, grouped into stories. Headlines are each outlet's own; summaries are Preamble's.",
+  "updated": "2026-11-28",
+  "president": {
+    "n": "Cyril Ramaphosa",
+    "role": "President of South Africa",
+    "img": "assets/presidency/cyril-ramaphosa.webp",
+    "k": "cyril"
+  },
+  "reports": [
+    {
+      "id": "p1",
+      "d": "2026-11-25",
+      "scope": "International",
+      "src": "Reuters",
+      "logo": "reuters",
+      "h": "South African leader wins reprieve in impeachment threat over cash in sofa",
+      "url": "https://www.usnews.com/news/world/articles/2026-11-25/south-africas-ramaphosa-wins-court-case-to-overturn-farmgate-panel-report",
+      "who": [
+        "cyril"
+      ]
+    },
+    {
+      "id": "p2",
+      "d": "2026-11-25",
+      "scope": "International",
+      "src": "Al Jazeera",
+      "logo": "aljazeera",
+      "h": "South Africa court repeals ‘farmgate’ impeachment threat against Ramaphosa",
+      "url": "https://www.aljazeera.com/news/2026/11/25/south-africa-court-repeals-farmgate-impeachment-threat-against-ramaphosa",
+      "who": [
+        "cyril"
+      ]
+    },
+    {
+      "id": "p3",
+      "d": "2026-11-25",
+      "scope": "South Africa",
+      "src": "Daily Maverick",
+      "logo": "dailymaverick",
+      "h": "Ramaphosa wins in court, but his political troubles linger",
+      "url": "https://www.dailymaverick.co.za/article/2026-11-25-ramaphosa-wins-in-court-but-the-phala-phala-saga-is-by-no-means-over/",
+      "who": [
+        "cyril"
+      ]
+    },
+    {
+      "id": "p4",
+      "d": "2026-11-25",
+      "scope": "South Africa",
+      "src": "The Witness",
+      "logo": "witness",
+      "h": "Ramaphosa wins legal battle over Phala Phala report",
+      "url": "https://witness.co.za/news/2026/11/25/breaking-news-ramaphosa-wins-legal-battle-over-phala-phala-report/",
+      "who": [
+        "cyril"
+      ]
+    },
+    {
+      "id": "p5",
+      "d": "2026-11-26",
+      "scope": "South Africa",
+      "src": "Business Day",
+      "logo": "businessday",
+      "h": "Ramaphosa survives biggest threat to his career",
+      "url": "https://www.businessday.co.za/news/law/2026-11-26-ramaphosa-survives-biggest-threat-to-his-career/",
+      "who": [
+        "cyril"
+      ]
+    },
+    {
+      "id": "p6",
+      "d": "2026-11-27",
+      "scope": "South Africa",
+      "src": "Explain",
+      "h": "Phala Phala ruling: What comes next for Cyril Ramaphosa?",
+      "url": "https://explain.co.za/2026/11/27/a-court-has-thrown-out-the-phala-phala-report-but-ramaphosa-isnt-out-of-the-woods-yet/",
+      "who": [
+        "cyril"
+      ]
+    },
+    {
+      "id": "p7",
+      "d": "2026-11-26",
+      "scope": "South Africa",
+      "src": "TimesLIVE",
+      "logo": "timeslive",
+      "h": "Ramaphosa says he’s ‘not resigning’ after election setback",
+      "url": "https://www.timeslive.co.za/politics/2026-11-26-ramaphosa-says-hes-not-resigning-after-election-setback/",
+      "who": [
+        "cyril"
+      ]
+    },
+    {
+      "id": "p8",
+      "d": "2026-11-26",
+      "scope": "South Africa",
+      "src": "Mail & Guardian",
+      "h": "Ramaphosa pledges to dismantle barriers holding back small businesses",
+      "url": "https://mg.co.za/news/south-africa/2026-11-26-ramaphosa-s-pledge-to-end-barriers-hindering-small-business",
+      "who": [
+        "cyril"
+      ]
+    },
+    {
+      "id": "p9",
+      "d": "2026-11-27",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Ramaphosa gives police and NPA deadlines to audit unresolved GBVF cases",
+      "url": "https://iol.co.za/capetimes/news/2026-11-27-ramaphosa-gives-police-and-npa-deadlines-to-audit-unresolved-gbvf-cases/",
+      "who": [
+        "cyril"
+      ]
+    },
+    {
+      "id": "p10",
+      "d": "2026-11-28",
+      "scope": "South Africa",
+      "src": "TimesLIVE",
+      "logo": "timeslive",
+      "h": "Ramaphosa bullish on R1bn AI fund plans",
+      "url": "https://www.timeslive.co.za/news/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/",
+      "who": [
+        "cyril"
+      ]
+    },
+    {
+      "id": "p11",
+      "d": "2026-11-26",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Mashatile acknowledges crime is a big challenge facing communities",
+      "url": "https://sabcnews.com/sabcnews/mashatile-acknowledges-crime-is-a-big-challenge-facing-communities",
+      "who": [
+        "paul"
+      ]
+    },
+    {
+      "id": "p12",
+      "d": "2026-11-19",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Mashatile answers MPs’ questions on water, crime, municipal funding and investment",
+      "url": "https://iol.co.za/news/politics/2026-11-19-watch-mashatile-answers-mps-questions-on-water-crime-municipal-funding-and-investment/",
+      "who": [
+        "paul"
+      ]
+    },
+    {
+      "id": "p13",
+      "d": "2026-11-28",
+      "t": "2026-11-28T15:12:42Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Government recovers over R17bn linked to state capture cases: Ntshavheni",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkZ5eTBpNUhGajJQNE1WMVplemxJcWExSjdmdEgzeURNM1EwYmhnckJQdllzS0NNeWZDTzY4ZE5OeGk5RUJuc2NyT0VMMDFoRjd0aWtjdGJrRlJlNWdKVTBYeUhMWWx4T3dVWVBFOHN4cGRTdnNDYzNiUzFhRlVTUkM1blkwMFQwZUFDTTdiSFlfcVNYMkxkeUkzSEE0eUNWMFRtdlU4QQ?oc=5",
+      "who": [
+        "ntshavheni"
+      ]
+    },
+    {
+      "id": "p14",
+      "d": "2026-11-27",
+      "t": "2026-11-27T10:43:49Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "R17 billion linked to State Capture recovered: Ntshavheni",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2OGFicUo4VW12dXBXSXdtQzRiSW1ROTFsUmxHWUJyZTZ5ano2YUxhdXdsRFowQ2d0NURiTVdCVlZaQ0UtU3NiQ0xXTGZNUWhlRU9Qb3dMUQ?oc=5",
+      "who": [
+        "ntshavheni"
+      ]
+    },
+    {
+      "id": "p15",
+      "d": "2026-11-27",
+      "t": "2026-11-27T13:42:22Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Ntshavheni says government will offer its support to SA companies affected by AGOA expulsion",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcERMQ1BvOFpHMEs4SzdoRUxsSVZxdGd2SDBGQy14NkJjLUZ4Vjk1VDJfMlA4MXN1bl83Z0NWenpSY0IxbzRYRkZyc3hMeFhoMkJ3RmlyZ19ST3dtS1piYXhxQjBDQWZvNHFfUmw1aTk1SGUyMzJtSUVqd2NiRUU0Z0l1VHZQOTVsN2NGMzJpQWxtclNVdmY0VE13TVhjTEs1X1Q3emVUZW1MVkRERXFpM0dybTdzYWtwSWhFdHI3SXdfQUE?oc=5",
+      "who": [
+        "ntshavheni"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "phala-phala",
+      "cat": "Phala Phala",
+      "h": "A court sets aside the Phala Phala panel report, halting the impeachment threat",
+      "dek": "The Western Cape High Court set aside the 2022 Section 89 panel report that had found the President had a case to answer over the cash stolen from his Phala Phala farm. Reuters and Al Jazeera report the ruling removes the finding that exposed him to impeachment; South African outlets stress that his political troubles are not over.",
+      "brief": [
+        "The Western Cape High Court ruled on Wednesday, 25 November, that the panel’s findings were unlawful, Reuters and Al Jazeera report",
+        "Daily Maverick and Explain say the Phala Phala saga is not over and the President is not out of the woods yet",
+        "Business Day calls it the biggest threat to his career, now survived",
+        "Reuters reports his office said he would study the judgment"
+      ],
+      "r": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ]
+    },
+    {
+      "id": "not-resigning",
+      "cat": "ANC",
+      "h": "Ramaphosa says he is not resigning after the ANC’s election setback",
+      "dek": "After the ANC’s worst municipal result, the President dismissed speculation that he would step down as head of state or as ANC leader, TimesLIVE reports.",
+      "brief": [
+        "He says he is not resigning as President or as ANC leader, TimesLIVE reports",
+        "The ANC won 30.76% of the national vote on 4 November, its lowest in a municipal election"
+      ],
+      "r": [
+        "p7"
+      ]
+    },
+    {
+      "id": "on-the-job",
+      "cat": "Government",
+      "h": "Small business, GBV deadlines and an AI fund: the President’s week",
+      "dek": "Away from the courts and the coalition talks, Ramaphosa pledged to cut red tape for small businesses, gave police and prosecutors deadlines on unresolved gender-based violence cases, and backed a planned R1bn AI fund.",
+      "brief": [
+        "He pledged to dismantle barriers holding back small businesses, the Mail & Guardian reports",
+        "He gave the police and the NPA deadlines to audit unresolved GBVF cases, IOL reports",
+        "He is bullish on plans for a R1bn AI fund, TimesLIVE reports"
+      ],
+      "r": [
+        "p8",
+        "p9",
+        "p10"
+      ]
+    },
+    {
+      "id": "mashatile",
+      "cat": "Deputy President",
+      "h": "Mashatile tells Parliament crime is a big challenge as new councils take office",
+      "dek": "Deputy President Paul Mashatile acknowledged in Parliament that crime is a big challenge facing communities, SABC News reports, after answering MPs’ questions on water, crime, municipal funding and investment, IOL reports.",
+      "brief": [
+        "Mashatile acknowledged that crime is a big challenge facing communities, SABC News reports",
+        "He answered MPs’ questions on water, crime, municipal funding and investment on 19 November, IOL reports"
+      ],
+      "r": [
+        "p11",
+        "p12"
+      ]
+    },
+    {
+      "id": "cabinet",
+      "cat": "Cabinet",
+      "h": "Ntshavheni: R17bn recovered from state capture cases, and help for firms hit by the AGOA exit",
+      "dek": "Briefing the media on Cabinet’s meeting, the Minister in the Presidency, Khumbudzo Ntshavheni, said the government has recovered over R17bn linked to state capture cases, and that it will support South African companies affected by the country’s expulsion from AGOA, EWN and SABC News report.",
+      "brief": [
+        "The government has recovered over R17bn linked to state capture cases, Ntshavheni said, EWN and SABC News report",
+        "She said the government will support South African companies affected by the AGOA expulsion, EWN reports"
+      ],
+      "r": [
+        "p13",
+        "p14",
+        "p15"
+      ]
+    }
+  ],
+  "deputy": {
+    "n": "Paul Mashatile",
+    "role": "Deputy President of South Africa",
+    "img": "assets/presidency/paul-mashatile.webp",
+    "k": "paul"
+  },
+  "voices": [
+    {
+      "k": "masungwini",
+      "n": "Norman Masungwini",
+      "o": "News24",
+      "role": "Journalist, News24",
+      "img": "assets/journalists/norman-masungwini.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-28T16:29:36Z",
+      "latest": {
+        "h": "Mbeki turns Mlambo-Ngcuka’s eulogy into an indictment of ANC under Ramaphosa",
+        "src": "News24"
+      }
+    },
+    {
+      "k": "goba",
+      "n": "Thabiso Goba",
+      "o": "EWN",
+      "role": "Reporter, EWN",
+      "img": "assets/journalists/thabiso-goba.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-28T15:58:06Z",
+      "latest": {
+        "h": "Mlambo-Ngcuka funeral: Mbeki slams ANC decline, Ramaphosa fires back",
+        "src": "EWN"
+      }
+    },
+    {
+      "k": "m-qaanitah-hunter",
+      "n": "Qaanitah Hunter",
+      "o": "News24",
+      "role": null,
+      "img": "assets/journalists/qaanitah-hunter.jpg",
+      "scope": "South Africa",
+      "n7": 2,
+      "last": "2026-11-28T11:39:19Z",
+      "latest": {
+        "h": "Ramaphosa urges SA to ‘immerse itself’ in building AI-ready workforce",
+        "src": "News24"
+      }
+    },
+    {
+      "k": "moichela",
+      "n": "Kamogelo Moichela",
+      "o": "IOL",
+      "role": "Journalist, IOL",
+      "img": "assets/journalists/kamogelo-moichela.jpg",
+      "scope": "South Africa",
+      "n7": 3,
+      "last": "2026-11-28T03:00:23Z",
+      "latest": {
+        "h": "Ramaphosa was warned of national security threats days before Mkhwanazi's briefing | Madlanga Commission",
+        "src": "IOL"
+      }
+    },
+    {
+      "k": "simelane",
+      "n": "Lunga Simelane",
+      "o": "Daily Maverick",
+      "role": "Political journalist, Daily Maverick",
+      "img": "assets/journalists/lunga-simelane.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-27T22:14:30Z",
+      "latest": {
+        "h": "Mbaks lashes out at Mbeki — ‘You can’t attack the ANC in public’",
+        "src": "Daily Maverick"
+      }
+    },
+    {
+      "k": "pieter",
+      "n": "Pieter du Toit",
+      "o": "News24",
+      "role": "Journalist, News24",
+      "img": "assets/journalists/pieter-du-toit.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-27T14:02:48Z",
+      "latest": {
+        "h": "NHI survives first legal challenges, but court battles are far from over",
+        "src": "News24"
+      }
+    },
+    {
+      "k": "tandwa",
+      "n": "Lizeka Tandwa",
+      "o": "Sunday Times",
+      "role": "Politics writer, Sunday Times",
+      "img": "assets/journalists/lizeka-tandwa.jpg",
+      "scope": "South Africa",
+      "n7": 2,
+      "last": "2026-11-26T12:52:35Z",
+      "latest": {
+        "h": "ATM, EFF vow to appeal Phala Phala court victory for Ramaphosa",
+        "src": "TimesLIVE"
+      }
+    },
+    {
+      "k": "steinberg",
+      "n": "Jonny Steinberg",
+      "o": "News24",
+      "role": "Writer and News24 columnist",
+      "img": "assets/journalists/jonny-steinberg.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-23T09:34:44Z",
+      "latest": {
+        "h": "What happened to Cyril Ramaphosa?",
+        "src": "News24"
+      }
+    },
+    {
+      "k": "omarjee",
+      "n": "Hajra Omarjee",
+      "o": "Business Day",
+      "role": "Political editor, Business Day",
+      "img": "assets/journalists/hajra-omarjee.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-23T03:00:00Z",
+      "latest": {
+        "h": "Ramaphosa faces tough ANC unity test in coalition talks",
+        "src": "Business Day"
+      }
+    },
+    {
+      "k": "mathebula",
+      "n": "Lucky Mathebula",
+      "o": "Sunday Times",
+      "role": "Columnist, Sunday Times",
+      "img": "assets/journalists/lucky-mathebula.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-23T02:30:00Z",
+      "latest": {
+        "h": "Ramaphosa faces tough ANC unity test in coalition talks",
+        "src": "TimesLIVE"
+      }
+    },
+    {
+      "k": "i-eligon",
+      "n": "John Eligon",
+      "o": "The New York Times",
+      "role": "Journalist, The New York Times",
+      "img": "assets/journalists/john-eligon.jpg",
+      "scope": "International",
+      "n7": 1,
+      "last": "2026-11-25T15:55:56Z",
+      "latest": {
+        "h": "South African President Averts Impeachment Inquiry Over Cash Hidden in Couch",
+        "src": "The New York Times"
+      }
+    },
+    {
+      "k": "i-pilling",
+      "n": "David Pilling",
+      "o": "Financial Times",
+      "role": "Journalist, Financial Times",
+      "img": "assets/journalists/david-pilling.jpg",
+      "scope": "International",
+      "n7": 1,
+      "last": "2026-11-25T12:50:10Z",
+      "latest": {
+        "h": "South Africa’s Cyril Ramaphosa wins battle to halt impeachment push",
+        "src": "Financial Times"
+      }
+    }
+  ],
+  "voices_note": "Journalists with at least one article about the President in the last 7 days, from their own outlet, newest first (Google News search by name).",
+  "minister": {
+    "k": "ntshavheni",
+    "n": "Khumbudzo Ntshavheni",
+    "role": "Minister in the Presidency",
+    "img": "assets/presidency/khumbudzo-ntshavheni.webp"
+  }
+}

@@ -1,0 +1,67 @@
+/* Presidency Tracker (preview): built on the Coalitions Tracker's styles (.pl-*) in style.css */
+.pr-scope a { min-width: 0; }
+@media (min-width: 721px) { .pl-subnav .pr-scope a, .pl-subnav .pr-scope a:first-child { flex: 0 0 180px; } .pl-subnav .pr-scope::before { display: none; } .pl-subnav .pr-scope a + a { border-left: 1px solid var(--rule2); } }
+.po-note { margin: 10px 0 0; font-size: 14px; color: #6b6b6b; }
+.pr-ed { padding-top: 14px; padding-bottom: 12px; text-align: center; }
+/* the Presidential Brief logo, centred at the top like a masthead, with a compact headline centred under it */
+.pr-mast { display: block; width: 130px; max-width: 40%; height: auto; margin: 0 auto 6px; }
+.pr-ed .pl-date { justify-content: center; font-size: 26px; line-height: 1.15; }
+.pr-ed .pl-asof { margin-top: 4px; font-size: 13px; }
+@media (max-width: 720px) { .pr-ed { padding-top: 10px; padding-bottom: 10px; } .pr-mast { width: 92px; margin-bottom: 4px; } .pr-ed .pl-date { font-size: 21px; } .pr-ed .pl-asof { font-size: 12px; } }
+.pr-pres { display: flex; align-items: center; gap: 14px; margin: 18px 0 4px; }
+.pr-pres img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--soft); }
+.pr-pres span { display: grid; gap: 2px; }
+.pr-pres b { font-size: 17px; }
+.pr-pres span span { font-size: 14px; color: var(--muted2); }
+.pr-lead { padding: 22px 0 24px; border-bottom: 1px solid var(--rule2); }
+.pr-lead h2 { margin: 6px 0 0; font-size: clamp(26px, 3.4vw, 34px); line-height: 1.12; }
+.pr-outs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 14px 0 0; font-size: 13.5px; color: var(--muted2); }
+.pr-logo { height: 16px; width: auto; max-width: 110px; object-fit: contain; vertical-align: -3px; }
+.pr-src { font-size: 13px; font-weight: 700; color: var(--text); }
+.pr-sh { margin-top: 24px; }
+.pr-cov { list-style: none; margin: 8px 0 0; padding: 0; }
+.pr-cov li { border-bottom: 1px solid var(--rule); }
+.pr-cov a { display: block; padding: 11px 0; color: var(--text); text-decoration: none; }
+@media (hover: hover) { .pr-cov a:hover .pr-h { text-decoration: underline; } }
+.pr-meta { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--muted2); }
+.pr-meta time { margin-left: auto; }
+.pr-h { display: block; margin-top: 5px; font-size: 16.5px; font-weight: 600; line-height: 1.35; }
+.pr-brief { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.pr-brief li { position: relative; padding-left: 18px; font-size: 1.0625rem; line-height: 1.55; color: #333; }
+.pr-brief li::before { content: ""; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; background: var(--text); }
+.pr-story { border-bottom: 1px solid var(--rule2); padding: 14px 0; }
+.pr-story summary { display: grid; gap: 4px; cursor: pointer; list-style: none; }
+.pr-story summary::-webkit-details-marker { display: none; }
+.pr-story summary b { font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.2; }
+.pr-story summary b::after { content: " ▾"; font-family: var(--font); font-size: 13px; color: var(--muted2); }
+.pr-story[open] summary b::after { content: " ▴"; }
+.pr-dek { font-size: 15.5px; line-height: 1.5; color: #333; }
+.pr-story .pr-brief { margin-top: 12px; }
+.pr-people { display: flex; flex-wrap: wrap; gap: 8px 36px; margin: 18px 0 4px; }
+.pr-people .pr-pres { margin: 0; }
+.pr-keyh { margin: 20px 0 0; }
+/* key people: a card each, with their article count and when the latest report about them came out */
+.pr-people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.pr-people .pr-pres { padding: 10px 14px 10px 10px; border: 1px solid var(--rule2); }
+.pr-pres > span { flex: 1; min-width: 0; }
+.pr-last { display: block; margin-top: 3px; font-style: normal; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #d0021b; }
+.pr-cnt { flex: none; font-style: normal; font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; }
+@media (max-width: 720px) { .pr-people { grid-template-columns: minmax(0, 1fr); } }
+.pr-people { margin-top: 12px; }
+/* Voices: South Africa and International, two-up cards like the Coalitions Tracker */
+.pr-vgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+.pr-voice { display: flex; align-items: center; gap: 10px; padding: 8px 12px 8px 8px; border: 1px solid var(--rule2); background: #fff; min-width: 0; }
+.pr-voice img { width: 46px; height: 46px; flex: none; border-radius: 50%; object-fit: cover; object-position: top; background: var(--soft); filter: grayscale(1); }
+.pr-voice span { display: grid; gap: 2px; min-width: 0; }
+.pr-voice b { font-size: 15px; }
+.pr-voice span span { font-size: 13px; color: var(--muted2); }
+@media (max-width: 720px) { .pr-vgrid { grid-template-columns: minmax(0, 1fr); } }
+/* three key people side by side; initials stand in until a photo is supplied */
+.pr-people { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .pr-people { grid-template-columns: minmax(0, 1fr); } }
+.pr-ini { display: grid; place-items: center; flex: none; width: 64px; height: 64px; border-radius: 50%; background: var(--soft); color: var(--muted2); font-style: normal; font-weight: 700; font-size: 20px; }
+.pr-voice .pr-ini { width: 46px; height: 46px; font-size: 15px; }
+.pr-voice > span { flex: 1; }
+.pr-voice .pr-cnt { font-size: 19px; }
+.pr-vh { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 2px; font-size: 12.5px !important; line-height: 1.35; color: #444 !important; }
+@media (min-width: 901px) { .pr-people .pr-pres { gap: 10px; } .pr-people .pr-pres img, .pr-people .pr-ini { width: 52px; height: 52px; font-size: 17px; } .pr-people .pr-pres b { font-size: 15.5px; } .pr-people .pr-pres span span { font-size: 13px; } .pr-people .pr-cnt { padding-left: 4px; } }
