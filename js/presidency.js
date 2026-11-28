@@ -39,7 +39,7 @@
       const stories = D.stories.map((st) => ({ ...st, rs: st.r.map((id) => R.get(id)).filter((r) => keep(r, s)) })).filter((st) => st.rs.length)
         .sort((a, b) => b.rs.length - a.rs.length || updated(b).localeCompare(updated(a))); // the most-reported story leads, then the newest
       const P = D.president;
-      const cov = (rs) => `<ul class="pr-cov">${rs.slice().sort((a, b) => b.d.localeCompare(a.d)).map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="pr-meta">${logo(r)}${r.scope === "International" ? '<i class="pl-intl">International</i>' : ""}<time>${day(r.d)}</time></span><span class="pr-h">${esc(r.h)}</span></a></li>`).join("")}</ul>`;
+      const cov = (rs) => `<ul class="pr-cov">${rs.slice().sort((a, b) => (b.t || b.d).localeCompare(a.t || a.d)).map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="pr-meta">${logo(r)}${r.scope === "International" ? '<i class="pl-intl">International</i>' : ""}<time>${day(r.d)}</time></span><span class="pr-h">${esc(r.h)}</span></a></li>`).join("")}</ul>`;
       const brief = (st) => `<ul class="pr-brief">${st.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`;
       const [lead, ...rest] = stories;
       root.innerHTML = `
@@ -49,7 +49,9 @@
           <p class="pl-asof">Updated ${longDay(D.updated)} · ${reps.length} reports from ${outlets.length} outlets</p>
         </header>
         <h3 class="pl-sh pr-keyh">Key people</h3>
-        <div class="pr-people">${[P, D.deputy, D.minister].filter(Boolean).map((x) => { const mine = reps.filter((r) => (r.who || []).includes(x.k)); const last = mine.map((r) => r.t || r.d).sort().pop(); return `<div class="pr-pres">${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}</span>${last ? `<i class="pl-vlast pr-last">Latest ${last.length > 10 ? agoT(last) : ago(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles about them in this view">${mine.length}</em></div>`; }).join("")}</div>
+        <div class="pr-people">${[P, D.deputy, D.minister].filter(Boolean).map((x) => { const mine = reps.filter((r) => (r.who || []).includes(x.k)); const last = mine.map((r) => r.t || r.d).sort().pop(); const card = `${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}</span>${last ? `<i class="pl-vlast pr-last">Latest ${last.length > 10 ? agoT(last) : ago(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles about them in this view">${mine.length}</em>`;
+          // tap a card to open the list of articles about them, newest first
+          return mine.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(mine)}</details>` : `<div class="pr-pres">${card}</div>`; }).join("")}</div>
         ${lead ? `<article class="pr-lead">
           <p class="pl-cat">${esc(lead.cat)} <span>updated ${day(updated(lead))}</span></p>
           <h2>${esc(lead.h)}</h2>
