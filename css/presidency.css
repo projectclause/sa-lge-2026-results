@@ -99,3 +99,9 @@
   .pr-vbtn::after { content: ""; display: inline-block; width: 7px; height: 7px; margin-left: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); }
   .pr-vall .pr-vbtn::after { transform: rotate(-135deg) translate(-2px, -1px); }
 }
+/* voices: outlet logo (and a flag for international voices) beside the name, as in the Coalitions Tracker */
+.pr-voice .pr-vnm { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.pr-voice .pr-vnm img { display: inline-block; width: auto; height: 1em; border-radius: 0; background: none; filter: none; object-fit: contain; }
+.pr-voice .pr-vnm img.pr-vlogo { max-width: 9em; object-position: left center; }
+.pr-voice .pr-vnm img.pr-vflag { height: .8em; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
+.pr-voice .pr-vnm img.pr-vlogo { max-width: 6.5em; }
