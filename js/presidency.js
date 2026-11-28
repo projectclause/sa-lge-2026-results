@@ -56,7 +56,6 @@
           <p class="pl-cat">${esc(lead.cat)} <span>updated ${day(updated(lead))}</span></p>
           <h2>${esc(lead.h)}</h2>
           <p class="pl-dek">${esc(lead.dek)}</p>
-          <p class="pr-outs">${[...new Map(lead.rs.map((r) => [r.src, r])).values()].map(logo).join("")}<span>Reported by ${lead.rs.length} ${lead.rs.length === 1 ? "outlet" : "outlets"}</span></p>
           <section class="pl-brief"><h2>In brief</h2>${brief(lead)}</section>
           ${people}
           <h3 class="pl-sh pr-sh">Coverage</h3>${cov(lead.rs)}
