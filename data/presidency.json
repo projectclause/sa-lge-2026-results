@@ -149,6 +149,45 @@
       "who": [
         "paul"
       ]
+    },
+    {
+      "id": "p13",
+      "d": "2026-11-28",
+      "t": "2026-11-28T15:12:42Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Government recovers over R17bn linked to state capture cases: Ntshavheni",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkZ5eTBpNUhGajJQNE1WMVplemxJcWExSjdmdEgzeURNM1EwYmhnckJQdllzS0NNeWZDTzY4ZE5OeGk5RUJuc2NyT0VMMDFoRjd0aWtjdGJrRlJlNWdKVTBYeUhMWWx4T3dVWVBFOHN4cGRTdnNDYzNiUzFhRlVTUkM1blkwMFQwZUFDTTdiSFlfcVNYMkxkeUkzSEE0eUNWMFRtdlU4QQ?oc=5",
+      "who": [
+        "ntshavheni"
+      ]
+    },
+    {
+      "id": "p14",
+      "d": "2026-11-27",
+      "t": "2026-11-27T10:43:49Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "R17 billion linked to State Capture recovered: Ntshavheni",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2OGFicUo4VW12dXBXSXdtQzRiSW1ROTFsUmxHWUJyZTZ5ano2YUxhdXdsRFowQ2d0NURiTVdCVlZaQ0UtU3NiQ0xXTGZNUWhlRU9Qb3dMUQ?oc=5",
+      "who": [
+        "ntshavheni"
+      ]
+    },
+    {
+      "id": "p15",
+      "d": "2026-11-27",
+      "t": "2026-11-27T13:42:22Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Ntshavheni says government will offer its support to SA companies affected by AGOA expulsion",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcERMQ1BvOFpHMEs4SzdoRUxsSVZxdGd2SDBGQy14NkJjLUZ4Vjk1VDJfMlA4MXN1bl83Z0NWenpSY0IxbzRYRkZyc3hMeFhoMkJ3RmlyZ19ST3dtS1piYXhxQjBDQWZvNHFfUmw1aTk1SGUyMzJtSUVqd2NiRUU0Z0l1VHZQOTVsN2NGMzJpQWxtclNVdmY0VE13TVhjTEs1X1Q3emVUZW1MVkRERXFpM0dybTdzYWtwSWhFdHI3SXdfQUE?oc=5",
+      "who": [
+        "ntshavheni"
+      ]
     }
   ],
   "stories": [
@@ -214,6 +253,21 @@
         "p11",
         "p12"
       ]
+    },
+    {
+      "id": "cabinet",
+      "cat": "Cabinet",
+      "h": "Ntshavheni: R17bn recovered from state capture cases, and help for firms hit by the AGOA exit",
+      "dek": "Briefing the media on Cabinet’s meeting, the Minister in the Presidency, Khumbudzo Ntshavheni, said the government has recovered over R17bn linked to state capture cases, and that it will support South African companies affected by the country’s expulsion from AGOA, EWN and SABC News report.",
+      "brief": [
+        "The government has recovered over R17bn linked to state capture cases, Ntshavheni said, EWN and SABC News report",
+        "She said the government will support South African companies affected by the AGOA expulsion, EWN reports"
+      ],
+      "r": [
+        "p13",
+        "p14",
+        "p15"
+      ]
     }
   ],
   "deputy": {
@@ -224,44 +278,74 @@
   },
   "voices": [
     {
-      "k": "qaanitah-hunter",
+      "k": "masungwini",
+      "n": "Norman Masungwini",
+      "o": "News24",
+      "role": "Journalist, News24",
+      "img": "assets/journalists/norman-masungwini.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-28T16:29:36Z",
+      "latest": {
+        "h": "Mbeki turns Mlambo-Ngcuka’s eulogy into an indictment of ANC under Ramaphosa",
+        "src": "News24"
+      }
+    },
+    {
+      "k": "goba",
+      "n": "Thabiso Goba",
+      "o": "EWN",
+      "role": "Reporter, EWN",
+      "img": "assets/journalists/thabiso-goba.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-28T15:58:06Z",
+      "latest": {
+        "h": "Mlambo-Ngcuka funeral: Mbeki slams ANC decline, Ramaphosa fires back",
+        "src": "EWN"
+      }
+    },
+    {
+      "k": "m-qaanitah-hunter",
       "n": "Qaanitah Hunter",
       "o": "News24",
-      "role": "Journalist, News24",
+      "role": null,
       "img": "assets/journalists/qaanitah-hunter.jpg",
-      "scope": "South Africa"
+      "scope": "South Africa",
+      "n7": 2,
+      "last": "2026-11-28T11:39:19Z",
+      "latest": {
+        "h": "Ramaphosa urges SA to ‘immerse itself’ in building AI-ready workforce",
+        "src": "News24"
+      }
     },
     {
-      "k": "karyn-maughan",
-      "n": "Karyn Maughan",
-      "o": "News24",
-      "role": "Journalist, News24",
-      "img": "assets/journalists/karyn-maughan.jpg",
-      "scope": "South Africa"
+      "k": "moichela",
+      "n": "Kamogelo Moichela",
+      "o": "IOL",
+      "role": "Journalist, IOL",
+      "img": "assets/journalists/kamogelo-moichela.jpg",
+      "scope": "South Africa",
+      "n7": 3,
+      "last": "2026-11-28T03:00:23Z",
+      "latest": {
+        "h": "Ramaphosa was warned of national security threats days before Mkhwanazi's briefing | Madlanga Commission",
+        "src": "IOL"
+      }
     },
     {
-      "k": "ferial",
-      "n": "Ferial Haffajee",
+      "k": "simelane",
+      "n": "Lunga Simelane",
       "o": "Daily Maverick",
-      "role": "Journalist, Daily Maverick",
-      "img": "assets/journalists/ferial-haffajee.jpg",
-      "scope": "South Africa"
-    },
-    {
-      "k": "omarjee",
-      "n": "Hajra Omarjee",
-      "o": "BD",
-      "role": "Political editor, Business Day",
-      "img": "assets/journalists/hajra-omarjee.jpg",
-      "scope": "South Africa"
-    },
-    {
-      "k": "adriaan",
-      "n": "Adriaan Basson",
-      "o": "News24",
-      "role": "Journalist, News24",
-      "img": "assets/journalists/adriaan-basson.jpg",
-      "scope": "South Africa"
+      "role": "Political journalist, Daily Maverick",
+      "img": "assets/journalists/lunga-simelane.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-27T22:14:30Z",
+      "latest": {
+        "h": "Mbaks lashes out at Mbeki — ‘You can’t attack the ANC in public’",
+        "src": "Daily Maverick"
+      }
     },
     {
       "k": "pieter",
@@ -269,159 +353,104 @@
       "o": "News24",
       "role": "Journalist, News24",
       "img": "assets/journalists/pieter-du-toit.jpg",
-      "scope": "South Africa"
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-27T14:02:48Z",
+      "latest": {
+        "h": "NHI survives first legal challenges, but court battles are far from over",
+        "src": "News24"
+      }
     },
     {
-      "k": "grootes",
-      "n": "Stephen Grootes",
-      "o": "Daily Maverick",
-      "role": "Writer, Daily Maverick",
-      "img": "assets/journalists/stephen-grootes.jpg",
-      "scope": "South Africa"
+      "k": "tandwa",
+      "n": "Lizeka Tandwa",
+      "o": "Sunday Times",
+      "role": "Politics writer, Sunday Times",
+      "img": "assets/journalists/lizeka-tandwa.jpg",
+      "scope": "South Africa",
+      "n7": 2,
+      "last": "2026-11-26T12:52:35Z",
+      "latest": {
+        "h": "ATM, EFF vow to appeal Phala Phala court victory for Ramaphosa",
+        "src": "TimesLIVE"
+      }
     },
     {
-      "k": "makhanya",
-      "n": "Mondli Makhanya",
-      "o": "DM",
-      "role": "Journalist, Daily Maverick",
-      "img": "assets/journalists/mondli-makhanya.jpg",
-      "scope": "South Africa"
+      "k": "steinberg",
+      "n": "Jonny Steinberg",
+      "o": "News24",
+      "role": "Writer and News24 columnist",
+      "img": "assets/journalists/jonny-steinberg.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-23T09:34:44Z",
+      "latest": {
+        "h": "What happened to Cyril Ramaphosa?",
+        "src": "News24"
+      }
     },
     {
-      "k": "bruce",
-      "n": "Peter Bruce",
-      "o": "BD",
-      "role": "Columnist, Business Day and Sunday Times",
-      "img": "assets/journalists/peter-bruce.jpg",
-      "scope": "South Africa"
+      "k": "omarjee",
+      "n": "Hajra Omarjee",
+      "o": "Business Day",
+      "role": "Political editor, Business Day",
+      "img": "assets/journalists/hajra-omarjee.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-23T03:00:00Z",
+      "latest": {
+        "h": "Ramaphosa faces tough ANC unity test in coalition talks",
+        "src": "Business Day"
+      }
     },
     {
-      "k": "sefara",
-      "n": "Makhudu Sefara",
-      "o": "ST",
-      "role": "Editor, Sunday Times",
-      "img": "assets/journalists/makhudu-sefara.jpg",
-      "scope": "South Africa"
+      "k": "mathebula",
+      "n": "Lucky Mathebula",
+      "o": "Sunday Times",
+      "role": "Columnist, Sunday Times",
+      "img": "assets/journalists/lucky-mathebula.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-23T02:30:00Z",
+      "latest": {
+        "h": "Ramaphosa faces tough ANC unity test in coalition talks",
+        "src": "TimesLIVE"
+      }
     },
     {
-      "k": "tshidi-madia",
-      "n": "Tshidi Madia",
-      "o": "EWN",
-      "role": "Journalist, EWN",
-      "img": "assets/journalists/tshidi-madia.jpg",
-      "scope": "South Africa"
-    },
-    {
-      "k": "maseko",
-      "n": "Samkele Maseko",
-      "o": "SABC News",
-      "role": "Reporter, SABC News",
-      "img": "assets/journalists/samkele-maseko.jpg",
-      "scope": "South Africa"
-    },
-    {
-      "k": "mandy",
-      "n": "Mandy Wiener",
-      "o": "702",
-      "role": "Presenter, 702’s Midday Report",
-      "img": "assets/journalists/mandy-wiener.jpg",
-      "scope": "South Africa"
-    },
-    {
-      "k": "mashele",
-      "n": "Prince Mashele",
-      "o": "Political analyst",
-      "role": "Political analyst and author",
-      "img": "assets/journalists/prince-mashele.jpg",
-      "scope": "South Africa"
-    },
-    {
-      "k": "cele",
-      "n": "S’thembile Cele",
-      "o": "Bloomberg",
-      "role": "Reporter, Bloomberg",
-      "img": "assets/journalists/sthembile-cele.jpg",
-      "scope": "International"
-    },
-    {
-      "k": "cohen",
-      "n": "Michael Cohen",
-      "o": "Bloomberg",
-      "role": "Reporter, Bloomberg",
-      "img": "assets/journalists/michael-cohen.jpg",
-      "scope": "International"
-    },
-    {
-      "k": "malala",
-      "n": "Justice Malala",
-      "o": "Bloomberg Opinion",
-      "role": "Columnist, Bloomberg Opinion",
-      "img": "assets/journalists/justice-malala.jpg",
-      "scope": "International"
-    },
-    {
-      "k": "pilling",
-      "n": "David Pilling",
-      "o": "Financial Times",
-      "role": "Journalist, Financial Times",
-      "img": "assets/journalists/david-pilling.jpg",
-      "scope": "International"
-    },
-    {
-      "k": "peyton",
-      "n": "Nellie Peyton",
-      "o": "Reuters",
-      "role": "Correspondent, Reuters",
-      "img": "assets/journalists/nellie-peyton.jpg",
-      "scope": "International"
-    },
-    {
-      "k": "magome",
-      "n": "Mogomotsi Magome",
-      "o": "AP",
-      "role": "Reporter, Associated Press",
-      "img": "assets/journalists/mogomotsi-magome.jpg",
-      "scope": "International"
-    },
-    {
-      "k": "imray",
-      "n": "Gerald Imray",
-      "o": "AP",
-      "role": "Reporter, Associated Press",
-      "img": "assets/journalists/gerald-imray.jpg",
-      "scope": "International"
-    },
-    {
-      "k": "eligon",
+      "k": "i-eligon",
       "n": "John Eligon",
       "o": "The New York Times",
       "role": "Journalist, The New York Times",
       "img": "assets/journalists/john-eligon.jpg",
-      "scope": "International"
+      "scope": "International",
+      "n7": 1,
+      "last": "2026-11-25T15:55:56Z",
+      "latest": {
+        "h": "South African President Averts Impeachment Inquiry Over Cash Hidden in Couch",
+        "src": "The New York Times"
+      }
     },
     {
-      "k": "mkokeli",
-      "n": "Sam Mkokeli",
-      "o": "Semafor",
-      "role": "Journalist, Semafor",
-      "img": "assets/journalists/sam-mkokeli.jpg",
-      "scope": "International"
-    },
-    {
-      "k": "marsi",
-      "n": "Federica Marsi",
-      "o": "Al Jazeera",
-      "role": "Journalist, Al Jazeera",
-      "img": "assets/journalists/federica-marsi.jpg",
-      "scope": "International"
-    },
-    {
-      "k": "habershon",
-      "n": "Ed Habershon",
-      "o": "BBC",
-      "role": "Journalist, BBC",
-      "img": "assets/journalists/ed-habershon.jpg",
-      "scope": "International"
+      "k": "i-pilling",
+      "n": "David Pilling",
+      "o": "Financial Times",
+      "role": "Journalist, Financial Times",
+      "img": "assets/journalists/david-pilling.jpg",
+      "scope": "International",
+      "n7": 1,
+      "last": "2026-11-25T12:50:10Z",
+      "latest": {
+        "h": "South Africa’s Cyril Ramaphosa wins battle to halt impeachment push",
+        "src": "Financial Times"
+      }
     }
-  ]
+  ],
+  "voices_note": "Journalists with at least one article about the President in the last 7 days, from their own outlet, newest first (Google News search by name).",
+  "minister": {
+    "k": "ntshavheni",
+    "n": "Khumbudzo Ntshavheni",
+    "role": "Minister in the Presidency",
+    "img": null
+  }
 }

@@ -12,6 +12,10 @@
   const logo = (r) => (r.logo ? `<img class="pr-logo" src="assets/logos-sm/${esc(r.logo)}.png" alt="${esc(r.src)}" title="${esc(r.src)}">` : `<b class="pr-src">${esc(r.src)}</b>`);
   // "today", "yesterday", "3 days ago" or "12 Nov" for a report date (dates are days, not times)
   const ago = (d) => { const t = new Date(d + "T12:00:00+02:00"), now = new Date(), n = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate())) / 864e5); return n <= 0 ? "today" : n === 1 ? "yesterday" : n < 7 ? `${n} days ago` : day(d); };
+  // "2 hours ago", "yesterday", "3 days ago" for a timestamp
+  const agoT = (iso) => { const h = (Date.now() - Date.parse(iso)) / 36e5; return h < 1 ? "under an hour ago" : h < 24 ? `${Math.floor(h)} hour${Math.floor(h) === 1 ? "" : "s"} ago` : ago(iso.slice(0, 10)); };
+  const initials = (n) => n.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
+  const face = (x, cls) => (x.img ? `<img${cls ? ` class="${cls}"` : ""} src="${esc(x.img)}" alt="${esc(x.n)}" loading="lazy">` : `<i class="pr-ini${cls ? " " + cls : ""}" aria-hidden="true">${initials(x.n)}</i>`);
   const scopeOf = () => (location.hash === "#international" ? "intl" : location.hash === "#sa" ? "sa" : "all");
   const keep = (r, s) => s === "all" || (s === "intl") === (r.scope === "International");
 
@@ -20,7 +24,8 @@
     const updated = (st) => st.r.map((id) => R.get(id).d).sort().pop();
 
     // Voices: who covers the Presidency, South African and international, each in its own group
-    const vcard = (v) => `<div class="pr-voice"><img src="${esc(v.img)}" alt="" loading="lazy"><span><b>${esc(v.n)}</b><span>${esc(v.role)}</span></span></div>`;
+    // each card: their articles about the President in the last 7 days, and how long ago the latest came out
+    const vcard = (v) => `<div class="pr-voice">${face(v)}<span><b>${esc(v.n)}</b><span>${esc(v.o || v.role)}</span>${v.last ? `<i class="pl-vlast pr-last">Latest ${agoT(v.last)}</i>` : ""}${v.latest ? `<span class="pr-vh">${esc(v.latest.h)}</span>` : ""}</span>${v.n7 ? `<em class="pr-cnt" title="Articles in the last 7 days">${v.n7}</em>` : ""}</div>`;
     const vgroup = (title, list) => list.length ? `<section class="pl-sec pr-voices"><h3 class="pl-sh">${title} <span class="pl-covn">${list.length}</span></h3><div class="pr-vgrid">${list.map(vcard).join("")}</div></section>` : "";
     const voices = (s) => {
       const V = D.voices || [], sa = V.filter((v) => v.scope !== "International"), intl = V.filter((v) => v.scope === "International");
@@ -40,11 +45,11 @@
       root.innerHTML = `
         <header class="pl-ed pr-ed">
           <img class="pr-mast" src="assets/presidency/presidential-brief-logo.png" alt="Presidential Brief by Preamble" width="807" height="474">
-          <h1 class="pl-date">The Presidency<span class="pl-infow"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-infopop" aria-label="About the Presidency Tracker">i</button><span class="pl-infopop" id="pr-infopop" role="note" hidden>Preamble’s Presidency Tracker gathers reporting on President Cyril Ramaphosa and Deputy President Paul Mashatile from established news outlets in South Africa and around the world. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official Presidency page.</span></span></h1>
+          <h1 class="pl-date">The Presidency<span class="pl-infow"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-infopop" aria-label="About the Presidency Tracker">i</button><span class="pl-infopop" id="pr-infopop" role="note" hidden>Preamble’s Presidency Tracker gathers reporting on President Cyril Ramaphosa, Deputy President Paul Mashatile and the Minister in the Presidency, Khumbudzo Ntshavheni, from established news outlets in South Africa and around the world. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official Presidency page.</span></span></h1>
           <p class="pl-asof">Updated ${longDay(D.updated)} · ${reps.length} reports from ${outlets.length} outlets</p>
         </header>
         <h3 class="pl-sh pr-keyh">Key people</h3>
-        <div class="pr-people">${[P, D.deputy].filter(Boolean).map((x) => { const mine = reps.filter((r) => (r.who || []).includes(x.k)); const last = mine.map((r) => r.d).sort().pop(); return `<div class="pr-pres"><img src="${esc(x.img)}" alt="${esc(x.n)}"><span><b>${esc(x.n)}</b><span>${esc(x.role)}</span>${last ? `<i class="pl-vlast pr-last">Latest ${ago(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles about them in this view">${mine.length}</em></div>`; }).join("")}</div>
+        <div class="pr-people">${[P, D.deputy, D.minister].filter(Boolean).map((x) => { const mine = reps.filter((r) => (r.who || []).includes(x.k)); const last = mine.map((r) => r.t || r.d).sort().pop(); return `<div class="pr-pres">${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}</span>${last ? `<i class="pl-vlast pr-last">Latest ${last.length > 10 ? agoT(last) : ago(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles about them in this view">${mine.length}</em></div>`; }).join("")}</div>
         ${lead ? `<article class="pr-lead">
           <p class="pl-cat">${esc(lead.cat)} <span>updated ${day(updated(lead))}</span></p>
           <h2>${esc(lead.h)}</h2>
