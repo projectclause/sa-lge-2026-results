@@ -25,7 +25,14 @@
 
     // Voices: who covers the Presidency, South African and international, each in its own group
     // each card: their articles about the President in the last 7 days, and how long ago the latest came out
-    const vcard = (v) => `<div class="pr-voice">${face(v)}<span><b>${esc(v.n)}</b><span>${esc(v.o || v.role)}</span>${v.last ? `<i class="pl-vlast pr-last">Latest ${agoT(v.last)}</i>` : ""}${v.latest ? `<span class="pr-vh">${esc(v.latest.h)}</span>` : ""}</span>${v.n7 ? `<em class="pr-cnt" title="Articles in the last 7 days">${v.n7}</em>` : ""}</div>`;
+    // a list of reports or articles: outlet logo, date and headline, linking to the original
+    const cov = (rs) => `<ul class="pr-cov">${rs.slice().sort((a, b) => (b.t || b.d).localeCompare(a.t || a.d)).map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="pr-meta">${logo(r)}${r.scope === "International" ? '<i class="pl-intl">International</i>' : ""}<time>${day(r.d)}</time></span><span class="pr-h">${esc(r.h)}</span></a></li>`).join("")}</ul>`;
+    const vcard = (v) => {
+      const card = `${face(v)}<span><b>${esc(v.n)}</b><span>${esc(v.o || v.role)}</span>${v.last ? `<i class="pl-vlast pr-last">Latest ${agoT(v.last)}</i>` : ""}${v.latest ? `<span class="pr-vh">${esc(v.latest.h)}</span>` : ""}</span>${v.n7 ? `<em class="pr-cnt" title="Articles in the last 7 days">${v.n7}</em>` : ""}`;
+      // tap a voice to open their articles about the President, newest first
+      const arts = (v.arts || []).map((x) => ({ ...x, d: x.t.slice(0, 10) }));
+      return arts.length ? `<details class="pr-vdet"><summary class="pr-voice">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(arts)}</details>` : `<div class="pr-voice">${card}</div>`;
+    };
     const vgroup = (title, list) => list.length ? `<section class="pl-sec pr-voices"><h3 class="pl-sh">${title} <span class="pl-covn">${list.length}</span></h3><div class="pr-vgrid">${list.map(vcard).join("")}</div></section>` : "";
     const voices = (s) => {
       const V = D.voices || [], sa = V.filter((v) => v.scope !== "International"), intl = V.filter((v) => v.scope === "International");
@@ -39,7 +46,6 @@
       const stories = D.stories.map((st) => ({ ...st, rs: st.r.map((id) => R.get(id)).filter((r) => keep(r, s)) })).filter((st) => st.rs.length)
         .sort((a, b) => b.rs.length - a.rs.length || updated(b).localeCompare(updated(a))); // the most-reported story leads, then the newest
       const P = D.president;
-      const cov = (rs) => `<ul class="pr-cov">${rs.slice().sort((a, b) => (b.t || b.d).localeCompare(a.t || a.d)).map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="pr-meta">${logo(r)}${r.scope === "International" ? '<i class="pl-intl">International</i>' : ""}<time>${day(r.d)}</time></span><span class="pr-h">${esc(r.h)}</span></a></li>`).join("")}</ul>`;
       const brief = (st) => `<ul class="pr-brief">${st.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`;
       const [lead, ...rest] = stories;
       const people = `<h3 class="pl-sh pr-keyh">Key people</h3>
