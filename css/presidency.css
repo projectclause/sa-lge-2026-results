@@ -4,9 +4,9 @@
 .po-note { margin: 10px 0 0; font-size: 14px; color: #6b6b6b; }
 .pr-ed { padding-bottom: 16px; text-align: center; }
 /* the Presidential Brief logo, centred at the top like a masthead, with the headline centred under it */
-.pr-mast { display: block; width: 260px; max-width: 70%; height: auto; margin: 6px auto 14px; }
+.pr-mast { display: block; width: 170px; max-width: 50%; height: auto; margin: 4px auto 10px; }
 .pr-ed .pl-date { justify-content: center; }
-@media (max-width: 720px) { .pr-mast { width: 190px; margin-top: 2px; } }
+@media (max-width: 720px) { .pr-mast { width: 130px; margin-top: 2px; } }
 .pr-pres { display: flex; align-items: center; gap: 14px; margin: 18px 0 4px; }
 .pr-pres img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--soft); }
 .pr-pres span { display: grid; gap: 2px; }
