@@ -39,6 +39,7 @@
       const [lead, ...rest] = stories;
       root.innerHTML = `
         <header class="pl-ed pr-ed">
+          <img class="pr-mast" src="assets/presidency/presidential-brief-logo.png" alt="Presidential Brief by Preamble" width="807" height="474">
           <h1 class="pl-date">The Presidency<span class="pl-infow"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-infopop" aria-label="About the Presidency Tracker">i</button><span class="pl-infopop" id="pr-infopop" role="note" hidden>Preamble’s Presidency Tracker gathers reporting on President Cyril Ramaphosa and Deputy President Paul Mashatile from established news outlets in South Africa and around the world. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official Presidency page.</span></span></h1>
           <p class="pl-asof">Updated ${longDay(D.updated)} · ${reps.length} reports from ${outlets.length} outlets</p>
         </header>
