@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-29",
-    "time": "22:56"
+    "time": "23:55"
   },
   "items": [
     {
@@ -2464,6 +2464,18 @@
       "src": "News24",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1N1c05qTzVCWWp4Zy1FT3lKdnd6bDZuRjNEY2FhNUNfSWNSZGtrdmF4SjMyT1ltdl83anZjOEVFWWRuOFFGZkc5V2Zwd0ZISGI2ekM1NzdyUWxJLXVpSFpYWXFQVWhWWm1Hd0U1R3hkYjZKTGtNcUFIWHFoTE5sR29yZEwtN3o1QzBtakU4MjdYNW5abVUxMzFQWGEzVVhWQ04zVldMQWlHLUVvWWc?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-711c706a29",
+      "j": "helen",
+      "d": "2026-11-29",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "Malema defamation case: Mashaba had reason not to appoint Sibiya, Zille argues",
+      "s": "News24 reports Helen Zille argues in Julius Malema's defamation case that Herman Mashaba had reason not to appoint Shadrack Sibiya.",
+      "src": "News24",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUHgxb3paaGY2Z19kSmUxUGZSam0zVjg0Zmw3UXhxcHhFRGNCRGV0RGhXWHBERlZKNjV0bzJWenZ0QTB5YVExVGNYbl9Qbi1fWDdZcV90TE1kM2thZ0Q1TkFiX1lCQ3RTcExOaG4ya29VNkJZTnBmektLY3lnUTVHcEJVdEhBbWNTRDFSZFhFNlB2Nkh3UWszWFpTLXp0SnlNZnlvSGtxbTdBRmtmQ3VvbEVpazRtaE5BV2lnaENHQVJZMVdfX0txZktJMlhsYndrN2c?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3835,6 +3847,18 @@
         "h": "LIVE | Mashaba set for Joburg mayoral return as council reconvenes to elect new mayor",
         "d": "2026-11-27",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZkR6enFrbTFac1VXSmc0cHZ2WGJxOGZ3SHZwVHJHbk1JcE1UMWdPQVpwNGpQOTZBNUcxRnJpTTZnUUlfWHNNNkVyaFFJZ3htRjg2c19lNHZnc2Qxd0kzUlAtX0xiQ2lXRWRUTGJVejZ3NzR1QVZhUmVoVEdDU3B4cktNcGU2VklmbGdkSXRiQ0M0dlJmRDN3eHN0U2lJLTU3ODAxSlNvVFRQRW83b2tjWFk0STFxUXFNbG9MeDhhVW1FYXFtOVB0LUNXMA?oc=5"
+      },
+      {
+        "src": "thestar.co.za",
+        "h": "LIVE | Mashaba set for Joburg mayoral return as council reconvenes to elect new mayor",
+        "d": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmhOcHpUSjZ3Tm5tNUMxYXRCTWpTbG44OURsT1k3dlFhTnBpM20yUFFBUkRuVzdndDZ0X2FnRURZYl9Hc2ozb01KOHlzYThNX0Fmc3VtSVNzR2pxdndDbE1rel92M1FRRVQ5RlF5ZENmbHAxRE5xX2VZVGZjdGZhQlF3N0lqZHFkbnhJX1l2NVEtTlB0M2M5STRRa1U4YWs5ZXhCd2sya0tGMnV0S1N4dmpkUHdSVUI0?oc=5"
+      },
+      {
+        "src": "TimesLIVE",
+        "h": "Herman Mashaba returns as Joburg mayor in ANC-backed deal",
+        "d": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2JuNDBhTjNwbmhNbEZyM0tJNVhxQ3pxeXpIZnc4NUV2Z3owYk9LNWlyUy0yMmNGSEd1TlRvY2kwTno0eXhhTHNQX0VRRGEwUTZwWV9FNjBMWGxySGFFVndrbzc0ZkRTLTVRQldQTDE1eUg3Qi1ZTzktSEphaUpWUmlxRFVuTDZ3X1M0N1ZxNkpkb3U1Y19MU0ZiM0pTdGEyVGJjVUZMMUpmUQ?oc=5"
       }
     ],
     "councils": [
@@ -6435,10 +6459,10 @@
       "cat": "Johannesburg",
       "place": "Johannesburg",
       "h": "A court bars Zille from repeating her claims about Malema",
-      "dek": "IOL, News24, SABC News, The Star and Central News South Africa report a court has barred DA mayoral candidate Helen Zille from repeating her claims about EFF leader Julius Malema, including that he controlled Herman Mashaba and influenced Shadrack Sibiya's Johannesburg appointment. Sunday World calls it Malema's first-round win in his defamation lawsuit against Zille.",
+      "dek": "IOL, News24, SABC News, The Star and Central News South Africa report a court has barred DA mayoral candidate Helen Zille from repeating her claims about EFF leader Julius Malema, including that he controlled Herman Mashaba and influenced Shadrack Sibiya's Johannesburg appointment. Sunday World calls it Malema's first-round win in his defamation lawsuit against Zille, and News24 reports Zille argues Mashaba had reason not to appoint Sibiya.",
       "brief": [
         "News24 reports Zille has been gagged from saying Malema controlled Mashaba, IOL and The Star report the court barred her from repeating corruption allegations against him, and SABC News says the order covers four corruption claims.",
-        "Central News South Africa reports Zille was ordered to stop alleging Malema influenced Sibiya's Johannesburg appointment.",
+        "Central News South Africa reports Zille was ordered to stop alleging Malema influenced Sibiya's Johannesburg appointment, and News24 reports Zille argues in the defamation case that Mashaba had reason not to appoint Sibiya.",
         "Sunday World reports Malema won the first round of his defamation lawsuit, and newsday.co.za reports he won the case.",
         "Malema had sought an urgent interdict and demanded a retraction and apology; IOL reported Zille refused and the court had reserved judgment.",
         "Michael Beaumont shared a 2016 email he says contradicts Zille's claims, and the Cape Argus reports he says the DA recommended Sibiya; Central News South Africa reported Glynnis Breytenbach confirmed recommending Sibiya to Mashaba in 2016."
@@ -6451,7 +6475,8 @@
         "a-5ada39e348",
         "a-c04491259d",
         "a-3203374f86",
-        "a-dcf96e5e9a"
+        "a-dcf96e5e9a",
+        "a-711c706a29"
       ],
       "coverage": [
         {
@@ -9727,6 +9752,10 @@
     "2cfbd527d927",
     "0a812bb7768f",
     "adc1cf26d956",
-    "6e19045f9e42"
+    "6e19045f9e42",
+    "b293dc9bfb50",
+    "711c706a293d",
+    "493228cddbcc",
+    "7aad8fd4972e"
   ]
 }
