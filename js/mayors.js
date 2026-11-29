@@ -17,6 +17,8 @@
     NMA: { n: "Retief Odendaal", p: "DA", img: "assets/mayors/nelson-mandela-bay/retief-odendaal.jpg", how: "Elected by the new council under the DA-led multiparty coalition. A comeback: he was mayor from 2022 to 2023, and succeeds the ANC’s Babalwa Lobishe." },
     BUF: { n: "Princess Faku", p: "ANC", same: true, how: "Re-elected by the new council on Tuesday, 24 November 2026, with the EFF’s backing, beating the UDM’s Nqabayomzi Kwankwa. She has been mayor since March 2023." },
     TSH: { n: "Nasiphi Moya", p: "ASA", same: true, how: "Re-elected by the new council on Thursday, 26 November 2026, under a coalition deal between ActionSA, the ANC, the EFF and MK." },
+    MAN: { n: "Vumile Nikelo", p: "ANC", img: "assets/mayors/mangaung/vumile-nikelo.png",
+      how: "Elected Executive Mayor of Mangaung by the new council, Central News reported on 29 November 2026, as the metro enters its first coalition government." },
     EKU: { n: "Mziyanda Mketsu", p: "ANC", img: "assets/mayors/ekurhuleni/mziyanda-mketsu.png",
       how: "Elected by the new council on Friday, 27 November 2026, under a coalition deal between the ANC, ActionSA, the EFF, MK and the SACP." },
   };

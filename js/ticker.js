@@ -92,6 +92,7 @@
       { key: "m-EKU-dep", html: mayor("EKU", "Xolani Khumalo*", "assets/faces/circ/khumalo.png", "ASA", () => "ActionSA · *Position to be made in Johannesburg", "Ekurhuleni deputy mayor") },
       { key: "m-NMA", html: mayor("NMA", "Retief Odendaal", "assets/faces/circ/retief-odendaal.png", "DA", () => "DA · multiparty coalition", "Elected Mayor of Nelson Mandela Bay") },
       { key: "m-NMA-dep", html: mayor("NMA", "Lance Grootboom", "assets/faces/grootboom-acdp.png", "ACDP", () => "ACDP · DA-led coalition", "Expected deputy mayor") },
+      { key: "m-MAN", html: mayor("MAN", "Vumile Nikelo", "assets/faces/circ/vumile-nikelo.png", "ANC", () => "ANC · first coalition government", "Elected Mayor of Mangaung") },
       { key: "m-EKU", html: mayor("EKU", "Mziyanda Mketsu", "assets/faces/circ/mziyanda-mketsu.png", "ANC", () => "ANC · with ActionSA, EFF, MK and SACP", "Elected Mayor of Ekurhuleni") },
       { key: "w-nat", html: winner({ kind: "nat", title: "South Africa" }) }
     ].concat(PROVS.map(([c, n]) => ({ key: "w-" + c, html: winner({ kind: "prov", code: c, title: n }) })))
@@ -100,7 +101,7 @@
     // tiles show the party of the mayor each new council elected, with a tick; councils still to elect one keep the
     // largest party's colour and no tick
     const MAYOR = { JHB: ["ASA", "Herman Mashaba"], TSH: ["ASA", "Nasiphi Moya"], EKU: ["ANC", "Mziyanda Mketsu"], CPT: ["DA", "Geordin Hill-Lewis"],
-      ETH: ["MK", "Mxolisi Phakathi"], NMA: ["DA", "Retief Odendaal"], BUF: ["ANC", "Princess Faku"] };
+      ETH: ["MK", "Mxolisi Phakathi"], NMA: ["DA", "Retief Odendaal"], BUF: ["ANC", "Princess Faku"], MAN: ["ANC", "Vumile Nikelo"] };
     const metroTiles = METROS.map(([code, ab]) => {
       const s = seatsOf(M[code]), n = s.reduce((a, x) => a + x[1], 0), top = s[0] || ["", 0];
       const maj = top[1] >= Math.floor(n / 2) + 1, my = MAYOR[code], nm = (M[code] || {}).name;
