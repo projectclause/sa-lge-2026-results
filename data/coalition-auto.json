@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-29",
-    "time": "01:49"
+    "time": "03:17"
   },
   "items": [
     {
@@ -2308,6 +2308,18 @@
       "src": "SABC News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtbkotVTVMeWJHZXhEcXh2YVBWZ2hZbDRoUC1jS1k3Z1Z0ZDMxYmJfdjJFS0ZuWnVkNEVfUVdMSW9HeTNzd0pxVzJDdV9OQngwQ0s2Tkt5OA?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-8b3b760d35",
+      "j": "herman",
+      "d": "2026-11-27",
+      "kind": "Article",
+      "place": "Ekurhuleni",
+      "h": "Mashaba confirms Xolani Khumalo as Ekurhuleni deputy mayor",
+      "s": "The Daily News reports Herman Mashaba has confirmed ActionSA's Xolani Khumalo as Ekurhuleni deputy mayor.",
+      "src": "dailynews.co.za",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeGQyaV8zWmVaS1RKY21QUDFfRjJkTnhCNng4YVd2LTIzdWhYM1RYWFd0ZVY2WEkwelJSWjBIQXRUdWU3djZGXy1mN1Uza2thYmFoMmxBWjBydi1BZmVnZ3Y2Z1ViclZPTnhkc1BvQ0ZVNGs2VWp4Z2FXNktkMHRlQngtZVktZGdER29IQlVfM3JORENqN1MtdlNHVkhITUJIeE9wN0xkUm1INHk1?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3576,6 +3588,12 @@
         "h": "Johannesburg picks Mashaba as mayor in ANC-backed deal",
         "d": "2026-11-27",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSVFWOHJndVRNSEktN3ZoTVhGQjFZZjFTZzdFbFdlWHg2bEU5OVJCQXdZaEJmZkJuS1Bad3I0MWVsYnE0eENvTmlqMlRJMUhWS19tbVBhbzJpSHRCX013cHlhcXlsbEQ0T2ZaQk8yT0VVQm15SVZGZ0dGeFhWUG9OVXd0eE1BdGVlc00wRVAzWWlyVzhKZnpjalVn?oc=5"
+      },
+      {
+        "src": "The South African",
+        "h": "Helen Zille sips margarita after mayoral loss",
+        "d": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNS1UNENiLUoxZ3h0MUVrR253YXlWeUZoVy1aLXhPRXM2N2VHN19CcHNROFlRUDJ6WHdjbGp4NnEwc20xakdkeWhORUpYUFZlU0hWaVY2T2ZkZzA1YmdmcVlyeXRYeHZSN1NsU0RDMGVsSjRHbUlCaGJZczRCNF9UREJ1dUVDYmdsTFNVWHR1V1lvUQ?oc=5"
       }
     ],
     "councils": [
@@ -6280,7 +6298,8 @@
         "a-ad9859a84f",
         "a-5f6724a42d",
         "a-59be38670d",
-        "a-c0ad9622ce"
+        "a-c0ad9622ce",
+        "a-8b3b760d35"
       ],
       "coverage": [
         {
@@ -9029,6 +9048,9 @@
     "772e9a345383",
     "1d5b7fc0ab92",
     "689964c5d575",
-    "5b40febfc1ea"
+    "5b40febfc1ea",
+    "08eed649e6c6",
+    "4efff440127b",
+    "8b3b760d3526"
   ]
 }
