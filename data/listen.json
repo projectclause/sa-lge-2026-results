@@ -23,10 +23,10 @@
     },
     "auto-cape-town": {
       "file": "audio/auto-cape-town.mp3",
-      "sec": 90,
-      "hash": "a68369a7e8f4",
-      "chars": 1344,
-      "at": "2026-11-28T13:08:49Z"
+      "sec": 95,
+      "hash": "88d5cd3e8a16",
+      "chars": 1429,
+      "at": "2026-11-29T20:59:25Z"
     },
     "auto-ethekwini": {
       "file": "audio/auto-ethekwini.mp3",
@@ -205,7 +205,7 @@
     }
   },
   "month": "2026-11",
-  "used": 85500,
+  "used": 86929,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
