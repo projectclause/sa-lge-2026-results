@@ -2,17 +2,17 @@
   "stories": {
     "actionsa": {
       "file": "audio/actionsa.mp3",
-      "sec": 65,
-      "hash": "ebfa4e2572ec",
-      "chars": 907,
-      "at": "2026-11-28T03:02:04Z"
+      "sec": 90,
+      "hash": "b067b15e70d3",
+      "chars": 1232,
+      "at": "2026-11-29T09:00:44Z"
     },
     "anc-metros": {
       "file": "audio/anc-metros.mp3",
-      "sec": 62,
-      "hash": "c19269a7cc0d",
-      "chars": 849,
-      "at": "2026-11-28T03:02:04Z"
+      "sec": 85,
+      "hash": "f2f3955b07fb",
+      "chars": 1152,
+      "at": "2026-11-29T09:00:44Z"
     },
     "anc-regions": {
       "file": "audio/anc-regions.mp3",
@@ -37,17 +37,17 @@
     },
     "councils": {
       "file": "audio/councils.mp3",
-      "sec": 64,
-      "hash": "9614f146bb6a",
-      "chars": 784,
-      "at": "2026-11-27T23:46:18Z"
+      "sec": 89,
+      "hash": "6495c92af261",
+      "chars": 1104,
+      "at": "2026-11-29T09:00:44Z"
     },
     "da-offer": {
       "file": "audio/da-offer.mp3",
-      "sec": 69,
-      "hash": "c2e93d8120d3",
-      "chars": 830,
-      "at": "2026-11-28T03:02:04Z"
+      "sec": 76,
+      "hash": "8a3fd555262d",
+      "chars": 930,
+      "at": "2026-11-29T09:00:44Z"
     },
     "eastern-cape-metros": {
       "file": "audio/eastern-cape-metros.mp3",
@@ -79,10 +79,10 @@
     },
     "gnu": {
       "file": "audio/gnu.mp3",
-      "sec": 39,
-      "hash": "cae42c972df3",
-      "chars": 511,
-      "at": "2026-11-27T23:46:18Z"
+      "sec": 86,
+      "hash": "d773f0a7724f",
+      "chars": 1212,
+      "at": "2026-11-29T09:00:44Z"
     },
     "grand-deal": {
       "file": "audio/grand-deal.mp3",
@@ -128,10 +128,10 @@
     },
     "johannesburg": {
       "file": "audio/johannesburg.mp3",
-      "sec": 91,
-      "hash": "1cb67d7de03a",
-      "chars": 1216,
-      "at": "2026-11-28T03:02:04Z"
+      "sec": 114,
+      "hash": "d4a1af0c5255",
+      "chars": 1561,
+      "at": "2026-11-29T09:00:44Z"
     },
     "kzn-councils": {
       "file": "audio/kzn-councils.mp3",
@@ -149,10 +149,10 @@
     },
     "mk": {
       "file": "audio/mk.mp3",
-      "sec": 73,
-      "hash": "a7940cc74040",
-      "chars": 915,
-      "at": "2026-11-28T03:02:04Z"
+      "sec": 109,
+      "hash": "cf01d204affe",
+      "chars": 1395,
+      "at": "2026-11-29T09:00:44Z"
     },
     "mk-pr-lists": {
       "file": "audio/mk-pr-lists.mp3",
@@ -177,10 +177,10 @@
     },
     "ramaphosa": {
       "file": "audio/ramaphosa.mp3",
-      "sec": 86,
-      "hash": "cc698945fa8c",
-      "chars": 1181,
-      "at": "2026-11-27T23:46:18Z"
+      "sec": 102,
+      "hash": "a8cb74ba9822",
+      "chars": 1400,
+      "at": "2026-11-29T09:00:44Z"
     },
     "tshwane": {
       "file": "audio/tshwane.mp3",
@@ -198,7 +198,7 @@
     }
   },
   "month": "2026-11",
-  "used": 67619,
+  "used": 77605,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
