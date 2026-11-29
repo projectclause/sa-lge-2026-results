@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-29",
-    "time": "04:56"
+    "time": "06:02"
   },
   "items": [
     {
@@ -2332,6 +2332,18 @@
       "src": "IOL",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWEloR1EtdmI1Ul9WY1JCZU9hWG5NcUhhazFJX1dXWGRBd201bnhHXzBWZW1FVTltazFSdTZTX1g0VTRyZVJEeTRWWFI5dHJOdUIwcEhvWEMwek9VQ2U4eE5mMm1DR19vVjJZTE5lYlVFeE05dFhMd3dJZGQxcVRsWkNydWs1enFDcl9Ma2JxSjBUNkc4RGl0cDZ2Z0g0S3ZBTmpZVXdlVjdGYjhiQzY4aTF2bE5zNV9lRnlnc3RTOHZkQl9zd3ZtUEdLWQ?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-2d5e51ba62",
+      "j": "geordin",
+      "d": "2026-11-28",
+      "kind": "Article",
+      "place": "National",
+      "h": "DA to reassess future in GNU amid ANC tensions: Hill-Lewis",
+      "s": "SABC News reports Geordin Hill-Lewis says the DA will reassess its future in the government of national unity amid tensions with the ANC.",
+      "src": "SABC News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWJGMEVRN3VGZkFJMjlWb2JpOFpYRXFJZE94dmljU0pubk5ObkhTdTF2S3dGVk44eE5yU1VzYTFrMzlldFNtcDZGbXI1ZVg4XzdMM1NqTHduWE04Yi0ydnZCbVdBUkNlWW5Db1VkM0dNSkJ1c056R0NFZG9tMEQ3QzhTMEtVTHk3QVJRNndXVlE4NU9nV3pz?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -2454,7 +2466,8 @@
       "a-d046c38b86"
     ],
     "gnu": [
-      "a-bce041a3cd"
+      "a-bce041a3cd",
+      "a-2d5e51ba62"
     ],
     "anc-metros": [
       "a-94bb8c0823"
@@ -3607,6 +3620,12 @@
         "h": "Helen Zille sips margarita after mayoral loss",
         "d": "2026-11-28",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNS1UNENiLUoxZ3h0MUVrR253YXlWeUZoVy1aLXhPRXM2N2VHN19CcHNROFlRUDJ6WHdjbGp4NnEwc20xakdkeWhORUpYUFZlU0hWaVY2T2ZkZzA1YmdmcVlyeXRYeHZSN1NsU0RDMGVsSjRHbUlCaGJZczRCNF9UREJ1dUVDYmdsTFNVWHR1V1lvUQ?oc=5"
+      },
+      {
+        "src": "Cape Times",
+        "h": "ANC pushes for key Johannesburg council positions after MK Party coalition exit",
+        "d": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX2wxaXdvUmlKOXZMNGgyeHp5NnAta1RMZzhVOWpDY05xV3ppTWlXVW9DWjB3X1RVT3BabmtzOTVMWk1WT25LenJlNGtObHFGZUJ3azhpT3JWWVJVQ1otS19QcG43c2tURzNlaHZaZUtXX1R1UXgtWkE1YXhLblQ1aUpBbE9faDlXaEloNFBfcXVmV1dGVlZqN05lUW43c0JTNWFNREdMS3dwdEJBYkJtN2hWdl9HSHZHaXdHMV9JNzFmcWJNVXJNTw?oc=5"
       }
     ],
     "councils": [
@@ -4577,6 +4596,12 @@
         "h": "ANC Wins Coalition Deals in Key Metros",
         "d": "2026-11-27",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbXUtNkhXN25FcXJQMWFqcTMxLTc1aDRTTjdjZjFVSjlGYWZrbzBqbTJPSTNadzdUdUYxc052MkU0VmhoMUtQd2NJOEczR2xwZnVmVXhLQkszbkhkeXBxb2lqaWw0Y3FEc0VPNU9kUmhwajl0T2lmR2lWZjFiUnBGS08xaFhVTnlGSGc?oc=5"
+      },
+      {
+        "src": "newsday.co.za",
+        "h": "DA the big loser in South Africa’s coalition discussions as it is frozen out of Johannesburg, Tshwane, and Ekurhuleni",
+        "d": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdzBqbHdvc3pXLTNfb2lOZHIxRmNkdDBsdko4OGc0c0dDYTE5WWpPOXVyckZhU2stM1c4RVhqMkEzQzFndXZkaWZhdXhzZ2NHeFFEb2Y0SEVQNm9UTl83VHFHTXJodmd3TUpsQlRMQWt1Z1U1dS1vaFJ0RU5nTUtrV0NiTTZWUUVvSDZoMG40X19vMS1yRFFUbzZtZWZybDdnVTZMOGs0T0xxTkRXT3ZXYW85TWhPMHFjR2dyUjk1NmV5WWNpb3JQMTVPUFlfOVhySS1MTHZ0Yzc3cFZGZzdWLW9SQ3M0YXlUV3JIVg?oc=5"
       }
     ],
     "gnu": [
@@ -5734,6 +5759,12 @@
           "h": "MK Party sees no ANC reluctance to work with it in eThekwini, Mchunu says",
           "d": "2026-11-26",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFNEdXlkUGlhUUtJQ3JXTUNlQ0xEdDBmbkhuaUI5NmpjQTdyRF9GZWxIek84UFpFRG1DSnlDU1pnQ3BNZ3JQVU54V2ZlRGF1Z3huRlJJRUZHLXpJZFVtQmZiaC1YazVoLWRRSkhVTGc2OHRZeHhUTjRDSUlQN18tbktMakVKVkpvVVkwQ3hPbXdvUld0bFRtaUlmMWhtdFlwUUg1UE5hZXdHbzd6MF9HTjk2X0VzeHVVb19meGVHNA?oc=5"
+        },
+        {
+          "src": "Cape Times",
+          "h": "WATCH: New eThekwini mayor Mxolisi Phakathi puts water crisis at top of agenda",
+          "d": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWFF0RjNXSzViSDNuUE5mVUdpNkJ6WG1KZzhRZy14RHVOMzZqWTdEMk1CQ3pLYTkzZjA4enhMQy1YSEI4SHk4YkFBdk41eEVEc3FTd2RDYWM4M21qbVNvYTVQdUdjT1k4UmtGU3RlNEIzUlg2ajJfNUUweTJ5ZXJtdU9hZlptb0M0aG1kMFRYaDN6U1p4ODM5N3RfbGNUM3RxMUVhSTlCY3FpRl9yWFl4WHgxNTFua3R5SDB3Unp4cDBvcmdr?oc=5"
         }
       ],
       "sec": [
@@ -6079,6 +6110,12 @@
           "h": "DA is kingmaker in Nelson Mandela Bay, but 53 seats are not enough",
           "d": "2026-11-28",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcUxJcGhXZ1FfbEFlVTVKeF9ObEpRYWRDaGVlYjlKT1JHbHFHVDFsY0xVajJ5TEJ2ekFmOFROTmFUc3c3R3d0ZHlJa3pKd3NpMDBOOE92QzFrMDkteU9KRFNROHg2MXpDdGh4TjF1QVBpYnJjM2NaZ0Q4WS1QOTU4aXRkaXZ3ckl0ZzhTSkp0QklqNXdWTldiY2NTZVlNMXZDNjVzU3dR?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "ANC infighting threatens coalition talks as Nelson Mandela Bay Metro slips away",
+          "d": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUjBScHBwRjJKLUo2ektUbWF1RnBlY3FZT0tTY1MwbHB6eVExY0NZcjYzaXg0cFJTQ3J6ODN5ODdkT0R6OG1zSVNLaU9VSUdNbURwRFBKakVJYnh6LWRsMjRwbmMzQkdXckFNdF9tWTYwRnFZaERhOUViRUJ3WG9HNDRrVUU4aWRwZnhsdGVuajZwVERGeE9BX3hxUzBCbEZLSUJJWEVCM1BjdEVMZVFqRGZPbDNNM2dr?oc=5"
         }
       ],
       "sec": [
@@ -7050,6 +7087,12 @@
           "h": "DA warns Theewaterskloof coalition change could derail financial recovery",
           "d": "2026-11-26",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQXduZURPeV9CQ0toOS02ekFJb21YVjExWi13M2VDdXljQjlCb1NyQVlPWjU3RFpaS1ExRGNCaF8zYmlhU0xtaWxqbjIzb3ZOMm1lMWpETVNZS2VwRHZZMlZkMmpmeklhTFEw?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "SACP rules out DA and FF+ coalitions as Western Cape parties set council priorities",
+          "d": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTERDSUtkRlQxUVB1ZnZTZmRlby1nbkptVFFHS2Rfak9PMVpLaklzY3otUVJmWTBwcmJTbnBvQUh2RktpZ0J2a1hsc01naGVzc3RWQlZTTkNBdXBtRkc2RHhxYWdtNzBBSkRUanBIUElnQUNKckpvaV9fZEsyLTBkNTU0Zm1aV3hHRUhsV0V6SU5vWUhyRTBvVmxjdUE5cng3THMzQi10OVRBQWczZ1YzdFZCelFRMUZyYi03ek84cw?oc=5"
         }
       ],
       "sec": [
@@ -7063,11 +7106,11 @@
       "cat": "ANC",
       "place": "National",
       "h": "The ANC leaves coalition choices to its provinces and regions and sets partners a 100-day clock",
-      "dek": "EWN and Dan Corder report the ANC’s NEC has let provinces and regions decide coalitions, affecting over 100 hung councils, and SABC News and IOL report the NEC resolved that DA coalitions should be a last resort. Polity.org.za reports the ANC has unveiled a coalition co-operation accord to stabilise 139 hung councils, and News24 reports the public accord puts coalition partners on a 100-day clock.",
+      "dek": "EWN and Dan Corder report the ANC’s NEC has let provinces and regions decide coalitions, affecting over 100 hung councils, and SABC News and IOL report the NEC resolved that DA coalitions should be a last resort. Polity.org.za reports the ANC has unveiled a coalition co-operation accord to stabilise 139 hung councils, News24 reports the public accord puts coalition partners on a 100-day clock, and IOL reports the ANC says no party is excluded from coalition talks.",
       "brief": [
-        "EWN asks whether the ANC has given provinces and regions the final say; Dan Corder says the NEC let regional bodies choose, affecting well over 100 hung councils, and SABC News and IOL report the NEC resolved that the DA should be a 'last resort'.",
+        "EWN asks whether the ANC has given provinces and regions the final say; Dan Corder says the NEC let regional bodies choose, affecting well over 100 hung councils, and SABC News and IOL report the NEC resolved that the DA should be a 'last resort'; Frans Cronje says the NEC's second meeting ruled out both a DA deal and an MK-EFF pact and left regions free to decide.",
         "Polity.org.za reports the ANC has unveiled a coalition co-operation accord to stabilise 139 hung councils, and News24 reports the public accord puts coalition partners on a 100-day clock; EWN quotes an analyst warning of a 'death spiral'.",
-        "The Citizen reports Mbalula said 'the ANC did not win this election' as the party sealed coalition agreements.",
+        "IOL reports the ANC says no party is excluded from coalition talks, and The Citizen reports Mbalula said 'the ANC did not win this election' as the party sealed coalition agreements.",
         "IOL reports Mkhize warned the ANC against a DA coalition in a 2024 letter, and that the SACP drew a line over coalition support; The Common Sense reports the SACP called a Sol Plaatje deal with the DA a “betrayal”.",
         "TimesLIVE and Business Day report Ramaphosa says he is 'not resigning' after the election setback, Briefly News reports him dismissing resignation rumours, and SABC News reports he urged ANC members to raise concerns within party structures."
       ],
@@ -7380,6 +7423,18 @@
           "h": "ANC reportedly makes DA ‘last resort’ in municipal coalition talks",
           "d": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb2xTRTREbXM0ZHlRYkJPSnpSVFV5aXZKUGs3c0k5dDNVLWtMNnZJeWJndDhydzVhM00xbGFhVWlWZkhUSlJxQ0FJWnpoVERUWml0VTNDMVpEVjNEZ0thMjVEcWxhTVN2OFBBNmpCX2VJSWYzNkdMNFk4ejRQbHB2RFVQcjdEa2V2aXgycHJ2QTFXU1pZblNBYWJPNnJCWUx3Mkh2aWRFSDIxUkxLcmc?oc=5"
+        },
+        {
+          "src": "YouTube",
+          "h": "Has the ANC Become the African Federal Congress?",
+          "d": "2026-11-29",
+          "url": "https://www.youtube.com/watch?v=EQtrR9AVHNE"
+        },
+        {
+          "src": "IOL",
+          "h": "ANC says no party is excluded from coalition talks",
+          "d": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQzVfMzc1WGttS3M0UkhackZkbDRLWFE5N2Fha2cyNmpxYnBLTmJERHNPRzAtbWlhOGxnVUE3R3A4UHZMdUU2OVlBMnItdjJsck9mSy1OS3hmaTh5UTY0LXpnaldXX29SNzh3WERHckE4RG1KRDZZVHRtTF9WV3JHbmpMbHEwY2tudWIwaTdQU0ltdw?oc=5"
         }
       ],
       "sec": [
@@ -9138,6 +9193,14 @@
     "a55495d3edf8",
     "843e48038a75",
     "090a70271f12",
-    "1989accb5da1"
+    "1989accb5da1",
+    "3e19480d939b",
+    "2cf29e5423b4",
+    "4f942e744207",
+    "b02c5c5c9d24",
+    "c67393dff870",
+    "2d5e51ba62da",
+    "1a9ae01f4257",
+    "88028842f704"
   ]
 }
