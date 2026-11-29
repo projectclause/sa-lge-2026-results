@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-29",
-    "time": "16:12"
+    "time": "17:53"
   },
   "items": [
     {
@@ -2452,6 +2452,18 @@
       "src": "EWN",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjBBVGVUMFZJX1hQWTczc29VSktnMHJaaUJkdks3UkxILTd0R05ONFJfbktyS2hsQ1YwTS1TcUtvRXpBWUlvMzRFUklEUHphbnZhTnZrTW03WjNzZGZCX0lxRGhDQ3FaRkFnaWNFVUJoTTNmRHd1eGhKMGcwVl8ybm01QkFQVEJ4ZFB4ZUhYQm5Eb0RSeGMtUzFEckpHZEo3LUFJc0tOenFsQQ?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-e95c314513",
+      "j": "geordin",
+      "d": "2026-11-29",
+      "kind": "Article",
+      "place": "Gauteng metros",
+      "h": "Hill-Lewis says DA was ‘maliciously locked out’ of Gauteng metros",
+      "s": "News24 reports DA leader Geordin Hill-Lewis says the DA was 'maliciously locked out' of the Gauteng metros.",
+      "src": "News24",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1N1c05qTzVCWWp4Zy1FT3lKdnd6bDZuRjNEY2FhNUNfSWNSZGtrdmF4SjMyT1ltdl83anZjOEVFWWRuOFFGZkc5V2Zwd0ZISGI2ekM1NzdyUWxJLXVpSFpYWXFQVWhWWm1Hd0U1R3hkYjZKTGtNcUFIWHFoTE5sR29yZEwtN3o1QzBtakU4MjdYNW5abVUxMzFQWGEzVVhWQ04zVldMQWlHLUVvWWc?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -2579,7 +2591,8 @@
     ],
     "gnu": [
       "a-bce041a3cd",
-      "a-8f09033fd6"
+      "a-8f09033fd6",
+      "a-e95c314513"
     ],
     "anc-metros": [
       "a-94bb8c0823"
@@ -5997,6 +6010,12 @@
           "h": "MKP takes mayoral chains in eThekwini and Msunduzi",
           "d": "2026-11-28",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeWVGTDBpNTFrM0dZMUdxcXA3dU0wWUhTOVhZbUZBTUZTUEVsdGtYc0dibERtbC1abzl2M2p3VHYwWTFwUy1sRTBMZk5fRjFyRG5DZGl5dm0wZnltRk94RndGRE5yRGlQT2ltVHJuT29lWHNMWk9BRmxyOGRtXzFqblEzblZlMFpPRkQ0cGhjNUczbHI3Q3k3S1hHUEtLb2NON1RvV0NB?oc=5"
+        },
+        {
+          "src": "Cape Times",
+          "h": "Former eThekwini mayor among four ANC councillors to resign from eThekwini council",
+          "d": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fTTMtLTFqWkVlNGdIdXR6NEJHQkhFOUc3RGNxUEQ5ZC1YV19EUlcyNnFlMUYtemxpdGN5ZG0tbi1pSEFRMkZ4VkFFSWdjcnhrNVRCc0dscG9Vblh3TmhuczRKZ1I?oc=5"
         }
       ],
       "sec": [
@@ -9574,6 +9593,8 @@
     "6bff87eea519",
     "6c3ee66f8772",
     "54bab7cf0f2c",
-    "f636efe116a0"
+    "f636efe116a0",
+    "e95c314513db",
+    "52edc90888c8"
   ]
 }
