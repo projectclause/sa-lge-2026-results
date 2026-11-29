@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-29",
-    "time": "03:17"
+    "time": "04:56"
   },
   "items": [
     {
@@ -2320,6 +2320,18 @@
       "src": "dailynews.co.za",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeGQyaV8zWmVaS1RKY21QUDFfRjJkTnhCNng4YVd2LTIzdWhYM1RYWFd0ZVY2WEkwelJSWjBIQXRUdWU3djZGXy1mN1Uza2thYmFoMmxBWjBydi1BZmVnZ3Y2Z1ViclZPTnhkc1BvQ0ZVNGs2VWp4Z2FXNktkMHRlQngtZVktZGdER29IQlVfM3JORENqN1MtdlNHVkhITUJIeE9wN0xkUm1INHk1?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-c8b2ee32e6",
+      "j": "herman",
+      "d": "2026-11-29",
+      "kind": "Interview",
+      "place": "Johannesburg",
+      "h": "EXCLUSIVE: Mashaba launches scathing attack on DA, alleges party tried to buy his support",
+      "s": "IOL reports, in an exclusive, that Herman Mashaba attacked the DA and alleged the party tried to buy his support.",
+      "src": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWEloR1EtdmI1Ul9WY1JCZU9hWG5NcUhhazFJX1dXWGRBd201bnhHXzBWZW1FVTltazFSdTZTX1g0VTRyZVJEeTRWWFI5dHJOdUIwcEhvWEMwek9VQ2U4eE5mMm1DR19vVjJZTE5lYlVFeE05dFhMd3dJZGQxcVRsWkNydWs1enFDcl9Ma2JxSjBUNkc4RGl0cDZ2Z0g0S3ZBTmpZVXdlVjdGYjhiQzY4aTF2bE5zNV9lRnlnc3RTOHZkQl9zd3ZtUEdLWQ?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -2389,7 +2401,8 @@
       "a-50687e0bcb",
       "a-606bc2a82b",
       "a-d81a61f4ef",
-      "a-fe20a2012f"
+      "a-fe20a2012f",
+      "a-c8b2ee32e6"
     ],
     "da-offer": [
       "a-7ec03aa2b8",
@@ -4398,6 +4411,12 @@
         "h": "ANC, ActionSA, EFF and MK Party advance Gauteng coalition talks",
         "d": "2026-11-28",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVldUTG9WTWR6UzcxYVkxMS1qNmFZSVBMNW5CbVg4SUNMNEVvSHpHS3lseXhITjlfdk5MZ1dwWVYySWpHM1oyOGRLZ3BGT2ZrcTJ1UFZxRDdYa1dEUGJUUUxzZnBTb2pTZDd0NFE2bmdaNXVEVm93M2tyMk1YaUdDSVRJeEdFMm1ZNmdCLVBRbFVkVHY5aDV2akdpSDVRUGVKREpxSW9n?oc=5"
+      },
+      {
+        "src": "thenational.co.za",
+        "h": "Gauteng coalition deals puts ActionSA in the driving seat",
+        "d": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2UwemVjNGFGU2NheWd0S25YRjJUX1JzVkQ1UHI5ZkdrUmZOYXE4cGFZZlJSSE9tZmhhNHpvdW1XX0Jib1dFV0owNUljY2V1aXN5N3VDaU9xMEk5VU1wZ0g0RUNkWkF3UldsRUJISlFIRkEzcU4wcWpzQ2p5ZUxLOWVYeHIwZmdaR1M1UnpZN1ZXRE1GWnBWUTg3LURBRVRPbHc?oc=5"
       }
     ],
     "mk": [
@@ -4478,6 +4497,18 @@
         "h": "DA, MK Party to hold coalition talks after Hill-Lewis invitation",
         "d": "2026-11-26",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3dZZ3hHanBSdm90LUdNYVFvTFB3QzNXNXBqNlY0T1UyNW9PeUFxeHBnNFRFNm9hSDR3Ym9MQ1hlZldhem1vNUVaWTk1c3A4NUhuWmNBSzZmQmlFS2loY3dYVTNUWmZ1VWExempjX3RtbXRmT0pjT1dpa2dFWjRxTUdsUXp0M2thV0tDWGwzb1lWclhVbUZ0bjB2UUpSUDExbTJKMm42dWF3UQ?oc=5"
+      },
+      {
+        "src": "IOL",
+        "h": "Zuma takes charge of coalition talks as MK Party appoints national negotiating team",
+        "d": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2kwXy0taUVtbUwtcHNXbW1zVEJmRkEzSVZBWmF0dGNNcFdJWVVCODhhdEF6Tk53eXktaFpSVVgwcDFQemJWNXozRWtsaXVjSHRrYXlXQnQwRzRXUkxiS0VhRmNsdGQ0d3RDb1pUSUtCcy1zRGhUblhUWGpoNUdqSjVnOW5HNmZKNmtwc2dIRDlLRW9Zamp6cDZsWDdSb2VUUlgzNExGWkl4UExVT2ZFazZVZHBMbGZNUkJoUGlB?oc=5"
+      },
+      {
+        "src": "IOL",
+        "h": "MK Party rules out working with DA as Mpofu mocks party for ‘acting like they've just won the school prize’",
+        "d": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLUZnS0N4R2o5Uy1Za2w1bXN1VDMzMEg1X3haekdGRGpKNDVJcE5vUU9LYV9keFFkcjRhRVBzMl9JMkVDVTRyV1NGbmNNOHNtWVhfeWRkUVBMY0F5bGJpY2FLelRBako0NjdBMDRrb2l5RmlEM3NCLVpnU2F4XzNIczZlWHBMNUVnQm5QSlYxZ1FxTEZibzRhd3lZcTR1R09iSXhPTlJTZElqRFZtVXlpeWU3am03N3FKNzJIeGRYR3A2LUZzeFRTcGdTZXBwMkZZLVMxSVgtOHZ1MHJwOE05Y1RR?oc=5"
       }
     ],
     "anc-metros": [
@@ -4758,6 +4789,12 @@
         "h": "137 hung councils: DA turns to ANC and IFP in bold coalition push",
         "d": "2026-11-24",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdDJ4bm9ZdkNrLTJRNjVnZjlsZTdpbk1yaXZZNnN0dFlORFUxdTVSbV81aThIc254MlZNRG5oeXc3WWJRNFQ3alI0cmRKcmdleTlkekFGWmpBUlVNUUcwMTBfSllxYUpBdk16T3ZSbXBDdkk3OFF2SC02VjgxNmVOMG0zTF9ldFZ6dVNTSW1wdW1OQUUtN3VmMl9oTUNlYXQ4a1BmQ2YtcllETU5qbWJxRHJVZU1XQ0ZzY05LYldrcw?oc=5"
+      },
+      {
+        "src": "News24",
+        "h": "Businesspeople tried to persuade DA to hand over Gauteng mayoralties to ANC",
+        "d": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdVowWDRpcFlrRUJvS1l3VWs3YUREa0E5NzlyOE9DUTBTRVJ2T3QwZDh0WnV6dUZtcllpdHhSRVpLbVN0YnRlQXA0bnNRZ0UwaEVRYndXcDNraUlyalZxTjJBRnhSYUJKSmNyWl9mQmFhWlFNWU5Ld0Z6Z2t1eHFjaUdWb2tsRWdLT04yYlNUdkI1ajJ2MWZRR1l5TEZybkY3R2dnOUR2bF9ZeHZpaFFWRzFXTmlkVWJtR2YzNHJfUDdIYlYxY3RQcA?oc=5"
       }
     ]
   },
@@ -5685,6 +5722,18 @@
           "h": "DA slams door shut on coalition with MK Party in hung eThekwini",
           "d": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbzNwMmJidFJkTUwweUpoRG5pOWtZZzdiT044LTY1a09NTWZ0UGhmN25kLTJyYk1TaWpfSkJZUEV6ZDdlY0JESThGSmhVNG9qZnpHXzVTUlF1UjZCaENVUDdPWkJWRUhnajIzTDRLNzU3dGh5bEZpb3ZWNGpzU2hZR2E5Uk5pclBfWWNsOWdqcE1fUi1XbEVGaWZHeTBhcU9tU3Q4?oc=5"
+        },
+        {
+          "src": "Sunday Tribune",
+          "h": "eThekwini council to elect mayor and other leaders on Friday",
+          "d": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVEJxNmw5Z3pVd29LbjhuMm1QV2o3aXM5QV8wOGxqajZhSlBFczB6ZjFQZ0tQV25lcDJSTlB2MC1wRC1POFc5RlJHc1ZLdU9KVjBPNFhUbURzdzM2S3AzOEtKcjZ2bFEyTW9sb014Z3NydDdkeVBmeTRISGR6RkZpY0N5MnBHcDRfLU1QWllWSW5aX1YxYWd0eGkzRVJ2M08taTlrYWhBU2ZQaEx2aktUazRVNA?oc=5"
+        },
+        {
+          "src": "Cape Argus",
+          "h": "MK Party sees no ANC reluctance to work with it in eThekwini, Mchunu says",
+          "d": "2026-11-26",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFNEdXlkUGlhUUtJQ3JXTUNlQ0xEdDBmbkhuaUI5NmpjQTdyRF9GZWxIek84UFpFRG1DSnlDU1pnQ3BNZ3JQVU54V2ZlRGF1Z3huRlJJRUZHLXpJZFVtQmZiaC1YazVoLWRRSkhVTGc2OHRZeHhUTjRDSUlQN18tbktMakVKVkpvVVkwQ3hPbXdvUld0bFRtaUlmMWhtdFlwUUg1UE5hZXdHbzd6MF9HTjk2X0VzeHVVb19meGVHNA?oc=5"
         }
       ],
       "sec": [
@@ -6739,6 +6788,12 @@
           "h": "DA holds out hope for Ekurhuleni coalition as ANC-ActionSA deal takes shape",
           "d": "2026-11-26",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTUtDWUswUUxaMXJWYzVzU2g0VjhtVzhCOURjWV9rNXktRnR5VmJ3andTM24zbF9YYWxETlJjNGMwU2NBX1d0WVd1d3dQSjFua1kwUE1GQzR5eE1uWTNRbEFsNnh5ejhrUk5MaVFuT08tanlUek84eEhFSWlZa2pFQ05CV0NqcDJEZGxnZUpkWHRadTZPR2FXeHhpOUJhVG42UjFEWDJsWjBKa1JiZzdKSjdkVVJaYlVqUWZjSzFuRUM3Wms?oc=5"
+        },
+        {
+          "src": "Sunday Tribune",
+          "h": "WATCH | Ekurhuleni waste workers protest over salary delays as councillors prepare to elect new leadership",
+          "d": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd2pWekxFVnZ3NU5OcjdPTXpNRzhWMmpxSm04YzRpVlp0TU9pQmJUdzhTb29DN1p0bzVfLTZMalBIVF90QmlTYXJUUENNcW5nSklEelU2YnNna1FsVHZVVF9DMTA3enNBaE9OZHpHbkJWa21aV2hpNkFfVWc5S0otVElLaFFaQVFPUnp1aGpjYjZVbGRieHR6cEhITGRISWU2a1F5ZE45djZKNWJwemE5Qy0wV2VtcGE0Z3hCVGltVElfTzcxdUFBdVF6b1k2UW9GWjlLNENIMFYyN256YUkxV3RPM1pLYXhSdWJ5RXBnZw?oc=5"
         }
       ],
       "sec": [
@@ -7313,6 +7368,18 @@
           "h": "ANC puts coalition partners on 100-day clock with public accord",
           "d": "2026-11-28",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkdsVlMta3lwVkp2bGZtMkpMbHNOa05Ba000eFZWY0YtQ0tSaEJydVVRRXBWTEowQnlPUGNqSjNfU3U0RGs5NjJpNkRwRGZpNjc2SE82NnNkZDFKWU52MUdYRWJZRndmZlJGbDdCMXRzNUF4Q3M1X1BTV050aWNLMVVNdFBqSXhSdUo4RDktZm1pbkVRNVhxTlFac3JXV2FLeXhmdVlpWndnNW5oU0E?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "ANC’s mayoral selection mess: Councils voted before process was complete",
+          "d": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRmQzbHk0a09mb1ZkOFo4ZTMyZEcwR2M0TGkyLUhCdEhWWFV2RTR4VV9mUmhrYTdua2NrTzBxcWdidFRCUVN0NTd6ZWJlZWhtN0JkdHQ2cXVHeXpiRkJCSm8xZy1NQVVhSkxZZmZrLW1hQlg4TlhYRENWZzQ1QW9LSXFrYXN1MlRaN0VDdUE2SU1hbFRENDVxVHBYNkFFVkM0RTJpSTBZa0pJcDZRbW1KVDNROHVhXzg?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "ANC reportedly makes DA ‘last resort’ in municipal coalition talks",
+          "d": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb2xTRTREbXM0ZHlRYkJPSnpSVFV5aXZKUGs3c0k5dDNVLWtMNnZJeWJndDhydzVhM00xbGFhVWlWZkhUSlJxQ0FJWnpoVERUWml0VTNDMVpEVjNEZ0thMjVEcWxhTVN2OFBBNmpCX2VJSWYzNkdMNFk4ejRQbHB2RFVQcjdEa2V2aXgycHJ2QTFXU1pZblNBYWJPNnJCWUx3Mkh2aWRFSDIxUkxLcmc?oc=5"
         }
       ],
       "sec": [
@@ -7753,6 +7820,12 @@
           "h": "ANC open to coalition with any party in KwaZulu-Natal as MK Party leads",
           "d": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTW84MFBUa3ZVdl94dE00VGh1a2FiSjZMT2tiTmJIUkFNVXV1UUtDb2tXRVZzUzlCeVhDMXJ3QjlrUm13QkV2WTRqZUdONHlqQTliQXZqcG5wSHZWSVhXandQQjBnNGNkSFc3dHdWQnhxZ09KaUtINE16MWhDUnZ3cTFTeWlNNzdoTnQ3SHlWUlNkczRSVEZVQzVDM19QRVZwRkRrUERUN0lFaF9sNXc?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "Inside the ANC–MKP deal that sidelined the DA in KwaZulu-Natal",
+          "d": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMWktYnZEeHphSnd6aEptWVFiQ2c1SHdCbkpoU1RyS0ZsNlBUZG43c3lnSTNSd2VKNTUyQjFuZWZva0lnOHlFZXhJR1hEZUg4dXFmSTgwdzllckRrZ1JoUWNjVk1PZnh3Wnl4a1BMTUItYnZ4RXN1RXBLU29hZTdvVmtYSDlsNHRENDZwQnNNX2NuREthY1dUaDhVdlZMa0lVOGRMczc2VVdVTGM?oc=5"
         }
       ],
       "sec": [
@@ -9051,6 +9124,20 @@
     "5b40febfc1ea",
     "08eed649e6c6",
     "4efff440127b",
-    "8b3b760d3526"
+    "8b3b760d3526",
+    "dfcfc0ecd812",
+    "ef649e9279e8",
+    "ac1845d6a700",
+    "767558e033f6",
+    "c8b2ee32e6a0",
+    "9da2121aa1df",
+    "03cae4b5e57d",
+    "10b77dacba14",
+    "35078eb74a15",
+    "756f65b2ed48",
+    "a55495d3edf8",
+    "843e48038a75",
+    "090a70271f12",
+    "1989accb5da1"
   ]
 }
