@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-29",
-    "time": "09:19"
+    "time": "10:43"
   },
   "items": [
     {
@@ -2368,6 +2368,42 @@
       "src": "Sunday Tribune",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04VnNIa1pPT05GTmgzYjByQ2tKRm1ETnh4RGs0NTRvdWVKcllmN284NElzZWM5NEdkMDhINzZieUlESEhvSGY0cVR5SklaRTJ2aDZsWjBhN1dFVDdzODgwSjREVDhRRXVaMUx3?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-8f09033fd6",
+      "j": "julius",
+      "d": "2026-11-29",
+      "kind": "Article",
+      "place": "National",
+      "h": "Malema blames ANC-DA GNU for DA’s gains in 2026 local elections",
+      "s": "IOL reports Julius Malema blames the ANC-DA government of national unity for the DA's gains in the 2026 local elections.",
+      "src": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORVFBbXM2MC1EOEl6TUhxYjR0TWMzSlFfNHFWRUs3bEpRSU5ydVluV1ZaTXJvQ3NLT3hMNDQzcWtZM20wS3BZZlpOUjJkQmlTZkxKLU5DdkJIMEhSSEI1MTJqckFtWm9nRG5lQnNMMzAwSzlBeXpYb2wtcnViMmRoSHNWMzlNb3paTTBoTklESGNraC12MVVKWUtOMS1FVVp4R0F5NG8tZVM?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-098aedc3ee",
+      "j": "geordin",
+      "d": "2026-11-29",
+      "kind": "Article",
+      "place": "National",
+      "h": "Hill-Lewis says DA will ‘carefully’ consider its future in GNU after Gauteng metro coalition losses",
+      "s": "IOL reports Geordin Hill-Lewis says the DA will 'carefully' consider its future in the GNU after losing the Gauteng metro coalitions.",
+      "src": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQODdoOWtYUThRbS1xZlZFaEdiOGRzeU95bHpLQVdTay1IaHJUSW9GN2g3bkpId2FHSUhWSkpkS1JMLWJnV3UtOTVucmtzTEUzcWs5OEhCcEZpeTUxa1RqZXVjYVZjczFubERIX01XNE1iTk16b080bF8wRW1vOVZXU0I2OGRTUlgzeWhhQ0FtT0xBSDdjWE9VRmhtQXpvZFIteC1HNjJlOW1lc0NTNVFsRnI0M0NacllWc0RkMzE0aUM2WVptbHE5QlhFMTN1QXB4dHJtU0lRWlU?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-de2ef4d1b3",
+      "j": "helen",
+      "d": "2026-11-29",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "Helen Zille reacts to losing Johannesburg mayoral race",
+      "s": "IOL reports Helen Zille's reaction to losing the Johannesburg mayoral race.",
+      "src": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0RxZTVSTXVSWGJ4X1hqMktsTFM4WVdZVUx0aHNyeDNUM2ZjRzFYN3lZZndDZlhRWkJSVFZxWTZuTm9vSlhxZjJ1aVJLX0NIUmhMRm1GUF9jVmR1Ym9fMnZMM0hzdF9fVW1ZRV8tNVpTYUhzYU1tV1YtSU5lNjczZFAweEdIVTRDcHZZOUREcGg2LWpLa0dTLTdvcXZiWjQ?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -2422,7 +2458,8 @@
       "a-b136108dc9",
       "a-7377a3b2ff",
       "a-d4f4fa7c85",
-      "a-d6afe66013"
+      "a-d6afe66013",
+      "a-de2ef4d1b3"
     ],
     "actionsa": [
       "a-773fa265cd",
@@ -2493,7 +2530,9 @@
     "gnu": [
       "a-bce041a3cd",
       "a-2d5e51ba62",
-      "a-9d880ae50e"
+      "a-9d880ae50e",
+      "a-8f09033fd6",
+      "a-098aedc3ee"
     ],
     "anc-metros": [
       "a-94bb8c0823"
@@ -3682,6 +3721,24 @@
         "h": "Mashaba puts hijacked buildings at top of Joburg’s priority list",
         "d": "2026-11-27",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWE1leXhGWUw2LThaV0JqdW9ucmpSVGE0aXIxalE5bVQ5QUw1ODdUM1dBOTl5YzFOdVI4ZzJkWmpZSWppWkctTGZPUmtYeHM1SDR2dlVrLW1td0FzZEtQVWlpUjBwMy13c3hVcjFTWlNmLUplMzZWcFFmWXhxbUE4OTVZUVk3M1oyQlM1bjE4WXY2N2F6WGZhRW5KV1JCNmc?oc=5"
+      },
+      {
+        "src": "eNCA",
+        "h": "Mashaba takes on water and power crisis",
+        "d": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CbUtoWUNGOVF4UmJ3aFFjQTYyYW5yMkkwOHM3Y3l6ODN5Q20xU1BoQURiRGdfS05zcTEwdFA5eWxBOThLaVBDNy1JbjNkNmZSaGJ6cGNoQVFGNE05VkwzODR1YUtQUDdZWjRSdmJuNA?oc=5"
+      },
+      {
+        "src": "Joburg",
+        "h": "Executive Mayor, Cllr Herman Mashaba",
+        "d": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NZEdFQnpFVFRVc3QtQ3dTMzNpSVdKemxMUW1IbExDRDZ2ZnAySkNaVGJmYm1GN281eFR0Y1gzeG1KNk9mUmZ3NlB6V09OZjc3TElNaWlITWxOZGIxMnZKREhDU2M0QnJUVnNodDNReEJvSkpQeU9IakpDUQ?oc=5"
+      },
+      {
+        "src": "weekendargus.co.za",
+        "h": "Johannesburg councillors to elect mayor and other office-bearers on Friday",
+        "d": "2026-11-26",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNmxsRldwUF9GQVNKbWw5NjVfV2MtaGpMREMtb0dKSW9KTmpPZWxFTmRWbFZ5dXVMMGZCSi1FSGt1MWZuTHBsYzZidG9EY2NhclpmZ1pCMkJLcUxTSkswMHZVNlNzTVRxdW1VLVBRUUZxNzB2ekhtVnd5NVhMQnZzV1R0UEZudzlXUDA1RzdWcDcwb2JDd3BrUDZOenluY1pzY0FaTmc1eVRmeVVVVy1KanVOcUk0X1o4NzZtSEhOTExmQ2Y3Zjc4dHlLY3FGNFpYYlE?oc=5"
       }
     ],
     "councils": [
@@ -5851,6 +5908,18 @@
           "h": "eThekwini council to elect mayor and other leaders on Friday",
           "d": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdXg1cVF0VnZFOGZQdFlXRG1qTGxnWUpEYk53cmpRM3Rob0U4T2Y1V1JJem4zRnFha0l2T09UcEhrSWlzTGdBbWlabGRXTWdDanlkc21qdXRBT1BWZDlWUVRxRklkd3NmZWxURFlCc1VDeVBuVUptYzlnZmVLa0ZqLTB6YUNXdVljZUxWeEZ2TVZiY2lVai1VN3ZnTUxZblBmeGp5eFJzX1hQVGZkSVE?oc=5"
+        },
+        {
+          "src": "Cape Times",
+          "h": "eThekwini council to elect mayor and other leaders on Friday",
+          "d": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNDVIaWNFOU5CWkh3WFZWdEtueVUzSGtKTHNZN1p5aDg5cmY1cWt1WUstbFBoV2g5RTlqS0RmWE9WUzdORFNhTC0tN0JrRFZ1aUJlVVM3YUhOSTIydTBLTWpQNTJBVDFmVEROa0Z0SkJUNi1YUktGOFNuZl9tbTVkbEFyNHBzQ3F5b0MtV3JESTF5d1Z5bzlhUmp1bWdMTEFVNWs1Tjhla2UwdGtMYlE?oc=5"
+        },
+        {
+          "src": "The Citizen",
+          "h": "Ethekwini Municipality gets new mayor",
+          "d": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPel9hYllqWUNUdW1JNUhaZ0lFb3ZrN19MTE83U0ZLWll3eHlFV0tpMnkySm44N0ExT0tMQUkzS3JWN0ZRd3BDaDg5YzU4VFdtbnNianFRTlg2Mk1UUlh6XzUxc2k4dDJ6UTdSZ3dxdzlaeE8yT21QTlhJRTAzTFQ4dXpvSEdxVElDcVN1WlhBdlY3SnBHYU5HeUdrTXNlQ1FLelE?oc=5"
         }
       ],
       "sec": [
@@ -9322,6 +9391,16 @@
     "4e8296ae9101",
     "638d20dccb79",
     "8a621c2bf0ea",
-    "57d4a376bc92"
+    "57d4a376bc92",
+    "ef2a25fc72b8",
+    "8f09033fd654",
+    "098aedc3ee96",
+    "de2ef4d1b384",
+    "f51e640f35b2",
+    "3c8789e3d465",
+    "aefd4c6a20f4",
+    "16831af331b5",
+    "b14c7882a580",
+    "f08eab27faad"
   ]
 }
