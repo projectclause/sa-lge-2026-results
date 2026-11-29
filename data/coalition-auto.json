@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-29",
-    "time": "13:54"
+    "time": "15:06"
   },
   "items": [
     {
@@ -3750,6 +3750,12 @@
         "h": "Herman Mashaba Takes Charge of Johannesburg Again as ActionSA Secures Mayoral Seat",
         "d": "2026-11-29",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLXNZRS1GTm0zOXJ4OFJsZ25CSEd6VTdmQkttb3JmZ1hGbkhtNnVHTDhHd09qcWlWUnBWMzc5NXY4cVNUMWMwaDBWd2dZQS1CZGI0LVNvMEFLQkhiMEdEbHY4M3RnNTlnZXZ2RmRBVGJpd0o0T1dFalN5WkJmel9ESFZGcTFRcjJMMmJTOHBpS2p5UEpoNnRza2IxT0RocjdSZXVtNXFFWnY5d3JscWc?oc=5"
+      },
+      {
+        "src": "Miami Herald",
+        "h": "Johannesburg picks Mashaba as mayor in ANC-backed deal",
+        "d": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43QUVSbThFdUJqV2hwLUk5d3ItSlZMbklja2lfS1FVNzVNLTY3OUxRR2lZdjRmYy1SdmJsZXpfdWdvTHd5YzJkUzg5WDNrWkhZT2ItMG1UcDVEUTJMWFBrbERMZlhqMVQwYVZ0bEpaeGd4eEZscmpWakQtZGNZZw?oc=5"
       }
     ],
     "councils": [
@@ -4652,6 +4658,12 @@
         "h": "Zuma takes charge of coalition talks as MK Party appoints national negotiating team",
         "d": "2026-11-29",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2kwXy0taUVtbUwtcHNXbW1zVEJmRkEzSVZBWmF0dGNNcFdJWVVCODhhdEF6Tk53eXktaFpSVVgwcDFQemJWNXozRWtsaXVjSHRrYXlXQnQwRzRXUkxiS0VhRmNsdGQ0d3RDb1pUSUtCcy1zRGhUblhUWGpoNUdqSjVnOW5HNmZKNmtwc2dIRDlLRW9Zamp6cDZsWDdSb2VUUlgzNExGWkl4UExVT2ZFazZVZHBMbGZNUkJoUGlB?oc=5"
+      },
+      {
+        "src": "Johannesburg Sunday World",
+        "h": "Zuma’s checkmate pulls ANC into MKP’s grand plan",
+        "d": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY1ljMlQwTEtzMnNZSlVXWjBDYm5QU0h0TGRIOUpEMGl5a3BHY3pMdWxzMHNncWVkazhrNDhuS3UwZ3FWOEpPTWFELTVTN2xoa2hjSng5Q09BYjlJUHpYeTVYT19UMzFtZFV6U2tHM2JHTmdINzRtVVRveUEzUElxYVNMaE4yMkF1ZFE?oc=5"
       }
     ],
     "anc-metros": [
@@ -8069,6 +8081,48 @@
       "voices": {
       },
       "first": "2026-11-26"
+    },
+    {
+      "cat": "Johannesburg",
+      "place": "Johannesburg",
+      "h": "Mashaba's first days as Joburg mayor focus on water, power and infrastructure",
+      "dek": "SABC News reports new Johannesburg mayor Herman Mashaba has moved to assess the city's power and water crisis and will prioritise protecting its infrastructure. Joburg ETC reports his first weekend in office went straight to the water problem.",
+      "brief": [
+        "SABC News reports Mashaba has moved to assess Johannesburg's power and water crisis.",
+        "SABC News reports Mashaba will prioritise the protection of Johannesburg's infrastructure.",
+        "Joburg ETC reports Mashaba's first weekend as mayor went straight to the city's water problem."
+      ],
+      "auto": true,
+      "id": "mashaba-first-days",
+      "items": [
+
+      ],
+      "coverage": [
+        {
+          "src": "Joburg ETC",
+          "h": "Mashaba’s first weekend as mayor goes straight to the water problem",
+          "d": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mV0pWRDhWQWhpcHlFUzdiVnN3ZWhMVkJET1JVVmRDa3FVVi1EOVRjU0NMbDZQVV9ieUFoRUtDZnFpMjBTMU8tV19hU2RsOUl1ZUJWNk91aEtkR21ndF9CVHZlX1VjQXBDSG1SYXRYRzc0UG1RazRWUkZVdmFyMlU?oc=5"
+        },
+        {
+          "src": "SABC News",
+          "h": "Mashaba to prioritise protection of Joburg’s infrastructure",
+          "d": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUDhCOU9OTlUwY2FHaklTT0V0Tlkwa2RoUzFpOUh4V3RzTW5Ya1Q3TjJKZnBxd2NmS29zN3BZZHY0OV9HQno2aUM0YzExU2I5bWhUamlXdU9LQTd6OFMtdEpZX3FISnp4NVFzOUJuemJhN1ZfZjgzblVhdmFjb3h2T0tGMVZSRG9jb0F2SndfY2VXT0M2SFM5cUxaaXRVT0cxQU1n?oc=5"
+        },
+        {
+          "src": "SABC News",
+          "h": "Mashaba moves to assess Joburg’s power and water crisis",
+          "d": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSmVfUkJ0SzRBcEo0ZWZ1Z050enNmY2dZWk5jUEJtSGRMQk45am9FSklUTjB3RFNWYWdUcmpCcGU5aFc4ajlNajZKeGV1R2QyRUNqaUpWVk1KbjBiTWRjbkY4LVJWYkZUY0FoWU54T0E0Y2tNYnJLUGRFMHZwalN4cmxoY082YUhPVkJSQWkwVkNfMU0?oc=5"
+        }
+      ],
+      "sec": [
+
+      ],
+      "voices": {
+      },
+      "first": "2026-11-29"
     }
   ],
   "channels": {
@@ -9435,6 +9489,12 @@
     "b3818826a688",
     "dd263dfb0971",
     "1217c7b12cd5",
-    "5096c885fd6e"
+    "5096c885fd6e",
+    "b5e070f2f752",
+    "017b40d3c5b2",
+    "bd50ac23e228",
+    "4f9bd9489dfd",
+    "631f4e976b83",
+    "38e14718cc08"
   ]
 }
