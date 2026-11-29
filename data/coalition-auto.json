@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-29",
-    "time": "06:02"
+    "time": "07:12"
   },
   "items": [
     {
@@ -2344,6 +2344,30 @@
       "src": "SABC News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWJGMEVRN3VGZkFJMjlWb2JpOFpYRXFJZE94dmljU0pubk5ObkhTdTF2S3dGVk44eE5yU1VzYTFrMzlldFNtcDZGbXI1ZVg4XzdMM1NqTHduWE04Yi0ydnZCbVdBUkNlWW5Db1VkM0dNSkJ1c056R0NFZG9tMEQ3QzhTMEtVTHk3QVJRNndXVlE4NU9nV3pz?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-9d880ae50e",
+      "j": "julius",
+      "d": "2026-11-29",
+      "kind": "Article",
+      "place": "National",
+      "h": "Malema says ANC helped DA win votes by bringing it into GNU",
+      "s": "IOL reports Julius Malema says the ANC helped the DA win votes by bringing it into the government of national unity.",
+      "src": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUNwYnRMZWIxc1dhNXhjU1NWcVczZHFUMEZUblBPaVVidHB0ZWxmVUkxUWtMVXY4ZlVZSF9iTVBDWDJXTnQ4MmRlMmZUUlp1eUlfYVI1YzA1QUMyWjlTZG9WSHVOVHdwTG1sd1J0S25HRWtWam9yMjZyNTd2Rk94a09DLXJsLVc4U0EzSGo1YmNaTkZvVHBRVm9GUGFuZ3lGMHh6SGtB?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-80e0d4a4c1",
+      "j": "geordin",
+      "d": "2026-11-27",
+      "kind": "Article",
+      "place": "Tshwane",
+      "h": "Hill-Lewis condemns ANC-ActionSA coalition following Moya’s re-election as Tshwane mayor",
+      "s": "The Sunday Tribune reports Geordin Hill-Lewis has condemned the ANC-ActionSA coalition after Nasiphi Moya's re-election as Tshwane mayor.",
+      "src": "Sunday Tribune",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04VnNIa1pPT05GTmgzYjByQ2tKRm1ETnh4RGs0NTRvdWVKcllmN284NElzZWM5NEdkMDhINzZieUlESEhvSGY0cVR5SklaRTJ2aDZsWjBhN1dFVDdzODgwSjREVDhRRXVaMUx3?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -2455,7 +2479,8 @@
       "a-bd8f659226",
       "a-25fc918fa1",
       "a-2311b0d140",
-      "a-5b66d96268"
+      "a-5b66d96268",
+      "a-80e0d4a4c1"
     ],
     "grand-deal": [
       "a-4aa7f8b650",
@@ -2467,7 +2492,8 @@
     ],
     "gnu": [
       "a-bce041a3cd",
-      "a-2d5e51ba62"
+      "a-2d5e51ba62",
+      "a-9d880ae50e"
     ],
     "anc-metros": [
       "a-94bb8c0823"
@@ -3626,6 +3652,18 @@
         "h": "ANC pushes for key Johannesburg council positions after MK Party coalition exit",
         "d": "2026-11-28",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX2wxaXdvUmlKOXZMNGgyeHp5NnAta1RMZzhVOWpDY05xV3ppTWlXVW9DWjB3X1RVT3BabmtzOTVMWk1WT25LenJlNGtObHFGZUJ3azhpT3JWWVJVQ1otS19QcG43c2tURzNlaHZaZUtXX1R1UXgtWkE1YXhLblQ1aUpBbE9faDlXaEloNFBfcXVmV1dGVlZqN05lUW43c0JTNWFNREdMS3dwdEJBYkJtN2hWdl9HSHZHaXdHMV9JNzFmcWJNVXJNTw?oc=5"
+      },
+      {
+        "src": "Inside Politic",
+        "h": "Mashaba hits the ground running with Jozi Water and City Power visits",
+        "d": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMjVqemNhVVpyOXZmMjFlSThVYzl0R25BSFo3aThacC1jcV9Vb3RnNTVKQk9JcjNBYmZGaVJCRGRpRk03VnNsZV9NLWR5NmFEcmFFSk9TWDlUczZ3VlBpRTBDaG1LUzZGTC05bVFUZU00Z3RZUmluX21NUExFM0tjTVBPTDhRQnFtWGFya2dueTgxZm5tME9HTFRXMEQzNW8?oc=5"
+      },
+      {
+        "src": "dailynews.co.za",
+        "h": "Johannesburg councillors to elect mayor and other office-bearers on Friday",
+        "d": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56QkVRbG1GSUpHVlJVNkV3MzZQeTdrWVZ0d212c00zaXNzVVFaQmhDd1N4REpubU9aZDdQeDl0d01DYk44TUl2YWNIdnlUVXZ2aVlTS0dtd1FOME1HeV82dzN4dk5nV3VKaENTUWVnNVpjQQ?oc=5"
       }
     ],
     "councils": [
@@ -4528,6 +4566,12 @@
         "h": "MK Party rules out working with DA as Mpofu mocks party for ‘acting like they've just won the school prize’",
         "d": "2026-11-29",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLUZnS0N4R2o5Uy1Za2w1bXN1VDMzMEg1X3haekdGRGpKNDVJcE5vUU9LYV9keFFkcjRhRVBzMl9JMkVDVTRyV1NGbmNNOHNtWVhfeWRkUVBMY0F5bGJpY2FLelRBako0NjdBMDRrb2l5RmlEM3NCLVpnU2F4XzNIczZlWHBMNUVnQm5QSlYxZ1FxTEZibzRhd3lZcTR1R09iSXhPTlJTZElqRFZtVXlpeWU3am03N3FKNzJIeGRYR3A2LUZzeFRTcGdTZXBwMkZZLVMxSVgtOHZ1MHJwOE05Y1RR?oc=5"
+      },
+      {
+        "src": "IOL",
+        "h": "DA, MK Party to hold second meeting on coalition talks",
+        "d": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVROVEpDVENKZFVZdjljQUFpYklnVzVwYW1na1VGaG82Tl9tRFA0MHpIV3lEbjBPOFhkUm5HdlZLdDdsY2JSdFpiaHdLZ1RYcWtQcm14cmVXUnI3NGxVSlUzck1EUWxJSGRmdlhKNEJkY3h0WW5WUDFIWmNZY2NLakoxbVFjR0xwOHVyUGU0TlJZZHN4bUNtcDBpcXJpdWhUTUJMY2hLdlZtZlhV?oc=5"
       }
     ],
     "anc-metros": [
@@ -6831,6 +6875,12 @@
           "h": "WATCH | Ekurhuleni waste workers protest over salary delays as councillors prepare to elect new leadership",
           "d": "2026-11-28",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd2pWekxFVnZ3NU5OcjdPTXpNRzhWMmpxSm04YzRpVlp0TU9pQmJUdzhTb29DN1p0bzVfLTZMalBIVF90QmlTYXJUUENNcW5nSklEelU2YnNna1FsVHZVVF9DMTA3enNBaE9OZHpHbkJWa21aV2hpNkFfVWc5S0otVElLaFFaQVFPUnp1aGpjYjZVbGRieHR6cEhITGRISWU2a1F5ZE45djZKNWJwemE5Qy0wV2VtcGE0Z3hCVGltVElfTzcxdUFBdVF6b1k2UW9GWjlLNENIMFYyN256YUkxV3RPM1pLYXhSdWJ5RXBnZw?oc=5"
+        },
+        {
+          "src": "Cape Times",
+          "h": "Ekurhuleni council to elect new ANC mayor amid postponement due to coalition talks",
+          "d": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTl82bVFNenVjLXRfSGRnbTJkN1d1SFo4Q2lMaGVYR2NSVXljYms1cUlpU3BXS0hsQWtNU3FsaXM1TV9BNWdnN2pjbEc5RkRhdWZnOWdIYnM0cWlIVE9kVy1qNy1Fc0lXNmxrSHZlb0VmeVloQXFiZWxSVWxFYVQ4Z3lmZHZER3VWVmx3RmEyQV9RWkJGdmZqX0FwdjB3ZDItUW9wNjhvUXoyNEJVWS1FRWJOUlZaSGJtVlZsOWp5WE4zcWw2STdWeS1ISEs?oc=5"
         }
       ],
       "sec": [
@@ -9201,6 +9251,13 @@
     "c67393dff870",
     "2d5e51ba62da",
     "1a9ae01f4257",
-    "88028842f704"
+    "88028842f704",
+    "e04187f75ef9",
+    "9d880ae50ecd",
+    "1a0bbf6163bb",
+    "f69820944bb7",
+    "aa1bfb33d7f7",
+    "80e0d4a4c14b",
+    "194e2e2b6fbc"
   ]
 }
