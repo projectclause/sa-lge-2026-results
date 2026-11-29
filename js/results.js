@@ -107,6 +107,7 @@ const HEADLINES = {
   CPT: ["Geordin Hill\u2011Lewis", "re\u2011elected Mayor of Cape Town", "The DA won Cape Town outright: 133 of 235 council seats."],
   JHB: ["Herman Mashaba", "expected to be elected Mayor of Johannesburg", "ActionSA\u2019s Herman Mashaba is expected to be elected by the new council under a coalition deal."],
       TSH: ["Nasiphi Moya", "re\u2011elected Mayor of Tshwane", "ActionSA’s Nasiphi Moya was re-elected Mayor of Tshwane (Pretoria) by the new council on 26 November, under a deal with the ANC, the EFF and MK."],
+  MAN: ["Vumile Nikelo", "elected Mayor of Mangaung", "The ANC’s Vumile Nikelo was elected Executive Mayor of Mangaung by the new council, Central News reported on 29 November, as the metro enters its first coalition government."],
   EKU: ["Mziyanda Mketsu", "elected Mayor of Ekurhuleni", "The ANC’s Mziyanda Mketsu was elected Mayor of Ekurhuleni by the new council on Friday, 27 November, under a deal with ActionSA, the EFF, MK and the SACP."]
 };
 const hl = document.querySelector(".rs-headline"), H = BREAKING || (code === "JHB" && JHB_NOW) || HEADLINES[code];
