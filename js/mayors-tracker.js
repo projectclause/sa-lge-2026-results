@@ -54,6 +54,8 @@
           // tap a card to open the list of articles about them, newest first
           return mine.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(mine)}</details>` : `<div class="pr-pres">${card}</div>`; }).join("")}</div>`;
       // former presidents: their own articles live only in each card's drop-down (not in the stories or report counts)
+      // the mayors' teams (for now Johannesburg): photo, name and role, no article list
+      const team = D.team && (D.team.people || []).length ? `<h3 class="pl-sh pr-keyh">${esc(D.team.title)} <span class="pl-covn">${esc(D.team.note || "")}</span></h3><div class="pr-people pr-mayors pr-team">${D.team.people.map((x) => `<div class="pr-pres">${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}${x.party ? ` · ${esc(x.party)}` : ""}</span></span></div>`).join("")}</div>` : "";
       const former = "" && (D.former || []).length ? `<h3 class="pl-sh pr-keyh">Former presidents</h3><div class="pr-people pr-former">${D.former.map((x) => {
         const arts = (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) }));
         const last = arts.map((a) => a.t).sort().pop();
@@ -70,9 +72,9 @@
           <h2>${esc(lead.h)}</h2>
           <p class="pl-dek">${esc(lead.dek)}</p>
           <section class="pl-brief"><h2>In brief</h2>${brief(lead)}</section>
-          ${people}${former}
+          ${people}${team}${former}
           <h3 class="pl-sh pr-sh">Coverage</h3>${cov(lead.rs)}
-        </article>` : `${people}${former}<p class="po-note">No reports in this view yet.</p>`}
+        </article>` : `${people}${team}${former}<p class="po-note">No reports in this view yet.</p>`}
         ${voices(s)}
         ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story" data-st="${esc(st.id)}"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs)}</details>`).join("")}</section>` : ""}
         <section class="pl-sec"><h3 class="pl-sh">All reports <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps)}</section>`;
