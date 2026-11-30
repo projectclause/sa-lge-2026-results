@@ -85,3 +85,6 @@
   .po-chipw .po-chips button { flex: none; scroll-snap-align: start; white-space: nowrap; }
   .po-chipw::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 40px; pointer-events: none; background: linear-gradient(to right, rgba(255,255,255,0), #fff 85%); }
 }
+/* each party's final result as a grey line across the polls-over-time chart */
+.po-lfinal { stroke: #b9b9b9; stroke-width: 1.5; stroke-dasharray: 6 4; }
+.po-lfin-k { display: inline-block; width: 18px; height: 0; border-top: 2px dashed #b9b9b9; vertical-align: middle; margin-right: 6px; }
