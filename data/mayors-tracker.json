@@ -1668,13 +1668,352 @@
   ],
   "voices_note": "Journalists with an article naming a metro mayor in the last 7 days, from their own outlet, newest first. Shared headlines are credited by the Coalitions Tracker byline, or dropped.",
   "team": {
-    "title": "Mashaba’s team",
-    "note": "Johannesburg",
+    "title": "Mashaba’s mayoral committee",
+    "note": "Johannesburg · three posts still to be filled",
     "people": [
       {
+        "k": "thapelo-radebe",
+        "n": "Cllr Thapelo Radebe",
+        "role": "Deputy Mayor and MMC for Finance",
+        "party": "ANC",
+        "img": "assets/mayors/johannesburg/thapelo-radebe.jpg",
+        "arts": [
+          {
+            "h": "Mashaba names mayoral committee, but where are the ANC's nominees?",
+            "src": "Jacaranda FM",
+            "t": "2026-11-30T16:48:00Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPakpmblFDNFFyenRnTzNtZEwzamk3LWRyR2JTd1gwZzVHaC1TZy15SER0dm1WNTlQLUZEZXNsNXMwUjNaNFdYZ2xWUzRNSEE4ZFdfOUh0aTNIVF91amZ5MThlVXZpTU12bk9URlN5Znh6WndLdzY3cEpKMDE2N0p3Q1RxdGQwSkhGbmRVclhpWV9pcnlOdGp6Vw?oc=5",
+            "logo": "jacarandafm"
+          },
+          {
+            "h": "New Joburg finance MMC Radebe vows to tackle water losses, boost revenue collection",
+            "src": "EWN",
+            "t": "2026-11-30T16:30:00Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnR1Tmc2VER4OUQwVmVCZ1o1eDFCQ0IyNTlUY3kxYUUwWDhOZTJ0aG81RURta3VGWGxPbjhHMkRWZGh1dXM4anU4SU9DZ0QzTFQ2R0h1aG8yNFF6ODVHb3Uya1E3cHgxTUNRN1BFNWxpV2hkQTU4UzgxMVpWWXdheHp6VF9OU1pPWS1xMWxnZS1EejNMZ0Q1bFFoNHlOVEVUdlZpaFZFc24wWHY3Qkk5akRwaHNMUQ?oc=5",
+            "logo": "ewn"
+          },
+          {
+            "h": "Here’s who Mashaba has appointed as MMCs to turn Joburg around",
+            "src": "The Citizen",
+            "t": "2026-11-30T16:13:39Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUTY0NWQzSlFuY01QeE5VU2RTQ1ZFeDN5TFd6aEZZN2RHbWNJNDZwUlhsQnRfdE5zVkRYU3pVbnF1enlKXzMwV055YXUzYUlrY3FKZldHYy1RMjFPQzNsNEFrTGdadmFQeG85N052UGhOdmd6c3AzYmw3QUo3a0pvSzdwOTNXZFdBRV9HWVpLSnE2aDNsTEU0S253ZGxCNVdmT015Vk83dkg5Z3RUd3pZaWlFT3hwVFAtcXc?oc=5",
+            "logo": "citizen"
+          },
+          {
+            "h": "Mashaba unveils partial Johannesburg Mayoral Committee, prioritises water and finances",
+            "src": "Inside Politic",
+            "t": "2026-11-30T15:52:23Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVdTd1ROWGE3bWs3aF9DUDE2X2hTdWoyc1hoQ2JtZFdsS1Q2UlFHc1I4bkxuV1g0TGhHV3o3bmVHYzQ2bmFCdHNDTHFFaGcxZTU4SW5NbUw0Y1JUX1g5cThGNGlnMER4SFVBN0ZRZWRqLTRwZElqcTFmWVF6WTB3WmNSVWROMDBMUDRicUpDVUlDVGJLMHI0NnBIaHpZd2I0NzZsNk03TnkxWDEtZEYxRnV6NWI?oc=5",
+            "logo": "insidepolitics"
+          },
+          {
+            "h": "Mashaba announces MMCs though ‘complex coalitions’ delay finalisation",
+            "src": "SABC News",
+            "t": "2026-11-30T15:43:07Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVd2RzlKdHBCb1hWNEpHYnV2TEluczd4aktqTTJ5Y09mb3luVkpWV2hjaE9lVTl3Y2JSWXdvNmJlWEJjQ1ZtaGdjRjRmcy14TzREWV9TSE4yblhwM0xWMlI1eWQ5NnhLNzVydUExWDZVRXJrNXp5N0FWMlVpZ29fN1BfcWVsd1ZUakxTLXY5WWMydWF1R0xwSU1YZER6WkpOVnp6eA?oc=5",
+            "logo": "sabcnews"
+          },
+          {
+            "h": "New era for Joburg as Mashaba names mayoral team to run city",
+            "src": "eNCA",
+            "t": "2026-11-30T15:29:17Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbm5FeW5xRENBVzFRajR6a3FyQWZYR0pvSGdQRkoyOGlnMXBNOGN5al9VWEtoLVpBTXo1eVY2ZDAxZC03MlVFQzdRR1IzMGtCSmFlWnpNellCa0VTWVh1QnZMUzFwUGRKN0pPWVVENWpwQXVVZHhna3d1UjF2eDREbEl4dWxBLW1wNmpOOWZ6SXdGdw?oc=5",
+            "logo": "enca"
+          },
+          {
+            "h": "Mashaba announces his mayoral committee members",
+            "src": "TimesLIVE",
+            "t": "2026-11-30T14:17:27Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTdVWlk2VTBuNHNob2k1Q0F4Q1VvNUljZlBBdHF3eXgwZVBxbkE1QzRhdjVEZ29xMS1TYTVBMmh2aEc2VmcyOUtZOGx6UTk2cGV5OUtLU3Nlb2xITGN5RHYyamdQeFhXTXRxOGdLWnUwYVpJUmRFX2JSOVJMU2NYSTBOZ3EwWERuLS1faEZTXzE0QnJFZWhSRk1IS0E?oc=5",
+            "logo": "timeslive"
+          },
+          {
+            "h": "Johannesburg leaders inspect Commando system water upgrades",
+            "src": "The Citizen",
+            "t": "2026-11-30T08:53:34Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSUV3NlpzSDVzeFNWZFIyUUJKTlhxS2RPWWNDTWdwUE94OWkxVnc0NEYyR2lpX2NMS3FqWFhJQlFDNVI4bGpDSG4zWkdYdmRQZDh2ajhEeU5LUTZfY2ttNEoySmJZbjM2Y3ZpTkUtME5RRjI2MWtzR2tlMV9RNGZHdlZ2Vi1sNWwydTJ0ajVqN0NEWlF4Y0pjeGptQ09iZkpsSWxYdVd5Ml96bTRTLUxqSHlnQkhnZHdJeEppZTRVUnplWDF5ZGQ0OGhEWjFBUVB5STVFTERySW9sdTZrWnI5V0trNA?oc=5",
+            "logo": "citizen"
+          },
+          {
+            "h": "New Joburg Mayor Herman Mashaba set to unveil his executive",
+            "src": "EWN",
+            "t": "2026-11-30T03:54:56Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFlodUJhbk1aNUc2T0NmVEtHX3duM0hQdUtjUUpqMWwxVG9iTHYwMjdHN21KREFqR0hLV0pxaDFxRW5rblZ0T3Bsa29ybmsxQmFtZVBSb0RLajFuUW5iaTlCaWFaVE1oaWsxYmlZajBpdFVLOGtTZmtWb2VxY1Q2OG9sZnVXN1UweHhsR29Hb1BySGNNbjRz?oc=5",
+            "logo": "ewn"
+          },
+          {
+            "h": "Mashaba spends first Sunday as Joburg mayor touring water and electricity infrastructure",
+            "src": "News24",
+            "t": "2026-11-29T17:59:09Z",
+            "d": "2026-11-29",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeHZzcHpFbkZVM1FIdlhKYjhHNlk3ajNZTEVsSXZ5S2hnUDhHZjZNYkNMU1U5ZE5BQllJNFJsWl81ZmhBQ1pkWG55Ry1rZzFuTlpGUy01Q1BSMjQyYTB2cjBUZzJBemZZX2dld2Q1Nmd5Uk1TdGJpX3Q4c2lSQWxCT0lTMzlNblhWekRuZjZ4eXU5WmxDXzhsYi1HNUNLajh3ZHNqRmp2bVVFRkxkU1pwQnBLM3lCdlBsQW5GNEFacHVVVlB4S1RaaGNyZU4zVlU?oc=5",
+            "logo": "news24"
+          },
+          {
+            "h": "Mashaba moves to tackle water, electricity and service delivery crises in Johannesburg",
+            "src": "Jacaranda FM",
+            "t": "2026-11-29T14:02:00Z",
+            "d": "2026-11-29",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZi12a0NmclFKdTkzdjZCbW9LYm0tZVplQVo3ek41SGYxb0pvdzdzOUZDc0ktR2ZlaFdqU1FSc1RPOU5uV0xDNGRSRk5HcmgyWk5hMmtRS3F4eDczX1FQVVBpMjZPWGlRZk13N2xzd3E3bTFHamxNY0VNZzZrWkwxR1BiVWNuQ09sT0FobGtMa2o0Mm5BN1RB?oc=5",
+            "logo": "jacarandafm"
+          },
+          {
+            "h": "Mashaba wants destruction of govt infrastructure to be treated as ‘treason’",
+            "src": "EWN",
+            "t": "2026-11-29T13:38:54Z",
+            "d": "2026-11-29",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjBBVGVUMFZJX1hQWTczc29VSktnMHJaaUJkdks3UkxILTd0R05ONFJfbktyS2hsQ1YwTS1TcUtvRXpBWUlvMzRFUklEUHphbnZhTnZrTW03WjNzZGZCX0lxRGhDQ3FaRkFnaWNFVUJoTTNmRHd1eGhKMGcwVl8ybm01QkFQVEJ4ZFB4ZUhYQm5Eb0RSeGMtUzFEckpHZEo3LUFJc0tOenFsQQ?oc=5",
+            "logo": "ewn"
+          },
+          {
+            "h": "Jozi mayor hits the ground running!",
+            "src": "Daily Sun",
+            "t": "2026-11-29T13:00:00Z",
+            "d": "2026-11-29",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kbmJ5RzdyenR3bVdKbTVHYTNDVGI3UXRQQWxrVXdsNFRiQ2tFbTZMc2Zjck4tMVlXdU5vZG15Uldfb0pBQ0RSQVRUVXg1dkFXS0NKR3I3cXZUNDF1Sk5FT3k5M29DRlhoLXlZR2RJMGE1UHNQbzZBVjRtTQ?oc=5",
+            "logo": "dailysun"
+          },
+          {
+            "h": "Mashaba’s water oversight visit puts focus on projects to end Jozi water crisis",
+            "src": "Inside Metros",
+            "t": "2026-11-29T09:32:38Z",
+            "d": "2026-11-29",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbnNENGFRQ1hrVFF2Si1PbzgyS1BfSlBtcGRuN2VjSTFsSzJqUDg2ZFNjUzlGSk1aVG5EY2tVbDlWanZUU3kzazAxTnl3Y1ZOMzA3dFJac0p4MWNMajNwOEJzMG1PS1NhNkFvdzIyVjFMUG10R0JMUDBmVGFCMUZMN2Q3eWdRQWh6aHhVcGIzZ0pkVGRlUEpKRGxScVlwcFI0NTB0LVB5WWV0Q1paTFFPblpaX0R1UkNI?oc=5",
+            "logo": null
+          },
+          {
+            "h": "Mashaba to prioritise protection of Joburg’s infrastructure",
+            "src": "SABC News",
+            "t": "2026-11-29T08:14:15Z",
+            "d": "2026-11-29",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUDhCOU9OTlUwY2FHaklTT0V0Tlkwa2RoUzFpOUh4V3RzTW5Ya1Q3TjJKZnBxd2NmS29zN3BZZHY0OV9HQno2aUM0YzExU2I5bWhUamlXdU9LQTd6OFMtdEpZX3FISnp4NVFzOUJuemJhN1ZfZjgzblVhdmFjb3h2T0tGMVZSRG9jb0F2SndfY2VXT0M2SFM5cUxaaXRVT0cxQU1n?oc=5",
+            "logo": "sabcnews"
+          },
+          {
+            "h": "Mashaba hits the ground running with Jozi Water and City Power visits",
+            "src": "Inside Politic",
+            "t": "2026-11-29T04:00:00Z",
+            "d": "2026-11-29",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMjVqemNhVVpyOXZmMjFlSThVYzl0R25BSFo3aThacC1jcV9Vb3RnNTVKQk9JcjNBYmZGaVJCRGRpRk03VnNsZV9NLWR5NmFEcmFFSk9TWDlUczZ3VlBpRTBDaG1LUzZGTC05bVFUZU00Z3RZUmluX21NUExFM0tjTVBPTDhRQnFtWGFya2dueTgxZm5tME9HTFRXMEQzNW8?oc=5",
+            "logo": "insidepolitics"
+          },
+          {
+            "h": "Mashaba moves to assess Joburg’s power and water crisis",
+            "src": "SABC News",
+            "t": "2026-11-28T16:24:20Z",
+            "d": "2026-11-28",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSmVfUkJ0SzRBcEo0ZWZ1Z050enNmY2dZWk5jUEJtSGRMQk45am9FSklUTjB3RFNWYWdUcmpCcGU5aFc4ajlNajZKeGV1R2QyRUNqaUpWVk1KbjBiTWRjbkY4LVJWYkZUY0FoWU54T0E0Y2tNYnJLUGRFMHZwalN4cmxoY082YUhPVkJSQWkwVkNfMU0?oc=5",
+            "logo": "sabcnews"
+          },
+          {
+            "h": "Mashaba starts Jozi turnaround with city manager meeting",
+            "src": "Inside Metros",
+            "t": "2026-11-28T13:51:33Z",
+            "d": "2026-11-28",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWGk1VGJaZDlTcXZ3bWhfNnpEZW5WU2dLNmhRdXp0cmdWYXNOZVJ5a29mOUxFdllkdmFsUDNiTHVPYTd3N3AwcW5tSGxDZG5aWG1tcWNBYjZpYWZWSVU0SXc0WExlSjZGMGxzeU9oeEh4dm5RZkVUN3dESkpwM0cya0RMOVM2M0NmWFcxQ3dfNTBEb2RlUFdnMWNYRQ?oc=5",
+            "logo": null
+          },
+          {
+            "h": "Mashaba summons Joburg Water and City Power bosses in first act as Joburg mayor",
+            "src": "News24",
+            "t": "2026-11-28T13:42:50Z",
+            "d": "2026-11-28",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMU9TMzBrVUhFMkJSdTlUVWJ1dGtYa3htdUhOSkFUVnEzQ1loeXZLVjN0T3RXdXNTbTEyODcyckdnV0ZmSnhKY2JvR3o5WTRVRXp6UHFYU3RSdVB1OC04djFXSi1HNzhwemZQUkZfYW1tb0RIcE5rYnNnR3FTeHpIcEJwUFJRdjJaOWxPd1NTVEhfLXI3dUlwclREdjBXZHJfaEgtMTkxczhhREhRenY0TEZReElqOGpFamhDN3prWXExMlE?oc=5",
+            "logo": "news24"
+          },
+          {
+            "h": "‘A Walk in the Night’ to remember enslaved people in Cape Town",
+            "src": "IOL",
+            "t": "2026-11-28T06:00:00Z",
+            "d": "2026-11-28",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOW52Sm0wR2JYY2ZWeDFFczJyMUxYZDBYZXlmTVo3TFZHa2lkdkFTY2dJcGluV25UZUFEV2lJcHV5S2E4aXVmVHBRUkNxc24xX0pFRmZaNzc0dWxXTXNYc2JQb2R6N1VUajFaTGV6b3FhRm10TEkwNEdJQk44bHB1MFF1QUxmaHRrMzVhWTVrOC1kZWZOQ2JYWENtZHN4VzZVaDB1T1BsMzNDeVds?oc=5",
+            "logo": "iol"
+          },
+          {
+            "h": "ANC’s Thapelo Radebe elected Johannesburg deputy mayor",
+            "src": "IOL",
+            "t": "2026-11-27T19:24:29Z",
+            "d": "2026-11-27",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU5LYnhQVjZXSUxUcmVMMzEwcy1VVGctZHQ0dnpvdkpBTmxXajFJdWMzQXJsZVJCQkE0SmlxSEg5elAxcGpuOF9fYk14ZGx1a3ZyMTFhYkdwTUtqLVBWd2o1b3pxamM4Y2dPOGU0U1FPaURHeHhObmRLcFZJdHFxc0RNS1JxbklaQTVPTG0zZlZVUTlWLWxlQk9CdXRUdw?oc=5",
+            "logo": "iol"
+          },
+          {
+            "h": "ANC to get three of the four top jobs in Johannesburg council",
+            "src": "Mail & Guardian",
+            "t": "2026-11-27T11:22:14Z",
+            "d": "2026-11-27",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3ROYkU3eERzbkZqMm1hSVpmcklOYjVBdTRhS3hscFdpREhpTXI0Y1ZKeUtDTVZfSzJWMDg5UzVkMHlFcDJUaXhGTjZBOGRCa1NFeUU5aFYyZXY3LXVINHliWnE4ODlXVktVNnpLdl9EQUlER3ZQbnJpSU9rWm5ERnBDX1RKWXI1TFVzd1FRc3FRTXZZYjg0V2xaZGdRSERr?oc=5",
+            "logo": null
+          },
+          {
+            "h": "Breaking: ANC’s Nomoya Mnisi and Thapelo Radebe among names discussed for Johannesburg deputy mayor post",
+            "src": "Mail & Guardian",
+            "t": "2026-11-27T07:36:45Z",
+            "d": "2026-11-27",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYUJ1VGZyeHJwUGp6WjF5WFBXLS1RaVkwOGllaHlzRGpPZUx1aFB3YWg1YWF2Q3p1bEFBUXMwU1IwU0loV21VNzRoZU1TbExyWjNGcWJ0OFVNaGRSRXJQc0NzWWw5cksyNXlNaHNIOFVFbWk2blRtd2tHWm1jRDhqOHFVYWoyQlo3OThnd0xOOHJtRmJBbkVLSi1yaEw3al85am5WdlRDazIwdFV6Q1pUMHJxNE51VkVaaDc4M01JUFotTXZtS2d2bVhvRjVJT3V5a3QtbkEtNlJBT3VPc1FaSEk1djc?oc=5",
+            "logo": null
+          },
+          {
+            "h": "Decision day for eThekwini: Councillors return to elect Mayor as CoGTA deadline looms",
+            "src": "IOL",
+            "t": "2026-11-27T04:33:28Z",
+            "d": "2026-11-27",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFVBQjNVX016R3FwRHJxNlRJcVJYOGZCR3FQcDQzaE1SSGp2d1VFRWZ2bWFmaExvMGxFSWdrMGZZTF84aXVZWU1qaW5WRXZTV3dpTlF1UE95dDhoT3lrNnAtbHM4ZElKNTJ5ZlFwWHBrUGRjQVMxTFFRUWYwNW5IZGtpQ1hVaGpodXRmZGJKUlA0Vl9OaERHMkMxZlpMdTBsS2RmM1JEYTk3RjY3NF9HNTE2WEt1dnJDMC1fbTlYbjFTWUJWS1FB?oc=5",
+            "logo": "iol"
+          }
+        ]
+      },
+      {
+        "k": "marcel-coutriers",
+        "n": "Cllr Marcel Coutriers",
+        "role": "MMC for Public Safety",
+        "party": "",
+        "img": "assets/mayors/johannesburg/marcel-coutriers.jpg",
+        "arts": [
+          {
+            "h": "Herman Mashaba names seven Johannesburg MMCs, leaves three posts vacant",
+            "src": "Sunday Independent",
+            "t": "2026-11-30T17:06:14Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdE1aZTRseTRKNVBMc29BSHA0b3BhREtCVU9TQmZqeURVRUoyWmQzNmc0WHFMZFAtamxfUURzQTNxMkFLck9QS0tHcVVCbHEtNFMyejljQ25nZi0tdTVjaTN3Q0JsQk5fMFVtZDI4OG16UkhZb0VGTnVCSUpyTXdzR3JZT3ctUnl2RFBPa2VlejA4aWdmZjNCQzZaSGdFNGk0V3BySEJYRWFKM2psQUJ2WnR1MkdwV1BSSU93?oc=5",
+            "logo": null
+          },
+          {
+            "h": "Mashaba names mayoral committee, but where are the ANC's nominees?",
+            "src": "Jacaranda FM",
+            "t": "2026-11-30T16:48:00Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPakpmblFDNFFyenRnTzNtZEwzamk3LWRyR2JTd1gwZzVHaC1TZy15SER0dm1WNTlQLUZEZXNsNXMwUjNaNFdYZ2xWUzRNSEE4ZFdfOUh0aTNIVF91amZ5MThlVXZpTU12bk9URlN5Znh6WndLdzY3cEpKMDE2N0p3Q1RxdGQwSkhGbmRVclhpWV9pcnlOdGp6Vw?oc=5",
+            "logo": "jacarandafm"
+          },
+          {
+            "h": "Joburg mayor Mashaba urges accountability as new committee named",
+            "src": "Business Day",
+            "t": "2026-11-30T16:45:00Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFFSNm9KLTY1bU5Za2dzRDM3RVpWRmwydzdrMy1uX2xGcGVDRU0tV0t4S0VPLVhnYlgtdXBuMFUtTWxKVXhMa2xDQkFIbWcyT1F2eE9Zdk9oSnRJOXJ4UVcwcTVCYW1oWno4RzlDeFJRZjVGSGpZcUFZRWxlQk9KWm0xdkFIOXJSb0dxSlRQUTl4ampGSlRwamJMY21TT1JjdTFKV09rUUFoenNDLVpwcQ?oc=5",
+            "logo": "businessday"
+          },
+          {
+            "h": "Mashaba leaves three MMC posts vacant as ANC fails to submit nominees for Joburg executive",
+            "src": "yfm.co.za",
+            "t": "2026-11-30T16:34:45Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUE1OcXVrRE1xUWUzbk0yQUpGZXRya3dwY3FlYmxpTW1UaEVKUzdxVTlqTm84U1ltVEVlZDNlWHhqUFNMR3FjVzBfSVNla0E5SXBXUmdaeWdoOGUtQWcwelVVRDNPVi1fd0VaTDFlMkN6Z3ZzSXFBUHlFZ1k3cnBESFRGemU4Y1ZTT2d2RWxXU3cyQjBUQVVlWmdMR29SZTlRWTM3dmVzMkp4Z2xHQ3BidjIydmdySk5UVHo5Vlp4dl9mQQ?oc=5",
+            "logo": null
+          },
+          {
+            "h": "Here’s who Mashaba has appointed as MMCs to turn Joburg around",
+            "src": "The Citizen",
+            "t": "2026-11-30T16:13:39Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUTY0NWQzSlFuY01QeE5VU2RTQ1ZFeDN5TFd6aEZZN2RHbWNJNDZwUlhsQnRfdE5zVkRYU3pVbnF1enlKXzMwV055YXUzYUlrY3FKZldHYy1RMjFPQzNsNEFrTGdadmFQeG85N052UGhOdmd6c3AzYmw3QUo3a0pvSzdwOTNXZFdBRV9HWVpLSnE2aDNsTEU0S253ZGxCNVdmT015Vk83dkg5Z3RUd3pZaWlFT3hwVFAtcXc?oc=5",
+            "logo": "citizen"
+          },
+          {
+            "h": "Mashaba announces MMCs though ‘complex coalitions’ delay finalisation",
+            "src": "SABC News",
+            "t": "2026-11-30T15:43:07Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVd2RzlKdHBCb1hWNEpHYnV2TEluczd4aktqTTJ5Y09mb3luVkpWV2hjaE9lVTl3Y2JSWXdvNmJlWEJjQ1ZtaGdjRjRmcy14TzREWV9TSE4yblhwM0xWMlI1eWQ5NnhLNzVydUExWDZVRXJrNXp5N0FWMlVpZ29fN1BfcWVsd1ZUakxTLXY5WWMydWF1R0xwSU1YZER6WkpOVnp6eA?oc=5",
+            "logo": "sabcnews"
+          },
+          {
+            "h": "Mashaba names first Joburg mayoral committee, but ANC names still outstanding",
+            "src": "thenational.co.za",
+            "t": "2026-11-30T15:31:55Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenR6N3loUURabmwxN1Radlc4VEtTb09TNGdwYnRoRnY3YlVNaTVCMGVIdC1OUzE4bDdua2haQ2VCNE45am4tYnFWQVhDZ2RHSFlxTjE5dnhRcVN2dWhnTlV1QS11QkwxVzJ4WWYyU255MGlOc0dMZXBLTE8xbHlHaDFhU1o3YWRpX2VHcEJXX3htQjZFVmNjcFYxa2FRR0ZOMXRiMHpyUC1oYjdYYkFDR0xLeUpZUEd0Sm1n?oc=5",
+            "logo": "thenational"
+          },
+          {
+            "h": "New era for Joburg as Mashaba names mayoral team to run city",
+            "src": "eNCA",
+            "t": "2026-11-30T15:29:17Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbm5FeW5xRENBVzFRajR6a3FyQWZYR0pvSGdQRkoyOGlnMXBNOGN5al9VWEtoLVpBTXo1eVY2ZDAxZC03MlVFQzdRR1IzMGtCSmFlWnpNellCa0VTWVh1QnZMUzFwUGRKN0pPWVVENWpwQXVVZHhna3d1UjF2eDREbEl4dWxBLW1wNmpOOWZ6SXdGdw?oc=5",
+            "logo": "enca"
+          }
+        ]
+      },
+      {
+        "k": "nandi-ndaba",
+        "n": "Cllr Nandi Ndaba",
+        "role": "MMC for Group Corporate and Shared Services",
+        "party": "",
+        "img": "assets/mayors-tracker/nandi-ndaba.webp",
+        "arts": [
+          {
+            "h": "Mashaba names mayoral committee, but where are the ANC's nominees?",
+            "src": "Jacaranda FM",
+            "t": "2026-11-30T16:48:00Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPakpmblFDNFFyenRnTzNtZEwzamk3LWRyR2JTd1gwZzVHaC1TZy15SER0dm1WNTlQLUZEZXNsNXMwUjNaNFdYZ2xWUzRNSEE4ZFdfOUh0aTNIVF91amZ5MThlVXZpTU12bk9URlN5Znh6WndLdzY3cEpKMDE2N0p3Q1RxdGQwSkhGbmRVclhpWV9pcnlOdGp6Vw?oc=5",
+            "logo": "jacarandafm"
+          },
+          {
+            "h": "Joburg mayor Mashaba urges accountability as new committee named",
+            "src": "Business Day",
+            "t": "2026-11-30T16:45:00Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFFSNm9KLTY1bU5Za2dzRDM3RVpWRmwydzdrMy1uX2xGcGVDRU0tV0t4S0VPLVhnYlgtdXBuMFUtTWxKVXhMa2xDQkFIbWcyT1F2eE9Zdk9oSnRJOXJ4UVcwcTVCYW1oWno4RzlDeFJRZjVGSGpZcUFZRWxlQk9KWm0xdkFIOXJSb0dxSlRQUTl4ampGSlRwamJMY21TT1JjdTFKV09rUUFoenNDLVpwcQ?oc=5",
+            "logo": "businessday"
+          },
+          {
+            "h": "Mashaba announces MMCs though ‘complex coalitions’ delay finalisation",
+            "src": "SABC News",
+            "t": "2026-11-30T15:43:07Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVd2RzlKdHBCb1hWNEpHYnV2TEluczd4aktqTTJ5Y09mb3luVkpWV2hjaE9lVTl3Y2JSWXdvNmJlWEJjQ1ZtaGdjRjRmcy14TzREWV9TSE4yblhwM0xWMlI1eWQ5NnhLNzVydUExWDZVRXJrNXp5N0FWMlVpZ29fN1BfcWVsd1ZUakxTLXY5WWMydWF1R0xwSU1YZER6WkpOVnp6eA?oc=5",
+            "logo": "sabcnews"
+          },
+          {
+            "h": "Herman Mashaba unveils 6 new Joburg MMCs",
+            "src": "EWN",
+            "t": "2026-11-30T15:35:25Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43QlRMU0k5ZEEzejJHYVlsdWY5LXFwUGR1WXl2eGl6amJPNlBwWlI4Yl8wWGtRcENhcjNQM3lPZjE3MmhLSGZGRmtfLWdKdDFfYU00eTVyR2ltOGVFV21oeUNsdEJaUnpVa1AyQnRzYWdKTjhPWTJXUXR4T2Fidw?oc=5",
+            "logo": "ewn"
+          },
+          {
+            "h": "Mashaba names first Joburg mayoral committee, but ANC names still outstanding",
+            "src": "thenational.co.za",
+            "t": "2026-11-30T15:31:55Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenR6N3loUURabmwxN1Radlc4VEtTb09TNGdwYnRoRnY3YlVNaTVCMGVIdC1OUzE4bDdua2haQ2VCNE45am4tYnFWQVhDZ2RHSFlxTjE5dnhRcVN2dWhnTlV1QS11QkwxVzJ4WWYyU255MGlOc0dMZXBLTE8xbHlHaDFhU1o3YWRpX2VHcEJXX3htQjZFVmNjcFYxa2FRR0ZOMXRiMHpyUC1oYjdYYkFDR0xLeUpZUEd0Sm1n?oc=5",
+            "logo": "thenational"
+          },
+          {
+            "h": "New era for Joburg as Mashaba names mayoral team to run city",
+            "src": "eNCA",
+            "t": "2026-11-30T15:29:17Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbm5FeW5xRENBVzFRajR6a3FyQWZYR0pvSGdQRkoyOGlnMXBNOGN5al9VWEtoLVpBTXo1eVY2ZDAxZC03MlVFQzdRR1IzMGtCSmFlWnpNellCa0VTWVh1QnZMUzFwUGRKN0pPWVVENWpwQXVVZHhna3d1UjF2eDREbEl4dWxBLW1wNmpOOWZ6SXdGdw?oc=5",
+            "logo": "enca"
+          },
+          {
+            "h": "Mashaba announces his mayoral committee members",
+            "src": "Business Day",
+            "t": "2026-11-30T14:17:27Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmVYNDJrRl8yWHQ4aFhfb1BKenVxU2lBTjNOVW80OXFUeVpDMkhyZG5SNHRwY2J4eDRjZUVodTVvTDdEcF9pM0FVelhBTjRoN0pHU05nRk1GazVOUGRhSTU5UXFQbXdoNWlsWWJZZjhLOW0zZjIyT05CdF9nVW9wYTMtMzBtb3hpdy1sOXo0Y0ZpNmhjVWQ3R3hfS3ZoYm8?oc=5",
+            "logo": "businessday"
+          }
+        ]
+      },
+      {
         "k": "ayanda-allie",
-        "n": "Ayanda Allie",
-        "role": "In Mayor Herman Mashaba’s team · role to be confirmed",
+        "n": "Cllr Ayanda Allie",
+        "role": "MMC for Economic Development and Spatial Planning",
         "party": "ActionSA",
         "img": "assets/mayors-tracker/ayanda-allie.webp",
         "arts": [
@@ -1737,11 +2076,11 @@
         ]
       },
       {
-        "k": "nandi-ndaba",
-        "n": "Nandi Ndaba",
-        "role": "In Mayor Herman Mashaba’s team · role to be confirmed",
+        "k": "moshe-koma",
+        "n": "Cllr Moshe Koma",
+        "role": "MMC for Roads and Transport",
         "party": "",
-        "img": "assets/mayors-tracker/nandi-ndaba.webp",
+        "img": null,
         "arts": [
           {
             "h": "Mashaba names mayoral committee, but where are the ANC's nominees?",
@@ -1752,20 +2091,20 @@
             "logo": "jacarandafm"
           },
           {
-            "h": "Joburg mayor Mashaba urges accountability as new committee named",
-            "src": "Business Day",
-            "t": "2026-11-30T16:45:00Z",
+            "h": "Herman Mashaba names seven Johannesburg MMCs, leaves three posts vacant",
+            "src": "Sunday Independent",
+            "t": "2026-11-30T16:16:12Z",
             "d": "2026-11-30",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFFSNm9KLTY1bU5Za2dzRDM3RVpWRmwydzdrMy1uX2xGcGVDRU0tV0t4S0VPLVhnYlgtdXBuMFUtTWxKVXhMa2xDQkFIbWcyT1F2eE9Zdk9oSnRJOXJ4UVcwcTVCYW1oWno4RzlDeFJRZjVGSGpZcUFZRWxlQk9KWm0xdkFIOXJSb0dxSlRQUTl4ampGSlRwamJMY21TT1JjdTFKV09rUUFoenNDLVpwcQ?oc=5",
-            "logo": "businessday"
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLRWJGcVJfMFVpd2I2SzZRSFpYazZJOG1fdV8wRE8wS2RRc1V3aDlONFFfQ0pOdVllZ2JycVdNejRjMS1wT0ZXMXIxSDlBNy1DdzEtbHlxdlREaUl1OXFmT0VjZ2YtV2tBZnJyVzVfY2drV1FoNWczMUJLRFA?oc=5",
+            "logo": null
           },
           {
-            "h": "Mashaba announces MMCs though ‘complex coalitions’ delay finalisation",
-            "src": "SABC News",
-            "t": "2026-11-30T15:43:07Z",
+            "h": "MK Party’s Bongani Baloyi secures critical Joburg mayoral committee portfolio",
+            "src": "Johannesburg Sunday World",
+            "t": "2026-11-30T15:56:59Z",
             "d": "2026-11-30",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVd2RzlKdHBCb1hWNEpHYnV2TEluczd4aktqTTJ5Y09mb3luVkpWV2hjaE9lVTl3Y2JSWXdvNmJlWEJjQ1ZtaGdjRjRmcy14TzREWV9TSE4yblhwM0xWMlI1eWQ5NnhLNzVydUExWDZVRXJrNXp5N0FWMlVpZ29fN1BfcWVsd1ZUakxTLXY5WWMydWF1R0xwSU1YZER6WkpOVnp6eA?oc=5",
-            "logo": "sabcnews"
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3U4dmRNZm1GU0xoUi1uV1FPQ1FJZmhRc2xxc1lPc2MwOXVSZVpyT3lqSUcwMkxEM1RtaG5ld0RobWFoeGIxZE5fQ2Z6ZUtVLVhTVFRtcW4zdTZxal8wbVVnUlgybDZSa1hvXy0xR1FEaU0tZWVUaHpOdGF5X2JjdDYtZTVleXF2TExjQU9vcUxrSnFNM1JWeXpKMXYxWmlzZm5hYklyNFl5VmxJTU9yMHVR?oc=5",
+            "logo": "sundayworld"
           },
           {
             "h": "Herman Mashaba unveils 6 new Joburg MMCs",
@@ -1793,11 +2132,189 @@
           },
           {
             "h": "Mashaba announces his mayoral committee members",
-            "src": "Business Day",
+            "src": "TimesLIVE",
             "t": "2026-11-30T14:17:27Z",
             "d": "2026-11-30",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmVYNDJrRl8yWHQ4aFhfb1BKenVxU2lBTjNOVW80OXFUeVpDMkhyZG5SNHRwY2J4eDRjZUVodTVvTDdEcF9pM0FVelhBTjRoN0pHU05nRk1GazVOUGRhSTU5UXFQbXdoNWlsWWJZZjhLOW0zZjIyT05CdF9nVW9wYTMtMzBtb3hpdy1sOXo0Y0ZpNmhjVWQ3R3hfS3ZoYm8?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTdVWlk2VTBuNHNob2k1Q0F4Q1VvNUljZlBBdHF3eXgwZVBxbkE1QzRhdjVEZ29xMS1TYTVBMmh2aEc2VmcyOUtZOGx6UTk2cGV5OUtLU3Nlb2xITGN5RHYyamdQeFhXTXRxOGdLWnUwYVpJUmRFX2JSOVJMU2NYSTBOZ3EwWERuLS1faEZTXzE0QnJFZWhSRk1IS0E?oc=5",
+            "logo": "timeslive"
+          },
+          {
+            "h": "WATCH | Sworn-in Joburg councillors react to first council meeting",
+            "src": "eNCA",
+            "t": "2026-11-23T19:01:56Z",
+            "d": "2026-11-23",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGJGa293eE0xdFJaamctTXB5RjBuekI3Nk5qQnBSMDZidWR5N1c2R1d0VThiVnJnVWtGOVhuVnp4Y3Y3TjNiOS16SHk3T2lUeEUzQ1BfWDJRVExIS09QSkFpVFh2dVFwUFRWaUw0ZW9RM2JqbXZCWDlIVW5kMmtYR1ZUZlVJYjZldXFEbmhRMlNfUTFLOGhyRXY0R0g?oc=5",
+            "logo": "enca"
+          }
+        ]
+      },
+      {
+        "k": "bongani-baloyi",
+        "n": "Cllr Bongani Baloyi",
+        "role": "MMC for Water and Sanitation",
+        "party": "MK",
+        "img": "assets/faces/circ/baloyi.png",
+        "arts": [
+          {
+            "h": "MK Party’s Bongani Baloyi secures critical Joburg mayoral committee portfolio",
+            "src": "Johannesburg Sunday World",
+            "t": "2026-11-30T15:56:59Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3U4dmRNZm1GU0xoUi1uV1FPQ1FJZmhRc2xxc1lPc2MwOXVSZVpyT3lqSUcwMkxEM1RtaG5ld0RobWFoeGIxZE5fQ2Z6ZUtVLVhTVFRtcW4zdTZxal8wbVVnUlgybDZSa1hvXy0xR1FEaU0tZWVUaHpOdGF5X2JjdDYtZTVleXF2TExjQU9vcUxrSnFNM1JWeXpKMXYxWmlzZm5hYklyNFl5VmxJTU9yMHVR?oc=5",
+            "logo": "sundayworld"
+          },
+          {
+            "h": "Mashaba ushered into power in Joburg by 18-party coalition",
+            "src": "Johannesburg Sunday World",
+            "t": "2026-11-27T17:37:21Z",
+            "d": "2026-11-27",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOalZhRlc3MWxBQjZncTZkclVNclp4RjljVzU4RXhIMk9obnNvRHFGLUxsc0tfWWhjRDV5WU1QaThmVV9HU2dXcUFYZnY5bXlMeUwzYlhtSllNZ3ZWRU56NlBUM1dUTlZmNGR3aVI2WmNnOXlvbVNoeWZDZHRiODN3dmdPN2pPZUZfakJhc1pONGg2dFU4?oc=5",
+            "logo": "sundayworld"
+          },
+          {
+            "h": "MKP coalition standoff puts Joburg deal at risk",
+            "src": "Johannesburg Sunday World",
+            "t": "2026-11-26T20:28:47Z",
+            "d": "2026-11-26",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0Voak9FUno3ZXRlY3VISTVOOG5BTGlEUzQ2U3kzalFlNkVJNk1mTnNkUXJSbUZSby1PaUMzM2E5R3JDUjNzVzNsZEhMTlltd3NzQUlrUzRBX2I5Q2lSMGtsQmZjWlBEN05pd2lQbEJWRjR3bng2M1gzVHUtUndqM2NCT2hRSmx5M2NtN0VtUEhEcHc?oc=5",
+            "logo": "sundayworld"
+          },
+          {
+            "h": "MK party issues deadline to ANC over coalition deal",
+            "src": "Mail & Guardian",
+            "t": "2026-11-26T15:38:27Z",
+            "d": "2026-11-26",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uQnF0OFlFZFNXbXFIMEtnYm8yVlFGTGp5S09ST0VxX3lTSHlVdFBUb1lOaTBtOW1JWkVmcGJBM1dqbUZMakoxeVdxSVg0WW9zelVlMGdzeEIwZXA1ckNUV0h1bVZpamNMR2Z5NVh6TWs1a1lOY1BIYg?oc=5",
+            "logo": null
+          },
+          {
+            "h": "End of the road for Zille, Bongani Baloyi touted for Joburg deputy mayor",
+            "src": "The Citizen",
+            "t": "2026-11-24T08:00:08Z",
+            "d": "2026-11-24",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbXBneFJFX3R4ZjNvQXI5R0NWN2J0by1RN01nd3hVd3NpS296VkF2VTZsNVhRVHVzblBQSnp3LUxCQk95RVBQQVdaYXE2YzFmLWVYTE5PX0RRSFRvb2JLd012T2pqVmNIak9QYV9CNkdua0N5UHFKLXpwNkU4WktOVG1faUoweEYxYUppSzBld2pGVUY5clkzTnk4NmEyQlNuOFl4emc0OGpGV0phY3Nxa1p1aWhnTVRoVXZsazFJbVJTWVRJ?oc=5",
+            "logo": "citizen"
+          },
+          {
+            "h": "ActionSA open to Bongani Baloyi as Mashaba’s deputy mayor in Joburg power deal",
+            "src": "Johannesburg Sunday World",
+            "t": "2026-11-22T12:20:44Z",
+            "d": "2026-11-22",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT1RsTWt1a1NtZmRLUzI4MDVTbzhIaHZOSWhfRTlrMk9Jc0RRd3FPSmlMZTFRU0QxTzRSdVl0WHV5eGxfd3lZRklTdjFBWWRTNVl1LVJ6TXZrcHVQSENxMTVFRXRxSFpwd2lmcUxPeXVhZDlCYnZ1ZXliMVlqTEt4cjRoSjJodjc3b3hxb0VzaklFaDFHM2hVN0Nnc3JzUHRHWm85RjlVRmd1VXJlVFFN?oc=5",
+            "logo": "sundayworld"
+          },
+          {
+            "h": "Baloyi calls 2026 polls watershed moment, urging Alexandra’s youth to vote",
+            "src": "The Citizen",
+            "t": "2026-11-04T08:00:00Z",
+            "d": "2026-11-04",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWWotckttMF9QUWoyY2wtYk9vWVVGRzhNUVo2a3V3UV9Uc3psOU0yS2l4ZTJua21KeU9rRHV4NWlybGhoVTUwN0wzYjl6MnNTSE9IODRzOURTOFVacWlpM1ktVGx1cXBPNHlLS2pMZV9Kd05mWTVmM2pPTjNNcHJieUhWek41RXdmVlFNYTQzeHNDVEhpckpKa1pRMVR5dk9nSXo5S3lLdFl3V1ZnazJiTW5QZnd0RGlqbk5NLWlGOWVObC13X05xc25FdXh1STR4eFlYS05IWmxaQUlsV3F3?oc=5",
+            "logo": "citizen"
+          },
+          {
+            "h": "WATCH | Elections 2026 | MK Party watching IEC ‘with hawk eyes’, says Bongani Baloyi",
+            "src": "Johannesburg Sunday World",
+            "t": "2026-11-03T08:00:00Z",
+            "d": "2026-11-03",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRG02QkxqdnZyWUR5WG1QVnItZ2I1c2xWVmlYMlQxWDBLWmM0Yy1lTDdPUnZGc3ZobmlPQkR2WExKYTc0V3BJRTRDa3Nqbk5pOEtXYXV3V1BGNXZOcXVlaEdLblVWT3QwSDc5VnJDXzd6Qk1kR1NPbi1uTDNZeDBPbnBDWDV0TWJNbjk4NWVROWhPWmZTb1dmcGxEcG9iSktXZnBBOE0zYnR0dHROX0hfVS10bm02RWtja0lz?oc=5",
+            "logo": "sundayworld"
+          },
+          {
+            "h": "‘Sibagadile, we are watching them closely,’ says MKP’s Bongani Baloyi on IEC",
+            "src": "TimesLIVE",
+            "t": "2026-11-03T08:00:00Z",
+            "d": "2026-11-03",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbUpwV1pfaERNSlBMN0FGMlB6M2J5dHJuNlNQWGtBMXB5Y3kwNENHQU0wRmQ2WnFDWmp1RXdpeTlpYV95SlZudV8zdzFkdGFOSWY4SThsQlFsSVdfVGlXTFRCSzI1aGRlT3FXMGdKSzQ4ajZuaWJkdlJidnU1c253T0tIZ1lZY0xxOVIwMFo0V2t5N3pBSlp6TEJkdUs4dWI1c1RNbjZiVUtuMzlkUzdPcWV6NUE0Yzc4VVFRRWRYODQ5VkM5b2VlenZIS182Vk92?oc=5",
+            "logo": "timeslive"
+          },
+          {
+            "h": "MK Party's Bongani Baloyi outlines plan to fix Johannesburg's finances",
+            "src": "EWN",
+            "t": "2026-11-02T08:00:00Z",
+            "d": "2026-11-02",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVdUWXZmMi1xdWw0YndQR3VFZkg3MENrd014SGVzZmdpcVktQ2dVZUtfa0pMNEdac1dNck41MmpGQk4xeTFONEFnb1FlVDROSERyaFhqdUFlWFg2SUxyRVRfR2UyYXkzN3RUSUJMZ3NmMk41dE93em1tTGFaWm1RTkhkUDByb2FOaE1KX1JKSFZZQS1MWDJuNnFjbEpPZ0plbjln?oc=5",
+            "logo": "ewn"
+          }
+        ]
+      },
+      {
+        "k": "mlungisi-mabaso",
+        "n": "Cllr Mlungisi Mabaso",
+        "role": "MMC for Community Development",
+        "party": "IFP",
+        "img": "assets/faces/mlungisi-mabaso.png",
+        "arts": [
+          {
+            "h": "Mashaba names mayoral committee, but where are the ANC's nominees?",
+            "src": "Jacaranda FM",
+            "t": "2026-11-30T16:48:00Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPakpmblFDNFFyenRnTzNtZEwzamk3LWRyR2JTd1gwZzVHaC1TZy15SER0dm1WNTlQLUZEZXNsNXMwUjNaNFdYZ2xWUzRNSEE4ZFdfOUh0aTNIVF91amZ5MThlVXZpTU12bk9URlN5Znh6WndLdzY3cEpKMDE2N0p3Q1RxdGQwSkhGbmRVclhpWV9pcnlOdGp6Vw?oc=5",
+            "logo": "jacarandafm"
+          },
+          {
+            "h": "Joburg mayor Mashaba urges accountability as new committee named",
+            "src": "Business Day",
+            "t": "2026-11-30T16:45:00Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFFSNm9KLTY1bU5Za2dzRDM3RVpWRmwydzdrMy1uX2xGcGVDRU0tV0t4S0VPLVhnYlgtdXBuMFUtTWxKVXhMa2xDQkFIbWcyT1F2eE9Zdk9oSnRJOXJ4UVcwcTVCYW1oWno4RzlDeFJRZjVGSGpZcUFZRWxlQk9KWm0xdkFIOXJSb0dxSlRQUTl4ampGSlRwamJMY21TT1JjdTFKV09rUUFoenNDLVpwcQ?oc=5",
             "logo": "businessday"
+          },
+          {
+            "h": "Herman Mashaba names seven Johannesburg MMCs, leaves three posts vacant",
+            "src": "Sunday Independent",
+            "t": "2026-11-30T16:16:12Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLRWJGcVJfMFVpd2I2SzZRSFpYazZJOG1fdV8wRE8wS2RRc1V3aDlONFFfQ0pOdVllZ2JycVdNejRjMS1wT0ZXMXIxSDlBNy1DdzEtbHlxdlREaUl1OXFmT0VjZ2YtV2tBZnJyVzVfY2drV1FoNWczMUJLRFA?oc=5",
+            "logo": null
+          },
+          {
+            "h": "MK Party’s Bongani Baloyi secures critical Joburg mayoral committee portfolio",
+            "src": "Johannesburg Sunday World",
+            "t": "2026-11-30T15:56:59Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3U4dmRNZm1GU0xoUi1uV1FPQ1FJZmhRc2xxc1lPc2MwOXVSZVpyT3lqSUcwMkxEM1RtaG5ld0RobWFoeGIxZE5fQ2Z6ZUtVLVhTVFRtcW4zdTZxal8wbVVnUlgybDZSa1hvXy0xR1FEaU0tZWVUaHpOdGF5X2JjdDYtZTVleXF2TExjQU9vcUxrSnFNM1JWeXpKMXYxWmlzZm5hYklyNFl5VmxJTU9yMHVR?oc=5",
+            "logo": "sundayworld"
+          },
+          {
+            "h": "Mashaba announces MMCs though ‘complex coalitions’ delay finalisation",
+            "src": "SABC News",
+            "t": "2026-11-30T15:43:07Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVd2RzlKdHBCb1hWNEpHYnV2TEluczd4aktqTTJ5Y09mb3luVkpWV2hjaE9lVTl3Y2JSWXdvNmJlWEJjQ1ZtaGdjRjRmcy14TzREWV9TSE4yblhwM0xWMlI1eWQ5NnhLNzVydUExWDZVRXJrNXp5N0FWMlVpZ29fN1BfcWVsd1ZUakxTLXY5WWMydWF1R0xwSU1YZER6WkpOVnp6eA?oc=5",
+            "logo": "sabcnews"
+          },
+          {
+            "h": "Mashaba names first Joburg mayoral committee, but ANC names still outstanding",
+            "src": "thenational.co.za",
+            "t": "2026-11-30T15:31:55Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenR6N3loUURabmwxN1Radlc4VEtTb09TNGdwYnRoRnY3YlVNaTVCMGVIdC1OUzE4bDdua2haQ2VCNE45am4tYnFWQVhDZ2RHSFlxTjE5dnhRcVN2dWhnTlV1QS11QkwxVzJ4WWYyU255MGlOc0dMZXBLTE8xbHlHaDFhU1o3YWRpX2VHcEJXX3htQjZFVmNjcFYxa2FRR0ZOMXRiMHpyUC1oYjdYYkFDR0xLeUpZUEd0Sm1n?oc=5",
+            "logo": "thenational"
+          },
+          {
+            "h": "New era for Joburg as Mashaba names mayoral team to run city",
+            "src": "eNCA",
+            "t": "2026-11-30T15:29:17Z",
+            "d": "2026-11-30",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbm5FeW5xRENBVzFRajR6a3FyQWZYR0pvSGdQRkoyOGlnMXBNOGN5al9VWEtoLVpBTXo1eVY2ZDAxZC03MlVFQzdRR1IzMGtCSmFlWnpNellCa0VTWVh1QnZMUzFwUGRKN0pPWVVENWpwQXVVZHhna3d1UjF2eDREbEl4dWxBLW1wNmpOOWZ6SXdGdw?oc=5",
+            "logo": "enca"
+          },
+          {
+            "h": "‘We’re going to win this one’: ActionSA and IFP square off over Nancefield hostel ward",
+            "src": "News24",
+            "t": "2026-11-04T08:00:00Z",
+            "d": "2026-11-04",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcW94SnctM1lkdGdhRmZ5X3VKaThmLW1Yel8yTnQzTW1yRXMtRWJzTVQ4MzBNU0VoZm1xbE5ST1haOTAxVW9haU9pOTBMb3U5a1BieUh4QzJ3bVQ2S29WUDJZUjRfYlpONUtMeHRLYXhJYTRoSW5HWE5mYnZTdXRRa3NYYU51eElCeVJaMVBCbDFjQmk4U0NmT0VzMHEtMWtTc2xlNUhUbXBObjRWTkxzdGk3ckR0QzdEcDg0UUhUd0dJTE0xSDVDeWlmMUo1RXpJcFRXUg?oc=5",
+            "logo": "news24"
+          },
+          {
+            "h": "The IFP’s Mlungisi Mabaso claims to know Joburg inside out, but can he fix",
+            "src": "Daily Maverick",
+            "t": "2026-11-02T08:00:00Z",
+            "d": "2026-11-02",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVkRNaDhsSzlvTGc3VGRfNUducHljNDhIeHJ4d3ZrdnJJdHFVdGFNa3BvQ1E0YkxZVWFGV1Q1ZmtFeXg0ZksyZ21NeXV0Qy1UNDVaSjhQRldCbVVtYTNxZkk5VWJHbXl2S3RvVC1XVVZNWmdISTBtUm9aTVFjbGkxbU9adk95V2c5aXB4Z3N2QmpBbml4Sk1MWS1rNmFhT0hDbm9xVTNKWGZhZDF3S2hhbUpVWDlnYkhueUNFZ3dNTDI?oc=5",
+            "logo": "dailymaverick"
           }
         ]
       }
