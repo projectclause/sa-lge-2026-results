@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-30",
-    "time": "17:14"
+    "time": "18:16"
   },
   "items": [
     {
@@ -2596,6 +2596,30 @@
       "src": "eNCA",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaW1rRWNROWZ4dmhQVUhKbC1BZy1yTHBuaUcteDNTWnkzY0Mxa3lFOTc0Z2Y4S2p0Z0NsajZ1VFdvMjd6N0dia0p6RTdoay16dlRRNFROMWJoQ1NKbl9fQm0zZUFZTzF5aFhYeUF2MHFoajJKVEgtb1o2elc1VmNzYW1CcXM3U3M3WnFoajBsc2NFQQ?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-6f4711c889",
+      "j": "herman",
+      "d": "2026-11-30",
+      "kind": "Video",
+      "place": "Johannesburg",
+      "h": "WATCH | Mashaba announces new mayoral committee",
+      "s": "eNCA carries video of Herman Mashaba announcing his new Johannesburg mayoral committee.",
+      "src": "eNCA",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWoxUkc1bkcyVXRXZUJEdmhvTk10VVV3alpXLWJwV3JMWDZpMUYtczRoeUhXOWlOV2dzRElPUWpMckp3ODJvVTAybnJNcDZBRGdpcVNiek1zZ1NYdkNuM0p5eFZuS20zNzFPcE8xcEJpNVlzal9pWWF0Sk5EcTV2Zy0ySkJUUGRTVDkw?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-7802f3c0f5",
+      "j": "geordin",
+      "d": "2026-11-30",
+      "kind": "Article",
+      "place": "National",
+      "h": "Hill-Lewis says DA will ‘carefully’ consider its future in GNU after Gauteng metro coalition losses",
+      "s": "The Mercury reports Hill-Lewis says the DA will 'carefully' consider its future in the GNU after its Gauteng metro coalition losses.",
+      "src": "The Mercury.co.za",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSDVrV2lnVjlQaWZDbHo2Vms1SFU0Umh6Ri1FSkRPbXFnLVp2NzI0NVY4SjRBbTdBRFpNMVY4ZGQtbHlkanRsUlprM2JuUFZ5cG9jamlCTUN5d3JvNTZLTE5UYUhEZk9JSzFkWTV5MXRNVnVFbEpMR0Q0UndsRTlETWhYdzdpXzRfZE4xbnNKLXNMSkpGbTFlYlplMUZKVjBIMzMzcW9mTGdnYzd6Z19FQ0xySG0zQ3hwUVItei1pMkVwZTZPVGxDR0pPRUpXbzFXTG9kdDIwWTAwU1JxWWZrbnZ3?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -2730,7 +2754,8 @@
       "a-e95c314513",
       "a-b021048594",
       "a-9ec11d8daf",
-      "a-fc0eb01382"
+      "a-fc0eb01382",
+      "a-7802f3c0f5"
     ],
     "anc-metros": [
       "a-94bb8c0823"
@@ -4051,6 +4076,12 @@
         "h": "ANC's Adolph Marema defeats DA's Alex Christians to become Johannesburg council speaker",
         "d": "2026-11-28",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaHBGM2NpSkRFcWpBNHZQdkE0Nk11OTZKeVl3Tzd5MWtSclZlSDBxRWdKTG5sb2k3Q1cyUC1QMUN6Nm9uZS1tUHZFWWFHanhqZnk3ZlpmTEx6aktMQ2ZacVhqaVNYQWF5NnpKV2JRZl9id1FWdVNRZG1RODUyRDV3Z0FiVTU2c2syMzJMVmw4M2NYdVhrdE9rdHNYQ1ZkUkxjamlCZXNxLXF5WmQ5eEpPdDRpX21FdVVQSDg5MWJxbE5VN2VsWmhqdmxOUWx2RTN5?oc=5"
+      },
+      {
+        "src": "Sunday Tribune",
+        "h": "ANC's Adolph Marema defeats DA's Alex Christians to become Johannesburg council speaker",
+        "d": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVHNDYXhPcnRNUmllS3IxamdFaHVRMng1aFBxNmhVSENxY3lrUjVJMjlaRktmRlkzS2pSc2tYeGFrUmpZZko1LVhrRXpWYzVaQnU4eFk5Vlo5dVlpV2tnUlk3amg1Ul85bkJUUVlPQk1mSjdFOTl5cVkwZzdYYm4xdmNWcHNqR2E3LWkzc2NKLV9NYU5rNW9CQmFOdTZ5aGduRHRGV3ItanN2WVdreFFFZDJpSXNaS1ZfLVMtS0hPT0NMVy05V2pIeDZfcjh0cXRPX3JDZHB3?oc=5"
       }
     ],
     "councils": [
@@ -6382,6 +6413,12 @@
           "h": "MK Party takes helm of eThekwini Municipality",
           "d": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaEs3OWViQzk4WFRWNU5MRlA3RkNjcDNjU0pfSEtCdURGRTZ6Ung4dTl4TnJoU3pKNUJDbC1BT1pLNDJjTTN6akE0bG1ZRm82UzhicE01RGNtejktaXh0MmUxTmx1ZEt3SUhCeDEyeFpfNWZGSlJ4NFlJYUtFMGY3RkxkMXJhOVRCeU10YlNoQ0dsb1p0eF9sZXlFVWVGdksxdEVMU2J0NHp6MlZLMTRZWkdsMHNHZ0s2MlVBUXhnMUQ4OXZPQzVzemNsalpZazg?oc=5"
+        },
+        {
+          "src": "thestar.co.za",
+          "h": "ANC’s Thabani Nyawose retains eThekwini Speaker position",
+          "d": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMWtoLUxMd18xV1ptSXplUHFLdlpDb1A0MlFGQTRTOVAwOXB4b2llbmMzNTVxNnpFMWdDNFpCSzA4NjFNeVF0V1J1TVlZdlljTmU1RFhpd1VZV19BQ1JkWEZSZi1pRHZZTUdhZ0NzaHl1ZTNpcWF1T09mZkZmdE1UQ1prc2hDTV9BTEJlTGp4MGg3b045SU9BMjNFRXlmZjlkNDdwSmFSQQ?oc=5"
         }
       ],
       "sec": [
@@ -6398,7 +6435,7 @@
       "dek": "Princess Faku was re-elected Buffalo City mayor, beating the UDM's Nqabayomzi Kwankwa, and BusinessTech and The South African report the ANC teamed up with the EFF. In Nelson Mandela Bay, IOL, EWN, News24, Daily Maverick and Algoa FM report the DA's Retief Odendaal has reclaimed the mayoralty in a multiparty coalition deal, and The Herald reports Lobishe says a 'black caucus' will work to unseat the DA-led coalition.",
       "brief": [
         "eNCA, EWN and Briefly News report Faku was re-elected; BusinessTech and The South African say the ANC joined forces with the EFF to keep control of the metro, and News24 reports ANC divisions over her return, quoting one voice saying “you cannot smuggle her back”.",
-        "IOL, EWN, Daily Maverick and Algoa FM report Odendaal was elected Nelson Mandela Bay mayor, News24 reports the council elected new leadership as he took the helm, and Townpress Newspaper reports he has mapped out plans despite tight budgets.",
+        "IOL, EWN, Daily Maverick and Algoa FM report Odendaal was elected Nelson Mandela Bay mayor, HeraldLIVE reports the DA-led coalition survived late lobbying to take the Bay, and Townpress Newspaper reports he has mapped out plans despite tight budgets.",
         "News24 says the DA will govern with the FF Plus, UDM, ActionSA and PAC, after earlier reporting the vote was blocked by an ANC-led filibuster.",
         "IOL reports Mbalula blamed ANC infighting for the party's defeat in Nelson Mandela Bay, and The Herald reports Lobishe says a 'black caucus' will work tirelessly to unseat the DA-led coalition.",
         "Geordin Hill-Lewis welcomed Odendaal's election, and the DA says its new mayor brings new hope and stability."
@@ -6740,6 +6777,12 @@
           "h": "'Black caucus' to work tirelessly to unseat DA-led coalition — Lobishe",
           "d": "2026-11-29",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ25aNDlmYmhBaVFCN3NKUHVEMl9uNTBfQU53a2h6MXdFYnh1RG1WRUppcDNsSWdEZFRWWGV5cVJpUFZCVlZIaHZ2OXJ0MnJDS3lwdkZhcThseFpRdWF6NjNnX2xuOF84RHdxaDlWUUtJOXIydDZISGVhMHRXbW5ETnNxeWYxRVIxX21YUlh2ZUZZTkR6Q1E5VHY2QVhpRE1La05lQTJvcUZxZTEzLXB1aA?oc=5"
+        },
+        {
+          "src": "HeraldLIVE",
+          "h": "DA-led coalition survives late lobbying to take the Bay",
+          "d": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWNkcjFFMm1TOWNfVEJzYXkxWmVQSVFDYkJOMmdqaEI2WFh0OTVwNmlPLXBwYTBSVnhFSFR5SzVKTENRbk5Fd2x3LWxYOW9OeDVsbVFfRFFobHZ3S0I4bG9qVWxwTzBla01INkF0d2hObjNvenBGQ2xJc3BGeENzZlY2YnZRS190M0hwX1poVUxvS1N5akJhcHdKZTNnMk91TGc?oc=5"
         }
       ],
       "sec": [
@@ -8451,7 +8494,7 @@
       "dek": "IOL, News24 and SABC News report the MK Party and ANC have taken uMhlathuze, with Nomathamsanqa Mthembu elected mayor, and The Witness and Central News South Africa report MK's Mervyn Dirks has taken the Msunduzi mayoralty with ANC backing. Tabloid Newspapers reports MK's Stuart Zwane has been elected Newcastle mayor, The Citizen reports a last-minute deal put the ANC, DA and IFP in control of KwaDukuza, and IOL reports a DA-IFP pact has blocked MK in six municipalities.",
       "brief": [
         "IOL, News24 and SABC News report the MK Party's Nomathamsanqa Mthembu was elected uMhlathuze mayor; News24 says the ANC-MK pact sidelined the IFP and DA.",
-        "The Witness reports the MK Party and ANC formed a coalition to govern Msunduzi with Mervyn Dirks as mayor, and that the ANC denies shutting the DA out; Central News South Africa reports Dirks secured the seat with 53 votes and that the two parties took uPhongolo.",
+        "IOL reports Msunduzi's council is hung after MK won 31 of 81 seats; The Witness reports MK and the ANC formed a coalition there with Mervyn Dirks as mayor, and Central News South Africa reports Dirks secured the seat with 53 votes and that the two parties took uPhongolo.",
         "IOL reports a DA-IFP pact has blocked MK in six KwaZulu-Natal municipalities; The Citizen reports a last-minute deal saw the ANC, DA and IFP take KwaDukuza, and The Witness reports the ANC and DA partnered to keep MK out there.",
         "Tabloid Newspapers reports MK's Stuart Zwane was elected Newcastle mayor, The Citizen reports a deal in Endumeni delivered a surprise mayoral victory for the IFP, and IOL reports the ANC's Cele-Luthuli was re-elected Umdoni mayor.",
         "Scrolla.Africa reports MK Party legislators have quit to take seats in KwaZulu-Natal councils, and The National reports coalition deals are reshaping municipal power in the province and exposing ANC divisions."
@@ -8629,6 +8672,12 @@
           "h": "DA-IFP pack block MK in six KZN municipalities, while MK-ANC deal shuts DA out in eThekwini",
           "d": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRG90Wk51T2xWMzhBT2xFcU5FTWF2V21BQ193dTBzNlRlQ0dlaXZpeFRqeFhGbUtmMXpVeGxGVVpuOFpmdHhvT0llbjFMaDNKTFhkMXFUOG1ScF9HR29pQ1prUzlCSVpuY204WW1LVDVmcFRRWjVFVTdiVUJ4eGRwa2w2Y19HaFJQeEFwLVl5MmJvcC13N25OUTBjZldJWWZKY0xLaGdoOTlOdVJ4RG5vTmNvenJrX21vTUZwMHV2YTZNb0luMUszd1BaUlMyS1k?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Msunduzi council hung as MK Party wins 31 of 81 seats",
+          "d": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXIyNVpJQWpycW8tc1lsQUwzdFZZTlJZbEFzUXBFTzViNVVyR0FMdkMxaWFNam9EZGdHMjZoT2ZlNVJsbDZUb1FPbVV3c0stVlpJVU5WXzN6bWdVbU9tVHhXcy1WeHljNkdiblpIaWJXNEIyUkFIWWNuM1R5UVlqZUN1dlhkdG1GRVl4TURTUEZRLVNRRGc?oc=5"
         }
       ],
       "sec": [
@@ -8641,14 +8690,14 @@
     {
       "cat": "Johannesburg",
       "place": "Johannesburg",
-      "h": "Mashaba names his mayoral committee after first days focused on water, power and vandalism",
-      "dek": "TimesLIVE, eNCA, the Sowetan, IOL and newsday.co.za report Johannesburg mayor Herman Mashaba has announced his mayoral committee, which TimesLIVE says has 10 members, and IOL reports he went ahead despite the ANC's failure to submit nominees. SABC News, News24, eNCA, Daily Maverick and others report his first days focused on the city's water, power and vandalism crises, and Polity.org.za, Briefly News and others report Michael Beaumont is his chief of staff.",
+      "h": "Mashaba names his mayoral committee, but ANC names are still outstanding",
+      "dek": "TimesLIVE, eNCA, EWN, SABC News, The Citizen, Briefly News and others report Johannesburg mayor Herman Mashaba has announced his mayoral committee, which Inside Politic calls partial, while The National reports ANC names are still outstanding and SABC News says 'complex coalitions' are delaying finalisation. allAfrica reports the ANC gets the biggest share of seats, Sunday World reports MK's Bongani Baloyi has secured a critical portfolio, and Inside Politic and Inside Metros report Mashaba is putting water and finances first.",
       "brief": [
-        "TimesLIVE and eNCA streamed Mashaba announcing his mayoral committee, which TimesLIVE says has 10 members; the Sowetan and newsday.co.za report the announcement, IOL reports he named his MMCs despite the ANC's failure to submit nominees, and EWN had reported he was preparing an executive team to tackle service delivery crises.",
-        "IOL had reported the ANC was set to take the finance MMC post and that the MK Party was unhappy with its reward for giving up the deputy mayor position; Briefly News reports MK gave up the post for one MMC seat, and the Sunday Tribune reports the ANC pushed for key council positions after what it calls MK's coalition exit.",
-        "SABC News, Daily Maverick, Jacaranda FM, Daily Sun and Joburg ETC report Mashaba has moved to tackle the city's water and power crises, eNCA quotes him saying 'water is a crisis for me', and TimesLIVE quotes him saying the challenges are enormous.",
-        "The Citizen reports Mashaba has demanded answers from Johannesburg Water and City Power; SABC News and EWN report he says vandalism of infrastructure should be treated as treason, and Townpress Newspaper reports he inherits a multibillion-rand wage deal with a disputed funding plan.",
-        "Polity.org.za, Engineering News, Newsnote, Inside Metros and Briefly News report Mashaba has appointed ActionSA chairperson Michael Beaumont as chief of staff, and The Citizen sets out what Mashaba needs to get right in his second term as mayor."
+        "TimesLIVE, eNCA, the Sowetan, Bona Magazine and newsday.co.za report Mashaba has announced his mayoral committee; TimesLIVE and Briefly News say the team has 10 members, EWN reports he unveiled six new MMCs, and Inside Politic calls the committee partial.",
+        "The National reports the ANC's names are still outstanding, SABC News reports 'complex coalitions' are delaying finalisation, and IOL reports Mashaba went ahead despite the ANC's failure to submit nominees; allAfrica reports the ANC gets the biggest share of committee seats.",
+        "Sunday World reports MK's Bongani Baloyi has secured a critical portfolio, and Briefly News reports MK gave up the deputy mayor post for one MMC seat; IOL had reported the ANC was set to take the finance post.",
+        "Inside Politic and Inside Metros report Mashaba is prioritising water and financial recovery, SABC News, Daily Maverick and others report he has moved on the water and power crises, and The Citizen reports his new MMCs are meant to restore law and order.",
+        "SABC News and EWN report Mashaba says infrastructure vandalism should be treated as treason, and Polity.org.za, Engineering News, Inside Metros and Briefly News report he has appointed Michael Beaumont as chief of staff."
       ],
       "auto": true,
       "id": "mashaba-first-days",
@@ -8658,7 +8707,8 @@
         "a-92d2b74a69",
         "a-94870c0ae5",
         "a-6aee231253",
-        "a-a11a389d9b"
+        "a-a11a389d9b",
+        "a-6f4711c889"
       ],
       "coverage": [
         {
@@ -8894,6 +8944,78 @@
           "h": "\"Vital initial step\": Herman Mashaba names Michael Beaumont chief of staff",
           "d": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc2JKY0tEUHgtRTRRV3lnWjRWQUZ5eXZwTlFLVjM0TmgzSHM3ZXJVdUg0VldlYkxaNlR2MGlNRzdJdkpxYzZ1UUpUODh1LWN0ZGowYlpld1FqTEVyVW5rMUdvcER4OHhyTVVGYlk0UzVsdXF1WHIwdGtTampObl91bHMyWktfTGZyQXQtY1pKdVNzd0VfWDhvekdzV3VaOFZYelpITDdockFIVG1kaHJB?oc=5"
+        },
+        {
+          "src": "allAfrica.com",
+          "h": "South Africa: ANC Gets Biggest Share of Mashaba's Mayoral Committee Seats",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TT3Vra2RpYWZQbWF2TERJTTkyd0xaLVJGVmlZcHR3UE91OFNjTWFrajVyZmJGOWNablk2eGRsWWVhaE8zaTU2MWo0QVdqazlnRmd0bnJEYWZGWTQ?oc=5"
+        },
+        {
+          "src": "eNCA",
+          "h": "New era for Joburg as Mashaba names mayoral team to run city",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbm5FeW5xRENBVzFRajR6a3FyQWZYR0pvSGdQRkoyOGlnMXBNOGN5al9VWEtoLVpBTXo1eVY2ZDAxZC03MlVFQzdRR1IzMGtCSmFlWnpNellCa0VTWVh1QnZMUzFwUGRKN0pPWVVENWpwQXVVZHhna3d1UjF2eDREbEl4dWxBLW1wNmpOOWZ6SXdGdw?oc=5"
+        },
+        {
+          "src": "Inside Politic",
+          "h": "Mashaba unveils partial Johannesburg Mayoral Committee, prioritises water and finances",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVdTd1ROWGE3bWs3aF9DUDE2X2hTdWoyc1hoQ2JtZFdsS1Q2UlFHc1I4bkxuV1g0TGhHV3o3bmVHYzQ2bmFCdHNDTHFFaGcxZTU4SW5NbUw0Y1JUX1g5cThGNGlnMER4SFVBN0ZRZWRqLTRwZElqcTFmWVF6WTB3WmNSVWROMDBMUDRicUpDVUlDVGJLMHI0NnBIaHpZd2I0NzZsNk03TnkxWDEtZEYxRnV6NWI?oc=5"
+        },
+        {
+          "src": "Inside Metros",
+          "h": "Mashaba puts water crisis and financial recovery at centre of Joburg administration",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVlJzMlZYN0xPaHhlMUU1OHlhS25CUEstWGJXbnZZbWFldHNrVkdIS0xQSEZtc1E5eHU1MjRweFgxWEIwWi1ObmdtSTBLTmItcXIwUjhWRTczOE9zek1qcnRySlVpS2Q2eFJLelhYdWJ5azhJSC1mMzFGVXExYWlkZFg2LVpHVFBKQmtZZW84T2twZTJJdTVYS2IxNW52cXRXbnlYZ3VKeGFZQko1RjA4MTJRS3hqbnA2S1RieTJyRQ?oc=5"
+        },
+        {
+          "src": "Briefly News",
+          "h": "Mashaba names his MMCs: New Johannesburg mayor's 10-member team takes shape",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm1KT2trWl9BWlJlTjFMWm5ibWRfYUQ3ekFHY2xJbXltRmxaQlpjUWYzZTlVdTFxc2Fja3ZrX0pKdWpkNHd5UFo5WFNVVjZVSXpNa19QRElZQ1c5NnoyRXVjYVBraHhzZ3BDSkNnT0lZSHc5cnEzdmxuMHZCSTNPV1dFT3RjcHhVZ2tFbTJHSGJSMGdoRnNKaEl4bnB6Z2VhTmcxYzl1VUt5Y3ZyRkdGUnpB?oc=5"
+        },
+        {
+          "src": "thenational.co.za",
+          "h": "Mashaba names first Joburg mayoral committee, but ANC names still outstanding",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenR6N3loUURabmwxN1Radlc4VEtTb09TNGdwYnRoRnY3YlVNaTVCMGVIdC1OUzE4bDdua2haQ2VCNE45am4tYnFWQVhDZ2RHSFlxTjE5dnhRcVN2dWhnTlV1QS11QkwxVzJ4WWYyU255MGlOc0dMZXBLTE8xbHlHaDFhU1o3YWRpX2VHcEJXX3htQjZFVmNjcFYxa2FRR0ZOMXRiMHpyUC1oYjdYYkFDR0xLeUpZUEd0Sm1n?oc=5"
+        },
+        {
+          "src": "TimesLIVE",
+          "h": "Mashaba announces his mayoral committee members",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTdVWlk2VTBuNHNob2k1Q0F4Q1VvNUljZlBBdHF3eXgwZVBxbkE1QzRhdjVEZ29xMS1TYTVBMmh2aEc2VmcyOUtZOGx6UTk2cGV5OUtLU3Nlb2xITGN5RHYyamdQeFhXTXRxOGdLWnUwYVpJUmRFX2JSOVJMU2NYSTBOZ3EwWERuLS1faEZTXzE0QnJFZWhSRk1IS0E?oc=5"
+        },
+        {
+          "src": "SABC News",
+          "h": "Mashaba announces MMCs though ‘complex coalitions’ delay finalisation",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVd2RzlKdHBCb1hWNEpHYnV2TEluczd4aktqTTJ5Y09mb3luVkpWV2hjaE9lVTl3Y2JSWXdvNmJlWEJjQ1ZtaGdjRjRmcy14TzREWV9TSE4yblhwM0xWMlI1eWQ5NnhLNzVydUExWDZVRXJrNXp5N0FWMlVpZ29fN1BfcWVsd1ZUakxTLXY5WWMydWF1R0xwSU1YZER6WkpOVnp6eA?oc=5"
+        },
+        {
+          "src": "sundayworld.co.za",
+          "h": "MK Party’s Bongani Baloyi secures critical Joburg mayoral committee portfolio",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3U4dmRNZm1GU0xoUi1uV1FPQ1FJZmhRc2xxc1lPc2MwOXVSZVpyT3lqSUcwMkxEM1RtaG5ld0RobWFoeGIxZE5fQ2Z6ZUtVLVhTVFRtcW4zdTZxal8wbVVnUlgybDZSa1hvXy0xR1FEaU0tZWVUaHpOdGF5X2JjdDYtZTVleXF2TExjQU9vcUxrSnFNM1JWeXpKMXYxWmlzZm5hYklyNFl5VmxJTU9yMHVR?oc=5"
+        },
+        {
+          "src": "The Citizen",
+          "h": "Joburg mayor Mashaba announces new MMCs to restore law and order",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUTY0NWQzSlFuY01QeE5VU2RTQ1ZFeDN5TFd6aEZZN2RHbWNJNDZwUlhsQnRfdE5zVkRYU3pVbnF1enlKXzMwV055YXUzYUlrY3FKZldHYy1RMjFPQzNsNEFrTGdadmFQeG85N052UGhOdmd6c3AzYmw3QUo3a0pvSzdwOTNXZFdBRV9HWVpLSnE2aDNsTEU0S253ZGxCNVdmT015Vk83dkg5Z3RUd3pZaWlFT3hwVFAtcXc?oc=5"
+        },
+        {
+          "src": "Bona Magazine",
+          "h": "Herman Mashaba wastes no time with first move after reclaiming Johannesburg",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjV5NFNKay1NTWxKREJjM3JwRWd1VkF5NHpxcndKYzhnRmtYS3hYLUtPSTcwTlMtd1JybFFDaWEteDRwaG1RVVFPZ01PaFZlTENFSlhlR1NZY3VqdjZFallsNGp3aHFRbjNqSFpEc0EzZGVEVUhMU1lxZW1kYlpQb2U1WHNkZUNyTnpNd1VXS0xUY0t2TUxpZUpWWXBEUmNvT2NaNEhkdUd1ZFpSRGdwLVR5a2k?oc=5"
+        },
+        {
+          "src": "EWN",
+          "h": "Herman Mashaba unveils 6 new Joburg MMCs",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43QlRMU0k5ZEEzejJHYVlsdWY5LXFwUGR1WXl2eGl6amJPNlBwWlI4Yl8wWGtRcENhcjNQM3lPZjE3MmhLSGZGRmtfLWdKdDFfYU00eTVyR2ltOGVFV21oeUNsdEJaUnpVa1AyQnRzYWdKTjhPWTJXUXR4T2Fidw?oc=5"
         }
       ],
       "sec": [
@@ -10414,6 +10536,26 @@
     "bc1e657422d1",
     "15ba77343aa3",
     "f566f6c2f22a",
-    "24eb5fb33393"
+    "24eb5fb33393",
+    "6f4711c889f4",
+    "d7fb63368c9d",
+    "5813ce867e1b",
+    "39dfffefd489",
+    "aa434cae5a56",
+    "9e90066270f2",
+    "19bf0df9b303",
+    "d52b301b1855",
+    "52f6e57e559b",
+    "9fbaae1584a8",
+    "9744e2e16152",
+    "7802f3c0f590",
+    "d0f41df942f8",
+    "f39683ca336d",
+    "b69a31f286d1",
+    "bd17e76fe6ba",
+    "d4253cca2ca1",
+    "6b0ed320e4bd",
+    "8fef6082498f",
+    "14d6be7a0b9a"
   ]
 }
