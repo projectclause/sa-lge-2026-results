@@ -115,3 +115,15 @@
   .pr-ed .pr-mast { display: none; }
   .pr-ed { padding-top: 22px; }
 }
+/* phones: the same idea, the logo at the left of the tab bar (in line with PREAMBLE) and the tabs beside it */
+@media (max-width: 720px) {
+  .pr-subnav { display: flex; align-items: center; gap: 10px; }
+  .pr-sublogo { display: block; flex: none; line-height: 0; }
+  .pr-sublogo img { display: block; height: 34px; width: auto; }
+  .pr-subnav .pr-scope { flex: 1; min-width: 0; margin: 0; }
+  .pr-subnav .pr-scope a { padding: 12px 4px 13px; font-size: 13.5px; white-space: nowrap; }
+  .pr-ed .pr-mast { display: none; }
+  .pr-ed { padding-top: 14px; }
+}
+@media (max-width: 720px) { .pr-subnav .pr-scope a, .pr-subnav .pr-scope a:first-child { flex: 1 1 auto; } }
+@media (max-width: 370px) { .pr-sublogo img { height: 30px; } .pr-subnav { gap: 6px; } .pr-subnav .pr-scope a { font-size: 12.5px; padding-left: 3px; padding-right: 3px; } }
