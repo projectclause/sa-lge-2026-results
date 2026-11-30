@@ -25,7 +25,8 @@
      "alt": [
       "Marcell Courtiers",
       "Courtriers"
-     ]
+     ],
+     "img": "assets/mayors/johannesburg/marcel-coutriers.jpg"
     },
     {
      "k": "ndaba",
@@ -43,8 +44,7 @@
      "k": "koma",
      "n": "Moshe Koma",
      "port": "Roads and Transport",
-     "party": "EFF",
-     "img": "assets/mayors/johannesburg/moshe-koma.jpg"
+     "party": "EFF"
     },
     {
      "k": "baloyi",
@@ -165,6 +165,200 @@
       "mabaso"
      ],
      "logo": null
+    }
+   ]
+  },
+  "cpt": {
+   "city": "Cape Town",
+   "page": "mayors-cape-town.html",
+   "seats": 11,
+   "announced": "2026-11-27",
+   "note": "Geordin Hill-Lewis announced his mayoral committee in the council chamber on Friday, 27 November 2026. Three of its eleven members are new: Kabelo Kgobisa, Mikhail Manuel and Angus McKenzie, Cape Times reports.",
+   "members": [
+    {
+     "k": "limberg",
+     "n": "Xanthea Limberg",
+     "port": "Energy",
+     "party": "DA",
+     "role": "Deputy Mayor",
+     "img": "assets/mayors/cape-town/xanthea-limberg.jpg"
+    },
+    {
+     "k": "higham",
+     "n": "Francine Higham",
+     "port": "Community Services and Health",
+     "party": "DA"
+    },
+    {
+     "k": "kgobisa",
+     "n": "Kabelo Kgobisa",
+     "port": "Corporate Services",
+     "party": "DA",
+     "new": true
+    },
+    {
+     "k": "vos",
+     "n": "James Vos",
+     "port": "Economic Growth",
+     "party": "DA"
+    },
+    {
+     "k": "uys",
+     "n": "Theresa Uys",
+     "port": "Finance",
+     "party": "DA"
+    },
+    {
+     "k": "pophaim",
+     "n": "Carl Pophaim",
+     "port": "Human Settlements",
+     "party": "DA"
+    },
+    {
+     "k": "smith",
+     "n": "JP Smith",
+     "port": "Safety and Security",
+     "party": "DA"
+    },
+    {
+     "k": "manuel",
+     "n": "Mikhail Manuel",
+     "port": "Spatial Planning and Environment",
+     "party": "DA",
+     "new": true
+    },
+    {
+     "k": "quintas",
+     "n": "Rob Quintas",
+     "port": "Urban Mobility",
+     "party": "DA",
+     "alt": [
+      "Roberto Quintas"
+     ]
+    },
+    {
+     "k": "twigg",
+     "n": "Grant Twigg",
+     "port": "Urban Waste Management",
+     "party": "DA",
+     "alt": [
+      "Gabriel Twigg"
+     ]
+    },
+    {
+     "k": "mckenzie",
+     "n": "Angus McKenzie",
+     "port": "Water and Sanitation",
+     "party": "DA",
+     "new": true
+    }
+   ],
+   "council": [
+    {
+     "k": "purchase",
+     "n": "Felicity Purchase",
+     "role": "Speaker of Council",
+     "party": "DA",
+     "img": "assets/mayors/cape-town/felicity-purchase.jpg"
+    },
+    {
+     "k": "andrews",
+     "n": "Eddie Andrews",
+     "role": "Chief Whip",
+     "party": "DA",
+     "was": "previously Deputy Mayor"
+    }
+   ],
+   "reports": [
+    {
+     "id": "p1",
+     "d": "2026-11-28",
+     "src": "Cape Times",
+     "logo": "capetimes",
+     "h": "Hill-Lewis names three new members to Cape Town mayoral committee",
+     "url": "https://capetimes.co.za/capetimes/news/5221167471263744/",
+     "who": [
+      "limberg",
+      "higham",
+      "kgobisa",
+      "vos",
+      "uys",
+      "pophaim",
+      "smith",
+      "manuel",
+      "quintas",
+      "twigg",
+      "mckenzie",
+      "andrews"
+     ]
+    },
+    {
+     "id": "p2",
+     "d": "2026-11-27",
+     "src": "Daily Maverick",
+     "logo": "dailymaverick",
+     "h": "Hill-Lewis commits to ‘success on delivery’ for new Cape Town Mayco",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-27-hill-lewis-commits-to-success-on-delivery-for-new-cape-town-mayco/",
+     "who": [
+      "limberg",
+      "higham",
+      "kgobisa",
+      "vos",
+      "uys",
+      "pophaim",
+      "smith",
+      "manuel",
+      "quintas",
+      "twigg",
+      "mckenzie",
+      "purchase",
+      "andrews"
+     ]
+    },
+    {
+     "id": "p3",
+     "d": "2026-11-27",
+     "src": "EWN",
+     "logo": "ewn",
+     "h": "Cape Town Mayor Geordin Hill-Lewis unveils new mayoral committee",
+     "url": "https://www.ewn.co.za/2026/11/27/cape-town-mayor-geordin-hill-lewis-unveils-new-mayoral-committee",
+     "who": [
+      "limberg",
+      "higham",
+      "kgobisa",
+      "vos",
+      "uys",
+      "pophaim",
+      "smith",
+      "manuel",
+      "quintas",
+      "twigg",
+      "mckenzie",
+      "andrews"
+     ]
+    },
+    {
+     "id": "p4",
+     "d": "2026-11-27",
+     "src": "City of Cape Town",
+     "logo": null,
+     "h": "Mayor Hill-Lewis announces MayCo tasked with ‘building SA’s City of Hope’",
+     "url": "https://www.capetown.gov.za/media-and-news/mayor-hill-lewis-announces-mayco-tasked-with-building-sa-s-city-of-hope/",
+     "who": [
+      "limberg",
+      "higham",
+      "kgobisa",
+      "vos",
+      "uys",
+      "pophaim",
+      "smith",
+      "manuel",
+      "quintas",
+      "twigg",
+      "mckenzie",
+      "purchase",
+      "andrews"
+     ]
     }
    ]
   }
