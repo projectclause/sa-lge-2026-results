@@ -23,6 +23,7 @@
   Promise.all([fetch("data/saffa-key.json").then((r) => r.json()), fetch("data/saffa-key-news.json").then((r) => r.json()).catch(() => ({ people: {}, week: {} }))])
     .then(([P, N]) => {
       const arts = (p) => ((N.people || {})[p.id] || []).map((a) => ({ ...a, p }));
+      // past-7-days count; with nothing this week the card shows the last article instead (and counts the list)
       const week = (p) => (N.week || {})[p.id] ?? arts(p).length;
       const by = Object.fromEntries(P.map((p) => [p.id, p]));
       const piece = (a, named) => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.h)}</a><span>${named ? `<b>${esc(a.p.n)}</b> · ` : ""}${esc(a.src)}${a.t ? " · " + esc(ago(a.t)) : ""}</span></li>`;
@@ -34,7 +35,7 @@
         if (!ps.length) { grid.innerHTML = `<p class="sf-kp-empty">No one from this region yet.</p>`; return; }
         if (who && !ps.includes(by[who])) who = null;
         const feed = (who ? arts(by[who]) : ps.flatMap(arts)).sort((a, b) => (b.t || "").localeCompare(a.t || ""));
-        grid.innerHTML = `<div class="pl-voices">${ps.map((p) => `<button type="button" class="pl-voice" data-k="${esc(p.id)}" aria-pressed="${who === p.id}" aria-expanded="false">${face(p)}<span><b class="pl-nm">${esc(p.n)}${p.cc ? `<img class="pl-vflag sf-kp-flag" src="assets/flags/${esc(p.cc)}.png" alt="${esc(CN[p.cc] || "")}" title="Lives in ${esc(p.lives)}">` : ""}</b><span>${esc(p.role)}</span>${p.born && !/^not confirmed$/i.test(p.born) ? `<i class="sf-kp-born">Born in ${esc(p.born.split(";")[0].trim())}</i>` : ""}${arts(p)[0] && arts(p)[0].t ? `<i class="sf-kp-last">Latest ${esc(ago(arts(p)[0].t))}</i>` : ""}</span><em title="Articles naming ${esc(p.n)} in the past 7 days">${week(p)}</em></button>`).join("")}</div>
+        grid.innerHTML = `<div class="pl-voices">${ps.map((p) => `<button type="button" class="pl-voice" data-k="${esc(p.id)}" aria-pressed="${who === p.id}" aria-expanded="false">${face(p)}<span><b class="pl-nm">${esc(p.n)}${p.cc ? `<img class="pl-vflag sf-kp-flag" src="assets/flags/${esc(p.cc)}.png" alt="${esc(CN[p.cc] || "")}" title="Lives in ${esc(p.lives)}">` : ""}</b><span>${esc(p.role)}</span>${p.born && !/^not confirmed$/i.test(p.born) ? `<i class="sf-kp-born">Born in ${esc(p.born.split(";")[0].trim())}</i>` : ""}${arts(p)[0] ? (week(p) ? (arts(p)[0].t ? `<i class="sf-kp-last">Latest ${esc(ago(arts(p)[0].t))}</i>` : "") : `<i class="sf-kp-last">Last article${arts(p)[0].t ? " " + esc(ago(arts(p)[0].t)) : ""}</i><span class="sf-kp-lasth">${esc(arts(p)[0].h)}</span>`) : ""}</span><em title="${week(p) ? `Articles naming ${esc(p.n)} in the past 7 days` : `No articles this week; the ${arts(p).length === 1 ? "last article" : "last " + arts(p).length + " articles"}`}">${week(p) || arts(p).length}</em></button>`).join("")}</div>
           <p class="sf-kp-lbl">Latest${who ? ` <span>· ${esc(by[who].n)}</span>` : ""}</p>
           ${feed.length ? `<ol class="sf-kp-list">${feed.map((a) => piece(a, !who)).join("")}</ol>` : `<p class="sf-kp-none">No news coverage found.</p>`}
           ${ps.some((p) => p.credit && p.img) ? `<p class="sf-kp-credit">Photos: ${ps.filter((p) => p.credit && p.img).map((p) => `${esc(p.n)}, ${esc(p.credit)}`).join("; ")}.</p>` : ""}`;

@@ -249,3 +249,5 @@
 .sf-night .sf-key .k-cg { background: #101318; border-color: #101318; box-shadow: inset 0 0 0 1.4px #fff, 0 0 0 1px #101318; }
 .sf-night .sf-lbl { letter-spacing: .1em; }
 @media (max-width: 620px) { .sf-night .sf-lbl { font-size: 10px; letter-spacing: .06em; } }
+/* nothing this week: the card shows the last article's headline under "Last article" */
+.sf-kp-lasth { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 2px; font-size: 12px; line-height: 1.3; color: #444; }
