@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-30",
-    "time": "08:24"
+    "time": "10:52"
   },
   "items": [
     {
@@ -2500,6 +2500,30 @@
       "src": "IOL",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcGQ3SkpkU2s3QzR6SVV0MDB3RExGYVZiTmlEZzJrWmluY2g3ckxRM21DMzBRak9tV2RPQlB4M3QzYnFMTVo4YXVnb1NqRTNHdUU4bmk2bk9hM2JKYWViRDNKZnNsRmU1R09PZk1sVl8xQW56OGtxNGZvNDczdm9GMHVET1dVbDZPcTd2bl9VZDBVdUY3a2ZhYzdMWTg?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-52c39b3757",
+      "j": "geordin",
+      "d": "2026-11-30",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "Geordin Hill-Lewis Says ActionSA’s Demand to Drop Helen Zille As Mayoral Candidate Was Unreasonable",
+      "s": "Briefly News reports Geordin Hill-Lewis says ActionSA's demand that the DA drop Helen Zille as its mayoral candidate was unreasonable.",
+      "src": "Briefly News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkZKWTlXUV82aXRRZWQ1V3RiWTNTUkdrbGdyYU1sd0pSal9zcEpZT2RpRHZPTy1HZXMxdWsyYW1tVHVuQl83SlpLWVBYNE5zVU1IWDBJNmhwR0FJR25QVVRJZGpHdTF5N29pSDdCa2E2dnZtbDR6YndWcnY0VnlZOXJGWFVKR3BHNHRIc0VoMlFOcjhjMng1cVlRSlM0NlJvaVdjTVZSQmkxN3hzVTNTMFYtR0NXNm41d0hmS0tZRQ?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-903c50b4ce",
+      "j": "mketsu",
+      "d": "2026-11-30",
+      "kind": "Article",
+      "place": "Ekurhuleni",
+      "h": "Ekurhuleni’s new mayor promises 100-day service delivery report, accounting for every rand",
+      "s": "EWN reports Ekurhuleni's new mayor has promised a 100-day service delivery report that accounts for every rand.",
+      "src": "EWN",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEt6cFEySzJIanRuWTlJdGcyWkNlN2JYc2tVSENHYTJCb21ncEJPb2IxMmdpOUNtNUlrZlk4X0kzN3VMTmx2Ri1vZUc0OExSUlgyVWhoMENwS25QTE9wZUJDcUF5UndvMmxVbEpvc3ZZNEJNWUJsRno2SjJkVG43c1BGSFFuZFJtMGdMajlvbEstRzdxa1B5bnAwbHdhZGl3V0p2QWNhTEJXXzNuU0F6QlF4QlZHSDJweXZudWc3MA?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -2573,7 +2597,8 @@
       "a-606bc2a82b",
       "a-d81a61f4ef",
       "a-fe20a2012f",
-      "a-c8b2ee32e6"
+      "a-c8b2ee32e6",
+      "a-52c39b3757"
     ],
     "da-offer": [
       "a-7ec03aa2b8",
@@ -3915,6 +3940,24 @@
         "h": "WATCH LIVE | Joburg to elect mayor",
         "d": "2026-11-27",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGVoU0g5M0UzZ2ttSlFSZk5kSzJoLWtITmYzSUROVVdxWGl3ZTlXY1pNNXV4Y1lUVWNLXzFhUkxKR3NZTC1heTFTVGhGNWl2RkJGYTF0M3dxeURpUzdtazltM0cyUVZIeDdYU04zUFJIX1o2WS1IRzFFcEpLcFlsSGh0d0lqem9R?oc=5"
+      },
+      {
+        "src": "Business Day",
+        "h": "CARTOON | Mashaba’s mayoral chains",
+        "d": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbGE3ekVTMkdiS0Nka241akFGc0N1N1FPZkRrSng5R0tTNDRxVmo3NXF5OHFrVXJhVWNlM19LLVRhdVoxdXh5STdRSTVCZDM0VFdCSWJZMERVeElwZ0k5cEJqVU9ZX1ZobHc4cXRkRGpTNmNRalJxUWlNZmZBR3NQbm5CZlR4ejBf?oc=5"
+      },
+      {
+        "src": "Macau Business",
+        "h": "S.Africa’s Johannesburg gets new mayor after fraught talks",
+        "d": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVU5OM0hya0RCd216WUl0OENFZzdPWTZMYmlGc1FkRlRBMC1saUxKTmVuNVV3Wk1NcTdNcXJqdkZtUTlDek5wZnM3amhtdHVHUG1wNHJhOVpoZkNlWDdlZ1RJSk9kOGNROGZqcVhKT2tvNUFhUnNuSE5ZanZuOFIwQjZFa3RRZlNMZi1Hcw?oc=5"
+      },
+      {
+        "src": "themercury.co.za",
+        "h": "ANC pushes for key Johannesburg council positions after MK Party coalition exit",
+        "d": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT1lack5hV29saGdTcFBnbi15dzcyTG01VFFTYlpSSDJxNVRmdkk0MEtxSzN1RWpfdkJPSU80UUotazdwUUtqNm03azB1U3ZXLUVQQmJTLWVZNGFYQXh1TDZzOVBtYnI0bHNYdGN3Q21neUJOZ1RfRXc0MW9BanhqUF9UNEl3ZEhsT3VUd0liSWZPSW9ubVVwZVEtd0VFVE50WlZaa1c1ZG5MNi1EdVFUaVB4eVl1VWRxNGNIZkNQV1RDN2FYNWVLVDZR?oc=5"
       }
     ],
     "councils": [
@@ -6210,6 +6253,12 @@
           "h": "MKP dominates new eThekwini Exco line-up",
           "d": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT3AwSHBQbXNNT2k3QWlxT0h2NFpubnR6UzVhUFo1WndHQmtxV3pFdDNGNlFTWWFOT1pEOUhkcm0ybndKaXNpcTZ2aGFzWFNYbmxWRVNVZkNqWlVaWXo4YXZrR2VScE8tS1E5bHlwX1R4bGtsNlVWMDJ1UE1uVng4SGdrcjlYU0s5RHRzSWl2R0RXQQ?oc=5"
+        },
+        {
+          "src": "ECR",
+          "h": "Water crisis top priority for new eThekwini mayor",
+          "d": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLVc4MmxQanNfcFZ1ZHdObDl6WGUyM1QzdnFRd3NDbl9LSEt3RW9BeVVNaTh2ODZsazlfSjMzWFhaMXFheW90MTVtTHk5cWI4VWhPa0hocTRKS0s3aGhDMFFPTncwb3VDQmUyRFFaOUtSOW1PVERmbWNuSEpxNGFURGp5UDBvTHprV1E?oc=5"
         }
       ],
       "sec": [
@@ -6822,10 +6871,10 @@
     {
       "cat": "Ekurhuleni",
       "place": "Ekurhuleni",
-      "h": "The ANC's Mziyanda Mketsu is elected Ekurhuleni mayor, and the council moves to create a deputy mayor post",
-      "dek": "The Citizen, IOL, EWN, eNCA and Central News South Africa report the ANC's Mziyanda Mketsu has been elected executive mayor of Ekurhuleni, and BusinessTech reports the ANC has taken the metro with ActionSA and the EFF. EWN and Townpress Newspaper report Mketsu has vowed zero tolerance for corruption, IOL reports the council has supported a motion to establish a deputy mayor position, and the Cape Argus reports Mashaba has confirmed ActionSA's Xolani Khumalo for the post.",
+      "h": "The ANC's Mziyanda Mketsu is elected Ekurhuleni mayor and promises a 100-day service delivery report",
+      "dek": "The Citizen, IOL, EWN, eNCA and Central News South Africa report the ANC's Mziyanda Mketsu has been elected executive mayor of Ekurhuleni, and BusinessTech reports the ANC has taken the metro with ActionSA and the EFF. EWN reports Mketsu has promised a 100-day service delivery report accounting for every rand, IOL reports the council has supported a motion to establish a deputy mayor position, and the Cape Argus reports Mashaba has confirmed ActionSA's Xolani Khumalo for the post.",
       "brief": [
-        "The Citizen, IOL, EWN, eNCA and Central News South Africa report Mketsu was elected Ekurhuleni mayor; EWN and Townpress Newspaper report he vowed zero tolerance for corruption, with Townpress noting what it calls graft baggage, and Inside Politic reports he promised a clean administration.",
+        "The Citizen, IOL, EWN, eNCA and Central News South Africa report Mketsu was elected Ekurhuleni mayor; EWN and Townpress Newspaper report he vowed zero tolerance for corruption, with Townpress noting what it calls graft baggage, Inside Politic reports he promised a clean administration, and EWN reports he has promised a 100-day service delivery report accounting for every rand.",
         "EWN reports the DA's Rasilingwane slammed a 'cabal' after losing the mayoral vote to Mketsu, and BusinessTech reports the ANC took Ekurhuleni with ActionSA and the EFF; The Mercury had reported the DA was holding out hope for a coalition as the ANC-ActionSA deal took shape.",
         "IOL reports the council supported a motion to establish a deputy mayor position; the Cape Argus reports Mashaba has confirmed Xolani Khumalo as deputy mayor, the Daily News and the Independent on Saturday report Mashaba backs Khumalo and warns criminals to 'run', and EWN reports Khumalo is not expecting to be elected yet.",
         "IOL, Business Day, EWN, Inside Politic and Townpress Newspaper report the EFF's Nthabiseng Tshivhenga was re-elected speaker with 142 votes; The Star reports Kagiso Lerutla presided over the inaugural council meeting.",
@@ -6850,7 +6899,8 @@
         "a-5f6724a42d",
         "a-59be38670d",
         "a-c0ad9622ce",
-        "a-8b3b760d35"
+        "a-8b3b760d35",
+        "a-903c50b4ce"
       ],
       "coverage": [
         {
@@ -8248,9 +8298,9 @@
       "dek": "IOL, News24 and SABC News report the MK Party and ANC have taken uMhlathuze, with Nomathamsanqa Mthembu elected mayor, and The Witness and Central News South Africa report MK's Mervyn Dirks has taken the Msunduzi mayoralty with ANC backing. Tabloid Newspapers reports MK's Stuart Zwane has been elected Newcastle mayor, while The Citizen reports a last-minute deal put the ANC, DA and IFP in control of KwaDukuza.",
       "brief": [
         "IOL, News24 and SABC News report the MK Party's Nomathamsanqa Mthembu was elected uMhlathuze mayor; News24 says the ANC-MK pact sidelined the IFP and DA.",
-        "The Witness reports the MK Party and ANC formed a coalition to govern Msunduzi and that Mervyn Dirks has pledged a services and finance turnaround as mayor; Central News South Africa reports Dirks secured the seat with 53 votes after the ANC backed MK, and that the two parties took uPhongolo.",
+        "The Witness reports the MK Party and ANC formed a coalition to govern Msunduzi, that Mervyn Dirks has pledged a services and finance turnaround as mayor, and that the ANC denies shutting the DA out; Central News South Africa reports Dirks secured the seat with 53 votes after the ANC backed MK, and that the two parties took uPhongolo.",
         "The Citizen reports a last-minute deal saw the ANC, DA and IFP take control of KwaDukuza, and The Witness reports the ANC and DA partnered to keep MK out there.",
-        "Tabloid Newspapers reports MK's Stuart Zwane was elected Newcastle mayor, and The Citizen reports a deal in Endumeni delivered a surprise mayoral victory for the IFP.",
+        "Tabloid Newspapers reports MK's Stuart Zwane was elected Newcastle mayor, The Citizen reports a deal in Endumeni delivered a surprise mayoral victory for the IFP, and IOL reports the ANC's Cele-Luthuli was re-elected Umdoni mayor.",
         "Scrolla.Africa reports MK Party legislators have quit to take seats in KwaZulu-Natal councils, and The National reports coalition deals are reshaping municipal power in the province and exposing ANC divisions."
       ],
       "auto": true,
@@ -8408,6 +8458,18 @@
           "h": "Zuma's MKP Wins Five KwaZulu-Natal Mayoral Posts",
           "d": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcU5wYnVnQXM0Tk1PdlU0bFRRSFNhSVRFQlR5U21FNkpVaVJJeGJMRTVxa2NXNWpmYlhaamZPWWF5akJvTVlGVkpzY0NyVmx5NHFla1dLb3haMF9IV1BFN2pqWDRqN2tsSlVkU0Y5Vmt5bXlxNkI2LVhwNkZWalliYk5uMG11Ykd4Qmln?oc=5"
+        },
+        {
+          "src": "The Witness | Your compass in the community",
+          "h": "ANC denies shutting DA out of Msunduzi coalition",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSHl0ZUlHOE5HWEFLZ0ZMaWN4LXhhQ3JrQ1hUZHFFeU1tck9EVVN0emlONG16UGNickZRbGtfYWFoeVpLaFgybnoxYklkQVNOY1U0THJsNjR6b2cyZlF2WExNMGc2YTh1VUE0SkNqOUE2a1l4QVJhQ1NESjhuSU9vYWpObWRWU09sMUo2ZjdGVjRGdF9zMHc?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "ANC’s Cele-Luthuli re-elected as Umdoni mayor",
+          "d": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjZscFlqT1VDNF96MlZCQWdkX3dXVWtCMnQtc2pRZ3RkQUI5OGgxdGVMNHlxeUpUMTc3a2QyMkRFUjBpMC1XUlQ3VVo1LUNIcFlvYUtNNTJHbndWdVpySl9MejBrUkZES05PZmNkX1hGS3BMSzN4d3ItUUx2Si1lRzRFc0RQQnFSSzQzcnNRQnJ3ODVkWk1DUnpB?oc=5"
         }
       ],
       "sec": [
@@ -8421,13 +8483,13 @@
       "cat": "Johannesburg",
       "place": "Johannesburg",
       "h": "Mashaba prepares to name his mayoral committee after first days focused on water, power and vandalism",
-      "dek": "SABC News, News24, eNCA, Daily Maverick, Jacaranda FM, Daily Sun and Joburg ETC report new Johannesburg mayor Herman Mashaba has moved to tackle the city's water, power and service delivery crises, and SABC News and EWN report he says vandalism of infrastructure should be treated as treason. EWN, IOL and SABC News report Mashaba is set to announce his mayoral committee, with IOL saying the announcement is due on Monday afternoon and EWN reporting the coalition parties agree on how the posts are allocated.",
+      "dek": "SABC News, News24, eNCA, Daily Maverick, Newsnote, Jacaranda FM, Daily Sun and Joburg ETC report new Johannesburg mayor Herman Mashaba has moved to tackle the city's water, power and service delivery crises, and SABC News and EWN report he says vandalism of infrastructure should be treated as treason. EWN, IOL and SABC News report Mashaba is set to announce his mayoral committee, and Polity.org.za and Newsnote report he has appointed Michael Beaumont as chief of staff.",
       "brief": [
         "EWN, IOL and SABC News report Mashaba is set to unveil his mayoral committee, and IOL says he will announce it on Monday afternoon; EWN reports the new coalition parties are in agreement on the allocation of MMC posts.",
-        "SABC News, Daily Maverick, Jacaranda FM, Daily Sun and Joburg ETC report Mashaba has moved to tackle the city's water and power crises, eNCA quotes him saying 'water is a crisis for me', and News24 reports he spent his first Sunday as mayor touring water and electricity infrastructure.",
+        "SABC News, Daily Maverick, Jacaranda FM, Daily Sun and Joburg ETC report Mashaba has moved to tackle the city's water and power crises, Newsnote reports he has put the water crisis at the top of his agenda, eNCA quotes him saying 'water is a crisis for me', and News24 reports he spent his first Sunday as mayor touring water and electricity infrastructure.",
         "The Citizen reports Mashaba has demanded answers from Johannesburg Water and City Power, that he has been warned not to stray from his pledges, and describes his term as a 'do-or-die scenario'.",
         "SABC News reports Mashaba will prioritise protecting the city's infrastructure, and SABC News and EWN report he says its vandalism or destruction should be treated as treason.",
-        "South African Daily reports Mashaba has appointed ActionSA national chairperson Michael Beaumont as Johannesburg's chief of staff, and Briefly News reports he has dedicated an inner-city project to the late DJ Warras."
+        "Polity.org.za, Newsnote and South African Daily report Mashaba has appointed ActionSA national chairperson Michael Beaumont as Johannesburg's chief of staff, and Briefly News reports he has dedicated an inner-city project to the late DJ Warras."
       ],
       "auto": true,
       "id": "mashaba-first-days",
@@ -8544,6 +8606,24 @@
           "h": "Do-or-die scenario for Mashaba",
           "d": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXSjdGb0FiSXFhbXBuUHRscGhnZ2trYnBsSHRGYUJiYXBFNTVCWGZ6bHI5aUgxcDZIR0pzbjJOMERWUFlTcHU1OWwtWHkxcGFpRVctTldhbWJ3QU80d3oyQ19jTWJKOExmNFc4Y3V2M3BkbU0yVGVmUXpB?oc=5"
+        },
+        {
+          "src": "Polity.org.za",
+          "h": "Mashaba appoints Michael Beaumont as Chief of Staff in CoJ",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWRDM2tFQXZFU2R6ZzRmTGhXUnd4NUpzaHdBUHhUcjVteGVWNDVObGxHV1RiZEVnN1FYMGZ5RU9xanlQWEdocFNQaGlCZ3c2SU9ySE9uSGt6aTlVeEdDLXcweWViaS1qNkdUUHdXdWpjTlVZdUs4VWxjVzJhN3YxWTlHNUxlekt1RnM3ajJmV3ZzcFFrcVphbGF3aDltVnlJZVJnbzhn?oc=5"
+        },
+        {
+          "src": "newsnote",
+          "h": "Mashaba Puts Water Crisis at the Top of His Agenda as He Hits the Ground Running",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEVlcnZQUXpfSlNIejlHVEpGZnR6N0VZVTZQSm1kRFU2SnNJcHNVQUhVOVlPamlKd3oySHdxak5oMXJleGdrc3B2Ny1wRUN4NXFCVGRtNHp0Tzh5MHVwODR2dWo5VGw4X09oUFpscExNeU0wcG5EUy05TkdJUzJNd29PMUhGVHJrR0kyUWtqX043X2lzUTA1SVdTQk9YNFVudklnTXdSWQ?oc=5"
+        },
+        {
+          "src": "newsnote",
+          "h": "Mashaba Brings Back Michael Beaumont as Chief of Staff in Johannesburg",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFdVUlFxSF9iWjZYNU81RWNuRUJraFJfeE1MYmhwRnY0bkxvOFBLSjE5N2xuNGtWNWN2ZUxfY2hGM3BDYTUyS3VlYkEwLVk3eDdoYjQ1MTRvMk1RU2RSaWJEUk5rNlkzcGtaYTlKV0NzeW5LTGxYbGw4N3V2SEppOGF3d0hSRWVONnhRdlUxVXZFTEpPV2FPenRB?oc=5"
         }
       ],
       "sec": [
@@ -10000,6 +10080,22 @@
     "452b24f2047c",
     "e14941d5fdd5",
     "6e05749fdf5d",
-    "f58c60b4d1b7"
+    "f58c60b4d1b7",
+    "49cd151e98e9",
+    "f5a91fc4e302",
+    "d3c7e8e2585c",
+    "272bad44662a",
+    "52c39b375710",
+    "903c50b4ce00",
+    "a7360962698d",
+    "2530e939a940",
+    "f44f2be4e647",
+    "a1389e1d550b",
+    "ce2b15b89fe8",
+    "666c68185821",
+    "88fa65136593",
+    "69f25b3c3cf4",
+    "4d9713ad5f30",
+    "5588af22ec88"
   ]
 }
