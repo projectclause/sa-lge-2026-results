@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-30",
-    "time": "06:24"
+    "time": "08:24"
   },
   "items": [
     {
@@ -2476,6 +2476,30 @@
       "src": "News24",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUHgxb3paaGY2Z19kSmUxUGZSam0zVjg0Zmw3UXhxcHhFRGNCRGV0RGhXWHBERlZKNjV0bzJWenZ0QTB5YVExVGNYbl9Qbi1fWDdZcV90TE1kM2thZ0Q1TkFiX1lCQ3RTcExOaG4ya29VNkJZTnBmektLY3lnUTVHcEJVdEhBbWNTRDFSZFhFNlB2Nkh3UWszWFpTLXp0SnlNZnlvSGtxbTdBRmtmQ3VvbEVpazRtaE5BV2lnaENHQVJZMVdfX0txZktJMlhsYndrN2c?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-b021048594",
+      "j": "geordin",
+      "d": "2026-11-30",
+      "kind": "Article",
+      "place": "Gauteng metros",
+      "h": "Hill-Lewis: No good-faith attempt to engage with DA about forming Gauteng coalitions",
+      "s": "EWN reports DA leader Geordin Hill-Lewis says there was no good-faith attempt to engage with the DA about forming coalitions in Gauteng.",
+      "src": "EWN",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYVh6VDFYRGtTYmxsTUxCZ0drelh0alp6Y1dOMktVN3Izb05kaWVoYVZJSXVOT25fbjQyR3kxNS10WW9jVmFpaHJjeTBkcWtwdF9tU2FrWXpRQjQyaVRDYnZYVnBPUFhHYmZ5MWVJVFk0Y29DcDRWWGpJVktBLWs4TGJSMjV1TUt6ZlprbXlXTThXNVlMaVBjdmFiVHNTWUZacGJtZE0xYWxIOGRLZmlwWDZWSXY2M3M?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-9ec11d8daf",
+      "j": "geordin",
+      "d": "2026-11-30",
+      "kind": "Article",
+      "place": "National",
+      "h": "Hill-Lewis says coalition talks can work against DA",
+      "s": "IOL reports Hill-Lewis says coalition talks can work against the DA.",
+      "src": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcGQ3SkpkU2s3QzR6SVV0MDB3RExGYVZiTmlEZzJrWmluY2g3ckxRM21DMzBRak9tV2RPQlB4M3QzYnFMTVo4YXVnb1NqRTNHdUU4bmk2bk9hM2JKYWViRDNKZnNsRmU1R09PZk1sVl8xQW56OGtxNGZvNDczdm9GMHVET1dVbDZPcTd2bl9VZDBVdUY3a2ZhYzdMWTg?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -2604,7 +2628,9 @@
     "gnu": [
       "a-bce041a3cd",
       "a-8f09033fd6",
-      "a-e95c314513"
+      "a-e95c314513",
+      "a-b021048594",
+      "a-9ec11d8daf"
     ],
     "anc-metros": [
       "a-94bb8c0823"
@@ -4535,6 +4561,18 @@
         "h": "DA vows to hold Tshwane coalition accountable",
         "d": "2026-11-27",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU0dlMzJFVUxINkI0OVJoV2tFS0U2RDFqbGtCeFZBNUhnTGZLSmVublZQRmdBd1JCRnR3SnpHU0F1THFCVkdJQzRhUEg2TXI3NTBfaGo0ZEdRNVJwRHZJanVIemxVeDY3cFZHMk1ldFdKeUZVZ0tIdEVLcUNwMTRST1cydEQ5a05hZjlsOQ?oc=5"
+      },
+      {
+        "src": "dailynews.co.za",
+        "h": "DA loses bid to postpone Tshwane mayoral election as ANC, EFF, MK Party and ActionSA prevail",
+        "d": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcEc5amxvaExjaThjcktDVFBzS3gyU1UyOHBscm5ZSGlTSEpRYm94c2pFRVc0YUM4TjF6ZDZhVmtTX08yN1BOQVNjQ0V1dGdvancxUElFVHNfdlVKSnVjX2RsblhBRFZ1eXQzS2VHZF83R3l0cUx0NHRNU3dMYk83ZzQweDYwUVhBaGV6U09SVzZTUEMtZjNPbDBWMFVDeUxpZlZtd3BwSmxBcTNNS3NOeVpkc25hYXVVaV9Ib21pNFE5NWhnLXRSdV92RkV0bXM?oc=5"
+      },
+      {
+        "src": "TimesLIVE",
+        "h": "DA labels new Tshwane government a ‘coalition of chaos’",
+        "d": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUYtUzhqVWRwZy1PcVlrNVh3ZkFVSU5MWGc1bXh5ZjRhRDUxNFp2LUlwSWdFLUdXbGhNeDhrbnZSai1yR0hmUGVJSDIyNGd5Ym5xNEVLZkN5UGpKQ3VGVHBZekpUNDNrQUwtZWVhYzdZb09meGNLNG9Fanh2a3NFLU9uVm9mWGhLUUdjZ1hnaVZDdlBrdGo4eUVZMG1GbEttREpDcw?oc=5"
       }
     ],
     "actionsa": [
@@ -4981,6 +5019,12 @@
         "h": "Hill-Lewis Signals Possible DA Exit From GNU Amid Growing Tensions With ANC",
         "d": "2026-11-29",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGpleDdXR0lGQ2xhNzdUQXNtV3BNa2RDNmx6VkxBWFZlbkd1MHMyMEFWQV9FVURyNWdqc0tTV1V6d25JZWNEZ2lTRnZ2MGR3b0JiaDRfaEpYdGtuYkQzRGwxYnVwclh3V1Zsb19oaU1LUGRERTJPTFhJMEJIY01Kc1E1M1lXZ1FrTUFhUnMtb0Rlc01BUHpaeTNVYTQxMzcwWGZNLQ?oc=5"
+      },
+      {
+        "src": "The Citizen",
+        "h": "‘Too important to abandon’: DA unlikely to quit GNU despite coalition tensions – analyst",
+        "d": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFA1S2ZFQUN1bWxhX1BuV2hJNUtFVG8yZC0tdHlaYW1OZFhSOWVWNXFObl9Ub0tZcVZmNGozVFpmMmpKenVmbVczU204VTF5cG13UUlJd3M0amdZcHFSSmY2NDJ4ZTB5QzJPbC0ydzNlanlrNzhia0dLNml5Z213Q1JWQ3JiaURRb1poWDVLekpzVlExQWsyVWg3V3YwVDY5SldJajZvdw?oc=5"
       }
     ],
     "pr-seats": [
@@ -5149,7 +5193,7 @@
       "brief": [
         "SABC News, DailyNews, The Witness, eNCA, IOL, The National, Central News South Africa, Fullview and others report Phakathi was elected mayor with ANC help; TimesLIVE reports he pledged 'radical change', and The Mercury reported MK's Mchunu saying the party saw no ANC reluctance to work with it.",
         "SABC News reports Phakathi pledged to resolve the water crisis within 100 days, and IOL, The Star, the Sunday Independent and The Post report he has put the water crisis at the top of his agenda.",
-        "The Sunday Tribune and IOL report the MK Party’s Thabani Luthuli was elected deputy mayor, and The Witness, the Sunday Tribune and IOL report the ANC's Nyawose kept the speaker's position.",
+        "The Sunday Tribune and IOL report the MK Party’s Thabani Luthuli was elected deputy mayor, The Witness, the Sunday Tribune and IOL report the ANC's Nyawose kept the speaker's position, and IOL reports the MK Party dominates the new executive committee line-up.",
         "IOL reports DA insiders blame 'arrogance' for the party's exclusion from the coalition; SABC News reports the DA confirmed a last-minute coalition offer to the ANC that failed, and The Mercury and IOL report the DA's Hoosen warned it will keep a close eye on public finances.",
         "IOL and EWN report five councillors, including former mayor Cyril Xaba, resigned from council, and Tabloid Newspapers reports four ANC councillors withdrew; the Mail & Guardian reports allegations of dirty deals, and IOL reports an ANC KwaZulu-Natal official is accused of lobbying against the MK coalition."
       ],
@@ -6148,6 +6192,24 @@
           "h": "'We won't allow DA to dictate': Zuma’s MK Party eyes deal with ANC to take eThekwini",
           "d": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblotSENSa29IM05OUVBQNFJBY2p5UWxKMUpMSW9wQ3M3Q3c1dUZTWGc4SW54N3FtSHJpU3ctcFBibjBZRWlMdmdFYm83YnlfbWhMNnJOUkEtQ0NSaW1MclhGbE5EU2lYaTNkZDVaRGx1ZmZKR3l1cU9VSVdWOW4zTC0tZVdYXzZRaTI5Vy01Sm5TTXFXREVNR2Zhc1ZHM05rZ1FCTlhJcC1EUW5IWXBZVVlLU0FLMWVf?oc=5"
+        },
+        {
+          "src": "thepost.co.za",
+          "h": "eThekwini council to elect mayor and other leaders on Friday",
+          "d": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWE5CbVY4YjdFc0dpOWVHZ2JmR0FnWEtSbjFUREpjaGJDTk1UOWVpUW9GT1NOaU9ob1NfazlPXzIwcTE0aVU4QktWbUl4WGZaNjRTb29EX1czTlFGaUYwSzRKd1ZmWHBYTXE4ZDZ5dGl4cjFwWGZVaGVNOUR0ZGRiTjZ4QUliZklaQVhXS040UVZyR1VxeklhY1BOU0V6a2VlNlc0VVpYbFBhSXM?oc=5"
+        },
+        {
+          "src": "Sowetan",
+          "h": "RECORDED | eThekwini council reconvenes to elect top city officials",
+          "d": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW1KYjNNR0s2WUF2ZV8tbTNEazQ3eVRDTW96ZmVKcjdyYmZhUnVGdzlwYnNtSUM0MGhFd3hvb2NPek9OcElaZHRMTmZHUEJCeW5sdkRpRmhWNXd2aHU5SThMcy1VcnVEYi1uWElCOWlnc2pObGpkQTI5MFlTcllGQmltNnZIUXBOX1Z0NzNTVnE0cFRqVVViOGFCY2NzM2U2dmE0Sl84dWhaMEJvaHE4?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "MKP dominates new eThekwini Exco line-up",
+          "d": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT3AwSHBQbXNNT2k3QWlxT0h2NFpubnR6UzVhUFo1WndHQmtxV3pFdDNGNlFTWWFOT1pEOUhkcm0ybndKaXNpcTZ2aGFzWFNYbmxWRVNVZkNqWlVaWXo4YXZrR2VScE8tS1E5bHlwX1R4bGtsNlVWMDJ1UE1uVng4SGdrcjlYU0s5RHRzSWl2R0RXQQ?oc=5"
         }
       ],
       "sec": [
@@ -6736,6 +6798,18 @@
           "h": "A look at Malema's history of insults as Zille refuses to retract controversial claims",
           "d": "2026-11-29",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTkZXS2lNbkQ4SWxlVkhEVGlwS0lua2hWMGFBOVFPU1MteFlTZUVVQnJUSXQ1N2JmdWtDMXgzUmxfMHpEajk3NW0zR3hqVU1Rc1lKdnJuWUVPRHVzLXZ6RXhKNmZjYkgtZXBUYXJjbDVRLWRUdWxoMlZ2RnRJNUJNdWdsb0M1Wm5Ob3ptcG1sTE1KNzBjRnBpOHctTldjZTRXMnFXT2tGcm9lUmgxeUZmWndBUjRNWkc2SGJxNGlBeUcxdmtKSWRwUGc3c3VGNDg?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Malema wins interim interdict restricting Zille’s claims over Mashaba-era Joburg",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLURhMFZjV042cDRQa3VXYjRlNDUzWEtNZTZHYTFodHl4d3oxLWhhQk1ka1ljb1JZRk5YWUdCUWRfbUxvMGo5S3hwQ28xeElnTzFTWm9KQjhCejBqN2lZeWcyaDlIR0VhcGQyVjVOSEtnR1VBdFhqV0Qtak9yaDFTSldoX2pkZDZaeEVMUWFMamFwSWhwZEY2aUNvR3VzOXE4MDdxa2R4TlFZMWdHMmRGVUtwQlFDUGNDSGg1WU9COA?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Malema secures interim interdict as Zille reignites Joburg influence row",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNTU0MjFpZ01IS0lEbG1GZ0UxNXFldG1mSTQtVTJjY25OVXl2MXdGUHJDbjVZQVR2dmljSUdUcjN0bEQ5RjVIN0dWYlJGaGxuQWphTDZUY3RjTnU0SllWNkd1S2x0MkpMZ0hkTWs1anpoY2pmWm5nY3lHX2FHNzBJenVwWThfWGFIXzFSQkFyN3p6VGNYdXh3UzFLakpsa01uTEM3c2NEWThVbXVnSVhucUd1WWg3Uzg?oc=5"
         }
       ],
       "sec": [
@@ -8347,11 +8421,11 @@
       "cat": "Johannesburg",
       "place": "Johannesburg",
       "h": "Mashaba prepares to name his mayoral committee after first days focused on water, power and vandalism",
-      "dek": "SABC News, News24, Daily Maverick, Jacaranda FM, Daily Sun and Joburg ETC report new Johannesburg mayor Herman Mashaba has moved to tackle the city's water, power and service delivery crises, and SABC News and EWN report he says vandalism of infrastructure should be treated as treason. EWN, IOL and SABC News report Mashaba is set to announce his mayoral committee, with IOL saying the announcement is due on Monday afternoon.",
+      "dek": "SABC News, News24, eNCA, Daily Maverick, Jacaranda FM, Daily Sun and Joburg ETC report new Johannesburg mayor Herman Mashaba has moved to tackle the city's water, power and service delivery crises, and SABC News and EWN report he says vandalism of infrastructure should be treated as treason. EWN, IOL and SABC News report Mashaba is set to announce his mayoral committee, with IOL saying the announcement is due on Monday afternoon and EWN reporting the coalition parties agree on how the posts are allocated.",
       "brief": [
-        "EWN, IOL and SABC News report Mashaba is set to unveil his mayoral committee, and IOL says he will announce it on Monday afternoon.",
-        "SABC News, Daily Maverick, Jacaranda FM, Daily Sun and Joburg ETC report Mashaba has moved to tackle the city's water and power crises, and News24 reports he spent his first Sunday as mayor touring water and electricity infrastructure.",
-        "The Citizen reports Mashaba has demanded answers from Johannesburg Water and City Power over service delivery.",
+        "EWN, IOL and SABC News report Mashaba is set to unveil his mayoral committee, and IOL says he will announce it on Monday afternoon; EWN reports the new coalition parties are in agreement on the allocation of MMC posts.",
+        "SABC News, Daily Maverick, Jacaranda FM, Daily Sun and Joburg ETC report Mashaba has moved to tackle the city's water and power crises, eNCA quotes him saying 'water is a crisis for me', and News24 reports he spent his first Sunday as mayor touring water and electricity infrastructure.",
+        "The Citizen reports Mashaba has demanded answers from Johannesburg Water and City Power, that he has been warned not to stray from his pledges, and describes his term as a 'do-or-die scenario'.",
         "SABC News reports Mashaba will prioritise protecting the city's infrastructure, and SABC News and EWN report he says its vandalism or destruction should be treated as treason.",
         "South African Daily reports Mashaba has appointed ActionSA national chairperson Michael Beaumont as Johannesburg's chief of staff, and Briefly News reports he has dedicated an inner-city project to the late DJ Warras."
       ],
@@ -8440,6 +8514,36 @@
           "h": "Mashaba expected to announce his new Mayoral Committee",
           "d": "2026-11-29",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEVabE5keHpnSlBMbWoxZUNLdkxidkYxN2VhdE5FLWpFMGdyUkQyRnlCS2JUTlpYQjJfQTdManVsemVYM1RwLUNya2FCanZzLVp1cUEycEJnX3p5R3ZnV0FTaXBtVzlXUERyUWxxQnlBRkNCVUdBcEJBOVNFN2p6RnRMbk1LNF8yX2xXdmVQY3lJUHNMUGE0NklzUQ?oc=5"
+        },
+        {
+          "src": "eNCA",
+          "h": "‘Water is a crisis for me’: Mashaba sets sights on fixing Jobourg",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFNBajV4MHo4SHg4eWFJb1l2anVVNlFldlh3NW1aUVRPUkpkS2xyc0NXb0tRVGdNVnJ2V3ByQml0TkFWY1ItT3ZBQjdqNG1qbEpLQWw4TzNWVmNVTElFc1ZUekNhWVkxUG9VN25zb0E5RVJMLVp6bUR5Yk9kZ2p4TlBHV2NlNDlCam4zYTRlaXZpTmYyTUZtMWRqMA?oc=5"
+        },
+        {
+          "src": "EWN",
+          "h": "New Joburg coalition parties sing same anthem on allocation of MMCs",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVRjaWxoSXZIWG5lakZldFhwaFNjWFhTTW01RXdBRkFzTHlZdXRJRGo4aTI2eWF5Qy1LbWdOQjk1QUMwZGNZdUhaSzk5UHNHUGpNZGpTV0FLRk5BZXFRVTVsbjlsVjk2TlhqVnk0YXozSXBjTDFOMVRGRnExSjIyVmZHZU1sbDJpcThFSGhsdGZmYUNHcG5zd0lObUhqMUFLTlE?oc=5"
+        },
+        {
+          "src": "African Insider",
+          "h": "Mashaba’s first big move after taking back Joburg",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdmFPNHFhMmtlaGZ1TFVRRERYQ09DeTVZeFZTRnYxS3ZtSlpYSWs4Z0N4a2NJbTcyN0xYdXZNVkdJRVVlN0JmQjQ1VFdfaHBlV2VoSXowRldvWmp0eXRPbjRpR2FOUjNuT196ajFUOG9SU1lmUWx4aHdzZ2pObDZ5MkRudEZOT2E2ZkUxdGN5c1VoR2M?oc=5"
+        },
+        {
+          "src": "The Citizen",
+          "h": "Mashaba warned not to stray from pledges to tackle Jozi’s woes",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTE1Sc2hxT1N0VGp2d0tmS0RVOFc0M1lCUEdBdDJXMG1ZNFNBZ0t6MEVpb1FkUkxmcGllYkVZWG92WEUyNlVsa2RIR19qVWtEZHVsbC1neVlEV1dnYVdPNnJCNEJ2UW15V20tYVItd2ltdFUyZElDcndOUU93RlNBaWlKNy10NlR6a2FtZTdEQjFSOC16STY5Sg?oc=5"
+        },
+        {
+          "src": "The Citizen",
+          "h": "Do-or-die scenario for Mashaba",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXSjdGb0FiSXFhbXBuUHRscGhnZ2trYnBsSHRGYUJiYXBFNTVCWGZ6bHI5aUgxcDZIR0pzbjJOMERWUFlTcHU1OWwtWHkxcGFpRVctTldhbWJ3QU80d3oyQ19jTWJKOExmNFc4Y3V2M3BkbU0yVGVmUXpB?oc=5"
         }
       ],
       "sec": [
@@ -9878,6 +9982,24 @@
     "0c7a86cc47cb",
     "020ad31c3e33",
     "9016c30f269d",
-    "84ba2cf9c7b2"
+    "84ba2cf9c7b2",
+    "44ce62fbd686",
+    "b51370e16476",
+    "c4fa1e32e89c",
+    "1a18eea20d66",
+    "fbd174f435b6",
+    "9d1689183e7d",
+    "15c1a90f2418",
+    "c2af197ad916",
+    "1e1c58419955",
+    "7e8190404c02",
+    "b02104859442",
+    "9ec11d8daf7f",
+    "161c50243d8e",
+    "94a8838dc6db",
+    "452b24f2047c",
+    "e14941d5fdd5",
+    "6e05749fdf5d",
+    "f58c60b4d1b7"
   ]
 }
