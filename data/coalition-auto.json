@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-30",
-    "time": "14:10"
+    "time": "15:28"
   },
   "items": [
     {
@@ -2524,6 +2524,30 @@
       "src": "EWN",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEt6cFEySzJIanRuWTlJdGcyWkNlN2JYc2tVSENHYTJCb21ncEJPb2IxMmdpOUNtNUlrZlk4X0kzN3VMTmx2Ri1vZUc0OExSUlgyVWhoMENwS25QTE9wZUJDcUF5UndvMmxVbEpvc3ZZNEJNWUJsRno2SjJkVG43c1BGSFFuZFJtMGdMajlvbEstRzdxa1B5bnAwbHdhZGl3V0p2QWNhTEJXXzNuU0F6QlF4QlZHSDJweXZudWc3MA?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-fc0eb01382",
+      "j": "geordin",
+      "d": "2026-11-30",
+      "kind": "Article",
+      "place": "National",
+      "h": "When coalitions fall apart, the DA will be ready, says Hill-Lewis",
+      "s": "Daily Maverick reports DA leader Geordin Hill-Lewis says the DA will be ready when coalitions fall apart.",
+      "src": "Daily Maverick",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUwxTFQwSnFHczJ3RmdWN2JydGZDU0pMQmxSNTBnazlmSjhlaWhzNGI3cmREYmNhZy1kVEJDVTA0QS0yV1EzZ0lOMEZEV0I3b3hjWVBQMjRyZ1IyRk8zTl9YclA2dVFKdURXajc2aWZpeWlGaXJlUlVlYW80WTdCTlpEM2lMYmdtTnhLVk9IbENveGtLZVNvblQ0YmNYZkNrSms0N291SVI0cGNYUVp0UC1PN1ZYNGhXNVpObUh2Rlk?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-3514a747c1",
+      "j": "herman",
+      "d": "2026-11-30",
+      "kind": "Statement",
+      "place": "Johannesburg",
+      "h": "SA:Herman Mashaba: Address by Johannesburg mayor, acceptance speech 27/11/2026)",
+      "s": "Polity.org.za carries Herman Mashaba's acceptance speech as Johannesburg mayor, delivered on 27 November 2026.",
+      "src": "Polity.org.za",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNi0zZ1ZYc2hDNnU0Zk82bndDdnpoQUtFaGRFbnJDYTFkVGNxMjZoWF9YM3VEdzk0STdqcTF3UVlMekFKN1YybnhBNTdaVEpoMklUNl9zVHRrNVpwSVlfd2RRc054QXVyTWFWQXYyUWQwUVd5UEF2YUlNWDNxelBqWEh2VkUwTUZJelZUU0NZMEdaci14NzE0Y3ZKbUE0dl9MQ1BrQ3pDNVRPM2pWZVgxUHhHV0Y4bXI0ZFE?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -2581,7 +2605,8 @@
       "a-9821231e15",
       "a-f21cca9277",
       "a-e10bf5036c",
-      "a-89ac662231"
+      "a-89ac662231",
+      "a-3514a747c1"
     ],
     "actionsa": [
       "a-773fa265cd",
@@ -2655,7 +2680,8 @@
       "a-8f09033fd6",
       "a-e95c314513",
       "a-b021048594",
-      "a-9ec11d8daf"
+      "a-9ec11d8daf",
+      "a-fc0eb01382"
     ],
     "anc-metros": [
       "a-94bb8c0823"
@@ -3970,6 +3996,12 @@
         "h": "ANC pushes for key Johannesburg council positions after MK Party coalition exit",
         "d": "2026-11-27",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTUF1d0xIa0V3Q3F0SmdreVlxV3dmNzFfR1JtbDdfM3ZocTAtcFNNUVAxN2pncW9wWWdESW1sVF93bjdBdFNTcDd1eHJpZzFJaHhOT3VrdHBsVWl4SWNuVWRaeDVjSy0tMVVFdVkwYkVCWUJ2Q3FwdDBhY2VuaUdLMFIwREdMeHlEdHJuUXhBSEVGQ2ZYN3V4LS1hcW5OSU1xNkFKdGlRaWdpMThWMk14WWx0SEE5RzcyT216elp3RkJ5bndJZmE5UzZlZEtHbjh6c2o0?oc=5"
+      },
+      {
+        "src": "Cape Times",
+        "h": "ANC's Adolph Marema defeats DA's Alex Christians to become Johannesburg council speaker",
+        "d": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaHBGM2NpSkRFcWpBNHZQdkE0Nk11OTZKeVl3Tzd5MWtSclZlSDBxRWdKTG5sb2k3Q1cyUC1QMUN6Nm9uZS1tUHZFWWFHanhqZnk3ZlpmTEx6aktMQ2ZacVhqaVNYQWF5NnpKV2JRZl9id1FWdVNRZG1RODUyRDV3Z0FiVTU2c2syMzJMVmw4M2NYdVhrdE9rdHNYQ1ZkUkxjamlCZXNxLXF5WmQ5eEpPdDRpX21FdVVQSDg5MWJxbE5VN2VsWmhqdmxOUWx2RTN5?oc=5"
       }
     ],
     "councils": [
@@ -5012,6 +5044,12 @@
         "h": "ANC Retains Metro Influence but Faces Steeper Losses in 2029",
         "d": "2026-11-30",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV29LcWdzWDZSUjk5cmF2blpNRXJ2WEl1M2RsY0gxVnhMaktxNjZmcG9vSGRDNXRjSnhuVm1fcGVXUDFpNlVzd0pLa29vdUkwaXJsTm1WcEVXdUVCXzQzMm0yVXVHQlBGTGhLRDhZekJSNkRNWEdyelc1T0ZYbTZ1Vk5xTVZyX3BIbklRSDB3VDVITl9iZ2YtWW03cw?oc=5"
+      },
+      {
+        "src": "power987.co.za",
+        "h": "Gauteng metros elect new mayors and speakers after coalition talks",
+        "d": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZldjdmVQZVY3SXNjanFXUW5rb3BDSE9IWG9TLXI4RUp1SmgyMWZHUEViYS1ncmhraTljRVd2bmY3VHczZmJ1ZW1QbnQxbUxzZkpiRTdubHNGM3RtRGdpSWxZTGQtMXdqS2xwTC00Q0hFTlNaZm1tNjFKeW4yQXplSXRtd2tOSWI0eExKOVhDbms2bFVZNlViMGtPa2xEQm1DMU5tTHRR?oc=5"
       }
     ],
     "gnu": [
@@ -6277,6 +6315,12 @@
           "h": "Thabani Nyawose re-elected eThekwini council Speaker",
           "d": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXI5UXR5Z1QwZTRxZ290eGQxRld2NUQ1ZW5PZlRlX2x4d3p3aTVyTFZrV2hQTFZzYXdrZWdEWUc0QjR6TnBvZUMxbGFtYWdCYWtMOEF2dUFCOVRub2l5S0R1ZlpfOS1VbUw3NkctY25YSDdhT0xfNE5veHlwOWl4TmxNWkNEeEVzWHM2a1NwNnIwaGY1S1Z2NkpyNFFOSlZQWEJrSw?oc=5"
+        },
+        {
+          "src": "Cape Times",
+          "h": "ANC’s Thabani Nyawose retains eThekwini Speaker position",
+          "d": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0NIaGV0NkZCMlh1RHBsN1UtUXM4a25fcEhJQnZDTXFVemZDNTZCUnkxalpqSXFORE5MZXp2WFFfY0I1VmhfWUZMMnpwN3UyTGdwRWIwOGVqR01hU2ZxVHktS1dTQWpZT3labDJDTWZvVEhnVFV1dHNkekJJYXdPUFlHU1NGZGFoSUNjUmx6bkJXOVFEWnBfSko5NThBLWtfVGwxbXJCRFFCdw?oc=5"
         }
       ],
       "sec": [
@@ -7406,6 +7450,12 @@
           "h": "EFF’s Nthabiseng Tshivhenga re-elected as Ekurhuleni council speaker",
           "d": "2026-11-28",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeXRUbVE1blFDdXdDMGs2cGI5Vlh3YnVjWEV4MWkxNTFsbmw5MDNnZkxBWDhmVnVockpmb1NQQ3dQajltcHVmNkgta1pjaW95TVE1bEgwLThnSk5hSm5vOXlKelJuV040Nk5Yb1hXWHEzX3lPVnhDc3BmSy01b2FsMGxEcWZxa2RDNl9NVjRLTmZteHVnaC11dXR1Zmxhcmdod2RnT29zNA?oc=5"
+        },
+        {
+          "src": "The Citizen",
+          "h": "WATCH: EFF and ANC request 30-minute recess, delaying Ekurhuleni leadership vote",
+          "d": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQ0lfSG5kbzV1STlHeGtrYlpkejJUc1Uxb3ZBTHZkUi1aaGp3NERPRlNid2w1djE0eWlqeUhBVWk0bGRJbG5MX183dGFBYzhNeFdpT0JQZHVQWldRbUpIU2J3YnBCYlhyd3RTQnVZS1J1VlY0X1l0VnlWVklFSndHQ3JtcXFqMkhHWGxwNDlLV2MzdXpqN042Y215WUZrZ0U0YlEweG1rY3lpT0hnYUtzdWxHRGhueGlLZ3cxOU5HQlQ3ZGZjem9qTjMxQ0FOOVV1TkRnMEo0a3FXYklvQzlPSlEzWUY0dkxfamdXQTBxSU9zaWtyYXhLZ19NWDFGNjJlWkE?oc=5"
         }
       ],
       "sec": [
@@ -8513,13 +8563,13 @@
       "cat": "Johannesburg",
       "place": "Johannesburg",
       "h": "Mashaba prepares to name his mayoral committee after first days focused on water, power and vandalism",
-      "dek": "SABC News, News24, eNCA, Daily Maverick, Newsnote, The Citizen, Jacaranda FM, Daily Sun and Joburg ETC report new Johannesburg mayor Herman Mashaba has moved to tackle the city's water, power and service delivery crises, and BusinessTech reports he is staring down his first major test. IOL reports the ANC is set to take the finance MMC post as Mashaba prepares to unveil his mayoral committee, TimesLIVE reports the Gauteng coalition is meeting to divide up metro posts, and Polity.org.za, Engineering News and Newsnote report he has appointed Michael Beaumont as chief of staff.",
+      "dek": "SABC News, News24, eNCA, Daily Maverick, Newsnote, The Citizen, Jacaranda FM, Daily Sun and Joburg ETC report new Johannesburg mayor Herman Mashaba has moved to tackle the city's water, power and service delivery crises, and Townpress Newspaper reports he inherits a wage deal with a disputed funding plan. IOL reports the ANC is set to take the finance MMC post as Mashaba prepares to unveil his mayoral committee, Briefly News reports MK gave up the deputy mayor post for one MMC seat, and Polity.org.za, Engineering News, Newsnote and Inside Metros report Michael Beaumont is his chief of staff.",
       "brief": [
-        "EWN, IOL and SABC News report Mashaba is set to unveil his mayoral committee, and EWN reports the coalition parties agree on the allocation of MMC posts; IOL reports the ANC is set to take the finance MMC post, and that the MMC positions have been sealed but the MK Party is unhappy with its reward for giving up the deputy mayor position.",
+        "EWN, IOL and SABC News report Mashaba is set to unveil his mayoral committee, and EWN reports the coalition parties agree on the allocation of MMC posts; IOL reports the ANC is set to take the finance MMC post and that the MK Party is unhappy with its reward for giving up the deputy mayor position, and Briefly News reports MK gave up the post for one MMC seat.",
         "TimesLIVE reports the Gauteng coalition is meeting to divide up metro posts, and the Sunday Tribune reports the ANC is pushing for key Johannesburg council positions after what it calls the MK Party's coalition exit.",
         "SABC News, Daily Maverick, Jacaranda FM, Daily Sun and Joburg ETC report Mashaba has moved to tackle the city's water and power crises, Newsnote reports he has put the water crisis at the top of his agenda, eNCA quotes him saying 'water is a crisis for me', and BusinessTech reports he is staring down his first major test.",
-        "The Citizen reports Mashaba has demanded answers from Johannesburg Water and City Power and describes his term as a 'do-or-die scenario'; SABC News and EWN report he says vandalism or destruction of infrastructure should be treated as treason, and EWN reports municipal workers say the new council must honour a multibillion-rand wage deal.",
-        "Polity.org.za, Engineering News, Newsnote and South African Daily report Mashaba has appointed ActionSA national chairperson Michael Beaumont as Johannesburg's chief of staff, and Briefly News reports he has dedicated an inner-city project to the late DJ Warras."
+        "The Citizen reports Mashaba has demanded answers from Johannesburg Water and City Power; SABC News and EWN report he says vandalism of infrastructure should be treated as treason, EWN reports municipal workers say the new council must honour a multibillion-rand wage deal, and Townpress Newspaper reports he inherits that deal with a disputed funding plan.",
+        "Polity.org.za, Engineering News, Newsnote, South African Daily and Inside Metros report Mashaba has appointed ActionSA national chairperson Michael Beaumont as Johannesburg's chief of staff, and Briefly News reports he has dedicated an inner-city project to the late DJ Warras."
       ],
       "auto": true,
       "id": "mashaba-first-days",
@@ -8708,6 +8758,24 @@
           "h": "ANC pushes for key Johannesburg council positions after MK Party coalition exit",
           "d": "2026-11-28",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWIwMi1hWEdySEdtYWlObTZxMVE1eFNUclFfeW11cnQwWDZXQV9CYWdfeEltbWo4TW9yRy15U0JsOEx0b0ZLVnRlQThjOW05MUNfQUpWV0hDcG1icy12ZUwxMkItR25MTFlrVWQ2NmV1bkIwbkJRWjdsSUpjUG1qTUhhMkMzeEZwNkpKYTFDaDVPQjhtbzdheWQ1OVpwTHNucy1tZjA5dDB4NGhGa3IzcDgwSVl0NFlLTnJ4OGI3NU5LTG5IQkN6Y1JTVzdVUQ?oc=5"
+        },
+        {
+          "src": "Inside Metros",
+          "h": "Michael Beaumont returns as Mashaba’s chief of staff in Joburg",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2dvRE82VHlBYS04LWhsX0YyVFNOdlE1RDBlVHJDMUFnVnVoYW9BajNDT1U1X0tDT2dtTUE0djc2bHBRM1N1QlJac3hjNzBGc21IWktIc2RYa0J2alByYlJUcXlaY3ZrNjdsNEJ6Uy1BLVZISlJ2aGhNa2RqaWtseGJGWGg2QlBPU3NtNHN3SEtxNXNWbjNOakJOZjNiczFScHc?oc=5"
+        },
+        {
+          "src": "Townpress Newspaper",
+          "h": "Mashaba inherits a wage deal with a disputed funding plan",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY1BRWEpKelZ0NEtmWEVqcExvVEg0emdJYjExcWgtRWJpTDlZdktPLTBkTEFKVHdwTURfSnhUTDlaNzRPUkpCSEtNWTJoY3RRUE5VWV9oRWZHeFVQVEl6cFlhT0RzQ3Nic2VseFJ5UEc4MzVkbXpjd0R1SENDYldGUFFaZlVNdEFYd3c?oc=5"
+        },
+        {
+          "src": "Briefly News",
+          "h": "\"Dribbled by the ANC\": MK gives up deputy mayor post for 1 MMC seat",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHRxSkVka1BmVXBkZHNla3BadnB5YkVLWElEV3M3VHNBbGZoVkI2S09IX1YwU3NGQnJLZVoxcE5QSVo1bGgyQTd5SnM0eTlMVkN4UGFWY2ktTGZYYklKQ2I0UlZPZlk0MUJ6THRNN0xOeG8yUTdQOGpIUUVxaGt2SFg2d2RkbFdiRndrRDFreThxWExHNlkzREluWTNnbTNEallMQk5ld00zU2FD?oc=5"
         }
       ],
       "sec": [
@@ -10198,6 +10266,20 @@
     "47956a6896bb",
     "6cabf0f18cb6",
     "ee75c853681e",
-    "c63a082b8f7a"
+    "c63a082b8f7a",
+    "fc0eb01382a6",
+    "3514a747c173",
+    "9ef9b8cc83f8",
+    "82a12a93f8a7",
+    "2adccaaaa210",
+    "849d4845e324",
+    "38eb6a3b25fe",
+    "c27dedcf7265",
+    "2ac6a3fcdbc5",
+    "fd48720ff6ec",
+    "552e9d9dfbc0",
+    "1bdc463fd8a1",
+    "f1bad8b7ad4e",
+    "f47fb05c0897"
   ]
 }
