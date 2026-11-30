@@ -1,7 +1,7 @@
 // Mayors Tracker (preview): what outlets report about the eight metro mayors, grouped into one story per metro like
 // the Coalitions Tracker. Data: data/mayors-tracker.json (headlines are each outlet's own; summaries Preamble's).
-// Built on the Presidency Tracker's page (same classes, css/presidency.css). The bar under the menu filters by
-// All / South Africa / International.
+// Built on the Presidency Tracker's page (same classes, css/presidency.css). The bar under the menu links the Mayors
+// page and this tracker.
 (function () {
   "use strict";
   const root = document.querySelector(".pr-root"); if (!root) return;
@@ -17,7 +17,7 @@
   const agoT = (iso) => { const h = (Date.now() - Date.parse(iso)) / 36e5; return h < 1 ? "under an hour ago" : h < 24 ? `${Math.floor(h)} hour${Math.floor(h) === 1 ? "" : "s"} ago` : ago(iso.slice(0, 10)); };
   const initials = (n) => n.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
   const face = (x, cls) => (x.img ? `<img${cls ? ` class="${cls}"` : ""} src="${esc(x.img)}" alt="${esc(x.n)}" loading="lazy">` : `<i class="pr-ini${cls ? " " + cls : ""}" aria-hidden="true">${initials(x.n)}</i>`);
-  const scopeOf = () => (location.hash === "#international" ? "intl" : location.hash === "#sa" ? "sa" : "all");
+  const scopeOf = () => "all"; // the bar under the menu links Mayors and Mayors Tracker; no coverage filter here
   const keep = (r, s) => s === "all" || (s === "intl") === (r.scope === "International");
 
   fetch("data/mayors-tracker.json", { cache: "no-cache" }).then((r) => r.json()).then((D) => {
@@ -42,7 +42,6 @@
     };
     function render() {
       const s = scopeOf();
-      document.querySelectorAll(".pr-scope a").forEach((a) => (a.dataset.s === s ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
       const reps = D.reports.filter((r) => keep(r, s)).sort((a, b) => b.d.localeCompare(a.d));
       const outlets = [...new Set(reps.map((r) => r.src))];
       const stories = D.stories.map((st) => ({ ...st, rs: st.r.map((id) => R.get(id)).filter((r) => keep(r, s)) })).filter((st) => st.rs.length)
@@ -86,11 +85,6 @@
       const sec = b.closest(".pr-voices"), open = sec.classList.toggle("pr-vall"), n = sec.querySelectorAll(".pr-vmore").length;
       b.setAttribute("aria-expanded", open); b.textContent = open ? "Show fewer" : `Show ${n} more`;
       if (!open) sec.scrollIntoView({ block: "start" });
-    });
-    document.querySelector(".pr-scope").addEventListener("click", (e) => {
-      const a = e.target.closest("a"); if (!a) return; e.preventDefault();
-      const h = { all: "", sa: "#sa", intl: "#international" }[a.dataset.s];
-      if (h) location.hash = h; else { history.replaceState(null, "", location.pathname); render(); }
     });
     // the "i" after the headline
     const iClose = () => root.querySelectorAll(".pl-info[aria-expanded='true']").forEach((b) => { b.setAttribute("aria-expanded", "false"); document.getElementById(b.getAttribute("aria-controls")).hidden = true; });
