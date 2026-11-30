@@ -105,3 +105,13 @@
 .pr-voice .pr-vnm img.pr-vlogo { max-width: 9em; object-position: left center; }
 .pr-voice .pr-vnm img.pr-vflag { height: .8em; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
 .pr-voice .pr-vnm img.pr-vlogo { max-width: 6.5em; }
+/* desktop: the Presidential Brief logo sits at the left of the tab bar, in line with the PREAMBLE wordmark
+   (same left edge as the masthead's 1100px row); the copy above the headline is hidden there */
+.pr-sublogo { display: none; }
+@media (min-width: 721px) {
+  .pr-subnav { position: relative; }
+  .pr-sublogo { display: block; position: absolute; top: 50%; left: max(16px, calc((100% - 1100px) / 2 + 16px)); transform: translateY(-50%); line-height: 0; }
+  .pr-sublogo img { display: block; height: 46px; width: auto; }
+  .pr-ed .pr-mast { display: none; }
+  .pr-ed { padding-top: 22px; }
+}
