@@ -1535,3 +1535,11 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
   .hm-links a { white-space: nowrap; min-width: 0; }
 }
 @media (max-width: 360px) { .hm-links a { white-space: normal; line-height: 1.15; } }
+/* home grey band on phones: one swipeable row (carousel) instead of the 2 x 2 grid; the next link peeks in at the edge */
+@media (max-width: 720px) {
+  .hm-links { position: relative; }
+  .hm-links-row { display: flex; flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 16px; -webkit-overflow-scrolling: touch; gap: 8px 26px; padding-right: 48px; }
+  .hm-links a { flex: none; scroll-snap-align: start; white-space: nowrap; font-size: 15px; }
+  .hm-links a svg, .hm-links a img { width: 22px; height: 22px; }
+  .hm-links::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 44px; pointer-events: none; background: linear-gradient(to right, rgba(239,239,237,0), #efefed 85%); }
+}
