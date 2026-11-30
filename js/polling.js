@@ -62,6 +62,8 @@
       }
       g += `<line class="po-lelect" x1="${X(ELECT)}" x2="${X(ELECT)}" y1="${m.t}" y2="${H - m.b}"/><text class="po-lax po-lax-b" x="${X(ELECT)}" y="${H - m.b + 18}" text-anchor="middle">4 Nov</text>`;
       const R = D.result2026, labels = [];
+      // the final result as a grey line across the chart, one per party, drawn under the poll lines
+      LP.forEach((p) => { if (R[p] != null) g += `<line class="po-lfinal" x1="${m.l}" x2="${X(ELECT)}" y1="${Y(R[p]).toFixed(1)}" y2="${Y(R[p]).toFixed(1)}"/>`; });
       LP.forEach((p) => {
         const pts = polls.filter((x) => x.q.v[p] != null).map((x) => [X(x.t), Y(x.q.v[p]), x]);
         if (!pts.length) return;
@@ -78,7 +80,7 @@
       labels.sort((a, b) => a.y - b.y);
       for (let i = 1; i < labels.length; i++) if (labels[i].y - labels[i - 1].y < 15) labels[i].y = labels[i - 1].y + 15;
       labels.forEach((l) => { g += `<text class="po-llab" x="${X(ELECT) + 12}" y="${l.y + 4}"><tspan class="po-llab-p">${esc(NAME[l.p])}</tspan> ${l.v}%</text>`; });
-      const leg = `<p class="po-legend">${LP.map((p) => `<span><i style="background:${PC[p]}"></i>${esc(NAME[p])}</span>`).join("")}<span><b class="po-ldia"></b>Result</span></p>`;
+      const leg = `<p class="po-legend">${LP.map((p) => `<span><i style="background:${PC[p]}"></i>${esc(NAME[p])}</span>`).join("")}<span><b class="po-ldia"></b>Result</span><span><b class="po-lfin-k"></b>Final result line</span></p>`;
       box.innerHTML = leg + `<div class="po-lwrap"><svg class="po-lsvg" viewBox="0 0 ${W} ${H}" role="img" aria-label="National poll shares for the ANC, DA, MK, EFF and ActionSA from ${polls[0].q.when} to the result on 4 November 2026">${g}</svg></div>`;
     })();
 
