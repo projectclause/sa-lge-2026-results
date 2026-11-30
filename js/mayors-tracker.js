@@ -55,7 +55,11 @@
           return mine.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(mine)}</details>` : `<div class="pr-pres">${card}</div>`; }).join("")}</div>`;
       // former presidents: their own articles live only in each card's drop-down (not in the stories or report counts)
       // the mayors' teams (for now Johannesburg): photo, name and role, no article list
-      const team = D.team && (D.team.people || []).length ? `<h3 class="pl-sh pr-keyh">${esc(D.team.title)} <span class="pl-covn">${esc(D.team.note || "")}</span></h3><div class="pr-people pr-mayors pr-team">${D.team.people.map((x) => `<div class="pr-pres">${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}${x.party ? ` · ${esc(x.party)}` : ""}</span></span></div>`).join("")}</div>` : "";
+      const team = D.team && (D.team.people || []).length ? `<h3 class="pl-sh pr-keyh">${esc(D.team.title)} <span class="pl-covn">${new Set(D.team.people.flatMap((x) => (x.arts || []).map((r) => r.h))).size} articles · ${esc(D.team.note || "")}</span></h3><div class="pr-people pr-mayors pr-team">${D.team.people.map((x) => {
+        const arts = x.arts || [], last = arts.map((r) => r.t).sort().pop();
+        const card = `${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}${x.party ? ` · ${esc(x.party)}` : ""}</span>${last ? `<i class="pl-vlast pr-last">Latest ${agoT(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles naming them in the past 30 days">${arts.length}</em>`;
+        return arts.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(arts)}</details>` : `<div class="pr-pres">${card}</div>`;
+      }).join("")}</div>` : "";
       const former = "" && (D.former || []).length ? `<h3 class="pl-sh pr-keyh">Former presidents</h3><div class="pr-people pr-former">${D.former.map((x) => {
         const arts = (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) }));
         const last = arts.map((a) => a.t).sort().pop();
