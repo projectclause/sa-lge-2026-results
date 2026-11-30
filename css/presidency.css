@@ -127,3 +127,5 @@
 }
 @media (max-width: 720px) { .pr-subnav .pr-scope a, .pr-subnav .pr-scope a:first-child { flex: 1 1 auto; } }
 @media (max-width: 370px) { .pr-sublogo img { height: 30px; } .pr-subnav { gap: 6px; } .pr-subnav .pr-scope a { font-size: 12.5px; padding-left: 3px; padding-right: 3px; } }
+/* former presidents: a warm off-white/yellow circle behind each photo, in the Presidential Brief's gold family */
+.pr-former .pr-pres img { background: #f3ead0; }
