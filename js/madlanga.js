@@ -95,7 +95,10 @@
     const com = sec("m-com fold", "The commission", cards(g("commission"), 99), `${g("commission").length}`);
     const ev = sec("m-ev fold", "Evidence leaders", cards(g("evidence"), FIVE) + more(g("evidence").length - FIVE, `Show all ${g("evidence").length} evidence leaders`), `${g("evidence").length}`);
     const staff = sec("m-staff fold", "Commission staff", cards(g("staff"), 99), `${g("staff").length}`);
-    const tl = sec("m-tl fold", "Timeline", `<ol class="mx-tl">${(C.timeline || []).map(([d, t]) => `<li><time>${esc(d)}</time>${esc(t)}</li>`).join("")}${T.day ? `<li><time>Today</time>Day ${T.day} of hearings</li>` : ""}</ol>`);
+    // the first four events show; the rest open with a button, on phones and desktop
+    const tlItems = (C.timeline || []).map(([d, t]) => `<time>${esc(d)}</time>${esc(t)}`).concat(T.day ? [`<time>Today</time>Day ${T.day} of hearings`] : []);
+    const tlMore = Math.max(0, tlItems.length - 4);
+    const tl = sec("m-tl fold", "Timeline", `<ol class="mx-tl">${tlItems.map((h, i) => `<li${i >= 4 ? ' class="mx-tlx"' : ""}>${h}</li>`).join("")}</ol>${tlMore ? `<button type="button" class="mx-tlb" aria-expanded="false">Show ${tlMore} more</button>` : ""}`);
     const vsx = sec("m-vs fold", "Commission or Parliament?", `<div class="mx-vs">${(C.versus || []).map(([h, t]) => `<div><h3>${esc(h)}</h3>${esc(t)}</div>`).join("")}</div>`);
     const gl = sec("m-gl fold", "Glossary", `<dl class="mx-gl">${(C.glossary || []).map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl>`, "", "glossary");
     const docs = sec("m-doc fold", "Documents", `<ul class="mx-doc">${(C.documents || []).map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ›</a></li>`).join("")}</ul>`);
@@ -129,6 +132,8 @@
   function fitTips() { root.querySelectorAll(".mc-tip").forEach((t) => t.classList.toggle("mc-r", t.parentElement.getBoundingClientRect().left > innerWidth / 2)); }
 
   root.addEventListener("click", (e) => {
+    const tb = e.target.closest(".mx-tlb");
+    if (tb) { const box = tb.parentElement, open = box.classList.toggle("mx-tlall"), n = box.querySelectorAll(".mx-tlx").length; tb.setAttribute("aria-expanded", open); tb.textContent = open ? "Show fewer" : `Show ${n} more`; return; }
     const i = e.target.closest(".mc-i");
     if (i) { e.stopPropagation(); const w = i.parentElement, was = w.classList.contains("open"); root.querySelectorAll(".mc-tw.open").forEach((x) => x.classList.remove("open")); if (!was) w.classList.add("open"); fitTips(); return; }
     if (e.target.closest(".mc-tip")) return;
