@@ -299,6 +299,7 @@ pages = {
   "mayors.html" => { "@type" => "WebPage", "name" => "Mayors of South Africa’s metros after the 2026 elections", "description" => "Who leads each of South Africa’s eight metros after the 2026 local elections, and who is tipped where talks continue." },
   "polling.html" => { "@type" => "WebPage", "name" => "Polling: how the polls called South Africa’s 2026 local elections", "description" => "Every published voting-intention poll for South Africa’s 2026 local elections and the next general election, the polls over time, and how the final polls compared with the result." },
   "mayors-tracker.html" => { "@type" => "WebPage", "name" => "Mayors Tracker", "description" => "What South African outlets report about the mayors of the eight metros elected after the 2026 local elections, grouped into one story per metro with links to every original report." },
+  "mayors-johannesburg.html" => { "@type" => "WebPage", "name" => "Johannesburg: Mayor Herman Mashaba and his mayoral committee", "description" => "Who sits on Johannesburg Mayor Herman Mashaba’s mayoral committee after the 2026 local elections, which portfolio each member holds, and what outlets report about them, with links to every original report." },
   "presidency.html" => { "@type" => "WebPage", "name" => "Presidency Tracker", "description" => "What South African and international outlets report about President Cyril Ramaphosa, Deputy President Paul Mashatile and the Minister in the Presidency, Khumbudzo Ntshavheni, grouped into stories with links to every original report." },
   "map.html" => { "@type" => "WebPage", "name" => "2026 local elections ward map", "description" => "Results for every one of South Africa’s wards in the 2026 local government elections, searchable by address." },
   "editorial-standards.html" => { "@type" => "WebPage", "name" => "Editorial standards", "description" => "How Preamble reports: accuracy, attribution, the right to respond, corrections, complaints, and how automation and AI are used." },
@@ -322,6 +323,7 @@ urls << ["#{SITE}/news-tracker.html", today, "hourly", "0.7"]
 urls << ["#{SITE}/polling.html", "2026-11-28", "weekly", "0.7"]
 urls << ["#{SITE}/presidency.html", "2026-11-28", "daily", "0.7"]
 urls << ["#{SITE}/mayors-tracker.html", "2026-11-30", "daily", "0.7"]
+urls << ["#{SITE}/mayors-johannesburg.html", "2026-11-30", "daily", "0.6"]
 urls << ["#{SITE}/saffa.html", "2026-11-26", "monthly", "0.6"]
 urls << ["#{SITE}/presidential-brief.html", "2026-11-27", "monthly", "0.6"]
 urls << ["#{SITE}/build-your-coalition.html", "2026-11-27", "weekly", "0.7"]

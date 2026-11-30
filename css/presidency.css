@@ -131,3 +131,33 @@
 .pr-former .pr-pres img { background: #f3ead0; }
 /* Mayors Tracker: the eight metro mayors two per row on desktop, one per row on phones */
 @media (min-width: 901px) { .pr-people.pr-mayors { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } }
+/* Mayors Tracker: the grey strip under the Mayors / Mayors Tracker bar, one square face and name per metro mayor */
+.my-strip { background: #efefee; padding: 0 max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px)); }
+.my-rail { display: flex; justify-content: safe center; gap: 28px; max-width: 1280px; margin: 0 auto; padding: 12px 0; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.my-rail::-webkit-scrollbar { display: none; }
+.my-rail a { display: flex; align-items: center; gap: 10px; flex: none; color: var(--text); text-decoration: none; white-space: nowrap; }
+.my-rail img, .my-rail .pr-ini { width: 40px; height: 40px; flex: none; border-radius: 4px; object-fit: cover; object-position: top; background: #fff; filter: grayscale(1); font-size: 14px; }
+.my-rail b { font-size: 15.5px; font-weight: 700; }
+.my-rail a[aria-current] b { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.my-rail a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+@media (hover: hover) { .my-rail a:hover b { text-decoration: underline; text-underline-offset: 4px; } }
+.pr-lead[data-st], .pr-story[data-st] { scroll-margin-top: 72px; }
+@media (max-width: 720px) { .my-rail { gap: 20px; padding: 10px 0; } .my-rail img, .my-rail .pr-ini { width: 36px; height: 36px; } .my-rail b { font-size: 14.5px; } }
+.my-rail a[aria-current="page"] img { box-shadow: 0 0 0 2px var(--text); }
+/* City page under the Mayors Tracker (mayors-johannesburg.html): the mayor, then the mayoral committee in square faces */
+.mk-back { margin: 0 0 10px; font-size: 13.5px; font-weight: 700; text-align: left; }
+.mk-back a { color: var(--muted2); text-decoration: none; }
+@media (hover: hover) { .mk-back a:hover { color: var(--text); text-decoration: underline; } }
+.mk-mayor { display: flex; align-items: center; justify-content: center; gap: 14px; text-align: left; }
+.mk-mayor img, .mk-mayor .pr-ini { width: 72px; height: 72px; flex: none; border-radius: 4px; object-fit: cover; object-position: top; background: var(--soft); filter: grayscale(1); }
+.mk-mayor > span { display: grid; gap: 3px; min-width: 0; }
+.mk-mayor .pl-date { margin: 0; justify-content: flex-start; }
+.mk-mayor > span > span { font-size: 14.5px; color: var(--muted2); }
+.mk-note { margin: 12px 0 0; font-size: 15.5px; line-height: 1.5; color: var(--muted2); }
+.pr-people.mk-people { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+@media (max-width: 720px) { .pr-people.mk-people { grid-template-columns: minmax(0, 1fr); } }
+.pr-people.mk-people .pr-pres img, .pr-people.mk-people .pr-ini { width: 56px; height: 56px; border-radius: 4px; object-fit: cover; object-position: top; background: var(--soft); filter: grayscale(1); font-size: 17px; }
+.pr-people.mk-people .pr-pres b { font-size: 16px; }
+.pr-people.mk-people .pr-pres span span.mk-port { font-size: 14px; font-weight: 600; color: var(--text); line-height: 1.3; }
+.mk-vac { border-style: dashed !important; }
+.mk-vac b, .mk-vac .pr-ini { color: var(--muted); }

@@ -65,7 +65,7 @@
           <h1 class="pl-date">Mayors Tracker<span class="pl-infow"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-infopop" aria-label="About the Mayors Tracker">i</button><span class="pl-infopop" id="pr-infopop" role="note" hidden>Preamble’s Mayors Tracker gathers reporting on the mayors of South Africa’s eight metros, elected by the new councils after the 2026 local elections, from established news outlets. It groups each metro’s reports into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official municipal page.</span></span></h1>
           <p class="pl-asof">Updated ${longDay(D.updated)} · ${reps.length} reports from ${outlets.length} outlets</p>
         </header>
-        ${lead ? `<article class="pr-lead">
+        ${lead ? `<article class="pr-lead" data-st="${esc(lead.id)}">
           <p class="pl-cat">${esc(lead.cat)} <span>updated ${day(updated(lead))}</span></p>
           <h2>${esc(lead.h)}</h2>
           <p class="pl-dek">${esc(lead.dek)}</p>
@@ -74,12 +74,27 @@
           <h3 class="pl-sh pr-sh">Coverage</h3>${cov(lead.rs)}
         </article>` : `${people}${former}<p class="po-note">No reports in this view yet.</p>`}
         ${voices(s)}
-        ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs)}</details>`).join("")}</section>` : ""}
+        ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story" data-st="${esc(st.id)}"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs)}</details>`).join("")}</section>` : ""}
         <section class="pl-sec"><h3 class="pl-sh">All reports <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps)}</section>`;
 
     }
     render();
     addEventListener("hashchange", render);
+    // the strip under the menu: each metro mayor's face (square, as on the Madlanga page) and name; a tap opens the
+    // city's page (its mayoral committee) where there is one, and otherwise jumps to that metro's story and opens it
+    const rail = document.querySelector(".my-rail");
+    if (rail && (D.mayors || []).length) {
+      rail.innerHTML = D.mayors.map((x) => `<a href="${x.page ? esc(x.page) : "#" + esc(x.k)}"${x.page ? "" : ` data-k="${esc(x.k)}"`} title="${esc(x.role)}${x.party ? ` · ${esc(x.party)}` : ""}">${face(x)}<b>${esc(x.n)}</b></a>`).join("");
+      rail.addEventListener("click", (e) => {
+        const a = e.target.closest("a[data-k]"); if (!a) return;
+        e.preventDefault(); // no hash change: that would redraw the page and close the story again
+        const st = root.querySelector(`[data-st="${a.dataset.k}"]`); if (!st) return;
+        rail.querySelectorAll("a[aria-current]").forEach((x) => x.removeAttribute("aria-current"));
+        a.setAttribute("aria-current", "true");
+        if (st.tagName === "DETAILS") st.open = true;
+        st.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      });
+    }
     root.addEventListener("click", (e) => {
       const b = e.target.closest(".pr-vbtn"); if (!b) return;
       const sec = b.closest(".pr-voices"), open = sec.classList.toggle("pr-vall"), n = sec.querySelectorAll(".pr-vmore").length;
