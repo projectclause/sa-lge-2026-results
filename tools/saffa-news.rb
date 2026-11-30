@@ -56,7 +56,9 @@ end
 
 PEOPLE.each do |p|
   last = (p["match"] || p["n"].split.last).downcase # "match": a fuller name, where relatives share the surname
-  named = ->(xs) { xs.select { |x| x["h"].downcase.include?(last) } } # only headlines that name the person
+  # only headlines that name the person; "any": true trusts the exact-name search alone, for someone whose coverage
+  # rarely names them in the headline (set it only for a distinctive full name, never a common one)
+  named = p["any"] ? ->(xs) { xs } : ->(xs) { xs.select { |x| x["h"].downcase.include?(last) } }
   since = (Time.now - 7 * 86_400).getlocal("+02:00").iso8601
   week = named.(articles(p["q"], 7)).select { |x| x["t"] >= since } # Google’s when:7d lets older pieces through
   top = pick(week)
