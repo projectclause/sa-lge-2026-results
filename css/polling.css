@@ -88,3 +88,11 @@
 /* each party's final result as a grey line across the polls-over-time chart */
 .po-lfinal { stroke: #b9b9b9; stroke-width: 1.5; stroke-dasharray: 6 4; }
 .po-lfin-k { display: inline-block; width: 18px; height: 0; border-top: 2px dashed #b9b9b9; vertical-align: middle; margin-right: 6px; }
+/* party logos beside the names in the "against the result" strips */
+.po-p { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.po-plogo { flex: none; width: 22px; height: 22px; object-fit: contain; }
+@media (max-width: 720px) { .po-plogo { width: 18px; height: 18px; } .po-p { gap: 6px; } }
+/* room for the logo beside the name */
+.po-row { grid-template-columns: 112px 1fr 64px; }
+.po-p { white-space: nowrap; padding-right: 8px; }
+@media (max-width: 720px) { .po-row { grid-template-columns: 94px 1fr 62px; } .po-p { font-size: 13px; } .po-rv { font-size: 13px; } }
