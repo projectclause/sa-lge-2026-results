@@ -1,8 +1,8 @@
 {
-  "checked": "2026-11-30T16:19:34Z",
+  "checked": "2026-11-30T17:21:49Z",
   "sources": {
     "Madlanga Files": "ok (195 hearing days to 2026-11-24)",
-    "Madlanga Commission Archive": "ok (93 people)"
+    "Madlanga Commission Archive": "ok (96 people)"
   },
   "day_ok": true,
   "issues": [
@@ -13,15 +13,6 @@
       "ours": "Witness",
       "theirs": "Testified (Feroz Khan)",
       "source": "Madlanga Files",
-      "action": "flagged for review"
-    },
-    {
-      "level": "high",
-      "area": "witness status",
-      "what": "Kiruben Rungarajh Naidoo: we say they testified, but neither record lists them",
-      "ours": "Testified",
-      "theirs": "not listed",
-      "source": "both",
       "action": "flagged for review"
     },
     {
