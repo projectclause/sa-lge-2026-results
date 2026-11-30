@@ -16,10 +16,10 @@
     },
     "anc-regions": {
       "file": "audio/anc-regions.mp3",
-      "sec": 133,
-      "hash": "5c80f56a8aa4",
-      "chars": 1908,
-      "at": "2026-11-30T01:28:02Z"
+      "sec": 137,
+      "hash": "4221fafdb55a",
+      "chars": 1977,
+      "at": "2026-11-30T18:17:44Z"
     },
     "auto-cape-town": {
       "file": "audio/auto-cape-town.mp3",
@@ -205,7 +205,7 @@
     }
   },
   "month": "2026-11",
-  "used": 116592,
+  "used": 118569,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }

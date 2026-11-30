@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-11-30",
-    "time": "20:07"
+    "time": "20:14"
   },
   "items": [
     {
@@ -2619,6 +2619,18 @@
       "s": "The Mercury reports Hill-Lewis says the DA will 'carefully' consider its future in the GNU after its Gauteng metro coalition losses.",
       "src": "The Mercury.co.za",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSDVrV2lnVjlQaWZDbHo2Vms1SFU0Umh6Ri1FSkRPbXFnLVp2NzI0NVY4SjRBbTdBRFpNMVY4ZGQtbHlkanRsUlprM2JuUFZ5cG9jamlCTUN5d3JvNTZLTE5UYUhEZk9JSzFkWTV5MXRNVnVFbEpMR0Q0UndsRTlETWhYdzdpXzRfZE4xbnNKLXNMSkpGbTFlYlplMUZKVjBIMzMzcW9mTGdnYzd6Z19FQ0xySG0zQ3hwUVItei1pMkVwZTZPVGxDR0pPRUpXbzFXTG9kdDIwWTAwU1JxWWZrbnZ3?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-1e7860761f",
+      "j": "mbalula",
+      "d": "2026-11-29",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa resignation claims not true - Mbalula",
+      "s": "IOL reports ANC secretary-general Fikile Mbalula says claims that Cyril Ramaphosa is resigning are not true.",
+      "src": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVk8zNHZMMUJ5dlVNcTBNU0dOeTg1TnJCSl9jZTFVMmdSWHR4ZFVxU3hpUU1IczVyYzVQQUc4Z1JCRWRGV3V2bEtVNkdPSkpjSngyS3d3MHd6dGI2RmQ1WVdhTTh6THFNdnFOQ2ExX0JWRE9ZbzQyWURWR3dOazRKc0swZ0w5c1lCOTFPdllrMDB0VTA?oc=5",
       "auto": true
     }
   ],
@@ -7884,7 +7896,7 @@
         "Polity.org.za reports the ANC has unveiled a coalition co-operation accord to stabilise 139 hung councils, and News24 reports the public accord puts coalition partners on a 100-day clock; EWN quotes an analyst warning of a 'death spiral'.",
         "IOL reports the ANC says no party is excluded from coalition talks and that Mantashe says the party must be prepared to serve in opposition; The Citizen reports Mbalula said 'the ANC did not win this election' as the party sealed coalition agreements.",
         "IOL reports Mkhize warned the ANC against a DA coalition in a 2024 letter, and that the SACP drew a line over coalition support; The Common Sense reports the SACP called a Sol Plaatje deal with the DA a “betrayal”.",
-        "TimesLIVE and Business Day report Ramaphosa says he is 'not resigning' after the election setback, Briefly News reports him dismissing resignation rumours, and SABC News reports he urged ANC members to raise concerns within party structures."
+        "TimesLIVE and Business Day report Ramaphosa says he is 'not resigning' after the election setback, Briefly News reports him dismissing resignation rumours, IOL reports Mbalula says the resignation claims are not true, and SABC News reports Ramaphosa urged ANC members to raise concerns within party structures."
       ],
       "auto": true,
       "id": "anc-regions",
@@ -7906,7 +7918,8 @@
         "a-9cf0654e67",
         "a-0a439e51e0",
         "a-05a23b5172",
-        "a-7e1e299d8e"
+        "a-7e1e299d8e",
+        "a-1e7860761f"
       ],
       "coverage": [
         {
@@ -9076,6 +9089,12 @@
           "h": "Herman Mashaba names seven Johannesburg MMCs, leaves three posts vacant",
           "d": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdE1aZTRseTRKNVBMc29BSHA0b3BhREtCVU9TQmZqeURVRUoyWmQzNmc0WHFMZFAtamxfUURzQTNxMkFLck9QS0tHcVVCbHEtNFMyejljQ25nZi0tdTVjaTN3Q0JsQk5fMFVtZDI4OG16UkhZb0VGTnVCSUpyTXdzR3JZT3ctUnl2RFBPa2VlejA4aWdmZjNCQzZaSGdFNGk0V3BySEJYRWFKM2psQUJ2WnR1MkdwV1BSSU93?oc=5"
+        },
+        {
+          "src": "African Insider",
+          "h": "Who will run Johannesburg? Mashaba set to unveil his 10-member Mayco",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeDFiNE5xWTBOUUFWQW1rR2Z6UXJqNGNicTdqLU1JQ2d2bUo5b2JmVEE2Qjh3SlZjV2NubEVZQl9rSi1MM1pwZm5yZnN4eWRLbFFlZkdyOXk5bFUxS1VsTnRvdWV6NzIxVDRyR1U4OUxyQTlVTjZfWDFXLTFwVjNMdV9yX2NFZGhtT3hGa3EweDJKa0tuWHF2TVFEODZ6U0doU19JejdCcWhLQ2lw?oc=5"
         }
       ],
       "sec": [
@@ -10634,6 +10653,8 @@
     "3f173e8136c8",
     "abba8e10f649",
     "dbdbcf08e11c",
-    "657e0038875b"
+    "657e0038875b",
+    "0a5fca1d48ed",
+    "1e7860761f21"
   ]
 }
