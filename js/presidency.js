@@ -52,6 +52,13 @@
         <div class="pr-people">${[P, D.deputy, D.minister].filter(Boolean).map((x) => { const mine = reps.filter((r) => (r.who || []).includes(x.k)); const last = mine.map((r) => r.t || r.d).sort().pop(); const card = `${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}</span>${last ? `<i class="pl-vlast pr-last">Latest ${last.length > 10 ? agoT(last) : ago(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles about them in this view">${mine.length}</em>`;
           // tap a card to open the list of articles about them, newest first
           return mine.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(mine)}</details>` : `<div class="pr-pres">${card}</div>`; }).join("")}</div>`;
+      // former presidents: their own articles live only in each card's drop-down (not in the stories or report counts)
+      const former = (D.former || []).length ? `<h3 class="pl-sh pr-keyh">Former presidents</h3><div class="pr-people pr-former">${D.former.map((x) => {
+        const arts = (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) }));
+        const last = arts.map((a) => a.t).sort().pop();
+        const card = `${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}${x.note ? ` · ${esc(x.note)}` : ""}</span>${last ? `<i class="pl-vlast pr-last">Latest ${agoT(last)}</i>` : ""}</span><em class="pr-cnt" title="Recent articles">${arts.length}</em>`;
+        return arts.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(arts)}</details>` : `<div class="pr-pres">${card}</div>`;
+      }).join("")}</div>` : "";
       root.innerHTML = `
         <header class="pl-ed pr-ed">
           <img class="pr-mast" src="assets/presidency/presidential-brief-logo.png" alt="Presidential Brief by Preamble" width="807" height="474">
@@ -63,9 +70,9 @@
           <h2>${esc(lead.h)}</h2>
           <p class="pl-dek">${esc(lead.dek)}</p>
           <section class="pl-brief"><h2>In brief</h2>${brief(lead)}</section>
-          ${people}
+          ${people}${former}
           <h3 class="pl-sh pr-sh">Coverage</h3>${cov(lead.rs)}
-        </article>` : `${people}<p class="po-note">No reports in this view yet.</p>`}
+        </article>` : `${people}${former}<p class="po-note">No reports in this view yet.</p>`}
         ${voices(s)}
         ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs)}</details>`).join("")}</section>` : ""}
         <section class="pl-sec"><h3 class="pl-sh">All reports <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps)}</section>`;
