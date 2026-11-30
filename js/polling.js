@@ -94,7 +94,7 @@
 
     // metros
     const MP = ["DA", "ANC", "ASA", "MK", "EFF", "IFP", "FFP", "PA"];
-    const codes = Object.keys(D.metros), chips = root.querySelector(".po-chips");
+    const ORDER = ["JHB", "CPT", "ETH", "TSH", "EKU", "NMA", "BUF", "MAN"], codes = Object.keys(D.metros).sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b)), chips = root.querySelector(".po-chips");
     chips.innerHTML = codes.map((c, i) => `<button type="button" role="tab" data-m="${c}" aria-selected="${i === 0}">${esc(D.metros[c].name)}</button>`).join("");
     function metro(code) {
       const m = D.metros[code], res = {}; (M[code] ? M[code].rows : []).forEach((r) => { if (MP.includes(r[0])) res[r[0]] = r[1]; });

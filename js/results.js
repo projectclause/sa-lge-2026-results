@@ -178,7 +178,7 @@ if (H) hl.innerHTML = `<span class="hl-1">${H[0]}</span><span class="hl-2">${H[1
   });
 
   // Who won
-  const METROS = ["JHB", "TSH", "EKU", "CPT", "ETH", "NMA", "BUF", "MAN"];
+  const METROS = ["JHB", "CPT", "ETH", "TSH", "EKU", "NMA", "BUF", "MAN"];
   const SHORT = 6;
   let kind = "metro", open = false, M = null, query = "";
   const search = document.querySelector(".rs-search");
