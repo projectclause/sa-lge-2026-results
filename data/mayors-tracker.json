@@ -1103,5 +1103,453 @@
         "m67"
       ]
     }
-  ]
+  ],
+  "voices": [
+    {
+      "k": "mafisa",
+      "n": "Itumeleng Mafisa",
+      "o": "The Citizen",
+      "role": "Journalist, The Citizen",
+      "img": "assets/journalists/itumeleng-mafisa.jpg",
+      "scope": "South Africa",
+      "n7": 3,
+      "last": "2026-11-30T09:05:48Z",
+      "latest": {
+        "h": "Herman Mashaba hits the ground running as Joburg mayor",
+        "src": "The Citizen"
+      },
+      "arts": [
+        {
+          "h": "Herman Mashaba hits the ground running as Joburg mayor",
+          "src": "The Citizen",
+          "t": "2026-11-30T09:05:48Z",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHR2aWlReUQyanRtaTNnSHpwNUktVTcyM195bkFGMElpVl9WeWphczJXV181Mmt2a0llWVNfMHVndWliaEhNbUdhUzNEMVRpMlEtYk9uVDRBbGJ5c2YxWUJDQkUyTzl5M0R3UVJEVnRpMWEwU1F2bzV0U3R0QVYtWkN5SnpsZG1va1prdFNaS1BDUWZFVF8wNkhPQU5OUWd4ckNJ?oc=5",
+          "logo": "citizen"
+        },
+        {
+          "h": "Mashaba denies there are delays in ActionSA’s coalition deals with ANC",
+          "src": "The Citizen",
+          "t": "2026-11-24T11:08:55Z",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTzlteGFLeFRXeTRZTUVoMUxoekk4eFF5eDAtZDY3em5LbW14aW9lZ1I1cVl3ZS1MQW51T1E5amJtLWs1RWlqSDY0TUw2aGI0VVBqdVE4MHFCNi04TGZRRnFodVRMMmlONzB2TkdtTTRBMlQ2V2tCRkg4SkU4MWFDV0JKd0ZmQVN1ZGxsSHFQb2lJaTA0RU1JalNQczNxT29fNUh4OHdrNl9sNG4tTjlNMWhqcE82cTlNQU01emxRZ3d0djlpWE1DYmEwMVRUbkhS?oc=5",
+          "logo": "citizen"
+        },
+        {
+          "h": "End of the road for Zille, Bongani Baloyi touted for Joburg deputy mayor",
+          "src": "The Citizen",
+          "t": "2026-11-24T08:00:08Z",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbXBneFJFX3R4ZjNvQXI5R0NWN2J0by1RN01nd3hVd3NpS296VkF2VTZsNVhRVHVzblBQSnp3LUxCQk95RVBQQVdaYXE2YzFmLWVYTE5PX0RRSFRvb2JLd012T2pqVmNIak9QYV9CNkdua0N5UHFKLXpwNkU4WktOVG1faUoweEYxYUppSzBld2pGVUY5clkzTnk4NmEyQlNuOFl4emc0OGpGV0phY3Nxa1p1aWhnTVRoVXZsazFJbVJTWVRJ?oc=5",
+          "logo": "citizen"
+        }
+      ],
+      "logo": "citizen"
+    },
+    {
+      "k": "bonani",
+      "n": "Andisa Bonani",
+      "o": "Daily Maverick",
+      "role": "Journalist, Daily Maverick",
+      "img": "assets/journalists/andisa-bonani.jpg",
+      "scope": "South Africa",
+      "n7": 2,
+      "last": "2026-11-29T20:55:28Z",
+      "latest": {
+        "h": "Back in the hot seat, Mayor Retief Odendaal launches 100-day rescue plan for NMB",
+        "src": "Daily Maverick"
+      },
+      "arts": [
+        {
+          "h": "Back in the hot seat, Mayor Retief Odendaal launches 100-day rescue plan for NMB",
+          "src": "Daily Maverick",
+          "t": "2026-11-29T20:55:28Z",
+          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNUFZkenA1VnV1bThfaThLc0Z4V2RnNTVpNnJrQWFtTk0yakZmamdqZ19ISFZfUnJCRU93QWlVa240VjdnbHNyMm5hXzc1YnN6anowbXBaOUJMODBQZGxPaFAyN2N4TFZmTXI2VVFDUFF3dzRMejQ2U2RHRDRCX0tIclFjZVpjMGdSUURnbF9QbVJIbkJRdW12SzFwb1doNG5jV0FGR0IxX283c0xadGZramdMSEc2RmNOVjBCakcwU2c5cWVHZXlqZkk0SWtrdmRINUJkV2YtQUNMQVpJUTJ3QzBnakVKanVBclJRelVyalZqd2stREZiTUIwdHZtdmxxVTBReXpoMkNSTHJrQktZSlZ3WEV4UzBMZmQ1cm1WYTNYLUJUcUd2Q3ktUkQ2SkVLSWtPRXZB?oc=5",
+          "logo": "dailymaverick"
+        },
+        {
+          "h": "DA’s Retief Odendaal seizes mayoral crown in multiparty coalition deal",
+          "src": "Daily Maverick",
+          "t": "2026-11-27T21:40:30Z",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlh2Y09XNFJSXzF4SkJoMmRTS09nQXQwcHBXaDFjdHRsd0Jscm1IRVUzdEtpYjBDcjJmYU9GeGd2czVWMkJvRGRBZXdKMzBwQnFBWUFYek5rNzdaV2VISjkyRWZ6VzVfdmMwQ1YtTGZMbUhTT200Wk9iWm1EeFNhU013b1ptTmpWdEpqMmZVRVZHUS1HS3FBYUJhd1V5M2VPTlV6dTBWSjlpdElKODZRN2JhN3VOeklJRFNBdDZ3?oc=5",
+          "logo": "dailymaverick"
+        }
+      ],
+      "logo": "dailymaverick"
+    },
+    {
+      "k": "gerber",
+      "n": "Jan Gerber",
+      "o": "News24",
+      "role": "Parliamentary journalist, News24",
+      "img": "assets/journalists/jan-gerber.jpg",
+      "scope": "South Africa",
+      "n7": 2,
+      "last": "2026-11-29T17:59:09Z",
+      "latest": {
+        "h": "Mashaba spends first Sunday as Joburg mayor touring water and electricity infrastructure",
+        "src": "News24"
+      },
+      "arts": [
+        {
+          "h": "Mashaba spends first Sunday as Joburg mayor touring water and electricity infrastructure",
+          "src": "News24",
+          "t": "2026-11-29T17:59:09Z",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeHZzcHpFbkZVM1FIdlhKYjhHNlk3ajNZTEVsSXZ5S2hnUDhHZjZNYkNMU1U5ZE5BQllJNFJsWl81ZmhBQ1pkWG55Ry1rZzFuTlpGUy01Q1BSMjQyYTB2cjBUZzJBemZZX2dld2Q1Nmd5Uk1TdGJpX3Q4c2lSQWxCT0lTMzlNblhWekRuZjZ4eXU5WmxDXzhsYi1HNUNLajh3ZHNqRmp2bVVFRkxkU1pwQnBLM3lCdlBsQW5GNEFacHVVVlB4S1RaaGNyZU4zVlU?oc=5",
+          "logo": "news24"
+        },
+        {
+          "h": "‘Judge me by what we do from this day,’ says Mashaba as he takes Joburg mayor's chain",
+          "src": "News24",
+          "t": "2026-11-28T05:47:51Z",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUVp1TjFqY1VxSW9sQW9Rc2NIWWI2NmtBY1VVWVpWbkZreHhsLU42UnVzaFhXajRQTUxtODdjVzBLU1dHX0JKc2dRMjFIY1kxVHBjR0loYkZwWHpmZW1QYldyWkNZTFlRZU5WMmw3ZW1CT05EelBNY0tsUVFadkstdEhJenliOXR0X0xjaTkxYWdxMThtREJ6TlRzbTZlb0dHVHhYclJoUmlUWkFTWTc4anBKMzJ2NHIyRDMxVVZod0gzQlVQejJTZEdESFNHRDBt?oc=5",
+          "logo": "news24"
+        }
+      ],
+      "logo": "news24"
+    },
+    {
+      "k": "teke",
+      "n": "Zohra Teke",
+      "o": "IOL",
+      "role": "Journalist, IOL and The Mercury",
+      "img": "assets/journalists/zohra-teke.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-29T04:04:23Z",
+      "latest": {
+        "h": "Hill-Lewis puts DA's township gains at centre of second term as opposition demands delivery",
+        "src": "IOL"
+      },
+      "arts": [
+        {
+          "h": "Hill-Lewis puts DA's township gains at centre of second term as opposition demands delivery",
+          "src": "IOL",
+          "t": "2026-11-29T04:04:23Z",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZTlFTmtEMzZvblBobTNFajl6UDNzRkxGTmpFeERnT2dObmZ1QTdLQktjOC1oa3hIS2E4ODY3V1p2OHY5cm93b01PZDQtc1BQVTJSZk9xRGZoV05qTDdzeFpVcDlQT1JoU1haX3Vpa1Y2S05CZlFKOC1nY2ZZQUNwNThma0VQYVVGR3FUN0xPVHo3QjhCNzJVODZmTEVrNENVUnE1cjhwOS1rd0hWb2xLdncyZDgxOGNxdHJfZUVzdUN0YXkxZFhlSmc1VlcycXlQ?oc=5",
+          "logo": "iol"
+        }
+      ],
+      "logo": "iol"
+    },
+    {
+      "k": "masungwini",
+      "n": "Norman Masungwini",
+      "o": "News24",
+      "role": "Journalist, News24",
+      "img": "assets/journalists/norman-masungwini.jpg",
+      "scope": "South Africa",
+      "n7": 2,
+      "last": "2026-11-28T13:42:50Z",
+      "latest": {
+        "h": "Mashaba summons Joburg Water and City Power bosses in first act as Joburg mayor",
+        "src": "News24"
+      },
+      "arts": [
+        {
+          "h": "Mashaba summons Joburg Water and City Power bosses in first act as Joburg mayor",
+          "src": "News24",
+          "t": "2026-11-28T13:42:50Z",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMU9TMzBrVUhFMkJSdTlUVWJ1dGtYa3htdUhOSkFUVnEzQ1loeXZLVjN0T3RXdXNTbTEyODcyckdnV0ZmSnhKY2JvR3o5WTRVRXp6UHFYU3RSdVB1OC04djFXSi1HNzhwemZQUkZfYW1tb0RIcE5rYnNnR3FTeHpIcEJwUFJRdjJaOWxPd1NTVEhfLXI3dUlwclREdjBXZHJfaEgtMTkxczhhREhRenY0TEZReElqOGpFamhDN3prWXExMlE?oc=5",
+          "logo": "news24"
+        },
+        {
+          "h": "ActionSA–ANC victorious in Tshwane as Moya is re-elected",
+          "src": "News24",
+          "t": "2026-11-26T19:04:34Z",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRF9RWmNhVE05N010b2JXd2dDbFMtQ19IZ3F6Y2t1THl5V0tVMEpwZEtHa2RpM1hHdWM1dTFmWUREaXpOd3lRVDd3N2hsaEZESTh3SnU0ZDZXek1KcF9WRjMwalpNSU1JN1prcV9WUkFIU3BfZ29aaE1POS1KamRad09lRUw0TzNmT0tmcEF3dmVabC04cUIzVWMyaUF2N1M4OWtj?oc=5",
+          "logo": "news24"
+        }
+      ],
+      "logo": "news24"
+    },
+    {
+      "k": "i-cele",
+      "n": "S’thembile Cele",
+      "o": "Bloomberg",
+      "role": "Reporter, Bloomberg",
+      "img": "assets/journalists/sthembile-cele.jpg",
+      "scope": "International",
+      "n7": 1,
+      "last": "2026-11-28T13:26:42Z",
+      "latest": {
+        "h": "Old Foes Unite to Return Cosmetics Tycoon as Johannesburg Mayor",
+        "src": "Bloomberg.com"
+      },
+      "arts": [
+        {
+          "h": "Old Foes Unite to Return Cosmetics Tycoon as Johannesburg Mayor",
+          "src": "Bloomberg.com",
+          "t": "2026-11-28T13:26:42Z",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRk5PZTl4ZUR3V0FSTV9SQmVzLV8yZC05dGM1Z2JuS01PYjl6WTRKTXpsV25hX3RZVzVFZXdIcnBPX1p5Vk9LaUhCVFZPNkNOb1dWYlFPRklPV1dLTFFQNDE3eXRMd0s2YXNTV2VDR3ZXZS1oekpfWjNMSnFvd3pGVGY2YWxmXzZfNHBJOWdhTk9lclNXaVBtb0pESGtGSnpmUmNIdHB5V0hoVXcyZXVEVVVyNjg?oc=5",
+          "logo": "bloomberg"
+        }
+      ],
+      "logo": "bloomberg",
+      "flag": [
+        "us",
+        "United States"
+      ]
+    },
+    {
+      "k": "i-eligon",
+      "n": "John Eligon",
+      "o": "The New York Times",
+      "role": "Journalist, The New York Times",
+      "img": "assets/journalists/john-eligon.jpg",
+      "scope": "International",
+      "n7": 1,
+      "last": "2026-11-27T20:51:21Z",
+      "latest": {
+        "h": "Johannesburg Lawmakers Snub Top Vote-Getter in Mayoral Election",
+        "src": "The New York Times"
+      },
+      "arts": [
+        {
+          "h": "Johannesburg Lawmakers Snub Top Vote-Getter in Mayoral Election",
+          "src": "The New York Times",
+          "t": "2026-11-27T20:51:21Z",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2JxNUlkOF9WRFNxRVg2ajFIYkJCRzQwdmwxY2F2M0VLTEMyaXp6TnpjcXVFal8wQ1RjdFRCSExsbmNELVlQbEVMaW9jc0JkUEdtVi1zb0FIeHVKT0pNeXA2X2hrN0QtWnV3RVEwTDduYVc4TkFjTXFyWEVNNGJVdWMyenFldFRUVWhuQ211SjY1ZTg?oc=5",
+          "logo": "thenewyorktimes-wordmark"
+        }
+      ],
+      "logo": "thenewyorktimes-wordmark",
+      "flag": [
+        "us",
+        "United States"
+      ]
+    },
+    {
+      "k": "moichela",
+      "n": "Kamogelo Moichela",
+      "o": "IOL",
+      "role": "Journalist, IOL",
+      "img": "assets/journalists/kamogelo-moichela.jpg",
+      "scope": "South Africa",
+      "n7": 2,
+      "last": "2026-11-27T19:23:02Z",
+      "latest": {
+        "h": "ANC’s Thapelo Radebe elected Johannesburg deputy mayor",
+        "src": "IOL"
+      },
+      "arts": [
+        {
+          "h": "ANC’s Thapelo Radebe elected Johannesburg deputy mayor",
+          "src": "IOL",
+          "t": "2026-11-27T19:23:02Z",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU5LYnhQVjZXSUxUcmVMMzEwcy1VVGctZHQ0dnpvdkpBTmxXajFJdWMzQXJsZVJCQkE0SmlxSEg5elAxcGpuOF9fYk14ZGx1a3ZyMTFhYkdwTUtqLVBWd2o1b3pxamM4Y2dPOGU0U1FPaURHeHhObmRLcFZJdHFxc0RNS1JxbklaQTVPTG0zZlZVUTlWLWxlQk9CdXRUdw?oc=5",
+          "logo": "iol"
+        },
+        {
+          "h": "Mashaba set for Joburg mayoral return as council reconvenes to elect new mayor",
+          "src": "IOL",
+          "t": "2026-11-27T08:59:39Z",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEVOb0JKUWJpYUY4RGtzMFp1cFNuTUs2V2ctc2RiRWpEMmVOZ1RBVWZ5ZjF6WThPV1ZPYTlmT0ZWUWpYTUk1ZDk1aGdxSXdPNkwwcl9uR2xnYmZnVzctSHBZVzZSMkdXLVM2emtyQlNuQVBUYnVpQ1NNSHMwcXhINW1JYUJTMDFWeXJfNFBDOUt0aktqcGFaYnJKYkxyN3JOMVN4QkJxNS1aQ2gyOXpqT253SQ?oc=5",
+          "logo": "iol"
+        }
+      ],
+      "logo": "iol"
+    },
+    {
+      "k": "masuabi",
+      "n": "Queenin Masuabi",
+      "o": "Sunday World",
+      "role": "Reporter, Sunday World",
+      "img": "assets/journalists/queenin-masuabi.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-27T17:37:21Z",
+      "latest": {
+        "h": "Mashaba ushered into power in Joburg by 18-party coalition",
+        "src": "Johannesburg Sunday World"
+      },
+      "arts": [
+        {
+          "h": "Mashaba ushered into power in Joburg by 18-party coalition",
+          "src": "Johannesburg Sunday World",
+          "t": "2026-11-27T17:37:21Z",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOalZhRlc3MWxBQjZncTZkclVNclp4RjljVzU4RXhIMk9obnNvRHFGLUxsc0tfWWhjRDV5WU1QaThmVV9HU2dXcUFYZnY5bXlMeUwzYlhtSllNZ3ZWRU56NlBUM1dUTlZmNGR3aVI2WmNnOXlvbVNoeWZDZHRiODN3dmdPN2pPZUZfakJhc1pONGg2dFU4?oc=5",
+          "logo": "sundayworld"
+        }
+      ],
+      "logo": "sundayworld"
+    },
+    {
+      "k": "ramushwana",
+      "n": "Alpha Ramushwana",
+      "o": "EWN",
+      "role": "Political journalist, EWN",
+      "img": "assets/journalists/alpha-ramushwana.jpg",
+      "scope": "South Africa",
+      "n7": 5,
+      "last": "2026-11-27T17:22:25Z",
+      "latest": {
+        "h": "Herman Mashaba elected new mayor of Johannesburg",
+        "src": "EWN"
+      },
+      "arts": [
+        {
+          "h": "Herman Mashaba elected new mayor of Johannesburg",
+          "src": "EWN",
+          "t": "2026-11-27T17:22:25Z",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2FpaWg4ZW9UaHFvLVZrREIzd3JIbHFNa3RJbTc4amhJeXRMdGZweXBaN3VoYmlfS3VCUFR3Rkh5Tk05LVVXME1FSjdUWVFVV3dJY1lxck51aVdwemFCbXZYeGdsZnVwUlhXNDJadUZDN1plWVplRDFRaDVJRHJnOHg4MXVkZXRu?oc=5",
+          "logo": "ewn"
+        },
+        {
+          "h": "Moya’s re-election as Tshwane mayor a victory for residents, says Mashaba",
+          "src": "EWN",
+          "t": "2026-11-27T12:32:21Z",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFdUcXhOS0xYRHJXYkp1M1BPQUhtemxsMWU2aXMtVzhVWTBIWE9KUzJjMVdDb2lZOFJmS2d4aXd3aWVYOVp1ZlpOOS1mNkhRdldFYzF6MHJKNFhNUTVqa3VaT1VFcUFpY0JYM1BMQXBreEc1OENtajRGNExGbk1VN3o3QTE0NFhyQjNPekR3a1BwVk8tSzhkanRkdTRrT0VucTRnRlk2S00?oc=5",
+          "logo": "ewn"
+        },
+        {
+          "h": "Nasiphi Moya re-elected Tshwane mayor",
+          "src": "EWN",
+          "t": "2026-11-26T21:17:10Z",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05ME1lNXFmMXlnYVE5UGhtUWF0T3l0LUhNS0txWHVvQTIxbjFzZWJjTzRvdUpKVjV0bFUtNGloclc5a0VYbm9mSWhITm1tXzFXLWFKS0R0OE1wbkx6eGhkUGh4cFdoaURNYXJiSzl3WVZxemd1TjF0NA?oc=5",
+          "logo": "ewn"
+        },
+        {
+          "h": "DA bid to postpone Tshwane mayoral election rejected by council majority",
+          "src": "EWN",
+          "t": "2026-11-26T12:14:51Z",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFlfQkZjQmFETFVmVmpOWDBMY3JfNXg4bHdyUjJlbmxZeHg3cUhBcXJUbXZSbHhYcXViWTY3OTJuSkQxc0FudTdlaGtNWHU0a0Vqdk12alBpLVpTY0FYVEhfMVU5NW1TQXR3b0pMVG9CdWFueFJwczItMnZZMG9fNWdWMGxvR2JDWFU2T1VHVUhGZUlUMERLb0lUQzQzRXhvaFY3RkJuV0k?oc=5",
+          "logo": "ewn"
+        },
+        {
+          "h": "Coalition negotiations: New Joburg mayor now expected to be elected Friday",
+          "src": "EWN",
+          "t": "2026-11-24T03:54:00Z",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV3N1ZEY3RmthZ2p5VGpSNC1ERExjcURZLXAyOG13cEdBR29waExMTTJBN0c4V2QxcUd1WXY3V2YzUGVMcVpIWHM2QlRxaXVDZ0RNVkRTSjFESGU4QXB5YzlibS0xcEJuQ0dfcEdmRzRjT2FvRHBSOE1UdXVuTTBTcmljZzlyejAtcE1Sa0FzZEhPY1dZOTJfdi1rMkluRlo2bUMtbk1uTGZzQQ?oc=5",
+          "logo": "ewn"
+        }
+      ],
+      "logo": "ewn"
+    },
+    {
+      "k": "pilane",
+      "n": "Reitumetse Pilane",
+      "o": "Daily Maverick",
+      "role": "Journalist, Daily Maverick",
+      "img": "assets/journalists/reitumetse-pilane.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-26T21:59:16Z",
+      "latest": {
+        "h": "ActionSA takes Tshwane mayor as coalitions with ANC set to sweep GP metros",
+        "src": "Daily Maverick"
+      },
+      "arts": [
+        {
+          "h": "ActionSA takes Tshwane mayor as coalitions with ANC set to sweep GP metros",
+          "src": "Daily Maverick",
+          "t": "2026-11-26T21:59:16Z",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMlRVYzZqNW5ua2pWcl9JTjVnZ041R1A2Ukp2Um9YdEtmQzdtOXExam9ZVi1sZGdRWGR2S2tNRzlQTGZsTmNXNnVPLWlfS3lqek1SSm5pQUE5NmpsamVNbmJOajNtUkI5cGtoMW55eVhiRVRtNU42MWprUGVYaWNDUGNXZ1lfWVdHQ1FrUkRBdDhnd2YxRzd0ZVNfLXlMbDMwVHBvNTNmbG9Gc0w0bmU1aGlEc2dwakI5bm85WThBWTc5UEEw?oc=5",
+          "logo": "dailymaverick"
+        }
+      ],
+      "logo": "dailymaverick"
+    },
+    {
+      "k": "moloi",
+      "n": "Herman Moloi",
+      "o": "Sowetan",
+      "role": "Journalist, Sowetan",
+      "img": "assets/journalists/herman-moloi.jpg",
+      "scope": "South Africa",
+      "n7": 2,
+      "last": "2026-11-26T18:04:14Z",
+      "latest": {
+        "h": "ActionSA’s Nasiphi Moya beats DA’s Cilliers Brink to retain Tshwane mayoral seat",
+        "src": "Sowetan"
+      },
+      "arts": [
+        {
+          "h": "ActionSA’s Nasiphi Moya beats DA’s Cilliers Brink to retain Tshwane mayoral seat",
+          "src": "Sowetan",
+          "t": "2026-11-26T18:04:14Z",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFZSY2pQRW5kSy1HM2wwcEYwTTRDSER3U2V3WkgycUtLblNrdmgwWEtYVktub0dtbUxYM0hCTG9XQXNmOWJGRlZocURaOWU5WDFJTE1kc0dOREJud0lHVGt6RWZ5ZTBKcWtfRHVhMUV6dDZuQUpDTkFLNVFyazMtZVRBcWp3M3hvVFRDS2NJNzU1Q3FBNGM0RndrYnU1X2VHMTRpNkV0UXJocmEyaUpwOHhYQmFEcHdQZHY4Si1n?oc=5",
+          "logo": "sowetan"
+        },
+        {
+          "h": "WATCH | EFF’s Omphile Maotwe poised for deputy mayor role in Tshwane",
+          "src": "Sowetan",
+          "t": "2026-11-26T09:46:48Z",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSmxURnNKeWd1WDlqeG1YYTRaQk5Nd2pVZjNvRnlwQTE2VEVYOE9qN3haR29Gdnk5WFlHQVRKR0U1bEdqWFVuTmdrYXNDWkNqOU1rdFN0ekhQTEE0WEpobm9kNTN6MTBja25mZVZRVTNxRE1Fd0tKYWhRNENOUW45YzR5dUZZRVM1QUNxb0FmZlRjbzJxQTNYbnJWdTlSVzJFYWU1M0FXTlRCSDJG?oc=5",
+          "logo": "sowetan"
+        }
+      ],
+      "logo": "sowetan"
+    },
+    {
+      "k": "grootes",
+      "n": "Stephen Grootes",
+      "o": "Daily Maverick",
+      "role": "Writer, Daily Maverick",
+      "img": "assets/journalists/stephen-grootes.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-25T21:05:30Z",
+      "latest": {
+        "h": "Mashaba’s racial rhetoric overshadows voters’ demand for effective governance and service delivery",
+        "src": "Daily Maverick"
+      },
+      "arts": [
+        {
+          "h": "Mashaba’s racial rhetoric overshadows voters’ demand for effective governance and service delivery",
+          "src": "Daily Maverick",
+          "t": "2026-11-25T21:05:30Z",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZnlYR0p3bU9VTzVMdzFrMU00dzkyaWdOLXlOenRpQlpaZUR4U25QYWNoWTExWHluSmpsM3V5MV9oM0JxbkRSSnk1U21FeUhoV0JuaDJWUC1Wa3hRUnFYd3hWc0c3YlVSdUZscGtsN0tuTzJKRGhQMXM5NHUydFZLZzlJNTZGVFNTVWo3QkQ3RHpCWnhDZm1pSXNXVXNoT0lvS3ZrU1YtS09GTzlPdkdTTWlNWlU4MTJqMmJ5X3JsSWNLNzRlUTFaMk54QQ?oc=5",
+          "logo": "dailymaverick"
+        }
+      ],
+      "logo": "dailymaverick"
+    },
+    {
+      "k": "maeko",
+      "n": "Thando Maeko",
+      "o": "Business Day",
+      "role": "Political reporter, Business Day",
+      "img": "assets/journalists/thando-maeko.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-25T15:45:46Z",
+      "latest": {
+        "h": "Ekurhuleni mayoral vote delayed as coalition partners haggle",
+        "src": "Business Day"
+      },
+      "arts": [
+        {
+          "h": "Ekurhuleni mayoral vote delayed as coalition partners haggle",
+          "src": "Business Day",
+          "t": "2026-11-25T15:45:46Z",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc0YwSWR0MGs0X3hjcDk3QVRpU0Z3VUxZcUY2dVJRYy0tYVdsMWpXR2hRek1zbHZydzFYcGp6Q3hYSW90Yzl4YUZSMXNVQTVFNXk0OEhwZk9HX2FYRlZ5dWhFRndpWnVOTEhESDhXd0Q2RUpqN21HYjBWTXFMQ1pjdk9oQ0puZXotRl9FbXlJcWpzWWc4UVJtQ3A0eVYwbXJkMEt0dVg2WnhoYms?oc=5",
+          "logo": "businessday"
+        }
+      ],
+      "logo": "businessday"
+    },
+    {
+      "k": "adriaan",
+      "n": "Adriaan Basson",
+      "o": "News24",
+      "role": "Journalist, News24",
+      "img": "assets/journalists/adriaan-basson.jpg",
+      "scope": "South Africa",
+      "n7": 1,
+      "last": "2026-11-24T02:06:18Z",
+      "latest": {
+        "h": "How Mashaba and ‘AuctionSA’ betrayed their ‘gatvol’ voters",
+        "src": "News24"
+      },
+      "arts": [
+        {
+          "h": "How Mashaba and ‘AuctionSA’ betrayed their ‘gatvol’ voters",
+          "src": "News24",
+          "t": "2026-11-24T02:06:18Z",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS3NPdnZaSmVRSXllMjhqRjN3Qk56eXVzV0xyaklYbkJPczRxbzk3Ym9SVFUwNzVsd0VSUXB4VHo2elVmaWgtYTB3LW1lbEJYWkRmdlpfOE9KMXZkOHkwX2U0bnVRc2RNZFdKTzRjZlBRV0Q3bVFOdjhyc2hYTkNsUXpJTzktaGNiVnc0MUh3dXhUUTctb1d4R1ByR2luSWdKY193WnRhejg0T3ZudnprMDBUWmtQRXoxd2NPU3c0V2FqLTZx?oc=5",
+          "logo": "news24"
+        }
+      ],
+      "logo": "news24"
+    }
+  ],
+  "voices_note": "Journalists with an article naming a metro mayor in the last 7 days, from their own outlet, newest first. Shared headlines are credited by the Coalitions Tracker byline, or dropped."
 }

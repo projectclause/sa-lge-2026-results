@@ -35,8 +35,8 @@
       return arts.length ? `<details class="pr-vdet"><summary class="pr-voice">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(arts)}</details>` : `<div class="pr-voice">${card}</div>`;
     };
     const vgroup = (title, list) => list.length ? `<section class="pl-sec pr-voices"><h3 class="pl-sh">${title} <span class="pl-covn">${list.length}</span></h3><div class="pr-vgrid">${list.map((v, i) => (i < 8 ? vcard(v) : vcard(v).replace(/^<(details|div) class="/, '<$1 class="pr-vmore '))).join("")}</div>${list.length > 8 ? `<button type="button" class="pr-vbtn" aria-expanded="false">Show ${list.length - 8} more</button>` : ""}</section>` : "";
-    const voices = (s) => "";
-    const _voices = (s) => {
+    // voices: journalists with an article naming a metro mayor in the last 7 days
+    const voices = (s) => {
       const V = D.voices || [], sa = V.filter((v) => v.scope !== "International"), intl = V.filter((v) => v.scope === "International");
       return (s !== "intl" ? vgroup("Voices · South Africa", sa) : "") + (s !== "sa" ? vgroup("Voices · International", intl) : "");
     };
