@@ -7,8 +7,8 @@
   const PC = { ANC: "#f2c40f", DA: "#1f5fc2", MK: "#2c8c4e", EFF: "#d63a3a", IFP: "#9b9b9b", ASA: "#06b616", FFP: "#f08a24", PA: "#7a4fb5", UDM: "#8b5a2b" };
   const col = (id) => (window.SAPARTY ? window.SAPARTY.col(id) : PC[id] || "#8a8a8a");
   const norm = (p) => ({ MKP: "MK", ActionSA: "ASA", "VF PLUS": "FFP" }[p] || p);
-  const METROS = [["JHB", "JHB"], ["TSH", "TSH"], ["EKU", "EKU"], ["CPT", "CPT"], ["ETH", "ETH"], ["NMA", "NMB"], ["BUF", "BUF"], ["MAN", "MAN"]];
-  const MNAME = { JHB: "Johannesburg", TSH: "Tshwane", EKU: "Ekurhuleni", CPT: "Cape Town", ETH: "eThekwini", NMA: "Nelson Mandela Bay", BUF: "Buffalo City", MAN: "Mangaung" };
+  const METROS = [["JHB", "JHB"], ["CPT", "CPT"], ["ETH", "ETH"], ["TSH", "TSH"], ["EKU", "EKU"], ["NMA", "NMB"], ["BUF", "BUF"], ["MAN", "MAN"]];
+  const MNAME = { JHB: "Johannesburg", CPT: "Cape Town", ETH: "eThekwini", TSH: "Tshwane", EKU: "Ekurhuleni", NMA: "Nelson Mandela Bay", BUF: "Buffalo City", MAN: "Mangaung" };
   const PROVS = [["GP", "Gauteng"], ["WC", "Western Cape"], ["KZN", "KwaZulu-Natal"], ["EC", "Eastern Cape"], ["FS", "Free State"], ["LP", "Limpopo"], ["MP", "Mpumalanga"], ["NW", "North West"], ["NC", "Northern Cape"]];
   const LOGO = { ANC: "anc", DA: "da", MK: "mk", EFF: "eff", ASA: "asa", IFP: "ifp", FFP: "ffp", SACP: "sacp", PA: "pa", UDM: "udm", ATM: "atm" };
   const PNAME = { ASA: "ActionSA", FFP: "VF Plus" };

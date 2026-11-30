@@ -9,7 +9,7 @@
   const LOGO = { ANC: "anc", DA: "da", MK: "mk", EFF: "eff", ASA: "asa", IFP: "ifp", FFP: "ffp", SACP: "sacp", PA: "pa", UDM: "udm", ATM: "atm", RISE: "rise", GOOD: "good", ACDP: "acdp", AIC: "aic", AJ: "aj", PAC: "pac", UAT: "uat", NCC: "ncc" };
   const NAME = { ASA: "ActionSA", FFP: "VF Plus", AJ: "Al Jama-ah", MK: "MK" };
   const norm = (p) => ({ MKP: "MK", ActionSA: "ASA", "VF PLUS": "FFP", ALJAMA: "AJ" }[p] || p);
-  const METROS = [["JHB", "Johannesburg"], ["TSH", "Tshwane"], ["EKU", "Ekurhuleni"], ["CPT", "Cape Town"], ["ETH", "eThekwini"], ["NMA", "Nelson Mandela Bay"], ["BUF", "Buffalo City"], ["MAN", "Mangaung"]];
+  const METROS = [["JHB", "Johannesburg"], ["CPT", "Cape Town"], ["ETH", "eThekwini"], ["TSH", "Tshwane"], ["EKU", "Ekurhuleni"], ["NMA", "Nelson Mandela Bay"], ["BUF", "Buffalo City"], ["MAN", "Mangaung"]];
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const col = (p) => PC[p] || "#8a8a8a";
   const label = (p) => NAME[p] || (p.length > 12 ? p.replace(/\b(Political|Movement|Party|of|the|and|Social)\b/g, "").replace(/\s+/g, " ").trim() : p);
