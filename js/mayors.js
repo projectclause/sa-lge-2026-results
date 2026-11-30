@@ -104,8 +104,17 @@
     fetch("data/mayors-history.json").then((r) => r.json()),
     fetch("data/municipalities.geojson").then((r) => r.json()),
     fetch("data/mayors.json").then((r) => r.json()).catch(() => ({})),
-    fetch("data/mayor-lean.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({}))
-  ]).then(([HIST, fc, CANDS, LEANS]) => {
+    fetch("data/mayor-lean.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({})),
+    fetch("data/mayors-tracker.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({}))
+  ]).then(([HIST, fc, CANDS, LEANS, MT]) => {
+    // each metro's mayoral committee (Johannesburg so far), from the Mayors Tracker's data
+    const COMM = MT && MT.team && (MT.team.people || []).length ? { JHB: MT.team } : {};
+    const PCODE = { ActionSA: "ASA", ANC: "ANC", DA: "DA", MK: "MK", IFP: "IFP", EFF: "EFF" };
+    const committee = (code) => {
+      const T = COMM[code]; if (!T) return "";
+      return `<h3 class="my-sub">Mayoral committee</h3><p class="my-cnote">${T.people.length} members named on 30 November 2026${/still to be filled/.test(T.note || "") ? "; three posts are still to be filled" : ""}. <a href="mayors-tracker.html">Their coverage on the Mayors Tracker</a></p>
+        <ol class="my-list my-comm">${T.people.map((x) => { const pc = PCODE[x.party] || ""; return `<li class="my-tile">${photo(x.img, x.n, pc, "my-tph")}<span class="my-tt"><b>${x.n}</b><span class="my-crole">${x.role}</span>${pc ? `<span class="my-tp"><i style="background:${col(pc)}"></i>${PN[pc] || x.party}</span>` : ""}</span></li>`; }).join("")}</ol>`;
+    };
     const M = {}; fc.features.forEach((f) => { M[f.properties.id] = f.properties; });
     const chips = document.querySelector(".my-chips"), box = document.querySelector(".my-city");
     // phones: the needle comes first, right under the LIVE line (CSS shows it only on small screens)
@@ -206,6 +215,7 @@ function render() {
           <div class="my-council">${k.svg}<p class="my-res">${LOGO[k.top[0]] ? `<img src="assets/logos-sm/${LOGO[k.top[0]]}.png" alt="">` : ""}${k.maj ? `${PN[k.top[0]] || k.top[0]} won a majority with ${k.top[1]} of ${k.N} seats` : `No majority · ${PN[k.top[0]] || k.top[0]} largest with ${k.top[1]} of ${k.N} seats`}</p></div>
           ${now}
         </div>
+        ${committee(C.code)}
         ${panel(DEP[C.code], "New deputy mayor")}
         ${panel(SPK[C.code], "Speaker", "my-spk")}
         <h3 class="my-sub">Previous mayors</h3>
