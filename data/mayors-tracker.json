@@ -1,0 +1,1107 @@
+{
+  "note": "Mayors Tracker (preview): reports on the eight metro mayors. Headlines are each outlet’s own; summaries Preamble’s.",
+  "updated": "2026-11-30",
+  "mayors": [
+    {
+      "k": "jhb",
+      "n": "Herman Mashaba",
+      "role": "Mayor of Johannesburg",
+      "party": "ActionSA",
+      "img": "assets/mayors/johannesburg/herman-mashaba.jpg"
+    },
+    {
+      "k": "tsh",
+      "n": "Nasiphi Moya",
+      "role": "Mayor of Tshwane",
+      "party": "ActionSA",
+      "img": "assets/mayors/tshwane/nasiphi-moya.jpg"
+    },
+    {
+      "k": "eku",
+      "n": "Mziyanda Mketsu",
+      "role": "Mayor of Ekurhuleni",
+      "party": "ANC",
+      "img": "assets/mayors/ekurhuleni/mziyanda-mketsu.png"
+    },
+    {
+      "k": "cpt",
+      "n": "Geordin Hill-Lewis",
+      "role": "Mayor of Cape Town",
+      "party": "DA",
+      "img": "assets/mayors/cape-town/geordin-hill-lewis.jpg"
+    },
+    {
+      "k": "eth",
+      "n": "Mxolisi Phakathi",
+      "role": "Mayor of eThekwini",
+      "party": "MK",
+      "img": "assets/journalists/mxolisi-phakathi.jpg"
+    },
+    {
+      "k": "nma",
+      "n": "Retief Odendaal",
+      "role": "Mayor of Nelson Mandela Bay",
+      "party": "DA",
+      "img": "assets/mayors/nelson-mandela-bay/retief-odendaal.jpg"
+    },
+    {
+      "k": "buf",
+      "n": "Princess Faku",
+      "role": "Mayor of Buffalo City",
+      "party": "ANC",
+      "img": "assets/mayors/buffalo-city/princess-faku.jpg"
+    },
+    {
+      "k": "man",
+      "n": "Vumile Nikelo",
+      "role": "Mayor of Mangaung",
+      "party": "ANC",
+      "img": "assets/mayors/mangaung/vumile-nikelo.png"
+    }
+  ],
+  "reports": [
+    {
+      "id": "m1",
+      "d": "2026-11-30",
+      "t": "2026-11-30T06:41:00Z",
+      "scope": "South Africa",
+      "src": "Engineering News",
+      "logo": null,
+      "h": "Mashaba appoints Michael Beaumont as Chief of Staff in CoJ",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUsxNEltZUhNNU93Y1JpLW9VSnJzVFBKS1QtZGR2dlVlLUlYY3NqdHM1UFBZSWIxZXlmRjh2M3RDLU9GX0ltZnh3NmU0SHZKMHNHR0h3NEdFUkNvc3hkeGJzcmFpWnhNQUNUWlpSdnpheVQzcXFpOGRGSkF2dU1XZzJlMk5VSXVoak9EV1d5aE1idm5oRGQxb3d6UGoxZDFKb1VaOFdKZHViZUZQN3QwVg?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m2",
+      "d": "2026-11-30",
+      "t": "2026-11-30T05:02:30Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "‘Water is a crisis for me’: Mashaba sets sights on fixing Jobourg",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFNBajV4MHo4SHg4eWFJb1l2anVVNlFldlh3NW1aUVRPUkpkS2xyc0NXb0tRVGdNVnJ2V3ByQml0TkFWY1ItT3ZBQjdqNG1qbEpLQWw4TzNWVmNVTElFc1ZUekNhWVkxUG9VN25zb0E5RVJMLVp6bUR5Yk9kZ2p4TlBHV2NlNDlCam4zYTRlaXZpTmYyTUZtMWRqMA?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m3",
+      "d": "2026-11-30",
+      "t": "2026-11-30T04:15:20Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Mashaba to announce Johannesburg mayoral committee on Monday afternoon",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOU5tbTc3MGxpenRBdkJweXpVOGRJZlVFcW5hMW1Ob2lzcE5hcVMxc1dXZjBya1l4cFNGR3B4RDF4MUFWX2laZ2NBOUdTZlRXM3JNcFhlbGdZX3lCMGVfVEdCVGsycWpaekJ5eWdUdzA1aC1XYmdIOU9KemFUS1pRZ1RleGVGSTlaUTI5YlRiX3ZtU3NOa1V6bk14aVo3bFliUjNCb1FHZkxjd0FTY3daeE1OaDk?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m4",
+      "d": "2026-11-30",
+      "t": "2026-11-30T03:54:56Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "New Joburg Mayor Herman Mashaba set to unveil his executive",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFlodUJhbk1aNUc2T0NmVEtHX3duM0hQdUtjUUpqMWwxVG9iTHYwMjdHN21KREFqR0hLV0pxaDFxRW5rblZ0T3Bsa29ybmsxQmFtZVBSb0RLajFuUW5iaTlCaWFaVE1oaWsxYmlZajBpdFVLOGtTZmtWb2VxY1Q2OG9sZnVXN1UweHhsR29Hb1BySGNNbjRz?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m5",
+      "d": "2026-11-30",
+      "t": "2026-11-29T22:19:31Z",
+      "scope": "South Africa",
+      "src": "Daily Maverick",
+      "logo": "dailymaverick",
+      "h": "Mashaba targets water, power crises in first weekend back as mayor",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUGZSSlZEdDhPUHNGdF9ZQW5BNnFlWTUtOFViQldXaW9UaTA1c0hvTlB6Qnp2ZVItMWNxallpbkFYZFRjcmR0STJiT1BsejlDdXVBNXROaV9jTUNfYjdTYTh2NTI1SllaM0NHLVB4clE1QUNWOThDMTVFeHVjU0NVMFk3SkxoVk1NVmhGV0JscnFZODJwa2pyUVh6ejhhR3ZLNTRwSU9wTXB6RU5sTDl3aTlkeVBwRHM5?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m6",
+      "d": "2026-11-29",
+      "t": "2026-11-29T19:48:04Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "Mayor Mashaba demands answers from Johannesburg Water and City Power over service delivery",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYk85aDVaWGEtbVRGeEdMZ3lZTDFtWUxqTHZyeUNFSTJqOE53S3RfdHdVdlhBeUNJMDBaSENoRjJoLUZjbXMyVE1FaHRfZ0F5QlBadWI3OG5NN2JYNV9TV2JJaVJrVlNUZG1Ja1IxSDZpYTZUUGpiOFo5RUZ4WjBpOVB0YWRwX2czMUwzWnhBNExpUGF3RFMtdEpMcGVLQThEY3dMVktKanlOS0JvNDd1bWx5Q3FfRW5wenRjTVJReUI0enIzZ29DaGxtbmdaT01uLWZBQUtfNDRxM0hWQXlKQ0hTbktWM3k3bHhla2ZHay1GSWRhekw4X1REcERxSzQ?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m7",
+      "d": "2026-11-29",
+      "t": "2026-11-29T17:59:09Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "Mashaba spends first Sunday as Joburg mayor touring water and electricity infrastructure",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeHZzcHpFbkZVM1FIdlhKYjhHNlk3ajNZTEVsSXZ5S2hnUDhHZjZNYkNMU1U5ZE5BQllJNFJsWl81ZmhBQ1pkWG55Ry1rZzFuTlpGUy01Q1BSMjQyYTB2cjBUZzJBemZZX2dld2Q1Nmd5Uk1TdGJpX3Q4c2lSQWxCT0lTMzlNblhWekRuZjZ4eXU5WmxDXzhsYi1HNUNLajh3ZHNqRmp2bVVFRkxkU1pwQnBLM3lCdlBsQW5GNEFacHVVVlB4S1RaaGNyZU4zVlU?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m8",
+      "d": "2026-11-29",
+      "t": "2026-11-29T15:50:47Z",
+      "scope": "South Africa",
+      "src": "Inside Metros",
+      "logo": null,
+      "h": "Mashaba to revive Johannesburg CBD housing plan",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGZCRDlkemZVUTNuVWlOWkxMODJfR096eXdfNmhCZ2tiR0xWbkJMUnFTaHpwdjZfSEJydllHWmlOV1pvVXRiRXNkTHRVZ0s5OFZQUjk0aWdFb0gwdEVYLVkzX3B1eXVheThaS1ByS2xvblNRVHlXSm51UXhxM3pVeXFTLUJnb0JsUG9GdjhUSQ?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m9",
+      "d": "2026-11-29",
+      "t": "2026-11-29T15:13:29Z",
+      "scope": "South Africa",
+      "src": "Inside Metros",
+      "logo": null,
+      "h": "Infrastructure destruction is ‘treason’, says Mashaba",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHpTay1nWkRBc0ZScWFaUzV1SUpjYlAwSWUyc00tdUljczFJSVZUYlI3bzlfN3pEYXRoS3JORHZoRDQxUktNdXpCM0UycksxOWlZNjFyWTBJT0JqeWdEZ28zV0tnbnQ3Z0pHQmtlc3IyNFFwLXFYRURWNFU4dW8tdXNVSy1kNy1kTE4tUjB3a0c0d00?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m10",
+      "d": "2026-11-29",
+      "t": "2026-11-29T14:02:28Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Mashaba expected to announce his new Mayoral Committee",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEVabE5keHpnSlBMbWoxZUNLdkxidkYxN2VhdE5FLWpFMGdyUkQyRnlCS2JUTlpYQjJfQTdManVsemVYM1RwLUNya2FCanZzLVp1cUEycEJnX3p5R3ZnV0FTaXBtVzlXUERyUWxxQnlBRkNCVUdBcEJBOVNFN2p6RnRMbk1LNF8yX2xXdmVQY3lJUHNMUGE0NklzUQ?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m11",
+      "d": "2026-11-28",
+      "t": "2026-11-28T08:37:45Z",
+      "scope": "South Africa",
+      "src": "thepost.co.za",
+      "logo": null,
+      "h": "Hill-Lewis condemns ANC-ActionSA coalition following Moya’s re-election as Tshwane mayor",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT0RCaTRZRnY5MDF4OHY0Q3pOeGFsQVg3VkI0dlVNRzdOM0NyQmp3RmNwNHJkbGpHcGNWNGMyenNXUUdocjNqQWg2emhoTWhEaFhZMnd5bWZJaTZaZU50enU0eFpmUGd2dXlPUE5nLWJNQmtJeGR1U201R2M2aGZtWFBXZTFLZjkyNXNzNmdjaUw0WlE5MnBDYnFXVk1jU1h6aEUxZXY2NW5SN1FlQ1hRWng5M3ZUZVZMVzVzSkY0anBUblhOeExicWZtZlVyOXFB?oc=5",
+      "who": [
+        "tsh"
+      ]
+    },
+    {
+      "id": "m12",
+      "d": "2026-11-27",
+      "t": "2026-11-27T18:50:58Z",
+      "scope": "South Africa",
+      "src": "BusinessTech",
+      "logo": "businesstech",
+      "h": "Herman Mashaba, Nasiphi Moya and Geordin Hill-Lewis – here are all the mayors and parties in charge of South Africa’s cities after the 2026 elections",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPSlRVZ3dhR0F4TTNCcXVEenBTSWhfRXBxTVVuLXd1NHdsdFdnRU5KQ1FuQnpxck52eGRQYUM0ck1HbkRRREFwQnRHSHhmeFhGWHA2M3NGd0ZVcEJSLVRpaHZQX0lPYzcxdHkycWRORm5iZWd0SDRiZ1gzZ1oyaXl2SGZkZUJ3dXhoNXdRTTlwRDRfV1BKZ19zLUVsanBtQVFMa0ZQM0pQbVVwOHhocUhIYmo4R0ZSQkJVSDhKcVpDb2RTQklCVzVfVzFjS2g1a3dBQ3hhb3N4cmpwZ1NzYklKakotTzJ6eDJMQ19JMnRVSzV6eDl6TUdtTFVzWFNDOWp5NGhsV3hFR0FtS1dRMTVOUUxSYlp5N2tuZ19EaVd4eDJjUQ?oc=5",
+      "who": [
+        "tsh"
+      ]
+    },
+    {
+      "id": "m13",
+      "d": "2026-11-27",
+      "t": "2026-11-27T12:32:21Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Moya’s re-election as Tshwane mayor a victory for residents, says Mashaba",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFdUcXhOS0xYRHJXYkp1M1BPQUhtemxsMWU2aXMtVzhVWTBIWE9KUzJjMVdDb2lZOFJmS2d4aXd3aWVYOVp1ZlpOOS1mNkhRdldFYzF6MHJKNFhNUTVqa3VaT1VFcUFpY0JYM1BMQXBreEc1OENtajRGNExGbk1VN3o3QTE0NFhyQjNPekR3a1BwVk8tSzhkanRkdTRrT0VucTRnRlk2S00?oc=5",
+      "who": [
+        "tsh"
+      ]
+    },
+    {
+      "id": "m14",
+      "d": "2026-11-27",
+      "t": "2026-11-27T08:00:00Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "ActionSA’s Mashaba confident Moya will return to Tshwane’s mayoral office",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQanl0MExRTHRYWElTbkFDWEdETEVRNFRJa2Jadk40V000NFhRTkVfc2Mtc2VqSGxBQ0hISlZLVy10Rlh2S3hxbjFlLUt1dG9MSS1FMkw1Y3lHR1JhbU5QaTQ1Ti1rdG8wZHpLYm1OaFhvMXlYRVdwWVlULWtub01zWWx0ekI3b0ZRbGJmWmxnbXJxWlhBeEZUTzdKdWlTTkVZOFVOU1FGR0g0dw?oc=5",
+      "who": [
+        "tsh"
+      ]
+    },
+    {
+      "id": "m15",
+      "d": "2026-11-27",
+      "t": "2026-11-27T07:52:49Z",
+      "scope": "South Africa",
+      "src": "Briefly News",
+      "logo": "briefly",
+      "h": "\"Rebuilding our capital together\": Moya makes a pledge to Tshwane residents",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWlBjT2RrUlR5SmpSU1I1YmJJQVJDWmpJY3dkUkdLNUFMdndzQ3RlUWVKS01uV2pXR1N6cWdSWVMzajdSS3dRanVmM3NwNTN5VEkwVkZXMzRReWJnSFB4NTlobGRaTThWNVVtT2I1TC1zZHVLdzBJTzU3eGdYSVpDaEdnRnY5clF2Wm44bE8zUEdWd2FZRS1Kd2FtSEQwYm5zdURhOURmSmdRNC1f?oc=5",
+      "who": [
+        "tsh"
+      ]
+    },
+    {
+      "id": "m16",
+      "d": "2026-11-27",
+      "t": "2026-11-27T07:21:29Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Nasiphi Moya Re-Elected Executive Mayor of Tshwane",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZFhKd09hNnhTUDVfRWVxclh2UWJUczZHVjN2TUhuTnlMOVJqNUswc05STmhjbkJSNWVhOVFhWVp0OW5iTkdFb3UxM29HdGRPWklZRl9rdTdHcE9odHNfbU90QUk4V3kwM0hfZnJtWDljTXRxaWhwZzJzdHVXZVpZZ0JGZw?oc=5",
+      "who": [
+        "tsh"
+      ]
+    },
+    {
+      "id": "m17",
+      "d": "2026-11-27",
+      "t": "2026-11-27T05:43:17Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Moya vows to fix Tshwane's crumbling infrastructure as water and power woes persist",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXdpZzgxaGJPelNybE5yaHZVb0F5VC1kaFJic0loLWhDeGQyQ3dfb0c4Ti1iOTE5blZpU1duWGVEbGItSmRRUnprMDhEWXVlTFVqOV9aMExxczRwQW9EbWtyR2VlcnhlYjNKQzFIMmM1dnNwLUw4Y2ZKbjQwRHlFN2ZCTmI0NlNfb09CZWowVkdhemExMTdDUUVna0o2SDB6ZW5tVFNrWU1RdVFWN2RFNnUtQzdzZlM5MnBPN3FudnN5TXM1?oc=5",
+      "who": [
+        "tsh"
+      ]
+    },
+    {
+      "id": "m18",
+      "d": "2026-11-27",
+      "t": "2026-11-27T05:38:46Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Moya pledges to improve service delivery in Tshwane",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNenYxRWQtSW81OFdydGV0Qy1aMGs4UnlzSGV0SkRJY01MUnRwMS0wa1ZoVkJmaXFXU3JzZy1FSW52Y0x2RXlmclVWaUVVbHNkY2lhanlrenFlblFMNWl5NGdzM0hIcWprbmZTd0wwMnl2QXFpVUJiLWZpTnBEZ1NrV2NYRm1TNVU3cWFkSVlnaw?oc=5",
+      "who": [
+        "tsh"
+      ]
+    },
+    {
+      "id": "m19",
+      "d": "2026-11-27",
+      "t": "2026-11-27T04:27:21Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "Moya pledges coalition unity as Tshwane’s new government takes shape",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVpncnlhUnN2ZDNWNEJ4ZFNtYmxiNzZmU0wtSWYwbWVYdWlGYUpHRDdsV2tFalhXcmlaZ1FJeC15X1l1d2UtMklNYjYyY2VZVWJiRHZSR2xNM3VNcjQ2Yk5xd1Z2Q3duRnhIekVGSzlIdUJmYTFVbTdETnpySVVTS1FxRDlxQ0dyWUVZYUYwUkZONDF5OTlvV1JORGdqWFVIaGJWX3hleEpoS1BLSXc?oc=5",
+      "who": [
+        "tsh"
+      ]
+    },
+    {
+      "id": "m20",
+      "d": "2026-11-27",
+      "t": "2026-11-27T01:55:58Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "Tshwane council re-elects Moya as executive mayor",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVFF3X2w5eDFsUTEwX0N1MWhNbnNnSzY4S2JxOTJPSWExQmM2b0VoSFluTWUzYmhIVEh5SElZemp6bHdKTmVFckVheE85N3h3am9MOVRTRWlmVE1na1MzQnZZSUdqZW9pWjZSUl9SR1I5dC1FaklkOEhqNjBDeTFPUzZENXBHcWp2bHgtTlNRRFp5OXRYVl9uYlFGWGw4aThMSW5fRDloQmtUOXFoTHE1Sk1JcW0tLWE2cmJtYXUtRnZxNmRsbWtKWURB?oc=5",
+      "who": [
+        "tsh"
+      ]
+    },
+    {
+      "id": "m21",
+      "d": "2026-11-30",
+      "t": "2026-11-30T07:57:41Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Ekurhuleni’s new mayor promises 100-day service delivery report, accounting for every rand",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEt6cFEySzJIanRuWTlJdGcyWkNlN2JYc2tVSENHYTJCb21ncEJPb2IxMmdpOUNtNUlrZlk4X0kzN3VMTmx2Ri1vZUc0OExSUlgyVWhoMENwS25QTE9wZUJDcUF5UndvMmxVbEpvc3ZZNEJNWUJsRno2SjJkVG43c1BGSFFuZFJtMGdMajlvbEstRzdxa1B5bnAwbHdhZGl3V0p2QWNhTEJXXzNuU0F6QlF4QlZHSDJweXZudWc3MA?oc=5",
+      "who": [
+        "eku"
+      ]
+    },
+    {
+      "id": "m22",
+      "d": "2026-11-28",
+      "t": "2026-11-28T08:51:02Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "ANC’s Mziyanda Mketsu Elected Ekurhuleni Mayor in Coalition Power Shift",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2pFRWNEaHVOS0lPV1JJdkJ5OXdsRTByQnlZQ1plR3NBd2c3TV9HNWNpM1A4Y1JrdlNpUHcxMzJzVXpIbUt3aWxxZlpWLW9JQ3ByTEJKNkd3M0pxX29fNXI1dGNxUDVJUDI5WUU3N2tSb09WVlRRS1QwOWt6NmJmaUQ3UERZN21BYzVnMXhJVEFRMkQzYU5EOFZTSl9WQQ?oc=5",
+      "who": [
+        "eku"
+      ]
+    },
+    {
+      "id": "m23",
+      "d": "2026-11-28",
+      "t": "2026-11-28T08:27:34Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "New Ekurhuleni mayor Mziyanda Mketsu vows zero tolerance for corruption",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRHEwc3BwWGpHQUVhRy1UNUtlR0ZlTjlCWHgtal9uZC1MczN2UmFLNXIzeE9TR3c2dkhvRlpwZzYtVVRtQ0JDOG5QZHlHMTVrUjVrQ3NGQnYzRmctNE1lVURhSDk0NDNSbmhUTVFpOWJmNDVpTVV3OG9DdFloWVpiU08yb25CR1l0U3hJdVk5WmlYNEdURjVRNFBhM1pvalVOazdaUXlnWQ?oc=5",
+      "who": [
+        "eku"
+      ]
+    },
+    {
+      "id": "m24",
+      "d": "2026-11-28",
+      "t": "2026-11-28T07:27:32Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "DA's Rasilingwane slams 'cabal' after losing Ekurhuleni mayoral vote to ANC's Mketsu",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORG9fdG9Ba2I2VTVfYnpYVUJxMTNkbFlERlJyU1ZyRUZFdjlYTk1aT3RoLTlMTjhiY1NCN2c3THJVNDQ1WlhmSVFJd0o5a1FQNC00VzF3anZsM05yWGVDMl9qOElubkxUWl9uelNhQkI3dXNkNEN0R0ZjeFRNMkNKTTZmeUVIejhmSVZjaExPZl80dFd4Z1dUMjdrQlBQZk8xcXdIWXZMY1dTZER5UU9XVmVLOA?oc=5",
+      "who": [
+        "eku"
+      ]
+    },
+    {
+      "id": "m25",
+      "d": "2026-11-27",
+      "t": "2026-11-27T21:27:29Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "ANC’s Mziyanda Mketsu vows to be ‘people’s mayor’ after Ekurhuleni election win",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGI2WnlDeGt6S1gxS090VklYTFlham53S2NXZ3BCSWhDUzRwWUlQLUdFOHpxVzhvWExVSkpJWXp0ZVduTnVyLTZ2bk5tTEdEYWhiTDREQ1FxaS1SejN2cm5pM2FnN1RYdTNvNXlPLUdiYVlfWTRTY2tUZFV1YmxGUFBGanowQkVsWl9WNTJ6NWNqYXdxV19JQkVpTzlWT1FiMGhuVENSUmNEdDlhS19KSEJsRQ?oc=5",
+      "who": [
+        "eku"
+      ]
+    },
+    {
+      "id": "m26",
+      "d": "2026-11-27",
+      "t": "2026-11-27T18:24:29Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "ANC’s Mziyanda Mketsu elected Ekurhuleni mayor",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjNxdExLdUUwNDByX0gxaVAtY185WE5EVmRTQUVuVVBFMDY0LTkwd2Y2WmxEbXdUSHhacG8weVF5clJrRVRHUXpEUUl6akREaEp5eDZ0Yzhfd0dFcnQ0THd1cFBaLVJ2Vmc3dHRidTRVYXBndUpJbjl4cjhVa2E3T0Z0V1IwTE9xczZMZ3dtWDVpbVA3VC0zNXF3aUIyTVU?oc=5",
+      "who": [
+        "eku"
+      ]
+    },
+    {
+      "id": "m27",
+      "d": "2026-11-27",
+      "t": "2026-11-27T17:18:10Z",
+      "scope": "South Africa",
+      "src": "Inside Politic",
+      "logo": "insidepolitics",
+      "h": "Mketsu promises clean administration as he takes Ekurhuleni mayoral chain",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcXc1MS1DMjJOZzhCUDdSMElnb0h2UVAxUnNkWktPSjBzRklmdENocmxZdEUwVTN0VzlLX3hJeTlYdjZ4VjA1clRsRUpCaXVScEJOSDhTUHZvRkwxWWI2MlZISXY1WHFKaGw0Q1FLbWZzd19QTGlxbFQyQjdrN21iaUxyUDY2Q2QwenBQM0syM1h4ZXNmZ1J2dlc0dWxUak90SWpTQw?oc=5",
+      "who": [
+        "eku"
+      ]
+    },
+    {
+      "id": "m28",
+      "d": "2026-11-27",
+      "t": "2026-11-27T16:43:08Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "WATCH: Ekurhuleni council elects Mziyanda Mketsu as new executive mayor",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUC0wbXdsMzZ3UVJxc1k4emdvaDVzY2JnQTFUSU1NWDlnVUVzbVpwVnFWNWoybHBpelpvcDBYVDRNd1pkdWx4czdOM2ppZ2xySkk3NUZXajdNVXZ1OGRrSElhazREblpQU0tfdHdOSy1lV3J3N0RXekpMbU1DTkxXZWdLY3d2V0d6LTZZRVh2cXNTcG1KZVhELUpOZGczSUNEQjFFM1JxLUxHczA4allhT09GZ1cxMThYWEo3WmQ2UDBHQmRMdi01bzh2dGVwVnMxM1hMR2xEUU16eWFETDYxem9lZlo5ZGpvOFZMLUhvczlBVXdYeEFN?oc=5",
+      "who": [
+        "eku"
+      ]
+    },
+    {
+      "id": "m29",
+      "d": "2026-11-27",
+      "t": "2026-11-27T16:34:41Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "ANC's Mziyanda Mketsu Ekurhuleni mayor",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGZscVpVWk0yUlk2eHVQTVcyLTNkVG5MbDVLSTd2MHZ6MnpxREZ3VXd1eGVla2c4SGo3WnBFejNvUDBnNTA5ejVqdjFseWFoeERpMWp5YWFheERKRUtaNFNjM2hrdGdxdkhiLUEwdjZJVHQ0ZHdMREdFOG54bk1lRg?oc=5",
+      "who": [
+        "eku"
+      ]
+    },
+    {
+      "id": "m30",
+      "d": "2026-11-27",
+      "t": "2026-11-27T16:33:19Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "ANC's Mziyanda Mketsu elected Ekurhuleni mayor",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZTRDVFJBNjdmX2FlbFJXSG1fQ1RueGhmcF83Tjl1TFM5Z18yQTladXNsbi0zakFPVEwzbWU5UE5NTG9HRzZmZXZXa2JBVXVxTS0xbnJmeVg3LXRoT2lXQlE4WGxvaEVjdkJqUUNVdEl2aVRxWWMxZnBQZVhGbmpXOVZ6bElkUFdMVjdn?oc=5",
+      "who": [
+        "eku"
+      ]
+    },
+    {
+      "id": "m31",
+      "d": "2026-11-29",
+      "t": "2026-11-29T04:04:23Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Hill-Lewis puts DA's township gains at centre of second term as opposition demands delivery",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZTlFTmtEMzZvblBobTNFajl6UDNzRkxGTmpFeERnT2dObmZ1QTdLQktjOC1oa3hIS2E4ODY3V1p2OHY5cm93b01PZDQtc1BQVTJSZk9xRGZoV05qTDdzeFpVcDlQT1JoU1haX3Vpa1Y2S05CZlFKOC1nY2ZZQUNwNThma0VQYVVGR3FUN0xPVHo3QjhCNzJVODZmTEVrNENVUnE1cjhwOS1rd0hWb2xLdncyZDgxOGNxdHJfZUVzdUN0YXkxZFhlSmc1VlcycXlQ?oc=5",
+      "who": [
+        "cpt"
+      ]
+    },
+    {
+      "id": "m32",
+      "d": "2026-11-28",
+      "t": "2026-11-28T06:38:29Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "DA Hill-Lewis Unveils New 11-Member Mayoral Committee in Cape Town",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTVIaVd1UWZ2djNkVjN3NFdsMUlTTlJIT3pDZnByTjZEczFlSnZzNXZvTk9LREtablV0a1VWVDI1c01rQmdWRW03ZDdDSjJjd3RRQzU2WUxkRndIWXRRRXJSRWRBaHBjVW5VWndfUmNVM2o2cVJJN1RrNnE1YU9sdjJJUUxQcEtjYS1HcHF3WExLSXR4QTlKeQ?oc=5",
+      "who": [
+        "cpt"
+      ]
+    },
+    {
+      "id": "m33",
+      "d": "2026-11-28",
+      "t": "2026-11-28T05:34:30Z",
+      "scope": "South Africa",
+      "src": "Daily Maverick",
+      "logo": "dailymaverick",
+      "h": "Hill-Lewis announces 'young talent’ on new Mayoral Committee",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSG5wNGF0OTRkd1ltTzBCaTlOLXBEN3Q2NnE5amNnSE1hWW9zdGd4SzJGQnM4MDRvUEl4bGcxSzRtZmtQMXhRT0o1dWFyLVJaMUhBbWlNM3VwZXdHNm9uNk9zT1VSTFVJdS1UWUhxLWJwcDBKRGl3T2hSODhXandvdGVJdGk2TldhaDFUUmRBSjVIOXI2ZUFhSG54M055RC1TZDZoRnNYV2lFbjBhRHB1VEwxcG5wQ08z?oc=5",
+      "who": [
+        "cpt"
+      ]
+    },
+    {
+      "id": "m34",
+      "d": "2026-11-28",
+      "t": "2026-11-28T05:09:34Z",
+      "scope": "South Africa",
+      "src": "Cape Times",
+      "logo": "capetimes",
+      "h": "Hill-Lewis names three new members to Cape Town mayoral committee",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSUxlSGhlRmNLcl9EdThFUW41dDFRbnN4S2RuOTZmX25kUzgzeURSNHhNZHd0Z2RWOHhiUmhSQzgtWmhacnNURjRxYnV6TjRleEZQcGhob0xiV3FKcWJzTkVDRFAtSHRtMGlTYWE2VEdqNXZHUnZTUnNwWlhiaDRURFhlOFFZSFV5ay12dWNFZmRHMzZzMHYxMngtY2h5NmVxWlVEUU9EWXRKUQ?oc=5",
+      "who": [
+        "cpt"
+      ]
+    },
+    {
+      "id": "m35",
+      "d": "2026-11-27",
+      "t": "2026-11-27T13:04:51Z",
+      "scope": "South Africa",
+      "src": "Business Day",
+      "logo": "businessday",
+      "h": "Hill-Lewis says new mayoral committee ‘governs for all Capetonians’",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVdNM0dlck9uNXBFYjI1cUVtWk5MclB5VW5XMkUzbDdYNS0wZ0JBamFxdHhHcURMcWRIT3M2MU40cXVsSkhWTTZUVnBtdnJjcHBjNlpBQlhoWXkxaWlGNU9LajhHTGctWWk4dWM3RXEzOFN4THAxYndCdDhvZEtYeUtuSmRBX2xWM0ItZkh2QWN2ZlJMTm5HY1lQU08wdkNoeXhrM29YR0RESnZHUjJuYl9B?oc=5",
+      "who": [
+        "cpt"
+      ]
+    },
+    {
+      "id": "m36",
+      "d": "2026-11-27",
+      "t": "2026-11-27T12:12:21Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Cape Town Mayor Geordin Hill-Lewis unveils new mayoral committee",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXNFUUM2Vkh4UldZZ2VmbThrd0laT2JQRmdfd2owb19CaGVzUVBWUlRrTTlNSmRzdnBTR1lBNFp4XzZXWWJuWk9Kd3hyU0FRTG52RlhvMWpjaTVqazZCQmM5ai1RZGh1RWFraS0ya1dJYzlYdExHdUJUQnJqUU1zbzlvcGhQc2VvSjhVS0lqWlI?oc=5",
+      "who": [
+        "cpt"
+      ]
+    },
+    {
+      "id": "m37",
+      "d": "2026-11-27",
+      "t": "2026-11-27T08:00:00Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Mayor Hill-Lewis announces 11-person Mayco for Cape Town",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaVNqU0FSMXBfclBidHZsNGtnX1VURHoyUlZyaENrQ253MTB1U1Y4SlF3a1QxQ3dlUHVGczBaVnZSNi01bFhpR1pXVkt3NzBsZkV1WHRQR2x5cmNlemU2NHBoenJQLTgxTlZfcGpXMHVtUVVwOE9fSkprVkxiNEgzTzFOYw?oc=5",
+      "who": [
+        "cpt"
+      ]
+    },
+    {
+      "id": "m38",
+      "d": "2026-11-29",
+      "t": "2026-11-29T03:07:22Z",
+      "scope": "South Africa",
+      "src": "The Mercury.co.za",
+      "logo": "mercury",
+      "h": "Hoosen warns MKP-led eThekwini administration that DA will keep close eye on public finances",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRjZnMUdrbndHVGpVUUdxeEJkbC1YYi1TTjJJeVpYeGV5VF9GT1hjX19rVzFiQThTVDFmY1d5Z1RiRnh4dTVqTXh2dW5sbUllaGQ1d2lKMElvbDQ2dlBxZk9jbzFhYXJZU1YwLXRCd0ZQZmg0dXFhYjRvOTBxVGJXU1ZPcHNKeUhvcS0wUmxQOUJIbXk3V0IyTFNXOXR0NDB3SFczbVZzbzBGbno2X1hzM1lJcTZCb1lQdmNsZjNUakQ3cnhYMjA1blVLVmowbWc?oc=5",
+      "who": [
+        "eth"
+      ]
+    },
+    {
+      "id": "m39",
+      "d": "2026-11-28",
+      "t": "2026-11-28T16:55:38Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "MK Party’s 86-Seat Council Presence Sets Stage for Phakathi’s eThekwini Mayoral Leadership",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcWc3dlI1SllveDh2MTR3c3l5WkoxZC1ZajN0RThrT244N0ZINTVUOGdlVHVsRTVNdkNnWDhndUltVGtXSlNuNi1VMHROeVZhRUszd2Y5T2xab0tSQWVFUE1RcnZETlBlM2JzUVNVUmxJTzdGMi1LLWlJU2lzUGlhQVQ5YTA2N3NFbjBYRVBTTkNYQlo0TkdVb1pwWEV0dTFEYVNQem9mc3ZmWnZUWU11dVFiT2N5V3dh?oc=5",
+      "who": [
+        "eth"
+      ]
+    },
+    {
+      "id": "m40",
+      "d": "2026-11-28",
+      "t": "2026-11-28T15:27:52Z",
+      "scope": "South Africa",
+      "src": "The South African",
+      "logo": "thesouthafrican",
+      "h": "Pastor to politics: What qualifications does Durban’s new mayor have?",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeDJZeks3NE9xZmItckhxV3lYOWFkR1J4OHFyWWZnU1BVUjFlNjFrek95dVpKMXFleUxEbGdraHhNWEJDaERUMlM5S1d2ZHhkTmVqc0JNSWlfYzBhTGFPMmxmX0t6SnpITkRXV0xzRWk3X2liQ3NGM2dwSGowOG03b1J4QlI4RzJ0cXdmbGd3VlBXSEVKNUJhcWZmY0p2TkZmbUItT0RTR3ZndFNCTlZQUHBaWQ?oc=5",
+      "who": [
+        "eth"
+      ]
+    },
+    {
+      "id": "m41",
+      "d": "2026-11-28",
+      "t": "2026-11-28T06:31:20Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "MK Party’s Mxolisi Phakathi Elected New Mayor of eThekwini",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONWp4TVh6WUp3SWZpRGRWYjNIMF9Ua3hZMzQ0VEE3azJyWmItTVNCS1FFS292RzRRcXdHZ1ljWDA1cHg1SFhzVGFTN0ZXOHItRDF6TklfQWNlS2FVamQyNkhGUXUxS2lYMGVIU0tqQkNTQlpGWDdoYzktcHptWC1ZSnVXYUg4V19fNTRTYg?oc=5",
+      "who": [
+        "eth"
+      ]
+    },
+    {
+      "id": "m42",
+      "d": "2026-11-28",
+      "t": "2026-11-28T05:53:53Z",
+      "scope": "South Africa",
+      "src": "TimesLIVE",
+      "logo": "timeslive",
+      "h": "Mxolisi Phakathi pledges ‘radical change’ as eThekwini mayor",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzBmTGROSVF5bmhRMkdvZ3gzdEdXdlhBdGIxZ2FBRDF6MjNaYkN3VVpyQ0hBQUw4SnRXQXJSanRUNi1xZllrdVVfS0loMGRCY0V6TEw3U3lFYkVNc0dlSkpQRVZsczRocm8tOVcwUFM1UTlveWhkZEIyOGVsQlRmNldlTXRhbU5HajJfX29MQjRDX1JXRnlsQ1RCRzhKYUFDY19PbUhMdUxiMHJCVHFVY2tXVlE?oc=5",
+      "who": [
+        "eth"
+      ]
+    },
+    {
+      "id": "m43",
+      "d": "2026-11-28",
+      "t": "2026-11-28T04:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Phakathi elected eThekwini mayor as Luthuli takes deputy role and Nyawose retains Speaker position",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV1ZZakRjS1dWQ1dRMHJpZnFvZGl1Q2VIUWZqeGREUXp5cDllWnFjLXB5QTlRenBOS1c0YXBWU1pjX1VuclhyOXVBNXBDcXlSdzBtWWxIN0g1U2tyN0twdVdHY3cwQWI4by1GWEM4aV92Z2l0UktNZXdkdjVfTE5WelJ6V1djc01UMl9ydGdrc29sNm5acXY2UXhwc0RsQzVpNjRZSmxpTC1XRDFFMkctVjFySmFzaXpVR19uTk9faEh6dDY4T2VSdENTNERnMVFxSVZfREgzdUhpdFFYN09ReEdR?oc=5",
+      "who": [
+        "eth"
+      ]
+    },
+    {
+      "id": "m44",
+      "d": "2026-11-28",
+      "t": "2026-11-28T01:01:30Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "‘No time for petty politics’: MK Party’s Mxolisi Phakathi elected mayor of eThekwini metro",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFlyTmdlQ0tVNEx3UXlIOGVxWlJaQ0VveXA2MUt4SGJFWDBFMjZNZVIzU0FtMTViS1o0UjliWjNMM2YzZXZMYkJKcndmaDVaZm1zb2NkQTRFTWhVQVh5dkVGVGQxSXRiX28yYzNxRDI4bnZ2QjhzNGZHaVpaUWpvVEFxLVVkejZ1Z0VsWktvWmZhSENzelNlc2NYd01RUEhzaHZIMU1zV0pyNVdYVnBSVGpiSWt5QkdJNzR3SjJCRQ?oc=5",
+      "who": [
+        "eth"
+      ]
+    },
+    {
+      "id": "m45",
+      "d": "2026-11-27",
+      "t": "2026-11-27T18:31:55Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Phakathi pledges to resolve water crisis in eThekwini within 100 days",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnNYQ2VVc1p5SEI5NzdNQkxGaFlRMFgxUU9TNnFFaUpPUWNqVFc0X2NXWGlWMG11STBkSG9QbEVlcUVyMk5tdi1qUzZtTXZDWU1XSFRaY2VRSkRwZVpxczU5SmJDRHFwbVduSjhSVVhianI2SW1mclNrUk43bTA0aWJMUFFHRTk5WDAxczBxeWV5T19aVlFYdVE2bjFCWXV3NFYwRndNZw?oc=5",
+      "who": [
+        "eth"
+      ]
+    },
+    {
+      "id": "m46",
+      "d": "2026-11-27",
+      "t": "2026-11-27T16:14:38Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "MKP's Mxolisi Phakathi elected eThekwini mayor",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN2FQV0RFNmVVdmhZMXlXMm5FOVFkSE9WaGhpajh4T2xZZ3pTQkpRbmR4ejdhc25CWG16UVVNUGtCQmpqRHRqM1BKaHA4ZG9OZWZJaUxGbi1ING1pempVQ0xLZ29OSm02OGotLVZWNFpOMTUzV25vRDFpWWJFeEt4VmRSTWUxYjhHSmlj?oc=5",
+      "who": [
+        "eth"
+      ]
+    },
+    {
+      "id": "m47",
+      "d": "2026-11-27",
+      "t": "2026-11-27T15:10:39Z",
+      "scope": "South Africa",
+      "src": "thenational.co.za",
+      "logo": "thenational",
+      "h": "MKP's Phakathi is eThekwini's new mayor, Dirks at the helm in Msunduzi",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRDlkV0pmcElzYXRHUGtXVHNfc0FtcjdTQWRMbzV1cFZYR0xTU3dXdWJUaDB5WTB2QVNGWERCSkZkRGFreGZXb1dZWXNkRWtyTW9SNkZ0bmZKRFNJdU9NT2pBUlZyZzBiZTF5c0VYRmxabm56eTg3LU1oRmtBSWpqc3BLVk1zNUpWdU01dHhiV1FaTy1Pd21mWXFsNXBJLTFpc1cyNE5oQ3h1blo1Z1dYbnZn?oc=5",
+      "who": [
+        "eth"
+      ]
+    },
+    {
+      "id": "m48",
+      "d": "2026-11-29",
+      "t": "2026-11-29T21:14:31Z",
+      "scope": "South Africa",
+      "src": "Daily Maverick",
+      "logo": "dailymaverick",
+      "h": "Back in the hot seat, Mayor Retief Odendaal launches 100-day rescue plan for NMB",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUVJtbFN0LThhRHU3eW0yeEhBR29qcjZfTHgyQ0s0a3NuSWdhUWllOXR6S29JYlFHbWx2emdRTXMyQ3RsajNEbmZwSHZGTkhleEMwV1JibkxmX2tVUC1GcHYtdURMY1I3ZjhNOGlpVDVfQVZUNWwtRlZiSXJBeFY0bVBMdm9WckpJT0IzNEpvT0toZEozREl1LXlqS204bi1sbkoxVFNaa0RySGFSNkdPTWI1Tk9tVFBYSkVqWEJ5YmxRandBaDM2UENBWQ?oc=5",
+      "who": [
+        "nma"
+      ]
+    },
+    {
+      "id": "m49",
+      "d": "2026-11-28",
+      "t": "2026-11-28T09:17:36Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Nelson Mandela Bay mayor Retief Odendaal outlines his plans for the metro",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQVZKRDFyQkZhTnh5N0pUaG40Z2JaUUw5Qml6b0FHdkxNdF9LQXdJbFpSREZNUlo5MHhrX2N5dVdlSUxKTGd3c1ZmWXl6eHAyeGRQVWtDa1lMaURmcUJmZUxOaXhZVlVGMUw4NTMyR3YzVXNoeXpncThKbWIzWjJsUjRxM0RSZjQzbGpVVVRsM1FKRFdkTGp6ekR6aUxmOEsxclJxWnZzeE9BUQ?oc=5",
+      "who": [
+        "nma"
+      ]
+    },
+    {
+      "id": "m50",
+      "d": "2026-11-27",
+      "t": "2026-11-27T21:40:30Z",
+      "scope": "South Africa",
+      "src": "Daily Maverick",
+      "logo": "dailymaverick",
+      "h": "DA’s Retief Odendaal seizes mayoral crown in multiparty coalition deal",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlh2Y09XNFJSXzF4SkJoMmRTS09nQXQwcHBXaDFjdHRsd0Jscm1IRVUzdEtpYjBDcjJmYU9GeGd2czVWMkJvRGRBZXdKMzBwQnFBWUFYek5rNzdaV2VISjkyRWZ6VzVfdmMwQ1YtTGZMbUhTT200Wk9iWm1EeFNhU013b1ptTmpWdEpqMmZVRVZHUS1HS3FBYUJhd1V5M2VPTlV6dTBWSjlpdElKODZRN2JhN3VOeklJRFNBdDZ3?oc=5",
+      "who": [
+        "nma"
+      ]
+    },
+    {
+      "id": "m51",
+      "d": "2026-11-27",
+      "t": "2026-11-27T16:56:41Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "DA's Retief Odendaal elected Nelson Mandela Bay mayor",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdHp5SVNJVXR5RXVuelBDdlltYk9YNW1DdVctWFR6VXdzZmJ2U3d4OFl2OURqUTJzU0MwTlNWUEc0UjVqWUpSQTVnU1V5M0JucHNHb1hEZm5JSjhoWXdrcDNselVyaGNlcWdsUHlPZnJXTnJtSGZDMFExWThELUloUg?oc=5",
+      "who": [
+        "nma"
+      ]
+    },
+    {
+      "id": "m52",
+      "d": "2026-11-27",
+      "t": "2026-11-27T15:56:17Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "Nelson Mandela Bay elects new council leadership as Odendaal takes the helm",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2NNSmk1LUtQdUlQMXV1VmU0UFozQl9FQllxUXZyV2VJZHo1X0JFeGVTS1N5VEN3UWdVWW54MVpvdjZVc0pQVmNQaWRzMklxSzJQOEZfanlFeEg3Q3Z6XzVwUFJNMjhqVWZnQlg0cTFvSXpsYlhlNUVJNzFZYTVWbmlzWTAzN01EU0V6aHVnTjctSUYtcW53VzBYV0wzU1M1N19RN21HWVRRSng2RHc?oc=5",
+      "who": [
+        "nma"
+      ]
+    },
+    {
+      "id": "m53",
+      "d": "2026-11-27",
+      "t": "2026-11-27T15:03:00Z",
+      "scope": "South Africa",
+      "src": "Algoa FM",
+      "logo": null,
+      "h": "Odendaal reclaims Nelson Mandela Bay mayoral chain",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeVRScUVLbkFwZE5qLXNTTk1YVmRHa0ZLeHlrU1h1MHVVZ29wMWpPa3pWbFVLUFRic1Y2UXlvaTVLbDVWcUZpbTlrMUM5c3hpYUVLR0ZwUTg0OE5zSGJDbDUwZGZzZ2QtdDBXQlpOcXVDQzJUZk9NZnJINWpSLW9FNDBRa1JnQnZWM09YY2JR?oc=5",
+      "who": [
+        "nma"
+      ]
+    },
+    {
+      "id": "m54",
+      "d": "2026-11-27",
+      "t": "2026-11-27T13:13:21Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "Retief Odendaal returns as NMB mayor",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWNHMFZ0cjE5X3pVSFN3ZF9WN1R6T0NUTWNxdjZZU2dJZ1BHXzhROHE2X1JFcnNnWDh1SjBNbVRtWm9NRE9YNWk2ZDU4eldINWZDakhHSXdZRlRnQ0pWUGozb245X3hta09sNVVWVlpULXRPN0lvMFFYOGlLTVNjQmNEUkQ?oc=5",
+      "who": [
+        "nma"
+      ]
+    },
+    {
+      "id": "m55",
+      "d": "2026-11-27",
+      "t": "2026-11-27T12:53:41Z",
+      "scope": "South Africa",
+      "src": "Business Day",
+      "logo": "businessday",
+      "h": "‘Believe in the Bay’: Retief Odendaal returns as NMB mayor",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3JqSGtiY2lTMnR0MGJLa1ZodThZNjEtbGFsVFduNjRBNk1Cakx1QVVwUHhsWmdoLVFidVBMWVBzYnhJWFBMbWM4T3ladENhcTNPM2s5MG9ISHpPbG5ZS2pES0dqS2h1amQ1ZEhOVmdNVlZFVFZxZVZUTUhYRlhVd0pnV050Sk1VVzJvOHdHejlqV3paSDdJVV9ZTGxyMWk0eC15UA?oc=5",
+      "who": [
+        "nma"
+      ]
+    },
+    {
+      "id": "m56",
+      "d": "2026-11-27",
+      "t": "2026-11-27T12:14:30Z",
+      "scope": "South Africa",
+      "src": "Scrolla.Africa",
+      "logo": null,
+      "h": "Odendaal wins back mayoral chain in ‘cash strapped’ Nelson Mandela Bay",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEp1NXk4ZDlsVVhoV3F2R1FVeWtPRmZVMXo0akloaDRlWUVlRURfZHNWcHJHdzZxVm5Kdkl4X21XM043Zk51bGZGX0xiaXVSUDh4VHU3OUtkQ3pxajVNbTlnM3FZYmdUNGYzRDNqSm91NXVEc0FyeVN4ODhBc2hab29EY1BIRjR6cjJtSDZtNkRGZlRKbHRn?oc=5",
+      "who": [
+        "nma"
+      ]
+    },
+    {
+      "id": "m57",
+      "d": "2026-11-27",
+      "t": "2026-11-27T11:47:34Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "DA’s Retief Odendaal returns as Nelson Mandela Bay mayor",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc255X0lVbFZRaFJBbkRUcUwzZUFKaTNVaGRZTW1QSzVKR2JHRk12N09IY1ktb2V1cG9KYnVNc3BlSmJtWko5UVBXclNQTlZWdWI4bzNRc3gtbDd3ZXBKck85S2w5bHNWUWhXMmVPRGdhdEZkWGNzc0JpcEFVd2ZfZTcybHk3dWFLbjRXOGlOaDluMXA2VEJnaVhsZEtxeUg1OUF1bjhBMkNFOFduS2tJeXVUeG92dGc?oc=5",
+      "who": [
+        "nma"
+      ]
+    },
+    {
+      "id": "m58",
+      "d": "2026-11-24",
+      "t": "2026-11-24T19:02:14Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "Re-elected Buffalo City Mayor Princess Faku admits residents unhappy with municipal services",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUVFGN1ZIWFNJb0FMaElIREZSa2gyaHhvdEpaajZ2VklrWFllbWJhUlVzMlR6QXhCWnBlYTZFVTVCSndHSEZZVHF0M0FsNElhT3dERHZoUjlLU1Q4UVpOSGlHOFBXUUlhWEFiWTRhQ3FFWXFTVlBpSVFqMGQ3YVpKeFlscW5XeTdNblJGREZmNUExbUF1Q0dvUjQwWHBGeHRzWlF5S2t3dmMtdlBCT0hkNHFyR21rdGZZRVRlbmNoSV9nMEJNVnlNRjgtTzhVVllSN3NqeDNvTFFacmk3RmVj?oc=5",
+      "who": [
+        "buf"
+      ]
+    },
+    {
+      "id": "m59",
+      "d": "2026-11-24",
+      "t": "2026-11-24T16:37:00Z",
+      "scope": "South Africa",
+      "src": "Algoa FM",
+      "logo": null,
+      "h": "Councillor Princess Faku re-elected BCM mayor",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2dXZUNidGFzWU1SNkRCS2pUYnN1X0xSNlgxWnh4UGhuV2dDWkotUE8tOGZPVm1QNWliLU5Ka0lRRkhKeFJoNUdMMUxZb04zYVlCazJ0OHJNelk2TDVuWVJ3Zm5KbDRDenljNkQzdjEtRDBEM1VQS0FIaG8yZzZINGZqbw?oc=5",
+      "who": [
+        "buf"
+      ]
+    },
+    {
+      "id": "m60",
+      "d": "2026-11-24",
+      "t": "2026-11-24T16:28:25Z",
+      "scope": "South Africa",
+      "src": "Briefly News",
+      "logo": "briefly",
+      "h": "Buffalo City mayoral race: ANC's Princess Faku defeats UDM's Nqabayomzi Kwankwa",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbDdnaVY2QkxvOVF5OElyemxka2xiVkdSa1lISy15TTNZRnh2WTRuVWIwQnBiRVZ0dnFoQi14UDhhQTUxSDk2RVQ4LW1HNGRrSWdQMU1ORlRaNVQxbkc5OFdfQWxtOTFXcTl1d3ZvWUw0NVpQanpsa1dEZE1BYUJfcjI4RnJENFdaVFM3dXdXUTZTRmkyVEEtWmpKYVFqQ3JoWnBrUWRkLVB6SkZrTkpvY0VCcHE5dmpzT3kzQlVqR3M?oc=5",
+      "who": [
+        "buf"
+      ]
+    },
+    {
+      "id": "m61",
+      "d": "2026-11-24",
+      "t": "2026-11-24T14:15:06Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "Eastern Cape political shake-up: DA clinches Nelson Mandela Bay as ANC retains Buffalo City mayoralty",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk0zNkNKRHJYcHpRUUZJVWpuNlVhNnZzUEY2TWdpUHY4R2hybFJOVjBGZTE1Q3pzUmJjUTRBZ2Y1TVlNWTdmekowd3lLN1hwWFJWdlJtYmpVdjUxcTU3a0ZSUEphTkdqcU1nT1J6aUNKYThkb2R6bUMzdGE3RERtclVkdlptLWxlNWJSeDN4LS0zU21fNUNWcWpkeUxvVlk?oc=5",
+      "who": [
+        "buf"
+      ]
+    },
+    {
+      "id": "m62",
+      "d": "2026-11-24",
+      "t": "2026-11-24T14:15:03Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "ANC’s Princess Faku re-elected as Buffalo City Metro mayor",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUJrMXdTSkhxSXhYZ0MzMGx1RHl3TndkSzFhY3QwWEFqaHlieWx4dTFpX0lqdEdjbXE2RjloWkxyZTdIaWlKOUEtM2RnTUEzcEwteUhLb0tFRnkyTFR5a3F6dVNFb0FQY2JQLVN2dm15WWtKQzB6dXgzOHlTWVpwTnR1OGQtdEwzV1JSVnQxTEluUVhBZnc?oc=5",
+      "who": [
+        "buf"
+      ]
+    },
+    {
+      "id": "m63",
+      "d": "2026-11-24",
+      "t": "2026-11-24T13:47:53Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "Faku re-elected Buffalo City mayor",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vcXBzUkhRNWFGaXM1QlJpZU5FLWxicnNnVFUxNnFZVlRlajlzSXBuLXJDU0wwOVpaN05ZaEpEX2dIZjdCZnRQOXRqSjhXUWNEZmRYdkFYRWF1MkR5Z0VnVzAySndkNnhoVlFrWjAweW93WGtBN095M2hXS3Q?oc=5",
+      "who": [
+        "buf"
+      ]
+    },
+    {
+      "id": "m64",
+      "d": "2026-11-24",
+      "t": "2026-11-24T10:39:33Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Princess Faku re-elected as Buffalo City mayor",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbldMSHF5S3ItSl8wTkJMZGh0M1F6blgxMlJ3aHZVa3VyMHRzT2xLZXkwRm5mSFdBMjJXbG1Ec0FEQ05IekY3MXVWbzBDY19EdFh0RFl6RjdrRDFQMF9vVkJ6ZkdVZ1lzNXJEVG5pdEJkM3BrbDMyaVlIajczSkJPaG9HVzhaYWdm?oc=5",
+      "who": [
+        "buf"
+      ]
+    },
+    {
+      "id": "m65",
+      "d": "2026-11-24",
+      "t": "2026-11-24T08:11:11Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "WRAP | No mayor for eThekwini, Nelson Mandela Bay as Faku returns as Buffalo City mayor",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUVFjOVN6dFFCOHZJZUVjcENlV3l3aU80XzRnTFVjWUlNMzZWTG9lYklPSWRvaFJCOUhqNl84c3pyT1JyNmdIc2FmYTBLZXc0Vm4tR3BRUnRybm9jcVlZV2FhcVhJbVhxc0dOMzJHXzNDNVJqVWtQTU90SUxMYXNFclYtV1dlSF9wX2pIM2FFQW91VUFCLXUzY2hDWlhuTzR1T0RON1AtUTRNN1dtaGZFNWxOZk9JS0tfVnY4VloyY0swQjNOb2lVUQ?oc=5",
+      "who": [
+        "buf"
+      ]
+    },
+    {
+      "id": "m66",
+      "d": "2026-11-24",
+      "t": "2026-11-24T06:09:49Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "‘You cannot smuggle her back’: ANC divided over Princess Faku’s return as Buffalo City mayor",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYm0tUVAyM215YVdVdEVUcUo3LVk4S1JFWFk5SUpwVUtZd1E4ODZvRDJ5V2xQME5mR05ZYmd4TzdOS3JzUWJzU3NLLThDdFFJa0lDRXZBa1dwTFZlY1lmZ1ptZTN5U2F6b190NHVOam5aM3A2MWZCZ2M1VnNaakJlY202X09mLWdwLUJIbEZPN3BheHlxY1NhNC1RTVdpcXpDTWkzbEZINi1DdWtiVnJUVWdOYkhkRFQwcjhwdUFHX29MUE9CRjMzY29QVHhXLTY2RmZHM2gyUWpQdw?oc=5",
+      "who": [
+        "buf"
+      ]
+    },
+    {
+      "id": "m67",
+      "d": "2026-11-29",
+      "t": "2026-11-29T09:33:32Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Vumile Nikelo Elected Mangaung Executive Mayor as Metro Enters First Coalition Government",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNHllSlFsYlpEVFhjSFl3NXdRQWxKcTZjcVJFUFJ5TlNqa2lEdFFndDRSTFRHT0piVXhGX184NTczbU05amdVeXRRY0tmNDJoLVh0Rkcwbm1mblhBTGhYR21EQmljaUw3NnhBbklLa0RPeUlCNjNvOXltQm93OHNoM3hEQV9kR0lFTC1NcU9OZnE2WFk1cVk4QjVIdE54dVY1UWdJMXdVSUMyMXo3MWppV2dEdFh3bjA?oc=5",
+      "who": [
+        "man"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "jhb",
+      "cat": "Johannesburg",
+      "h": "Mashaba to name his team as he starts with water and power",
+      "dek": "Herman Mashaba spent his first weekend back as Johannesburg’s mayor on the city’s water and electricity crises, and is due to announce his mayoral committee on Monday, 30 November.",
+      "brief": [
+        "IOL and EWN report that Mashaba is set to unveil his mayoral committee on Monday afternoon",
+        "He has appointed Michael Beaumont as chief of staff, Engineering News reports",
+        "News24 reports he spent his first Sunday as mayor touring water and electricity infrastructure, and The Citizen that he demanded answers from Johannesburg Water and City Power",
+        "Inside Metros reports he plans to revive the CBD housing plan"
+      ],
+      "r": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8",
+        "m9",
+        "m10"
+      ]
+    },
+    {
+      "id": "tsh",
+      "cat": "Tshwane",
+      "h": "Moya starts a second term in Tshwane under the ANC-backed coalition",
+      "dek": "ActionSA’s Nasiphi Moya was re-elected Mayor of Tshwane with the support of the ANC, the EFF and MK.",
+      "brief": [
+        "Moya was re-elected with coalition support, reports say",
+        "Mashaba called her re-election a victory for residents, EWN reports",
+        "The DA’s Geordin Hill-Lewis condemned the ANC-ActionSA coalition after her re-election, The Post reports"
+      ],
+      "r": [
+        "m11",
+        "m12",
+        "m13",
+        "m14",
+        "m15",
+        "m16",
+        "m17",
+        "m18",
+        "m19",
+        "m20"
+      ]
+    },
+    {
+      "id": "eku",
+      "cat": "Ekurhuleni",
+      "h": "Mketsu promises a 100-day report and zero tolerance for corruption",
+      "dek": "The ANC’s Mziyanda Mketsu, elected Mayor of Ekurhuleni on 27 November, has promised to report on service delivery within 100 days.",
+      "brief": [
+        "Ekurhuleni’s new mayor promises a 100-day service delivery report, accounting for every rand, EWN reports",
+        "He vowed zero tolerance for corruption, EWN reports, and to be a “people’s mayor”, The Citizen reports",
+        "The DA’s Khathutshelo Rasilingwane, who lost the vote, slammed a “cabal”, EWN reports"
+      ],
+      "r": [
+        "m21",
+        "m22",
+        "m23",
+        "m24",
+        "m25",
+        "m26",
+        "m27",
+        "m28",
+        "m29",
+        "m30"
+      ]
+    },
+    {
+      "id": "cpt",
+      "cat": "Cape Town",
+      "h": "Hill-Lewis brings young talent into a new mayoral committee",
+      "dek": "Geordin Hill-Lewis has named a new 11-member mayoral committee for his second term as Mayor of Cape Town.",
+      "brief": [
+        "Hill-Lewis announced “young talent” on his new mayoral committee, Daily Maverick reports, naming three new members, Cape Times reports",
+        "IOL reports the committee was reshuffled as the new term begins",
+        "IOL reports he puts the DA’s township gains at the centre of his second term"
+      ],
+      "r": [
+        "m31",
+        "m32",
+        "m33",
+        "m34",
+        "m35",
+        "m36",
+        "m37"
+      ]
+    },
+    {
+      "id": "eth",
+      "cat": "eThekwini",
+      "h": "Phakathi pledges “radical change” and a 100-day water fix",
+      "dek": "MK’s Mxolisi Phakathi, elected Mayor of eThekwini with ANC and ActionSA support, has promised to resolve the city’s water crisis within 100 days.",
+      "brief": [
+        "Phakathi pledged “radical change” as mayor, TimesLIVE reports",
+        "He pledged to resolve the water crisis within 100 days, SABC News reports",
+        "The DA’s Haniff Hoosen warned that the party will keep a close eye on the MK-led administration’s finances, The Mercury reports"
+      ],
+      "r": [
+        "m38",
+        "m39",
+        "m40",
+        "m41",
+        "m42",
+        "m43",
+        "m44",
+        "m45",
+        "m46",
+        "m47"
+      ]
+    },
+    {
+      "id": "nma",
+      "cat": "Nelson Mandela Bay",
+      "h": "Odendaal launches a 100-day rescue plan for Nelson Mandela Bay",
+      "dek": "The DA’s Retief Odendaal, back as Mayor of Nelson Mandela Bay under a multiparty coalition, has set out a 100-day rescue plan.",
+      "brief": [
+        "Odendaal launched a 100-day rescue plan, Daily Maverick reports",
+        "EWN reports he outlined his plans for the metro",
+        "He was elected on 27 November, News24 and EWN report"
+      ],
+      "r": [
+        "m48",
+        "m49",
+        "m50",
+        "m51",
+        "m52",
+        "m53",
+        "m54",
+        "m55",
+        "m56",
+        "m57"
+      ]
+    },
+    {
+      "id": "buf",
+      "cat": "Buffalo City",
+      "h": "Faku returns with the EFF’s backing and admits residents are unhappy",
+      "dek": "The ANC’s Princess Faku was re-elected Mayor of Buffalo City on 24 November with the EFF’s backing, beating the UDM’s Nqabayomzi Kwankwa.",
+      "brief": [
+        "Faku defeated the UDM’s Nqabayomzi Kwankwa, Briefly News reports, with the EFF’s crucial backing, the Daily Dispatch reports",
+        "She admitted residents are unhappy with municipal services, News24 reports",
+        "News24 reports the ANC was divided over her return"
+      ],
+      "r": [
+        "m58",
+        "m59",
+        "m60",
+        "m61",
+        "m62",
+        "m63",
+        "m64",
+        "m65",
+        "m66"
+      ]
+    },
+    {
+      "id": "man",
+      "cat": "Mangaung",
+      "h": "Nikelo becomes mayor as Mangaung enters its first coalition government",
+      "dek": "The ANC’s Vumile Nikelo was elected Executive Mayor of Mangaung, Central News reported on 29 November.",
+      "brief": [
+        "Nikelo was elected Executive Mayor of Mangaung as the metro enters its first coalition government, Central News reports"
+      ],
+      "r": [
+        "m67"
+      ]
+    }
+  ]
+}
