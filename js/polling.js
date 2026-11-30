@@ -99,7 +99,7 @@
       root.querySelector("#po-metro-chart").innerHTML = legend([...new Set(fin.map((q) => q.org))]) + strip(MP, fin, res);
       root.querySelector("#po-metro-table").innerHTML = table(MP, m.polls, [`Result, 4 Nov 2026`, "IEC, PR vote", res]);
     }
-    chips.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) metro(b.dataset.m); });
+    chips.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; metro(b.dataset.m); b.scrollIntoView({ inline: "nearest", block: "nearest", behavior: "smooth" }); });
     metro(codes[0]);
 
     // general election
