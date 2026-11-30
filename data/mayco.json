@@ -1,369 +1,513 @@
 {
- "note": "Mayoral committees of the metros, for the city pages under the Mayors Tracker (js/mayor-city.js). Headlines are each outlet's own. Add a city by its key from data/mayors-tracker.json (jhb, tsh, eku, cpt, eth, nma, buf, man), give it a page, and set that page on the mayor in data/mayors-tracker.json.",
- "updated": "2026-11-30",
- "cities": {
-  "jhb": {
-   "city": "Johannesburg",
-   "page": "mayors-johannesburg.html",
-   "seats": 10,
-   "announced": "2026-11-30",
-   "note": "Herman Mashaba named seven of the ten members of his mayoral committee on Monday, 30 November 2026. The three seats still open are ANC portfolios for which the party had not yet submitted names, TimesLIVE and Business Day report.",
-   "members": [
-    {
-     "k": "radebe",
-     "n": "Thapelo Radebe",
-     "port": "Finance",
-     "role": "Deputy Mayor",
-     "party": "ANC",
-     "img": "assets/mayors/johannesburg/thapelo-radebe.jpg"
+  "note": "Mayoral committees of the metros, for the city pages under the Mayors Tracker (js/mayor-city.js). Headlines are each outlet's own. Add a city by its key from data/mayors-tracker.json (jhb, tsh, eku, cpt, eth, nma, buf, man), give it a page, and set that page on the mayor in data/mayors-tracker.json.",
+  "updated": "2026-11-30",
+  "cities": {
+    "jhb": {
+      "city": "Johannesburg",
+      "page": "mayors-johannesburg.html",
+      "seats": 10,
+      "announced": "2026-11-30",
+      "note": "Herman Mashaba named seven of the ten members of his mayoral committee on Monday, 30 November 2026. The three seats still open are ANC portfolios for which the party had not yet submitted names, TimesLIVE and Business Day report.",
+      "members": [
+        {
+          "k": "radebe",
+          "n": "Thapelo Radebe",
+          "port": "Finance",
+          "role": "Deputy Mayor",
+          "party": "ANC",
+          "img": "assets/mayors/johannesburg/thapelo-radebe.jpg"
+        },
+        {
+          "k": "coutriers",
+          "n": "Marcel Coutriers",
+          "port": "Public Safety",
+          "party": "ActionSA",
+          "alt": [
+            "Marcell Courtiers",
+            "Courtriers"
+          ],
+          "img": "assets/mayors/johannesburg/marcel-coutriers.jpg"
+        },
+        {
+          "k": "ndaba",
+          "n": "Nandi Ndaba",
+          "port": "Group Corporate and Shared Services",
+          "party": "ActionSA",
+          "img": "assets/mayors-tracker/nandi-ndaba.webp"
+        },
+        {
+          "k": "allie",
+          "n": "Ayanda Allie",
+          "port": "Economic Development and Spatial Planning",
+          "party": "ActionSA",
+          "img": "assets/mayors-tracker/ayanda-allie.webp"
+        },
+        {
+          "k": "koma",
+          "n": "Moshe Koma",
+          "port": "Roads and Transport",
+          "party": "EFF",
+          "img": "assets/mayors-tracker/moshe-koma.webp"
+        },
+        {
+          "k": "baloyi",
+          "n": "Bongani Baloyi",
+          "port": "Water and Sanitation",
+          "party": "MK",
+          "img": "assets/journalists/bongani-baloyi.jpg"
+        },
+        {
+          "k": "mabaso",
+          "n": "Mlungisi Mabaso",
+          "port": "Community Development",
+          "party": "IFP",
+          "img": "assets/faces/mlungisi-mabaso.png",
+          "alt": [
+            "Mlungusi Mabaso"
+          ]
+        }
+      ],
+      "vacant": [
+        {
+          "n": "To be named",
+          "port": "Energy, Environment and Waste Management",
+          "party": "ANC"
+        },
+        {
+          "n": "To be named",
+          "port": "Human Settlements",
+          "party": "ANC"
+        },
+        {
+          "n": "To be named",
+          "port": "Health and Social Development",
+          "party": "ANC"
+        }
+      ],
+      "reports": [
+        {
+          "id": "c1",
+          "d": "2026-11-30",
+          "src": "TimesLIVE",
+          "h": "Mashaba announces his mayoral committee members",
+          "url": "https://www.timeslive.co.za/politics/2026-11-30-mashaba-announces-his-mayoral-committee-members/",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "timeslive"
+        },
+        {
+          "id": "c2",
+          "d": "2026-11-30",
+          "src": "IOL",
+          "h": "Mashaba names Joburg committee, leaving three ANC portfolios vacant",
+          "url": "https://iol.co.za/news/politics/2026-11-30-mashaba-names-joburg-committee-leaving-three-anc-portfolios-vacant/",
+          "who": [
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "iol"
+        },
+        {
+          "id": "c3",
+          "d": "2026-11-30",
+          "src": "eNCA",
+          "h": "New era for Joburg as Mashaba names mayoral team to run city",
+          "url": "https://www.enca.com/news-top-stories/new-era-joburg-mashaba-names-mayoral-team-run-city",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "enca"
+        },
+        {
+          "id": "c4",
+          "d": "2026-11-30",
+          "src": "Business Day",
+          "h": "Mashaba announces his mayoral committee members",
+          "url": "https://www.businessday.co.za/politics/2026-11-30-mashaba-announces-his-mayoral-committee-members/",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "businessday"
+        },
+        {
+          "id": "c5",
+          "d": "2026-11-30",
+          "src": "Joburg ETC",
+          "h": "Mashaba announces Johannesburg Mayoral Committee members",
+          "url": "https://www.joburgetc.com/news/mashaba-announces-johannesburg-mayoral-committee-members/",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": null
+        }
+      ]
     },
-    {
-     "k": "coutriers",
-     "n": "Marcel Coutriers",
-     "port": "Public Safety",
-     "party": "ActionSA",
-     "alt": [
-      "Marcell Courtiers",
-      "Courtriers"
-     ],
-     "img": "assets/mayors/johannesburg/marcel-coutriers.jpg"
-    },
-    {
-     "k": "ndaba",
-     "n": "Nandi Ndaba",
-     "port": "Group Corporate and Shared Services",
-     "party": "ActionSA",
-     "img": "assets/mayors-tracker/nandi-ndaba.webp"
-    },
-    {
-     "k": "allie",
-     "n": "Ayanda Allie",
-     "port": "Economic Development and Spatial Planning",
-     "party": "ActionSA",
-     "img": "assets/mayors-tracker/ayanda-allie.webp"
-    },
-    {
-     "k": "koma",
-     "n": "Moshe Koma",
-     "port": "Roads and Transport",
-     "party": "EFF",
-     "img": "assets/mayors-tracker/moshe-koma.webp"
-    },
-    {
-     "k": "baloyi",
-     "n": "Bongani Baloyi",
-     "port": "Water and Sanitation",
-     "party": "MK",
-     "img": "assets/journalists/bongani-baloyi.jpg"
-    },
-    {
-     "k": "mabaso",
-     "n": "Mlungisi Mabaso",
-     "port": "Community Development",
-     "party": "IFP",
-     "img": "assets/faces/mlungisi-mabaso.png",
-     "alt": [
-      "Mlungusi Mabaso"
-     ]
+    "cpt": {
+      "city": "Cape Town",
+      "page": "mayors-cape-town.html",
+      "seats": 11,
+      "announced": "2026-11-27",
+      "note": "Geordin Hill-Lewis named an 11-member mayoral committee for his second term on Thursday, 27 November 2026, bringing in new faces, News24 and EWN report.",
+      "members": [
+        {
+          "k": "limberg",
+          "n": "Xanthea Limberg",
+          "port": "Energy",
+          "role": "Deputy Mayor",
+          "party": "DA",
+          "img": "assets/mayors/cape-town/xanthea-limberg.jpg"
+        },
+        {
+          "k": "mckenzie",
+          "n": "Angus McKenzie",
+          "port": "Water and Sanitation",
+          "role": "",
+          "party": "DA",
+          "img": "assets/mayors-tracker/cpt/angus.webp"
+        },
+        {
+          "k": "pophaim",
+          "n": "Carl Pophaim",
+          "port": "Human Settlements",
+          "role": "",
+          "party": "DA",
+          "img": "assets/mayors-tracker/cpt/carl.webp"
+        },
+        {
+          "k": "higham",
+          "n": "Francine Higham",
+          "port": "Community Services and Health",
+          "role": "",
+          "party": "DA",
+          "img": "assets/mayors-tracker/cpt/francine.webp"
+        },
+        {
+          "k": "twigg",
+          "n": "Grant Twigg",
+          "port": "Urban Waste",
+          "role": "",
+          "party": "DA",
+          "img": "assets/mayors-tracker/cpt/grant.webp"
+        },
+        {
+          "k": "vos",
+          "n": "James Vos",
+          "port": "Economic Growth",
+          "role": "",
+          "party": "DA",
+          "img": "assets/mayors-tracker/cpt/james.webp"
+        },
+        {
+          "k": "smith",
+          "n": "JP Smith",
+          "port": "Safety and Security",
+          "role": "",
+          "party": "DA",
+          "img": "assets/mayors-tracker/cpt/jp.webp"
+        },
+        {
+          "k": "kgobisa",
+          "n": "Kabelo Kgobisa",
+          "port": "Corporate Services",
+          "role": "",
+          "party": "DA",
+          "img": "assets/mayors-tracker/cpt/kabelo.webp"
+        },
+        {
+          "k": "manuel",
+          "n": "Mikhail Manuel",
+          "port": "Spatial Planning and Environment",
+          "role": "",
+          "party": "DA",
+          "img": "assets/mayors-tracker/cpt/mikhail.webp"
+        },
+        {
+          "k": "quintas",
+          "n": "Rob Quintas",
+          "port": "Urban Mobility",
+          "role": "",
+          "party": "DA",
+          "img": "assets/mayors-tracker/cpt/rob.webp"
+        },
+        {
+          "k": "uys",
+          "n": "Theresa Uys",
+          "port": "Finance",
+          "role": "",
+          "party": "DA",
+          "img": "assets/mayors-tracker/cpt/theresa.webp"
+        }
+      ],
+      "vacant": [],
+      "reports": [
+        {
+          "d": "2026-11-30",
+          "t": "2026-11-30T20:39:39Z",
+          "src": "IOL",
+          "h": "JP Smith hit with R1m defamation lawsuit over R400m Cape Town tender",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObEJRUWdTUHlnQmhoWGpzQU9GZE55U3piT2JIdGs3Vy1Pd2ZTM0JKRU85SUtXQ2phMHYzOHVzbXBlZ1A5cW13RFI0WE8tckw5SkRvOUtFWDdqczBBVTJ3TkNVMjRjbVhFODhRUTZnV2J4S0hnNDU0WkttVXdGVjd3ZFIxUG5JQU1ScVBVWTNIWFVTa1ZNZlBBNVVHT1MzSjZ4UzI2cWN0cDJuTXUwNl93YVM4LWItX2xTU3NrSw?oc=5",
+          "who": [
+            "smith"
+          ],
+          "logo": "iol",
+          "id": "cp1"
+        },
+        {
+          "d": "2026-11-30",
+          "t": "2026-11-30T08:00:21Z",
+          "src": "Cape Times",
+          "h": "Hill-Lewis names three new members to Cape Town mayoral committee",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSUxlSGhlRmNLcl9EdThFUW41dDFRbnN4S2RuOTZmX25kUzgzeURSNHhNZHd0Z2RWOHhiUmhSQzgtWmhacnNURjRxYnV6TjRleEZQcGhob0xiV3FKcWJzTkVDRFAtSHRtMGlTYWE2VEdqNXZHUnZTUnNwWlhiaDRURFhlOFFZSFV5ay12dWNFZmRHMzZzMHYxMngtY2h5NmVxWlVEUU9EWXRKUQ?oc=5",
+          "who": [
+            "limberg",
+            "mckenzie",
+            "pophaim",
+            "higham",
+            "twigg",
+            "vos",
+            "smith",
+            "kgobisa",
+            "manuel",
+            "quintas",
+            "uys"
+          ],
+          "logo": "capetimes",
+          "id": "cp2"
+        },
+        {
+          "d": "2026-11-29",
+          "t": "2026-11-29T18:32:25Z",
+          "src": "IOL",
+          "h": "Cape Town mayoral committee reshuffled as new term begins",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTVVObU1JVGVtTlVHT3dBVFZRc0dvcElfb1h0OHpYRnVHVFgtWXVnYWNKSEhKOWpoVjgyM3lfMWZSa0ZPSGlxOXZtcldFaUZVb1hla2pKdGtTWnpyWUkzNGVILWd3d3Z4bDVTRm5tdUxnOVh6WjBiQ1Q0SUJrVzZjR2x1M3NGTFJVR1dQc3hsVVdKemVCRmFhMlFvXzdZYUt3WTVmWA?oc=5",
+          "who": [
+            "limberg",
+            "mckenzie",
+            "pophaim",
+            "higham",
+            "twigg",
+            "vos",
+            "smith",
+            "kgobisa",
+            "manuel",
+            "quintas",
+            "uys"
+          ],
+          "logo": "iol",
+          "id": "cp3"
+        },
+        {
+          "d": "2026-11-29",
+          "t": "2026-11-29T09:33:59Z",
+          "src": "IOL",
+          "h": "Simmers, Pophaim elected unopposed to lead Western Cape",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0tlb3gtZVY3cUhGS3BDSUp3bzA2bjc4enVjWS1IV1k4Mks3Wk9ZcndFQVh1eXJwVmRwYXhsRlVuNUMwWUJBckpzMER6MGVxVE1rUnRFanZuR0I3UVI3U3Z1aVFWbUJYVEY4LW12MndRcFpaSVZlelRMOExOd1pPYlNGNkxuX3hBOEg2c1g1Z3NIRUNfd2pEelRmOWJoeUtU?oc=5",
+          "who": [
+            "pophaim"
+          ],
+          "logo": "iol",
+          "id": "cp4"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "2026-11-28T05:34:30Z",
+          "src": "Daily Maverick",
+          "h": "Hill-Lewis announces 'young talent’ on new Mayoral Committee",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSG5wNGF0OTRkd1ltTzBCaTlOLXBEN3Q2NnE5amNnSE1hWW9zdGd4SzJGQnM4MDRvUEl4bGcxSzRtZmtQMXhRT0o1dWFyLVJaMUhBbWlNM3VwZXdHNm9uNk9zT1VSTFVJdS1UWUhxLWJwcDBKRGl3T2hSODhXandvdGVJdGk2TldhaDFUUmRBSjVIOXI2ZUFhSG54M055RC1TZDZoRnNYV2lFbjBhRHB1VEwxcG5wQ08z?oc=5",
+          "who": [
+            "limberg",
+            "mckenzie",
+            "pophaim",
+            "higham",
+            "twigg",
+            "vos",
+            "smith",
+            "kgobisa",
+            "manuel",
+            "quintas",
+            "uys"
+          ],
+          "logo": "dailymaverick",
+          "id": "cp5"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T14:27:21Z",
+          "src": "News24",
+          "h": "Cape Town mayor reshuffles mayoral committee, brings in new faces for second term",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTENJaTBHcXo1VUhZQ3pncmVJMnhkQUN0cDZjYlc5d3Rkd3k0ZHRTVHVTMVBTUHhHbjZHM1JLNHFjT0Zoazdrb1dkVDlmblVxYkI3c0JwUXFZaVFoUXNCWlpKWGZWckZreTc2ZVNiLUl5bEdNZlkyN1Q2SWw1TnZsT0ZWeUtUZ25XV0dsZ1NjNHIyYUZqbnRYZ3dUMS0zdm12SzlZOHRDbTNTcXA0V3FwcmlmLXNGY1dHSnFYSDI2VEc5Q2R5a2U0VFhhdkFlRkE?oc=5",
+          "who": [
+            "limberg",
+            "mckenzie",
+            "pophaim",
+            "higham",
+            "twigg",
+            "vos",
+            "smith",
+            "kgobisa",
+            "manuel",
+            "quintas",
+            "uys"
+          ],
+          "logo": "news24",
+          "id": "cp6"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T13:04:51Z",
+          "src": "Business Day",
+          "h": "Hill-Lewis says new mayoral committee ‘governs for all Capetonians’",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVdNM0dlck9uNXBFYjI1cUVtWk5MclB5VW5XMkUzbDdYNS0wZ0JBamFxdHhHcURMcWRIT3M2MU40cXVsSkhWTTZUVnBtdnJjcHBjNlpBQlhoWXkxaWlGNU9LajhHTGctWWk4dWM3RXEzOFN4THAxYndCdDhvZEtYeUtuSmRBX2xWM0ItZkh2QWN2ZlJMTm5HY1lQU08wdkNoeXhrM29YR0RESnZHUjJuYl9B?oc=5",
+          "who": [
+            "limberg",
+            "mckenzie",
+            "pophaim",
+            "higham",
+            "twigg",
+            "vos",
+            "smith",
+            "kgobisa",
+            "manuel",
+            "quintas",
+            "uys"
+          ],
+          "logo": "businessday",
+          "id": "cp7"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T12:12:21Z",
+          "src": "EWN",
+          "h": "Cape Town Mayor Geordin Hill-Lewis unveils new mayoral committee",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXNFUUM2Vkh4UldZZ2VmbThrd0laT2JQRmdfd2owb19CaGVzUVBWUlRrTTlNSmRzdnBTR1lBNFp4XzZXWWJuWk9Kd3hyU0FRTG52RlhvMWpjaTVqazZCQmM5ai1RZGh1RWFraS0ya1dJYzlYdExHdUJUQnJqUU1zbzlvcGhQc2VvSjhVS0lqWlI?oc=5",
+          "who": [
+            "limberg",
+            "mckenzie",
+            "pophaim",
+            "higham",
+            "twigg",
+            "vos",
+            "smith",
+            "kgobisa",
+            "manuel",
+            "quintas",
+            "uys"
+          ],
+          "logo": "ewn",
+          "id": "cp8"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T11:49:15Z",
+          "src": "City of Cape Town",
+          "h": "Mayor Hill-Lewis announces MayCo tasked with ‘building SA’s City of Hope’",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZHFWbF9FTS14M1NCb1Bld1Q0ajRYaGFQTXlzR3BTY2MwR2VvaGg2LWIxMzBsS1d5MERfazdUWXpHUHBCczlzd0liVnBKM19Hei1KNWl0bUx4eko3UXdqX1ItNUtFMXBrV0VsLXhTc3hCT2hvLVVNTThJTUYwYzFHSHN6a25kaGl0SlJvQ2tjaG5aWGpxVkpwTUFrdEhMZ1V6NXVDZk16V0lZQzhQQVpMUHVVNi1hZw?oc=5",
+          "who": [
+            "limberg",
+            "mckenzie",
+            "pophaim",
+            "higham",
+            "twigg",
+            "vos",
+            "smith",
+            "kgobisa",
+            "manuel",
+            "quintas",
+            "uys"
+          ],
+          "logo": null,
+          "id": "cp9"
+        },
+        {
+          "d": "2026-11-26",
+          "t": "2026-11-26T12:42:47Z",
+          "src": "News24",
+          "h": "DA Western Cape leadership race: Simmers unopposed, Pophaim withdraws",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ0tjMlhxcVBDR1E2YU9LbXVHNlRFaGxpVDh6dTlQa0Y2VVZ6U0gtZ0szM1Z1Nk9qQnZJMlBrLU5IZFdqY3JfS2U5bnc5a3NCT3VBMy1JTkpBd0VHVUdqcnlIb1Jsa1NFUFpUNHI4cE9XNFRYUXpKaDdIOVFUV3l3cVg0cHZCaWxiOHJJX2FWR1dveWxmZXhhc044c3ZxUURGTTZIWG1jX1JWUWxOcXV3XzNwbXRTYTFnMXdzblBB?oc=5",
+          "who": [
+            "pophaim"
+          ],
+          "logo": "news24",
+          "id": "cp10"
+        },
+        {
+          "d": "2026-11-16",
+          "t": "2026-11-16T08:00:00Z",
+          "src": "IOL",
+          "h": "Businesswoman seeks R1m from JP Smith and DA over alleged tender-related defamation",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPREIxSzNZMUJ5TjhVeWlUNEtoWWpKMnVSTVY3VTZfNmM3VC1CRWtzNFlkS2l5dWpRa3hMaE0yS1NHaU9iaE1oTGxRTzl2VU1ZQU9ZRVI5Yk03OTdaVjM0YmE4M3lDS21yUlZ3YUZoNDRadVgzSkZiSHplNEt3WGR4blhYeDFQRkp5U1VIUnE3eklSYUtHZFFqWW0yY2h4aS1fRE5LQm16cm9xS1JaV2taQ3o2a1FUcW9CamdwQ0QzMkVkVjJWazJF?oc=5",
+          "who": [
+            "smith"
+          ],
+          "logo": "iol",
+          "id": "cp11"
+        },
+        {
+          "d": "2026-11-16",
+          "t": "2026-11-16T08:00:00Z",
+          "src": "Cape Times",
+          "h": "Businesswoman sues JP Smith and DA for R1m over staircase-tender remarks",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkI3M3h6UkstdTZ5ZXJqM0hwV3c3UTJZYVQydHpjWURFTnFYaXk1dTRfVm5ab216ckxrel95RUxNM1A0YkU5Y0x4X2NTNVJ3djJIN0pJaExCemlVbzRaakxCX1RmOE81Y0ZBdXNvRnZ2VzJRX2IxSFpvUVE5LU8wdGJRWElER0F1TGtCMTBJZWZQWThmMVFsb2JTdGZaTE03MnN6SHBPN3pkVEpzeTlreGc1SjB5SjVsNmRIc2s5a3hRTjRFTVJJeFRTaw?oc=5",
+          "who": [
+            "smith"
+          ],
+          "logo": "capetimes",
+          "id": "cp12"
+        },
+        {
+          "d": "2026-11-05",
+          "t": "2026-11-05T08:00:00Z",
+          "src": "IOL",
+          "h": "JP Smith outlines Cape Town safety plans and targets 500,000 more jobs",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTnJrakdUUWFEanhtTjBXYTZDeHkxWWlqUzlFMDNLUzFLUkQ5NUVNOUN2OVNWczNhVHI1X3E5RUh6S1Brb0RPQlR2SFNHOS1MalFMMWxaaGU5azFVNDZLMTZjXzNXaXF1bXgwRWEta2xlU0QyZk4zYjBvYktMMG9SeHBlN1E2WlR3T3lFUHZMekdCOGtfS3pXQVMzOE9ubFI0UTJwNW5MVnJIRzQ?oc=5",
+          "who": [
+            "smith"
+          ],
+          "logo": "iol",
+          "id": "cp13"
+        },
+        {
+          "d": "2026-10-19",
+          "t": "2026-10-19T07:00:00Z",
+          "src": "IOL",
+          "h": "McKenzie links Bonteheuwel shootings to election ‘destabilisation’",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeUNqSlVHM1A1dW9IUmFKclp2U3NzOXVreHFTWHE4VlAxS1JKRzdzZktfOVprNTN2MkRYLVNaaEtXdC1JNm8tRFlkazg3cExiSVp1eFRYRnZ2Rjc3UEFmeXVMek1DSWpEX0JjZHhZRFVNVEs3NUVUTE1kYk13aFViWTVWbUh2Nlh4MG5NNWs5Z0RyYjF5bWpuYlRiOVNZUlRjSFRNbko1Rm9DUXRIRlE?oc=5",
+          "who": [
+            "mckenzie"
+          ],
+          "logo": "iol",
+          "id": "cp14"
+        }
+      ]
     }
-   ],
-   "vacant": [
-    {
-     "n": "To be named",
-     "port": "Energy, Environment and Waste Management",
-     "party": "ANC"
-    },
-    {
-     "n": "To be named",
-     "port": "Human Settlements",
-     "party": "ANC"
-    },
-    {
-     "n": "To be named",
-     "port": "Health and Social Development",
-     "party": "ANC"
-    }
-   ],
-   "reports": [
-    {
-     "id": "c1",
-     "d": "2026-11-30",
-     "src": "TimesLIVE",
-     "h": "Mashaba announces his mayoral committee members",
-     "url": "https://www.timeslive.co.za/politics/2026-11-30-mashaba-announces-his-mayoral-committee-members/",
-     "who": [
-      "radebe",
-      "coutriers",
-      "ndaba",
-      "allie",
-      "koma",
-      "baloyi",
-      "mabaso"
-     ],
-     "logo": "timeslive"
-    },
-    {
-     "id": "c2",
-     "d": "2026-11-30",
-     "src": "IOL",
-     "h": "Mashaba names Joburg committee, leaving three ANC portfolios vacant",
-     "url": "https://iol.co.za/news/politics/2026-11-30-mashaba-names-joburg-committee-leaving-three-anc-portfolios-vacant/",
-     "who": [
-      "coutriers",
-      "ndaba",
-      "allie",
-      "koma",
-      "baloyi",
-      "mabaso"
-     ],
-     "logo": "iol"
-    },
-    {
-     "id": "c3",
-     "d": "2026-11-30",
-     "src": "eNCA",
-     "h": "New era for Joburg as Mashaba names mayoral team to run city",
-     "url": "https://www.enca.com/news-top-stories/new-era-joburg-mashaba-names-mayoral-team-run-city",
-     "who": [
-      "radebe",
-      "coutriers",
-      "ndaba",
-      "allie",
-      "koma",
-      "baloyi",
-      "mabaso"
-     ],
-     "logo": "enca"
-    },
-    {
-     "id": "c4",
-     "d": "2026-11-30",
-     "src": "Business Day",
-     "h": "Mashaba announces his mayoral committee members",
-     "url": "https://www.businessday.co.za/politics/2026-11-30-mashaba-announces-his-mayoral-committee-members/",
-     "who": [
-      "radebe",
-      "coutriers",
-      "ndaba",
-      "allie",
-      "koma",
-      "baloyi",
-      "mabaso"
-     ],
-     "logo": "businessday"
-    },
-    {
-     "id": "c5",
-     "d": "2026-11-30",
-     "src": "Joburg ETC",
-     "h": "Mashaba announces Johannesburg Mayoral Committee members",
-     "url": "https://www.joburgetc.com/news/mashaba-announces-johannesburg-mayoral-committee-members/",
-     "who": [
-      "radebe",
-      "coutriers",
-      "ndaba",
-      "allie",
-      "koma",
-      "baloyi",
-      "mabaso"
-     ],
-     "logo": null
-    }
-   ]
-  },
-  "cpt": {
-   "city": "Cape Town",
-   "page": "mayors-cape-town.html",
-   "seats": 11,
-   "announced": "2026-11-27",
-   "note": "Geordin Hill-Lewis announced his mayoral committee in the council chamber on Friday, 27 November 2026. Three of its eleven members are new: Kabelo Kgobisa, Mikhail Manuel and Angus McKenzie, Cape Times reports.",
-   "members": [
-    {
-     "k": "limberg",
-     "n": "Xanthea Limberg",
-     "port": "Energy",
-     "party": "DA",
-     "role": "Deputy Mayor",
-     "img": "assets/mayors/cape-town/xanthea-limberg.jpg"
-    },
-    {
-     "k": "higham",
-     "n": "Francine Higham",
-     "port": "Community Services and Health",
-     "party": "DA"
-    },
-    {
-     "k": "kgobisa",
-     "n": "Kabelo Kgobisa",
-     "port": "Corporate Services",
-     "party": "DA",
-     "new": true
-    },
-    {
-     "k": "vos",
-     "n": "James Vos",
-     "port": "Economic Growth",
-     "party": "DA"
-    },
-    {
-     "k": "uys",
-     "n": "Theresa Uys",
-     "port": "Finance",
-     "party": "DA"
-    },
-    {
-     "k": "pophaim",
-     "n": "Carl Pophaim",
-     "port": "Human Settlements",
-     "party": "DA"
-    },
-    {
-     "k": "smith",
-     "n": "JP Smith",
-     "port": "Safety and Security",
-     "party": "DA"
-    },
-    {
-     "k": "manuel",
-     "n": "Mikhail Manuel",
-     "port": "Spatial Planning and Environment",
-     "party": "DA",
-     "new": true
-    },
-    {
-     "k": "quintas",
-     "n": "Rob Quintas",
-     "port": "Urban Mobility",
-     "party": "DA",
-     "alt": [
-      "Roberto Quintas"
-     ]
-    },
-    {
-     "k": "twigg",
-     "n": "Grant Twigg",
-     "port": "Urban Waste Management",
-     "party": "DA",
-     "alt": [
-      "Gabriel Twigg"
-     ]
-    },
-    {
-     "k": "mckenzie",
-     "n": "Angus McKenzie",
-     "port": "Water and Sanitation",
-     "party": "DA",
-     "new": true
-    }
-   ],
-   "council": [
-    {
-     "k": "purchase",
-     "n": "Felicity Purchase",
-     "role": "Speaker of Council",
-     "party": "DA",
-     "img": "assets/mayors/cape-town/felicity-purchase.jpg"
-    },
-    {
-     "k": "andrews",
-     "n": "Eddie Andrews",
-     "role": "Chief Whip",
-     "party": "DA",
-     "was": "previously Deputy Mayor"
-    }
-   ],
-   "reports": [
-    {
-     "id": "p1",
-     "d": "2026-11-28",
-     "src": "Cape Times",
-     "logo": "capetimes",
-     "h": "Hill-Lewis names three new members to Cape Town mayoral committee",
-     "url": "https://capetimes.co.za/capetimes/news/5221167471263744/",
-     "who": [
-      "limberg",
-      "higham",
-      "kgobisa",
-      "vos",
-      "uys",
-      "pophaim",
-      "smith",
-      "manuel",
-      "quintas",
-      "twigg",
-      "mckenzie",
-      "andrews"
-     ]
-    },
-    {
-     "id": "p2",
-     "d": "2026-11-27",
-     "src": "Daily Maverick",
-     "logo": "dailymaverick",
-     "h": "Hill-Lewis commits to ‘success on delivery’ for new Cape Town Mayco",
-     "url": "https://www.dailymaverick.co.za/article/2026-11-27-hill-lewis-commits-to-success-on-delivery-for-new-cape-town-mayco/",
-     "who": [
-      "limberg",
-      "higham",
-      "kgobisa",
-      "vos",
-      "uys",
-      "pophaim",
-      "smith",
-      "manuel",
-      "quintas",
-      "twigg",
-      "mckenzie",
-      "purchase",
-      "andrews"
-     ]
-    },
-    {
-     "id": "p3",
-     "d": "2026-11-27",
-     "src": "EWN",
-     "logo": "ewn",
-     "h": "Cape Town Mayor Geordin Hill-Lewis unveils new mayoral committee",
-     "url": "https://www.ewn.co.za/2026/11/27/cape-town-mayor-geordin-hill-lewis-unveils-new-mayoral-committee",
-     "who": [
-      "limberg",
-      "higham",
-      "kgobisa",
-      "vos",
-      "uys",
-      "pophaim",
-      "smith",
-      "manuel",
-      "quintas",
-      "twigg",
-      "mckenzie",
-      "andrews"
-     ]
-    },
-    {
-     "id": "p4",
-     "d": "2026-11-27",
-     "src": "City of Cape Town",
-     "logo": null,
-     "h": "Mayor Hill-Lewis announces MayCo tasked with ‘building SA’s City of Hope’",
-     "url": "https://www.capetown.gov.za/media-and-news/mayor-hill-lewis-announces-mayco-tasked-with-building-sa-s-city-of-hope/",
-     "who": [
-      "limberg",
-      "higham",
-      "kgobisa",
-      "vos",
-      "uys",
-      "pophaim",
-      "smith",
-      "manuel",
-      "quintas",
-      "twigg",
-      "mckenzie",
-      "purchase",
-      "andrews"
-     ]
-    }
-   ]
   }
- }
 }

@@ -105,14 +105,17 @@
     fetch("data/municipalities.geojson").then((r) => r.json()),
     fetch("data/mayors.json").then((r) => r.json()).catch(() => ({})),
     fetch("data/mayor-lean.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({})),
-    fetch("data/mayors-tracker.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({}))
-  ]).then(([HIST, fc, CANDS, LEANS, MT]) => {
-    // each metro's mayoral committee (Johannesburg so far), from the Mayors Tracker's data
+    fetch("data/mayors-tracker.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({})),
+    fetch("data/mayco.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({}))
+  ]).then(([HIST, fc, CANDS, LEANS, MT, MC]) => {
+    // each metro's mayoral committee: Johannesburg from the Mayors Tracker's data, others from data/mayco.json
     const COMM = MT && MT.team && (MT.team.people || []).length ? { JHB: MT.team } : {};
+    Object.entries((MC && MC.cities) || {}).forEach(([k, c]) => { const code = k.toUpperCase(); if (!COMM[code] && (c.members || []).length) COMM[code] = { page: c.page, date: c.announced, people: c.members.map((m) => ({ n: m.n, img: m.img, party: m.party, role: [m.role, m.port].filter(Boolean).join(" · ") })) }; });
     const PCODE = { ActionSA: "ASA", ANC: "ANC", DA: "DA", MK: "MK", IFP: "IFP", EFF: "EFF" };
     const committee = (code) => {
       const T = COMM[code]; if (!T) return "";
-      return `<h3 class="my-sub">Mayoral committee</h3><p class="my-cnote">${T.people.length} members named on 30 November 2026${/still to be filled/.test(T.note || "") ? "; three posts are still to be filled" : ""}. <a href="mayors-tracker.html">Their coverage on the Mayors Tracker</a></p>
+      const when = T.date ? new Date(T.date + "T12:00:00Z").toLocaleDateString("en-ZA", { day: "numeric", month: "long", year: "numeric" }) : "30 November 2026";
+      return `<h3 class="my-sub">Mayoral committee</h3><p class="my-cnote">${T.people.length} members named on ${when}${/still to be filled/.test(T.note || "") ? "; three posts are still to be filled" : ""}. <a href="${T.page || "mayors-tracker.html"}">${T.page ? "Their coverage" : "Their coverage on the Mayors Tracker"}</a></p>
         <ol class="my-list my-comm">${T.people.map((x) => { const pc = PCODE[x.party] || ""; return `<li class="my-tile">${photo(x.img, x.n, pc, "my-tph")}<span class="my-tt"><b>${x.n}</b><span class="my-crole">${x.role}</span>${pc ? `<span class="my-tp"><i style="background:${col(pc)}"></i>${PN[pc] || x.party}</span>` : ""}</span></li>`; }).join("")}</ol>`;
     };
     const M = {}; fc.features.forEach((f) => { M[f.properties.id] = f.properties; });
