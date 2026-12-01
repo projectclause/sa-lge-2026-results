@@ -91,16 +91,19 @@
     const piece = (it, n) => `<details class="pl-piece${n >= 10 ? " mk-x" : ""}"><summary>${it.img ? `<img src="${esc(it.img)}" alt="">` : `<i class="pr-ini" aria-hidden="true">${initials(it.by)}</i>`}<span class="pl-pt"><span class="pl-pm">${day(it.d)} · ${esc(it.by)} · ${esc(it.kind)}</span><b>${esc(it.h)}</b></span><span class="pl-plus" aria-hidden="true"></span></summary>
       <div class="pl-pb">${it.s ? `<p>${esc(it.s)}</p>` : ""}<a href="${esc(it.url)}" target="_blank" rel="noopener">${it.kind === "Video" ? "Watch" : "Read"} on ${esc(it.src)} →</a></div></details>`;
     // edition time: the newest report on the mayor or the committee
-    const newest = [...about.map((r) => r.t || r.d), ...reps.map((r) => r.t || r.d), ...all.map((x) => x.t || x.d)].sort().pop() || D.updated;
-    const edTime = newest.length > 10 ? new Date(newest).toLocaleTimeString("en-ZA", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Africa/Johannesburg" }) : "";
-    const edDay = newest.slice(0, 10);
+    // edition: the newest report with a time, in South African time; a dated-only report counts for its day
+    const sastDay = (ts) => new Date(Date.parse(ts) + 2 * 36e5).toISOString().slice(0, 10);
+    const stamps = [...about, ...reps, ...all].map((r) => r.t || r.d).filter(Boolean);
+    const timed = stamps.filter((x) => x.length > 10).sort().pop();
+    const edDay = [timed ? sastDay(timed) : "", ...stamps.filter((x) => x.length === 10)].sort().pop() || D.updated;
+    const edTime = timed && sastDay(timed) === edDay ? new Date(timed).toLocaleTimeString("en-ZA", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Africa/Johannesburg" }) : "";
     const leadPeople = [mayor, ...V].filter((p) => p.img);
     const outletsL = story ? new Set((story.r || []).map((id) => (D.reports.find((r) => r.id === id) || {}).src).filter(Boolean)).size : 0;
     root.innerHTML = `
       <header class="pl-ed">
         <p class="mk-back"><a href="mayors-tracker.html">‹ Mayors Tracker</a></p>
         <h1 class="pl-date"><span class="pl-dt">${longToday}</span></h1>
-        <p class="pl-asof">${esc(C.city)} edition, ${edDay === todayS && edTime ? `as of ${edTime}` : `last updated ${day(edDay)}`}</p>
+        <p class="pl-asof">${esc(C.city)} edition, ${edDay === todayS ? (edTime ? `as of ${edTime}` : "updated today") : `last updated ${day(edDay)}`}</p>
         <div class="mk-mayor mk-mayor-s">${face(mayor)}<span><b>${esc(mayor.n)}</b><span>${esc(mayor.role)} · ${esc(mayor.party)}</span></span></div>
       </header>
       ${story ? `<article class="pl-lead mk-story">
