@@ -1,10 +1,14 @@
 {
   "note": "Mayoral committees of the metros, for the city pages under the Mayors Tracker (js/mayor-city.js). Headlines are each outlet's own. Add a city by its key from data/mayors-tracker.json (jhb, tsh, eku, cpt, eth, nma, buf, man), give it a page, and set that page on the mayor in data/mayors-tracker.json.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "cities": {
     "jhb": {
       "city": "Johannesburg",
-      "names": ["Mashaba", "Joburg", "Johannesburg"],
+      "names": [
+        "Mashaba",
+        "Joburg",
+        "Johannesburg"
+      ],
       "page": "mayors-johannesburg.html",
       "seats": 10,
       "announced": "2026-11-30",
@@ -169,12 +173,128 @@
             "mabaso"
           ],
           "logo": null
+        },
+        {
+          "id": "c6",
+          "d": "2026-12-01",
+          "t": "2026-12-01T12:01:26Z",
+          "src": "EWN",
+          "h": "Full Joburg mayoral committee set to begin work after ActionSA-ANC breakthrough",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWlAzcF9xdXhSVVpKRDNWVUd6R3llb3ZJanFySUlRRmo4WDg5ZzhQSS12NGxRTm85MDNhNVhSRVUwb085M0Ntb3liNjRYaXZBcm5JOFZCUUNpR3o2Sl8tVmtKSHA4UGk3YTBjb3c0WHJxcHJobmdEZVhwSFpUbjV3c2lTOXVyYU9Edy1xb09lb0FRbFRrQkhZSkdzRnZDV2VrbUE2M1lZMHNKMzU4dmhMcWZR?oc=5",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "ewn"
+        },
+        {
+          "id": "c7",
+          "d": "2026-12-01",
+          "t": "2026-12-01T10:17:05Z",
+          "src": "IOL",
+          "h": "Herman Mashaba unveils his Johannesburg mayoral committee: Who is responsible for what?",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3RGWmFFdVhqeGJfYWpSWlcyYmpTRGNXUmhwSGJuWGM3bXZXYVg5bElxZDlpSE4tSlgzeHpRNkJKX2tJeU5JQnpxcENqZTQ1RVpOTU1Oa0RlTklvaDZtdl9PSGxUTk14MXZYNDNsNjZZNEU2ZUFIZFZZd1l1Z0JCWUFYODBKZzlJbmRGQUJ0YW01WWFHS1ZqNmZhUXNlWkoxb0tfWWRya25OSzJXLTJqTWJvdDNmYURYTkxhcDBpWlloN3FtX2dodA?oc=5",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "iol"
+        },
+        {
+          "id": "c8",
+          "d": "2026-12-01",
+          "t": "2026-12-01T02:04:54Z",
+          "src": "News24",
+          "h": "Mashaba names 7 of 10 MMCs – but ANC still can’t decide who fills its 3 posts",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMkMtZXRnbGJBVk9CRHJTQUNENTlCVm1GRVFSMWFfa19zTkFoTUJ5b2hMaDVVWG1ZSlh5d3ZQLUhlNFB1QnRfVkdhNUdzalhIRVVxQ2MxY0JybE1scUZuUDhDaG50UlIzT1k1dnB2X2pHSFQtR05oRGVJTklaUDhGb1hfcUJTR19UVklQRTh0dXpGQUJ3aV9lWDUxZjNaNHhnUXVlajdaTmlJNEVVcWJhRnlBZVR0ZWk2Sl9jUk1aN1dwT1czSnhsYXJfZUJfbHU3cjRmeUVyTQ?oc=5",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "news24"
+        },
+        {
+          "id": "c9",
+          "d": "2026-11-30",
+          "t": "2026-11-30T20:19:31Z",
+          "src": "Daily Maverick",
+          "h": "Mashaba hands Joburg’s purse strings to ANC as coalition executive takes shape",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOVY0Zjl0bERTWG81ZGdqTmZSdVVxUWtYY2RLRHdJNGgtOVZWNEFHaUg4Y0ZxeU5nODYyenBRUEpDNi1KenVQdG1HNHZVSnF4WUpRczM5eGlJVzF0NEVfV05OaXRJem5nTUtTYWh1WkFtZW5OX2otd2dGcXZhQTZPekcxMVR4MjVicDZEbkdqeVlzOXRhS0lDRXVIOF8zSVd5Umo3LUNrV0o5cXNMeFNlYzlFeDJBbmIwaHVGLU56V2tXRVo3Rmh5Ug?oc=5",
+          "who": [
+            "radebe"
+          ],
+          "logo": "dailymaverick"
+        },
+        {
+          "id": "c10",
+          "d": "2026-12-01",
+          "t": "2026-12-01T08:36:25Z",
+          "src": "News24",
+          "h": "Joburg coalition already clashing: ANC fires back at Mashaba over MMC list",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXlPXzFLeDdtdUtVMnpZYlVGYXdHNENyc3dlUTNwLUVnOFJvaWY2X1g4RjRlbFEyMmRyMDU3cnc2SjZVY3VJNllHT2haNV9ZWklWc2Yzay0yc3gxekJLM3JKMmxqZ19wc2hJTzNPSVo1dk1pcndKcTJIbkVTWC1feXRNRVRZSEZiZ1lLa0dfS0Zzck5oY0hIWHdJQVI5WFNoa2JlMHFObzFRRVQxak00c1JzWVo4TDRzdjRQdnkxcXhFZ0hxZWc?oc=5",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "news24"
+        },
+        {
+          "id": "c11",
+          "d": "2026-12-01",
+          "t": "2026-12-01T09:17:45Z",
+          "src": "BusinessTech",
+          "h": "Joburg Mayor Herman Mashaba under fire from the ANC",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnlUeEtaeDZ5M3Y0eHJVaUFrX2xiMkhPOVIycEREbnNESWF3dER1LTBUbDhpUTJkMzJkaDUydEhaaWlPMVowTkZZc0YwcXF5VldDOERJZW9DSms1SHFJTkxYRzFDaFRhZEtnZWNTbExBR253MTFyUTZ6Ni0zRkIzamJFUV9jdVE2NTg0Y25fVVNwQjFLbWUweUxBVEIwVm5VZUZVRw?oc=5",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "businesstech"
+        },
+        {
+          "id": "c12",
+          "d": "2026-11-30",
+          "t": "2026-11-30T15:56:59Z",
+          "src": "Sunday World",
+          "h": "MK Party’s Bongani Baloyi secures critical Joburg mayoral committee portfolio",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3U4dmRNZm1GU0xoUi1uV1FPQ1FJZmhRc2xxc1lPc2MwOXVSZVpyT3lqSUcwMkxEM1RtaG5ld0RobWFoeGIxZE5fQ2Z6ZUtVLVhTVFRtcW4zdTZxal8wbVVnUlgybDZSa1hvXy0xR1FEaU0tZWVUaHpOdGF5X2JjdDYtZTVleXF2TExjQU9vcUxrSnFNM1JWeXpKMXYxWmlzZm5hYklyNFl5VmxJTU9yMHVR?oc=5",
+          "who": [
+            "baloyi"
+          ]
         }
       ]
     },
     "cpt": {
       "city": "Cape Town",
-      "names": ["Hill-Lewis", "Cape Town"],
+      "names": [
+        "Hill-Lewis",
+        "Cape Town"
+      ],
       "page": "mayors-cape-town.html",
       "seats": 11,
       "announced": "2026-11-27",
