@@ -10,7 +10,10 @@
 
   Promise.all([fetch("data/polls.json").then((r) => r.json()), fetch("data/metro-pr-2026.json").then((r) => r.json())]).then(([D, M]) => {
     const P = D.pollsters, NAME = D.parties;
-    const legend = (orgs) => `<p class="po-legend">${orgs.map((o) => `<span><i style="background:${P[o].col}"></i>${esc(P[o].name)}</span>`).join("")}<span><b class="po-res-k"></b>Result</span></p>`;
+    // pollster logos (assets/logos-sm); a pollster without one keeps just its name
+    const OLOGO = { SRF: "thecommonsense", Ipsos: "ipsos" };
+    const olog = (o) => OLOGO[o] ? `<img class="po-olog" src="assets/logos-sm/${OLOGO[o]}.png" alt="" onerror="this.remove()">` : "";
+    const legend = (orgs) => `<p class="po-legend">${orgs.map((o) => `<span><i style="background:${P[o].col}"></i>${olog(o)}${esc(P[o].name)}</span>`).join("")}<span><b class="po-res-k"></b>Result</span></p>`;
 
     // party logos beside the names in the dot strips
     const PLOGO = { ANC: "anc", DA: "da", MK: "mk", EFF: "eff", ASA: "asa", IFP: "ifp", FFP: "ffp", PA: "pa" };
@@ -28,7 +31,7 @@
 
     function table(parties, polls, resultRow) {
       const head = `<tr><th>Pollster</th><th>Fieldwork</th><th class="n">Sample</th>${parties.map((p) => `<th class="n">${esc(NAME[p])}</th>`).join("")}</tr>`;
-      const body = polls.map((q) => `<tr${q.flag ? ' class="po-flag"' : ""}><td><i class="po-sw" style="background:${P[q.org].col}"></i>${esc(P[q.org].name)}${q.flag ? `<sup title="${esc(q.flag)}">*</sup>` : ""}</td><td>${esc(q.when)}</td><td class="n">${q.n ? q.n.toLocaleString("en-ZA") : "–"}</td>${parties.map((p) => `<td class="n">${num(q.v[p])}</td>`).join("")}</tr>`).join("");
+      const body = polls.map((q) => `<tr${q.flag ? ' class="po-flag"' : ""}><td><i class="po-sw" style="background:${P[q.org].col}"></i>${olog(q.org)}${esc(P[q.org].name)}${q.flag ? `<sup title="${esc(q.flag)}">*</sup>` : ""}</td><td>${esc(q.when)}</td><td class="n">${q.n ? q.n.toLocaleString("en-ZA") : "–"}</td>${parties.map((p) => `<td class="n">${num(q.v[p])}</td>`).join("")}</tr>`).join("");
       const res = resultRow ? `<tr class="po-act"><td>${esc(resultRow[0])}</td><td>${esc(resultRow[1])}</td><td class="n">–</td>${parties.map((p) => `<td class="n">${num(resultRow[2][p])}</td>`).join("")}</tr>` : "";
       const notes = polls.filter((q) => q.flag).map((q) => `<p class="po-note">* ${esc(P[q.org].name)}, ${esc(q.when)}: ${esc(q.flag)}</p>`).join("");
       return `<div class="po-tw"><table class="po-t"><thead>${head}</thead><tbody>${body}${res}</tbody></table></div>${notes}`;
