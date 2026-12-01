@@ -11,7 +11,7 @@
   Promise.all([fetch("data/polls.json").then((r) => r.json()), fetch("data/metro-pr-2026.json").then((r) => r.json())]).then(([D, M]) => {
     const P = D.pollsters, NAME = D.parties;
     // pollster logos (assets/logos-sm); a pollster without one keeps just its name
-    const OLOGO = { SRF: "thecommonsense", Ipsos: "ipsos", SABI: "sabi" };
+    const OLOGO = { SRF: "thecommonsense", Ipsos: "ipsos", SABI: "sabi", MarkData: "markdata", Brenthurst: "brenthurst" };
     const olog = (o) => OLOGO[o] ? `<img class="po-olog" src="assets/logos-sm/${OLOGO[o]}.png" alt="" onerror="this.remove()">` : "";
     const legend = (orgs) => `<p class="po-legend">${orgs.map((o) => `<span><i style="background:${P[o].col}"></i>${olog(o)}${esc(P[o].name)}</span>`).join("")}<span><b class="po-res-k"></b>Result</span></p>`;
 
