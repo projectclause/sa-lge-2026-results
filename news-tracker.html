@@ -708,13 +708,15 @@
       if (!kids.length) { ul.innerHTML = "<li>No new pieces or reports on this day.</li>"; return; }
       const best = (key) => { const m = d3.rollup(kids, (v) => v.length, key); return d3.greatest([...m], (x) => x[1]); };
       const st = best((c) => c.story), ou = best((c) => c.outlet);
-      const vm = d3.rollup(kids.filter((c) => c.type === "piece" && c.j), (v) => new Set(v.map((c) => c.item)).size, (c) => c.j);
-      const vo = d3.greatest([...vm], (x) => x[1]);
+      // key players (the politicians) and voices (journalists, commentators, presenters) counted apart
+      const top = (keep) => { const m = d3.rollup(kids.filter((c) => c.type === "piece" && c.j && keep(S.J[c.j] || {})), (v) => new Set(v.map((c) => c.item)).size, (c) => c.j); return d3.greatest([...m], (x) => x[1]); };
+      const vo = top((p) => p.group === "player"), rep = top((p) => p.group !== "player");
       const glob = S.stories.filter((s) => s.glob && s.glob.day === d);
       const li = [];
       if (st) li.push(`<li><span>Fastest-growing story</span><button type="button" class="pnt-go" data-s="${esc(st[0].id)}">${esc(st[0].label)}</button><em>+${pl2(st[1], "piece or report", "pieces and reports")}</em></li>`);
       if (ou) li.push(`<li><span>Busiest outlet</span><b>${esc(ou[0].label)}</b><em>${pl2(ou[1], "piece or report", "pieces and reports")}</em></li>`);
-      if (vo) { const p = S.J[vo[0]] || {}; li.push(`<li><span>Most active voice</span><button type="button" class="pnt-go" data-j="${esc(vo[0])}">${esc(p.n || vo[0])}</button><em>${pl2(vo[1], "piece", "pieces")}</em></li>`); }
+      if (vo) { const p = S.J[vo[0]] || {}; li.push(`<li><span>Most covered key player</span><button type="button" class="pnt-go" data-j="${esc(vo[0])}">${esc(p.n || vo[0])}</button><em>${pl2(vo[1], "article", "articles") + " about them"}</em></li>`); }
+      if (rep) { const p = S.J[rep[0]] || {}; li.push(`<li><span>Busiest voice or reporter</span><button type="button" class="pnt-go" data-j="${esc(rep[0])}">${esc(p.n || rep[0])}</button><em>${pl2(rep[1], "piece", "pieces")}</em></li>`); }
       if (glob.length) li.push(`<li><span>Went global</span><button type="button" class="pnt-go" data-s="${esc(glob[0].id)}">${esc(glob[0].label)}</button><em>first reported abroad by ${esc(glob[0].glob.src)}</em></li>`);
       ul.innerHTML = li.join("");
     }
