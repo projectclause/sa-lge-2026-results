@@ -96,5 +96,5 @@
 .po-row { grid-template-columns: 112px 1fr 64px; }
 .po-p { white-space: nowrap; padding-right: 8px; }
 @media (max-width: 720px) { .po-row { grid-template-columns: 94px 1fr 62px; } .po-p { font-size: 13px; } .po-rv { font-size: 13px; } }
-.po-olog { height: 22px; width: auto; max-width: 64px; object-fit: contain; border-radius: 2px; vertical-align: -3px; margin-right: 6px; }
+.po-olog { height: 22px; width: auto; max-width: 64px; object-fit: contain; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
 .po-legend .po-olog { margin-right: 0; }
