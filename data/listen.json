@@ -51,10 +51,10 @@
     },
     "eastern-cape-metros": {
       "file": "audio/eastern-cape-metros.mp3",
-      "sec": 111,
-      "hash": "e7df58814462",
-      "chars": 1544,
-      "at": "2026-12-01T12:26:04Z"
+      "sec": 120,
+      "hash": "d9f5ca1cedb8",
+      "chars": 1696,
+      "at": "2026-12-01T15:25:01Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
@@ -72,10 +72,10 @@
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
-      "sec": 148,
-      "hash": "0316b9070210",
-      "chars": 2114,
-      "at": "2026-12-01T12:26:04Z"
+      "sec": 130,
+      "hash": "9ec780a136a0",
+      "chars": 1847,
+      "at": "2026-12-01T15:25:01Z"
     },
     "gnu": {
       "file": "audio/gnu.mp3",
@@ -149,10 +149,10 @@
     },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
-      "sec": 141,
-      "hash": "41bd86da8a55",
-      "chars": 1969,
-      "at": "2026-12-01T12:26:04Z"
+      "sec": 135,
+      "hash": "d931af8f999c",
+      "chars": 1967,
+      "at": "2026-12-01T15:25:01Z"
     },
     "mk": {
       "file": "audio/mk.mp3",
@@ -212,7 +212,7 @@
     }
   },
   "month": "2026-12",
-  "used": 28548,
+  "used": 34058,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
