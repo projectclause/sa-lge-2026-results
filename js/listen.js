@@ -16,7 +16,7 @@
 
   const fmt = (s) => { s = Math.max(0, Math.round(s)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
   const rootOf = (bar) => bar.dataset.root || "";
-  const storyUrl = (id) => `${SITE}coalitions/${id}.html`;
+  const storyUrl = (id) => { const b = document.querySelector(`.ls-bar[data-id="${id}"][data-url]`); return b ? b.dataset.url : `${SITE}coalitions/${id}.html`; };
 
   // what is read: the headline, the standfirst and the "In brief" points of the story on screen
   function textOf(bar) {

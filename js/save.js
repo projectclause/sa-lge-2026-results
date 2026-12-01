@@ -2,7 +2,11 @@
 // name on file: ask for name and surname. After that, saving is one tap. Saved stories live in this browser.
 (function () {
   "use strict";
-  const root = document.querySelector(".pl"); if (!root || !window.PRE) return;
+  const root = document.querySelector(".pl") || document.querySelector(".pr-root[data-city]"); if (!root || !window.PRE) return;
+  const onTracker = root.classList.contains("pl");
+  // pages saved outside the tracker (a mayor's page): their headline and link, kept with the list
+  const meta = () => { try { return JSON.parse(localStorage.getItem("pre-saved-meta") || "{}"); } catch (e) { return {}; } };
+  const setMeta = (m) => { try { localStorage.setItem("pre-saved-meta", JSON.stringify(m)); } catch (e) {} };
   const ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
   const saved = () => { try { return JSON.parse(localStorage.getItem("pre-saved") || "[]"); } catch (e) { return []; } };
   const setSaved = (a) => { try { localStorage.setItem("pre-saved", JSON.stringify(a)); } catch (e) {} };
@@ -42,6 +46,7 @@
     const list = saved(), on = list.includes(id);
     if (on) { setSaved(list.filter((x) => x !== id)); paint(); toast("Removed from your saved stories"); return; }
     if (!(await identify())) return;
+    if (btn && btn.dataset.href) { const m = meta(); m[id] = { h: btn.dataset.h, cat: btn.dataset.cat, href: btn.dataset.href }; setMeta(m); }
     setSaved([id].concat(list.filter((x) => x !== id))); paint();
     const me = PRE.me(); toast(me.first ? `Saved, ${me.first}` : "Saved");
   }
@@ -57,13 +62,14 @@
     root.querySelectorAll(".sv-btn").forEach((b) => { const on = list.includes(b.dataset.id); b.setAttribute("aria-pressed", on); b.querySelector("span").textContent = on ? "Saved" : "Save story"; b.setAttribute("aria-label", on ? "Remove from saved stories" : "Save this story"); });
     // front page: the reader's saved stories
     const lead = root.querySelector(".pl-lead"); let box = root.querySelector(".sv-list");
-    if (lead && !ev) {
-      const items = list.map((id) => D.events.find((e) => e.id === id)).filter(Boolean);
+    if (onTracker && lead && !ev) {
+      const M = meta();
+      const items = list.map((id) => D.events.find((e) => e.id === id) || (M[id] && { id, ...M[id] })).filter(Boolean);
       if (!items.length) { if (box) box.remove(); return; }
       if (!box) { box = document.createElement("section"); box.className = "pl-sec sv-list"; lead.before(box); }
       const me = PRE.me();
       box.innerHTML = `<h3 class="pl-sh">${me.first ? `${me.first}’s saved stories` : "Your saved stories"}</h3>` +
-        items.map((e) => `<a class="pl-row" href="#${e.id}"><span class="pl-rt"><b>${e.h}</b><span>${e.cat}</span></span><span class="sv-mark">${ICON}</span></a>`).join("");
+        items.map((e) => `<a class="pl-row" href="${e.href || "#" + e.id}"><span class="pl-rt"><b>${e.h}</b><span>${e.cat}</span></span><span class="sv-mark">${ICON}</span></a>`).join("");
     }
   }
   root.addEventListener("click", (e) => { const b = e.target.closest(".sv-btn"); if (b) toggle(b.dataset.id, b); });
