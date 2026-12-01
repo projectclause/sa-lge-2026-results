@@ -137,12 +137,12 @@
 .my-rail::-webkit-scrollbar { display: none; }
 .my-rail a { display: flex; align-items: center; gap: 10px; flex: none; color: var(--text); text-decoration: none; white-space: nowrap; }
 .my-rail img, .my-rail .pr-ini { width: 40px; height: 40px; flex: none; border-radius: 4px; object-fit: cover; object-position: top; background: #fff; filter: grayscale(1); font-size: 14px; }
-.my-rail b { font-size: 15.5px; font-weight: 700; }
+.my-rail b { font-size: 16px; font-weight: 400; } /* same size as the tab labels above, not bold */
 .my-rail a[aria-current] b { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
 .my-rail a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
 @media (hover: hover) { .my-rail a:hover b { text-decoration: underline; text-underline-offset: 4px; } }
 .pr-lead[data-st], .pr-story[data-st] { scroll-margin-top: 72px; }
-@media (max-width: 720px) { .my-rail { gap: 20px; padding: 10px 0; } .my-rail img, .my-rail .pr-ini { width: 36px; height: 36px; } .my-rail b { font-size: 14.5px; } }
+@media (max-width: 720px) { .my-rail { gap: 20px; padding: 10px 0; } .my-rail img, .my-rail .pr-ini { width: 36px; height: 36px; } .my-rail b { font-size: 15px; } }
 .my-rail a[aria-current="page"] img { box-shadow: 0 0 0 2px var(--text); }
 /* City page under the Mayors Tracker (mayors-johannesburg.html): the mayor, then the mayoral committee in square faces */
 .mk-back { margin: 0 0 10px; font-size: 13.5px; font-weight: 700; text-align: left; }
@@ -165,6 +165,8 @@
 .mk-party { display: flex !important; align-items: center; gap: 6px; }
 .mk-plogo { flex: none; width: 18px; height: 18px; object-fit: contain; }
 .pr-pres img.mk-plogo, .mk-people .pr-pres img.mk-plogo { width: 18px; height: 18px; border-radius: 0; background: none; object-fit: contain; filter: none; flex: none; }
+/* city pages: the mayor leads the committee cards */
+.mk-lead { grid-column: 1 / -1; }
 /* city pages: South Africa | International switch over the voices, as on the Coalitions Tracker */
 .mk-sc { display: flex; justify-content: center; margin: 14px 0 6px; }
 .mk-sc button { flex: 0 1 220px; padding: 10px 14px; border: 0; background: none; font: inherit; font-size: 16px; font-weight: 700; color: var(--muted2); cursor: pointer; }
