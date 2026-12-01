@@ -281,6 +281,12 @@
     .pnt-trend { position: static; width: auto; max-width: 420px; margin-top: 12px; }
     .ed-ask { position: static; transform: none; width: auto; max-width: 680px; margin: 14px 0 14px; }
     @media (max-width: 720px) { .pnt-legend { padding: 0 28px 0 0; } .pnt-trend { max-width: none; } }
+    /* view switch, and the faces & logos view */
+    .pnt-view { display: inline-flex; margin-left: auto; border: 1px solid var(--pnt-rule, #d6dae1); border-radius: 999px; overflow: hidden; flex: none; }
+    .pnt-view a { padding: 6px 12px; font-size: 13px; font-weight: 600; color: var(--muted, #6b6b6b); text-decoration: none; white-space: nowrap; }
+    .pnt-view a[aria-current] { background: var(--fg, #121212); color: #fff; }
+    .pnt-pic { stroke: #fff; stroke-width: 1.2; }
+    .pnt-logo { stroke: #c9ccd2; stroke-width: 1; }
   </style>
 </head>
 <body class="rs-page pnt-page">
@@ -301,6 +307,7 @@
       <div class="pnt-ctrl">
         <button class="pnt-play" type="button" aria-label="Play the timeline"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg><span>Play</span></button>
         <b class="pnt-date" aria-live="off"><span class="pnt-dl">Loading…</span><span class="pnt-ds">Loading…</span></b>
+        <span class="pnt-view" role="group" aria-label="View"><a href="?" data-v="dots">Dots</a><a href="?view=faces" data-v="faces">Faces &amp; logos</a></span>
       </div>
       <p class="pnt-counts">&nbsp;</p>
     </div>
@@ -395,7 +402,7 @@
         stories.push(s);
         (e.items || []).forEach((id) => {
           const i = BY[id]; if (!i || !i.d) return;
-          const p = add({ id: `p:${e.id}:${i.id}`, type: "piece", item: i.id, ev: e.id, story: s, j: i.j, who: (J[i.j] || {}).n || "", src: i.src || "Other", d: i.d, label: i.h, url: i.url, kind: i.kind });
+          const p = add({ id: `p:${e.id}:${i.id}`, type: "piece", item: i.id, ev: e.id, story: s, j: i.j, img: (J[i.j] || {}).img || null, who: (J[i.j] || {}).n || "", src: i.src || "Other", d: i.d, label: i.h, url: i.url, kind: i.kind });
           s.kids.push(p); children.push(p);
         });
         (e.coverage || []).forEach((c, k) => {
@@ -409,7 +416,7 @@
       const outlets = {};
       bySrc.forEach((list, src) => { const name = list.length < 3 ? "Other outlets" : src; (outlets[name] = outlets[name] || []).push(...list); });
       const onodes = Object.entries(outlets).map(([name, list]) => {
-        const o = add({ id: "o:" + name, type: "outlet", label: name, kids: list });
+        const o = add({ id: "o:" + name, type: "outlet", label: name, kids: list, logo: logoOf(name) });
         list.forEach((c) => { c.outlet = o; });
         return o;
       });
@@ -444,7 +451,13 @@
       });
     }
 
-    const size = (n, k) => n.type === "outlet" ? 4 + Math.sqrt(k) * 1.6 : n.type === "story" ? 6 + Math.sqrt(k) * 1.5 : n.type === "piece" ? 4 : 3;
+    // "Faces & logos" view (?view=faces): outlets drawn as their logos, voices' and key players' pieces as their photos
+    const FACES = new URLSearchParams(location.search).get("view") === "faces";
+    const LOGOS = new Set(["702", "acdp", "afp", "aic", "aj", "aljazeera", "amm", "anc", "ap", "apc", "asa", "atm", "bbc", "beeld", "biznews", "blackpen", "bloomberg", "bloombergopinion", "bosa", "brenthurst", "briefly", "businessday-black", "businessday", "businesstech", "capetalk", "capetimes", "citizen", "cliffcentral", "cnbcafrica", "da", "dailydispatch", "dailymaverick", "dailysun", "derspiegel", "dw", "eff", "elpais", "enca", "ewn", "faz", "ffp", "financialtimes", "france24", "frankdialogue", "good", "hustlerscorner", "ifp", "ilpost", "ilsole24ore", "infobae", "insidepolitics", "iol", "ipsos", "jacarandafm", "kingdavidstudio", "konradadenauerstiftung", "lesechos", "mailguardian", "markdata", "mercury", "mk", "morningshot", "ncc", "netwerk24", "news24", "newsnote", "newsweek", "newzroomafrika", "nfp", "nos", "pa", "pac", "palatablepolitics", "podcastandchill", "power987", "powerpod", "rapport", "reformatorischdagblad", "reuters", "rfi", "rise", "rivoniacircle", "rossiyskayagazeta", "sabcnews", "sabi", "sacp", "semafor", "smwx", "sowetan", "stateofthenation", "sundaytimes", "sundayworld", "theafricareport", "thecommonsense", "theeconomist", "thenational", "thenewyorktimes-wordmark", "thesouthafrican", "thewashingtonpost", "threebeanies", "timeslive", "uat", "udm", "witness", "youm7"]);
+    const logoOf = (name) => { const k = String(name).toLowerCase().replace(/^the\s+/, "").replace(/\.(co\.za|com|org\.za|org)$/, "").replace(/[^a-z0-9]/g, ""); return LOGOS.has(k) ? k : LOGOS.has(k.replace(/news$/, "")) ? k.replace(/news$/, "") : null; };
+    const size = FACES
+      ? (n, k) => n.type === "outlet" ? (n.logo ? 13 : 5) + Math.sqrt(k) * 1.2 : n.type === "story" ? 6 + Math.sqrt(k) * 1.5 : n.type === "piece" ? (n.img ? 7 : 4) : 3
+      : (n, k) => n.type === "outlet" ? 4 + Math.sqrt(k) * 1.6 : n.type === "story" ? 6 + Math.sqrt(k) * 1.5 : n.type === "piece" ? 4 : 3;
 
     function layout() {
       const R = 170;
@@ -477,7 +490,24 @@
         .attr("x1", (l) => l.source.x).attr("y1", (l) => l.source.y).attr("x2", (l) => l.target.x).attr("y2", (l) => l.target.y);
       const ordered = d3.sort(S.nodes, (n) => ({ report: 0, piece: 1, outlet: 2, story: 3 }[n.type]));
       nodeSel = scene.append("g").selectAll("circle").data(ordered, (n) => n.id).join("circle")
-        .attr("class", "pnt-node").attr("cx", (n) => n.x).attr("cy", (n) => n.y).attr("r", 0).style("fill", (n) => COL[n.type]);
+        .attr("class", (n) => "pnt-node" + (FACES && (n.img || n.logo) ? (n.logo ? " pnt-pic pnt-logo" : " pnt-pic") : "")).attr("cx", (n) => n.x).attr("cy", (n) => n.y).attr("r", 0).style("fill", (n) => COL[n.type]);
+      if (FACES) {
+        const defs = svg.append("defs"), made = new Set();
+        const pat = (key, href, logo) => {
+          const id = "pat-" + key.replace(/[^a-z0-9]/gi, "");
+          if (!made.has(id)) {
+            made.add(id);
+            const pt = defs.append("pattern").attr("id", id).attr("patternContentUnits", "objectBoundingBox").attr("width", 1).attr("height", 1);
+            pt.append("rect").attr("width", 1).attr("height", 1).attr("fill", "#fff");
+            if (logo) pt.append("image").attr("href", href).attr("x", 0.14).attr("y", 0.14).attr("width", 0.72).attr("height", 0.72).attr("preserveAspectRatio", "xMidYMid meet");
+            else pt.append("image").attr("href", href).attr("width", 1).attr("height", 1).attr("preserveAspectRatio", "xMidYMin slice").attr("filter", "url(#pnt-grey)");
+          }
+          return `url(#${id})`;
+        };
+        defs.append("filter").attr("id", "pnt-grey").append("feColorMatrix").attr("type", "saturate").attr("values", 0);
+        nodeSel.filter((n) => n.type === "outlet" && n.logo).style("fill", (n) => pat("o" + n.logo, `assets/logos-sm/${n.logo}.png`, true));
+        nodeSel.filter((n) => n.type === "piece" && n.img).style("fill", (n) => pat("p" + n.img, n.img, false));
+      }
       annotate();
       fit(zg);
       if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fit(zg));
@@ -847,6 +877,7 @@
     if (!window.d3 || !window.PreambleFeed) { $(".pnt-map").innerHTML = '<p class="pnt-err">The tracker could not load. Please refresh the page.</p>'; return; }
     PreambleFeed.load().then((D) => {
       build(D); layout(); draw(); legend(); controls();
+      document.querySelectorAll(".pnt-view a").forEach((a) => { if ((a.dataset.v === "faces") === FACES) a.setAttribute("aria-current", "true"); });
       S.cur = S.days.length - 1; // idle: full, at the latest day
       { const t = parse(S.days[S.cur]); $("#ed-updated").textContent = `Updated ${t.getUTCDate()} ${MON[t.getUTCMonth()]} ${t.getUTCFullYear()}`; }
       render(true); feedTo(S.cur);
