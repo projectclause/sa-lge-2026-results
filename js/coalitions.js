@@ -71,6 +71,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
       <button type="button" class="pl-how-x" aria-label="Close">×</button>
       <div class="pl-how-new" hidden><p class="pl-how-h">New</p><p>Published a piece on the coalition talks today. The tag clears at midnight, South African time.</p></div>
       <div class="pl-how-yt" hidden><p class="pl-how-h">YouTube views</p><p class="pl-how-ytt"></p></div>
+      <div class="pl-how-intl" hidden><p class="pl-how-h">International</p><p>Reported by a news outlet based outside South Africa, such as Reuters, the BBC or The New York Times.</p></div>
       <div class="pl-how-pb" hidden><p class="pl-how-h">Public Broadcaster</p><p>South African Broadcasting Corporation (<a href="https://www.sabc.co.za/sabc/about-us/" target="_blank" rel="noopener">SABC</a>) is South Africa's national public broadcaster.</p></div>
       <div class="pl-how-c">
       <p class="pl-how-h">How we rank voices</p>
@@ -91,13 +92,14 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
     const open = (el) => {
       if (from === el) return close();
       from = el; el.setAttribute("aria-expanded", "true"); box.hidden = false;
-      const note = el.dataset.note, pb = note === "pb", nw = note === "new", yt = note === "yt";
-      box.querySelector(".pl-how-pb").hidden = !pb; box.querySelector(".pl-how-new").hidden = !nw; box.querySelector(".pl-how-yt").hidden = !yt; box.querySelector(".pl-how-c").hidden = pb || nw || yt;
+      const note = el.dataset.note, pb = note === "pb", nw = note === "new", yt = note === "yt", it = note === "intl";
+      box.querySelector(".pl-how-intl").hidden = !it;
+      box.querySelector(".pl-how-pb").hidden = !pb; box.querySelector(".pl-how-new").hidden = !nw; box.querySelector(".pl-how-yt").hidden = !yt; box.querySelector(".pl-how-c").hidden = pb || nw || yt || it;
       if (yt) { const Y = D.youtube_tv || {}, c = Y.checked ? new Date(Y.checked) : null, u = Y.updated;
         const t = c ? c.toLocaleString("en-ZA", { timeZone: "Africa/Johannesburg", day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit", hour12: false }) + " SAST"
           : u ? new Date(u + "T12:00:00Z").toLocaleDateString("en-ZA", { day: "numeric", month: "long", year: "numeric" }) : "";
         box.querySelector(".pl-how-ytt").textContent = `YouTube reaches roughly 25 million adults on mobile in South Africa (with an additional 8 million via Connected TV), and around 25.3 million users overall. Last updated ${t}. Views on the channel’s videos posted in the 7 days before then, from YouTube’s public channel feed, checked every hour. Channels that post more than 15 videos a week show at least this many.`; }
-      box.setAttribute("aria-label", pb ? "About the public broadcaster" : nw ? "About the New tag" : yt ? "About the YouTube views" : "How we rank voices");
+      box.setAttribute("aria-label", it ? "About international outlets" : pb ? "About the public broadcaster" : nw ? "About the New tag" : yt ? "About the YouTube views" : "How we rank voices");
       const phone = matchMedia("(max-width: 720px)").matches; bg.hidden = !phone;
       box.classList.toggle("sheet", phone);
       if (!phone) {
@@ -328,7 +330,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
         <section class="pl-tl"><h2>How it came to this</h2><ol>${tl.slice(0, SHOW).join("")}</ol>${tl.length > SHOW ? `<ol class="pl-tl-more" hidden>${tl.slice(SHOW).join("")}</ol><button type="button" class="pl-more">Show the full timeline</button>` : ""}</section>
         ${e.sec.map(([t, p]) => `<section class="pl-body"><h2>${esc(t)}</h2><p>${esc(p)}</p></section>`).join("")}
 <section class="pl-sec pl-cov"><h3 class="pl-sh">Coverage <span class="pl-covn">${grouped(e).length} reports · ${outletsOf(e).length} outlets</span></h3>
-  ${grouped(e).map((a) => `<a class="pl-art" href="${esc(a.url)}" target="_blank" rel="noopener"><span class="pl-am2"><b>${esc(a.src)}</b>${a.intl ? '<i class="pl-intl">International</i>' : ""}<time>${day(a.d)}</time></span><span class="pl-ah">${esc(a.h)}</span>${a.also.length ? `<span class="pl-also">Also carried by ${esc(and(a.also.map((x) => x.src)))}</span>` : ""}</a>`).join("")}
+  ${grouped(e).map((a) => `<a class="pl-art" href="${esc(a.url)}" target="_blank" rel="noopener"><span class="pl-am2"><b>${esc(a.src)}</b>${a.intl ? '<span class="pl-intlw"><i class="pl-intl">International</i><span class="pl-i" data-note="intl" role="button" tabindex="0" aria-label="About international outlets" aria-haspopup="dialog">i</span></span>' : ""}<time>${day(a.d)}</time></span><span class="pl-ah">${esc(a.h)}</span>${a.also.length ? `<span class="pl-also">Also carried by ${esc(and(a.also.map((x) => x.src)))}</span>` : ""}</a>`).join("")}
 </section>
         <section class="pl-sec pl-says"><h3 class="pl-sh">What they are saying <button type="button" class="pl-xall" aria-expanded="false">Expand all</button></h3>
           ${R.top.map(([k, p]) => sayCard(e, I, k, p, true)).join("")}
@@ -465,7 +467,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
         <section class="pl-brief"><h2>In brief</h2><ul>${(t.brief || []).map((b) => `<li>${esc(b)}</li>`).join("")}</ul></section>
         ${(t.sec || []).map(([h, p]) => `<section class="pl-body"><h2>${esc(h)}</h2><p>${esc(p)}</p></section>`).join("")}
         <section class="pl-sec pl-cov"><h3 class="pl-sh">Coverage <span class="pl-covn">${I.length} reports · ${outs(I).length} outlets</span></h3>
-          ${I.map((p) => `<a class="pl-art" href="${esc(p.url)}" target="_blank" rel="noopener"><span class="pl-am2"><b>${esc(p.src)}</b><i class="pl-intl">International</i>${lang(p)}<time>${day(p.d)}</time>${flag(p)}${p.pay ? '<i class="pl-pay">Subscribers</i>' : ""}</span><span class="pl-ah">${esc(p.h)}</span>${trs(p)}</a>`).join("")}
+          ${I.map((p) => `<a class="pl-art" href="${esc(p.url)}" target="_blank" rel="noopener"><span class="pl-am2"><b>${esc(p.src)}</b><span class="pl-intlw"><i class="pl-intl">International</i><span class="pl-i" data-note="intl" role="button" tabindex="0" aria-label="About international outlets" aria-haspopup="dialog">i</span></span>${lang(p)}<time>${day(p.d)}</time>${flag(p)}${p.pay ? '<i class="pl-pay">Subscribers</i>' : ""}</span><span class="pl-ah">${esc(p.h)}</span>${trs(p)}</a>`).join("")}
         </section>
         ${ks.length ? `<section class="pl-sec pl-says"><h3 class="pl-sh">What they are saying <button type="button" class="pl-xall" aria-expanded="false">Expand all</button></h3>
           ${top.map((k) => says(k, true)).join("")}
