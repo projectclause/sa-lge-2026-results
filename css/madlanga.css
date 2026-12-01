@@ -128,3 +128,5 @@
 .mx-tlb::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); }
 .mx-tlall .mx-tlb::after { transform: rotate(-135deg) translate(-2px, -1px); }
 @media (hover: hover) { .mx-tlb:hover { border-color: #121212; } }
+/* "2 hours ago" in red, like the "Latest" lines elsewhere */
+.mc-rep time { color: #d0021b; font-weight: 600; }
