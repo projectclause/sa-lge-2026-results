@@ -62,12 +62,14 @@ window.INITIALS = (id) => String(id).split(/\s+/).filter((w) => !/^(of|the|for|a
   });
   window.SHARE.panel = natShare;
   // breaking news: when set, this headline leads the home page whichever council is showing
-  let BREAKING = ["Voting underway", "across metros in South Africa", "The ANC’s Mziyanda Mketsu has been elected Mayor of Ekurhuleni, and MK’s Mxolisi Phakathi Mayor of eThekwini with the ANC’s support. Johannesburg’s council meets today, Friday 27 November, to elect its mayor. The DA’s Retief Odendaal has been elected Mayor of Nelson Mandela Bay, and ActionSA’s Nasiphi Moya was re-elected Mayor of Tshwane on Thursday. <a href=\"coalitions.html\">Follow it in the Coalitions Tracker →</a>"];
+  // 1 December: the metro mayors name their mayoral committees (reports listed in the Mayors Tracker and the Coalitions Tracker)
+  const COMMITTEES = ["Mayors across metros", "select their committees", "Herman Mashaba named Johannesburg’s mayoral committee on Monday, 30 November, and EWN reports the full committee is set to begin work after an ActionSA-ANC breakthrough, though the ANC accuses him of sidelining coalition partners. Tshwane’s Nasiphi Moya is set to unveil her mayoral committee, IOL and eNCA report, and News24 reports a ten-seat, four-party executive committee in eThekwini. In Cape Town, Geordin Hill-Lewis named an 11-member mayoral committee on 27 November."];
+  let BREAKING = COMMITTEES;
   // when Mashaba is confirmed elected (js/elected.js), "Mashaba Makes History" leads the home page
   let JHB_NOW = null;
   if (window.ELECTED_READY) window.ELECTED_READY.then((e) => {
     if (!(e.JHB && e.JHB.elected) || !window.ELECTED_TEXT) return;
-    const t = window.ELECTED_TEXT.JHB(e.JHB); BREAKING = t.breaking; JHB_NOW = t.headline; putBreaking();
+    const t = window.ELECTED_TEXT.JHB(e.JHB); BREAKING = COMMITTEES; JHB_NOW = t.headline; putBreaking();
   });
   function putBreaking() {
     const el = document.querySelector(".rs-headline"); el.hidden = !BREAKING;
