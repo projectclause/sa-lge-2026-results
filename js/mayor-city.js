@@ -20,7 +20,41 @@
   const plogo = (p) => (PL[p] ? `<img class="mk-plogo" src="assets/logos-sm/${PL[p]}.png" alt="">` : "");
   const get = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
 
-  Promise.all([get("data/mayco.json"), get("data/mayors-tracker.json")]).then(([M, D]) => {
+  const agoT = (iso) => { const h = (Date.now() - Date.parse(iso)) / 36e5; return h < 1 ? "under an hour ago" : h < 24 ? `${Math.floor(h)} hour${Math.floor(h) === 1 ? "" : "s"} ago` : ago(iso.slice(0, 10)); };
+  // the headline must be about this city's mayor or council
+  const CITY = { jhb: /Mashaba|Joburg|Johannesburg/i, cpt: /Hill-Lewis|Cape Town/i, tsh: /Moya|Tshwane/i, eku: /Mketsu|Ekurhuleni/i, eth: /Phakathi|eThekwini|Durban/i, nma: /Odendaal|Nelson Mandela Bay/i, buf: /Faku|Buffalo City/i, man: /Nikelo|Mangaung/i };
+  // Voices: the Mayors Tracker voices with articles about this city, in the Coalitions Tracker's tabs
+  function voices(D, F, K) {
+    const re = CITY[K]; if (!re) return "";
+    const J = (F && F.journalists) || {}, yt = new Set(((F && F.youtube_tv) || {}).order || []);
+    const list = (D.voices || []).map((v) => ({ ...v, arts: (v.arts || []).filter((a) => re.test(a.h)) })).filter((v) => v.arts.length)
+      .map((v) => ({ ...v, last: v.arts.map((a) => a.t).sort().pop(), latest: v.arts.slice().sort((a, b) => b.t.localeCompare(a.t))[0] }))
+      .sort((a, b) => b.arts.length - a.arts.length || b.last.localeCompare(a.last));
+    const beat = (v) => { const j = J[v.k] || {}; return v.scope === "International" ? "intl" : j.pb ? "pb" : yt.has(v.k) ? "yt" : j.beat === "analysis" ? "analysis" : "reporting"; };
+    const T = [["analysis", "Analysis &amp; commentary"], ["reporting", "Reporting"], ["pb", "Public Broadcaster"], ["yt", "YouTube TV"]]
+      .map(([b, l]) => [b, l, list.filter((v) => beat(v) === b)]).filter((t) => t[2].length);
+    const intl = list.filter((v) => beat(v) === "intl");
+    if (!T.length && !intl.length) return "";
+    const cov = (rs) => `<ul class="pr-cov">${rs.map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="pr-meta"><b class="pr-src">${esc(r.src)}</b><time>${day(r.t.slice(0, 10))}</time></span><span class="pr-h">${esc(r.h)}</span></a></li>`).join("")}</ul>`;
+    const vcard = (v) => {
+      const card = `${face(v)}<span><b class="pr-vnm">${esc(v.n)}${v.logo ? `<img class="pr-vlogo" src="assets/logos-sm/${esc(v.logo)}.png" alt="${esc(v.o)}" title="${esc(v.o)}">` : ""}</b><span>${esc(v.o || v.role)}</span><i class="pl-vlast pr-last">Latest ${agoT(v.last)}</i><span class="pr-vh">${esc(v.latest.h)}</span></span><em class="pr-cnt" title="Articles about the city">${v.arts.length}</em>`;
+      return `<details class="pr-vdet"><summary class="pr-voice">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(v.arts.slice().sort((a, b) => b.t.localeCompare(a.t)))}</details>`;
+    };
+    const none = (w) => `<p class="mk-vnone">No ${w} articles about the city from the voices we follow this week.</p>`;
+    return `<section class="pl-sec pr-voices mk-voices"><h3 class="pl-sh">Voices</h3>
+      <div class="mk-sc" role="tablist" aria-label="Voices"><button type="button" role="tab" data-sc="sa" aria-selected="true">South Africa</button><button type="button" role="tab" data-sc="intl" aria-selected="false">International</button></div>
+      <div class="mk-scp" data-sc="sa">
+        <p class="pl-gsub">Journalists and commentators · most articles about the city first</p>
+        ${T.length ? `<div class="pl-vtabs" role="tablist">${T.map(([b, l, vs], i) => `<button type="button" role="tab" data-beat="${b}" aria-selected="${i === 0}">${l} <i>${vs.length}</i></button>`).join("")}</div>
+        ${T.map(([b, , vs], i) => `<div class="pl-beat mk-beat" data-beat="${b}"${i ? " hidden" : ""}><div class="pr-vgrid">${vs.map(vcard).join("")}</div></div>`).join("")}` : none("South African")}
+      </div>
+      <div class="mk-scp" data-sc="intl" hidden>
+        <p class="pl-gsub">Foreign correspondents and international outlets · most articles about the city first</p>
+        ${intl.length ? `<div class="pr-vgrid">${intl.map(vcard).join("")}</div>` : none("international")}
+      </div></section>`;
+  }
+
+  Promise.all([get("data/mayco.json"), get("data/mayors-tracker.json"), get("data/coalition-feed.json").catch(() => null)]).then(([M, D, F]) => {
     const C = (M.cities || {})[K], mayor = (D.mayors || []).find((x) => x.k === K);
     if (!C || !mayor) { root.innerHTML = '<p class="po-note">This city’s page is not ready yet.</p>'; return; }
 
@@ -48,7 +82,18 @@
         ${C.note ? `<p class="mk-note">${esc(C.note)}</p>` : ""}
         <div class="pr-people mk-people">${C.members.map(member).join("")}${(C.vacant || []).map(vacant).join("")}</div>
       </section>
+      ${voices(D, F, K)}
       ${reps.length ? `<section class="pl-sec"><h3 class="pl-sh">Reports on the committee <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps)}</section>` : ""}
       ${about.length ? `<section class="pl-sec"><h3 class="pl-sh">Reports on the mayor <span class="pl-covn">${about.length}, newest first</span></h3>${cov(about)}</section>` : ""}`;
+    root.querySelectorAll(".mk-sc button").forEach((b) => b.addEventListener("click", () => {
+      const sec = b.closest(".mk-voices");
+      sec.querySelectorAll(".mk-sc button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+      sec.querySelectorAll(".mk-scp").forEach((x) => { x.hidden = x.dataset.sc !== b.dataset.sc; });
+    }));
+    root.querySelectorAll(".mk-voices .pl-vtabs button").forEach((b) => b.addEventListener("click", () => {
+      const sec = b.closest(".mk-voices");
+      sec.querySelectorAll(".pl-vtabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+      sec.querySelectorAll(".mk-beat").forEach((x) => { x.hidden = x.dataset.beat !== b.dataset.beat; });
+    }));
   }).catch(() => { root.innerHTML = '<p class="po-note">The page could not load. Please refresh.</p>'; });
 })();
