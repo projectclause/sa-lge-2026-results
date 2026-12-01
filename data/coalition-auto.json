@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-01",
-    "time": "17:21"
+    "time": "20:03"
   },
   "items": [
     {
@@ -2788,6 +2788,42 @@
       "src": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU44SFFIclhLUHZOMDJodlZPcjZDNjZTZEJZS1lxbzJRZzFVT21SRml0TUgzbjBDTmVPMWJ1Y19VSkdKWlJjLUtFeWxIZk9oYWtGbUR6UW1GcjV1cTFWZUxqbDhSMWp3RjJuRVEwbDhYdmFSbDNTMml6dkJsSlprX0lKd3hhc2p5NDhkMHo4MnpxS2I5Z2lLRlJNMzhzWWlOcFU1dDAzUXRYNjRzaXprSS1oTQ?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-37d28e572b",
+      "j": "zizipho",
+      "d": "2026-12-01",
+      "kind": "Video",
+      "place": "Tshwane",
+      "h": "Why are people angry at EFF Deputy Mayor??🚨🚨",
+      "s": "A Simple Politics video asks why people are angry at Tshwane's EFF deputy mayor and looks at the executive mayor and deputy mayor working together.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=hZ62pcW6MWY",
+      "auto": true
+    },
+    {
+      "id": "a-2ce0283504",
+      "j": "phakathi",
+      "d": "2026-12-01",
+      "kind": "Video",
+      "place": "eThekwini",
+      "h": "WATCH: eThekwini mayor warns Southern Aqueduct will not end water crisis",
+      "s": "The Mercury reports eThekwini mayor Mxolisi Phakathi warns the Southern Aqueduct will not end the city's water crisis.",
+      "src": "The Mercury.co.za",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSNEVIV1RBTVk5TEQ5M2RHaVF3YXJwZkhKYW1HREZTX0lYa29wRGNLSDZBVXhGZmNYaVhidEJFS2hkWlNXVUZfdFRNM24wZWhTTExKV2ZLMTBObjBFNVNHYmQ1bFBBdw?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-4a965f3438",
+      "j": "otsile",
+      "d": "2026-12-01",
+      "kind": "Video",
+      "place": "Johannesburg",
+      "h": "Mayor Mashaba hits ground running as ANC drags feet",
+      "s": "Otsile Nkadimeng analyses Mashaba's MMC team, whose ANC members were not announced pending internal verification, and the ANC Joburg region's complaints about how Mashaba has acted.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=X1L85EdIjtk",
+      "auto": true
     }
   ],
   "attach": {
@@ -2908,7 +2944,8 @@
       "a-2311b0d140",
       "a-5b66d96268",
       "a-80e0d4a4c1",
-      "a-427ed9daba"
+      "a-427ed9daba",
+      "a-37d28e572b"
     ],
     "grand-deal": [
       "a-4aa7f8b650",
@@ -5684,7 +5721,8 @@
         "a-c2be8151d9",
         "a-adcba6279b",
         "a-7b90f9bb94",
-        "a-1391012d56"
+        "a-1391012d56",
+        "a-2ce0283504"
       ],
       "coverage": [
         {
@@ -6808,14 +6846,14 @@
     {
       "cat": "Eastern Cape",
       "place": "Buffalo City and Nelson Mandela Bay",
-      "h": "Faku returns in Buffalo City with the EFF as the DA's Retief Odendaal returns as Nelson Mandela Bay mayor",
-      "dek": "Princess Faku was re-elected Buffalo City mayor, beating the UDM's Nqabayomzi Kwankwa, and EWN, Algoa FM, SABC News and Townpress Newspaper report Kwankwa has since resigned as a councillor, with several saying he is returning to Parliament. In Nelson Mandela Bay, IOL, EWN, News24, Daily Maverick and Algoa FM report the DA's Retief Odendaal has reclaimed the mayoralty in a multiparty coalition deal, and The Herald reports Lobishe says a 'black caucus' will work to unseat the DA-led coalition.",
+      "h": "Faku returns in Buffalo City with the EFF as the DA's Retief Odendaal returns as Nelson Mandela Bay mayor and names his team",
+      "dek": "Princess Faku was re-elected Buffalo City mayor, beating the UDM's Nqabayomzi Kwankwa, and EWN, Algoa FM, SABC News, News24 and Townpress Newspaper report Kwankwa has since left the council, with several saying he is returning to Parliament. In Nelson Mandela Bay, IOL, EWN, News24, Daily Maverick and Algoa FM report the DA's Retief Odendaal has reclaimed the mayoralty in a multiparty coalition deal, and Algoa FM reports he has named a new mayoral committee.",
       "brief": [
         "eNCA, EWN, Briefly News and Journal News Network report Faku was re-elected; BusinessTech and The South African say the ANC joined forces with the EFF to keep control of the metro, and News24 reports ANC divisions over her return.",
-        "EWN, Algoa FM and SABC News report the UDM's Nqabayomzi Kwankwa has resigned as a Buffalo City PR councillor and is returning to Parliament, and Townpress Newspaper reports he quit the council after his mayoral bid failed.",
-        "IOL, EWN, Daily Maverick and Algoa FM report Odendaal was elected Nelson Mandela Bay mayor, HeraldLIVE reports the DA-led coalition survived late lobbying to take the Bay, and Townpress Newspaper reports he has mapped out plans despite tight budgets.",
+        "EWN, Algoa FM, SABC News and News24 report the UDM's Nqabayomzi Kwankwa is returning to Parliament after his failed mayoral bid, and Townpress Newspaper reports he quit the council.",
+        "IOL, EWN, Daily Maverick and Algoa FM report Odendaal was elected Nelson Mandela Bay mayor, HeraldLIVE reports the DA-led coalition survived late lobbying, and Algoa FM reports he has named a new mayoral committee to tackle the metro's challenges.",
         "News24 says the DA will govern with the FF Plus, UDM, ActionSA and PAC, after earlier reporting the vote was blocked by an ANC-led filibuster.",
-        "IOL reports Mbalula blamed ANC infighting for the party's defeat in Nelson Mandela Bay, The Herald reports Lobishe says a 'black caucus' will work to unseat the DA-led coalition, and Geordin Hill-Lewis welcomed Odendaal's election."
+        "IOL reports Mbalula blamed ANC infighting for the party's defeat in Nelson Mandela Bay, and The Herald reports Lobishe says a 'black caucus' will work to unseat the DA-led coalition."
       ],
       "auto": true,
       "id": "eastern-cape-metros",
@@ -7196,6 +7234,18 @@
           "h": "Faku Secured Re-election as Buffalo City Mayor",
           "d": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNamt3dHZPZTU5NXRjVGFfcDdmNFVKUF9sa0RmSTBZbGNVWVlOcURaSDY3RjRkOWFlMkdBblJpai1lVnNXVlpZWDZsUDdMQkFHa2VFcUFNNks5VXV6LU9WYWFMLTh5cmFVcHdmc0RpZTdpazlJTGlaUGt0YVlzdnZpRmw5QQ?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "UDM’s Nqabayomzi Kwankwa to return to Parliament after failed mayoral bid in Buffalo City",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWRyZmNWQlJTVEV1eElXV0pDMVhUbmxDbUNTQnBiV1NvNlRCNW5YSWxfNVUya2sxVjl2SUpaWnpEZk9Ebjc0RTYzV1ZyWnJXZ1hfMXZ4RDBrbWR0Z1ZxMEFwUklQeGdBeGMwY1NnR0lqN0tBRGJnVHVRclRlNUxKSjE1TThOVm9LNmo0REl2Z2MwQXFFU0xHQlo3U3ctRXNkU0dDMXYtV0NZYlFpZDFDcDJFUmY0TGlPc1g3OXZpckJfOFpIb2hoTEpFc1NvVHc?oc=5"
+        },
+        {
+          "src": "Algoa FM",
+          "h": "Odendaal names new Mayoral Committee to tackle metro’s challenges",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWngtYVMwMlFSOGttTXNEdnhFWnhKUzFTY29GM0dJSjl4emgtMnhVZXlYT3BwREVYM0hmclQ3YlY1d2trcVVsT29SVEFKZXBDR0Q3QWV6MEpoUzQ5eVBwUkloYmtXSlhjYzhCM19zbzlvcy1qUXVzRG1hV3BYRjdXcXhPNlllbGppUnlmMFNmZkNtQ2NaU1R2ZkFxWWlpT0sxZVE?oc=5"
         }
       ],
       "sec": [
@@ -7456,6 +7506,12 @@
           "h": "Malema wins interim interdict restricting Zille’s claims over Mashaba-era Joburg",
           "d": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQW1YQ0pIdHE3bXk3R2ItTjhUQ1dYaU5oSVQtV3ktTVcteHVJc0s3MWtIemY1U0MxWHNrbUpqeU1wSnNVTWdjN3ZBQVZOdndwM1VHOHNhcjdUX0htSkhEU1dxN3laNjBqSFlLMEhIMnFacjZLWldYeV90ZkR5Vm5STER2b1hnbHZEeWlIakpONDFjUjJBd1kxdlFRbGd4NmZkOGdxSVZOcnlfSXBINmNJSlRWdnAxMXBNUnA0RldfQXI1N21WQmpN?oc=5"
+        },
+        {
+          "src": "The South African Star",
+          "h": "Malema secures interim interdict as Zille reignites Joburg influence row",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51ZkxNaDJHOFFJTU1oOWF6MTlZNFZTZml6X2tpVmstYzNodlZNQzVuV3pBaUxyM0Y2bm9EOGZpY2FXVXlWLTVodVhFeU1RNHRiVVBVMmZpTkFISE01bEJYVExrQQ?oc=5"
         }
       ],
       "sec": [
@@ -9183,14 +9239,14 @@
     {
       "cat": "Johannesburg",
       "place": "Johannesburg",
-      "h": "Mashaba's mayoral committee picks spark an early clash with the ANC",
-      "dek": "TimesLIVE, eNCA, EWN, Business Day, IOL, The Star and others report Johannesburg mayor Herman Mashaba has announced his mayoral committee, and EWN reports the full committee is set to begin work after an ActionSA-ANC breakthrough. News24, EWN, IOL, the Sowetan, Townpress Newspaper and others report the ANC has hit back, accusing him of sidelining partners, skipping consultation and changing city departments, while Bloomberg reports he has vowed urgent interventions on power and finances.",
+      "h": "Mashaba completes his Joburg mayoral committee amid an early clash with the ANC",
+      "dek": "eNCA and News24 report Johannesburg mayor Herman Mashaba's mayoral committee is now complete, with the last MMCs named after an ActionSA-ANC breakthrough. News24, EWN, IOL, the Sowetan, Daily Sun and others report the ANC has hit back, accusing him of sidelining partners, skipping consultation and changing city departments, while Bloomberg and African Insider report he is pressing on power, water and finances.",
       "brief": [
-        "TimesLIVE, eNCA, Business Day, IOL, the Sowetan, the Mail & Guardian and The Star report Mashaba has announced his mayoral committee; IOL, News24 and 2oceansvibe News report he named seven of 10 MMCs with three ANC seats still empty, and The Star reports the ANC is set to take the finance MMC post.",
-        "EWN reports the full Joburg mayoral committee is set to begin work after an ActionSA-ANC breakthrough, and Y World reports a political expert says Mashaba was right to proceed with the appointments.",
-        "News24 reports the ANC has fired back over his MMC list; EWN, Business Day, the Sowetan, Inside Metros and others report the ANC accuses him of undermining coalition partners, IOL reports it accuses him of breaching coalition agreements, and Central News South Africa and Townpress Newspaper report it is challenging his changes to city departments.",
-        "The Citizen and others report Mashaba's changes have sparked tension between coalition partners, and Daily Maverick reports he has handed Joburg's purse strings to the ANC; Sunday World reports MK's Bongani Baloyi has secured a critical portfolio.",
-        "Bloomberg reports Mashaba has vowed urgent interventions on power and finances, News24 reports his first audit finding is that Joburg again owes Eskom billions and that the city's credit rating has been downgraded, and eNCA and SABC News report he warned his team against corruption and laziness."
+        "TimesLIVE, eNCA, Business Day, IOL, the Sowetan, the Mail & Guardian and The Star report Mashaba announced his mayoral committee; IOL, News24 and 2oceansvibe News reported he first named seven of 10 MMCs with three ANC seats empty, and The Star reports the ANC is set to take the finance MMC post.",
+        "eNCA reports the committee is now complete and News24 reports the last MMCs have been named, saying the hard part now begins; EWN reports the full committee is set to begin work after an ActionSA-ANC breakthrough.",
+        "News24 reports the ANC has fired back over his MMC list and that the coalition is already clashing; EWN, Business Day, the Sowetan, Daily Sun, Inside Metros and others report ANC criticism of his selection, IOL reports it accuses him of breaching coalition agreements, and Central News South Africa and Townpress Newspaper report it is challenging his changes to city departments.",
+        "The Citizen and others report the changes have sparked tension between partners, Daily Maverick reports he has handed Joburg's purse strings to the ANC, and Sunday World reports MK's Bongani Baloyi has secured a critical portfolio.",
+        "Bloomberg reports Mashaba has vowed urgent interventions on power and finances, African Insider reports he is demanding answers on water and power, and News24 reports his first audit finding is that Joburg again owes Eskom billions; eNCA and SABC News report he warned his team against corruption and laziness."
       ],
       "auto": true,
       "id": "mashaba-first-days",
@@ -9208,7 +9264,8 @@
         "a-65753ecb08",
         "a-1a39f035be",
         "a-90f11b3c77",
-        "a-552a9fa7fb"
+        "a-552a9fa7fb",
+        "a-4a965f3438"
       ],
       "coverage": [
         {
@@ -9774,6 +9831,36 @@
           "h": "ANC challenges Mashaba over changes to Joburg departments",
           "d": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS0xiNncxVjEwRm9FU0ZwNnJRbDNqQkJfbm1aNy1CNjc0UEFySG5ZTjFEWE5SRE5qVFREY004UTdtdTZUYWU5RjNseDdIck1uZVNKaGdQWDRyUm5qa0ZQTXlhTWJlSFRqOVFxb3RsNWoxTGRBMDZpQ3MzeDNwNENxd3RaTHk0OGZXckE?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "Last Joburg MMCs named. Now comes the hard part",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmZRTndJOXFhRnQtSkV2NzREckRmcGo5TThCR3ZJRHl4REJ5Q0NJZFRzVlBhVTFZazgxOVB2ZkR5UlljQm96OTdEa1JENlVoUVQ0eGNsODh6ODgtblR3ek55MDh1Ykd3YldmcjdrRlcwSFFzTGtFUVZsV1RVUl9sclpub0VuSi1DcVZvOUl1NGRqLVJJMTh1TUR6YVZJU19GVmc?oc=5"
+        },
+        {
+          "src": "African Insider",
+          "h": "Joburg’s water and power woes: Mashaba demands answers",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYlhWU3FJV3hVcFhIUERqRXdzRnVjUFBmNmdBZk9acjN6UnZwcVhHVS1Ham9LWDBySmNVbUd6RDlFZmZxTExSNTdjdHBLWTVRNlVkZldmM2laSFl5bU03NjN2VHNDcFFZT2QzbDA5MHNvX1pjbEVBYXJWRWtCT2dBV0Eyc0cyTzVfa3lBYUVBS09mRGItVi10MA?oc=5"
+        },
+        {
+          "src": "eNCA",
+          "h": "Joburg’s Mayoral Committee now complete",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU1dOS2VxSUNLTFNuMlozUm9mLUhiQVdrRy1neWVua1lSVVIwam5HSjFYQWVqYlVoNXdUS2lPMF9zZkNFdk95aWNrQjFvNF9DMTQ5b2lxSDRESndnVWZiSnp0Y2NJa1JnU2xUZmV1enVrUFpKa1BVcHVKRzRMZ0J0eXNn?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "Joburg coalition already clashing; Big fuel relief before holidays: Today’s top 7 stories",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTjBMbG5fSFBQUkFBRjhIbjVNZEFxZjN6REpBT1BUOHVOVUctS3NUSmNMTGpmNDRhUEFRMVRhaXItamNYVi1uYnNOaVVrWlBIaDJOVE1WOEJJdWdZb2JPb0NuYXFoRHVWUVI3S1pObE5KODZPX1VHQktfT1NRYnFNT3N2R3QtSlo0a196NUJBNHFTMG1xdVBwV3NOZ2d5MnFqSWE4ODg2OGNkSXA2RTJIbXIwb3U5V01PbjQ2ZWpTdldPZ1pHU3M2SFZUUC05VWI4Q0xISmFWVQ?oc=5"
+        },
+        {
+          "src": "Daily Sun",
+          "h": "ANC takes swipe at Mashaba MMC selection!",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmFOSW53ZEpLMWktV3JQdGNXSU1oSVYwWTRqVHp2LWZsSU0tbG9WRC1CLVdPeFlIRWcyaEd2ZldoMmg0RXJPY1hmZW5USE5GS05EeHRFTHpnMHJsa0h3RUJWZXFBVUJjUDRpWlJDV2dWMnlnaUhoX1k2OXpFNUh2TEtIZXNXR2NDZ2ROb3k2ckM?oc=5"
         }
       ],
       "sec": [
@@ -9786,11 +9873,12 @@
     {
       "cat": "Tshwane",
       "place": "Tshwane",
-      "h": "Moya prepares to name her Tshwane mayoral committee",
-      "dek": "IOL and Central News South Africa report Tshwane mayor Nasiphi Moya is set to unveil her new mayoral committee after her re-election, with Central News South Africa putting the announcement at 17:00. Pretoria News reports she vaguely addressed water and power outages in a TikTok livestream.",
+      "h": "Moya postpones naming her Tshwane mayoral committee",
+      "dek": "IOL, Jacaranda FM, eNCA and EWN report the City of Tshwane has postponed the announcement of mayor Nasiphi Moya's new mayoral committee, with IOL saying no new date has been set. News24 reports the ANC cites last-minute demands as the reason for the delay.",
       "brief": [
-        "IOL reports Moya is set to unveil her MMCs after her election victory.",
-        "Central News South Africa reports Moya is set to announce her new mayoral committee at 17:00.",
+        "IOL, Jacaranda FM, eNCA and EWN report Tshwane has postponed the announcement of Moya's mayoral committee; IOL says there is no new date in sight.",
+        "News24 reports the ANC cites last-minute demands as Moya postpones the MMC announcement.",
+        "IOL and Central News South Africa had reported Moya was set to unveil her MMCs, with Central News South Africa putting the announcement at 17:00.",
         "Pretoria News reports Moya vaguely addressed water and power outages in a TikTok livestream."
       ],
       "auto": true,
@@ -9816,6 +9904,36 @@
           "h": "Tshwane mayor Moya vaguely addresses water and power outages in TikTok livestream",
           "d": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nLXlRQ0tmSV9adjFWSHlQSkJMTXN4eEJfTlQtN0Z4eG55YThRSW5xU29tNUtjZy1aTDRmU1Z0dzFXOUpFVUJubTZidzdLcVd2TGtOelhJV2dPYlA3MDFWV0xfMmN3RHpsRU8xZzNybXY?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Tshwane postpones mayoral committee announcement, no new date in sight",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejg0TUo4dlhvNDhobmlRVi0xaXBTc1RGXzBILVZQeEVRcXB4MlNvdG8xY0NIYUJvSzRCa3NDWHhCS193c01tMnRfTmlmcThNeHpwcFpjRnVUTl9mZXhOVC1Zd0FJY0RlcHVLamVlWkV2RXEzSlcwajRiSFNERHpPTkVlUXZsX2ppQnZwaDB2SEdpNTl6ZlJpRmFYMXE0MEF4RVZsMllEVFljYk1sQ0xPS3NiVQ?oc=5"
+        },
+        {
+          "src": "Jacaranda FM",
+          "h": "Tshwane postpones mayoral committee announcement",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmtSTmktVjRpLWxDM3BXS3ktbTVacDA0aERpemM5VGFyYmFWREYyNzZfY0FaZVNQclR5TS03OG5VdjlscG13U1NROVY4VUFueklieDJUUE1yNG9pbVJvVmpaeXJpTXFQbXp6RGpvYVpXRnl0REZEeC1wa2JaSXM1a053WlpSVlBzdmMyX2g0ZW0?oc=5"
+        },
+        {
+          "src": "eNCA",
+          "h": "Moya's new Tshwane mayoral team announcement put on ice",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQUo3Ql9kX2lodnM4RU5kMnBIVFJJX2U2Rm4yaldaTVdVaTNobEhlRkpJenlpQ1cxS3hqQ19sOHJkM01HLTZSc25tYlVXYktHMmlDWnZqVDBkc3BHM3Z1MG5UVWg3MGRtaVhZYVBRR1lvQng1QXhsajBKNDE4TFRnMWtRcndHVW50aXJSZkdicUd4ZG8?oc=5"
+        },
+        {
+          "src": "EWN",
+          "h": "City of Tshwane postpones announcement of new mayoral committee",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeDNiaHJzWGM3cXA0LVVWTXdNQzJZNVAzTXRpRHktdExEQWI5cGJlUnNKTmdLMmtVTU5Ed1QwNmlDMGVFeGN3ZWtOUklEd0FiN05OWFIzVnh3ejB5cGswbzN1R1hITWZaYzdfeUVfYkFxX3dCS01KQU5qUkxjTVBMeFgzRktYc1JTZ0x5NFU2c3JyMEZ1dWhLVDJlWU4?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "ANC cites last-minute demands as Moya postpones Tshwane MMC announcement",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQREV1VGtTNmV3MXRUeVgxOE9fajJ2Ql9CZnpnMk9jNzFrZUVxWVc1VTdIcXpFY2duenNjcVBhZ3l2ZTB3eUFsVXFabUtFRXVOanBra19PSks5MS14VDdBem5nTy0xNy1aR0dDRno4NEJRVkgzV3JEWml1X0pETHVSM3dqcXFQRXp0UGVwY0NxX29hNmdtREN1RjgwVTU4VEFBSFhncVRLdVl2T1F4Mmp0UDFlWmZhbWpfZ2c?oc=5"
         }
       ],
       "sec": [
@@ -11511,6 +11629,27 @@
     "b3ba6a6f0dc6",
     "ee07c1fa76db",
     "0537a3e957b9",
-    "abe67cb3a26d"
+    "abe67cb3a26d",
+    "92416f7e2770",
+    "37d28e572be2",
+    "2ce028350417",
+    "4467a4d5cca6",
+    "7a1345e6e01d",
+    "28e2cf2aeafd",
+    "009b38d3db71",
+    "10417912335b",
+    "bfc30d74aa95",
+    "1a8305162cd7",
+    "4a965f343887",
+    "e4fa8b272900",
+    "b410553d0aaf",
+    "e37e19f7dd37",
+    "5af8bc2cf987",
+    "cbdbab4dbd64",
+    "93f326b86e5c",
+    "393ba1db3a66",
+    "e6aa55e3a25f",
+    "70e8f8a4210a",
+    "1920d9f4f439"
   ]
 }
