@@ -287,6 +287,8 @@
     .pnt-view a[aria-current] { background: var(--fg, #121212); color: #fff; }
     .pnt-pic { stroke: #fff; stroke-width: 1.2; }
     .pnt-logo { stroke: #c9ccd2; stroke-width: 1; }
+    .pnt-whole { display: block; margin: 0 0 8px auto; flex: none; padding: 5px 12px; border: 1px solid #d6dae1; border-radius: 999px; background: #fff; font: 600 12.5px "DM Sans", sans-serif; color: #121212; cursor: pointer; white-space: nowrap; }
+    .pnt-legend { align-items: center; }
   </style>
 </head>
 <body class="rs-page pnt-page">
@@ -428,7 +430,19 @@
       const di = {}; days.forEach((d, k) => { di[d] = k; });
       children.forEach((c) => { c.day = di[c.d]; });
       [...stories, ...onodes].forEach((n) => { n.day = d3.min(n.kids, (c) => c.day); n.total = n.kids.length; });
-      const keep = nodes.filter((n) => n.day != null);
+      if (FACES) {
+        // one face per person per story, sized by how many pieces they have on it; later pieces fold into the first
+        const head = {};
+        children.filter((c) => c.type === "piece" && c.img).sort((a, b) => a.day - b.day).forEach((c) => {
+          const k = c.story.id + "|" + c.j;
+          if (head[k]) { head[k].grp.push(c); c.folded = true; c.head = head[k]; } else { head[k] = c; c.grp = [c]; }
+        });
+        Object.values(head).forEach((h) => { h.total = h.grp.length; });
+        // logos for the twelve biggest outlets that have one; the rest stay as dots
+        const big = new Set(d3.sort(onodes.filter((o) => o.logo), (o) => -o.kids.length).slice(0, 12));
+        onodes.forEach((o) => { if (!big.has(o)) o.logo = null; });
+      }
+      const keep = nodes.filter((n) => n.day != null && !n.folded);
       S.J = J; S.days = days; S.nodes = keep; S.links = links.filter((l) => keep.find((n) => n.id === l.source) && keep.find((n) => n.id === l.target));
       S.stories = stories.filter((s) => s.day != null); S.outlets = onodes; S.children = children;
       // per-day numbers: unique pieces (an item in two stories counts once), BIG threshold, surges
@@ -456,13 +470,19 @@
     const LOGOS = new Set(["702", "acdp", "afp", "aic", "aj", "aljazeera", "amm", "anc", "ap", "apc", "asa", "atm", "bbc", "beeld", "biznews", "blackpen", "bloomberg", "bloombergopinion", "bosa", "brenthurst", "briefly", "businessday-black", "businessday", "businesstech", "capetalk", "capetimes", "citizen", "cliffcentral", "cnbcafrica", "da", "dailydispatch", "dailymaverick", "dailysun", "derspiegel", "dw", "eff", "elpais", "enca", "ewn", "faz", "ffp", "financialtimes", "france24", "frankdialogue", "good", "hustlerscorner", "ifp", "ilpost", "ilsole24ore", "infobae", "insidepolitics", "iol", "ipsos", "jacarandafm", "kingdavidstudio", "konradadenauerstiftung", "lesechos", "mailguardian", "markdata", "mercury", "mk", "morningshot", "ncc", "netwerk24", "news24", "newsnote", "newsweek", "newzroomafrika", "nfp", "nos", "pa", "pac", "palatablepolitics", "podcastandchill", "power987", "powerpod", "rapport", "reformatorischdagblad", "reuters", "rfi", "rise", "rivoniacircle", "rossiyskayagazeta", "sabcnews", "sabi", "sacp", "semafor", "smwx", "sowetan", "stateofthenation", "sundaytimes", "sundayworld", "theafricareport", "thecommonsense", "theeconomist", "thenational", "thenewyorktimes-wordmark", "thesouthafrican", "thewashingtonpost", "threebeanies", "timeslive", "uat", "udm", "witness", "youm7"]);
     const logoOf = (name) => { const k = String(name).toLowerCase().replace(/^the\s+/, "").replace(/\.(co\.za|com|org\.za|org)$/, "").replace(/[^a-z0-9]/g, ""); return LOGOS.has(k) ? k : LOGOS.has(k.replace(/news$/, "")) ? k.replace(/news$/, "") : null; };
     const size = FACES
-      ? (n, k) => n.type === "outlet" ? (n.logo ? 13 : 5) + Math.sqrt(k) * 1.2 : n.type === "story" ? 6 + Math.sqrt(k) * 1.5 : n.type === "piece" ? (n.img ? 7 : 4) : 3
+      ? (n, k) => n.type === "outlet" ? (n.logo ? 15 + Math.sqrt(k) * 1.1 : 3 + Math.sqrt(k) * 1.2) : n.type === "story" ? 6 + Math.sqrt(k) * 1.5 : n.type === "piece" ? (n.img ? 6 + Math.sqrt(Math.max(1, k)) * 2.6 : 4) : 3
       : (n, k) => n.type === "outlet" ? 4 + Math.sqrt(k) * 1.6 : n.type === "story" ? 6 + Math.sqrt(k) * 1.5 : n.type === "piece" ? 4 : 3;
 
     function layout() {
-      const R = 170;
+      const R = FACES ? 235 : 170;
       const os = d3.sort(S.outlets, (o) => -o.total);
-      const order = []; for (let s = 0; s < 5; s++) for (let k = s; k < os.length; k += 5) order.push(os[k]);
+      let order = []; for (let s = 0; s < 5; s++) for (let k = s; k < os.length; k += 5) order.push(os[k]);
+      if (FACES) { // spread the logos evenly round the ring, with the dot outlets in between
+        const L = order.filter((o) => o.logo), rest = order.filter((o) => !o.logo), N = order.length, slots = new Array(N);
+        L.forEach((o, i) => { slots[Math.floor((i * N) / L.length)] = o; });
+        let r = 0; for (let i = 0; i < N; i++) if (!slots[i]) slots[i] = rest[r++];
+        order = slots;
+      }
       order.forEach((o, k) => { const a = (k / order.length) * 2 * Math.PI - Math.PI / 2; o.fx = R * Math.cos(a); o.fy = R * Math.sin(a); o.x = o.fx; o.y = o.fy; });
       S.nodes.forEach((n) => { n.full = size(n, n.total || 0); });
       const sim = d3.forceSimulation(S.nodes)
@@ -554,7 +574,7 @@
     function render(animate) {
       const shown = (c) => c.day <= S.cur;
       nodeSel.each(function (n) {
-        const k = n.kids ? n.kids.filter(shown).length : 0;
+        const k = n.kids ? n.kids.filter(shown).length : n.grp ? n.grp.filter(shown).length : 0;
         const r = visible(n) ? size(n, k) : 0;
         const el = d3.select(this);
         const was = +el.attr("r");
@@ -655,6 +675,7 @@
       let h;
       if (n.type === "story") { const k = n.kids.filter(shown); h = `<b>${esc(n.label)}</b><span>Story · ${k.filter((c) => c.type === "piece").length} voice pieces · ${k.filter((c) => c.type === "report").length} reports</span>`; }
       else if (n.type === "outlet") h = `<b>${esc(n.label)}</b><span>Outlet · ${n.kids.filter(shown).length} pieces and reports</span>`;
+      else if (n.type === "piece" && n.grp && n.grp.length > 1) { const g = n.grp.filter(shown), last = g[g.length - 1] || n; h = `<b>${esc(n.who || n.src)}</b><span>${g.length} pieces on this story · latest ${dayMon(last.d)}</span>${esc(last.label)}`; }
       else if (n.type === "piece") h = `<b>${esc(n.who || n.src)}</b><span>${esc(n.src)} · ${dayMon(n.d)}</span>${esc(n.label)}`;
       else h = `<b>${esc(n.src)}</b><span>Report · ${dayMon(n.d)}</span>${esc(n.label)}`;
       t.innerHTML = h; t.hidden = false;
@@ -820,7 +841,7 @@
       let hits = toks.length ? S.children.filter((c) => toks.every((t) => hay(c, true).includes(t))) : [];
       if (!hits.length && toks.length) hits = S.children.filter((c) => toks.some((t) => hay(c, false).includes(t)));
       const on = new Set();
-      hits.forEach((c) => { on.add(c.id); on.add(c.story.id); on.add(c.outlet.id); });
+      hits.forEach((c) => { on.add((c.head || c).id); on.add(c.story.id); on.add(c.outlet.id); });
       scene.classed("pnt-search", true);
       nodeSel.classed("pnt-hit", (n) => on.has(n.id));
       linkSel.classed("pnt-hit", (l) => on.has(l.source.id) && on.has(l.target.id));
@@ -878,6 +899,20 @@
     PreambleFeed.load().then((D) => {
       build(D); layout(); draw(); legend(); controls();
       document.querySelectorAll(".pnt-view a").forEach((a) => { if ((a.dataset.v === "faces") === FACES) a.setAttribute("aria-current", "true"); });
+      if (FACES) {
+        // open zoomed in on the story with the newest piece, so faces and logos can be read
+        const newest = d3.greatest(S.stories, (st) => d3.max(st.kids, (c) => c.d + (c.type === "piece" ? "1" : "0")));
+        const vb = svg.attr("viewBox").split(" ").map(Number), k = PHONE.matches ? 2.6 : 2;
+        const toStory = () => d3.zoomIdentity.translate(vb[0] + vb[2] / 2 - k * newest.x, vb[1] + vb[3] / 2 - k * newest.y).scale(k);
+        svg.call(zoom.transform, toStory());
+        const btn = document.createElement("button"); btn.type = "button"; btn.className = "pnt-whole"; btn.textContent = "Show the whole map";
+        btn.addEventListener("click", () => {
+          const whole = btn.dataset.on !== "1";
+          svg.transition().duration(RM ? 0 : 600).call(zoom.transform, whole ? d3.zoomIdentity : toStory());
+          btn.dataset.on = whole ? "1" : ""; btn.textContent = whole ? "Zoom in on the latest story" : "Show the whole map";
+        });
+        $(".pnt-legend").after(btn);
+      }
       S.cur = S.days.length - 1; // idle: full, at the latest day
       { const t = parse(S.days[S.cur]); $("#ed-updated").textContent = `Updated ${t.getUTCDate()} ${MON[t.getUTCMonth()]} ${t.getUTCFullYear()}`; }
       render(true); feedTo(S.cur);
