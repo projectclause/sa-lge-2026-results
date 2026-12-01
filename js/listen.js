@@ -157,6 +157,8 @@
   if ("speechSynthesis" in window) speechSynthesis.addEventListener && speechSynthesis.addEventListener("voiceschanged", () => {});
   // the tracker redraws its views (story pages open by hash, and refresh while open): pick up new bars as they appear
   new MutationObserver(scan).observe(document.body, { childList: true, subtree: true });
+  // and look again once the page has drawn, for browsers that miss the change (some phones only showed the Save button)
+  scan(); addEventListener("load", scan); setTimeout(scan, 1200); setTimeout(scan, 4000);
   addEventListener("hashchange", () => { if (cur && !document.querySelector(`.ls-bar[data-id="${cur.id}"]`)) { stop(); cur = null; } });
   scan();
 })();
