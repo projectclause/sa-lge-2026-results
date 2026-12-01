@@ -51,10 +51,10 @@
     },
     "eastern-cape-metros": {
       "file": "audio/eastern-cape-metros.mp3",
-      "sec": 105,
-      "hash": "2dcb925f061c",
-      "chars": 1502,
-      "at": "2026-11-30T16:20:21Z"
+      "sec": 111,
+      "hash": "e7df58814462",
+      "chars": 1544,
+      "at": "2026-12-01T12:26:04Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
@@ -65,17 +65,17 @@
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
-      "sec": 87,
-      "hash": "0cccbe8c8b6b",
-      "chars": 1243,
-      "at": "2026-11-29T20:03:20Z"
+      "sec": 95,
+      "hash": "eca0b414dd5f",
+      "chars": 1406,
+      "at": "2026-12-01T12:26:04Z"
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
-      "sec": 149,
-      "hash": "37c314bae584",
-      "chars": 2129,
-      "at": "2026-12-01T06:30:13Z"
+      "sec": 148,
+      "hash": "0316b9070210",
+      "chars": 2114,
+      "at": "2026-12-01T12:26:04Z"
     },
     "gnu": {
       "file": "audio/gnu.mp3",
@@ -149,10 +149,10 @@
     },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
-      "sec": 149,
-      "hash": "5bc5fe86e375",
-      "chars": 2019,
-      "at": "2026-12-01T09:52:33Z"
+      "sec": 141,
+      "hash": "41bd86da8a55",
+      "chars": 1969,
+      "at": "2026-12-01T12:26:04Z"
     },
     "mk": {
       "file": "audio/mk.mp3",
@@ -196,6 +196,13 @@
       "chars": 929,
       "at": "2026-11-28T03:02:04Z"
     },
+    "tshwane-mayoral-committee": {
+      "file": "audio/tshwane-mayoral-committee.mp3",
+      "sec": 44,
+      "hash": "1b0a58c0776b",
+      "chars": 614,
+      "at": "2026-12-01T12:26:04Z"
+    },
     "western-cape": {
       "file": "audio/western-cape.mp3",
       "sec": 102,
@@ -205,7 +212,7 @@
     }
   },
   "month": "2026-12",
-  "used": 20901,
+  "used": 28548,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
