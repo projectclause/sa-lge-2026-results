@@ -312,6 +312,55 @@
     .pnt-plist a span { display: block; font-size: 11.5px; color: var(--muted, #6b6b6b); }
     .pnt-pimg { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; filter: grayscale(1); vertical-align: middle; margin-right: 8px; }
     @media (max-width: 720px) { .pnt-tl li > span { flex-basis: 100%; } .pnt-glob { max-width: none; } }
+    /* ---------- Briefing (top of the page) and Explorer (opens for subscribers) ---------- */
+    .pnt-today { border-top: 0; padding-top: 4px; }
+    .pnt-tl { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .pnt-tl li { display: grid; align-content: start; gap: 4px; padding: 14px; border: 1px solid #e4e4e2; border-radius: 10px; background: #f6f5f2; }
+    .pnt-tl li > span { flex: none; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; }
+    .pnt-tl li > b, .pnt-tl li > button.pnt-go { font-size: 16px; line-height: 1.3; text-decoration: none; }
+    .pnt-tl li > em { color: #d0021b; font-weight: 700; font-size: 13px; }
+    .bf-cols { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 36px; margin-top: 8px; }
+    .bf-sec { margin: 0 0 4px; padding-bottom: 8px; border-bottom: 1px solid var(--fg, #121212); font: 700 12px "DM Sans", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+    .bf-sec2 { margin-top: 22px; }
+    .bf-row { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid #e4e4e2; text-decoration: none; color: inherit; }
+    .bf-row:hover b { text-decoration: underline; text-underline-offset: 3px; }
+    .bf-rk { font-size: 22px; font-weight: 800; color: #bdbdbd; }
+    .bf-rt { display: grid; gap: 3px; min-width: 0; }
+    .bf-rc { display: flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted, #6b6b6b); }
+    .bf-rt b { font-size: 17px; line-height: 1.3; }
+    .bf-rm { font-size: 12.5px; color: var(--muted, #6b6b6b); }
+    .bf-rv { display: grid; justify-items: end; gap: 6px; color: #121212; }
+    .bf-pill { display: inline-flex; padding: 2px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; letter-spacing: 0; text-transform: none; white-space: nowrap; }
+    .bf-pg { background: #e6eefb; color: #1f4fa0; border: 1px solid #9db8e8; }
+    .bf-pn { background: #fdecee; color: #d0021b; border: 1px solid #f3b3bb; }
+    .bf-fc { display: inline-flex; min-height: 22px; }
+    .bf-fc img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; object-position: top; border: 2px solid #fff; filter: grayscale(1); background: #eee; }
+    .bf-fc img + img { margin-left: -7px; }
+    .bf-teaser { position: relative; margin: 26px 0 0; border: 1px solid #e4e4e2; border-radius: 12px; overflow: hidden; min-height: 280px; display: grid; }
+    .bf-teaser img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55; }
+    .bf-tx { position: relative; align-self: end; margin: 16px; padding: 16px; max-width: 420px; background: rgba(255,255,255,.94); border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+    .bf-tk { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .bf-tt { margin: 6px 0 12px; font-size: 14.5px; line-height: 1.45; }
+    .bf-explore { border: 0; border-radius: 999px; background: #121212; color: #fff; font: 700 14.5px "DM Sans", sans-serif; padding: 11px 18px; cursor: pointer; }
+    .bf-explore:hover { background: #333; }
+    .bf-free { margin: 8px 0 0; font-size: 12px; color: var(--muted, #6b6b6b); }
+    .bf-teaser.bf-open .bf-free { display: none; }
+    .bf-side .pnt-trend { margin-top: 0; max-width: none; }
+    .bf-side .pnt-glob { max-width: none; }
+    .bf-side .pnt-feed { display: block; }
+    .bf-x { margin-top: 30px; border-top: 1px solid #121212; padding-top: 6px; }
+    .bf-x.bf-lock { height: 0; margin: 0; padding: 0; border: 0; overflow: hidden; visibility: hidden; }
+    .bf-xh { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; }
+    .bf-xt { margin: 0; font-size: 26px; }
+    .bf-flt { display: flex; flex-wrap: wrap; gap: 8px; }
+    .bf-seg { display: inline-flex; border: 1px solid #d6dae1; border-radius: 999px; overflow: hidden; }
+    .bf-seg button { border: 0; background: #fff; padding: 6px 12px; font: 600 13px "DM Sans", sans-serif; color: var(--muted, #6b6b6b); cursor: pointer; white-space: nowrap; }
+    .bf-seg button[aria-pressed="true"] { background: #121212; color: #fff; }
+    .bf-x .pnt-stage { grid-template-columns: minmax(0, 1fr); }
+    @media (max-width: 900px) { .pnt-tl { grid-template-columns: 1fr 1fr; } .bf-cols { grid-template-columns: 1fr; } }
+    @media (max-width: 620px) { .pnt-tl li { padding: 12px; } .pnt-tl li > b, .pnt-tl li > button.pnt-go { font-size: 14.5px; }
+      .bf-row { grid-template-columns: 22px minmax(0, 1fr); } .bf-rv { grid-column: 2; justify-items: start; grid-auto-flow: column; align-items: center; justify-content: start; gap: 10px; }
+      .bf-rt b { font-size: 15.5px; } .bf-teaser { min-height: 320px; } .bf-tx { margin: 10px; } .bf-flt { width: 100%; overflow-x: auto; flex-wrap: nowrap; } }
   </style>
 </head>
 <body class="rs-page pnt-page">
@@ -329,20 +378,37 @@
 <p class="ed-byline">By <b>Preamble</b> <span class="ed-sep">·</span> <span id="ed-updated"></span></p>
 </header>
     <div class="pnt-in">
+      <p class="pnt-counts">&nbsp;</p>
+    </div>
+    <div class="pnt-in">
+      <section class="pnt-today" aria-label="What changed"><h3 class="pnt-th"></h3><ul class="pnt-tl"></ul></section>
+      <form class="ed-ask" id="ed-ask" role="search" autocomplete="off"><div class="ed-ask-bar"><input class="ed-ask-in" id="ed-ask-in" type="search" placeholder="Search the tracker: who covered the Joburg mayor talks?" aria-label="Search the News Tracker"><button class="ed-ask-go" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></form>
+      <div class="bf-cols">
+        <section class="bf-main" aria-label="Top stories now"><h3 class="bf-sec">Top stories now</h3><div class="bf-top"></div>
+          <div class="bf-teaser"><img src="assets/news-tracker-map.jpg" alt="The News Tracker network map: stories, outlets and the faces of the voices covering them" loading="lazy" width="1200" height="1120">
+            <div class="bf-tx"><p class="bf-tk">Explorer</p><p class="bf-tt">See how every story spread: replay the last two weeks, filter by South African or international coverage, and open any voice’s profile.</p>
+            <button type="button" class="bf-explore">Explore the network map <span aria-hidden="true">→</span></button><p class="bf-free">Free for Preamble subscribers</p></div></div>
+        </section>
+        <aside class="bf-side" aria-label="Voices, international reach and latest coverage">
+          <div class="pnt-trend" aria-label="Trending voices"><h3>TRENDING</h3><div class="pnt-rows"></div></div>
+          <div class="pnt-glob" aria-label="Stories that went global"><h3>WENT GLOBAL</h3><ol class="pnt-gl"></ol></div>
+          <aside class="pnt-feed" aria-label="Latest pieces and reports" aria-live="off"></aside>
+        </aside>
+      </div>
+    </div>
+    <section class="bf-x bf-lock" id="explore" aria-label="Explorer">
+    <div class="pnt-in"><div class="bf-xh"><h2 class="bf-xt">Explorer</h2><div class="bf-flt" role="group" aria-label="Filters"><span class="bf-seg" data-f="from"><button type="button" data-v="0" aria-pressed="false">Today</button><button type="button" data-v="6" aria-pressed="false">7 days</button><button type="button" data-v="all" aria-pressed="true">All</button></span><span class="bf-seg" data-f="scope"><button type="button" data-v="all" aria-pressed="true">All coverage</button><button type="button" data-v="sa" aria-pressed="false">South Africa</button><button type="button" data-v="intl" aria-pressed="false">International</button></span></div></div>
       <div class="pnt-ctrl">
         <button class="pnt-play" type="button" aria-label="Play the timeline"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg><span>Play</span></button>
         <b class="pnt-date" aria-live="off"><span class="pnt-dl">Loading…</span><span class="pnt-ds">Loading…</span></b>
-        <span class="pnt-view" role="group" aria-label="View"><a href="?" data-v="dots">Dots</a><a href="?view=faces" data-v="faces">Faces &amp; logos</a></span>
+        <span class="pnt-view" role="group" aria-label="View"><a href="?#explore" data-v="dots">Dots</a><a href="?view=faces#explore" data-v="faces">Faces &amp; logos</a></span>
       </div>
-      <p class="pnt-counts">&nbsp;</p>
     </div>
     <div class="pnt-bar">
       <div class="pnt-fill"></div><div class="pnt-dot"></div>
       <input class="pnt-range" type="range" min="0" max="0" step="1" value="0" aria-label="Timeline: choose a day">
     </div>
     <div class="pnt-in">
-      <section class="pnt-today" aria-label="What changed"><h3 class="pnt-th"></h3><ul class="pnt-tl"></ul></section>
-      <form class="ed-ask" id="ed-ask" role="search" autocomplete="off"><div class="ed-ask-bar"><input class="ed-ask-in" id="ed-ask-in" type="search" placeholder="Search the tracker: who covered the Joburg mayor talks?" aria-label="Search the News Tracker"><button class="ed-ask-go" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></form>
       <div class="pnt-stage">
         <div class="pnt-mapcol">
           <div class="pnt-legend" role="group" aria-label="Show or hide"></div>
@@ -355,11 +421,11 @@
             <div class="pnt-panel" hidden><button class="pnt-px" type="button" aria-label="Close">×</button><h2></h2><p class="pnt-pd"></p><p class="pnt-pm"></p><p class="pnt-pg"></p><ul class="pnt-plist"></ul><a class="pnt-pa" href="#"></a></div>
           </div>
           <p class="pnt-hint"></p>
-          <div class="pnt-trend" aria-label="Trending voices"><h3>TRENDING</h3><div class="pnt-rows"></div></div>
-          <div class="pnt-glob" aria-label="Stories that went global"><h3>WENT GLOBAL</h3><ol class="pnt-gl"></ol></div>
         </div>
-        <aside class="pnt-feed" aria-label="Latest pieces and reports" aria-live="off"></aside>
       </div>
+    </div>
+    </section>
+    <div class="pnt-in">
       <section class="pnt-results" id="pnt-results" aria-live="polite" hidden></section>
       <p class="ed-source">Source: Preamble Coalitions Tracker, compiled from South African and international news outlets. Each dot is one published piece; lines connect it to its story and its outlet. Updated hourly.</p>
     </div>
@@ -599,10 +665,17 @@
       svg.attr("viewBox", [x0, y0, x1 - x0, y1 - y0].join(" "));
     }
 
-    function visible(n) { return n.day <= S.cur && !S.hidden.has(n.type); }
+    // Explorer filters: a time window ending on the day showing, and South African or international coverage
+    S.from = "all"; S.scope = "all";
+    const inWin = (c) => c.day <= S.cur && (S.from === "all" || c.day >= S.cur - +S.from) && (S.scope === "all" || (S.scope === "intl") === !!c.intl);
+    function visible(n) {
+      if (S.hidden.has(n.type)) return false;
+      if (n.kids) return n.kids.some(inWin);
+      return n.grp ? n.grp.some(inWin) : inWin(n);
+    }
     // set every node and link to the state of day S.cur; nodes that appear now pop in
     function render(animate) {
-      const shown = (c) => c.day <= S.cur;
+      const shown = inWin;
       nodeSel.each(function (n) {
         const k = n.kids ? n.kids.filter(shown).length : n.grp ? n.grp.filter(shown).length : 0;
         const r = visible(n) ? size(n, k) : 0;
@@ -617,7 +690,7 @@
       if (S.focus) mark(S.focus);
       if (annSel) annSel.style("display", (s) => visible(s) ? null : "none")
         .select(".sub").text((s) => { const k = s.kids.filter(shown).length; return `${k} ${k === 1 ? "piece" : "pieces"}`; });
-      counts(); trending(); bar(); global(); today();
+      counts(); trending(); bar(); global(); today(); topStories();
       $(".pnt-dl").textContent = longDate(S.days[S.cur]);
       $(".pnt-ds").textContent = shortDate(S.days[S.cur]);
     }
@@ -753,10 +826,54 @@
     document.addEventListener("click", (e) => {
       const b = e.target.closest(".pnt-go"); if (!b) return;
       e.stopPropagation();
-      if (b.dataset.j) profile(b.dataset.j);
-      else { const s = S.stories.find((x) => x.id === b.dataset.s); if (s) focus(s); }
-      if (b.closest(".pnt-today, .pnt-glob")) $(".pnt-map").scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "center" });
+      const locked = $(".bf-x").classList.contains("bf-lock");
+      if (b.dataset.s && locked) { const s = S.stories.find((x) => x.id === b.dataset.s); if (s) location.href = `coalitions.html#${encodeURIComponent(s.ev)}`; return; }
+      unlock(() => {
+        if (b.dataset.j) profile(b.dataset.j);
+        else { const s = S.stories.find((x) => x.id === b.dataset.s); if (s) focus(s); }
+        $(".pnt-map").scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "center" });
+      });
     });
+
+
+    /* ---------- Briefing: top stories now (as of the day showing) ---------- */
+    function sparkSvg(v) {
+      const w = 120, h = 30, m = d3.max(v) || 1, n = v.length;
+      const pts = v.map((x, i) => `${(i * w / (n - 1)).toFixed(1)},${(h - 3 - (x / m) * (h - 6)).toFixed(1)}`).join(" ");
+      return `<svg class="bf-spk" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="${w}" cy="${(h - 3 - (v[n - 1] / m) * (h - 6)).toFixed(1)}" r="2.8" fill="#d0021b"/></svg>`;
+    }
+    function topStories() {
+      const d = S.cur, from = Math.max(0, d - 13);
+      const rows = S.stories.filter((s) => s.day <= d).map((s) => {
+        const k = s.kids.filter((c) => c.day <= d);
+        const per = d3.rollup(k, (v) => v.length, (c) => c.day);
+        const fv = d3.sort([...d3.rollup(k.filter((c) => c.type === "piece" && c.j && S.J[c.j] && S.J[c.j].img), (v) => v.length, (c) => c.j)], (x) => -x[1]).slice(0, 4).map((x) => S.J[x[0]]);
+        return { s, n: k.length, today: per.get(d) || 0, last: d3.max(k, (c) => c.day), series: d3.range(from, d + 1).map((x) => per.get(x) || 0), fv,
+          first: d3.least(k, (c) => c.day), outs: new Set(k.map((c) => c.src)).size, glob: s.glob && s.glob.day <= d };
+      }).sort((a, b) => b.today - a.today || b.last - a.last || b.n - a.n).slice(0, 6);
+      $(".bf-top").innerHTML = rows.map((r, i) => `<a class="bf-row" href="coalitions.html#${encodeURIComponent(r.s.ev)}">
+        <span class="bf-rk">${i + 1}</span>
+        <span class="bf-rt"><span class="bf-rc">${esc(r.s.cat || r.s.place || "")}${r.glob ? '<span class="bf-pill bf-pg">Went global</span>' : ""}</span><b>${esc(r.s.label)}</b>
+          <span class="bf-rm">${pl2(r.n, "piece or report", "pieces and reports")} · ${pl2(r.outs, "outlet", "outlets")}${r.first ? ` · first by ${esc(r.first.src)}` : ""}</span></span>
+        <span class="bf-rv">${sparkSvg(r.series)}${r.today ? `<span class="bf-pill bf-pn">+${r.today} ${d === S.days.length - 1 ? "today" : "that day"}</span>` : ""}<span class="bf-fc">${r.fv.map((p) => `<img src="${esc(p.img)}" alt="${esc(p.n)}" title="${esc(p.n)}" loading="lazy">`).join("")}</span></span></a>`).join("");
+    }
+    /* ---------- the Explorer opens for subscribers ---------- */
+    function unlock(then) {
+      const go = () => {
+        const x = $(".bf-x"); x.classList.remove("bf-lock"); $(".bf-teaser").classList.add("bf-open");
+        x.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
+        if (then) setTimeout(then, RM ? 0 : 450);
+      };
+      if (!$(".bf-x").classList.contains("bf-lock")) return then && then();
+      if (S.gate) S.gate(go); else go();
+    }
+    $(".bf-explore").addEventListener("click", () => unlock());
+    if (location.hash === "#explore") setTimeout(() => unlock(), 600);
+    document.querySelectorAll(".bf-seg").forEach((g) => g.addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      g.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      S[g.dataset.f] = b.dataset.v; render(false);
+    }));
 
     /* ---------- tooltip, focus panel ---------- */
     function tip(n, el) {
@@ -952,20 +1069,26 @@
     }
     (function ask() {
       const form = $("#ed-ask"), input = $("#ed-ask-in"), modal = $("#ed-sub"), sub = $("#ed-sub-form"), email = $("#ed-sub-email"), msg = $(".ed-sub-msg", sub), qEl = $("#ed-sub-q");
-      let pending = "";
+      let pending = "", after = null;
+      const H = $("#ed-sub-h"), NOTE = $(".ed-sub-note", sub);
+      const words = (explore) => {
+        H.textContent = explore ? "Subscribe to explore the tracker" : "Subscribe to search the tracker";
+        NOTE.textContent = explore ? "Replay how every story spread, filter by South African or international coverage, and open any voice’s profile. It’s free for Preamble subscribers." : "Search every report, column and video in the News Tracker. It’s free for Preamble subscribers.";
+      };
+      S.gate = (fn) => { if (subscribed()) return fn(); after = fn; words(true); open(""); $(".ed-sub-go", sub).textContent = "Subscribe and explore"; };
       const close = () => { modal.hidden = true; document.removeEventListener("keydown", key); input.focus(); };
       const key = (e) => { if (e.key === "Escape") close(); };
       const open = (q) => {
         pending = q;
         qEl.hidden = !q; qEl.textContent = q ? `You searched: “${q}”` : "";
         msg.textContent = ""; msg.className = "ed-sub-msg";
-        const go = $(".ed-sub-go", sub); go.disabled = false; go.textContent = "Subscribe and search";
+        const go = $(".ed-sub-go", sub); go.disabled = false; go.textContent = after ? "Subscribe and explore" : "Subscribe and search";
         modal.hidden = false; document.addEventListener("keydown", key); email.focus();
       };
       form.addEventListener("submit", (e) => {
         e.preventDefault();
         const q = input.value.trim();
-        if (subscribed() && q) runSearch(q); else if (!subscribed()) open(q);
+        if (subscribed() && q) runSearch(q); else if (!subscribed()) { after = null; words(false); open(q); }
       });
       $(".ed-sub-x", sub).addEventListener("click", close);
       $(".ed-sub-back", modal).addEventListener("click", close);
@@ -979,13 +1102,13 @@
           // the site's existing sign-up pipeline (js/signup.js → google-apps-script/signup.gs); the page column marks where it came from
           await PRE.send({ email: v, page: location.pathname + "#search" });
         } catch (err) {
-          go.disabled = false; go.textContent = "Subscribe and search";
+          go.disabled = false; go.textContent = after ? "Subscribe and explore" : "Subscribe and search";
           msg.textContent = "Something went wrong. Please try again."; msg.className = "ed-sub-msg err"; return;
         }
         PRE.remember({ email: v });
         try { localStorage.setItem("pre-signed", "1"); } catch (err) {}
-        msg.textContent = "You’re subscribed. Searching…"; msg.className = "ed-sub-msg";
-        setTimeout(() => { close(); if (pending) { input.value = pending; runSearch(pending); } }, 700);
+        msg.textContent = after ? "You’re subscribed. Opening the Explorer…" : "You’re subscribed. Searching…"; msg.className = "ed-sub-msg";
+        setTimeout(() => { close(); if (after) { const f = after; after = null; f(); } else if (pending) { input.value = pending; runSearch(pending); } }, 700);
       });
     })();
 
