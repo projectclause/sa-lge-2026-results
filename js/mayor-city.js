@@ -109,7 +109,8 @@
         <p class="pl-dek">${esc(story.dek)}</p>
         <p class="pl-src">${fc(leadPeople, "pl-fc", 10)}<span>Reported by ${outletsL} outlet${outletsL === 1 ? "" : "s"} · ${V.length} voice${V.length === 1 ? "" : "s"}</span></p>
         <section class="pl-brief"><h2>In brief</h2><ul class="pr-brief">${story.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul></section>
-      </article>` : ""}
+      </article>
+      <div class="ls-bar ls-lead" data-id="mayor-${esc(K)}" data-url="https://preamble.co.za/${esc(C.page || "mayors-tracker.html")}" data-text="${esc([story.h, story.dek, story.brief.length ? "In brief. " + story.brief.map((b) => (/[.!?…’'"]$/.test(b) ? b : b + ".")).join(" ") : ""].filter(Boolean).join(" \n"))}"><button type="button" class="sv-btn ls-ic" data-id="mayor-${esc(K)}" data-h="${esc(story.h)}" data-cat="${esc(C.city)} · Mayors Tracker" data-href="${esc(C.page || "mayors-tracker.html")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span></span></button></div>` : ""}
       ${tops.length ? `<section class="pl-sec pl-top3"><h3 class="pl-sh">Top stories</h3>
         ${tops.map((e, n) => `<a class="pl-row${n >= 3 ? " mk-x" : ""}" href="coalitions.html#${esc(e.id)}"><span class="pl-rt"><b>${esc(e.h)}</b><span>${esc(e.cat)} · ${day(updE(e))} · ${outletsE(e)} outlets</span></span>${fc(peopleE(e), "pl-fc pl-fc-s", 4)}</a>`).join("")}
         ${tops.length > 3 ? `<button type="button" class="pl-stmore mk-more" aria-expanded="false" data-sel=".pl-top3 .pl-row">Show ${tops.length - 3} more stories</button>` : ""}</section>` : ""}
