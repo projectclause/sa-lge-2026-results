@@ -167,3 +167,9 @@
 .pr-pres img.mk-plogo, .mk-people .pr-pres img.mk-plogo { width: 18px; height: 18px; border-radius: 0; background: none; object-fit: contain; filter: none; flex: none; }
 /* city pages: the mayor leads the committee cards */
 .mk-lead { grid-column: 1 / -1; }
+/* city pages: South Africa | International switch over the voices, as on the Coalitions Tracker */
+.mk-sc { display: flex; justify-content: center; margin: 14px 0 6px; }
+.mk-sc button { flex: 0 1 220px; padding: 10px 14px; border: 0; background: none; font: inherit; font-size: 16px; font-weight: 700; color: var(--muted2); cursor: pointer; }
+.mk-sc button + button { border-left: 1px solid var(--rule2); }
+.mk-sc button[aria-selected="true"] { color: var(--text); }
+.mk-vnone { margin: 12px 0 0; font-size: 14px; color: var(--muted); }

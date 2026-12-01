@@ -22,7 +22,7 @@
   const agoT = (iso) => { const h = (Date.now() - Date.parse(iso)) / 36e5; return h < 1 ? "under an hour ago" : h < 24 ? `${Math.floor(h)} hour${Math.floor(h) === 1 ? "" : "s"} ago` : ago(iso.slice(0, 10)); };
   const get = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
 
-  Promise.all([get("data/mayco.json"), get("data/mayors-tracker.json")]).then(([M, D]) => {
+  Promise.all([get("data/mayco.json"), get("data/mayors-tracker.json"), get("data/coalition-feed.json").catch(() => null)]).then(([M, D, F]) => {
     const C = (M.cities || {})[K], mayor = (D.mayors || []).find((x) => x.k === K);
     if (!C || !mayor) { root.innerHTML = '<p class="po-note">This city’s page is not ready yet.</p>'; return; }
 
@@ -49,10 +49,22 @@
       const card = `${face(v)}<span><b class="pr-vnm">${esc(v.n)}${v.flag ? `<img class="pr-vflag" src="assets/flags/${v.flag[0]}.png" alt="${esc(v.flag[1])}" title="${esc(v.o)} · ${esc(v.flag[1])}">` : ""}${v.logo ? `<img class="pr-vlogo" src="assets/logos-sm/${esc(v.logo)}.png" alt="${esc(v.o)}" title="${esc(v.o)}">` : ""}</b><span>${esc(v.o || v.role)}</span><i class="pl-vlast pr-last">Latest ${agoT(last)}</i><span class="pr-vh">${esc(top.h)}</span></span><em class="pr-cnt" title="Their articles naming the mayor or the city">${arts.length}</em>`;
       return `<details class="pr-vdet"><summary class="pr-voice">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(arts)}</details>`;
     };
-    const vgroup = (title, list) => (list.length ? `<section class="pl-sec pr-voices"><h3 class="pl-sh">${title} <span class="pl-covn">${list.length}</span></h3><div class="pr-vgrid">${list.map((v, i) => (i < 8 ? vcard(v) : vcard(v).replace(/^<details class="/, '<details class="pr-vmore '))).join("")}</div>${list.length > 8 ? `<button type="button" class="pr-vbtn" aria-expanded="false">Show ${list.length - 8} more</button>` : ""}</section>` : "");
     const V = NM.length ? (D.voices || []).map((v) => ({ ...v, mine: (v.arts || []).filter((x) => NM.some((w) => x.h.toLowerCase().includes(w))) })).filter((v) => v.mine.length)
       .sort((a, b) => b.mine.length - a.mine.length || b.mine.map((x) => x.t).sort().pop().localeCompare(a.mine.map((x) => x.t).sort().pop())) : [];
-    const voices = vgroup("Voices · South Africa", V.filter((v) => v.scope !== "International")) + vgroup("Voices · International", V.filter((v) => v.scope === "International"));
+    // tabs as on the Coalitions Tracker, under a South Africa | International switch
+    const JJ = (F && F.journalists) || {}, YT = new Set(((F && F.youtube_tv) || {}).order || []);
+    const beat = (v) => { const j = JJ[v.k] || {}; return j.pb ? "pb" : YT.has(v.k) ? "yt" : j.beat === "analysis" ? "analysis" : "reporting"; };
+    const sa = V.filter((v) => v.scope !== "International"), intl = V.filter((v) => v.scope === "International");
+    const T = [["analysis", "Analysis &amp; commentary"], ["reporting", "Reporting"], ["pb", "Public Broadcaster"], ["yt", "YouTube TV"]]
+      .map(([k, l]) => [k, l, sa.filter((v) => beat(v) === k)]).filter((t) => t[2].length);
+    const none = (w) => `<p class="mk-vnone">No ${w} articles about the city from the voices we follow this week.</p>`;
+    const voices = V.length ? `<section class="pl-sec pr-voices mk-voices"><h3 class="pl-sh">Voices</h3>
+      <div class="mk-sc" role="tablist" aria-label="Voices"><button type="button" role="tab" data-sc="sa" aria-selected="true">South Africa</button><button type="button" role="tab" data-sc="intl" aria-selected="false">International</button></div>
+      <div class="mk-scp" data-sc="sa"><p class="pl-gsub">Journalists and commentators · most articles about the city first</p>
+        ${T.length ? `<div class="pl-vtabs" role="tablist">${T.map(([k, l, vs], i) => `<button type="button" role="tab" data-beat="${k}" aria-selected="${i === 0}">${l} <i>${vs.length}</i></button>`).join("")}</div>
+        ${T.map(([k, , vs], i) => `<div class="pl-beat mk-beat" data-beat="${k}"${i ? " hidden" : ""}><div class="pr-vgrid">${vs.map(vcard).join("")}</div></div>`).join("")}` : none("South African")}</div>
+      <div class="mk-scp" data-sc="intl" hidden><p class="pl-gsub">Foreign correspondents and international outlets · most articles about the city first</p>
+        ${intl.length ? `<div class="pr-vgrid">${intl.map(vcard).join("")}</div>` : none("international")}</div></section>` : "";
     const named = C.members.length, upd = [M.updated, D.updated].sort().pop();
     root.innerHTML = `
       <header class="pl-ed pr-ed">
@@ -68,11 +80,11 @@
       ${voices}
       ${reps.length ? `<section class="pl-sec"><h3 class="pl-sh">Reports on the committee <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps)}</section>` : ""}
       ${about.length ? `<section class="pl-sec"><h3 class="pl-sh">Reports on the mayor <span class="pl-covn">${about.length}, newest first</span></h3>${cov(about)}</section>` : ""}`;
-    // "Show more" under a long list of voices
+    // South Africa | International, then the tabs
     root.addEventListener("click", (e) => {
-      const b = e.target.closest(".pr-vbtn"); if (!b) return;
-      const sec = b.closest(".pr-voices"), open = sec.classList.toggle("pr-vall"), n = sec.querySelectorAll(".pr-vmore").length;
-      b.setAttribute("aria-expanded", open); b.textContent = open ? "Show fewer" : `Show ${n} more`;
+      const sc = e.target.closest(".mk-sc button"), tb = e.target.closest(".mk-voices .pl-vtabs button");
+      if (sc) { const sec = sc.closest(".mk-voices"); sec.querySelectorAll(".mk-sc button").forEach((x) => x.setAttribute("aria-selected", String(x === sc))); sec.querySelectorAll(".mk-scp").forEach((x) => { x.hidden = x.dataset.sc !== sc.dataset.sc; }); }
+      if (tb) { const sec = tb.closest(".mk-scp"); sec.querySelectorAll(".pl-vtabs button").forEach((x) => x.setAttribute("aria-selected", String(x === tb))); sec.querySelectorAll(".mk-beat").forEach((x) => { x.hidden = x.dataset.beat !== tb.dataset.beat; }); }
     });
   }).catch(() => { root.innerHTML = '<p class="po-note">The page could not load. Please refresh.</p>'; });
 })();
