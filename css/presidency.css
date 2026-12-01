@@ -142,7 +142,7 @@
 .my-rail a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
 @media (hover: hover) { .my-rail a:hover b { text-decoration: underline; text-underline-offset: 4px; } }
 .pr-lead[data-st], .pr-story[data-st] { scroll-margin-top: 72px; }
-@media (max-width: 720px) { .my-rail { gap: 20px; padding: 10px 0; } .my-rail img, .my-rail .pr-ini { width: 36px; height: 36px; } .my-rail b { font-size: 15px; } }
+@media (max-width: 720px) { .my-rail { gap: 16px; padding: 7px 0; } .my-rail a { gap: 7px; } .my-rail img, .my-rail .pr-ini { width: 26px; height: 26px; border-radius: 3px; font-size: 11px; } .my-rail b { font-size: 13px; } .my-rail a[aria-current] b { text-decoration-thickness: 1.5px; text-underline-offset: 3px; } }
 .my-rail a[aria-current="page"] img { box-shadow: 0 0 0 2px var(--text); }
 /* City page under the Mayors Tracker (mayors-johannesburg.html): the mayor, then the mayoral committee in square faces */
 .mk-back { margin: 0 0 10px; font-size: 13.5px; font-weight: 700; text-align: left; }
@@ -185,3 +185,4 @@
 .pr-page .pl-row { color: var(--text); text-decoration: none; }
 .pr-page .pl-row .pl-rt > span { color: var(--muted2); }
 .mk-all .pl-stmore { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; margin-top: 12px; padding: 12px; border: 1px solid var(--rule2); background: #fff; color: var(--text); font: 700 14.5px var(--font); cursor: pointer; }
+@media (max-width: 720px) { .pl-subnav .my-scope a { font-size: 14px; padding-top: 8px; padding-bottom: 9px; } }
