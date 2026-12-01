@@ -443,6 +443,19 @@
     .bx-st { overflow: hidden; }
     @media (max-width: 1000px) { .bx { grid-template-columns: minmax(0, 210px) minmax(0, 1fr); } }
     @media (max-width: 720px) { .bx { grid-template-columns: minmax(0, 1fr); } .bx-rail > * { min-width: auto; } }
+    /* Explorer: matched to the design */
+    .bx-tl .pnt-play { background: #0b7a3e !important; color: #fff !important; border: 0 !important; padding: 9px 18px 9px 14px !important; font-weight: 700; }
+    .bx-tl .pnt-play svg { fill: #fff; }
+    .bx-tl .pnt-ctrl { gap: 10px; align-items: center; }
+    .bx-tl .pnt-date { font-weight: 400; font-size: 14.5px; }
+    .bx-tlh { font-size: 14.5px; color: #121212; }
+    .bx-st.bx-sel { background: #f6f5f2; font-weight: 700; }
+    .bx-stage { background: #f7f7f5; }
+    .bx-stage .pnt-map { background: #fff !important; border-radius: 4px; }
+    .bx-h { font-size: 30px; margin-top: 6px; }
+    .bx-new { align-self: center; }
+    .bx .pnt-legend { display: none; }
+    @media (max-width: 720px) { .bx-h { font-size: 21px; } .bx-tlh { flex-basis: 100%; font-size: 13px; color: #6b6b6b; } }
   </style>
 </head>
 <body class="rs-page pnt-page">
@@ -485,7 +498,7 @@
           <div class="bx-srch"></div>
           <div class="bx-g"><h3>Time</h3><span class="bf-seg" data-f="from"><button type="button" data-v="0" aria-pressed="false">Today</button><button type="button" data-v="6" aria-pressed="false">7 days</button><button type="button" data-v="all" aria-pressed="true">All</button></span></div>
           <div class="bx-g"><h3>Coverage</h3><span class="bf-seg" data-f="scope"><button type="button" data-v="all" aria-pressed="true">All</button><button type="button" data-v="sa" aria-pressed="false">SA</button><button type="button" data-v="intl" aria-pressed="false">World</button></span></div>
-          <div class="bx-g"><h3>View</h3><span class="pnt-view" role="group" aria-label="View"><a href="?#explore" data-v="dots">Dots</a><a href="?view=faces#explore" data-v="faces">Faces &amp; logos</a></span></div>
+          <div class="bx-g"><h3>View</h3><span class="pnt-view" role="group" aria-label="View"><a href="?view=dots#explore" data-v="dots">Dots</a><a href="?view=faces#explore" data-v="faces">Faces</a></span></div>
           <div class="bx-g bx-stl"><h3>Stories</h3><div class="bx-stories"></div></div>
         </nav>
         <div class="bx-stage">
@@ -502,7 +515,7 @@
           </div>
           <p class="pnt-hint"></p>
         </div>
-          <div class="bx-tl"><div class="pnt-ctrl"><button class="pnt-play" type="button" aria-label="Play the timeline"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg><span>Play</span></button><b class="pnt-date" aria-live="off"><span class="pnt-dl">Loading…</span><span class="pnt-ds">Loading…</span></b><span class="bx-tlh">drag or tap a day to replay the last 14 days</span></div>
+          <div class="bx-tl"><div class="pnt-ctrl"><button class="pnt-play" type="button" aria-label="Play the timeline"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg><span>Play</span></button><b class="pnt-date" aria-live="off"><span class="pnt-dl">Loading…</span><span class="pnt-ds">Loading…</span></b><span class="bx-tlh">· drag or tap a day to replay the last 14 days</span></div>
             <div class="bx-hist" role="group" aria-label="Pieces and reports per day"></div><div class="bx-ax"><span class="bx-a0"></span><span class="bx-a1"></span><span>Today</span></div>
     <div class="pnt-bar">
       <div class="pnt-fill"></div><div class="pnt-dot"></div>
@@ -651,7 +664,8 @@
     }
 
     // "Faces & logos" view (?view=faces): outlets drawn as their logos, voices' and key players' pieces as their photos
-    const FACES = new URLSearchParams(location.search).get("view") === "faces";
+    const VIEWQ = new URLSearchParams(location.search).get("view");
+    const FACES = VIEWQ === "faces" || (VIEWQ !== "dots" && location.hash === "#explore");
     const LOGOS = new Set(["702", "acdp", "afp", "aic", "aj", "aljazeera", "amm", "anc", "ap", "apc", "asa", "atm", "bbc", "beeld", "biznews", "blackpen", "bloomberg", "bloombergopinion", "bosa", "brenthurst", "briefly", "businessday-black", "businessday", "businesstech", "capetalk", "capetimes", "citizen", "cliffcentral", "cnbcafrica", "da", "dailydispatch", "dailymaverick", "dailysun", "derspiegel", "dw", "eff", "elpais", "enca", "ewn", "faz", "ffp", "financialtimes", "france24", "frankdialogue", "good", "hustlerscorner", "ifp", "ilpost", "ilsole24ore", "infobae", "insidepolitics", "iol", "ipsos", "jacarandafm", "kingdavidstudio", "konradadenauerstiftung", "lesechos", "mailguardian", "markdata", "mercury", "mk", "morningshot", "ncc", "netwerk24", "news24", "newsnote", "newsweek", "newzroomafrika", "nfp", "nos", "pa", "pac", "palatablepolitics", "podcastandchill", "power987", "powerpod", "rapport", "reformatorischdagblad", "reuters", "rfi", "rise", "rivoniacircle", "rossiyskayagazeta", "sabcnews", "sabi", "sacp", "semafor", "smwx", "sowetan", "stateofthenation", "sundaytimes", "sundayworld", "theafricareport", "thecommonsense", "theeconomist", "thenational", "thenewyorktimes-wordmark", "thesouthafrican", "thewashingtonpost", "threebeanies", "timeslive", "uat", "udm", "witness", "youm7"]);
     const logoOf = (name) => { const k = String(name).toLowerCase().replace(/^the\s+/, "").replace(/\.(co\.za|com|org\.za|org)$/, "").replace(/[^a-z0-9]/g, ""); return LOGOS.has(k) ? k : LOGOS.has(k.replace(/news$/, "")) ? k.replace(/news$/, "") : null; };
     const size = FACES
@@ -954,7 +968,7 @@
     S.off = new Set(); // stories switched off in the story list
     const storyRows = () => d3.sort(S.stories, (s) => -s.total).slice(0, 14);
     function storyList() {
-      $(".bx-stories").innerHTML = storyRows().map((s) => `<label class="bx-st"><input type="checkbox" data-s="${esc(s.id)}" checked><button type="button" class="bx-sn" data-s="${esc(s.id)}" title="${esc(s.label)}">${esc(s.label)}</button><em>${s.total}</em></label>`).join("");
+      $(".bx-stories").innerHTML = storyRows().map((s) => `<label class="bx-st"><input type="checkbox" data-s="${esc(s.id)}" checked><button type="button" class="bx-sn" data-s="${esc(s.id)}" title="${esc(s.label)}">${esc(s.cat || s.place || s.label)}</button><em>${s.total}</em></label>`).join("");
     }
     document.addEventListener("change", (e) => {
       const cb = e.target.closest(".bx-st input"); if (!cb) return;
@@ -979,6 +993,7 @@
     // the inspector: a story's numbers, who broke it, whether it went global, its voices and latest coverage
     function inspect(s) {
       const box = $(".bx-insp"); if (!box || !s) return;
+      document.querySelectorAll(".bx-st").forEach((l) => l.classList.toggle("bx-sel", l.querySelector("input").dataset.s === s.id));
       const end = S.cur, from = Math.max(0, end - 13);
       const k = s.kids.filter((c) => c.day <= end && !S.off.has(c.story.id));
       const per = d3.rollup(k, (v) => v.length, (c) => c.day);
@@ -998,6 +1013,7 @@
     }
     function inspectVoice(j) {
       const box = $(".bx-insp"), p = S.J[j]; if (!box || !p) return;
+      document.querySelectorAll(".bx-st").forEach((l) => l.classList.remove("bx-sel"));
       const mine = S.children.filter((c) => c.type === "piece" && c.j === j && c.day <= S.cur);
       const items = [...d3.group(mine, (c) => c.item).values()].map((v) => v[0]).sort((a, b) => b.d.localeCompare(a.d));
       const stories = [...new Set(mine.map((c) => c.story))];
@@ -1009,9 +1025,11 @@
     const leadStory = () => d3.greatest(S.stories, (s) => [s.kids.filter((c) => c.day === S.cur).length, s.total].join("").padStart(12, "0"));
     // switch the page to the Explorer, and back
     function enter() {
+      if (!FACES && !VIEWQ) { location.href = location.pathname + "?view=faces#explore"; return; }
       document.body.classList.add("bx-on");
       $(".bf-x").classList.remove("bf-lock");
       $(".bx-srch").appendChild($("#ed-ask"));
+      $("#ed-ask-in").dataset.ph = $("#ed-ask-in").placeholder; $("#ed-ask-in").placeholder = "Search people, outlets…";
       if (location.hash !== "#explore") history.pushState(null, "", "#explore");
       window.scrollTo(0, 0);
       if (!S.focus) inspect(d3.greatest(S.stories, (s) => s.kids.filter((c) => c.day === S.cur).length * 1e4 + s.total));
@@ -1020,6 +1038,7 @@
       document.body.classList.remove("bx-on");
       $(".bf-x").classList.add("bf-lock");
       $(".bf-cols").before($("#ed-ask"));
+      if ($("#ed-ask-in").dataset.ph) $("#ed-ask-in").placeholder = $("#ed-ask-in").dataset.ph;
       if (location.hash === "#explore") history.pushState(null, "", location.pathname + location.search);
       window.scrollTo(0, 0);
     }
@@ -1286,8 +1305,10 @@
         const newest = d3.greatest(S.stories, (st) => d3.max(st.kids, (c) => c.d + (c.type === "piece" ? "1" : "0")));
         const vb = svg.attr("viewBox").split(" ").map(Number), k = PHONE.matches ? 2.6 : 2;
         const toStory = () => d3.zoomIdentity.translate(vb[0] + vb[2] / 2 - k * newest.x, vb[1] + vb[3] / 2 - k * newest.y).scale(k);
-        svg.call(zoom.transform, toStory());
+        const whole0 = location.hash === "#explore"; // the Explorer opens on the whole map
+        if (!whole0) svg.call(zoom.transform, toStory());
         const btn = document.createElement("button"); btn.type = "button"; btn.className = "pnt-whole"; btn.textContent = "Show the whole map";
+        if (whole0) { btn.dataset.on = "1"; btn.textContent = "Zoom in on the latest story"; }
         btn.addEventListener("click", () => {
           const whole = btn.dataset.on !== "1";
           svg.transition().duration(RM ? 0 : 600).call(zoom.transform, whole ? d3.zoomIdentity : toStory());
