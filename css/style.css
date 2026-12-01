@@ -1550,3 +1550,5 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
 .my-cnote a { color: inherit; }
 /* phones: a smaller band, like the mayor strip */
 @media (max-width: 720px) { .hm-links-row { min-height: 0; padding-top: 7px; padding-bottom: 7px; gap: 8px 20px; } .hm-links a { font-size: 13px; gap: 6px; } .hm-links a svg, .hm-links a img { width: 17px; height: 17px; } }
+/* phones: every secondary menu (South Africa | International, Mayors Tracker | Mayors, Presidency tabs) the same size */
+@media (max-width: 720px) { body .pl-subnav .pl-scope a, body .pl-subnav .pl-scope a:first-child { font-size: 14px; padding-top: 9px; padding-bottom: 10px; } }
