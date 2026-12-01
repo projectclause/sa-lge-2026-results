@@ -173,3 +173,15 @@
 .mk-sc button + button { border-left: 1px solid var(--rule2); }
 .mk-sc button[aria-selected="true"] { color: var(--text); }
 .mk-vnone { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
+/* city pages laid out like the Coalitions Tracker */
+.mk-mayor-s { margin-top: 14px; }
+.mk-mayor-s img, .mk-mayor-s .pr-ini { width: 44px !important; height: 44px !important; }
+.mk-mayor-s b { display: block; font-size: 15px; }
+.mk-mayor-s span span { font-size: 13.5px; color: var(--muted2); }
+.mk-story .pl-brief { margin-top: 18px; }
+.mk-all .pl-piece summary .pr-ini { width: 32px; height: 32px; flex: none; border-radius: 50%; font-size: 12px; }
+.mk-x { display: none !important; }
+.mk-mayor-s { justify-content: flex-start; }
+.pr-page .pl-row { color: var(--text); text-decoration: none; }
+.pr-page .pl-row .pl-rt > span { color: var(--muted2); }
+.mk-all .pl-stmore { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; margin-top: 12px; padding: 12px; border: 1px solid var(--rule2); background: #fff; color: var(--text); font: 700 14.5px var(--font); cursor: pointer; }

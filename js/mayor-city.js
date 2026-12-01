@@ -22,7 +22,7 @@
   const agoT = (iso) => { const h = (Date.now() - Date.parse(iso)) / 36e5; return h < 1 ? "under an hour ago" : h < 24 ? `${Math.floor(h)} hour${Math.floor(h) === 1 ? "" : "s"} ago` : ago(iso.slice(0, 10)); };
   const get = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
 
-  Promise.all([get("data/mayco.json"), get("data/mayors-tracker.json"), get("data/coalition-feed.json").catch(() => null)]).then(([M, D, F]) => {
+  Promise.all([get("data/mayco.json"), get("data/mayors-tracker.json"), (window.PreambleFeed ? window.PreambleFeed.load() : get("data/coalition-feed.json")).catch(() => null)]).then(([M, D, F]) => {
     const C = (M.cities || {})[K], mayor = (D.mayors || []).find((x) => x.k === K);
     if (!C || !mayor) { root.innerHTML = '<p class="po-note">This city’s page is not ready yet.</p>'; return; }
 
@@ -68,27 +68,66 @@
     // the Mayors Tracker's story on this mayor, under their name
     const story = (D.stories || []).find((x) => x.id === K);
     const storyD = story ? (story.r || []).map((id) => (D.reports.find((r) => r.id === id) || {}).d).filter(Boolean).sort().pop() || D.updated : "";
-    const named = C.members.length, upd = [M.updated, D.updated].sort().pop();
+    const named = C.members.length;
+    // ---- laid out like the Coalitions Tracker: date and edition, lead story, top stories, voices, key players, all pieces ----
+    const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    const now = new Date(), sast = new Date(now.getTime() + 2 * 36e5), todayS = sast.toISOString().slice(0, 10);
+    const longToday = `${DAYS[sast.getUTCDay()]} ${sast.getUTCDate()} ${LONG[sast.getUTCMonth()]}`;
+    const re = NM.length ? new RegExp(NM.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "i") : /$^/;
+    // the coalition stories and pieces about this city, from the Coalitions Tracker
+    const FI = (F && F.items) || [], FE = ((F && F.events) || []).filter((e) => re.test(`${e.cat} ${e.h}`));
+    const itemsOf = (e) => (e.items || []).map((id) => FI.find((i) => i.id === id)).filter(Boolean);
+    const updE = (e) => [...itemsOf(e).map((i) => i.d), ...(e.coverage || []).map((c) => c.d)].filter(Boolean).sort().pop() || "";
+    const outletsE = (e) => new Set([...itemsOf(e).map((i) => i.src), ...(e.coverage || []).map((c) => c.src)]).size;
+    const peopleE = (e) => [...new Set(itemsOf(e).map((i) => i.j))].map((k) => JJ[k]).filter((p) => p && p.img);
+    const fc = (ps, cls, max) => `<span class="${cls}">${ps.slice(0, max).map((p) => `<img src="${esc(p.img)}" alt="${esc(p.n)}" title="${esc(p.n)}">`).join("")}${ps.length > max ? `<i class="pl-more-n">+${ps.length - max}</i>` : ""}</span>`;
+    const tops = FE.slice().sort((x, y) => updE(y).localeCompare(updE(x)));
+    // all pieces: the Coalitions Tracker's pieces about the city, the mayor's reports and the committee's, newest first
+    const who = (r) => (r.who || []).map((k) => (k === K ? mayor : C.members.find((m) => m.k === k))).filter(Boolean)[0];
+    const seenH = new Set(), all = [];
+    FI.filter((i) => re.test(i.h) && JJ[i.j]).forEach((i) => { seenH.add(i.h.toLowerCase()); all.push({ d: i.d, t: i.d, img: JJ[i.j].img, by: JJ[i.j].n, kind: i.kind, h: i.h, s: i.s, src: i.src, url: i.url }); });
+    [...about, ...reps].forEach((r) => { if (seenH.has(r.h.toLowerCase())) return; seenH.add(r.h.toLowerCase()); const w = who(r); all.push({ d: r.d, t: r.t || r.d, img: w && w.img, by: w ? w.n : r.src, kind: r.src, h: r.h, src: r.src, url: r.url }); });
+    all.sort((x, y) => (y.t || y.d).localeCompare(x.t || x.d));
+    const piece = (it, n) => `<details class="pl-piece${n >= 10 ? " mk-x" : ""}"><summary>${it.img ? `<img src="${esc(it.img)}" alt="">` : `<i class="pr-ini" aria-hidden="true">${initials(it.by)}</i>`}<span class="pl-pt"><span class="pl-pm">${day(it.d)} · ${esc(it.by)} · ${esc(it.kind)}</span><b>${esc(it.h)}</b></span><span class="pl-plus" aria-hidden="true"></span></summary>
+      <div class="pl-pb">${it.s ? `<p>${esc(it.s)}</p>` : ""}<a href="${esc(it.url)}" target="_blank" rel="noopener">${it.kind === "Video" ? "Watch" : "Read"} on ${esc(it.src)} →</a></div></details>`;
+    // edition time: the newest report on the mayor or the committee
+    const newest = [...about.map((r) => r.t || r.d), ...reps.map((r) => r.t || r.d), ...all.map((x) => x.t || x.d)].sort().pop() || D.updated;
+    const edTime = newest.length > 10 ? new Date(newest).toLocaleTimeString("en-ZA", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Africa/Johannesburg" }) : "";
+    const edDay = newest.slice(0, 10);
+    const leadPeople = [mayor, ...V].filter((p) => p.img);
+    const outletsL = story ? new Set((story.r || []).map((id) => (D.reports.find((r) => r.id === id) || {}).src).filter(Boolean)).size : 0;
     root.innerHTML = `
-      <header class="pl-ed pr-ed">
+      <header class="pl-ed">
         <p class="mk-back"><a href="mayors-tracker.html">‹ Mayors Tracker</a></p>
-        <div class="mk-mayor">${face(mayor)}<span><h1 class="pl-date">${esc(mayor.n)}</h1><span>${esc(mayor.role)} · ${esc(mayor.party)}</span></span></div>
-        <p class="pl-asof">Updated ${longDay(upd)} · ${named} of ${C.seats} committee members named</p>
+        <h1 class="pl-date"><span class="pl-dt">${longToday}</span></h1>
+        <p class="pl-asof">${esc(C.city)} edition, ${edDay === todayS && edTime ? `as of ${edTime}` : `last updated ${day(edDay)}`}</p>
+        <div class="mk-mayor mk-mayor-s">${face(mayor)}<span><b>${esc(mayor.n)}</b><span>${esc(mayor.role)} · ${esc(mayor.party)}</span></span></div>
       </header>
-      ${story ? `<article class="pr-lead mk-story">
+      ${story ? `<article class="pl-lead mk-story">
         <p class="pl-cat">${esc(story.cat)} <span>updated ${day(storyD)}</span></p>
         <h2>${esc(story.h)}</h2>
         <p class="pl-dek">${esc(story.dek)}</p>
+        <p class="pl-src">${fc(leadPeople, "pl-fc", 10)}<span>Reported by ${outletsL} outlet${outletsL === 1 ? "" : "s"} · ${V.length} voice${V.length === 1 ? "" : "s"}</span></p>
         <section class="pl-brief"><h2>In brief</h2><ul class="pr-brief">${story.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul></section>
       </article>` : ""}
+      ${tops.length ? `<section class="pl-sec pl-top3"><h3 class="pl-sh">Top stories</h3>
+        ${tops.map((e, n) => `<a class="pl-row${n >= 3 ? " mk-x" : ""}" href="coalitions.html#${esc(e.id)}"><span class="pl-rt"><b>${esc(e.h)}</b><span>${esc(e.cat)} · ${day(updE(e))} · ${outletsE(e)} outlets</span></span>${fc(peopleE(e), "pl-fc pl-fc-s", 4)}</a>`).join("")}
+        ${tops.length > 3 ? `<button type="button" class="pl-stmore mk-more" aria-expanded="false" data-sel=".pl-top3 .pl-row">Show ${tops.length - 3} more stories</button>` : ""}</section>` : ""}
+      ${voices}
       <section class="pl-sec">
-        <h3 class="pl-sh">Mayoral committee <span class="pl-covn">${named} of ${C.seats}</span></h3>
+        <h3 class="pl-sh">Key players</h3>
+        <p class="pl-gsub">The mayor and the mayoral committee · ${named} of ${C.seats} members named</p>
         ${C.note ? `<p class="mk-note">${esc(C.note)}</p>` : ""}
         <div class="pr-people mk-people">${lead}${C.members.map(member).join("")}${(C.vacant || []).map(vacant).join("")}</div>
       </section>
-      ${voices}
-      ${reps.length ? `<section class="pl-sec"><h3 class="pl-sh">Reports on the committee <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps)}</section>` : ""}
-      ${about.length ? `<section class="pl-sec"><h3 class="pl-sh">Reports on the mayor <span class="pl-covn">${about.length}, newest first</span></h3>${cov(about)}</section>` : ""}`;
+      ${all.length ? `<section class="pl-sec pl-allsec mk-all"><h3 class="pl-sh">All pieces, newest first</h3><div class="pl-all">${all.map(piece).join("")}</div>
+        ${all.length > 10 ? `<button type="button" class="pl-stmore mk-more" aria-expanded="false" data-sel=".mk-all .pl-piece">Show ${all.length - 10} more pieces</button>` : ""}</section>` : ""}`;
+    // "Show more" under top stories and all pieces
+    root.querySelectorAll(".mk-more").forEach((b) => b.addEventListener("click", () => {
+      const open = b.getAttribute("aria-expanded") !== "true", list = [...root.querySelectorAll(b.dataset.sel)], keep = b.dataset.sel.includes("pl-row") ? 3 : 10;
+      list.forEach((x, n) => { if (n >= keep) x.classList.toggle("mk-x", !open); });
+      b.setAttribute("aria-expanded", String(open)); b.textContent = open ? "Show fewer" : `Show ${list.length - keep} more ${keep === 3 ? "stories" : "pieces"}`;
+    }));
     // South Africa | International, then the tabs
     root.addEventListener("click", (e) => {
       const sc = e.target.closest(".mk-sc button"), tb = e.target.closest(".mk-voices .pl-vtabs button");
