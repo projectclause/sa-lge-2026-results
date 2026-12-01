@@ -1548,3 +1548,5 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
 .my-crole { display: block; margin-top: 2px; font-size: 14px; line-height: 1.35; color: var(--muted2); }
 .my-cnote { margin: 0 0 6px; font-size: 14px; color: var(--muted2); }
 .my-cnote a { color: inherit; }
+/* phones: a smaller band, like the mayor strip */
+@media (max-width: 720px) { .hm-links-row { min-height: 0; padding-top: 7px; padding-bottom: 7px; gap: 8px 20px; } .hm-links a { font-size: 13px; gap: 6px; } .hm-links a svg, .hm-links a img { width: 17px; height: 17px; } }
