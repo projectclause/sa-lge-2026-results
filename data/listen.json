@@ -198,10 +198,10 @@
     },
     "tshwane-mayoral-committee": {
       "file": "audio/tshwane-mayoral-committee.mp3",
-      "sec": 69,
-      "hash": "417a0de706f6",
-      "chars": 918,
-      "at": "2026-12-01T20:09:46Z"
+      "sec": 91,
+      "hash": "2b58bdd1f0b1",
+      "chars": 1274,
+      "at": "2026-12-01T23:54:33Z"
     },
     "western-cape": {
       "file": "audio/western-cape.mp3",
@@ -212,7 +212,7 @@
     }
   },
   "month": "2026-12",
-  "used": 43057,
+  "used": 44331,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
