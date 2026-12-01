@@ -361,6 +361,88 @@
     @media (max-width: 620px) { .pnt-tl li { padding: 12px; } .pnt-tl li > b, .pnt-tl li > button.pnt-go { font-size: 14.5px; }
       .bf-row { grid-template-columns: 22px minmax(0, 1fr); } .bf-rv { grid-column: 2; justify-items: start; grid-auto-flow: column; align-items: center; justify-content: start; gap: 10px; }
       .bf-rt b { font-size: 15.5px; } .bf-teaser { min-height: 320px; } .bf-tx { margin: 10px; } .bf-flt { width: 100%; overflow-x: auto; flex-wrap: nowrap; } }
+    /* ---------- Explorer: takes the whole page (filters | map | inspector) ---------- */
+    body.bx-on .bf-brief { display: none !important; }
+    body.bx-on .bf-x { margin: 0; padding: 0; border: 0; }
+    .bx { display: grid; grid-template-columns: 240px minmax(0, 1fr) 340px; min-height: calc(100vh - 64px); border-top: 1px solid #e4e4e2; }
+    .bx-rail { border-right: 1px solid #e4e4e2; padding: 16px; display: grid; align-content: start; gap: 18px; }
+    .bx-back { all: unset; cursor: pointer; font-size: 13px; font-weight: 700; color: var(--muted, #6b6b6b); }
+    .bx-back:hover { color: #121212; text-decoration: underline; }
+    .bx-g h3 { margin: 0 0 8px; font: 700 11.5px "DM Sans", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #6b6b6b); }
+    .bx-g .bf-seg { display: flex; }
+    .bx-g .bf-seg button { flex: 1; padding: 7px 4px; }
+    .bx-g .pnt-view { display: flex; margin: 0; }
+    .bx-g .pnt-view a { flex: 1; text-align: center; padding: 7px 4px; }
+    .bx-srch .ed-ask { margin: 0; max-width: none; }
+    .bx-srch .ed-ask-bar { border-radius: 8px; box-shadow: none; padding: 4px 4px 4px 12px; }
+    .bx-srch .ed-ask-in { font-size: 13.5px; padding: 6px 0; }
+    .bx-srch .ed-ask-go { width: 32px; height: 32px; }
+    .bx-st { display: flex; align-items: center; gap: 8px; padding: 5px 6px; border-radius: 6px; font-size: 13px; }
+    .bx-st:hover { background: #f6f5f2; }
+    .bx-st input { accent-color: #1f5fc2; flex: none; }
+    .bx-sn { all: unset; cursor: pointer; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .bx-sn:hover { text-decoration: underline; }
+    .bx-st em { font-style: normal; font-size: 12px; color: var(--muted, #6b6b6b); }
+    .bx-stage { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; background: #fbfbfa; min-width: 0; }
+    .bx-top { display: flex; justify-content: space-between; align-items: flex-start; padding: 14px 18px 4px; gap: 10px; }
+    .bx-live { margin: 0 0 4px; display: flex; align-items: center; gap: 8px; font-size: 13px; color: #d0021b; }
+    .bx-live i { font-style: normal; background: #d0021b; color: #fff; font-weight: 800; font-size: 11px; padding: 3px 7px; border-radius: 3px; letter-spacing: .06em; }
+    .bx-h { margin: 0; font-size: 24px; }
+    .bx-stage .pnt-mapcol { padding: 0 18px; }
+    .bx-stage .pnt-map { background: transparent; }
+    .bx-tl { padding: 10px 18px 14px; border-top: 1px solid #e4e4e2; background: #fff; }
+    .bx-tl .pnt-ctrl { margin: 0 0 8px; flex-wrap: wrap; }
+    .bx-tl .pnt-play { background: #0b7a3e; color: #fff; border: 0; }
+    .bx-tlh { font-size: 13px; color: var(--muted, #6b6b6b); }
+    .bx-hist { display: flex; align-items: flex-end; gap: 4px; height: 54px; }
+    .bx-hist button { flex: 1; border: 0; padding: 0; background: #cfd3d8; border-radius: 2px 2px 0 0; cursor: pointer; min-height: 4px; }
+    .bx-hist button:hover { background: #9aa0a8; }
+    .bx-hist button.on { background: #d0021b; }
+    .bx-ax { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--muted, #6b6b6b); margin-top: 4px; }
+    .bx-tl .pnt-bar { display: none; }
+    .bx .pnt-panel { display: none !important; }
+    .bx-insp { border-left: 1px solid #e4e4e2; padding: 18px; overflow: auto; }
+    .bx-k { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .bx-ih { margin: 6px 0 8px; font-size: 21px; line-height: 1.22; }
+    .bx-vh { display: flex; align-items: center; gap: 10px; }
+    .bx-vh img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; filter: grayscale(1); }
+    .bx-dek { margin: 0 0 14px; font-size: 14px; line-height: 1.5; color: #333; }
+    .bx-kpi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 12px; }
+    .bx-kpi div { background: #f6f5f2; border-radius: 8px; padding: 8px 10px; }
+    .bx-kpi b { display: block; font-size: 20px; }
+    .bx-kpi span { font-size: 11.5px; color: var(--muted, #6b6b6b); line-height: 1.3; display: block; }
+    .bx-f { margin: 0 0 8px; font-size: 13px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .bx-fv .bf-fc img { width: 28px; height: 28px; }
+    .bx-spk { color: #121212; margin: 6px 0 4px; }
+    .bx-spk svg { width: 100%; height: 46px; }
+    .bx-list { list-style: none; margin: 10px 0 12px; padding: 0; display: grid; gap: 10px; }
+    .bx-list a { color: inherit; text-decoration: none; font-size: 13.5px; line-height: 1.35; display: block; }
+    .bx-list a:hover { text-decoration: underline; }
+    .bx-list span { display: block; font-size: 11.5px; color: var(--muted, #6b6b6b); }
+    .bx-more { font-size: 13.5px; font-weight: 700; color: inherit; }
+    .bx-sts { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 0; }
+    .bx-sts .bx-sn { flex: none; font-size: 12.5px; padding: 3px 9px; border: 1px solid #d6dae1; border-radius: 999px; }
+    @media (max-width: 1000px) { .bx { grid-template-columns: 210px minmax(0, 1fr); } .bx-insp { grid-column: 1 / -1; border-left: 0; border-top: 1px solid #e4e4e2; } }
+    @media (max-width: 720px) {
+      .bx { grid-template-columns: minmax(0, 1fr); }
+      .bx-rail { border-right: 0; border-bottom: 1px solid #e4e4e2; display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 10px; padding: 10px 16px; align-items: center; scrollbar-width: none; }
+      .bx-rail::-webkit-scrollbar { display: none; }
+      .bx-rail > * { flex: none; }
+      .bx-g h3, .bx-stl { display: none; }
+      .bx-srch { width: 220px; }
+      .bx-g .bf-seg button, .bx-g .pnt-view a { padding: 6px 10px; }
+      .bx-top { padding: 12px 16px 0; } .bx-h { font-size: 20px; }
+      .bx-stage .pnt-mapcol, .bx-tl { padding-left: 16px; padding-right: 16px; }
+      .bx-insp { border-top: 1px solid #e4e4e2; border-radius: 16px 16px 0 0; box-shadow: 0 -8px 24px rgba(0,0,0,.07); margin-top: -10px; background: #fff; position: relative; padding: 18px 16px; }
+    }
+    .bx-stage .pnt-map { height: calc(100vh - 300px); min-height: 420px; }
+    .bx-sn { font-size: 12.5px; line-height: 1.3; }
+    @media (max-width: 720px) { .bx-stage .pnt-map { height: 62vh; min-height: 320px; } }
+    .bx { grid-template-columns: minmax(0, 240px) minmax(0, 1fr) minmax(0, 340px); }
+    .bx-rail, .bx-rail > *, .bx-st { min-width: 0; }
+    .bx-st { overflow: hidden; }
+    @media (max-width: 1000px) { .bx { grid-template-columns: minmax(0, 210px) minmax(0, 1fr); } }
+    @media (max-width: 720px) { .bx { grid-template-columns: minmax(0, 1fr); } .bx-rail > * { min-width: auto; } }
   </style>
 </head>
 <body class="rs-page pnt-page">
@@ -372,15 +454,15 @@
   </header>
 
   <main class="pnt" id="top">
-    <header class="ed-head"><h1 hidden>Preamble News Tracker</h1>
+    <header class="ed-head bf-brief"><h1 hidden>Preamble News Tracker</h1>
 <p class="ed-kicker">Preamble News Tracker <span class="info-wrap"><button class="info" type="button" aria-expanded="false" aria-controls="info-pop" aria-label="About the News Tracker">i</button><span class="info-pop" id="info-pop" role="tooltip" hidden>Every report, column and video about South Africa’s 2026 coalition talks, traced from the outlet that published it to the story it belongs to. Press play to watch the coverage build, day by day.</span></span> <span class="beta">BETA</span></p>
 <h2 class="ed-title" id="greet">Here’s how the coalitions story spread and went global today.</h2>
 <p class="ed-byline">By <b>Preamble</b> <span class="ed-sep">·</span> <span id="ed-updated"></span></p>
 </header>
-    <div class="pnt-in">
+    <div class="pnt-in bf-brief">
       <p class="pnt-counts">&nbsp;</p>
     </div>
-    <div class="pnt-in">
+    <div class="pnt-in bf-brief">
       <section class="pnt-today" aria-label="What changed"><h3 class="pnt-th"></h3><ul class="pnt-tl"></ul></section>
       <form class="ed-ask" id="ed-ask" role="search" autocomplete="off"><div class="ed-ask-bar"><input class="ed-ask-in" id="ed-ask-in" type="search" placeholder="Search the tracker: who covered the Joburg mayor talks?" aria-label="Search the News Tracker"><button class="ed-ask-go" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></form>
       <div class="bf-cols">
@@ -397,19 +479,17 @@
       </div>
     </div>
     <section class="bf-x bf-lock" id="explore" aria-label="Explorer">
-    <div class="pnt-in"><div class="bf-xh"><h2 class="bf-xt">Explorer</h2><div class="bf-flt" role="group" aria-label="Filters"><span class="bf-seg" data-f="from"><button type="button" data-v="0" aria-pressed="false">Today</button><button type="button" data-v="6" aria-pressed="false">7 days</button><button type="button" data-v="all" aria-pressed="true">All</button></span><span class="bf-seg" data-f="scope"><button type="button" data-v="all" aria-pressed="true">All coverage</button><button type="button" data-v="sa" aria-pressed="false">South Africa</button><button type="button" data-v="intl" aria-pressed="false">International</button></span></div></div>
-      <div class="pnt-ctrl">
-        <button class="pnt-play" type="button" aria-label="Play the timeline"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg><span>Play</span></button>
-        <b class="pnt-date" aria-live="off"><span class="pnt-dl">Loading…</span><span class="pnt-ds">Loading…</span></b>
-        <span class="pnt-view" role="group" aria-label="View"><a href="?#explore" data-v="dots">Dots</a><a href="?view=faces#explore" data-v="faces">Faces &amp; logos</a></span>
-      </div>
-    </div>
-    <div class="pnt-bar">
-      <div class="pnt-fill"></div><div class="pnt-dot"></div>
-      <input class="pnt-range" type="range" min="0" max="0" step="1" value="0" aria-label="Timeline: choose a day">
-    </div>
-    <div class="pnt-in">
-      <div class="pnt-stage">
+      <div class="bx">
+        <nav class="bx-rail" aria-label="Explorer filters">
+          <button type="button" class="bx-back">‹ Back to the briefing</button>
+          <div class="bx-srch"></div>
+          <div class="bx-g"><h3>Time</h3><span class="bf-seg" data-f="from"><button type="button" data-v="0" aria-pressed="false">Today</button><button type="button" data-v="6" aria-pressed="false">7 days</button><button type="button" data-v="all" aria-pressed="true">All</button></span></div>
+          <div class="bx-g"><h3>Coverage</h3><span class="bf-seg" data-f="scope"><button type="button" data-v="all" aria-pressed="true">All</button><button type="button" data-v="sa" aria-pressed="false">SA</button><button type="button" data-v="intl" aria-pressed="false">World</button></span></div>
+          <div class="bx-g"><h3>View</h3><span class="pnt-view" role="group" aria-label="View"><a href="?#explore" data-v="dots">Dots</a><a href="?view=faces#explore" data-v="faces">Faces &amp; logos</a></span></div>
+          <div class="bx-g bx-stl"><h3>Stories</h3><div class="bx-stories"></div></div>
+        </nav>
+        <div class="bx-stage">
+          <div class="bx-top"><div><p class="bx-live"><i>LIVE</i><span class="bx-upd"></span></p><h2 class="bx-h">The coalition story network</h2></div><span class="bf-pill bf-pn bx-new"></span></div>
         <div class="pnt-mapcol">
           <div class="pnt-legend" role="group" aria-label="Show or hide"></div>
           <div class="pnt-map">
@@ -422,8 +502,16 @@
           </div>
           <p class="pnt-hint"></p>
         </div>
-      </div>
+          <div class="bx-tl"><div class="pnt-ctrl"><button class="pnt-play" type="button" aria-label="Play the timeline"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg><span>Play</span></button><b class="pnt-date" aria-live="off"><span class="pnt-dl">Loading…</span><span class="pnt-ds">Loading…</span></b><span class="bx-tlh">drag or tap a day to replay the last 14 days</span></div>
+            <div class="bx-hist" role="group" aria-label="Pieces and reports per day"></div><div class="bx-ax"><span class="bx-a0"></span><span class="bx-a1"></span><span>Today</span></div>
+    <div class="pnt-bar">
+      <div class="pnt-fill"></div><div class="pnt-dot"></div>
+      <input class="pnt-range" type="range" min="0" max="0" step="1" value="0" aria-label="Timeline: choose a day">
     </div>
+          </div>
+        </div>
+        <aside class="bx-insp" aria-label="Selected story or voice" aria-live="polite"></aside>
+      </div>
     </section>
     <div class="pnt-in">
       <section class="pnt-results" id="pnt-results" aria-live="polite" hidden></section>
@@ -668,9 +756,10 @@
 
     // Explorer filters: a time window ending on the day showing, and South African or international coverage
     S.from = "all"; S.scope = "all";
-    const inWin = (c) => c.day <= S.cur && (S.from === "all" || c.day >= S.cur - +S.from) && (S.scope === "all" || (S.scope === "intl") === !!c.intl);
+    const inWin = (c) => c.day <= S.cur && !(S.off && S.off.has(c.story.id)) && (S.from === "all" || c.day >= S.cur - +S.from) && (S.scope === "all" || (S.scope === "intl") === !!c.intl);
     function visible(n) {
       if (S.hidden.has(n.type)) return false;
+      if (n.type === "story" && S.off && S.off.has(n.id)) return false;
       if (n.kids) return n.kids.some(inWin);
       return n.grp ? n.grp.some(inWin) : inWin(n);
     }
@@ -691,7 +780,7 @@
       if (S.focus) mark(S.focus);
       if (annSel) annSel.style("display", (s) => visible(s) ? null : "none")
         .select(".sub").text((s) => { const k = s.kids.filter(shown).length; return `${k} ${k === 1 ? "piece" : "pieces"}`; });
-      counts(); trending(); bar(); global(); today(); topStories();
+      counts(); trending(); bar(); global(); today(); topStories(); hist(); if (document.body.classList.contains("bx-on")) { if (S.focus) inspect(S.focus); }
       $(".pnt-dl").textContent = longDate(S.days[S.cur]);
       $(".pnt-ds").textContent = shortDate(S.days[S.cur]);
     }
@@ -815,6 +904,7 @@
       const on = new Set(mine.map((c) => (c.head || c).id)); mine.forEach((c) => on.add(c.story.id));
       scene.classed("pnt-focus", true); nodeSel.classed("pnt-on", (n) => on.has(n.id)); linkSel.classed("pnt-on", (l) => on.has(l.target.id) && on.has(l.source.id));
       $(".pnt-hint").style.visibility = "hidden";
+      inspectVoice(j);
       const P = $(".pnt-panel");
       P.querySelector("h2").innerHTML = `${p.img ? `<img class="pnt-pimg" src="${esc(p.img)}" alt="">` : ""}${esc(p.n)}`;
       P.querySelector(".pnt-pd").textContent = p.role || p.o || "";
@@ -859,17 +949,89 @@
         <span class="bf-rv">${sparkSvg(r.series)}${r.today ? `<span class="bf-pill bf-pn">+${r.today} ${d === S.days.length - 1 ? "today" : "that day"}</span>` : ""}<span class="bf-fc">${r.fv.map((p) => `<img src="${esc(p.img)}" alt="${esc(p.n)}" title="${esc(p.n)}" loading="lazy">`).join("")}</span></span></a>`).join("");
     }
     /* ---------- the Explorer opens for subscribers ---------- */
+
+    /* ---------- Explorer: the whole-page tool (filters left, map centre, inspector right) ---------- */
+    S.off = new Set(); // stories switched off in the story list
+    const storyRows = () => d3.sort(S.stories, (s) => -s.total).slice(0, 14);
+    function storyList() {
+      $(".bx-stories").innerHTML = storyRows().map((s) => `<label class="bx-st"><input type="checkbox" data-s="${esc(s.id)}" checked><button type="button" class="bx-sn" data-s="${esc(s.id)}" title="${esc(s.label)}">${esc(s.label)}</button><em>${s.total}</em></label>`).join("");
+    }
+    document.addEventListener("change", (e) => {
+      const cb = e.target.closest(".bx-st input"); if (!cb) return;
+      if (cb.checked) S.off.delete(cb.dataset.s); else S.off.add(cb.dataset.s);
+      render(false);
+    });
+    document.addEventListener("click", (e) => {
+      const b = e.target.closest(".bx-sn"); if (!b) return;
+      const s = S.stories.find((x) => x.id === b.dataset.s); if (s) focus(s);
+    });
+    // per-day bars under the map; tap a bar to jump to that day
+    function hist() {
+      const end = S.days.length - 1, from = Math.max(0, end - 13);
+      const v = d3.range(from, end + 1).map((d) => S.children.filter((c) => c.day === d && !S.off.has(c.story.id) && (S.scope === "all" || (S.scope === "intl") === !!c.intl)).length);
+      const m = d3.max(v) || 1;
+      $(".bx-hist").innerHTML = v.map((x, i) => `<button type="button" data-d="${from + i}" class="${from + i === S.cur ? "on" : ""}" style="height:${Math.max(4, (x / m) * 100).toFixed(0)}%" title="${shortDate(S.days[from + i])}: ${pl2(x, "piece or report", "pieces and reports")}" aria-label="${shortDate(S.days[from + i])}: ${x}"></button>`).join("");
+      $(".bx-a0").textContent = dayMon(S.days[from]); $(".bx-a1").textContent = dayMon(S.days[Math.min(end, from + 7)]);
+      const t = S.children.filter((c) => c.day === S.cur).length;
+      $(".bx-new").textContent = `+${t} ${S.cur === end ? "today" : "that day"}`;
+    }
+    document.addEventListener("click", (e) => { const b = e.target.closest(".bx-hist button"); if (b) jump(+b.dataset.d); });
+    // the inspector: a story's numbers, who broke it, whether it went global, its voices and latest coverage
+    function inspect(s) {
+      const box = $(".bx-insp"); if (!box || !s) return;
+      const end = S.cur, from = Math.max(0, end - 13);
+      const k = s.kids.filter((c) => c.day <= end && !S.off.has(c.story.id));
+      const per = d3.rollup(k, (v) => v.length, (c) => c.day);
+      const first = d3.least(k, (c) => c.day), glob = s.glob && s.glob.day <= end;
+      const fv = d3.sort([...d3.rollup(k.filter((c) => c.type === "piece" && c.j && S.J[c.j] && S.J[c.j].img), (v) => v.length, (c) => c.j)], (x) => -x[1]).slice(0, 6).map((x) => S.J[x[0]]);
+      const latest = d3.sort(k, (c) => -c.day).slice(0, 5);
+      const dek = String(s.dek || "");
+      box.innerHTML = `<p class="bx-k">${esc(s.cat || s.place || "")} · Story</p><h3 class="bx-ih">${esc(s.label)}</h3>
+        ${dek ? `<p class="bx-dek">${esc(dek.length > 280 ? dek.slice(0, 277).replace(/\s+\S*$/, "") + "…" : dek)}</p>` : ""}
+        <div class="bx-kpi"><div><b>${k.length}</b><span>pieces &amp; reports</span></div><div><b>${new Set(k.map((c) => c.src)).size}</b><span>outlets</span></div><div><b>+${per.get(end) || 0}</b><span>${end === S.days.length - 1 ? "today" : "that day"}</span></div></div>
+        ${first ? `<p class="bx-f"><span class="bf-pill bf-pn">First</span>${esc(first.src)}, ${dayMon(first.d)}</p>` : ""}
+        <p class="bx-f"><span class="bf-pill bf-pg">${glob ? "Went global" : "SA only"}</span>${glob ? `${esc(s.glob.src)}, ${dayMon(s.glob.d)} · ${pl2(s.intlNow.size, "international outlet", "international outlets")}` : "No international outlet yet"}</p>
+        ${fv.length ? `<p class="bx-f bx-fv"><span class="bf-fc">${fv.map((p) => `<img src="${esc(p.img)}" alt="${esc(p.n)}" title="${esc(p.n)}">`).join("")}</span>Top voices</p>` : ""}
+        <div class="bx-spk">${sparkSvg(d3.range(from, end + 1).map((x) => per.get(x) || 0))}</div>
+        <ul class="bx-list">${latest.map((c) => `<li><a href="${esc(c.url)}" target="_blank" rel="noopener"><span>${esc(c.src)} · ${dayMon(c.d)}</span>${esc(c.label)}</a></li>`).join("")}</ul>
+        <a class="bx-more" href="coalitions.html#${encodeURIComponent(s.ev)}">Read the story on the Coalitions Tracker →</a>`;
+    }
+    function inspectVoice(j) {
+      const box = $(".bx-insp"), p = S.J[j]; if (!box || !p) return;
+      const mine = S.children.filter((c) => c.type === "piece" && c.j === j && c.day <= S.cur);
+      const items = [...d3.group(mine, (c) => c.item).values()].map((v) => v[0]).sort((a, b) => b.d.localeCompare(a.d));
+      const stories = [...new Set(mine.map((c) => c.story))];
+      box.innerHTML = `<p class="bx-k">${p.group === "player" ? "Key player" : "Voice"}</p><h3 class="bx-ih bx-vh">${p.img ? `<img src="${esc(p.img)}" alt="">` : ""}${esc(p.n)}</h3><p class="bx-dek">${esc(p.role || p.o || "")}</p>
+        <div class="bx-kpi"><div><b>${items.length}</b><span>${p.group === "player" ? "articles about them" : "pieces"}</span></div><div><b>${stories.length}</b><span>stories</span></div><div><b>${new Set(items.map((c) => c.src)).size}</b><span>outlets</span></div></div>
+        <p class="bx-k" style="margin-top:12px">Stories</p><p class="bx-sts">${stories.slice(0, 6).map((s) => `<button type="button" class="bx-sn" data-s="${esc(s.id)}">${esc(s.cat || s.place || s.label)}</button>`).join("")}</p>
+        <ul class="bx-list">${items.slice(0, 6).map((c) => `<li><a href="${esc(c.url)}" target="_blank" rel="noopener"><span>${esc(c.src)} · ${dayMon(c.d)}</span>${esc(c.label)}</a></li>`).join("")}</ul>`;
+    }
+    const leadStory = () => d3.greatest(S.stories, (s) => [s.kids.filter((c) => c.day === S.cur).length, s.total].join("").padStart(12, "0"));
+    // switch the page to the Explorer, and back
+    function enter() {
+      document.body.classList.add("bx-on");
+      $(".bf-x").classList.remove("bf-lock");
+      $(".bx-srch").appendChild($("#ed-ask"));
+      if (location.hash !== "#explore") history.pushState(null, "", "#explore");
+      window.scrollTo(0, 0);
+      if (!S.focus) inspect(d3.greatest(S.stories, (s) => s.kids.filter((c) => c.day === S.cur).length * 1e4 + s.total));
+    }
+    function leave() {
+      document.body.classList.remove("bx-on");
+      $(".bf-x").classList.add("bf-lock");
+      $(".bf-cols").before($("#ed-ask"));
+      if (location.hash === "#explore") history.pushState(null, "", location.pathname + location.search);
+      window.scrollTo(0, 0);
+    }
+    $(".bx-back").addEventListener("click", leave);
+    addEventListener("popstate", () => { if (location.hash !== "#explore" && document.body.classList.contains("bx-on")) leave(); });
+
     function unlock(then) {
-      const go = () => {
-        const x = $(".bf-x"); x.classList.remove("bf-lock"); $(".bf-teaser").classList.add("bf-open");
-        x.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
-        if (then) setTimeout(then, RM ? 0 : 450);
-      };
+      const go = () => { enter(); if (then) setTimeout(then, 60); };
       if (!$(".bf-x").classList.contains("bf-lock")) return then && then();
       if (S.gate) S.gate(go); else go();
     }
     $(".bf-explore").addEventListener("click", () => unlock());
-    if (location.hash === "#explore") setTimeout(() => unlock(), 600);
     document.querySelectorAll(".bf-seg").forEach((g) => g.addEventListener("click", (e) => {
       const b = e.target.closest("button"); if (!b) return;
       g.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
@@ -907,7 +1069,7 @@
       scene.classed("pnt-focus", !!s);
       $(".pnt-hint").style.visibility = s ? "hidden" : "";
       if (!s) { nodeSel.classed("pnt-on", false); linkSel.classed("pnt-on", false); p.hidden = true; return; }
-      mark(s);
+      mark(s); inspect(s);
       const k = s.kids.filter((c) => c.day <= S.cur);
       const pcs = new Set(k.filter((c) => c.type === "piece").map((c) => c.item)).size;
       const rps = k.filter((c) => c.type === "report").length;
@@ -1115,7 +1277,9 @@
 
     if (!window.d3 || !window.PreambleFeed) { $(".pnt-map").innerHTML = '<p class="pnt-err">The tracker could not load. Please refresh the page.</p>'; return; }
     PreambleFeed.load().then((D) => {
-      build(D); layout(); draw(); legend(); controls();
+      build(D); layout(); draw(); legend(); controls(); storyList();
+      { const ed = D.edition || {}; $(".bx-upd").textContent = ed.time ? `Updated ${ed.time} SAST` : ""; }
+      if (location.hash === "#explore") setTimeout(() => unlock(), 300);
       document.querySelectorAll(".pnt-view a").forEach((a) => { if ((a.dataset.v === "faces") === FACES) a.setAttribute("aria-current", "true"); });
       if (FACES) {
         // open zoomed in on the story with the newest piece, so faces and logos can be read
