@@ -191,3 +191,5 @@
 @media (min-width: 721px) { .pr-sublogo img { height: 32px; } }
 @media (max-width: 720px) { .pr-sublogo img { height: 31px; } }
 @media (max-width: 370px) { .pr-sublogo img { height: 28px; } }
+/* the current mayor: name underlined only, no ring round the photo */
+.my-rail a[aria-current] img, .my-rail a[aria-current="page"] img, .my-rail a[aria-current] .pr-ini { box-shadow: none; outline: 0; border: 0; }
