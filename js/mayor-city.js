@@ -65,6 +65,9 @@
         ${T.map(([k, , vs], i) => `<div class="pl-beat mk-beat" data-beat="${k}"${i ? " hidden" : ""}><div class="pr-vgrid">${vs.map(vcard).join("")}</div></div>`).join("")}` : none("South African")}</div>
       <div class="mk-scp" data-sc="intl" hidden><p class="pl-gsub">Foreign correspondents and international outlets · most articles about the city first</p>
         ${intl.length ? `<div class="pr-vgrid">${intl.map(vcard).join("")}</div>` : none("international")}</div></section>` : "";
+    // the Mayors Tracker's story on this mayor, under their name
+    const story = (D.stories || []).find((x) => x.id === K);
+    const storyD = story ? (story.r || []).map((id) => (D.reports.find((r) => r.id === id) || {}).d).filter(Boolean).sort().pop() || D.updated : "";
     const named = C.members.length, upd = [M.updated, D.updated].sort().pop();
     root.innerHTML = `
       <header class="pl-ed pr-ed">
@@ -72,6 +75,12 @@
         <div class="mk-mayor">${face(mayor)}<span><h1 class="pl-date">${esc(mayor.n)}</h1><span>${esc(mayor.role)} · ${esc(mayor.party)}</span></span></div>
         <p class="pl-asof">Updated ${longDay(upd)} · ${named} of ${C.seats} committee members named</p>
       </header>
+      ${story ? `<article class="pr-lead mk-story">
+        <p class="pl-cat">${esc(story.cat)} <span>updated ${day(storyD)}</span></p>
+        <h2>${esc(story.h)}</h2>
+        <p class="pl-dek">${esc(story.dek)}</p>
+        <section class="pl-brief"><h2>In brief</h2><ul class="pr-brief">${story.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul></section>
+      </article>` : ""}
       <section class="pl-sec">
         <h3 class="pl-sh">Mayoral committee <span class="pl-covn">${named} of ${C.seats}</span></h3>
         ${C.note ? `<p class="mk-note">${esc(C.note)}</p>` : ""}
