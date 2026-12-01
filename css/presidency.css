@@ -185,3 +185,5 @@
 .pr-page .pl-row { color: var(--text); text-decoration: none; }
 .pr-page .pl-row .pl-rt > span { color: var(--muted2); }
 .mk-all .pl-stmore { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; margin-top: 12px; padding: 12px; border: 1px solid var(--rule2); background: #fff; color: var(--text); font: 700 14.5px var(--font); cursor: pointer; }
+/* desktop: the mayor strip as slim as the home band */
+@media (min-width: 721px) { .my-rail { gap: 30px; padding: 7px 0; } .my-rail a { gap: 8px; } .my-rail img, .my-rail .pr-ini { width: 26px; height: 26px; border-radius: 3px; font-size: 11px; } .my-rail b { font-size: 13.5px; } .my-rail a[aria-current] b { text-decoration-thickness: 1.5px; text-underline-offset: 3px; } }
