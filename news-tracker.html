@@ -289,6 +289,29 @@
     .pnt-logo { stroke: #c9ccd2; stroke-width: 1; }
     .pnt-whole { display: block; margin: 0 0 8px auto; flex: none; padding: 5px 12px; border: 1px solid #d6dae1; border-radius: 999px; background: #fff; font: 600 12.5px "DM Sans", sans-serif; color: #121212; cursor: pointer; white-space: nowrap; }
     .pnt-legend { align-items: center; }
+    /* what changed, went global, voice profiles */
+    .pnt-today { margin: 14px 0 4px; padding: 10px 0 2px; border-top: 1px solid var(--fg, #121212); }
+    .pnt-th { margin: 0 0 6px; font: 700 12px "DM Sans", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+    .pnt-tl { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+    .pnt-tl li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; font-size: 14px; line-height: 1.35; }
+    .pnt-tl li > span { flex: 0 0 150px; font-size: 12px; font-weight: 700; color: var(--muted, #6b6b6b); }
+    .pnt-tl li > em { font-style: normal; font-size: 12.5px; color: var(--muted, #6b6b6b); }
+    button.pnt-go { all: unset; cursor: pointer; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .pnt-row.pnt-go { cursor: pointer; }
+    .pnt-row.pnt-go:hover .pnt-nm { text-decoration: underline; }
+    .pnt-go:focus-visible { outline: 2px solid #1f5fc2; outline-offset: 2px; }
+    .pnt-glob { margin-top: 14px; max-width: 420px; border-top: 1px solid var(--fg, #121212); padding: 8px 0 4px; }
+    .pnt-glob h3 { margin: 0 0 6px; font: 700 12px "DM Sans", sans-serif; letter-spacing: .08em; }
+    .pnt-gl { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 13.5px; }
+    .pnt-gl li { display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 6px; }
+    .pnt-gl li > i { font-style: normal; font-size: 12px; color: var(--muted, #6b6b6b); padding-top: 1px; }
+    .pnt-gl li span { display: block; font-size: 12px; color: var(--muted, #6b6b6b); }
+    .pnt-pg { font-size: 12.5px; font-weight: 600; }
+    .pnt-plist { list-style: none; margin: 4px 0 8px; padding: 0; display: grid; gap: 6px; max-height: 220px; overflow: auto; }
+    .pnt-plist a { font-weight: 400 !important; text-decoration: none; color: inherit; display: block; font-size: 13px; line-height: 1.35; }
+    .pnt-plist a span { display: block; font-size: 11.5px; color: var(--muted, #6b6b6b); }
+    .pnt-pimg { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; filter: grayscale(1); vertical-align: middle; margin-right: 8px; }
+    @media (max-width: 720px) { .pnt-tl li > span { flex-basis: 100%; } .pnt-glob { max-width: none; } }
   </style>
 </head>
 <body class="rs-page pnt-page">
@@ -318,6 +341,7 @@
       <input class="pnt-range" type="range" min="0" max="0" step="1" value="0" aria-label="Timeline: choose a day">
     </div>
     <div class="pnt-in">
+      <section class="pnt-today" aria-label="What changed"><h3 class="pnt-th"></h3><ul class="pnt-tl"></ul></section>
       <form class="ed-ask" id="ed-ask" role="search" autocomplete="off"><div class="ed-ask-bar"><input class="ed-ask-in" id="ed-ask-in" type="search" placeholder="Search the tracker: who covered the Joburg mayor talks?" aria-label="Search the News Tracker"><button class="ed-ask-go" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></form>
       <div class="pnt-stage">
         <div class="pnt-mapcol">
@@ -328,10 +352,11 @@
             <div class="pnt-reel" hidden aria-hidden="true"><div class="pnt-num"></div><div class="pnt-rl"></div></div>
             <div class="pnt-surge" role="status"></div>
             <div class="pnt-tip" hidden></div>
-            <div class="pnt-panel" hidden><button class="pnt-px" type="button" aria-label="Close">×</button><h2></h2><p class="pnt-pd"></p><p class="pnt-pm"></p><a href="#"></a></div>
+            <div class="pnt-panel" hidden><button class="pnt-px" type="button" aria-label="Close">×</button><h2></h2><p class="pnt-pd"></p><p class="pnt-pm"></p><p class="pnt-pg"></p><ul class="pnt-plist"></ul><a class="pnt-pa" href="#"></a></div>
           </div>
           <p class="pnt-hint"></p>
           <div class="pnt-trend" aria-label="Trending voices"><h3>TRENDING</h3><div class="pnt-rows"></div></div>
+          <div class="pnt-glob" aria-label="Stories that went global"><h3>WENT GLOBAL</h3><ol class="pnt-gl"></ol></div>
         </div>
         <aside class="pnt-feed" aria-label="Latest pieces and reports" aria-live="off"></aside>
       </div>
@@ -393,8 +418,13 @@
     const S = { tok: 0, playing: false, cur: 0, days: [], nodes: [], links: [], focus: null, hidden: new Set(), prevRank: [] };
 
     /* ---------- data: live feed + hourly additions, joined by js/feed.js ---------- */
+    // international outlets: the tracker's own list, plus well-known foreign outlets by name
+    const INTL_RE = /^(Reuters|Bloomberg|Financial Times|BBC|Al Jazeera|The New York Times|New York Times|The Economist|The Guardian|AFP|AP|Associated Press|The Washington Post|Washington Post|CNN|DW|France 24|RFI|Ahram Online|The Africa Report|African Business|The Globe and Mail|The Wall Street Journal|WSJ|Le Monde|Der Spiegel|NOS|Semafor|Politico|The Telegraph|The Times|Sky News|CNBC Africa|Voice of America|VOA)( |$|\.com)/i;
+    let INTL = new Set();
+    const isIntl = (src) => INTL.has(src) || INTL_RE.test(String(src || ""));
     function build(D) {
       const J = D.journalists || {}, BY = {};
+      INTL = new Set(D.outlets_intl || []);
       D.items.forEach((i) => { BY[i.id] = i; });
       const nodes = [], links = [], kids = {};
       const add = (n) => { nodes.push(n); return n; };
@@ -428,7 +458,7 @@
       const days = [];
       for (let t = parse(ds[0]); iso(t) <= ds[ds.length - 1]; t = new Date(t.getTime() + 864e5)) days.push(iso(t));
       const di = {}; days.forEach((d, k) => { di[d] = k; });
-      children.forEach((c) => { c.day = di[c.d]; });
+      children.forEach((c) => { c.day = di[c.d]; c.intl = isIntl(c.src); });
       [...stories, ...onodes].forEach((n) => { n.day = d3.min(n.kids, (c) => c.day); n.total = n.kids.length; });
       if (FACES) {
         // one face per person per story, sized by how many pieces they have on it; later pieces fold into the first
@@ -537,7 +567,7 @@
       svg.call(zoom).on("dblclick.zoom", null);
       nodeSel.on("mouseenter", (e, n) => { if (!TOUCH) tip(n, e.currentTarget); })
         .on("mouseleave", () => { if (!TOUCH) tip(null); })
-        .on("click", (e, n) => { e.stopPropagation(); if (n.type === "story") { tip(null); focus(n); } else if (TOUCH) tip(n, e.currentTarget); });
+        .on("click", (e, n) => { e.stopPropagation(); if (n.type === "story") { tip(null); focus(n); } else if (n.type === "piece" && n.j && S.J[n.j] && (!TOUCH || S.tipped === n)) { tip(null); S.tipped = null; profile(n.j); } else if (TOUCH) { tip(n, e.currentTarget); S.tipped = n; } });
       svg.on("click", () => { tip(null); focus(null); });
     }
 
@@ -587,7 +617,7 @@
       if (S.focus) mark(S.focus);
       if (annSel) annSel.style("display", (s) => visible(s) ? null : "none")
         .select(".sub").text((s) => { const k = s.kids.filter(shown).length; return `${k} ${k === 1 ? "piece" : "pieces"}`; });
-      counts(); trending(); bar();
+      counts(); trending(); bar(); global(); today();
       $(".pnt-dl").textContent = longDate(S.days[S.cur]);
       $(".pnt-ds").textContent = shortDate(S.days[S.cur]);
     }
@@ -625,7 +655,7 @@
         let el = rowEls[t.j];
         const p = S.J[t.j] || {};
         if (!el) {
-          el = document.createElement("div"); el.className = "pnt-row";
+          el = document.createElement("div"); el.className = "pnt-row pnt-go"; el.dataset.j = t.j; el.setAttribute("role", "button"); el.tabIndex = 0;
           const ini = (p.n || "?").split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
           el.innerHTML = `<span class="pnt-rk"></span><span class="pnt-ph">${p.img ? `<img src="${esc(p.img)}" alt="" width="22" height="22" loading="lazy">` : esc(ini)}</span><span class="pnt-nm">${esc(p.n || t.j)}</span><span class="pnt-bt"><i></i></span><span class="pnt-ct"></span>`;
           const img = el.querySelector("img"); if (img) img.onerror = () => { img.parentNode.textContent = ini; };
@@ -667,6 +697,65 @@
     }
     PHONE.addEventListener("change", () => feedTo(S.cur));
 
+
+    /* ---------- what changed on the day showing; stories that went global; voice profiles ---------- */
+    const pl2 = (n, a, b) => `${n} ${n === 1 ? a : b}`;
+    function today() {
+      const d = S.cur, kids = S.children.filter((c) => c.day === d);
+      const label = d === S.days.length - 1 ? "What changed today" : `What changed on ${shortDate(S.days[d])}`;
+      $(".pnt-th").textContent = label;
+      const ul = $(".pnt-tl");
+      if (!kids.length) { ul.innerHTML = "<li>No new pieces or reports on this day.</li>"; return; }
+      const best = (key) => { const m = d3.rollup(kids, (v) => v.length, key); return d3.greatest([...m], (x) => x[1]); };
+      const st = best((c) => c.story), ou = best((c) => c.outlet);
+      const vm = d3.rollup(kids.filter((c) => c.type === "piece" && c.j), (v) => new Set(v.map((c) => c.item)).size, (c) => c.j);
+      const vo = d3.greatest([...vm], (x) => x[1]);
+      const glob = S.stories.filter((s) => s.glob && s.glob.day === d);
+      const li = [];
+      if (st) li.push(`<li><span>Fastest-growing story</span><button type="button" class="pnt-go" data-s="${esc(st[0].id)}">${esc(st[0].label)}</button><em>+${pl2(st[1], "piece or report", "pieces and reports")}</em></li>`);
+      if (ou) li.push(`<li><span>Busiest outlet</span><b>${esc(ou[0].label)}</b><em>${pl2(ou[1], "piece or report", "pieces and reports")}</em></li>`);
+      if (vo) { const p = S.J[vo[0]] || {}; li.push(`<li><span>Most active voice</span><button type="button" class="pnt-go" data-j="${esc(vo[0])}">${esc(p.n || vo[0])}</button><em>${pl2(vo[1], "piece", "pieces")}</em></li>`); }
+      if (glob.length) li.push(`<li><span>Went global</span><button type="button" class="pnt-go" data-s="${esc(glob[0].id)}">${esc(glob[0].label)}</button><em>first reported abroad by ${esc(glob[0].glob.src)}</em></li>`);
+      ul.innerHTML = li.join("");
+    }
+    // when each story was first reported by an international outlet (as of the day showing)
+    function global() {
+      S.stories.forEach((s) => {
+        const ik = s.kids.filter((c) => c.intl).sort((a, b) => a.day - b.day);
+        s.glob = ik[0] || null;
+        s.intlNow = new Set(ik.filter((c) => c.day <= S.cur).map((c) => c.src));
+      });
+      const top = d3.sort(S.stories.filter((s) => s.intlNow.size && s.day <= S.cur), (s) => -s.intlNow.size).slice(0, 5);
+      $(".pnt-gl").innerHTML = top.length ? top.map((s, i) => `<li><i>${i + 1}</i><div><button type="button" class="pnt-go" data-s="${esc(s.id)}">${esc(s.label)}</button><span>${pl2(s.intlNow.size, "international outlet", "international outlets")} · first ${esc(s.glob.src)}, ${dayMon(s.glob.d)}</span></div></li>`).join("")
+        : "<li><span>No story has reached international outlets yet.</span></li>";
+    }
+    // a voice's profile in the panel: their pieces up to the day showing, the stories they covered
+    function profile(j) {
+      const p = S.J[j]; if (!p) return;
+      S.focus = null;
+      const mine = S.children.filter((c) => c.type === "piece" && c.j === j && c.day <= S.cur);
+      const items = [...d3.group(mine, (c) => c.item).values()].map((v) => v[0]).sort((a, b) => b.d.localeCompare(a.d));
+      const stories = new Set(mine.map((c) => c.story.id));
+      const on = new Set(mine.map((c) => (c.head || c).id)); mine.forEach((c) => on.add(c.story.id));
+      scene.classed("pnt-focus", true); nodeSel.classed("pnt-on", (n) => on.has(n.id)); linkSel.classed("pnt-on", (l) => on.has(l.target.id) && on.has(l.source.id));
+      $(".pnt-hint").style.visibility = "hidden";
+      const P = $(".pnt-panel");
+      P.querySelector("h2").innerHTML = `${p.img ? `<img class="pnt-pimg" src="${esc(p.img)}" alt="">` : ""}${esc(p.n)}`;
+      P.querySelector(".pnt-pd").textContent = p.role || p.o || "";
+      P.querySelector(".pnt-pm").textContent = p.group === "player" ? `${pl2(items.length, "article", "articles")} about them on ${pl2(stories.size, "story", "stories")}` : `${pl2(items.length, "piece", "pieces")} on ${pl2(stories.size, "story", "stories")}`;
+      P.querySelector(".pnt-pg").textContent = "";
+      P.querySelector(".pnt-plist").innerHTML = items.slice(0, 5).map((c) => `<li><a href="${esc(c.url)}" target="_blank" rel="noopener"><span>${dayMon(c.d)} · ${esc(c.src)}</span>${esc(c.label)}</a></li>`).join("");
+      const a = P.querySelector(".pnt-pa"); a.href = "coalitions.html"; a.textContent = "See them on the Coalitions Tracker →";
+      P.hidden = false;
+    }
+    document.addEventListener("click", (e) => {
+      const b = e.target.closest(".pnt-go"); if (!b) return;
+      e.stopPropagation();
+      if (b.dataset.j) profile(b.dataset.j);
+      else { const s = S.stories.find((x) => x.id === b.dataset.s); if (s) focus(s); }
+      if (b.closest(".pnt-today, .pnt-glob")) $(".pnt-map").scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "center" });
+    });
+
     /* ---------- tooltip, focus panel ---------- */
     function tip(n, el) {
       const t = $(".pnt-tip");
@@ -706,7 +795,10 @@
       p.querySelector("h2").textContent = s.label;
       p.querySelector(".pnt-pd").textContent = s.dek || "";
       p.querySelector(".pnt-pm").textContent = `${[s.place, s.cat].filter(Boolean).join(" · ")}${s.place || s.cat ? " · " : ""}${pcs} voice pieces · ${rps} reports · ${ous} outlets`;
-      const a = p.querySelector("a"); a.href = `coalitions/${encodeURIComponent(s.ev)}.html`; a.textContent = "Read the story →";
+      p.querySelector("h2").textContent = s.label;
+      p.querySelector(".pnt-pg").textContent = s.glob && s.glob.day <= S.cur ? `Went global on ${dayMon(s.glob.d)}, first reported abroad by ${s.glob.src} · ${pl2(s.intlNow.size, "international outlet", "international outlets")} so far` : "Reported by South African outlets only so far";
+      p.querySelector(".pnt-plist").innerHTML = "";
+      const a = p.querySelector(".pnt-pa"); a.href = `coalitions/${encodeURIComponent(s.ev)}.html`; a.textContent = "Read the story →";
       p.hidden = false;
     }
     $(".pnt-px").addEventListener("click", (e) => { e.stopPropagation(); focus(null); });
