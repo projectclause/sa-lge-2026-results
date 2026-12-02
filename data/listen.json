@@ -72,10 +72,10 @@
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
-      "sec": 128,
-      "hash": "873eba8925c2",
-      "chars": 1843,
-      "at": "2026-12-02T10:44:27Z"
+      "sec": 130,
+      "hash": "a5ca2ee09746",
+      "chars": 1898,
+      "at": "2026-12-02T22:06:28Z"
     },
     "gnu": {
       "file": "audio/gnu.mp3",
@@ -219,7 +219,7 @@
     }
   },
   "month": "2026-12",
-  "used": 85292,
+  "used": 87190,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }

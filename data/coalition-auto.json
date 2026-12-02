@@ -1,8 +1,8 @@
 {
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
-    "date": "2026-12-02",
-    "time": "21:59"
+    "date": "2026-12-03",
+    "time": "00:03"
   },
   "items": [
     {
@@ -3160,6 +3160,30 @@
       "src": "The South African",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaF92WVRSTFFMa0FIRkM5VjNNdldIQ3cyU2JGdjZHTUxSZUo3MWt4ZTVBV2dGX0Z3OVpZaW9JNHVPUFE1MkJTbW0zQVhhakN3ZDh5Y05SNllXbWtrcW9QcV85OVhRRGk1aU9rWkM5Q19MQjVQeE5BTEFndl80MG1BOTFIVFMxYkhLQnEyNWQ3N0RYT2N6VWg1aDZTVkhLN0FHRUhKNmNUM04?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-64fee07c22",
+      "j": "phakathi",
+      "d": "2026-12-02",
+      "kind": "Video",
+      "place": "eThekwini",
+      "h": "WATCH: eThekwini Mayor calls for stronger water-loss monitoring as Southern Aqueduct upgrade nears completion",
+      "s": "The Cape Times reports eThekwini mayor Mxolisi Phakathi has called for stronger water-loss monitoring as the Southern Aqueduct upgrade nears completion.",
+      "src": "Cape Times",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWHNqcVhQekhOMnlVallMcXlHajZucS1kd3pEOFJfZEJHUmIzN1ZsX2I0MFNWZzFXNkRkMzRfelVHVlhrNVFCTnFGRGdaa0hlNU95cDF3REpoNUZMSVB2NDdtYl9HSzVmQWl6NjdKT3JERU1leXl5TXBJdVdYWFVQODhuRVY5RWZPMzdRU1JHaVdwcmsxNnF4bWtSZkZCOFpKNERidnIzMHM0ZW00WDFMSWh6WkpkcGFhN1NXM2VpWWJCMVZPNHBjWXBfOHhIa0NNd0d1Qm8zR25yR2VqT2lyYUdfejVCLXMtQlZfY2NR?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-3e6b00d1f8",
+      "j": "geordin",
+      "d": "2026-12-02",
+      "kind": "Article",
+      "place": "Gauteng metros",
+      "h": "'Politics and the love of power trumped residents': Hill-Lewis on ANC's handling of Gauteng coalitions",
+      "s": "Jacaranda FM reports DA leader Geordin Hill-Lewis says 'politics and the love of power trumped residents' in the ANC's handling of the Gauteng coalitions.",
+      "src": "Jacaranda FM",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemRaeWdLYUtsQUp4elZ5YjFCdlZJRmxZSnplUjlxRjdEZDZTYXc3Qm9ORlhOYWJTMW1RXzlaVWlkdHZTc0xpa0Y3S3REazFKdTRZQi1saHJ3RW96cUxLTXZGQkZXb3BEbDZiTEJCcDM5ZkI4bWpxTE1KbWVXNDg5bWlOdGJsTkpnQXlDTUlyc2lWR2s?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3310,7 +3334,8 @@
       "a-6c3f43d807",
       "a-1ac0505010",
       "a-d0f8d902b7",
-      "a-c3d82c068e"
+      "a-c3d82c068e",
+      "a-3e6b00d1f8"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -6119,7 +6144,7 @@
       "dek": "SABC News, News24, eNCA, The Witness, Daily Maverick, The Citizen, DailyNews and others report the MK Party’s Mxolisi Phakathi has been elected eThekwini mayor through a deal with the ANC, and SABC News and Central News South Africa report he has set a 100-day target to resolve the water crisis. IOL and TimesLIVE report he has led an operation targeting hijacked buildings in Durban, and IOL reports Mncwango has called for annual lifestyle audits of councillors.",
       "brief": [
         "SABC News, DailyNews, The Witness, eNCA, IOL, The National, Central News South Africa and others report Phakathi was elected mayor with ANC help; Scrolla.Africa reports MK took eThekwini after a rival turned down an offer of the mayor's chair, and TimesLIVE reports Phakathi pledged 'radical change'.",
-        "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, and IOL, the Weekend Argus and the Sunday Tribune report he warns the Southern Aqueduct will not end the crisis; SABC News reported his first media briefing was postponed.",
+        "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, and IOL, the Weekend Argus and the Sunday Tribune report he warns the Southern Aqueduct will not end the crisis; the Cape Times reports he has called for stronger water-loss monitoring as the aqueduct upgrade nears completion.",
         "IOL and TimesLIVE report Phakathi targeted hijacked buildings and homelessness in an early morning Durban operation, and IOL reports Mncwango has called for annual lifestyle audits of eThekwini councillors.",
         "News24 reports the new executive committee has ten seats shared among four parties; the Sunday Tribune and IOL report MK's Thabani Luthuli was elected deputy mayor, and DailyNews reports the ANC's Thabani Nyawose retained the speaker's position.",
         "IOL reported the DA faced a lockout as MK and the ANC drew closer, SABC News reports a last-minute DA offer to the ANC failed, and IOL and EWN report five councillors, including former mayor Cyril Xaba, resigned from council."
@@ -6146,7 +6171,8 @@
         "a-2ce0283504",
         "a-3981478c2e",
         "a-a9c59f9f07",
-        "a-7a8ccf439b"
+        "a-7a8ccf439b",
+        "a-64fee07c22"
       ],
       "coverage": [
         {
@@ -12652,6 +12678,8 @@
     "3c431d3cb50e",
     "f118a9a05cc6",
     "7438958f46a2",
-    "6d9b7174f8d0"
+    "6d9b7174f8d0",
+    "64fee07c2266",
+    "3e6b00d1f8bd"
   ]
 }
