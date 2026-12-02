@@ -1,6 +1,6 @@
 {
   "note": "Mayoral committees of the metros, for the city pages under the Mayors Tracker (js/mayor-city.js). Headlines are each outlet's own. Add a city by its key from data/mayors-tracker.json (jhb, tsh, eku, cpt, eth, nma, buf, man), give it a page, and set that page on the mayor in data/mayors-tracker.json.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "cities": {
     "jhb": {
       "city": "Johannesburg",
@@ -12,7 +12,7 @@
       "page": "mayors-johannesburg.html",
       "seats": 10,
       "announced": "2026-11-30",
-      "note": "Herman Mashaba named seven of the ten members of his mayoral committee on Monday, 30 November 2026. The three seats still open are ANC portfolios for which the party had not yet submitted names, TimesLIVE and Business Day report.",
+      "note": "The committee is complete: three ANC councillors were sworn in on 1 December, EWN reports. Their names and portfolios will be added once confirmed.",
       "members": [
         {
           "k": "radebe",
@@ -74,19 +74,22 @@
       ],
       "vacant": [
         {
-          "n": "To be named",
+          "n": "ANC member",
           "port": "Energy, Environment and Waste Management",
-          "party": "ANC"
+          "party": "ANC",
+          "sworn": "2026-12-01"
         },
         {
-          "n": "To be named",
+          "n": "ANC member",
           "port": "Human Settlements",
-          "party": "ANC"
+          "party": "ANC",
+          "sworn": "2026-12-01"
         },
         {
-          "n": "To be named",
+          "n": "ANC member",
           "port": "Health and Social Development",
-          "party": "ANC"
+          "party": "ANC",
+          "sworn": "2026-12-01"
         }
       ],
       "reports": [
@@ -286,6 +289,89 @@
           "who": [
             "baloyi"
           ]
+        },
+        {
+          "id": "c13",
+          "d": "2026-12-01",
+          "t": "2026-12-01T15:51:45Z",
+          "src": "EWN",
+          "h": "Joburg mayoral committee now complete after 3 ANC councillors sworn in",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGhrVDlhUXJKSVh1VUZEbFJpRzhMVjdVd3J6NUJ6TnpDdUJOVHZtTURvdENBQU1jWUlHN1V5RjdQNHM0eEZKbi1vVjBOM3VOZmNqemtldWMyNzllMXlwWDZCTkdzdDhBWHducERiQXVqQ3NYdGlVLVRycVVqUkFsNmp6S3FPSDd6WmhRTnlaM2FXZ1hDWV94amhUYVN2MV9kNnd2N1Nn?oc=5",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "ewn"
+        },
+        {
+          "id": "c14",
+          "d": "2026-12-02",
+          "t": "2026-12-02T08:09:15Z",
+          "src": "Inside Metros",
+          "h": "Mashaba completes Joburg mayoral committee, with ANC taking four portfolios",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFhVMXlMVkVUNXJmYkhaNzBsQmJnQjVfYmwwTTBWRHUwNTZlRGZYa0dxU1lRLXYzeVgtbGdDN0Rsc3U1RkxpX0lVVXZPbExKV3BaME9iZDJKYjZWX1MzNjBEV05WS1FiSzByazh1c29SeDJnem1UTHdNUzNOY1RKVk5EWWxEREpXb0JOMXJNOEhVTFFrdUl4ZXpzR3FMcFRCaEV4RlNYYk5meVRvUVlRZy1HWQ?oc=5",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ]
+        },
+        {
+          "id": "c15",
+          "d": "2026-12-02",
+          "t": "2026-12-02T05:33:17Z",
+          "src": "IOL",
+          "h": "‘Residents cannot afford delays’: Mashaba fills final Joburg MMC posts",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTl6X1VGaVMzYzhxNng3bXpkQnBwNFVHeVF5SFVZZE5RZnI3ckRwZy1VaVhTTEphVE5MblA2YW9VMmZ6Zzc0YkxsSDNZSmJwOEtPaUYzaTNQcjBiUVRWNGZYWTdpc0NsX0c2TVR0cVJ6LWc4dUM1SFlkYXdZaXN2YVUySnNNRHRMY1llV3RQU2NhNVIwN3RmOUdKVXVkWi1KZXc?oc=5",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "iol"
+        },
+        {
+          "id": "c16",
+          "d": "2026-12-01",
+          "t": "2026-12-01T15:36:49Z",
+          "src": "News24",
+          "h": "Last Joburg MMCs named. Now comes the hard part",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmZRTndJOXFhRnQtSkV2NzREckRmcGo5TThCR3ZJRHl4REJ5Q0NJZFRzVlBhVTFZazgxOVB2ZkR5UlljQm96OTdEa1JENlVoUVQ0eGNsODh6ODgtblR3ek55MDh1Ykd3YldmcjdrRlcwSFFzTGtFUVZsV1RVUl9sclpub0VuSi1DcVZvOUl1NGRqLVJJMTh1TUR6YVZJU19GVmc?oc=5",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "news24"
+        },
+        {
+          "id": "c17",
+          "d": "2026-12-02",
+          "t": "2026-12-02T12:53:58Z",
+          "src": "eNCA",
+          "h": "New Joburg Water and Sanitation MMC warns residents",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVmZwYU8wU1JtcU1hUWZvVU44Ml9naThLLWNObS1KbnhHSXgtWDJPQWFiQUx6bHRIalJVR0JkaTlkZnl3MmhQN2ZXdGhVOE16eGVGeUh6Y1FleU80NWhzTU1JNGR1RVlZNzlFeTZjZml2ZHR6RFZLVU5JS1lFVDZyNGx2WQ?oc=5",
+          "who": [
+            "baloyi"
+          ],
+          "logo": "enca"
         }
       ]
     },
