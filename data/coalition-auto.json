@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-02",
-    "time": "00:00"
+    "time": "04:15"
   },
   "items": [
     {
@@ -2872,6 +2872,42 @@
       "src": "YouTube",
       "url": "https://www.youtube.com/watch?v=uSr-fETckgY",
       "auto": true
+    },
+    {
+      "id": "a-0dd00549ec",
+      "j": "herman",
+      "d": "2026-12-02",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "‘This train can’t stop’: Mashaba on why he refused to wait for the ANC",
+      "s": "News24 reports Herman Mashaba explaining why he refused to wait for the ANC, saying 'this train can't stop'.",
+      "src": "News24",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjg0d1dPTkxfX1lTTEYyX0ZsblJTc29EUXp2YlktU2hYNXFJaTdIaGVxV0MyWHlsa00wUnU1R3htejVMTWZfTWc5cWQ5Y0JKZjhuZGJDWGJjTm1iNmJGYzBDQlFJRzBxYVUxYWVjZW5JbnFGVFRjTGtGa3kzZWxFdDdDRUR5TXF0Z1c2d3FwTXZOWG1YY1FvX2lFblJsa210SFJEbVJUQVdKUnFLdHd3RGRZQ2Q0SGtZTDZwRg?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-a9c59f9f07",
+      "j": "phakathi",
+      "d": "2026-12-01",
+      "kind": "Video",
+      "place": "eThekwini",
+      "h": "WATCH: eThekwini mayor warns Southern Aqueduct will not end water crisis",
+      "s": "The Weekend Argus carries a video in which eThekwini mayor Mxolisi Phakathi warns the Southern Aqueduct will not end the city's water crisis.",
+      "src": "weekendargus.co.za",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVVIeVJhYk1uMVk4R3dPWlUzbkF6aGx0bGpNNUJTdzJvS1paSkVfMXI5S3hQY19xeEJtY0NJYlBqYXNNRWh1MEFtQThGckNnM1BTbzBNN3gyTG9pNGxpbndTazhPSDhVc1lCXzRHMHhud0wtQWtra3A5OFJYVEFfSUJWTXkyVGVOdkpsMnhONU1Ec29qNHlSVW9UbmUwaUJCcnc2OGkzcGdmLVFzdHFvRFFSbEIzMUQ0cHp3c3VZdmU?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-ff2b14c856",
+      "j": "cyril",
+      "d": "2026-11-30",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa calls for political co-operation as hung councils set stage for coalition talks",
+      "s": "IOL reports Ramaphosa called for political co-operation as hung councils set the stage for coalition talks.",
+      "src": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcHJxRlEzMmVvMjBObWJwZENNZHdUVzVCVHhhTzBTQllQclhTODU1SVFSdFFyY0xRTnh6MFZEdTl2MnEyWjdIWklvaHNYOUxqSFM5MjJQLWpsYXJzelZWVm9qTm5VWE96MzhDNTdYU0V2NzNaa1I1bkNwTWtEZjU0UDh3VVFLRmJNWEhUSXEyUVpTOXNtTDYzZ29ncVpEVF8yVDk2WEJDcWhMS3VEU1JmM3p1RXRCSFA1MndiOWRIUWVxaVQxcU9hdEcxdFJwZw?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -2972,7 +3008,8 @@
     "ramaphosa": [
       "a-8b8a61c941",
       "a-8e6944662e",
-      "a-dd90e140cc"
+      "a-dd90e140cc",
+      "a-ff2b14c856"
     ],
     "tshwane": [
       "a-d028b4fa30",
@@ -5756,12 +5793,12 @@
       "cat": "eThekwini",
       "place": "eThekwini",
       "h": "MK’s Mxolisi Phakathi is elected eThekwini mayor with ANC support and pledges to fix water within 100 days",
-      "dek": "SABC News, News24, eNCA, The Witness, Daily Maverick, The Citizen, DailyNews and others report the MK Party’s Mxolisi Phakathi has been elected eThekwini mayor through a deal with the ANC, and SABC News and Central News South Africa report he has set a 100-day target to resolve the water crisis, though IOL reports he warns the Southern Aqueduct will not end it. IOL reports the DA faces a lockout as MK and the ANC draw closer, and that ActionSA says MK linked eThekwini co-operation to the Johannesburg deal.",
+      "dek": "SABC News, News24, eNCA, The Witness, Daily Maverick, The Citizen, DailyNews and others report the MK Party’s Mxolisi Phakathi has been elected eThekwini mayor through a deal with the ANC, and SABC News and Central News South Africa report he has set a 100-day target to resolve the water crisis, though IOL and the Weekend Argus report he warns the Southern Aqueduct will not end it. IOL reports the DA faces a lockout as MK and the ANC draw closer, and The National reports the DA's Hoosen says the ANC raised an irregular appointments case in coalition talks.",
       "brief": [
         "SABC News, DailyNews, The Witness, eNCA, IOL, The National, Central News South Africa and others report Phakathi was elected mayor with ANC help; Scrolla.Africa reports MK took eThekwini after a rival turned down an offer of the mayor's chair, and TimesLIVE reports Phakathi pledged 'radical change'.",
-        "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, IOL reports it gives him sleepless nights, and IOL reports he warns the Southern Aqueduct will not end the crisis.",
+        "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, IOL reports it gives him sleepless nights, and IOL and the Weekend Argus report he warns the Southern Aqueduct will not end the crisis.",
         "News24 reports eThekwini's new executive committee has ten seats shared among four parties; the Sunday Tribune and IOL report MK's Thabani Luthuli was elected deputy mayor, and DailyNews reports the ANC's Thabani Nyawose retained the speaker's position.",
-        "IOL reports the DA faces a lockout as MK and the ANC draw closer, SABC News reports a last-minute DA offer to the ANC failed, and IOL reports ActionSA says MK linked eThekwini co-operation to the Johannesburg deal, which helped collapse their talks.",
+        "IOL reports the DA faces a lockout as MK and the ANC draw closer, SABC News reports a last-minute DA offer to the ANC failed, IOL reports ActionSA says MK linked eThekwini co-operation to the Johannesburg deal, and The National reports the DA's Hoosen says the ANC raised an eThekwini irregular appointments case in coalition talks.",
         "IOL and EWN report five councillors, including former mayor Cyril Xaba, resigned from council, and IOL reports an ANC KwaZulu-Natal official is accused of lobbying against the MK coalition."
       ],
       "auto": true,
@@ -5784,7 +5821,8 @@
         "a-7b90f9bb94",
         "a-1391012d56",
         "a-2ce0283504",
-        "a-3981478c2e"
+        "a-3981478c2e",
+        "a-a9c59f9f07"
       ],
       "coverage": [
         {
@@ -6902,6 +6940,12 @@
           "h": "ActionSA says MK Party linked eThekwini cooperation to Johannesburg deal",
           "d": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTXZXaUZtbXlsOHhMaHFGVzRfMW1pak00ZVMxQmVUcGRSUFNKVFpvbmQ2eEtzX2ZaSzU2Z251c0JDeHlqRVlUTG9uNkM4N2MxU25yNzhvbHFxYW5ISzIySWRiWlp2aEhOb0IzTW5qcmJQbnhmbGpDa3ZnNU1STjhNcFlET3V3QXJ6NVkxdUJLME4wQWpHRGM3dHRkeGNGUXpIaXVzcHlQc3ZRWVRNdC1kRzVYZVU?oc=5"
+        },
+        {
+          "src": "thenational.co.za",
+          "h": "DA’s Hoosen: ANC raised eThekwini irregular appointments case in coalition talks",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMVJ0Wk9PUzNpVkxQbzlDZWE4alFjU0ZxLU40QmlaMmd4aUNTcWdzX0lFaERGRy05SmxEMUNLSFJSWFhqdS13YkFBSzFwU2dnRmdoRk1ORVJLbnRkZHRjbE9aX0NQbndqbzJKRTVwcmw0MU01MjA3LWZ2bkVrZlJ2UFVpbFNSdk9icWljY0FrMDZoX2hVb0M5akRja2JwUmpua0I2TDA3U0pEdk9XdWx5dHVPQzV1Wm41YmpXLTJ1Yw?oc=5"
         }
       ],
       "sec": [
@@ -9120,13 +9164,13 @@
       "cat": "Beyond the metros",
       "place": "KwaZulu-Natal",
       "h": "MK and the ANC take uMhlathuze, Newcastle and Msunduzi as a DA-IFP pact blocks MK in six councils",
-      "dek": "IOL, News24 and SABC News report the MK Party and ANC have taken uMhlathuze, with Nomathamsanqa Mthembu elected mayor, and The Witness and Central News South Africa report MK's Mervyn Dirks has taken the Msunduzi mayoralty with ANC backing. Tabloid Newspapers reports MK's Stuart Zwane has been elected Newcastle mayor, The Citizen reports a last-minute deal put the ANC, DA and IFP in control of KwaDukuza, and IOL reports a DA-IFP pact has blocked MK in six municipalities.",
+      "dek": "IOL, News24 and SABC News report the MK Party and ANC have taken uMhlathuze, with Nomathamsanqa Mthembu elected mayor, and The Witness and Central News South Africa report MK's Mervyn Dirks has taken the Msunduzi mayoralty with ANC backing. Tabloid Newspapers reports MK's Stuart Zwane has been elected Newcastle mayor, IOL reports a DA-IFP pact has blocked MK in six municipalities, and News24 reports the ANC's Moses Mabhida region is revolting against its task team over the MK coalition.",
       "brief": [
         "IOL, News24 and SABC News report the MK Party's Nomathamsanqa Mthembu was elected uMhlathuze mayor; News24 says the ANC-MK pact sidelined the IFP and DA.",
         "IOL reports Msunduzi's council is hung after MK won 31 of 81 seats; The Witness reports MK and the ANC formed a coalition there with Mervyn Dirks as mayor, and Central News South Africa reports Dirks secured the seat with 53 votes and that the two parties took uPhongolo.",
         "IOL reports a DA-IFP pact has blocked MK in six KwaZulu-Natal municipalities; The Citizen reports a last-minute deal saw the ANC, DA and IFP take KwaDukuza, and The Witness reports the ANC and DA partnered to keep MK out there.",
         "Tabloid Newspapers reports MK's Stuart Zwane was elected Newcastle mayor, The Citizen reports a deal in Endumeni delivered a surprise mayoral victory for the IFP, and IOL reports the ANC's Cele-Luthuli was re-elected Umdoni mayor.",
-        "Scrolla.Africa reports MK Party legislators have quit to take seats in KwaZulu-Natal councils, and The National reports coalition deals are reshaping municipal power in the province and exposing ANC divisions."
+        "News24 reports the ANC's Moses Mabhida region has turned on its task team, revolting over the MK coalition; Scrolla.Africa reports MK legislators have quit to take council seats, and The National reports coalition deals are exposing ANC divisions in the province."
       ],
       "auto": true,
       "id": "kzn-councils",
@@ -9307,6 +9351,12 @@
           "h": "Msunduzi council hung as MK Party wins 31 of 81 seats",
           "d": "2026-11-29",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXIyNVpJQWpycW8tc1lsQUwzdFZZTlJZbEFzUXBFTzViNVVyR0FMdkMxaWFNam9EZGdHMjZoT2ZlNVJsbDZUb1FPbVV3c0stVlpJVU5WXzN6bWdVbU9tVHhXcy1WeHljNkdiblpIaWJXNEIyUkFIWWNuM1R5UVlqZUN1dlhkdG1GRVl4TURTUEZRLVNRRGc?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "ANC’s Moses Mabhida region in KZN turns on its task team, revolting over MKP coalition",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZUpGSWN2bUJqWVNNMTJLRUN6V3VOSDFRc2JvWW1POVpCVU5VOExvVjJ5aU41VTYyaUhyWkhOajBCQTgzdWkwYk0zTUl6S1hlQmFBckYxV1V6cVd6VUxFMk1HMkhCWlFscnFpbmdKZEVWUkxNdHdNaHZBekV6WDhfcmxKN3Yzcjc2N3NubDNDMjNVZy0xby02bU9XanRycFM2dkprZzVWVGdyczE0MENOUW1KV2l6Q0dtN1hHZmpjaXVqNnhuNEdnS2pB?oc=5"
         }
       ],
       "sec": [
@@ -9320,12 +9370,12 @@
       "cat": "Johannesburg",
       "place": "Johannesburg",
       "h": "Mashaba completes his Joburg mayoral committee amid an early clash with the ANC",
-      "dek": "eNCA, News24 and IOL report Johannesburg mayor Herman Mashaba's mayoral committee is now complete, with IOL reporting he filled the final three MMC posts and swore in ANC councillors. News24, EWN, IOL, African Insider and others report early cracks as the ANC accuses him of sidelining partners, skipping consultation and changing city departments, while Bloomberg and African Insider report he is pressing on power, water and finances.",
+      "dek": "eNCA, News24 and IOL report Johannesburg mayor Herman Mashaba's mayoral committee is now complete, with IOL reporting he filled the final three MMC posts and swore in ANC councillors. News24, EWN, IOL, African Insider and others report early cracks as the ANC accuses him of sidelining partners, skipping consultation and changing city departments, with News24 reporting the ANC's Joburg region is 'defying its own bosses' and Mashaba saying 'this train can't stop'.",
       "brief": [
         "TimesLIVE, eNCA, Business Day, IOL, the Sowetan, the Mail & Guardian and The Star report Mashaba announced his mayoral committee; IOL, News24 and 2oceansvibe News reported he first named seven of 10 MMCs with three ANC seats empty, and The Star reports the ANC is set to take the finance MMC post.",
         "eNCA reports the committee is now complete, IOL reports Mashaba filled the final three MMC posts and swore in ANC councillors, and News24 reports the last MMCs have been named, saying the hard part now begins; EWN reports the full committee is set to begin work after an ActionSA-ANC breakthrough.",
         "News24 reports the ANC has fired back over his MMC list and that the coalition is already clashing; African Insider reports early cracks have emerged, Zizipho Lubelwana says the ANC and ActionSA are at loggerheads over a Mashaba decision, IOL reports the ANC accuses him of breaching coalition agreements, and Central News South Africa and Townpress Newspaper report it is challenging his changes to city departments.",
-        "The Citizen and others report the changes have sparked tension between partners, Daily Maverick reports he has handed Joburg's purse strings to the ANC, and Sunday World reports MK's Bongani Baloyi has secured a critical portfolio.",
+        "News24 reports the ANC's Johannesburg region is 'defying its own bosses' as the coalition cracks, and Mashaba explains why he refused to wait for the ANC, saying 'this train can't stop'; Daily Maverick reports he has handed Joburg's purse strings to the ANC, and Sunday World reports MK's Bongani Baloyi has secured a critical portfolio.",
         "Bloomberg reports Mashaba has vowed urgent interventions on power and finances, African Insider reports he is demanding answers on water and power, and News24 reports his first audit finding is that Joburg again owes Eskom billions; eNCA and SABC News report he warned his team against corruption and laziness."
       ],
       "auto": true,
@@ -9346,7 +9396,8 @@
         "a-90f11b3c77",
         "a-552a9fa7fb",
         "a-4a965f3438",
-        "a-e2a7ff090f"
+        "a-e2a7ff090f",
+        "a-0dd00549ec"
       ],
       "coverage": [
         {
@@ -9954,6 +10005,12 @@
           "h": "Early cracks emerge in Mashaba’s Joburg coalition",
           "d": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLVRoWlhZUzdkbTJackp1QlBiY1hmT1owdHd1VXlNMU5yejVodHRCTmNMblZrZzBna2JqSDNSUFJKMlZoWXRlZWxpN2g3eFU4cFVheThFU3JEOTNFVWF6V3p5VzBQZWNqV2hNTFg3andzZXFfRWVLOHBqdjdkM3pnZFZJVkdkelAzZ1JYOG5CMko4ZWRB?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "ANC’s Joburg region ‘defies its own bosses’ as Mashaba coalition cracks",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaThfMUk5RmZseldseVJtbHFQaFdxclNadkJ3TDFWd29UbHhnRW5peC1YTG5aQkpzaHVhN3FzVXExUlVmNGdabTZ3OWQ2N1U0TTNCUHo4NDZmbWtnMXZIUjRPelEzZHlGQlJCbGV4QWZGcFdZRXhHX2RudzNQOWZQaTBUQjZfRE5rVDVYN09xMEhLV0txMWRlcllxM1RGV3dBdTItb19IQmk2ODZQT1hZd0pkaDM?oc=5"
         }
       ],
       "sec": [
@@ -11783,6 +11840,15 @@
     "71f3d124c825",
     "42d5298cf240",
     "573c8ee12ee2",
-    "da5be6946b26"
+    "da5be6946b26",
+    "0dd00549ec4a",
+    "21d784219932",
+    "abc55757d6b2",
+    "ba227d84b3e5",
+    "f8bed33e8f72",
+    "a9c59f9f07b9",
+    "ff2b14c85663",
+    "ca43827e9285",
+    "2e26ab7f2d5a"
   ]
 }
