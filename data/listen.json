@@ -51,10 +51,10 @@
     },
     "eastern-cape-metros": {
       "file": "audio/eastern-cape-metros.mp3",
-      "sec": 120,
-      "hash": "08003527f58e",
-      "chars": 1671,
-      "at": "2026-12-01T20:09:46Z"
+      "sec": 116,
+      "hash": "f4da610b6362",
+      "chars": 1591,
+      "at": "2026-12-02T10:44:27Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
@@ -65,17 +65,17 @@
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
-      "sec": 95,
-      "hash": "eca0b414dd5f",
-      "chars": 1406,
-      "at": "2026-12-01T12:26:04Z"
+      "sec": 102,
+      "hash": "8fd1a4779b0d",
+      "chars": 1518,
+      "at": "2026-12-02T10:44:27Z"
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
-      "sec": 147,
-      "hash": "9817b5395bfe",
-      "chars": 2158,
-      "at": "2026-12-02T04:34:15Z"
+      "sec": 128,
+      "hash": "873eba8925c2",
+      "chars": 1843,
+      "at": "2026-12-02T10:44:27Z"
     },
     "gnu": {
       "file": "audio/gnu.mp3",
@@ -135,10 +135,17 @@
     },
     "kzn-councils": {
       "file": "audio/kzn-councils.mp3",
-      "sec": 127,
-      "hash": "4371a84213e6",
-      "chars": 1751,
-      "at": "2026-12-02T02:19:02Z"
+      "sec": 125,
+      "hash": "16bda2cf1c81",
+      "chars": 1725,
+      "at": "2026-12-02T10:44:27Z"
+    },
+    "malema-rerun": {
+      "file": "audio/malema-rerun.mp3",
+      "sec": 47,
+      "hash": "490b0e3b1fb0",
+      "chars": 663,
+      "at": "2026-12-02T10:44:27Z"
     },
     "malema-zille-court": {
       "file": "audio/malema-zille-court.mp3",
@@ -149,10 +156,10 @@
     },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
-      "sec": 151,
-      "hash": "441eae777e38",
-      "chars": 2203,
-      "at": "2026-12-02T07:30:55Z"
+      "sec": 141,
+      "hash": "cb1e73bef1c0",
+      "chars": 1993,
+      "at": "2026-12-02T10:44:27Z"
     },
     "mk": {
       "file": "audio/mk.mp3",
@@ -198,10 +205,10 @@
     },
     "tshwane-mayoral-committee": {
       "file": "audio/tshwane-mayoral-committee.mp3",
-      "sec": 91,
-      "hash": "2b58bdd1f0b1",
-      "chars": 1274,
-      "at": "2026-12-01T23:54:33Z"
+      "sec": 97,
+      "hash": "433252b5687b",
+      "chars": 1389,
+      "at": "2026-12-02T10:44:27Z"
     },
     "western-cape": {
       "file": "audio/western-cape.mp3",
@@ -212,7 +219,7 @@
     }
   },
   "month": "2026-12",
-  "used": 54667,
+  "used": 65389,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
