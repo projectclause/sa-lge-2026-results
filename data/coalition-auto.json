@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-02",
-    "time": "20:14"
+    "time": "21:59"
   },
   "items": [
     {
@@ -3136,6 +3136,30 @@
       "src": "Briefly News",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVkZSUVdzVm1OT2RYb3BTYlhzQzg2WFoxdWtNRXNMV1dVR09wQ1JVNWVJODhzeWFxU0UxamM5OEtySm03NDJXQ1JsV0h6UlF5RnRadmVLd19zNk1sZElFOWh6d1R0aHJoRFdPVnRtQjRfaVNTRG9GUDdqY1NPLXdfRW5ISjhwX0Y4TFJBaEloVUJYVms?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-3c431d3cb5",
+      "j": "geordin",
+      "d": "2026-12-02",
+      "kind": "Reported",
+      "place": "National",
+      "h": "Hill-Lewis warns ANC over ‘racially divisive’ politics",
+      "s": "African Insider reports DA leader Geordin Hill-Lewis has warned the ANC over what he calls 'racially divisive' politics.",
+      "src": "African Insider",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcU5BQUxOQVR3NGNRR20zMjFORnVNNUMyVnVnNmRsTk1HclNKa1Z6dFpqelFDa3dsdzh1Z1ZzSDN2Uno2YnJSRnJkYm43c0xybGZ4SzJfTzhDWERob1Y5TWs3OVJhX1ZhdTg1aTFnMUJqcXlYWEV1ZDYxdUJaZXc5Z2wzTjk1V09zeGJ0UVIxNFAzUQ?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-6d9b7174f8",
+      "j": "helen",
+      "d": "2026-12-02",
+      "kind": "Reported",
+      "place": "Johannesburg",
+      "h": "Helen Zille may return to Cape Town: ‘My husband hasn’t been well",
+      "s": "The South African reports Helen Zille says she may return to Cape Town because her husband has not been well.",
+      "src": "The South African",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaF92WVRSTFFMa0FIRkM5VjNNdldIQ3cyU2JGdjZHTUxSZUo3MWt4ZTVBV2dGX0Z3OVpZaW9JNHVPUFE1MkJTbW0zQVhhakN3ZDh5Y05SNllXbWtrcW9QcV85OVhRRGk1aU9rWkM5Q19MQjVQeE5BTEFndl80MG1BOTFIVFMxYkhLQnEyNWQ3N0RYT2N6VWg1aDZTVkhLN0FHRUhKNmNUM04?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3200,7 +3224,8 @@
       "a-32d7842b10",
       "a-f89afa0239",
       "a-d8fba5dde7",
-      "a-808dd7cece"
+      "a-808dd7cece",
+      "a-6d9b7174f8"
     ],
     "actionsa": [
       "a-773fa265cd",
@@ -4697,6 +4722,12 @@
         "h": "GHALEB CACHALIA | ‘Pride disguised as principle’ cost DA Johannesburg",
         "d": "2026-11-30",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFhKQVhkZ3BYX1VWR2swZ3JWQm9SNm1KdDhxV2FMMnZWZ1RfSTFVc1JuNWF6djl3Vl9EVzgyOWxTUEE0S3hQanFPSnBuc3VUWjJ0RDFsaEk1SWR3ZlBTV01GZFJvWTF0dkJMZ3FJUjFSLWh6Ukt0VFp0WXpkTWI2NFJUQkYxYWpUeFpSLVNDZ2laLTI5Q1NSU1lza3NvcnNESk0tOWF1UEw5QmVZUmJsSzhVNTNsdw?oc=5"
+      },
+      {
+        "src": "Daily Maverick",
+        "h": "Helen Zille: Joburg’s new bloodhound",
+        "d": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYnlKT3hsZVdvSTFtT19jcFlmVkQxS3hRVURZWVRkUXdqcHd0NERkUDZxLUtpTEFXUmo3clNKeHU3OHAtZ1I5TW03ckxlWUJMV0tLclFldEQ5VnpMRVpFWHI0dm8tYXZtdDZtQUFJb3FzQ0I2LUxwUFhIN0tmVTRnNkRURWd3VkZxWmZsLVdvd1BEc2IxOFpYVzd4WjgyQ29WLTdOWE1wSFNaQTgydkJGZFNMUEw5UWdsSWs5bXlkVnVLWHlNbzFEWEhCV3JDa0N4QWtDR0FpWGtidk55THN3NnJqaEptckR1UTAxQ0FJTVVWWkwxNjFjRnRB?oc=5"
       }
     ],
     "councils": [
@@ -12617,6 +12648,10 @@
     "9ff29e6d0a58",
     "821ab29e8b46",
     "02979493e335",
-    "6dcf622d8772"
+    "6dcf622d8772",
+    "3c431d3cb50e",
+    "f118a9a05cc6",
+    "7438958f46a2",
+    "6d9b7174f8d0"
   ]
 }
