@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-02",
-    "time": "19:58"
+    "time": "20:14"
   },
   "items": [
     {
@@ -8719,14 +8719,14 @@
     {
       "cat": "Western Cape",
       "place": "Western Cape",
-      "h": "The DA takes Knysna and Bitou but is shut out of Theewaterskloof, Laingsburg and Langeberg",
-      "dek": "News24 reports the ANC joined other parties to take control of Theewaterskloof, IOL and the Cape Times report ActionSA formed a Laingsburg coalition with the PA and ANC, and the Cape Argus reports an ANC-PA coalition won Langeberg, all leaving the DA out. The Cape Argus reports the DA has taken Knysna and Bitou, and EWN reports the Knysna deal is with the FF Plus and the Knysna Civic Alliance.",
+      "h": "The DA takes Knysna and Bitou and keeps the Garden Route but is shut out of Theewaterskloof, Laingsburg and Langeberg",
+      "dek": "News24 reports the ANC joined other parties to take control of Theewaterskloof, IOL and the Cape Times report ActionSA formed a Laingsburg coalition with the PA and ANC, and the Cape Argus reports an ANC-PA coalition won Langeberg, all leaving the DA out. The Cape Argus reports the DA has taken Knysna and Bitou, EWN reports the Knysna deal is with the FF Plus and the Knysna Civic Alliance, and SABC News reports the DA's Kruger has been re-elected Garden Route mayor.",
       "brief": [
         "News24 reports the ANC and other parties took control of Theewaterskloof, shutting out the DA; the Cape Argus, Cape Times and IOL report the DA warning this could derail financial recovery.",
         "IOL and the Cape Times report ActionSA formed a coalition with the PA and ANC in Laingsburg, leaving the DA out, after SABC News reported the PA was backing ActionSA's mayoral candidate there; SABC News also reports Matzikama council sits on Thursday after a deadlock over an EFF councillor.",
         "EWN reports the DA secured Knysna through a coalition agreement with the FF Plus and the Knysna Civic Alliance; the Cape Argus reports the DA has taken Knysna and Bitou, while an ANC-PA coalition won Langeberg.",
-        "News24 reports the DA and FF Plus entered coalitions in some hung councils; IOL reported the DA began talks with 16 councils hung.",
-        "IOL and the Weekend Argus carry an argument that the opposition’s voice in Cape Town is growing smaller and meeker."
+        "SABC News reports the DA's Kruger has been re-elected mayor of the Garden Route.",
+        "News24 reports the DA and FF Plus entered coalitions in some hung councils; IOL reported the DA began talks with 16 councils hung."
       ],
       "auto": true,
       "id": "western-cape",
@@ -8883,6 +8883,12 @@
           "h": "DA warns Theewaterskloof coalition change could derail financial recovery",
           "d": "2026-11-26",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQXduZURPeV9CQ0toOS02ekFJb21YVjExWi13M2VDdXljQjlCb1NyQVlPWjU3RFpaS1ExRGNCaF8zYmlhU0xtaWxqbjIzb3ZOMm1lMWpETVNZS2VwRHZZMlZkMmpmeklhTFEw?oc=5"
+        },
+        {
+          "src": "SABC News",
+          "h": "DA’s Kruger re-elected as Garden Route Mayor",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONk9HbnZKS1cwbEJrcXFBT2szZGUwcTVEanVlYm5kdzVVQmVTMU9KUkNRSGtydFdJbTJETnRZTmlKNVcyMGZuQ3pvSHVENWtVNkk0dTAxX1BZSWJhYzNUMnR1SmtBaFNtTjRzcWpsU3FzSTJxclZRX2JReUV2Z0RtU0dGUGQ?oc=5"
         }
       ],
       "sec": [
@@ -12608,6 +12614,9 @@
     "1496f4ad1653",
     "587ca12dc31d",
     "808dd7cece25",
-    "9ff29e6d0a58"
+    "9ff29e6d0a58",
+    "821ab29e8b46",
+    "02979493e335",
+    "6dcf622d8772"
   ]
 }
