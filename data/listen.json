@@ -65,10 +65,10 @@
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
-      "sec": 111,
-      "hash": "12aa0f803c94",
-      "chars": 1673,
-      "at": "2026-12-02T15:31:29Z"
+      "sec": 115,
+      "hash": "0ac4d2b09816",
+      "chars": 1646,
+      "at": "2026-12-02T18:03:16Z"
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
@@ -135,10 +135,10 @@
     },
     "kzn-councils": {
       "file": "audio/kzn-councils.mp3",
-      "sec": 125,
-      "hash": "16bda2cf1c81",
-      "chars": 1725,
-      "at": "2026-12-02T10:44:27Z"
+      "sec": 126,
+      "hash": "b2e87a72ada3",
+      "chars": 1779,
+      "at": "2026-12-02T18:03:16Z"
     },
     "malema-rerun": {
       "file": "audio/malema-rerun.mp3",
@@ -156,10 +156,10 @@
     },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
-      "sec": 160,
-      "hash": "9ae692e6e9e8",
-      "chars": 2301,
-      "at": "2026-12-02T15:31:29Z"
+      "sec": 165,
+      "hash": "0c377e23742b",
+      "chars": 2356,
+      "at": "2026-12-02T18:03:16Z"
     },
     "mk": {
       "file": "audio/mk.mp3",
@@ -219,7 +219,7 @@
     }
   },
   "month": "2026-12",
-  "used": 78005,
+  "used": 83786,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }

@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-02",
-    "time": "17:27"
+    "time": "19:58"
   },
   "items": [
     {
@@ -3088,6 +3088,54 @@
       "src": "BizNews",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2dFaENvUERXMzNnRjAzTG9MVlphLTRQUi0zMWZDWV94QXpKS2FlOVRIQU0yUERSeHA1cmRDYzRLOEo3VElUMHhMOTVmdUh2QzJaaFAxWXVuWWh0eDlQMTkwbl9WUy1Pd01salNlZEw2cS1rd19VVlBLdVkwcTBxV21WdWtrOFE?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-4665bc9ffe",
+      "j": "otsile",
+      "d": "2026-12-02",
+      "kind": "Video",
+      "place": "Tshwane and Emfuleni",
+      "h": "More coalition delays in Tshwane, Emfuleni",
+      "s": "Otsile Nkadimeng of SMWX unpacks what delays to mayoral committee announcements in Tshwane and Emfuleni, caused by ongoing coalition negotiations, mean for coalition stability.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=YRgGGztQP6E",
+      "auto": true
+    },
+    {
+      "id": "a-a3639203e4",
+      "j": "geordin",
+      "d": "2026-12-02",
+      "kind": "Article",
+      "place": "National",
+      "h": "Geordin Hill-Lewis echoes Thabo Mbeki’s view on the ANC’s decline",
+      "s": "Sunday World reports DA leader Geordin Hill-Lewis has echoed Thabo Mbeki's view on the ANC's decline.",
+      "src": "Johannesburg Sunday World",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamF3ZFJvQzcwRXRIb2F3MWoxZnd3RnY2TGFBbEFxaUdHMlZXYklkUWw4S2QwRWpzN2xfa0daRm41RW4wNUcwN2Y1clVicV9qS29MUVBrclYzcjNYR1M1cEg3Nl93MGJQOWhkTXo1Q1NCZnhORnF2d0pzN0RyMU4xVWpfc0RMZXJlWFV5WHBjelZfbEhVVTUzRVotejZUU0NQ?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-d8fba5dde7",
+      "j": "sham",
+      "d": "2026-12-02",
+      "kind": "Video",
+      "place": "Johannesburg",
+      "h": "Elephant In The Room EP04: Did Helen Zille Cost the DA Johannesburg? Themba Dlamini Explains",
+      "s": "Mike Sham and Themba Dlamini discuss whether Helen Zille's campaign cost the DA Johannesburg, Lesufi's coalition strategy, Mashaba's challenge in the city and Thabo Mbeki's criticism of Ramaphosa.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=oUPRoE8Wa_Y",
+      "auto": true
+    },
+    {
+      "id": "a-808dd7cece",
+      "j": "helen",
+      "d": "2026-12-02",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "\"I can't say for the whole of five years\": Zille weighs Joburg future",
+      "s": "Briefly News reports Helen Zille, weighing her future in Johannesburg, says she 'can't say for the whole of five years'.",
+      "src": "Briefly News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVkZSUVdzVm1OT2RYb3BTYlhzQzg2WFoxdWtNRXNMV1dVR09wQ1JVNWVJODhzeWFxU0UxamM5OEtySm03NDJXQ1JsV0h6UlF5RnRadmVLd19zNk1sZElFOWh6d1R0aHJoRFdPVnRtQjRfaVNTRG9GUDdqY1NPLXdfRW5ISjhwX0Y4TFJBaEloVUJYVms?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3150,7 +3198,9 @@
       "a-bd45db9d2b",
       "a-66f1c032a3",
       "a-32d7842b10",
-      "a-f89afa0239"
+      "a-f89afa0239",
+      "a-d8fba5dde7",
+      "a-808dd7cece"
     ],
     "actionsa": [
       "a-773fa265cd",
@@ -5865,6 +5915,12 @@
         "h": "DA Reviews Its Place in National Coalition",
         "d": "2026-12-02",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeW5MclZ4Nk5XQWIyTnhWRU8zRXkzbVVQRkJxb2lmeEJ0alcyYVZodFJ1T1oxUUxJSjZYcUU2OGNiQzUxRHJCLVZQNnNkV1NEaWduYUxZSHZOOFJPQ29MWVpscEI3RkVQZDRDVWotNENBYVFFdUtuOG5QSlpERXgxZ0pTbmhvZEhBZzZiVUhsaHZhYXZKVGtZ?oc=5"
+      },
+      {
+        "src": "Wisevoter",
+        "h": "DA Ties GNU Future to ANC Commitment",
+        "d": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQjRYVC1aSVlMUTJKQXE4dGhjQmhEZlU3S3hFNWNvVGNoUjQ3ZHlFUFg0M0poZ3lGVjlLTTFhdjh1dWN6NUpENWxvOE9nb0VEdzFISGtrWnNjRHhFUUdSc09CLU56elRHUGZjTDZPZUJ6aHZBLWljUlltZGdDaUhGMXFCTXRhQ0Ny?oc=5"
       }
     ],
     "pr-seats": [
@@ -7243,6 +7299,12 @@
           "h": "WATCH | Durban targets abandoned buildings in city’s CBD",
           "d": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2ptWHpCWnNPQ2pwcVFadVNndzJKbTJlU1NWdUxUSnE2bUhIc3h0M1B4SVU2Vm1TOGZGM1NmR21LS081QUZLSGlBdm9jV01JYkN6S0Zqc0ItTzV0WkZPTzZsVndsQTVWT0NCWnJpbnV4dHhFV2hUS1BWVVljeFh0aWU1dlpkNlNMSm9HN3A5cEVFRHRYSXRN?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "ActionSA’s Mncwango wants lifestyle audits for himself and all eThekwini councillors",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNzh6dURRQjlLdFJtZFFYS3R1YzJyUXpCWXk4SHJ3R1pBRFNQTDhiQk4zYTVYXzNxZEowaWtXN1c5YjhxSEl1UEVzb19nNlRnMGZOTW1JSTVwSEx1TUliWURCUkg1cTV4WXlETjhEeDVjaHhuSngzWWhBb055cUowVnktREtGYlN4WFJmQ1JDY1dqOVlmNmxxUmp3RDJ1YV80MkNMNWFWV2hIeGZaR042QmlzMFpudnZvSThSZ2RCdjdCRjVmWExzSQ?oc=5"
         }
       ],
       "sec": [
@@ -8516,14 +8578,14 @@
     {
       "cat": "Beyond the metros",
       "place": "Emfuleni",
-      "h": "The DA secures a five-party coalition in Emfuleni after a sitting collapses, and threatens legal action",
-      "dek": "ANC, EFF and MK councillors disrupted Emfuleni's mayoral election sitting, and News24 reports the DA has secured a five-party coalition to take control of the municipality. Polity.org.za and the Sowetan report on the DA's threat of legal action over the council sitting, Sunday World reports the DA has given Lesufi an ultimatum over intervention plans, and SABC News reports the ANC alleges vote rigging.",
+      "h": "The DA secures a five-party coalition in Emfuleni after a sitting collapses, as MK rules out joining the ANC",
+      "dek": "ANC, EFF and MK councillors disrupted Emfuleni's mayoral election sitting, and News24 reports the DA has secured a five-party coalition to take control of the municipality, while the DA threatens legal action and SABC News reports the ANC alleges vote rigging. SABC News and eNCA report the MK Party has rejected any coalition in Emfuleni, and Wisevoter reports it has ruled out an ANC coalition in Sedibeng.",
       "brief": [
-        "News24 reports chaos as ANC, EFF and MK councillors disrupted the Emfuleni mayoral election sitting, Nova News reports the sitting collapsed, and The South African Star reports police were called in despite a DA warning.",
-        "The DA's Ashor Sarupen condemned what he called EFF violence at the sitting, in a statement carried by Politicsweb, and The Common Sense reports the DA has called for a police investigation after the third disruption of a council sitting.",
+        "News24 reports chaos as ANC, EFF and MK councillors disrupted the Emfuleni mayoral election sitting, Nova News reports the sitting collapsed, and The South African Star reports police were called in despite a DA warning; the DA's Ashor Sarupen condemned what he called EFF violence, in a statement carried by Politicsweb.",
         "News24 reports the DA secured a five-party coalition to take control of Emfuleni, giving up MMC posts, the speaker and the chief whip.",
-        "Polity.org.za reports the DA threatens legal action and accuses the ANC-led Gauteng government of blocking the coalition, the Sowetan explains why the DA is threatening court action, Sunday World reports the DA has given Lesufi an ultimatum over Emfuleni council intervention plans, and the DA says, in a statement carried by Politicsweb, that the province's wilful delays will not delay democracy.",
-        "SABC News reports the ANC is challenging the Emfuleni election results and alleges vote rigging, and IOL reports the DA has slammed the bid as 'ridiculous'."
+        "Polity.org.za reports the DA threatens legal action and accuses the ANC-led Gauteng government of blocking the coalition, the Sowetan explains why the DA is threatening court action, and Sunday World reports the DA has given Lesufi an ultimatum over Emfuleni council intervention plans.",
+        "SABC News reports the ANC is challenging the Emfuleni election results and alleges vote rigging, and IOL reports the DA has slammed the bid as 'ridiculous'.",
+        "SABC News reports the MK Party says it will not be part of any coalition formed in Emfuleni, eNCA reports MK has rejected an ANC coalition there, and Wisevoter reports MK has ruled out an ANC coalition in Sedibeng."
       ],
       "auto": true,
       "id": "emfuleni",
@@ -8627,6 +8689,24 @@
           "h": "DA gives Lesufi ultimatum over Emfuleni council intervention plans",
           "d": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXlSVjloYThiRG9EX3loVlBraHFTSWFXUXF5LWxycEk3U0JBd3E1dEZDSXVNbWdYZUY5cmpiV3dKYjh0cnl1Nm5CbVhVVEdkcm92OUM2a29iZlU4ajI4emdDZnlPWXN6a2dnd01jTVQxdldCX0JkSGUtLXlvQ2duWlBpQXJLZHhwbHFwd1VIUURid3FOV2ZMSndmcHRxcHExMEVDSw?oc=5"
+        },
+        {
+          "src": "SABC News",
+          "h": "MKP says it will not be part of any coalition formed in Emfuleni",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVGxKWnpNdXVWN2Fjd3FSOEpmLWFLTEdVU2FZXzlKU3QwRGo4UDlwWElwaWRvU0dzeGdhMExKSktaWE83SnVrR0lBMFdHcXJUeTFfQ21Ga3ZCdy1BSkJHeWVXcXRVZlRRWER2UHd4ZW1jeG1nZ1NjdUd1VF9BTTNEZklPZjNVNy1IVHJFaDhSbmpJeFQ5QW9TMWlib3JGaDM4?oc=5"
+        },
+        {
+          "src": "eNCA",
+          "h": "MKP rejects ANC coalition in Emfuleni",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tdHp2U1RVZ3dWclVVS2IwSU1LWF9odVBwV2tmREoya0pKdG9pXy15VC1ubWRwcXVUOHFkQlN2bHFoN3E2bDd0ajMyTXJHYVlraEQtYmZQMFlCOG1hMTBsU2lTbzh5N1BUN09rcw?oc=5"
+        },
+        {
+          "src": "Wisevoter",
+          "h": "MK Party Rules Out ANC Coalition in Sedibeng",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXVmUmpTRnZBRk5QZThTRHAzVDE0RWJaNDg5RnpfUmRNdUQ3ZUpzZDhGajhnUHB6RnVQTmtMUzZBZG5YTTk2X0RKa25oa2xrTVJOZUNHUFVXWlEyMFlrMHVPaTdFS3VXamY0eEFaaEtnZkl5OXFoQUdJRDBZVXdZTzFvRWhSYkxBOWNnU0FGWQ?oc=5"
         }
       ],
       "sec": [
@@ -9509,13 +9589,13 @@
       "cat": "Beyond the metros",
       "place": "KwaZulu-Natal",
       "h": "MK and the ANC take uMhlathuze, Newcastle and Msunduzi as a DA-IFP pact blocks MK in six councils",
-      "dek": "IOL, News24 and SABC News report the MK Party and ANC have taken uMhlathuze, and The Witness and Central News South Africa report MK's Mervyn Dirks has taken the Msunduzi mayoralty with ANC backing, with The Witness now reporting ANC branches protesting over the deal. IOL reports a DA-IFP pact has blocked MK in six municipalities, and News24 reports the ANC's Moses Mabhida region is revolting against its task team over the MK coalition.",
+      "dek": "IOL, News24 and SABC News report the MK Party and ANC have taken uMhlathuze, and The Witness and Central News South Africa report MK's Mervyn Dirks has taken the Msunduzi mayoralty with ANC backing, with The Witness reporting ANC branches protesting over the deal. IOL reports a DA-IFP pact has blocked MK in six municipalities, and News24 reports ANC members are turning on the provincial leadership over the MK deal.",
       "brief": [
         "IOL, News24 and SABC News report the MK Party's Nomathamsanqa Mthembu was elected uMhlathuze mayor; News24 says the ANC-MK pact sidelined the IFP and DA, and SABC News reports the ANC's Pinky Cele was elected King Cetshwayo speaker.",
         "The Witness reports MK and the ANC formed a coalition in Msunduzi with Mervyn Dirks as mayor, Central News South Africa reports Dirks secured the seat with 53 votes, and The Witness reports ANC branches protesting over the deal.",
         "IOL reports a DA-IFP pact has blocked MK in six KwaZulu-Natal municipalities; The Citizen reports a last-minute deal saw the ANC, DA and IFP take KwaDukuza, and The Witness reports the ANC and DA partnered to keep MK out there.",
         "Tabloid Newspapers reports MK's Stuart Zwane was elected Newcastle mayor, The Citizen reports a deal in Endumeni delivered a surprise mayoral victory for the IFP, and IOL reports the ANC's Cele-Luthuli was re-elected Umdoni mayor.",
-        "News24 reports the ANC's Moses Mabhida region has turned on its task team over the MK coalition; Scrolla.Africa reports MK legislators have quit to take council seats, and The National reports coalition deals are exposing ANC divisions in the province."
+        "News24 reports the ANC's Moses Mabhida region has turned on its task team over the MK coalition and that ANC members say the provincial leadership 'butchered the branches'; Scrolla.Africa reports MK legislators have quit to take council seats, and The National reports coalition deals are exposing ANC divisions in the province."
       ],
       "auto": true,
       "id": "kzn-councils",
@@ -9720,6 +9800,12 @@
           "h": "ANC’s Pinky Cele elected new King Cetshwayo Municipality Speaker",
           "d": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWl4eV90R1Y5dXdsZWR2RVVIWkJpeDFiRWF6WEZVRC1UN3pKQ3g2U3BDVEg5M0kzejJYVHN1VUxQd1VJcU5qRjVUUzFQYjVTM3NtYTZkYzU4WGotaEh5bTNfN2JfV2p3Z3poU2JyNDBpd0FVU1U3UmFKSEJmRVZ0aFpaUE9xR3FyRU5CRzB2YWVQbWtPeTA5MFYwNGVoZ3M?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "‘They butchered the branches’: ANC members turn on KZN leadership over MKP deal",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX2RMQUJPMU5GUy1kWFFSQkRQVUsyeFlxVVZWUXA3bFFvTHVIdnU3dmthaXVIaGhwb042d3kyX2JuZGxyakZhZE43S3ctdTNZQ0hPSUVibFZQN29wSGkyb0JSckFKUGF6THN4ZHJpWFFuV2EySU56cjQ3djNUWnNoazNyWm1ybjk3a2hTRThPTzNEY3g0ZTY3SXpXYWZDVXQ0MW9LdUhLSEZDdGY4NldiZ2dSSHhadDAwZmQ5dkQ4Zw?oc=5"
         }
       ],
       "sec": [
@@ -9732,14 +9818,14 @@
     {
       "cat": "Johannesburg",
       "place": "Johannesburg",
-      "h": "Mashaba completes his Joburg mayoral committee and convenes a turnaround lekgotla amid an early clash with the ANC",
-      "dek": "eNCA, EWN, News24, IOL, the Sunday Independent, The Common Sense and Inside Politic report Johannesburg mayor Herman Mashaba's mayoral committee is now complete, with EWN reporting three ANC councillors have been sworn in. News24, IOL, African Insider, Politicsweb and others report early cracks as the ANC accuses him of undermining partners, and Engineering News and African Times report he has convened a three-day lekgotla to chart a turnaround plan.",
+      "h": "Mashaba completes his Joburg mayoral committee and prepares a 100-day turnaround plan amid an early clash with the ANC",
+      "dek": "eNCA, EWN, News24, IOL, the Sunday Independent, The Common Sense and Inside Politic report Johannesburg mayor Herman Mashaba's mayoral committee is now complete, with EWN reporting three ANC councillors have been sworn in. News24, IOL, African Insider, Politicsweb and others report early cracks as the ANC accuses him of undermining partners, and Engineering News and African Times report he convened a three-day lekgotla, with Inside Metros reporting he will unveil a 100-day turnaround plan on Monday.",
       "brief": [
         "TimesLIVE, eNCA, Business Day, IOL, the Sowetan, the Mail & Guardian and The Star report Mashaba announced his mayoral committee; IOL, News24, YFM and 2oceansvibe News reported he first named seven of 10 MMCs with three ANC seats empty, YFM saying the ANC had failed to submit nominees.",
-        "eNCA and EWN report the committee is now complete, EWN saying three ANC councillors have been sworn in; IOL and the Sunday Independent report Mashaba appointed three ANC councillors to the final MMC posts, Inside Politic reports the ANC has taken four portfolios, The Common Sense reports he completed the committee amid an ANC dispute, and The South African Star reports he is moving to appoint Michael Beaumont as chief of staff.",
+        "eNCA and EWN report the committee is now complete, EWN saying three ANC councillors have been sworn in; IOL and the Sunday Independent report Mashaba appointed three ANC councillors to the final MMC posts, Inside Politic reports the ANC has taken four portfolios, and The South African Star reports he is moving to appoint Michael Beaumont as chief of staff.",
         "The ANC in Johannesburg says, in a statement carried by Politicsweb, that Mashaba undermined coalition partners in his MMC announcement; IOL reports the ANC accuses him of breaching coalition agreements, and News24 and African Insider report the ANC's Johannesburg region has broken ranks while Mashaba says 'this train can't stop'.",
         "Daily Maverick reports he has handed Joburg's purse strings to the ANC, and Sunday World reports MK's Bongani Baloyi has secured a critical portfolio; eNCA reports the new water and sanitation MMC has warned residents, and SABC News reports an MMC has vowed to tackle the city's water crisis.",
-        "Engineering News and African Times report Mashaba has convened a three-day lekgotla on a turnaround plan; Bloomberg reports he has vowed urgent interventions on power and finances, News24 reports Joburg again owes Eskom billions, Inside Politic and Howl.Link report he will 'renegotiate' a R10bn wage deal, and The Citizen reports he insists the city is financially stable."
+        "Engineering News and African Times report Mashaba convened a three-day lekgotla on a turnaround plan, and Inside Metros reports he will unveil a 100-day turnaround plan on Monday; Bloomberg reports he has vowed urgent interventions on power and finances, News24 reports Joburg again owes Eskom billions, Inside Politic and Howl.Link report he will 'renegotiate' a R10bn wage deal, and The Citizen reports he insists the city is financially stable."
       ],
       "auto": true,
       "id": "mashaba-first-days",
@@ -10494,6 +10580,12 @@
           "h": "Joburg mayoral committee now complete after 3 ANC councillors sworn in",
           "d": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGhrVDlhUXJKSVh1VUZEbFJpRzhMVjdVd3J6NUJ6TnpDdUJOVHZtTURvdENBQU1jWUlHN1V5RjdQNHM0eEZKbi1vVjBOM3VOZmNqemtldWMyNzllMXlwWDZCTkdzdDhBWHducERiQXVqQ3NYdGlVLVRycVVqUkFsNmp6S3FPSDd6WmhRTnlaM2FXZ1hDWV94amhUYVN2MV9kNnd2N1Nn?oc=5"
+        },
+        {
+          "src": "Inside Metros",
+          "h": "Mashaba to unveil 100-day Joburg turnaround plan on Monday",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWHRoRWNpZFB5aV9oMC1Bc21Bem1feUE2ZjFLUFR4MDNidlJlVk42ZV9IbW1oaDZiLTVhb3lndWhTdUJTSks3bHBwOWNibVNkRlNpUDNsTkNfWlR6SkV4RjZjbkNIVlk0ZUI5YVNUT0FtREl5VXVaOEtWNXNiR1lITGJEcEZiNVFJZG51ZnFuYm1CWjJobldMSmdRSjd5QQ?oc=5"
         }
       ],
       "sec": [
@@ -10518,7 +10610,7 @@
       "auto": true,
       "id": "tshwane-mayoral-committee",
       "items": [
-
+        "a-4665bc9ffe"
       ],
       "coverage": [
         {
@@ -12500,6 +12592,22 @@
     "f89afa02391a",
     "88ba5fa45c90",
     "3f469782c24a",
-    "817214897356"
+    "817214897356",
+    "ca75cf633ea5",
+    "5ba648ec8cdf",
+    "4665bc9ffe9b",
+    "f4d60b0815e2",
+    "9c470beaa35d",
+    "3021c6a04a0b",
+    "98ead9e70f87",
+    "c459b848b69b",
+    "a3639203e4d2",
+    "d8fba5dde733",
+    "9a4f65a15d2e",
+    "78d745061596",
+    "1496f4ad1653",
+    "587ca12dc31d",
+    "808dd7cece25",
+    "9ff29e6d0a58"
   ]
 }
