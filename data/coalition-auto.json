@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-02",
-    "time": "04:15"
+    "time": "06:30"
   },
   "items": [
     {
@@ -2908,6 +2908,54 @@
       "src": "IOL",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcHJxRlEzMmVvMjBObWJwZENNZHdUVzVCVHhhTzBTQllQclhTODU1SVFSdFFyY0xRTnh6MFZEdTl2MnEyWjdIWklvaHNYOUxqSFM5MjJQLWpsYXJzelZWVm9qTm5VWE96MzhDNTdYU0V2NzNaa1I1bkNwTWtEZjU0UDh3VVFLRmJNWEhUSXEyUVpTOXNtTDYzZ29ncVpEVF8yVDk2WEJDcWhMS3VEU1JmM3p1RXRCSFA1MndiOWRIUWVxaVQxcU9hdEcxdFJwZw?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-450efb39a0",
+      "j": "makin",
+      "d": "2026-12-02",
+      "kind": "Show",
+      "place": "Gauteng metros",
+      "h": "The ANC Nut Has Been Cracked in Gauteng",
+      "s": "Marius Roodt tells Gabriel Makin the ANC nut has been cracked in Gauteng, pointing to ActionSA's growth from 8% to 22% in Tshwane, where he says it beat the ANC.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=DelkmjM7wdY",
+      "auto": true
+    },
+    {
+      "id": "a-6c3f43d807",
+      "j": "geordin",
+      "d": "2026-12-02",
+      "kind": "Article",
+      "place": "National",
+      "h": "DA leader Geordin Hill-Lewis warns the ANC about racially divisive rhetoric and reuniting with state capturers and criminals",
+      "s": "Newsday reports DA leader Geordin Hill-Lewis warned the ANC about racially divisive rhetoric and about reuniting with those he called state capturers and criminals.",
+      "src": "newsday.co.za",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVlBkNFBZQm1INlZQRWZ2LXFxNHlibGdTV0VoS0hDVXNNZTVWTVNWeWRtdHQ1ZzdBaXN6ZEJlbTJYMGROT1pKQ2w2U0tXem8xQ3hyU0lpdElDWjBzT3pPXzR5Um96eDIwMzJMQUF1WDJ2ZFlKUFlfbUl0WUk4VzJLanBrQUpYYVlzLXpIVGgwOE42MU41VjYyengtT3d3WF9ZR3ZtNkEzVk5jcGdCbkUxaEtIbk5pUFd3Tmg0RFBoR0l2WEdCS1RFQW5reVo4SUJMeXk4YnVTbFNvOWt4Z0Z2MTJrVzRhT09LOUhiVndOdmxMOVBhZ1dsdkdR?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-4402bfdd70",
+      "j": "helen",
+      "d": "2026-12-01",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "Zille denies working with ANC to remove Herman Mashaba in 2019",
+      "s": "SABC News reports Helen Zille denies working with the ANC to remove Herman Mashaba as Johannesburg mayor in 2019.",
+      "src": "SABC News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMHhaQi04ZndiZmVvMkRJUG0xQkFaV2VaM21zUzJvWWpoczJIV0c2cGlJVjBVajN0UWh1bVVCSkotX3k4ZURpRHRiZHJ5YlNqcEY2WS10eUt3eDE5RWF0OHhNbDNKUjlJUXdnU1lJX3dLNUlGbjdyb0pDS0VKb0c4NTN1a3lXQXY4NmJsWnlyWFd1dmJLRVFDZVhKV3dfZw?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-7a8ccf439b",
+      "j": "phakathi",
+      "d": "2026-12-01",
+      "kind": "Article",
+      "place": "eThekwini",
+      "h": "Mayor warns Southern Aqueduct will not end eThekwini’s water crisis",
+      "s": "The Sunday Tribune reports eThekwini's mayor warns the Southern Aqueduct will not end the city's water crisis.",
+      "src": "Sunday Tribune",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qUDNnQ0dadnI5NDNrQjFaeDFpdWVZUk9mT0Fnd1cwOXRpWnpSOURwVUZXbVo4VmV5ZTNQVGlMeGEybWt3dzA0QW5rb0g0aURmcjdVOTZIVFdOZmFTc1o0R1hFc3ozOXc1dG5CTmd0c1pKVW8?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3048,10 +3096,12 @@
       "a-b021048594",
       "a-9ec11d8daf",
       "a-fc0eb01382",
-      "a-7802f3c0f5"
+      "a-7802f3c0f5",
+      "a-6c3f43d807"
     ],
     "anc-metros": [
-      "a-94bb8c0823"
+      "a-94bb8c0823",
+      "a-450efb39a0"
     ]
   },
   "coverage": {
@@ -5793,12 +5843,12 @@
       "cat": "eThekwini",
       "place": "eThekwini",
       "h": "MK’s Mxolisi Phakathi is elected eThekwini mayor with ANC support and pledges to fix water within 100 days",
-      "dek": "SABC News, News24, eNCA, The Witness, Daily Maverick, The Citizen, DailyNews and others report the MK Party’s Mxolisi Phakathi has been elected eThekwini mayor through a deal with the ANC, and SABC News and Central News South Africa report he has set a 100-day target to resolve the water crisis, though IOL and the Weekend Argus report he warns the Southern Aqueduct will not end it. IOL reports the DA faces a lockout as MK and the ANC draw closer, and The National reports the DA's Hoosen says the ANC raised an irregular appointments case in coalition talks.",
+      "dek": "SABC News, News24, eNCA, The Witness, Daily Maverick, The Citizen, DailyNews and others report the MK Party’s Mxolisi Phakathi has been elected eThekwini mayor through a deal with the ANC, and SABC News and Central News South Africa report he has set a 100-day target to resolve the water crisis, though IOL, the Weekend Argus and the Sunday Tribune report he warns the Southern Aqueduct will not end it. IOL reports the DA faces a lockout as MK and the ANC draw closer, and The National reports the DA's Hoosen says the ANC raised an irregular appointments case in coalition talks.",
       "brief": [
         "SABC News, DailyNews, The Witness, eNCA, IOL, The National, Central News South Africa and others report Phakathi was elected mayor with ANC help; Scrolla.Africa reports MK took eThekwini after a rival turned down an offer of the mayor's chair, and TimesLIVE reports Phakathi pledged 'radical change'.",
-        "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, IOL reports it gives him sleepless nights, and IOL and the Weekend Argus report he warns the Southern Aqueduct will not end the crisis.",
-        "News24 reports eThekwini's new executive committee has ten seats shared among four parties; the Sunday Tribune and IOL report MK's Thabani Luthuli was elected deputy mayor, and DailyNews reports the ANC's Thabani Nyawose retained the speaker's position.",
-        "IOL reports the DA faces a lockout as MK and the ANC draw closer, SABC News reports a last-minute DA offer to the ANC failed, IOL reports ActionSA says MK linked eThekwini co-operation to the Johannesburg deal, and The National reports the DA's Hoosen says the ANC raised an eThekwini irregular appointments case in coalition talks.",
+        "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, IOL reports it gives him sleepless nights, and IOL, the Weekend Argus and the Sunday Tribune report he warns the Southern Aqueduct will not end the crisis.",
+        "News24 reports eThekwini's new executive committee has ten seats shared among four parties; the Sunday Tribune and IOL report MK's Thabani Luthuli was elected deputy mayor, The Mercury reported three candidates were nominated for speaker, and DailyNews reports the ANC's Thabani Nyawose retained the speaker's position.",
+        "IOL reported parties drew red lines before the talks and that the DA faces a lockout as MK and the ANC draw closer; SABC News reports a last-minute DA offer to the ANC failed, IOL reports ActionSA says MK linked eThekwini co-operation to the Johannesburg deal, and The National reports the DA's Hoosen says the ANC raised an eThekwini irregular appointments case in coalition talks.",
         "IOL and EWN report five councillors, including former mayor Cyril Xaba, resigned from council, and IOL reports an ANC KwaZulu-Natal official is accused of lobbying against the MK coalition."
       ],
       "auto": true,
@@ -5822,7 +5872,8 @@
         "a-1391012d56",
         "a-2ce0283504",
         "a-3981478c2e",
-        "a-a9c59f9f07"
+        "a-a9c59f9f07",
+        "a-7a8ccf439b"
       ],
       "coverage": [
         {
@@ -6946,6 +6997,18 @@
           "h": "DA’s Hoosen: ANC raised eThekwini irregular appointments case in coalition talks",
           "d": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMVJ0Wk9PUzNpVkxQbzlDZWE4alFjU0ZxLU40QmlaMmd4aUNTcWdzX0lFaERGRy05SmxEMUNLSFJSWFhqdS13YkFBSzFwU2dnRmdoRk1ORVJLbnRkZHRjbE9aX0NQbndqbzJKRTVwcmw0MU01MjA3LWZ2bkVrZlJ2UFVpbFNSdk9icWljY0FrMDZoX2hVb0M5akRja2JwUmpua0I2TDA3U0pEdk9XdWx5dHVPQzV1Wm41YmpXLTJ1Yw?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Parties draw red lines as eThekwini coalition talks loom",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlhpcVZnTFlWVG1GdlZkckJ5TjBrRTJ2MTJhUU1HQ2J2a2p3Ynh3a0hDOXFOcWtZbU5XdmJrU2hNcjRSNTUyWm81eVV0SGU0MnloRWtWQXRSYkxxcmRTVVFWb2VlMF9wQk1xSENpTF92aEtrS1l3VkN3TWY2Nmhrb2JnSUgwQ1lHelQwRHBkOUMtNWxsZVZJYldVV1hGMVJucnc?oc=5"
+        },
+        {
+          "src": "The Mercury.co.za",
+          "h": "Three candidates nominated for eThekwini council speaker",
+          "d": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEdVMUlFc3dmdHdpZnVSa3JXbjVPemFhWVpBQTZhMlpXdVZuTEtfZFpJd2NsN3FVV1k2WXk2b3RhaHFwQ0x0Wk1XUnNXUVhfRUQtVUViLWh1dEpsRFE3cDFSTWx1aGlNaXN3cmFOODFFLVREbUtMb3lrNWdiaEdxWGpLbG53c0lmVHF4eGp2QUJtVHU0SmNGM1B3cC12RlU?oc=5"
         }
       ],
       "sec": [
@@ -9357,6 +9420,12 @@
           "h": "ANC’s Moses Mabhida region in KZN turns on its task team, revolting over MKP coalition",
           "d": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZUpGSWN2bUJqWVNNMTJLRUN6V3VOSDFRc2JvWW1POVpCVU5VOExvVjJ5aU41VTYyaUhyWkhOajBCQTgzdWkwYk0zTUl6S1hlQmFBckYxV1V6cVd6VUxFMk1HMkhCWlFscnFpbmdKZEVWUkxNdHdNaHZBekV6WDhfcmxKN3Yzcjc2N3NubDNDMjNVZy0xby02bU9XanRycFM2dkprZzVWVGdyczE0MENOUW1KV2l6Q0dtN1hHZmpjaXVqNnhuNEdnS2pB?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "'Tail end of negotiations': IFP prepares to announce coalition outcomes this week",
+          "d": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakhqTnNLeGNORVhSMjVJWUtaWVFEeVhTWGNNSXVaLUUyLUYzYTJRM1FVOE1OdG9vMWlYZnNObkJIUUZBbHJJOGYzT1FtWnZLYm0tNGdHM1VDVFFBVlc5TVhuWmxMUDh3Tjl4ZS1zUDN6YWpqNWo4SW5UTGZNRC1WQ1FKaEpISGZjLXFPUm9SVVB2N0FlWWptQkd5VE1WVkdtcWJhYnFNbThXLUVMLTRZaFFxMFk2SnJIUjBPV0UyWQ?oc=5"
         }
       ],
       "sec": [
@@ -10011,6 +10080,12 @@
           "h": "ANC’s Joburg region ‘defies its own bosses’ as Mashaba coalition cracks",
           "d": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaThfMUk5RmZseldseVJtbHFQaFdxclNadkJ3TDFWd29UbHhnRW5peC1YTG5aQkpzaHVhN3FzVXExUlVmNGdabTZ3OWQ2N1U0TTNCUHo4NDZmbWtnMXZIUjRPelEzZHlGQlJCbGV4QWZGcFdZRXhHX2RudzNQOWZQaTBUQjZfRE5rVDVYN09xMEhLV0txMWRlcllxM1RGV3dBdTItb19IQmk2ODZQT1hZd0pkaDM?oc=5"
+        },
+        {
+          "src": "Knysna-Plett Herald",
+          "h": "Mashaba’s changes spark tension between Joburg coalition partners",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOTBxbGNfTU5IRE50Tm9UaGw5R1RMTmJuMDdVaFh3UTZGMFJkZkNfeXJiX0VQOTBkb0pQenpiSmh2RjNvTGVybExVUWRuNDhVWUlFMk00NXRscHJLaS1HZ3RPdlBvSVRENi1GSFU5NnBFeTBZWmt6NHFTQ2N3c1NFbUZXaFNfdVYxcUdMRk1RZUpBVUlyN3ZxaDM3QmozWF9jOHZQNVVlWG93RVNYUDB0aUE5NWNEVHdmQ3hJQVlfLUlHTEdtTFk3SGs3MC1FOVltenZ6WWdB?oc=5"
         }
       ],
       "sec": [
@@ -11849,6 +11924,17 @@
     "a9c59f9f07b9",
     "ff2b14c85663",
     "ca43827e9285",
-    "2e26ab7f2d5a"
+    "2e26ab7f2d5a",
+    "450efb39a03d",
+    "27bcd2f4b517",
+    "eadffde23746",
+    "6c3f43d8075d",
+    "4402bfdd7063",
+    "7a8ccf439b21",
+    "1ba8827c9287",
+    "41c438ba1505",
+    "faf9116e04af",
+    "d0c3f99be41a",
+    "4ae04e326f4a"
   ]
 }
