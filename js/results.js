@@ -63,7 +63,7 @@ window.INITIALS = (id) => String(id).split(/\s+/).filter((w) => !/^(of|the|for|a
   window.SHARE.panel = natShare;
   // breaking news: when set, this headline leads the home page whichever council is showing
   // 1 December: the metro mayors name their mayoral committees (reports listed in the Mayors Tracker and the Coalitions Tracker)
-  const COMMITTEES = ["Mayors across metros", "select their committees", "Herman Mashaba named Johannesburg’s mayoral committee on Monday, 30 November, and EWN reports the full committee is set to begin work after an ActionSA-ANC breakthrough, though the ANC accuses him of sidelining coalition partners. Tshwane’s Nasiphi Moya is set to unveil her mayoral committee, IOL and eNCA report, and News24 reports a ten-seat, four-party executive committee in eThekwini. In Cape Town, Geordin Hill-Lewis named an 11-member mayoral committee on 27 November."];
+  const COMMITTEES = ["Joburg committee complete", "as Tshwane waits", "Herman Mashaba’s Johannesburg mayoral committee is complete after three ANC councillors were sworn in on Tuesday, 1 December, EWN reports, and he has called a three-day lekgotla on a 100-day turnaround plan he is due to unveil on Monday. In Tshwane, Nasiphi Moya’s committee announcement has been postponed while the ANC negotiates its posts at national level, EWN and Business Day report. Retief Odendaal has named Nelson Mandela Bay’s mayoral committee, Algoa FM reports, and Geordin Hill-Lewis named Cape Town’s on 27 November."];
   let BREAKING = COMMITTEES;
   // when Mashaba is confirmed elected (js/elected.js), "Mashaba Makes History" leads the home page
   let JHB_NOW = null;
