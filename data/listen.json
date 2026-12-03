@@ -65,10 +65,10 @@
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
-      "sec": 121,
-      "hash": "75eba7aafe87",
-      "chars": 1701,
-      "at": "2026-12-03T17:13:03Z"
+      "sec": 126,
+      "hash": "d837ffa48c13",
+      "chars": 1777,
+      "at": "2026-12-03T21:14:34Z"
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
@@ -170,10 +170,10 @@
     },
     "mk-gauteng-demands": {
       "file": "audio/mk-gauteng-demands.mp3",
-      "sec": 52,
-      "hash": "a445d2c67062",
-      "chars": 766,
-      "at": "2026-12-03T17:13:03Z"
+      "sec": 67,
+      "hash": "3d31fa28bd70",
+      "chars": 999,
+      "at": "2026-12-03T21:14:34Z"
     },
     "mk-pr-lists": {
       "file": "audio/mk-pr-lists.mp3",
@@ -226,7 +226,7 @@
     }
   },
   "month": "2026-12",
-  "used": 111106,
+  "used": 113882,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
