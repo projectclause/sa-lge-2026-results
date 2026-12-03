@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-03",
-    "time": "19:08"
+    "time": "21:07"
   },
   "items": [
     {
@@ -3508,6 +3508,30 @@
       "src": "YouTube",
       "url": "https://www.youtube.com/watch?v=56irY66Dmlg",
       "auto": true
+    },
+    {
+      "id": "a-c42581b620",
+      "j": "cyril",
+      "d": "2026-12-03",
+      "kind": "Article",
+      "place": "National",
+      "h": "DA free to leave National Coalition, says Ramaphosa amid tensions.",
+      "s": "Fullview reports Ramaphosa says the DA is free to leave the national coalition amid tensions.",
+      "src": "Fullview",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0JRbE0zbE5PN0Zvbkx5dXZ4R1FxU2ZqVk13UXkwaWp6YmYyRWN1THNRdDYzQTJEVEcySlBlQ21ESDVaQVdsOG55SGsta0RFMnNxckM4V1puR1d2QkNXZHZsdGcyNjZPeG5IQ0tWNlpzYUdfMFZQTExwV3lhWk9xRlBEZk41OG9oSXZISnRYWDdGZw?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-120280124b",
+      "j": "cyril",
+      "d": "2026-12-03",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ball in DA’s court on future of coalition, says Ramaphosa",
+      "s": "The Sowetan reports Ramaphosa says the ball is in the DA's court on the future of the coalition.",
+      "src": "Sowetan",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZTV6R3JvejdXWU9ZQ3QzWWVxRWExdHpVWS1ZdFNPelBTVzhnM0xhdERORUxsRkN6NnRVYWNkYUpHWTdPdkxORHlnR1AwakNMQ3c0SEFqWlljWHlXRWtxdENNTGl0SWdzVU9kamR4OWl6Q3pJOUVsVktDWFB2NGRQZGY0V19selNoeFdaWVB0WXEtN1YtMTZuXzRNTVR2aTlXMWN3Tg?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3673,7 +3697,9 @@
       "a-7382e63eb9",
       "a-0d504fc3be",
       "a-127c4f28fb",
-      "a-39b209c90c"
+      "a-39b209c90c",
+      "a-c42581b620",
+      "a-120280124b"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -9089,9 +9115,9 @@
       "cat": "Beyond the metros",
       "place": "Emfuleni",
       "h": "The DA's Kingsol Chabalala is elected Emfuleni mayor after repeatedly disrupted sittings",
-      "dek": "IOL, EWN, The National, Daily Maverick and the DA report the DA's Solomon 'Kingsol' Chabalala has been elected Emfuleni mayor, ending 27 years of ANC rule, and Business Day reports the DA took the speaker's post while the FF Plus got chief whip. The vote follows sittings disrupted by ANC, EFF and MK councillors, a DA threat of legal action and ANC allegations of vote rigging.",
+      "dek": "IOL, EWN, News24, The National, Daily Maverick, Sunday World and the DA report the DA's Solomon 'Kingsol' Chabalala has been elected Emfuleni mayor, ending more than two decades of ANC rule, and Business Day reports the DA took the speaker's post while the FF Plus got chief whip. The vote follows sittings disrupted by ANC, EFF and MK councillors, a DA threat of legal action and ANC allegations of vote rigging.",
       "brief": [
-        "IOL, EWN, The National and the DA report Chabalala has been elected Emfuleni mayor, IOL saying after 27 years of ANC rule, and Daily Maverick reports the DA took control after chaotic council delays; Colonel Chris Wyatt's channel says a six-party coalition secured power.",
+        "IOL, EWN, News24, The National and the DA report Chabalala has been elected Emfuleni mayor; IOL says this ends 27 years of ANC rule and Sunday World says 26 years, Daily Maverick reports the DA took control after chaotic council delays, and Colonel Chris Wyatt's channel says a six-party coalition secured power.",
         "Central News South Africa reports the DA's Prudence Hlanyane was elected speaker after defeating an EFF candidate, and Business Day reports the FF Plus gets the chief whip post.",
         "News24 reports chaos as ANC, EFF and MK councillors disrupted the mayoral election sitting, Nova News reports it collapsed, and Marius Roodt, speaking on Gabriel Makin's channel, says sittings were repeatedly interrupted; the DA's Ashor Sarupen condemned what he called EFF violence.",
         "News24 reported the DA secured a five-party coalition, giving up MMC posts, the speaker and the chief whip; Polity.org.za, the Sowetan and Sunday World report the DA threatened court action and accused the ANC-led Gauteng government of blocking the coalition.",
@@ -9280,6 +9306,18 @@
           "h": "ANC loses control of Emfuleni as DA's Kingsol Chabalala elected executive mayor",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYkNCQUo2TGw3VTlXME9CMnNkR2FvRGFJSmk5d0NlVkw4TVEyd0xEWWN1TjhrSXlyd2puaXZBakpYeHhHWjNzeUQ3bkJ3WVV1X180aXFHakxXMXg1Q2wyeExBbXYwYlh6ZVNKOFZldElpSmNoQ3NYaXhIVDk4OXB2eWhqMUZ6MFRzZ3BZaS11UDlQMERGSmkzUE42OVRoN0Yxc3JEZUNxVVc0UUhwOU9na01aZE1JZU5CenRpbDZQZw?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "UPDATE | DA’s Kingsol Chabalala elected Emfuleni mayor",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTWNiMXVGU1d2Z1E0RWRjWTVwNWdrM2dvWmd1Z250WHR6Nmp1ZElCVWVxRzY5VjVDS2tVU24wR29weHY5VnhrT0hkU2NCVFhmZmRUd3JiVE5NMFVkRWRNbzE5VWRYVGE4anEta3FsQ09LeEt0bTMzcFRndUxlc0J1R0V1NnZSbUtYcHltUGoweXlmZFppRXNUQmc5VFZ3ZTA?oc=5"
+        },
+        {
+          "src": "Johannesburg Sunday World",
+          "h": "DA ends 26 years of ANC rule in Emfuleni",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYVM0UnNYTno3c3NKWk40cHVSbWRyLS1wM2NPMFlxQk1YS1pzRWZvWW1XVU84X0xZOXpFQ3VSaHJnc3NueVUwdXNFaEdSRFFoYVI0aVF4em5vcnpwcGdFanJoQ2VGLW9NWVhKUFFZTUpfSXV2ejFYWW5aTk1XWEczSHFn?oc=5"
         }
       ],
       "sec": [
@@ -11432,10 +11470,11 @@
       "cat": "MK Party",
       "place": "Gauteng metros",
       "h": "MK voices unhappiness with its share of posts in the Gauteng coalitions",
-      "dek": "The Star reports the MK Party is unhappy with its reward for giving up the Johannesburg deputy mayor position, even as the city's MMC posts are sealed. Briefly News reports an MK threat over its Gauteng coalitions has fuelled DA speculation.",
+      "dek": "The Star reports the MK Party is unhappy with its reward for giving up the Johannesburg deputy mayor position, even as the city's MMC posts are sealed. Briefly News reports an MK threat over its Gauteng coalitions has fuelled DA speculation, and Joburg ETC reports MK is threatening a coalition shake-up and eyeing a DA partnership.",
       "brief": [
         "The Star reports Johannesburg's MMC positions are sealed but MK is unhappy with what it received for giving up the deputy mayor position.",
         "Briefly News reports MK's Gauteng coalition threat, with the party saying 'sit back and wait', has fuelled speculation about the DA.",
+        "Joburg ETC reports MK is threatening a Gauteng coalition shake-up and eyeing a partnership with the DA.",
         "A video on Zizipho Lubelwana's Simple Politics channel says Jacob Zuma told MK's negotiating team to walk away unless the party gets the deputy mayor and speaker posts."
       ],
       "auto": true,
@@ -11455,6 +11494,12 @@
           "h": "Joburg MMC positions sealed, but MKP unhappy with reward for giving up deputy mayor position",
           "d": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVzRtSm8xLVB5cTNCeW91WEc4cHNkVzNqNEZ6YVdCVzQyNm5sTUZKYllzM2M3Z0pTMURtdV95bTZTTjZYTi1hbzg2QkQxR09DWmZncjlRNmwyOXhsTVdDcjE2enFSMTBCVC1vYWhBaDFpRFNRQWF6Q3pSVVJLYy1VVFBvMnhoaTBmaW9jNmlWTEJTZ05BSUlvalFUNFpHRVRzRDY5ZVc2RmczUWlLb0ZtakM2ZU5UMmdKWWJUVTdvLUltVTd0OXM0NVVYVW1ONEpGejJpZ2hR?oc=5"
+        },
+        {
+          "src": "Joburg ETC",
+          "h": "MK Party threatens Gauteng coalition shake-up, eyes DA partnership",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVk0WUNhTlBFNXZ0VHd1SDBuTHdZTVNsU2hydWVDenZHaVZjNFZ4NDhFM3d0MkxUX29HRWVQV0thQjVJUi1COUFyUXBlaUdvNGctOFN3engzand2VjNidmVfZEwydWdhdzh4YmhPQjFMUGhLMExJNk5YX2hBbF9YNTBmeC1POXU5U2lrTzdmeVkxQ1dyQ1FrS2RNZ0gzQQ?oc=5"
         }
       ],
       "sec": [
@@ -13436,6 +13481,17 @@
     "92f32c873afe",
     "b7cdec098eae",
     "9ea72b09efcf",
-    "eaae3acc3f53"
+    "eaae3acc3f53",
+    "41448e69c267",
+    "4199fe520f09",
+    "b5ea3f479f62",
+    "755ed9855b9c",
+    "c42581b62086",
+    "5a8a01cb3b59",
+    "f48b005e516b",
+    "120280124ba8",
+    "17f8e3ed1d65",
+    "4402afba0aa6",
+    "8ea62349e90f"
   ]
 }
