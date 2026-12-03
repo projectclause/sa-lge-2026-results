@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-03",
-    "time": "02:00"
+    "time": "04:28"
   },
   "items": [
     {
@@ -3196,6 +3196,30 @@
       "src": "YouTube",
       "url": "https://www.youtube.com/watch?v=QqaVkMZqaGQ",
       "auto": true
+    },
+    {
+      "id": "a-c8ae4cf06a",
+      "j": "pieter",
+      "d": "2026-12-03",
+      "kind": "Column",
+      "place": "National",
+      "h": "Pieter du Toit | Keeping the wolves at bay: The GNU’s future and the choices facing ANC, DA",
+      "s": "Pieter du Toit writes on the future of the government of national unity and the choices facing the ANC and the DA.",
+      "src": "News24",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONXVqY2lCcjhMY0IwRjk0N3Y5LUREb3BUMG56RmQwdTBfNEhTZmFSak5CMHBCQ2NTMzZmYlV2eXlPdVRzSnhZRHZfR0ExMS1lcnNBLXUzaGYtR3NqWDJLdHFzMzBwZncwUHVDYXMxb0w0ajBwY25jRGxDVHQ5ZUVyZDJGOTNxdXFJSWZNM0p5bDlpeDFGOGpDczkxRGNjRE1WUld6NHNlZ3h0aFV3WlRKOGxvSXRkNjdvSEs2WFNrb1pTVUVPbDZCQWt1M1FTajd1ekFaXzVhaXhXTHM?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-65e71c554c",
+      "j": "herman",
+      "d": "2026-11-30",
+      "kind": "Reported",
+      "place": "Johannesburg",
+      "h": "‘Water is a crisis for me’: Mashaba sets sights on fixing Joburg",
+      "s": "eNCA reports Johannesburg mayor Herman Mashaba says water is a crisis for him as he sets his sights on fixing the city.",
+      "src": "eNCA",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORHdpOExoX3hlZUtIZFMwUHVfUmRoNjdYcE5yY3ZCMTdyYmViY0xNSWZTQWw5M3Y1LTFXOTNYS0dwTXkxTkt4WWxxR3FHYWVsYVNjR1owNjNNVmozMDU3Nk5aSWdRVWRnOFNQSlVwLWwzVjhkQTBaSUM1dHpXNFJaZVZMbUNiSGRaY2hWb3labXE5ODd0M0Q5M1lB?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3347,7 +3371,8 @@
       "a-1ac0505010",
       "a-d0f8d902b7",
       "a-c3d82c068e",
-      "a-3e6b00d1f8"
+      "a-3e6b00d1f8",
+      "a-c8ae4cf06a"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -5793,6 +5818,12 @@
         "h": "ANC joins forces with MK Party in 34 South African municipalities",
         "d": "2026-12-01",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0pmWGxCczRtbTRPcXgzRVJ6VktDRWUtWmgteU5QWVJnaXBlMUxFc2xWaU9TcVdidEowZEZDWmlWN0tGcGR3dm1YMXdJUThFVkt0WlZyd2xnUnZUeTR1SnVYTGxDSFF4Y0VMRWJETnRzYUNjTVBOWnVFNnM1aU5sMkxMalJpZEd2cWF4di1kRmpxa2ZwVjU5TjMxamE0X2hlWlJxcWlDdHQ?oc=5"
+      },
+      {
+        "src": "News24",
+        "h": "MK Party threatens to quit Gauteng coalitions and work with DA as talks fail",
+        "d": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY2JLVmFrOVBMZk9rTERxcDJsZXk5ZnBEZ3hYZ0FEYllSS0VwWGlkazNRbHBGc2NEcnQwZDdqOXZVbm9vR295VGx2bE9Vck4xaEt6ZE5rYkNDR3RFcThQVGFCcE9UdWo4bk9FQXNfcW1vTDBrVmpkTGZXSy1uMDdqR1RDZVhpVC1ycHVlcXdpRFp6RUxhWjVDNGJ6UHNOUGp1MzdSN3Nwdm9WSnNFdnVuN3NtWHpQRGdacFVXZUhjWQ?oc=5"
       }
     ],
     "anc-metros": [
@@ -8648,13 +8679,13 @@
       "cat": "Beyond the metros",
       "place": "Emfuleni",
       "h": "The DA secures a five-party coalition in Emfuleni after a sitting collapses, as MK rules out joining the ANC",
-      "dek": "ANC, EFF and MK councillors disrupted Emfuleni's mayoral election sitting, and News24 reports the DA has secured a five-party coalition to take control of the municipality, while the DA threatens legal action and SABC News reports the ANC alleges vote rigging. SABC News and eNCA report the MK Party has rejected any coalition in Emfuleni, and Wisevoter reports it has ruled out an ANC coalition in Sedibeng.",
+      "dek": "ANC, EFF and MK councillors disrupted Emfuleni's mayoral election sitting, and News24 reports the DA has secured a five-party coalition to take control of the municipality, while the DA threatens legal action and SABC News reports the ANC alleges vote rigging. SABC News and eNCA report the MK Party has rejected any coalition in Emfuleni, and News24 reports MK fears a backlash over a coalition with the ANC there.",
       "brief": [
         "News24 reports chaos as ANC, EFF and MK councillors disrupted the Emfuleni mayoral election sitting, Nova News reports the sitting collapsed, and The South African Star reports police were called in despite a DA warning; the DA's Ashor Sarupen condemned what he called EFF violence, in a statement carried by Politicsweb.",
         "News24 reports the DA secured a five-party coalition to take control of Emfuleni, giving up MMC posts, the speaker and the chief whip.",
         "Polity.org.za reports the DA threatens legal action and accuses the ANC-led Gauteng government of blocking the coalition, the Sowetan explains why the DA is threatening court action, and Sunday World reports the DA has given Lesufi an ultimatum over Emfuleni council intervention plans.",
         "SABC News reports the ANC is challenging the Emfuleni election results and alleges vote rigging, and IOL reports the DA has slammed the bid as 'ridiculous'.",
-        "SABC News reports the MK Party says it will not be part of any coalition formed in Emfuleni, eNCA reports MK has rejected an ANC coalition there, and Wisevoter reports MK has ruled out an ANC coalition in Sedibeng."
+        "SABC News reports the MK Party says it will not be part of any coalition formed in Emfuleni, eNCA reports MK has rejected an ANC coalition there, Wisevoter reports MK has ruled out an ANC coalition in Sedibeng, and News24 reports MK fears 'nobody will take us seriously' if it joins the ANC in Emfuleni."
       ],
       "auto": true,
       "id": "emfuleni",
@@ -8776,6 +8807,12 @@
           "h": "MK Party Rules Out ANC Coalition in Sedibeng",
           "d": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXVmUmpTRnZBRk5QZThTRHAzVDE0RWJaNDg5RnpfUmRNdUQ3ZUpzZDhGajhnUHB6RnVQTmtMUzZBZG5YTTk2X0RKa25oa2xrTVJOZUNHUFVXWlEyMFlrMHVPaTdFS3VXamY0eEFaaEtnZkl5OXFoQUdJRDBZVXdZTzFvRWhSYkxBOWNnU0FGWQ?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "‘Nobody will take us seriously’: MKP fears backlash over coalition with ANC in Emfuleni",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRm52dExNTVU0ZkdSRlFERGZQNFlhUHQxWjFQNkZXZ05hMkZjTm5Fc0k4Qm1xOWpDUXdEYmFpTHJaZjdSeFduOE91eHEtb2xnMjdsWTkzaVE3ZjVzTW13cklfbUlKZ3pEQzZaaDBrdGwzcnFkMmlkQU9YUWlCTGdwdS1GVjdCdjVXdlB4UjRlb0dYQU1WRjdVTXFfZUxfSXpIZFlxZkFyVjl5X3ozdHRrdm9sODQtSzJZbzkxejh4SlhNaUpweWpleHYxOUVzN1JsNDBJMA?oc=5"
         }
       ],
       "sec": [
@@ -9357,6 +9394,12 @@
           "h": "The ANC’s coalition partners are eating it alive",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU0NBRHBHeFZrQmU2RUxTOWQxYXpHd2tfT1BhQk5qTjdKQ1JlVXpJWl94anB5RlJ6cDM4c0tCS1B2b2JYeHRLTUNJaUVfc3NXNUYzdlMzcEtaYUlJSXZIMmo4cEZfdVQ3VkhtNlJOMDY5a28za3pxYUw2MzVCNlU5c3FhYzUycGNyVDlhbmdkYw?oc=5"
+        },
+        {
+          "src": "Financial Mail",
+          "h": "Coalitions reveal an ANC running out of options",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkFRQkpOODBKM1pseHBXZ1hZOWNoejVQVUhhR21fQzBkZ1FjUXQ0bEZ3bnZJaklRUTVtZDVvMlp2WWY3d2tnU0NtS21OdHlENjEyUk5kTVVtRGRDNTBCUkhqOVVPc01KcEF0dFJCenkzaFBWVXRrT2pmQkJLdFpTNVJoVDFfQ2tDTklwQUFB?oc=5"
         }
       ],
       "sec": [
@@ -9928,7 +9971,8 @@
         "a-552a9fa7fb",
         "a-4a965f3438",
         "a-e2a7ff090f",
-        "a-0dd00549ec"
+        "a-0dd00549ec",
+        "a-65e71c554c"
       ],
       "coverage": [
         {
@@ -10674,6 +10718,12 @@
           "h": "South Africa: Mashaba Targets Water, Power Crises in First Weekend Back As Mayor",
           "d": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMQTR3QkpfSmZEXzk2SllUVXdnTlN4NENUeHgwelM2OGlRUGdvT3dONVZndVdsZXVCbzh1R3Z5dXJiU1BUNlBVSWlQZ1ZlT2ZwRVppTFBhb3dETVU?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "UNREAD | ActionSA, ANC clash in Jozi, bail for Julius Mkhwanazi, and petrol gets cheaper",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOXAxSF90dDhLYnhOamxjUHNjSThYWThOSzdfSERtdm92Ql85cG1JQ2sxWnEtcTNoSWdWV3RlbnJGNDFUbWZuYUFmUHZCRExobGQzWV9RUTRwUEt6dnJiaktneFIwQlBzcl9BcUF0XzItcW5Zc2tiUkJiV2tyb2RlaEMxb1FCMjcwNGN6OUVSbmRBNzRFdGRkR1JrbkViNlg3T2RyR0ktczA2VmxMLThTYzQ4emttMjd5dG5HeWpYNlNsMXdYQklxQzhSOA?oc=5"
         }
       ],
       "sec": [
@@ -12712,6 +12762,14 @@
     "6476c6b41dbf",
     "b66952a5d196",
     "4bfbfc010828",
-    "dbfd18714c0f"
+    "dbfd18714c0f",
+    "f8cccf5f4ad0",
+    "8f7c20bc75a0",
+    "c8ae4cf06a35",
+    "0305fba0839e",
+    "3f4e5aaf714f",
+    "4ceccc5fa12d",
+    "65e71c554c41",
+    "7dc8e83e9472"
   ]
 }
