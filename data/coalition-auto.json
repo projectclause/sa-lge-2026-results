@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-03",
-    "time": "13:29"
+    "time": "16:19"
   },
   "items": [
     {
@@ -3388,6 +3388,66 @@
       "src": "Channel Africa",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ09qcU1yUUxjQU5KZ0pFblVXZ0hYaEx2S1BMZWVEMjJXRVJ5cTcwNlkzZmRRQzhZaWxPZ1NnN2loSDkyQjZoaVF6N2h3WXdueWtBRzRMa2d0aXl1aGVmM3o0WW9VSG5PU2xTSXpVMllUdml5dTh2ZXlvU3k3c2RURWhPVzFoWHNaMXphdFgwMjM5VFJDakhXN2ZoNmdiWTNtZGY4MHRTQTU?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-9d2e1a6589",
+      "j": "makin",
+      "d": "2026-12-03",
+      "kind": "Video",
+      "place": "Emfuleni",
+      "h": "What Happened in the Disrupted Emfuleni Council Sittings?",
+      "s": "Marius Roodt explains how repeated disruptions, reportedly including tear gas or pepper spray released in the chamber, prevented Emfuleni's council from electing a mayor after the DA appeared to have secured enough support.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=nstg6yoN_Bg",
+      "auto": true
+    },
+    {
+      "id": "a-5a4e81e3b7",
+      "j": "cyril",
+      "d": "2026-12-03",
+      "kind": "Article",
+      "place": "National",
+      "h": "South Africa's Ramaphosa says ball is in DA's court on future of coalition",
+      "s": "The Straits Times reports Ramaphosa says the ball is in the DA's court on the future of the national coalition.",
+      "src": "The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVY1anB3ME9xZXVITkU1d0Zra3M2LWNFRVgzc0pFdG5FdlhhNkxvdFFURkpSbGJZNFloTWl5SHRucDlqRWJWd0p0elpIeEVsNEVIN2RweFJVbzBEY3l1eW1XUGsxekN0eHBMVjBNbUstY1htNTNyMUxRbzVNd0Z6MUhJbXoxcGcyVlB5YTl3dXUyTEgyZ3B1SktQOC1Bbm5tT3ZYQ19IZnhNa1k?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-7382e63eb9",
+      "j": "cyril",
+      "d": "2026-12-03",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa: ANC will not be a 'lame duck' if DA walks away from GNU",
+      "s": "Jacaranda FM reports Ramaphosa says the ANC will not be a 'lame duck' if the DA walks away from the GNU.",
+      "src": "Jacaranda FM",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFEdUttVF9LVkYyZGhnYV9LZm95NVptRVh3YkJJV0pmTFd1LXE1anYtSVVRMWVIbkFKYkVPUnN1dGhCdnFYbDlLYzltRjBJY1dJRlFHS0xKc2h4R3ZJMU1ndlRLdUc4clRmVEV5dThmUk9OYW8weW5nT1lDT3BxQklFTHZBWElkSXJuemF1NUZzRzQ?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-0d504fc3be",
+      "j": "cyril",
+      "d": "2026-12-03",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa puts GNU’s future in DA’s hands as party reconsiders its place in coalition – Y WORLD",
+      "s": "YFM reports Ramaphosa has put the GNU's future in the DA's hands as the party reconsiders its place in the coalition.",
+      "src": "yfm.co.za",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdl9PQk1JdWhfSVBfcXBUYXB1TkpydHhwaEJqNVg0cjBFbUpZSGhyX2dXT0NvdlNiMEdfUmlsc1hzTkU3Um1SeGhNZW5GOTMwTGh1MkdSYmFSZm9QSXlOX21hTEYtNTZpUk0xaWJpbnJzN0FmV0M2MnhXdG4taXV5eEdSRWJjbzRmYmVlUHdmRXhDY01nVmhRenVQVDFXRm9SRVR3T1JHajB1SHlXd2hjNXA5cGlVbm9W?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-127c4f28fb",
+      "j": "cyril",
+      "d": "2026-12-03",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa fires warning shots at DA over GNU exit threat!",
+      "s": "The Daily Sun reports Ramaphosa has fired warning shots at the DA over its threat to exit the GNU.",
+      "src": "Daily Sun",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSC1lQzJMaUF6RHlhdkxnZjRzXy0yd1N6ZjkzdUN5bENUSXZoU1ptQ2xKMndpU0xJNUE0NlE5Zlh6WUh3T2lGRHN4NnRZcUR4c0c2VHM3SzdGaGpZQTdTNGZadWxDcnBxc2l0dUNVaUhvZmtweklMM1hCWlJoTlo2MGZDaHZseHc1amhsNUlwWlBJR1hGSEJ5Ng?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3548,7 +3608,11 @@
       "a-0c88a2eb43",
       "a-ce0493cd92",
       "a-5b0ba06981",
-      "a-b2bb41b935"
+      "a-b2bb41b935",
+      "a-5a4e81e3b7",
+      "a-7382e63eb9",
+      "a-0d504fc3be",
+      "a-127c4f28fb"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -6122,6 +6186,12 @@
         "h": "DA Becomes Largest Party in Most Metros",
         "d": "2026-12-03",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzgtTnVWZWJqQXFQSTUyQnYwTi10c3p1NXk4Rmg2UkduTkVxSUsxRlV3UENwcFIwNnk3ZG4wWm5LMGtERVZ2Wk8xN1pnclREWU8zc2pndURzNENQZnpkTkY0eDEyUkdYbTZpSGZCdTlWLXBzQ28zOExRZWpSMGpjNFJtRndmZw?oc=5"
+      },
+      {
+        "src": "explain.co.za",
+        "h": "South Africa’s Eight Metro Mayors: Who Got the Top Jobs?",
+        "d": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzV213RjBsT3lCUGJ3U1lCTnVqSDFEZy0xNWNYZUlZWjVIMmpFN1VpWHBIaVVDdThoQ3g0TkNTbFN5WjNFUWplQldId0pSR0JnUDBaMmRmaHlaQ0VoRE5B?oc=5"
       }
     ],
     "gnu": [
@@ -6214,6 +6284,12 @@
         "h": "DA Ties GNU Future to ANC Commitment",
         "d": "2026-12-02",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQjRYVC1aSVlMUTJKQXE4dGhjQmhEZlU3S3hFNWNvVGNoUjQ3ZHlFUFg0M0poZ3lGVjlLTTFhdjh1dWN6NUpENWxvOE9nb0VEdzFISGtrWnNjRHhFUUdSc09CLU56elRHUGZjTDZPZUJ6aHZBLWljUlltZGdDaUhGMXFCTXRhQ0Ny?oc=5"
+      },
+      {
+        "src": "IOL",
+        "h": "Ramaphosa responds as DA weighs future in GNU",
+        "d": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEt6Nm4td1JlYVRlMldTUmRsTFlEcjhfNWdWZE1FdHRFR0VibDBmVmpIZHpyTVIxdWJXQ3pNZGZ6eF9nRG5hdUJhSTYtbmJiUTBYTkUzZUNNOFBzX3paMmNxUldHa1BWUzN3ODl1X3lyRHBDNHgwZW5TNFRITk0yYjd3bmFvZWVma1ltMjhuSnhNUQ?oc=5"
       }
     ],
     "pr-seats": [
@@ -6378,13 +6454,13 @@
       "cat": "eThekwini",
       "place": "eThekwini",
       "h": "MK’s Mxolisi Phakathi is elected eThekwini mayor with ANC support and pledges to fix water within 100 days",
-      "dek": "SABC News, News24, eNCA, The Witness, Daily Maverick, The Citizen, DailyNews and others report the MK Party’s Mxolisi Phakathi has been elected eThekwini mayor through a deal with the ANC, and SABC News and Central News South Africa report he has set a 100-day target to resolve the water crisis. IOL and TimesLIVE report he has led an operation targeting hijacked buildings in Durban, with IOL reporting he vows daily inspections of such buildings in his first 100 days.",
+      "dek": "SABC News, News24, eNCA, The Witness, Daily Maverick, The Citizen, DailyNews and others report the MK Party’s Mxolisi Phakathi has been elected eThekwini mayor through a deal with the ANC, and SABC News and Central News South Africa report he has set a 100-day target to resolve the water crisis. IOL reports the city is owed R50 billion as the council debates a new R2 billion loan, and that the DA backs Phakathi's call for a cross-party service-delivery drive.",
       "brief": [
         "SABC News, DailyNews, The Witness, eNCA, IOL, The National, Central News South Africa and others report Phakathi was elected mayor with ANC help; Scrolla.Africa reports MK took eThekwini after a rival turned down an offer of the mayor's chair, and TimesLIVE reports Phakathi pledged 'radical change'.",
-        "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, and IOL, the Weekend Argus and the Sunday Tribune report he warns the Southern Aqueduct will not end the crisis; the Cape Times reports he has called for stronger water-loss monitoring as the aqueduct upgrade nears completion.",
-        "IOL and TimesLIVE report Phakathi targeted hijacked buildings and homelessness in an early morning Durban operation, with IOL reporting 371 occupants of one building were profiled and that he vows daily inspections of hijacked buildings during his first 100 days; IOL reports Mncwango has called for annual lifestyle audits of eThekwini councillors.",
-        "News24 reports the new executive committee has ten seats shared among four parties; the Sunday Tribune and IOL report MK's Thabani Luthuli was elected deputy mayor, and DailyNews reports the ANC's Thabani Nyawose retained the speaker's position.",
-        "IOL reported the DA faced a lockout as MK and the ANC drew closer, SABC News reports a last-minute DA offer to the ANC failed, IOL and EWN report five councillors, including former mayor Cyril Xaba, resigned from council, and DailyNews reports the outgoing council urged its successors to keep the plans and finish the projects."
+        "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, and IOL, the Weekend Argus and the Sunday Tribune report he warns the Southern Aqueduct will not end the crisis; the Cape Times reports he has called for stronger water-loss monitoring.",
+        "IOL and TimesLIVE report Phakathi targeted hijacked buildings in an early morning Durban operation, with IOL reporting he vows daily inspections in his first 100 days; IOL reports Mncwango has called for annual lifestyle audits of councillors, and The Citizen reports ActionSA has called for mandatory lifestyle audits.",
+        "IOL reports eThekwini is owed R50 billion as the council debates a new R2 billion loan, and that the DA backs Phakathi's call for a cross-party service-delivery drive.",
+        "News24 reports the executive committee has ten seats shared among four parties, MK's Thabani Luthuli was elected deputy mayor and the ANC's Thabani Nyawose kept the speaker's post; IOL and EWN report five councillors, including former mayor Cyril Xaba, resigned from council."
       ],
       "auto": true,
       "id": "ethekwini",
@@ -7624,6 +7700,24 @@
           "h": "Keep the plans, finish the projects: Outgoing eThekwini council's message to successors",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVUxMR1JCOU5ucUx4SF9xYjNtUkdURl9JSmxoU1dfMWUyS0MtWm5ZRW04YW1GNlpnYm9iRjB2TXpsUFdZY1BKeUtuMi0yY0FvVFFEZnQwLWowVHQ3RVlWVE9CY1hiZWR4aUtKM2RXdTAxRHJ0R0l3MHR4cGNDQXl0cExWM0hkdzRyZVN3RWlsN3BnbWp6TXRrWW93eHlPWTFNeFR4WmFRdmc1Q3RoVDl1cG5mQWhpdHVpWGpLUWxYVFBQYjk4T05Ka0hLcFpkWUxoNkFkamVpUUNSSWJLczduTGs4Y1M5Y1k?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "eThekwini owed R50 billion as council debates new R2 billion loan",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNEZEU01sUTlDZkVxZmp1SWJrdXE1NVdvdUtXWXhQQi0zcEtWY25Zc1JtUEpNNmVLaWFOWkRnRTBpcmdJdEs2RE1NSkd2bjdXdUhjOENYaHV6alN3amI5MC1mLVIzV0dIZklpX1hjV2NxUHN2ZVVsUnJmWTM3TlNiMEJJT0RibHFEQ2ItV1h3MVZpUmQ3TEZpVlk3UVhGc3VrTWNiRWZnR28zbkkwRVBuSDJEb0tTQkdzd1JfV25iQnZRNXRGTjVQdGVvS1BiaDJPdlE?oc=5"
+        },
+        {
+          "src": "The Citizen",
+          "h": "ActionSA calls for mandatory lifestyle audits in eThekwini",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYVJIdHBFRGFiYzN4eHFQREFjZ0dHdTRGbU1Jcm54RXY3aTVJSlJpTDR6UkdDcGhCSDJpbHBJb0NsN3VBNGk5YW1zSWE2U01SR2t3ZnNhakJZbXFJZDFtWlF4RzN2QUx4TmdNdUJnblpGRml6ZXJ6all6bEZyR1p5WHlOclJpd1RfVnFSZnhPRUtLYnpGbHpNaURHOGM0dXA5OXI4ZGJpV01FVDBnQkZOTWFZQ0tsSzF0Q0htYmRJbU9RUHQyRkRwMGZfZVRKSFU1d05na29pUVdYSko3YWZWMFR0ODVXZw?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "DA backs eThekwini mayor’s call for cross-party service-delivery drive",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPXzgxc0dsM0k1RkY2NGp0bUJGbjgzTkRkdWpvN0pSd2NnMjZMbWd1OWF3ZkVWWUNQamc4ckZOWXY4QkNucGJRandvcE11QTBZZHpMbVBzbUU4UVJiTHRyckphdWhYNTBoT3pMMlVQRnhzemRleUxFTzNlaEcyajJueF80X0FfcEk1YW1NWDdEYlRfT2FESkVtOHMxQUxxOXpNVEU5VjV4NHhOeTlPZTJ3clZB?oc=5"
         }
       ],
       "sec": [
@@ -8897,21 +8991,22 @@
     {
       "cat": "Beyond the metros",
       "place": "Emfuleni",
-      "h": "The DA secures a five-party coalition in Emfuleni after a sitting collapses, as MK rules out joining the ANC",
-      "dek": "ANC, EFF and MK councillors disrupted Emfuleni's mayoral election sitting, and News24 reports the DA has secured a five-party coalition to take control of the municipality, while the DA threatens legal action if the council does not meet and SABC News reports the ANC alleges vote rigging. SABC News and eNCA report the MK Party has rejected any coalition in Emfuleni, and News24 reports MK fears a backlash over a coalition with the ANC there.",
+      "h": "The DA's Kingsol Chabalala is elected Emfuleni mayor after repeatedly disrupted sittings",
+      "dek": "IOL and the DA report the DA's Solomon 'Kingsol' Chabalala has been elected Emfuleni mayor, IOL saying this ends 27 years of ANC rule, and Central News South Africa and Fullview report the DA's Prudence Hlanyane was elected speaker. The vote follows sittings disrupted by ANC, EFF and MK councillors, a DA threat of legal action and ANC allegations of vote rigging.",
       "brief": [
-        "News24 reports chaos as ANC, EFF and MK councillors disrupted the Emfuleni mayoral election sitting, Nova News reports the sitting collapsed, and The South African Star reports police were called in despite a DA warning; the DA's Ashor Sarupen condemned what he called EFF violence, in a statement carried by Politicsweb.",
-        "News24 reports the DA secured a five-party coalition to take control of Emfuleni, giving up MMC posts, the speaker and the chief whip.",
-        "Polity.org.za reports the DA threatens legal action and accuses the ANC-led Gauteng government of blocking the coalition, the Sowetan explains why the DA is threatening court action, and Sunday World reports the DA has given Lesufi an ultimatum over Emfuleni council intervention plans; the DA's Solly Msimanga says, in a statement carried by Politicsweb, that the DA will go to court if the council meeting does not take place the next day.",
-        "SABC News reports the ANC is challenging the Emfuleni election results and alleges vote rigging, and IOL reports the DA has slammed the bid as 'ridiculous'.",
-        "SABC News reports the MK Party says it will not be part of any coalition formed in Emfuleni, eNCA reports MK has rejected an ANC coalition there, Wisevoter reports MK has ruled out an ANC coalition in Sedibeng, and News24 reports MK fears 'nobody will take us seriously' if it joins the ANC in Emfuleni."
+        "IOL and the DA report the DA's Solomon 'Kingsol' Chabalala has been elected Emfuleni mayor, IOL saying after 27 years of ANC rule; Central News South Africa reports the DA's Prudence Hlanyane was elected speaker after defeating an EFF candidate, and Fullview reports the DA took the speaker position.",
+        "News24 reports chaos as ANC, EFF and MK councillors disrupted the mayoral election sitting, Nova News reports it collapsed, and Marius Roodt, speaking on Gabriel Makin's channel, says sittings were repeatedly interrupted, with tear gas or pepper spray reportedly released in the chamber; the DA's Ashor Sarupen condemned what he called EFF violence.",
+        "News24 reports the DA secured a five-party coalition, giving up MMC posts, the speaker and the chief whip; Polity.org.za, the Sowetan and Sunday World report the DA threatened court action and accused the ANC-led Gauteng government of blocking the coalition.",
+        "SABC News reports the ANC is challenging the Emfuleni election results and alleges vote rigging, and IOL reports the DA has called the bid 'ridiculous'.",
+        "SABC News and eNCA report the MK Party has rejected any coalition in Emfuleni, and News24 reports MK fears 'nobody will take us seriously' if it joins the ANC there."
       ],
       "auto": true,
       "id": "emfuleni",
       "items": [
         "a-197d6621f5",
         "a-e47cf3ba36",
-        "a-9cf04d520f"
+        "a-9cf04d520f",
+        "a-9d2e1a6589"
       ],
       "coverage": [
         {
@@ -9039,6 +9134,30 @@
           "h": "DA will take legal action if Emfuleni’s Council meeting does not take place tomorrow - Solly Msimanga",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb2FNY0FlNUVmeGtWSGF1MmEzRUp2SVVnRUl3MDFwM3lKdEFwcGZtYl9Rakc3akUyZ2djdjJuSFg0b1BwanhNYTBKVTA1YXdsanRSYUwtSTVVOGRud2xLRWdSLWYyU3NRUTBHSjFoV2NGTnVlNGg3cmM2MDRCbk1Cd3pYWHJCekU3Sm80RmxNYVJtc3NDZkl5ekhXbEVVSi1pRDMxdWlvTmlXcFJ0b0RZRDRNZjlqejV2SWpzRTY1R2VhS1VacHg5OGczNHB1UQ?oc=5"
+        },
+        {
+          "src": "Fullview",
+          "h": "Live Feed| DA grabs the speaker position in Emfuleni municipality.",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU1dnaUJBc0JTQTA4cld0T0JzbEJBTlBLYk16cTc4ZHFlazdTZEM5SFFSVnh6N002WXBiaFhPamxCX1NsVHJrb0xsa0xiQVhjY1hjQkdVc0UyMFF3Vnh3VGZXY3pnak96LUEzYUxwa1JmWlA0cHlBRjc0N0pGMTBwcVJvYXpHa1hOWmRFV3dodHYydw?oc=5"
+        },
+        {
+          "src": "Central News South Africa",
+          "h": "DA’s Prudence Hlanyane Elected Speaker of Emfuleni Local Municipality After Defeating EFF Candidate",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSXNkZUVaekt6SUlMYUVCYWhuVHBrSDV2V054am9kN1laQWJiUXE1ZXJ2TGVqUkhHUVhhQnM2M1BGbGtwR1c3U3Jjbl9rUEthOE8taGVLZkRGMG9BOFhYTE5pdWVoRUhuRWFaTG9pUF9rT0NwNHpTdjFuM0NFRzhEM0RSUHBnV2hQbDJLc1djN0FyVmFpRmNjYk9tZ19CN2liQjYwbkpOWmFWeU5YZUhUaktfWWNPMXpQSlhIdDU1NVFEN2c?oc=5"
+        },
+        {
+          "src": "Democratic Alliance",
+          "h": "DA to lead Emfuleni as Kingsol Chabalala is elected Mayor",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGF6SHZKaXBSOWhLS2k2ZUtiek12WUZYLWNLdWtjeXZwV19OUjY3bkVHcWE0c2pqcU9kSXlpNTBFS2Z3M0JWWEpmUUlfYWUtRVdRSFpLUHdxcDhQa0ZaYzFucFNwVTRyU1JWMGV0X3g5UDlGWkFIYXpiQkl5NUFjT3cxNjI0eHBkZFBaUXBHdG0?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "DA's Solomon 'Kingsol' Chabalala elected Emfuleni mayor after 27 years of ANC rule",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSm1xdkdmdVp5RmlFSlhELU5MVy1pbVozV1BpSC1OckRwVkVvUU5aN3k1NGk3XzJZS0YwQWpGcV9MZ2daYmlINHlpYjc2SGpaZXdKQk9nMnA1T2wzTUVqNk93X2xBMU12ajk3cDJvZEJ0S1BhWm1SOVZENEJNYTdPQS1kd0pPSlB4R1BvTy1rN0RZVmZzVzh0M3NHR2VmLTVkSHVXbWVvbDV0ZWVYXzNIZ2hR?oc=5"
         }
       ],
       "sec": [
@@ -9885,11 +10004,12 @@
       "cat": "Beyond the metros",
       "place": "North West",
       "h": "The EFF wins its first mayoralty in Lekwa-Teemane as a Madibeng plan sidelines the ANC and ActionSA",
-      "dek": "Newsnote and Central News South Africa report the EFF’s Justice Dabampe has taken charge of Lekwa-Teemane Municipality, giving the party its first-ever mayoralty. The Citizen reports the ANC and ActionSA face exclusion from a Madibeng leadership plan.",
+      "dek": "Newsnote and Central News South Africa report the EFF’s Justice Dabampe has taken charge of Lekwa-Teemane Municipality, giving the party its first-ever mayoralty. The Citizen reports the ANC and ActionSA face exclusion from a Madibeng leadership plan, and SABC News reports the ANC's Boitshoko Selekanyane has been elected Ngaka Modiri council speaker.",
       "brief": [
         "Newsnote reports Justice Dabampe has taken charge of Lekwa-Teemane, giving the EFF its first-ever mayoralty.",
         "Central News South Africa reports Dabampe was elected unopposed as Lekwa-Teemane mayor.",
-        "The Citizen reports the ANC and ActionSA face exclusion from a Madibeng leadership plan."
+        "The Citizen reports the ANC and ActionSA face exclusion from a Madibeng leadership plan.",
+        "SABC News reports the ANC's Boitshoko Selekanyane has been elected speaker of the Ngaka Modiri council."
       ],
       "auto": true,
       "id": "north-west-councils",
@@ -9933,6 +10053,12 @@
           "h": "EFF’s Omphile Maotwe elected Tshwane deputy mayor unopposed",
           "d": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbTBNM051NjNFUkN1LWJscUdocEI4VmptYU1IUTFabGh5RDRtck9hOGY1WWM3U3BSMlpKVVdaTTlGaWZUNTlqeWxZQXdpRzhvWWdDdEJfMUFsVzROUDFfSGFNYVdQbG15dmxBMmtMNWZMYy1CNXdnVVJKTEZvd05fd0ptelJ3di12WExveWJaVGRQTWptQVlTelVXUm5ERlpBeDNXMmFwV1ZpTW5l?oc=5"
+        },
+        {
+          "src": "SABC News",
+          "h": "ANC’s Boitshoko Selekanyane elected Ngaka Modiri council speaker",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGM1YjZfeFBCSXZOQUh5bXJ2RUlMcTY5Q1ZURHg4M2lxVV9oTmhFR0YxMTJmWVhTSU9oaDAyN0dxVnlOVHN3ZzRLR2JhRVV3NGs4ZVVfZ3ZDNm5qRzhqNERld21aa21qbDhWUlNJakNwMUlUNVpXSjZoWW53dW16dlk0d3RZVUlZSXcxNUZ5WmtsUk1MWkdkVnFBVlBrMGs?oc=5"
         }
       ],
       "sec": [
@@ -10163,6 +10289,12 @@
           "h": "‘They butchered the branches’: ANC members turn on KZN leadership over MKP deal",
           "d": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX2RMQUJPMU5GUy1kWFFSQkRQVUsyeFlxVVZWUXA3bFFvTHVIdnU3dmthaXVIaGhwb042d3kyX2JuZGxyakZhZE43S3ctdTNZQ0hPSUVibFZQN29wSGkyb0JSckFKUGF6THN4ZHJpWFFuV2EySU56cjQ3djNUWnNoazNyWm1ybjk3a2hTRThPTzNEY3g0ZTY3SXpXYWZDVXQ0MW9LdUhLSEZDdGY4NldiZ2dSSHhadDAwZmQ5dkQ4Zw?oc=5"
+        },
+        {
+          "src": "The Mercury.co.za",
+          "h": "DA-IFP pack block MK in six KZN municipalities, while MK-ANC deal shuts DA out in eThekwini",
+          "d": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcjlEd2M5c2lhOTI4MUpZNExLcHVlU21Yc2FUVXlrQ1pIWWxVMU9vRVVhNjNtRVpMQV9LdG5qdUpYNWs1a0JKV2h2LW94c1BNMXpIOUdwS1dxdm01RW9PLVpYV0ViN0o4VGh5Vm14dWlQclhuQVNtZF9TRXROR3hvUURiaFItN3EwdnFFZzF6aDBHZFFLa0F2MHptclF2UUdTckZOUlEzeFVMb1pMT3BqVEp6c21CU2hyY0hsbnc3MnRFb21XMzE3cmtUUTlGbWpiTnlMNk1ldlY?oc=5"
         }
       ],
       "sec": [
@@ -10984,6 +11116,12 @@
           "h": "Opinion | Mashaba has inherited a crime scene",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUI4NVY4TmJtekJrNExmWEVaWkVoVEJTdGhscHU4b0YtS1JJXzFtU2lCaS1aYnBkTDdEV1VTWVAySDVNemRnTnBjOHRiN1N5T2VkdGt2bS0wcFdpdEZEbEVKWFRUY05oTm9WOFlkM0VpX2o5LUpGbW1hR3ZPMFZGR0wtMVI4UlBtVFhIWEdR?oc=5"
+        },
+        {
+          "src": "https://novanews.co.za/",
+          "h": "Mashaba completes mayoral committee as Johannesburg Eskom debt hits R5,2 billion",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xRXJTZnc5em8wd0pQQWpaWTJZZnVVcmtPZnZOd2RIUERBSm5nZW15eWFlRzBYTTRRcENfeUhtUzAzTThjZWFxYzVGZUZDNUJ1bXdSZEJNZDZfNXZ3aThnN0VYckJxZDRoVmZFeXZEZ25hdVdHcFZscGZ6QVFRZw?oc=5"
         }
       ],
       "sec": [
@@ -13077,6 +13215,28 @@
     "5b0ba06981ec",
     "b2bb41b93587",
     "1e7ab55d96fa",
-    "23f843975c0f"
+    "23f843975c0f",
+    "c511cae30341",
+    "9d2e1a658993",
+    "38bebff11ccb",
+    "9b9098d9cbcd",
+    "5a4e81e3b780",
+    "7382e63eb9a1",
+    "3cc72f0f6053",
+    "f597b2296bcf",
+    "0d504fc3be6d",
+    "127c4f28fba1",
+    "c6624ad49030",
+    "6b6ae91dcecf",
+    "539c5fb3ca0a",
+    "7a2d06f4d029",
+    "6c9b09a2ae66",
+    "62be7c0f1bbd",
+    "1b30e91c3225",
+    "8098e6fde6cf",
+    "81297e4dc4eb",
+    "1360643a849e",
+    "1f4fc5bcc181",
+    "53e8338a3b46"
   ]
 }

@@ -65,17 +65,17 @@
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
-      "sec": 131,
-      "hash": "712b26910cf6",
-      "chars": 1926,
-      "at": "2026-12-03T11:33:12Z"
+      "sec": 118,
+      "hash": "9c73bea4e4fa",
+      "chars": 1696,
+      "at": "2026-12-03T14:24:15Z"
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
-      "sec": 145,
-      "hash": "5b23de4e92e1",
-      "chars": 2150,
-      "at": "2026-12-03T11:33:12Z"
+      "sec": 132,
+      "hash": "07b82d0fb4c4",
+      "chars": 1940,
+      "at": "2026-12-03T14:24:15Z"
     },
     "gnu": {
       "file": "audio/gnu.mp3",
@@ -177,10 +177,10 @@
     },
     "north-west-councils": {
       "file": "audio/north-west-councils.mp3",
-      "sec": 45,
-      "hash": "dfd66c9b1109",
-      "chars": 650,
-      "at": "2026-11-27T23:46:18Z"
+      "sec": 59,
+      "hash": "b0a28a10f33c",
+      "chars": 855,
+      "at": "2026-12-03T14:24:15Z"
     },
     "pr-seats": {
       "file": "audio/pr-seats.mp3",
@@ -219,7 +219,7 @@
     }
   },
   "month": "2026-12",
-  "used": 100520,
+  "used": 105011,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
