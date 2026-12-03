@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-03",
-    "time": "04:28"
+    "time": "07:18"
   },
   "items": [
     {
@@ -3220,6 +3220,30 @@
       "src": "eNCA",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORHdpOExoX3hlZUtIZFMwUHVfUmRoNjdYcE5yY3ZCMTdyYmViY0xNSWZTQWw5M3Y1LTFXOTNYS0dwTXkxTkt4WWxxR3FHYWVsYVNjR1owNjNNVmozMDU3Nk5aSWdRVWRnOFNQSlVwLWwzVjhkQTBaSUM1dHpXNFJaZVZMbUNiSGRaY2hWb3labXE5ODd0M0Q5M1lB?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-9cf04d520f",
+      "j": "wyatt",
+      "d": "2026-12-03",
+      "kind": "Video",
+      "place": "Emfuleni",
+      "h": "Emfuleni's Political Future: Is an MK-DA Alliance Actually Possible?",
+      "s": "The video analyses the Emfuleni coalition, the seat distribution and why the MK Party is threatening to team up with the DA there.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=EsYBnAtEwYw",
+      "auto": true
+    },
+    {
+      "id": "a-d827a7b4ac",
+      "j": "butler",
+      "d": "2026-12-03",
+      "kind": "Column",
+      "place": "Johannesburg",
+      "h": "ANTHONY BUTLER | Mashaba may have bitten off more than he can chew",
+      "s": "Business Day columnist Anthony Butler argues Mashaba may have bitten off more than he can chew.",
+      "src": "Business Day",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUp4QjJjYm8yVHh2QnIzNjIzVV9XNG5LT3ZydXdQeXM3Y0JJSWI5Z1ZRYTI3S3lFalNOYWVXMGtSQzRGUHdnWG9qUnpTeVRmY3VhTkdqZi1yRGdJbUtkVGt0SzVydEpRemR5ZWI2TjAzVUhnYkVQNmJmclRsck1lUS1wZVc5OVdKVWRteDhjNlFmZkFybVhrX1VUallOZWNIVFN1emtiVFQxVU9zQ3A0OU5lLUo?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -5928,6 +5952,12 @@
         "h": "Who Won South Africa's Biggest Mayoral Races?",
         "d": "2026-12-02",
         "url": "https://www.youtube.com/watch?v=XCusGN0757w"
+      },
+      {
+        "src": "Wisevoter",
+        "h": "DA Becomes Largest Party in Most Metros",
+        "d": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzgtTnVWZWJqQXFQSTUyQnYwTi10c3p1NXk4Rmg2UkduTkVxSUsxRlV3UENwcFIwNnk3ZG4wWm5LMGtERVZ2Wk8xN1pnclREWU8zc2pndURzNENQZnpkTkY0eDEyUkdYbTZpSGZCdTlWLXBzQ28zOExRZWpSMGpjNFJtRndmZw?oc=5"
       }
     ],
     "gnu": [
@@ -8691,7 +8721,8 @@
       "id": "emfuleni",
       "items": [
         "a-197d6621f5",
-        "a-e47cf3ba36"
+        "a-e47cf3ba36",
+        "a-9cf04d520f"
       ],
       "coverage": [
         {
@@ -9949,7 +9980,7 @@
         "TimesLIVE, eNCA, Business Day, IOL, the Sowetan, the Mail & Guardian and The Star report Mashaba announced his mayoral committee; IOL, News24, YFM and 2oceansvibe News reported he first named seven of 10 MMCs with three ANC seats empty, YFM saying the ANC had failed to submit nominees.",
         "eNCA and EWN report the committee is now complete, EWN saying three ANC councillors have been sworn in; IOL and the Sunday Independent report Mashaba appointed three ANC councillors to the final MMC posts, Inside Politic reports the ANC has taken four portfolios, and The South African Star reports he is moving to appoint Michael Beaumont as chief of staff.",
         "The ANC in Johannesburg says, in a statement carried by Politicsweb, that Mashaba undermined coalition partners in his MMC announcement; IOL reports the ANC accuses him of breaching coalition agreements, and News24 and African Insider report the ANC's Johannesburg region has broken ranks while Mashaba says 'this train can't stop'.",
-        "Daily Maverick reports he has handed Joburg's purse strings to the ANC, and Sunday World reports MK's Bongani Baloyi has secured a critical portfolio; eNCA reports the new water and sanitation MMC has warned residents, and SABC News reports an MMC has vowed to tackle the city's water crisis.",
+        "Daily Maverick reports he has handed Joburg's purse strings to the ANC, and Sunday World reports MK's Bongani Baloyi has secured a critical portfolio; eNCA reports the new water and sanitation MMC has warned residents, SABC News reports an MMC has vowed to tackle the city's water crisis, and Business Day columnist Anthony Butler argues Mashaba may have bitten off more than he can chew.",
         "Engineering News and African Times report Mashaba convened a three-day lekgotla on a turnaround plan, and Inside Metros reports he will unveil a 100-day turnaround plan on Monday; Bloomberg reports he has vowed urgent interventions on power and finances, News24 reports Joburg again owes Eskom billions, Inside Politic and Howl.Link report he will 'renegotiate' a R10bn wage deal, and The Citizen reports he insists the city is financially stable."
       ],
       "auto": true,
@@ -9972,7 +10003,8 @@
         "a-4a965f3438",
         "a-e2a7ff090f",
         "a-0dd00549ec",
-        "a-65e71c554c"
+        "a-65e71c554c",
+        "a-d827a7b4ac"
       ],
       "coverage": [
         {
@@ -12770,6 +12802,14 @@
     "3f4e5aaf714f",
     "4ceccc5fa12d",
     "65e71c554c41",
-    "7dc8e83e9472"
+    "7dc8e83e9472",
+    "d097e939d8d2",
+    "9cf04d520f5b",
+    "ba23905416d4",
+    "d827a7b4acce",
+    "7a90e64f025f",
+    "7ea4fd73a5d8",
+    "78d5e84e2141",
+    "22bb03c60376"
   ]
 }
