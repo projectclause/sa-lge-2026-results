@@ -51,10 +51,10 @@
     },
     "eastern-cape-metros": {
       "file": "audio/eastern-cape-metros.mp3",
-      "sec": 116,
-      "hash": "f4da610b6362",
-      "chars": 1591,
-      "at": "2026-12-02T10:44:27Z"
+      "sec": 121,
+      "hash": "f3f5723e2594",
+      "chars": 1658,
+      "at": "2026-12-03T17:13:03Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
@@ -65,17 +65,17 @@
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
-      "sec": 118,
-      "hash": "9c73bea4e4fa",
-      "chars": 1696,
-      "at": "2026-12-03T14:24:15Z"
+      "sec": 121,
+      "hash": "75eba7aafe87",
+      "chars": 1701,
+      "at": "2026-12-03T17:13:03Z"
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
-      "sec": 132,
-      "hash": "07b82d0fb4c4",
-      "chars": 1940,
-      "at": "2026-12-03T14:24:15Z"
+      "sec": 136,
+      "hash": "3e1cda34172b",
+      "chars": 1970,
+      "at": "2026-12-03T17:13:03Z"
     },
     "gnu": {
       "file": "audio/gnu.mp3",
@@ -168,6 +168,13 @@
       "chars": 1395,
       "at": "2026-11-29T09:00:44Z"
     },
+    "mk-gauteng-demands": {
+      "file": "audio/mk-gauteng-demands.mp3",
+      "sec": 52,
+      "hash": "a445d2c67062",
+      "chars": 766,
+      "at": "2026-12-03T17:13:03Z"
+    },
     "mk-pr-lists": {
       "file": "audio/mk-pr-lists.mp3",
       "sec": 56,
@@ -219,7 +226,7 @@
     }
   },
   "month": "2026-12",
-  "used": 105011,
+  "used": 111106,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
