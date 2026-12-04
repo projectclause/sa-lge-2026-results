@@ -37,6 +37,14 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
     const vgroup = (title, list) => list.length ? `<section class="pl-sec pr-voices"><h3 class="pl-sh">${title} <span class="pl-covn">${list.length}</span></h3><div class="pr-vgrid">${list.map((v, i) => (i < 8 ? vcard(v) : vcard(v).replace(/^<(details|div) class="/, '<$1 class="pr-vmore '))).join("")}</div>${list.length > 8 ? `<button type="button" class="pr-vbtn" aria-expanded="false">Show ${list.length - 8} more</button>` : ""}</section>` : "";
     const voices = (s) => {
       const V = D.voices || [], sa = V.filter((v) => v.scope !== "International"), intl = V.filter((v) => v.scope === "International");
+      // tracker pages (SA at WEF): one Voices section with South Africa | International tabs, as on the Coalitions Tracker
+      if (D.page && s === "all" && V.length) {
+        const none = (w) => `<p class="mk-vnone">No ${w} articles from the voices we follow yet.</p>`;
+        const grid = (l) => l.length ? `<div class="pr-vgrid">${l.map(vcard).join("")}</div>` : "";
+        return `<section class="pl-sec pr-voices mk-voices"><h3 class="pl-sh">Voices</h3>
+          <div class="mk-sc" role="tablist" aria-label="Voices"><button type="button" role="tab" data-sc="sa" aria-selected="true">South Africa <i>${sa.length}</i></button><button type="button" role="tab" data-sc="intl" aria-selected="false">International <i>${intl.length}</i></button></div>
+          <div class="mk-scp" data-sc="sa">${grid(sa) || none("South African")}</div><div class="mk-scp" data-sc="intl" hidden>${grid(intl) || none("international")}</div></section>`;
+      }
       return (s !== "intl" ? vgroup("Voices · South Africa", sa) : "") + (s !== "sa" ? vgroup("Voices · International", intl) : "");
     };
     function render() {
@@ -82,6 +90,8 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
     render();
     addEventListener("hashchange", render);
     root.addEventListener("click", (e) => {
+      const sc = e.target.closest(".mk-sc button");
+      if (sc) { const sec = sc.closest(".mk-voices"); sec.querySelectorAll(".mk-sc button").forEach((x) => x.setAttribute("aria-selected", String(x === sc))); sec.querySelectorAll(".mk-scp").forEach((x) => (x.hidden = x.dataset.sc !== sc.dataset.sc)); return; }
       const b = e.target.closest(".pr-vbtn"); if (!b) return;
       const sec = b.closest(".pr-voices"), open = sec.classList.toggle("pr-vall"), n = sec.querySelectorAll(".pr-vmore").length;
       b.setAttribute("aria-expanded", open); b.textContent = open ? "Show fewer" : `Show ${n} more`;
