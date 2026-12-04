@@ -854,8 +854,15 @@
       ],
       "page": "mayors-tshwane.html",
       "announced": "2026-12-04",
-      "note": "Mayor Nasiphi Moya named her eight-member mayoral committee on Thursday, 4 December 2026: four MMCs from ActionSA and four from the ANC. The EFF, left out, quit the coalition.",
+      "note": "Mayor Nasiphi Moya named her eight-member mayoral committee on Thursday, 4 December 2026: four MMCs from ActionSA and four from the ANC. The EFF quit the coalition, but Central News reports Omphile Maotwe remains Deputy Mayor.",
       "members": [
+        {
+          "k": "maotwe",
+          "n": "Omphile Maotwe",
+          "port": "Deputy Mayor",
+          "party": "EFF",
+          "img": "assets/mayors/tshwane/omphile-maotwe.jpg"
+        },
         {
           "k": "gafane",
           "n": "Hluphi Gafane",
@@ -922,6 +929,17 @@
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeEg0ODJ2MG1mYkEwTEV0czFJUXRsbXJHb2RPSlVWWk94MDRTQl9INmdTYVVHdjhFTzRCQzAzblZqWDFvS3lFb2J3N21GYXdESlIwTlg3eW1UdGxaZGlHSC1jUXlGVE1CSmt5bFRBbmF1NW4tZFRUY185S0JIWWhHb3otMHhTcEEwRDFUaVo5VU9ybTNLT2dyM1hwbGVETWxBNHhEU29Rd2wxNjFZNmlyMDhB?oc=5",
           "who": [],
           "id": "ts1"
+        },
+        {
+          "d": "2026-12-04",
+          "t": "2026-12-04T16:59:15Z",
+          "src": "Central News South Africa",
+          "h": "EFF Withdraws From Tshwane Coalition, but Omphile Maotwe Remains Deputy Mayor",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnRXdG1pZmxjWlZUYlRTOUdlX21kVkc1VlUtWThkS2pET0VzNUx1YTM3UWVDNFprdDZiWHNubUhhbjlYdjhMLWFMMjFuSUVVM2c4cmliTVZ4b09nOWd0aEdnekZDZUNScjQzWWE4ZWQxb2dfdzVQeThzN0VEMm5YTUtSNHBlMXRqcWw4WEpkSUdkeTVxdXplaGhTNkRjekpETE9EX2l3?oc=5",
+          "who": [
+            "maotwe"
+          ],
+          "id": "ts18"
         },
         {
           "d": "2026-12-04",
@@ -1040,6 +1058,17 @@
         },
         {
           "d": "2026-12-04",
+          "t": "2026-12-04T07:34:41Z",
+          "src": "Inside Politic",
+          "h": "WATCH: Pandemonium as Tshwane mayor, deputy mayor lead Marabastad by-law enforcement operation",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcVpFa1c5bzZLNE81WkVaQllfc2pnVjlTeGdic2RmQVV6YTNTVFdqUncwQVRrU0RXTEdiOTVzX0VaNzkwdjdIdWNKcFJfWjJfbVpNVjZjaHNUNHFBQ3FvS3RZZTFCbUV2WmxvS3NJcklvOFhiR2JBb3dqelFGTVJ1YnZucXNrTW5YcjRKX0lzN0JmRzhFdHJoNzd2ZGNESjA1ZW1uMld0OHRkclotOUthSmJXUm5vdnJDWW82VzRB?oc=5",
+          "who": [
+            "maotwe"
+          ],
+          "id": "ts19"
+        },
+        {
+          "d": "2026-12-04",
           "t": "2026-12-04T06:24:47Z",
           "src": "The Citizen",
           "h": "Moya unveils Tshwane Mayoral Committee",
@@ -1078,7 +1107,7 @@
           "logo": "news24"
         }
       ],
-      "seats": 8
+      "seats": 9
     }
   }
 }
