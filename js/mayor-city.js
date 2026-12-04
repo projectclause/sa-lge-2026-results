@@ -121,7 +121,7 @@ const OLOGO_MC = {"702": "702", "BD": "businessday", "Business Day": "businessda
       ${voices}
       <section class="pl-sec">
         <h3 class="pl-sh">Key players</h3>
-        <p class="pl-gsub">The mayor and the mayoral committee · ${C.seats ? `${named} of ${C.seats} members named` : `${named} members named so far`}</p>
+        <p class="pl-gsub">${C.sub ? esc(C.sub) : "The mayor and the mayoral committee"} · ${C.seats ? `${named} of ${C.seats} members named` : `${named} members named so far`}</p>
         ${C.note ? `<p class="mk-note">${esc(C.note)}</p>` : ""}
         <div class="pr-people mk-people">${lead}${C.members.map(member).join("")}${(C.vacant || []).map(vacant).join("")}</div>
       </section>

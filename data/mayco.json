@@ -1108,6 +1108,304 @@
         }
       ],
       "seats": 9
+    },
+    "eth": {
+      "city": "eThekwini",
+      "names": [
+        "Phakathi",
+        "eThekwini",
+        "Durban"
+      ],
+      "page": "mayors-ethekwini.html",
+      "announced": "2026-11-27",
+      "sub": "The mayor and the council’s office-bearers",
+      "note": "Mxolisi Phakathi of the MK Party was elected mayor on Friday, 27 November 2026, under an MK, ANC and ActionSA deal. The MK Party’s Thabani Luthuli was elected Deputy Mayor and the ANC’s Thabani Nyawose was re-elected Speaker, IOL reports. The mayoral committee is still to be named.",
+      "members": [
+        {
+          "k": "luthuli",
+          "n": "Thabani Luthuli",
+          "port": "Deputy Mayor",
+          "party": "MK"
+        },
+        {
+          "k": "nyawose",
+          "n": "Thabani Nyawose",
+          "port": "Speaker",
+          "party": "ANC",
+          "img": "assets/mayors/ethekwini/thabani-nyawose.jpg"
+        },
+        {
+          "k": "lesoma",
+          "n": "Mina Lesoma",
+          "port": "Chief Whip of Council",
+          "party": "ANC"
+        }
+      ],
+      "vacant": [],
+      "reports": [
+        {
+          "d": "2026-12-02",
+          "t": "2026-12-02T02:00:00Z",
+          "src": "thenational.co.za",
+          "h": "DA’s Hoosen: ANC raised eThekwini irregular appointments case in coalition talks",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMVJ0Wk9PUzNpVkxQbzlDZWE4alFjU0ZxLU40QmlaMmd4aUNTcWdzX0lFaERGRy05SmxEMUNLSFJSWFhqdS13YkFBSzFwU2dnRmdoRk1ORVJLbnRkZHRjbE9aX0NQbndqbzJKRTVwcmw0MU01MjA3LWZ2bkVrZlJ2UFVpbFNSdk9icWljY0FrMDZoX2hVb0M5akRja2JwUmpua0I2TDA3U0pEdk9XdWx5dHVPQzV1Wm41YmpXLTJ1Yw?oc=5",
+          "who": [],
+          "id": "et1",
+          "logo": "thenational"
+        },
+        {
+          "d": "2026-12-01",
+          "t": "2026-12-01T02:05:54Z",
+          "src": "News24",
+          "h": "Ten seats, four parties, one dark cloud: eThekwini’s new exco",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXFsRG9mRUw3MVQ4REpZVUVpVGNGYzdTOE9zelpZNTdpcUp5eERuMWtydEJaazhKcG1mNXNYUlZaSzVJbExlZmRyM2Y5aXBRWjFlaWlfbGlfaDFFMTBtSE9xblRObGgxVzNSOGdHQ2h1ZFJBX3VGLUEzZFFtdUk5RXlZZHMwcFBPMGJUT3Q4RTlDMzJ2UmhCYUkyS1JWTGJxN1lzSUR3?oc=5",
+          "who": [],
+          "id": "et2",
+          "logo": "news24"
+        },
+        {
+          "d": "2026-11-30",
+          "t": "2026-11-30T15:00:00Z",
+          "src": "thenational.co.za",
+          "h": "eThekwini deputy mayor spat: ActionSA’s Mncwango slams MKP over ‘broken promise’",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkZQWk9GWEdBbGVyRGdUbmZvSTFQLWpzNENnNUIzZVVGMnd3Q1c3U2x2Qi1IT1cwQTBMVU1PN1hDdXRJZHNiWFVDMEIxLWdKc2tVVkYwdjJPWU5VdDZZdTIwenQ4UlVMWWdjX193ZFhWOG5ITExxY05lU3h2amY1WlM1Z3hnVG1TLUpFUmp2NUd5ellMMzZIalFjVDZRTFVRZlFOeVBDZTY0SVloajhEbUpfYktTY2kzS2hncA?oc=5",
+          "who": [],
+          "id": "et3",
+          "logo": "thenational"
+        },
+        {
+          "d": "2026-11-30",
+          "t": "2026-11-30T09:01:55Z",
+          "src": "Scrolla.Africa",
+          "h": "MK Party takes eThekwini as rival turns down mayor’s chair offer",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGFXU2FtNTdCbjNvRWJ3UkRLOFFMR25fOWt0b1RlenBRb2o0RG9mZ3FuOXVsU21ta1NvdXJhTnYweFJzMUVON1l3ZWtDSWN3SF84STZNUDg4RFY4ajZCLUlVUUloTmlYcVYwb2t2X2NBZFdTaG5WTVQ1ZXlNRWhhXzNSQ09lMFNLQ21HS3pDRzQ?oc=5",
+          "who": [],
+          "id": "et4"
+        },
+        {
+          "d": "2026-11-29",
+          "t": "2026-11-29T10:29:53Z",
+          "src": "Central News South Africa",
+          "h": "ANC and MK Party Secure Key Leadership Positions in eThekwini’s 223-Seat Council",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjkyS2pySzdEQXRyaUVQaHBPck5NM0FhZlFBNmZsSXR4NUdjaEhzTURNemlZY2stZVd5cmtHZ0tZLXFpVXVoei15bUJ1akJzQnM1dlhOUnFZZTlPUU1kOVB4d1h4LUNHVXNncFZwNnpKb3o1d2hVX3NHNzMxYl9ZUzBkTE4wZDlRSEFyUkdtZWU4cVhzRkFrUmpHSUN2QlhGTGdqUzJocDU0Zw?oc=5",
+          "who": [],
+          "id": "et5"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "2026-11-28T20:29:15Z",
+          "src": "IOL",
+          "h": "Five councillors resign from eThekwini council, including former mayor Cyril Xaba",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzNWb3dzV1VyYU1WNkF4dy1mNHRnT2RvejNKWnlraGdQRi1MOXktb3B0QmRscnB0c19GdklHRC1BVUVBZjAycGJiT19yMDJFUEdCeXVrR2ktWHJNWnNwQk13TVg0eHZ6a2lPZ3V0TzVpZDNiRkZsREtLeV95djY1a1lTZGJNbG80aEtVZF82d3F4TGxrUFdnWG5URTZocjJ4NWw0blJmSzhfRWNKUjJadzBvNUVmcUsyWmNtd2FlTkg4QQ?oc=5",
+          "who": [],
+          "id": "et6",
+          "logo": "iol"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "2026-11-28T06:31:20Z",
+          "src": "Central News South Africa",
+          "h": "MK Party’s Mxolisi Phakathi Elected New Mayor of eThekwini",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONWp4TVh6WUp3SWZpRGRWYjNIMF9Ua3hZMzQ0VEE3azJyWmItTVNCS1FFS292RzRRcXdHZ1ljWDA1cHg1SFhzVGFTN0ZXOHItRDF6TklfQWNlS2FVamQyNkhGUXUxS2lYMGVIU0tqQkNTQlpGWDdoYzktcHptWC1ZSnVXYUg4V19fNTRTYg?oc=5",
+          "who": [],
+          "id": "et7"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "2026-11-28T05:03:51Z",
+          "src": "https://independentonsaturday.co.za/",
+          "h": "MKP takes mayoral chains in eThekwini and Msunduzi",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeWVGTDBpNTFrM0dZMUdxcXA3dU0wWUhTOVhZbUZBTUZTUEVsdGtYc0dibERtbC1abzl2M2p3VHYwWTFwUy1sRTBMZk5fRjFyRG5DZGl5dm0wZnltRk94RndGRE5yRGlQT2ltVHJuT29lWHNMWk9BRmxyOGRtXzFqblEzblZlMFpPRkQ0cGhjNUczbHI3Q3k3S1hHUEtLb2NON1RvV0NB?oc=5",
+          "who": [],
+          "id": "et8"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "2026-11-28T04:00:00Z",
+          "src": "IOL",
+          "h": "Phakathi elected eThekwini mayor as Luthuli takes deputy role and Nyawose retains Speaker position",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV1ZZakRjS1dWQ1dRMHJpZnFvZGl1Q2VIUWZqeGREUXp5cDllWnFjLXB5QTlRenBOS1c0YXBWU1pjX1VuclhyOXVBNXBDcXlSdzBtWWxIN0g1U2tyN0twdVdHY3cwQWI4by1GWEM4aV92Z2l0UktNZXdkdjVfTE5WelJ6V1djc01UMl9ydGdrc29sNm5acXY2UXhwc0RsQzVpNjRZSmxpTC1XRDFFMkctVjFySmFzaXpVR19uTk9faEh6dDY4T2VSdENTNERnMVFxSVZfREgzdUhpdFFYN09ReEdR?oc=5",
+          "who": [
+            "luthuli",
+            "nyawose"
+          ],
+          "id": "et9",
+          "logo": "iol"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "2026-11-28T01:01:30Z",
+          "src": "The Citizen",
+          "h": "‘No time for petty politics’: MK Party’s Mxolisi Phakathi elected mayor of eThekwini metro",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFlyTmdlQ0tVNEx3UXlIOGVxWlJaQ0VveXA2MUt4SGJFWDBFMjZNZVIzU0FtMTViS1o0UjliWjNMM2YzZXZMYkJKcndmaDVaZm1zb2NkQTRFTWhVQVh5dkVGVGQxSXRiX28yYzNxRDI4bnZ2QjhzNGZHaVpaUWpvVEFxLVVkejZ1Z0VsWktvWmZhSENzelNlc2NYd01RUEhzaHZIMU1zV0pyNVdYVnBSVGpiSWt5QkdJNzR3SjJCRQ?oc=5",
+          "who": [],
+          "id": "et10",
+          "logo": "citizen"
+        },
+        {
+          "d": "2026-11-28",
+          "t": "2026-11-28T00:04:02Z",
+          "src": "The Citizen",
+          "h": "Ethekwini Municipality gets new mayor",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTURPaG5EV2dES21MZXdvVzl4MUt5b1pKTnhiXzFOZDhxaXNtY0trUHNCRmNObjFsbUpKaS1MenNqV1NYUUd2RjBpNkxmZUtCVUxVVjFmTmtOSzNDYXZGRXB4N0N6SGEzazg2U1NOYkV0RVp5d2twTVFoN3lmUDVJb080RGlMU0ZHQVFuc0VCR3VoeGM0cXdMZmlISlpQOG9pR3VyRlM1TDEtUF9EQXJyVGVB?oc=5",
+          "who": [],
+          "id": "et11",
+          "logo": "citizen"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T17:54:14Z",
+          "src": "IOL",
+          "h": "DA condemns ANC-ActionSA deal after giving eThekwini leadership to MK Party",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVGlVblBsYnFsUFJHQVgzUnJKNU1iUy1GNUVIZzgzaEZhTTc2RVdNRU11aW1PV0RIZUxmNmtaRXBLcUxSWFpDTEM5dkZRQWMxaUE4RU54UEJ0eG9BakVGMWFjRllkeGt6WUNRSm5PeTFadS1VM3R2dVQzcW94R25STFR2UXc0TlVJUnJnTVg3SDZhcGtPVkJrbjQtR24zMndYMkFtTW5GQS15ZGE5dWg4M0FGdlZUNWxiS2h3?oc=5",
+          "who": [],
+          "id": "et12",
+          "logo": "iol"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T17:34:30Z",
+          "src": "Daily Maverick",
+          "h": "ANC deal gets MK mayor elected in eThekwini, realigning KZN politics",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX3RfNFg5aThDRkFyVzUzWkx6QXdaRVpxSEVlOVFIQm1zOVlKRWY4ZkQ3VS0xZ0gwSnZZaHluNlpPOUxRbjBqS3RvV3d3RkJZbm9RcHhwRDdyMEFWSVlqZV96VmdudWRfUFNhWktWZGtISzU1NFZoaTVNelJJRGNJdngwRVBKWnRKOTd0Y3RIUkdwV1hLVVZvWGtJeTBjc0hFME9rclVtUnZvOU1wYm5ycU55Y0RvS09PX1Bj?oc=5",
+          "who": [],
+          "id": "et13",
+          "logo": "dailymaverick"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T16:56:40Z",
+          "src": "EWN",
+          "h": "Former mayor Cyril Xaba among 5 eThekwini councillors who’ve resigned",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOEhnTVVKci1IalZubXNsWUdTU1NIU0wxX0JYRGxSOTRBdUpPUU5sbVpLNUdCWjhTWFhkMkZrOF9PZENRUS1xWkRKd3NkbjhUakp2U1JMUFg5T0R3TmdqT2hGLThBZkxyV1JpYnBxa0VCM1lJWkZrcUJnMHhqWUJ6RmxKS2RDdGFFRFpkZng2Vm1ITWdsalFv?oc=5",
+          "who": [],
+          "id": "et14",
+          "logo": "ewn"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T15:30:50Z",
+          "src": "IOL",
+          "h": "MK Party’s Thabani Luthuli elected eThekwini deputy mayor",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVGVrTS0yb0NHRXZaejZ1WTZESzgzM0U0WXZlS2lFMDBCZ0hRSGFmSWhrWmYwV1hrUHhYSkQ2NlRpUGRBeHNMYTVmOWcwejdOaEdiYURDMGk1OXdYRWc1ODVpM3luQnIzMzlvX0xuYkNUcVE2LVJTRDh5bmZKRWpkUUxEdHliSjI4ZFI1aU9rckM3OFpEaVNTejFJWm9lUWNES2xFTElOekwwdUVoR1VGeW9GY05uVjdTY2NrZzQzVGlmUURmR3c?oc=5",
+          "who": [
+            "luthuli"
+          ],
+          "id": "et15",
+          "logo": "iol"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T14:22:42Z",
+          "src": "Central News South Africa",
+          "h": "DA Offered ANC eThekwini Mayoral Position in Last-Minute Coalition Proposal Before MK Party Took Control",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPamZsa2pTd1J6dk9semRFTkVucUhJczYxSnFZQkhGZFY2U1pFdS1hcW94TlpFa2RKVXlnelZYVlhxcjlwQmZNbGZ5VUdCR3Znc2VTOV9uS1VaZHpONUhZTXMyYTFoQkJvQmNBOTQtajBBUDBzQUE4dDZIbDJ1U1RXajZZOWowMVhMYk5YdFc0aDhBSGtJLUhIWlZkNkhRQnI5QnhweDd4T1hoOFZ1YkJMaGJ2cW9pOUpjdGZVWFBKMFNXZVFZeU9aNU1xbw?oc=5",
+          "who": [],
+          "id": "et16"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T13:27:26Z",
+          "src": "SABC News",
+          "h": "DA confirms last-minute coalition offer to ANC in eThekwini",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcE0yN2FQUDdfT1FFenp4dXI1NWZJaFFjVnZ6RVpFQTJ0cERNM3JmMjhnRGtobktrNmJpVHBvUE9Nc2RqX3ZJNVJVXzFuTlJFMng3bUZ5VkdHZ0ZNU3BoOU5XcFpRQnZMUDFRWTI2UFNoM2I5Z09qandJYjFjR0RwdXctTHpUMnUxb0U5M1BialdETmd6M2V3cTVn?oc=5",
+          "who": [],
+          "id": "et17",
+          "logo": "sabcnews"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T13:09:30Z",
+          "src": "African Insider",
+          "h": "ANC hands eThekwini mayoral seat to MK Party in surprise coalition deal",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOclZWd3BvaEJCcXhKbnFxaDctWmpBd2c2b192VkNRQW53RE95TG9GX1FLMnFMaGduUUFldnN2WmJyYzNjYWtWNXA4MkdrUHZmQUFqaFdKMkdtYUxUN19BdnJqNVlQdC05cFoyYjc3NTBmRDVZYmQ2MGdSZUtZSmFtcnF3aGlXdUdjS2tLRHdGVk5MUVNYYzN6LWNOdHFoTGtJYWNMLUVnWVAtSlRKbVRRdHVB?oc=5",
+          "who": [],
+          "id": "et18"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T11:41:00Z",
+          "src": "IOL",
+          "h": "MKP dominates new eThekwini Exco line-up",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT3AwSHBQbXNNT2k3QWlxT0h2NFpubnR6UzVhUFo1WndHQmtxV3pFdDNGNlFTWWFOT1pEOUhkcm0ybndKaXNpcTZ2aGFzWFNYbmxWRVNVZkNqWlVaWXo4YXZrR2VScE8tS1E5bHlwX1R4bGtsNlVWMDJ1UE1uVng4SGdrcjlYU0s5RHRzSWl2R0RXQQ?oc=5",
+          "who": [],
+          "id": "et19",
+          "logo": "iol"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T11:25:19Z",
+          "src": "TimesLIVE",
+          "h": "ANC’s Thabani Nyawose elected eThekwini speaker as MKP-ANC-ActionSA deal cemented",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN2R6VjhsQTZ5dmU1aEFmek5DRDVNVkhXclpRcG1FX0lDeDdiQWdYb2tBZksxNTYxc3VtaFhkZm5WMWZUSjN6T296RWVGSXBxeDFXVEpJTGtJT05teU1jU2JjbVN6U3FOUXl5VFlzMl9ERzlreVJYY2QtVGhyRzF4clpEeHNPYnVKSTJXMlFLVjJ6N09iM2dUQVk1akZYRDE0VTZheWoteGN0OFlLd09tc0MxOV9BVDRkWDZXRFhyRHlUdmd5Qnc1VVozUWhIUW80Nkw2QUNn?oc=5",
+          "who": [
+            "nyawose"
+          ],
+          "id": "et20",
+          "logo": "timeslive"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T10:58:33Z",
+          "src": "eNCA",
+          "h": "DA proposes to ‘donate’ eThekwini mayorship to ANC",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUTVvckdWNXhnYXZ3em1LRUM2dmM5MEFQb01SQU93cm9pTGJ3VVA0b2h1SVJZRVgyWlZfaUVhNXVsT3ZqSTRDTTlSOEZVUUVHU3FwVWFNRXU2cFpsdmlBVzFtWGNkMG9ERDFOUjJXYzZhak5malFidUdZZG56Z04tV1NwMndoaHc4YVFqOXp5czk?oc=5",
+          "who": [],
+          "id": "et21",
+          "logo": "enca"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T10:56:21Z",
+          "src": "IOL",
+          "h": "ANC’s Thabani Nyawose re-elected as eThekwini speaker as MK coalition deal takes shape",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOck5yT2NZZjFuUWswVU9qU2U5NjlxU3hETWZYLXRGd05UVVl3UzZ4aXRCQjZzbzdzdXVxdnIxN3NtMUNKNFhTUUsyUDU0ZnBmT2JQTmFzRTA4ZzI5MXZ6c1lsSm92MDFEM1oyOTRhQ3VHdENMeHdoeWZuT3BIdDNzSjB5T2E1TlZ4V296ZTFkeE02RFUzazNOLW9Lc3dhODRER01IZVJ2eGZKNFR6LVloMkkwUnR2TUg0d2xkNFlobGxGUFViQnBrbQ?oc=5",
+          "who": [
+            "nyawose"
+          ],
+          "id": "et22",
+          "logo": "iol"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T08:00:00Z",
+          "src": "IOL",
+          "h": "eThekwini council to elect mayor and other leaders on Friday",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVm5IUjdCNXhBdTh1SU5WZkE0ejdIRDBuQ25fVnRoR2xrbVpEUHFhRTRqWHRrLWwySVNQQ2U1R3VJWE50c1h0QWtROVBwV1poSVVPeG1YTE83a0lPa1RUUjIxWjV5WkoxUGtMTThnNlBRNklkWDRDbUZZSndBNC1vclZxeHRIdGxVX1FFdlhNZHFrUy1jNnNPejRjNFdTb3NaNTJ3Y2JR?oc=5",
+          "who": [],
+          "id": "et23",
+          "logo": "iol"
+        },
+        {
+          "d": "2026-11-27",
+          "t": "2026-11-27T04:33:28Z",
+          "src": "IOL",
+          "h": "Decision day for eThekwini: Councillors return to elect Mayor as CoGTA deadline looms",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFVBQjNVX016R3FwRHJxNlRJcVJYOGZCR3FQcDQzaE1SSGp2d1VFRWZ2bWFmaExvMGxFSWdrMGZZTF84aXVZWU1qaW5WRXZTV3dpTlF1UE95dDhoT3lrNnAtbHM4ZElKNTJ5ZlFwWHBrUGRjQVMxTFFRUWYwNW5IZGtpQ1hVaGpodXRmZGJKUlA0Vl9OaERHMkMxZlpMdTBsS2RmM1JEYTk3RjY3NF9HNTE2WEt1dnJDMC1fbTlYbjFTWUJWS1FB?oc=5",
+          "who": [],
+          "id": "et24",
+          "logo": "iol"
+        },
+        {
+          "d": "2026-11-26",
+          "t": "2026-11-26T13:04:27Z",
+          "src": "Sunday Tribune",
+          "h": "eThekwini council to reconvene as parties finalise coalition positions",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU1k3a2VlRnN6RldIUXNfRjB5LW9PekVZdkR1R09YcUFLRWV6b2t0RWx4a1NXYnFZMjV0NV9WRnJycWxTUWJVdm5tMkJOOWJTemlIM0RGcU1WY0VKTHc1Z3lpYzhLWTFRZENtVi0tQ1JyNUNOQ0txeFpLVmFtX1ZJSE5vSUZKSXNxNXNDZGJrRDZJRGF1WVJyV0pxcnl0RU9remxLR2E5MDJUWkpZUGV3ZFBfMDQydw?oc=5",
+          "who": [],
+          "id": "et25"
+        },
+        {
+          "d": "2026-11-26",
+          "t": "2026-11-26T03:49:08Z",
+          "src": "Cape Times",
+          "h": "eThekwini council to reconvene on Friday to elect mayor and speaker",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MUG9td3dCNVZSWk4wdDdZSml0ajdNVzlRd3NqbHpXbWNteUcxUzZVbWZudEY2MXltSDhOeTBnejR3YzhWaVg0SmZGVGZFNzRhdVpVd19VTU41RHdkVW51T05ieGxMUQ?oc=5",
+          "who": [],
+          "id": "et26",
+          "logo": "capetimes"
+        }
+      ]
     }
   }
 }
