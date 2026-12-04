@@ -301,6 +301,7 @@ pages = {
   "mayors-tracker.html" => { "@type" => "WebPage", "name" => "Mayors Tracker", "description" => "What South African outlets report about the mayors of the eight metros elected after the 2026 local elections, grouped into one story per metro with links to every original report." },
   "mayors-cape-town.html" => { "@type" => "WebPage", "name" => "Cape Town: Mayor Geordin Hill-Lewis and his mayoral committee", "description" => "Who sits on Cape Town Mayor Geordin Hill-Lewis's mayoral committee after the 2026 local elections, and the reports that name each member." },
   "mayors-tshwane.html" => { "@type" => "WebPage", "name" => "Tshwane: Mayor Nasiphi Moya and her mayoral committee", "description" => "Who sits on Tshwane Mayor Nasiphi Moya's mayoral committee after the 2026 local elections, and the reports that name each member." },
+  "sa-wef.html" => { "@type" => "WebPage", "name" => "SA at WEF", "description" => "What South African and international outlets report about South Africa at the World Economic Forum: Team South Africa's pitch for Davos 2027, the people leading it, and every original report." },
   "mayors-ethekwini.html" => { "@type" => "WebPage", "name" => "eThekwini: Mayor Mxolisi Phakathi and his council leaders", "description" => "Who leads eThekwini with Mayor Mxolisi Phakathi after the 2026 local elections, and the reports that name each member." },
   "mayors-johannesburg.html" => { "@type" => "WebPage", "name" => "Johannesburg: Mayor Herman Mashaba and his mayoral committee", "description" => "Who sits on Johannesburg Mayor Herman Mashaba’s mayoral committee after the 2026 local elections, which portfolio each member holds, and what outlets report about them, with links to every original report." },
   "presidency.html" => { "@type" => "WebPage", "name" => "Presidency Tracker", "description" => "What South African and international outlets report about President Cyril Ramaphosa, Deputy President Paul Mashatile and the Minister in the Presidency, Khumbudzo Ntshavheni, grouped into stories with links to every original report." },
@@ -329,6 +330,7 @@ urls << ["#{SITE}/mayors-tracker.html", "2026-11-30", "daily", "0.7"]
 urls << ["#{SITE}/mayors-johannesburg.html", "2026-11-30", "daily", "0.6"]
 urls << ["#{SITE}/mayors-cape-town.html", "2026-11-30", "daily", "0.6"]
 urls << ["#{SITE}/mayors-tshwane.html", "2026-12-04", "daily", "0.6"]
+urls << ["#{SITE}/sa-wef.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/mayors-ethekwini.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/saffa.html", "2026-11-26", "monthly", "0.6"]
 urls << ["#{SITE}/presidential-brief.html", "2026-11-27", "monthly", "0.6"]
