@@ -27,7 +27,9 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
     // Voices: who covers the Presidency, South African and international, each in its own group
     // each card: their articles about the President in the last 7 days, and how long ago the latest came out
     // a list of reports or articles: outlet logo, date and headline, linking to the original
-    const cov = (rs) => `<ul class="pr-cov">${rs.slice().sort((a, b) => (b.t || b.d).localeCompare(a.t || a.d)).map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="pr-meta">${logo(r)}${r.scope === "International" ? '<span class="pl-intlw"><i class="pl-intl">International</i><span class="pl-i" data-note="intl" role="button" tabindex="0" aria-label="About international outlets" aria-haspopup="dialog">i</span></span>' : ""}<time>${day(r.d)}</time></span><span class="pr-h">${esc(r.h)}</span></a></li>`).join("")}</ul>`;
+    // a list of reports; with n, only the first n show and the rest open from "Show more"
+    const cov = (rs, n) => { const all = rs.slice().sort((a, b) => (b.t || b.d).localeCompare(a.t || a.d)); if (n && all.length > n + 1) return `${covL(all.slice(0, n))}<details class="pr-more"><summary><span class="pr-more-o">Show ${all.length - n} more reports</span><span class="pr-more-c">Show fewer</span></summary>${covL(all.slice(n))}</details>`; return covL(all); };
+    const covL = (rs) => `<ul class="pr-cov">${rs.map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="pr-meta">${logo(r)}${r.scope === "International" ? '<span class="pl-intlw"><i class="pl-intl">International</i><span class="pl-i" data-note="intl" role="button" tabindex="0" aria-label="About international outlets" aria-haspopup="dialog">i</span></span>' : ""}<time>${day(r.d)}</time></span><span class="pr-h">${esc(r.h)}</span></a></li>`).join("")}</ul>`;
     const vcard = (v) => {
       const card = `${face(v)}<span><b class="pr-vnm">${esc(v.n)}${v.flag ? `<img class="pr-vflag" src="assets/flags/${v.flag[0]}.png" alt="${esc(v.flag[1])}" title="${esc(v.o)} · ${esc(v.flag[1])}">` : ""}${(v.logo || OLOGO_PR[v.o]) ? `<img class="pr-vlogo" src="assets/logos-sm/${esc(v.logo || OLOGO_PR[v.o])}.png" alt="${esc(v.o)}" title="${esc(v.o)}">` : ""}</b><span>${esc(v.o || v.role)}</span>${v.last ? `<i class="pl-vlast pr-last">Latest ${agoT(v.last)}</i>` : ""}${v.latest ? `<span class="pr-vh">${esc(v.latest.h)}</span>` : ""}</span>${v.n7 ? `<em class="pr-cnt" title="Articles in the last 7 days">${v.n7}</em>` : ""}`;
       // tap a voice to open their articles about the President, newest first
@@ -80,11 +82,11 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
           <p class="pl-dek">${esc(lead.dek)}</p>
           <section class="pl-brief"><h2>In brief</h2>${brief(lead)}</section>
           ${people}${former}
-          <h3 class="pl-sh pr-sh">Coverage</h3>${cov(lead.rs)}
+          <h3 class="pl-sh pr-sh">Coverage</h3>${cov(lead.rs, 3)}
         </article>` : `${people}${former}<p class="po-note">No reports in this view yet.</p>`}
         ${voices(s)}
-        ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs)}</details>`).join("")}</section>` : ""}
-        <section class="pl-sec"><h3 class="pl-sh">All reports <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps)}</section>`;
+        ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs, 3)}</details>`).join("")}</section>` : ""}
+        <section class="pl-sec"><h3 class="pl-sh">All reports <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps, 3)}</section>`;
 
     }
     render();
