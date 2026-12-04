@@ -199,3 +199,5 @@
 .pr-wef .pr-people .pr-pres img, .pr-wef .pr-people .pr-ini { border-radius: 10px; background: #bfe0f6; object-position: center top; }
 .pr-wef .pr-people .pr-ini { color: #1d3a57; }
 .mk-sc button i { font-style: normal; font-weight: 500; color: var(--muted2); margin-left: 4px; }
+/* SA at WEF: reporters' photos square on light pink, rounded like the key people */
+.pr-wef .pr-voice > img, .pr-wef .pr-voice > .pr-ini { width: 56px; height: 56px; border-radius: 10px; background: #fbf0ee; object-fit: cover; object-position: center top; filter: none; }

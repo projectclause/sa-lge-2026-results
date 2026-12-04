@@ -586,5 +586,58 @@
       ]
     }
   ],
-  "voices": []
+  "voices": [
+    {
+      "k": "maeko",
+      "n": "Thando Maeko",
+      "o": "BD",
+      "role": "Political reporter, Business Day",
+      "img": "assets/wef/v-thando-maeko.png",
+      "scope": "South Africa",
+      "logo": "businessday",
+      "n7": 1,
+      "last": "2026-12-01T13:54:15Z",
+      "arts": [
+        {
+          "h": "Team SA takes stabilisation story to Davos in bid for investment and jobs",
+          "src": "Business Day",
+          "t": "2026-12-01T13:54:15Z",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLXR6MzVzLVFZYkFjeXdYWDc4YWo5UEFRV0JQSVRkR3lGbU1NUEFTTzc2eEFLMUt2NU9ieWM0N2JMMVh0YTdZMzNjWHZYU2MtUURjOXpHWGJfZVVQa21aUUpDWWRKNlljcUpOMTJPX1ZHVkVXenV2bEFpNmRZM3piYUVnVVctcGRDclBaRjQ0dlV1R20xS3BwQUZFU19ya3JqeU9JazllSUxhdmRWbXFfV1Y2Um9LUjcwSWJORw?oc=5"
+        }
+      ],
+      "latest": {
+        "h": "Team SA takes stabilisation story to Davos in bid for investment and jobs",
+        "src": "Business Day"
+      }
+    },
+    {
+      "k": "quest",
+      "n": "Richard Quest",
+      "o": "CNN",
+      "role": "Anchor and business editor-at-large, CNN",
+      "img": "assets/wef/v-richard-quest.png",
+      "scope": "International",
+      "n7": 2,
+      "last": "2026-01-24T08:00:00Z",
+      "arts": [
+        {
+          "h": "World leaders and CEOs at Davos tell CNN the one word that gives them hope",
+          "src": "CNN",
+          "t": "2026-01-24T08:00:00Z",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmdxaGRCcDVzQU1MOVlDTTlLZ3lnXzEwYjVhMG5BZUh6NXdjb1ZqaERGZDBfNk5jNEZTVE9LRnR2NktXUDVtYzZHRXJFdl83OFJfVTRXZHJhczVtTDdvNnkwZm54Vi0yM1U2OWdRaTZVb1hfQzU2TGpsVG9nZXBFVGFPcEphM3RtRHhLSGRnOXB1ck1oZnhYNFNVSmo?oc=5"
+        },
+        {
+          "h": "RICHARD QUEST: As US turns the world on its head, Davos braces for impact",
+          "src": "Business Day",
+          "t": "2026-01-19T08:00:00Z",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMHJ6SGE4TENyb0FmQmVuLXBmMHdsdGkxRVRBTVZJS0UwbzhYM2h2REZKMnVjcHlPQVY3UU5XU2IxMGNRWFBCUlhiOE5jajl6VG5ic25nbDRxcTRuOWRuLTNSOTZYeFVFNUE0WVNrdUJTblZ3Rm44ZUJYT2N3S2N0eE1JY1A5M1ZwWDd5V3dGREN0X05pMHFNODFMdG5JS3JycHdJNzdLZGUwQ2dxV2o0LTNYbmQtckZqeUFLaVdn?oc=5"
+        }
+      ],
+      "latest": {
+        "h": "World leaders and CEOs at Davos tell CNN the one word that gives them hope",
+        "src": "CNN"
+      }
+    }
+  ],
+  "voices_note": "Journalists whose own articles on South Africa and the World Economic Forum we found, newest first."
 }
