@@ -16,7 +16,7 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
   // "2 hours ago", "yesterday", "3 days ago" for a timestamp
   const agoT = (iso) => { const h = (Date.now() - Date.parse(iso)) / 36e5; return h < 1 ? "under an hour ago" : h < 24 ? `${Math.floor(h)} hour${Math.floor(h) === 1 ? "" : "s"} ago` : ago(iso.slice(0, 10)); };
   const initials = (n) => n.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
-  const face = (x, cls) => (x.img ? `<img${cls ? ` class="${cls}"` : ""} src="${esc(x.img)}" alt="${esc(x.n)}" loading="lazy">` : `<i class="pr-ini${cls ? " " + cls : ""}" aria-hidden="true">${initials(x.n)}</i>`);
+  const face = (x, cls) => (x.img ? `<img${cls ? ` class="${cls}"` : ""}${x.bg ? ` style="background:${esc(x.bg)}"` : ""} src="${esc(x.img)}" alt="${esc(x.n)}" loading="lazy">` : `<i class="pr-ini${cls ? " " + cls : ""}" aria-hidden="true">${initials(x.n)}</i>`);
   const scopeOf = () => (location.hash === "#international" ? "intl" : location.hash === "#sa" ? "sa" : "all");
   const keep = (r, s) => s === "all" || (s === "intl") === (r.scope === "International");
 
@@ -58,14 +58,14 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
       const brief = (st) => `<ul class="pr-brief">${st.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`;
       const [lead, ...rest] = stories;
       const people = `<h3 class="pl-sh pr-keyh">Key people</h3>
-        <div class="pr-people">${(D.people || [P, D.deputy, D.minister]).filter(Boolean).map((x) => { const mine = reps.filter((r) => (r.who || []).includes(x.k)); const last = mine.map((r) => r.t || r.d).sort().pop(); const card = `${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}</span>${last ? `<i class="pl-vlast pr-last">Latest ${last.length > 10 ? agoT(last) : ago(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles about them in this view">${mine.length}</em>`;
+        <div class="pr-people">${(D.people || [P, D.deputy, D.minister]).filter(Boolean).map((x) => { const mine = reps.filter((r) => (r.who || []).includes(x.k)); const last = mine.map((r) => r.t || r.d).sort().pop(); const card = `${face(x)}<span><b>${esc(x.n)}${x.info ? `<span class="pl-infow pr-pinfo"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-pi-${esc(x.k)}" aria-label="Who is ${esc(x.n)}?">i</button><span class="pl-infopop" id="pr-pi-${esc(x.k)}" role="note" hidden>${esc(x.info)}</span></span>` : ""}</b><span>${esc(x.role)}</span>${last ? `<i class="pl-vlast pr-last">Latest ${last.length > 10 ? agoT(last) : ago(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles about them in this view">${mine.length}</em>`;
           // tap a card to open the list of articles about them, newest first
           return mine.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(mine)}</details>` : `<div class="pr-pres">${card}</div>`; }).join("")}</div>`;
       // former presidents: their own articles live only in each card's drop-down (not in the stories or report counts)
       const former = (D.former || []).length ? `<h3 class="pl-sh pr-keyh">Former presidents</h3><div class="pr-people pr-former">${D.former.map((x) => {
         const arts = (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) }));
         const last = arts.map((a) => a.t).sort().pop();
-        const card = `${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}${x.note ? ` · ${esc(x.note)}` : ""}</span>${last ? `<i class="pl-vlast pr-last">Latest ${agoT(last)}</i>` : ""}</span><em class="pr-cnt" title="Recent articles">${arts.length}</em>`;
+        const card = `${face(x)}<span><b>${esc(x.n)}${x.info ? `<span class="pl-infow pr-pinfo"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-pi-${esc(x.k)}" aria-label="Who is ${esc(x.n)}?">i</button><span class="pl-infopop" id="pr-pi-${esc(x.k)}" role="note" hidden>${esc(x.info)}</span></span>` : ""}</b><span>${esc(x.role)}${x.note ? ` · ${esc(x.note)}` : ""}</span>${last ? `<i class="pl-vlast pr-last">Latest ${agoT(last)}</i>` : ""}</span><em class="pr-cnt" title="Recent articles">${arts.length}</em>`;
         return arts.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(arts)}</details>` : `<div class="pr-pres">${card}</div>`;
       }).join("")}</div>` : "";
       root.innerHTML = `
@@ -105,6 +105,7 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
     // the "i" after the headline
     const iClose = () => root.querySelectorAll(".pl-info[aria-expanded='true']").forEach((b) => { b.setAttribute("aria-expanded", "false"); document.getElementById(b.getAttribute("aria-controls")).hidden = true; });
     document.addEventListener("click", (e) => {
+      if (e.target.closest("summary .pl-info, summary .pl-infopop")) e.preventDefault();
       const b = e.target.closest(".pl-info");
       if (b && root.contains(b)) { const open = b.getAttribute("aria-expanded") === "true"; iClose(); if (!open) { b.setAttribute("aria-expanded", "true"); document.getElementById(b.getAttribute("aria-controls")).hidden = false; } return; }
       if (!e.target.closest(".pl-infopop")) iClose();

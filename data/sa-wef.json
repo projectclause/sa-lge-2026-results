@@ -31,6 +31,14 @@
       "img": "assets/wef/ronald-lamola.png"
     },
     {
+      "k": "lagarde",
+      "n": "Christine Lagarde",
+      "role": "President of the European Central Bank",
+      "img": "assets/wef/christine-lagarde.png",
+      "bg": "#fbf5df",
+      "info": "Christine Lagarde is President of the European Central Bank. Forbes Middle East reports she has been offered the chair of the World Economic Forum, with a planned start in March 2027, and Free Press Journal reports the forum is set to elect her as its next chair ahead of the Davos 2027 summit."
+    },
+    {
       "k": "cyril",
       "n": "Cyril Ramaphosa",
       "role": "President of South Africa",
@@ -467,7 +475,9 @@
       "src": "Forbes Middle East",
       "h": "Christine Lagarde Offered WEF Chair With March 2027 Start Planned",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2gyVkpnSzU2MldxaEtlV3h3ekpiLWhrMGFTYkRDLWJPUEVuZ3FrcmUwNXk0MmotRXN2cXZjbWx1R1JSUXY4TjluNy1xLVNzYWgtSndfZjdHNEZVN0ZWdHh5T1REX211aVF1Y2xqWENSSk1Xa0lnUG9FMjN2cFI2bTF5X3djaHpUUHd4b3FrZjc0RTlud0dndThlTWxVODFhX0FIVFBlQnQ1ZEVTazRocDFKVkJyc1Fr?oc=5",
-      "who": []
+      "who": [
+        "lagarde"
+      ]
     },
     {
       "id": "w38",
@@ -478,7 +488,8 @@
       "h": "World Economic Forum Set To Elect ECB President Christine Lagarde As Next Chair Ahead Of Davos 2027 Summit:",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNU0JZRnEtQkk4SmduaXBzc3hHLVlvSDNiamVFNzN3b0tQOWpRYjFPc1ExVGkwRTJRRHJNMlBSSnYyanZucHpWSHRBbWZjSFl2b0NSUEI0LU1oOW1OdkN2YjQzS2sxTEZjR0lyNFFwOHFsMTRXcVJLa0tWUUtoQU1FSWNucGhiZE9fQ0MwUFRyU1hwaGFWQ0ZULWxtVXd0dW92RjMyVzN2MWRyYXhEbzcwV0xBY2NrVkFVYkQ3U2hKVTRCZ1N0dk53MXpIbm02REowNnA1WVg0emc3emlwUDdJc1BLdEU1RVJCWGfSAe8BQVVfeXFMUHFHb1VYbXVsdTRBRzg0RDVROGFlazllWnRiVktYdHRobl9NaVJuOTBUMUw5LUxNSVkxSTREUmNYQzY0S2FQN1J5bXpoOEJsbFlLdHpFX0F2UWItNzUzb1NhR2lSMU9vTm5kSkhEa2pfVDJ4NTRYcFAyWHc0dWlwTnRyd0F1OTRIT2lLVTc2R2dETGFNVFBTY29LZTlHRzd2Vmc5TWRnVnB4WjBFMWNVbGtHQ3lESGt2VGlNUktocFA4ZERhaDUwYTZkbmh3LV9tZUhfOFkyeGNnWkZScmRrckhDSl9RNWhzNzBtZzl3SU0?oc=5",
       "who": [
-        "cyril"
+        "cyril",
+        "lagarde"
       ]
     }
   ],
