@@ -81,6 +81,7 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
           <h2>${esc(lead.h)}</h2>
           <p class="pl-dek">${esc(lead.dek)}</p>
           <section class="pl-brief"><h2>In brief</h2>${brief(lead)}</section>
+          ${D.page ? (() => { const id = "wef-" + lead.id, pg = (location.pathname.split("/").pop() || "sa-wef.html"); return `<div class="ls-bar ls-lead" data-id="${esc(id)}" data-url="https://preamble.co.za/${esc(pg)}" data-text="${esc([lead.h, lead.dek, (lead.brief || []).length ? "In brief. " + lead.brief.map((b) => (/[.!?…’'"]$/.test(b) ? b : b + ".")).join(" ") : ""].filter(Boolean).join(" \n"))}"><button type="button" class="sv-btn ls-ic" data-id="${esc(id)}" data-h="${esc(lead.h)}" data-cat="${esc(D.page.title)}" data-href="${esc(pg)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span></span></button></div>`; })() : ""}
           ${people}${former}
           <h3 class="pl-sh pr-sh">Coverage</h3>${cov(lead.rs, 3)}
         </article>` : `${people}${former}<p class="po-note">No reports in this view yet.</p>`}
