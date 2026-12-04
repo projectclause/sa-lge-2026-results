@@ -1,6 +1,6 @@
 {
   "note": "Mayoral committees of the metros, for the city pages under the Mayors Tracker (js/mayor-city.js). Headlines are each outlet's own. Add a city by its key from data/mayors-tracker.json (jhb, tsh, eku, cpt, eth, nma, buf, man), give it a page, and set that page on the mayor in data/mayors-tracker.json.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "cities": {
     "jhb": {
       "city": "Johannesburg",
@@ -372,6 +372,54 @@
             "baloyi"
           ],
           "logo": "enca"
+        },
+        {
+          "id": "c18",
+          "d": "2026-12-03",
+          "t": "2026-12-03T15:39:41Z",
+          "src": "EWN",
+          "h": "Joburg’s ‘troubled’ finances leave water projects abandoned, warns new MMC Bongani Baloyi",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON0ZxLWFHd2NsZmxGUGVCeHRaOUxKR1FEcWtHQXFwbGR1TnFjQWRxUE42NGpNdHJ5RC13bUYxMHZsejlxTTJ6WjNUWEVJUjhtc2tNTzlZZ0M1dFhPQlpsUlRjdGpQRE1YbkE5NzJ5VFY4X201WE81MnVobFd5aC13UlZUc3R5am9kdkRiZTlkQmFvblRrOFY5eFdJa2djTER1SEo2VFhONmQ5TGhuRjg2VE5EY0EzYlJoNnBJ?oc=5",
+          "who": [
+            "baloyi"
+          ],
+          "logo": "ewn"
+        },
+        {
+          "id": "c19",
+          "d": "2026-12-02",
+          "t": "2026-12-02T13:27:07Z",
+          "src": "IOL",
+          "h": "ANC accuses Mashaba of unlawfully appointing MMCs",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHJVMHZhMElwY3k0OGd1UWhzWnZ2VVREUzZmeFNlR3ZEVzVaajc2Mmphc3F3ZndpX3ZOdnUtOVBYSnJYeFNoRFUxS0g4SjNyUU1kSUpQLUk3X09ZQ3lQbEtxUVk0WmtUOFNSTWlkMV83bmdhNnlEcFgzODdaNDNCcWNFZHVZR0NCNzlzbnZqZGJfWWpMQ1ZEZQ?oc=5",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "iol"
+        },
+        {
+          "id": "c20",
+          "d": "2026-12-03",
+          "t": "2026-12-03T22:42:36Z",
+          "src": "Mail & Guardian",
+          "h": "Mashaba’s tough balancing act",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wblFmX294dUVOcEJ4bUxCc3JMd25SUXNvLVE5MkJHV2lmZjBMVTVTTVctM1RkMGZCZDM2b3ZqajlEdUNObTg1R0xnYjFZMnBYX2lPM1ZGQklGbXRDUm1hLTNNZWtvLWUycWdVY0pBeWNPM3ZqQlE?oc=5",
+          "who": [
+            "radebe",
+            "coutriers",
+            "ndaba",
+            "allie",
+            "koma",
+            "baloyi",
+            "mabaso"
+          ],
+          "logo": "mailguardian"
         }
       ]
     },
