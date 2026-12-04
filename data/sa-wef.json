@@ -7,6 +7,30 @@
   },
   "people": [
     {
+      "k": "godongwana",
+      "n": "Enoch Godongwana",
+      "role": "Minister of Finance",
+      "img": "assets/wef/enoch-godongwana.png"
+    },
+    {
+      "k": "kganyago",
+      "n": "Lesetja Kganyago",
+      "role": "Governor of the South African Reserve Bank",
+      "img": "assets/wef/lesetja-kganyago.png"
+    },
+    {
+      "k": "sarupen",
+      "n": "Ashor Sarupen",
+      "role": "Deputy Minister of Finance",
+      "img": "assets/wef/ashor-sarupen.png"
+    },
+    {
+      "k": "lamola",
+      "n": "Ronald Lamola",
+      "role": "Minister of International Relations and Cooperation",
+      "img": "assets/wef/ronald-lamola.png"
+    },
+    {
       "k": "cyril",
       "n": "Cyril Ramaphosa",
       "role": "President of South Africa",
@@ -17,30 +41,6 @@
       "n": "Paul Mashatile",
       "role": "Deputy President of South Africa",
       "img": "assets/presidency/paul-mashatile.webp"
-    },
-    {
-      "k": "godongwana",
-      "n": "Enoch Godongwana",
-      "role": "Minister of Finance",
-      "img": "assets/wef/enoch-godongwana.png"
-    },
-    {
-      "k": "lamola",
-      "n": "Ronald Lamola",
-      "role": "Minister of International Relations and Cooperation",
-      "img": "assets/wef/ronald-lamola.png"
-    },
-    {
-      "k": "sarupen",
-      "n": "Ashor Sarupen",
-      "role": "Deputy Minister of Finance",
-      "img": "assets/wef/ashor-sarupen.png"
-    },
-    {
-      "k": "kganyago",
-      "n": "Lesetja Kganyago",
-      "role": "Governor of the South African Reserve Bank",
-      "img": "assets/wef/lesetja-kganyago.png"
     }
   ],
   "reports": [
