@@ -142,10 +142,10 @@
     },
     "malema-rerun": {
       "file": "audio/malema-rerun.mp3",
-      "sec": 47,
-      "hash": "490b0e3b1fb0",
-      "chars": 663,
-      "at": "2026-12-02T10:44:27Z"
+      "sec": 56,
+      "hash": "57da5db45256",
+      "chars": 826,
+      "at": "2026-12-04T01:25:00Z"
     },
     "malema-zille-court": {
       "file": "audio/malema-zille-court.mp3",
@@ -212,10 +212,10 @@
     },
     "tshwane-mayoral-committee": {
       "file": "audio/tshwane-mayoral-committee.mp3",
-      "sec": 103,
-      "hash": "989afc8e3302",
-      "chars": 1477,
-      "at": "2026-12-02T15:31:29Z"
+      "sec": 107,
+      "hash": "54c0157689b6",
+      "chars": 1531,
+      "at": "2026-12-04T01:25:00Z"
     },
     "western-cape": {
       "file": "audio/western-cape.mp3",
@@ -226,7 +226,7 @@
     }
   },
   "month": "2026-12",
-  "used": 113882,
+  "used": 116239,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
