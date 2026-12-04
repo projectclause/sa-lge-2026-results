@@ -854,42 +854,60 @@
       ],
       "page": "mayors-tshwane.html",
       "announced": "2026-12-04",
-      "note": "Mayor Nasiphi Moya named her mayoral committee on Thursday, 4 December 2026. IOL reports eight MMC appointments, and Joburg ETC that four portfolios are unconfirmed. Portfolios will be added once confirmed.",
+      "note": "Mayor Nasiphi Moya named her eight-member mayoral committee on Thursday, 4 December 2026: four MMCs from ActionSA and four from the ANC. The EFF, left out, quit the coalition.",
       "members": [
-        {
-          "k": "masilela",
-          "n": "Joel Kgomotso Masilela",
-          "port": "Portfolio to be confirmed",
-          "party": "",
-          "img": "assets/mayors/tshwane/joel-masilela.jpg"
-        },
-        {
-          "k": "coetzee",
-          "n": "Hannes Coetzee",
-          "port": "Portfolio to be confirmed",
-          "party": "",
-          "img": "assets/mayors/tshwane/hannes-coetzee.jpg"
-        },
-        {
-          "k": "monama",
-          "n": "Flora Monama",
-          "port": "Portfolio to be confirmed",
-          "party": "",
-          "img": "assets/mayors/tshwane/flora-monama.jpg"
-        },
         {
           "k": "gafane",
           "n": "Hluphi Gafane",
-          "port": "Portfolio to be confirmed",
+          "port": "Economic Development and Spatial Planning",
           "party": "ActionSA",
           "img": "assets/mayors/tshwane/hluphi-gafane.jpg"
         },
         {
+          "k": "sebotsane",
+          "n": "Thabang Sebotsane",
+          "port": "Energy and Electricity",
+          "party": "ActionSA"
+        },
+        {
+          "k": "monama",
+          "n": "Flora Monama",
+          "port": "Corporate and Shared Services",
+          "party": "ActionSA",
+          "img": "assets/mayors/tshwane/flora-monama.jpg"
+        },
+        {
+          "k": "coetzee",
+          "n": "Hannes Coetzee",
+          "port": "Community Safety",
+          "party": "ActionSA",
+          "img": "assets/mayors/tshwane/hannes-coetzee.jpg"
+        },
+        {
+          "k": "masilela",
+          "n": "Joel Kgomotso Masilela",
+          "port": "Finance",
+          "party": "ANC",
+          "img": "assets/mayors/tshwane/joel-masilela.jpg"
+        },
+        {
+          "k": "matlatle",
+          "n": "Mutshinyani Gloria Matlatle",
+          "port": "Human Settlements",
+          "party": "ANC"
+        },
+        {
           "k": "ntuli",
           "n": "Tsatsawane Johanna Ntuli",
-          "port": "Roads and Transport",
+          "port": "Road and Transport",
           "party": "ANC",
           "img": "assets/mayors/tshwane/tsatsawane-ntuli.jpg"
+        },
+        {
+          "k": "tsela",
+          "n": "Donald Khotso Tsela",
+          "port": "Water and Sanitation",
+          "party": "ANC"
         }
       ],
       "vacant": [],
@@ -1057,7 +1075,8 @@
           "id": "ts17",
           "logo": "news24"
         }
-      ]
+      ],
+      "seats": 8
     }
   }
 }
