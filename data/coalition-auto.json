@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-04",
-    "time": "22:17"
+    "time": "23:58"
   },
   "items": [
     {
@@ -3844,6 +3844,30 @@
       "src": "Politicsweb",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEhkUm93VXltazdoWXpXVzgzdFJfRGxFQTVLZkprX0RsWmx4REFCek1haHpISTRzNHNxa1VSTG1WQ0JVOUZwbEZhRDJhM2xMMFRqSjY5VEgzMWVVX3ZOVFNGRDdWM3MwZkVDYWVLNGN3RFB4S19ueFpjbEdtUldBdnVYZHJCeU82a0ZGR1NWQkZPbG9tNkdXbjFjaXlld0otOUhVU21VSktTQzRQRzRvaTJEdWx6emN5YkhmdQ?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-e4ba9627aa",
+      "j": "herman",
+      "d": "2026-12-04",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "‘Start running’: Mashaba issues warning to undocumented foreigners in Joburg",
+      "s": "African Insider reports Johannesburg mayor Herman Mashaba has warned undocumented foreigners in the city to 'start running'.",
+      "src": "African Insider",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVTcyUkxxQk1EaW9Kb1Q4Ri1GWkZvdEdzeEQzckRJemJCQ3lnM0p1ZmhtT2QtZ3V0Uk80ZFpEby1LcHU2WmlOX0VoUG9qVllfUVhnbXFYZVk3ejhkN3NnTy1JNFhBR0treElwcE1RYzNxMFZraGdCZzZMcVYxbEVhNUZKa2lpaHBuem1rLXNIM3hUMThMc3YwQXNtVWk3a3Q3RnpyMlhWZnhINWhRVWM0TUhfMUU?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-e029ade4df",
+      "j": "cyril",
+      "d": "2026-12-04",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa says DA must decide on coalition future",
+      "s": "NewsGhana reports Ramaphosa says the DA must decide on its coalition future.",
+      "src": "NewsGhana",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ1pJcExuZnk0c09sXzNRMXBYcEpxYmFhMkp2ZzYyVGdyNnhzVHZzcXVSYzR5NFlmdDl3RUtPSEhBOXZvN0RaOWdNTjNVVEg3LUxPSHVGbXE2WklIbm43SENRT19jUWcyVEFfNnVTeHBudzlfSS1fZmY3OUFFTHJTNA?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -4019,7 +4043,8 @@
       "a-ec6f65e28f",
       "a-ce8e4995b6",
       "a-6bdb66a47a",
-      "a-e940bb5961"
+      "a-e940bb5961",
+      "a-e029ade4df"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -5443,6 +5468,12 @@
         "h": "Zimbabweans react as Herman Mashaba returns as Johannesburg mayor",
         "d": "2026-11-30",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWM4aXFxYlRqVlpZMGpURkZmY0JlRU5NX3pWbTc4Y0tSaWpWaGUwN0JDeUhiaHFqTk50TUVPLU51TC05N2J4cmJ1cFJiSi1adElEWFBoOXA4Q2QxX1BkX2tBRkZDajdnUG1oOS1OVjAzUC1Ub3lfVHJUb1dQZ1lTMV9VV0Q5R28zM2JNd3JHSmIxSDBEMklEOUxnR0hmZS1ud0g3Sk5ocmR1LTNRMnBHd3dn?oc=5"
+      },
+      {
+        "src": "EWN",
+        "h": "Good Party questions legitimacy of Zille’s campaign to be Joburg’s next mayor",
+        "d": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnluVnFVcVllYnVRVUZpX0MxTGU1cUtXSWlHa2h0UnlnM2pHZXVNbURIT1o4SGxDOUxkWHdzaDU0Vlp0djU0U1l4ZmtpMmJQMm5GTG4tOUp3MlA4eUYxa3hyTHBWXzV4MUxQeGVrWFYxVXM0WG1VQ3VKdFdXTTQyTTBob1lWQ01kVnFzeVVMQ2tJcUtzcGQzV3FBTW5Kb0szZ1E?oc=5"
       }
     ],
     "councils": [
@@ -11004,7 +11035,8 @@
         "a-9eeab19c49",
         "a-ecb02156d9",
         "a-7885608c53",
-        "a-b1591f3b63"
+        "a-b1591f3b63",
+        "a-e4ba9627aa"
       ],
       "coverage": [
         {
@@ -11870,6 +11902,12 @@
           "h": "Herman Mashaba plans detention centres for migrants",
           "d": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JNmE5Z1ZwaUd0RUNfYVFoS2JnQXBYcU1fb1VxMjhCWTZ2cTBzMFBNaW96dVpMTUhpc0JzVmk5WV9ERmhvQzB3ZjlQRHNJWThUeDFfeUxjQlhEYmlObWdKNXVPak5SeWdBazV0ZzdvanFLQQ?oc=5"
+        },
+        {
+          "src": "explain.co.za",
+          "h": "SA’s new mayors, Joburg coalition drama and petrol price cuts",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSzc1WFFnTlYxUDdPNDRpVllOd1Z2aFVsX1ZDWGVpTnRYSUNfa1F3ZnVrYlFZRlVmc0Z6Tmh3Nzk1cjE1UmFtVkVoVWFyV2pkNlB2d3I5UDBoNHNsdDl3MFZXN2lPRnZuYUtYZTdjcmZuc1h0bnB1OHl6ek83OWhJUFhZMmY1Z0pydnRqT0Qta2lzMll5ZXgyMHh5MTRoekE?oc=5"
         }
       ],
       "sec": [
@@ -11883,9 +11921,9 @@
       "cat": "Tshwane",
       "place": "Tshwane",
       "h": "Moya names her Tshwane mayoral committee, with ActionSA and the ANC taking four portfolios each",
-      "dek": "Jacaranda FM, IOL, eNCA, Polity.org.za, Business Day, The Citizen and Inside Politic report Tshwane mayor Nasiphi Moya has unveiled her long-awaited mayoral committee, and SABC News reports ActionSA and the ANC get four portfolios each. Sunday World reports MK is back in the coalition despite snubbing Moya's re-election, while News24 reports she named the committee without the ANC in the room after a postponement the ANC attributed to new demands by partners.",
+      "dek": "Jacaranda FM, IOL, eNCA, Polity.org.za, Business Day, The Citizen, Inside Politic and ActionSA report Tshwane mayor Nasiphi Moya has unveiled her long-awaited mayoral committee, and SABC News reports ActionSA and the ANC get four portfolios each. African Insider reports the EFF and MK were absent from the announcement, while News24 reports she named the committee without the ANC in the room after a postponement the ANC attributed to new demands by partners.",
       "brief": [
-        "Jacaranda FM, eNCA, Polity.org.za, Business Day, The Citizen and Inside Politic report Moya unveiled her mayoral committee; IOL reports the EFF was left out as she announced eight MMC appointments, Briefly News reports MK was left out, Nova News reports three portfolios were left open, and SABC News reports ActionSA and the ANC get four portfolios each.",
+        "Jacaranda FM, eNCA, Polity.org.za, Business Day, The Citizen and Inside Politic report Moya unveiled her mayoral committee, and ActionSA, in a statement headlined 'Rebuilding Tshwane Together', announces the new committee; IOL reports the EFF was left out as she announced eight MMC appointments, Briefly News reports MK was left out, African Insider reports the EFF and MK were absent, Nova News reports three portfolios were left open, and SABC News reports ActionSA and the ANC get four portfolios each.",
         "EWN reported the EFF was expected to take two outstanding portfolios as Moya promised a 100-day plan; Sunday World reports MK is back in the Tshwane coalition despite snubbing her re-election, and News24 reports she named the committee without the ANC in the room, under the headline 'Not a good start'.",
         "IOL, Jacaranda FM, eNCA, EWN and The Common Sense reported the announcement was postponed; IOL reported battles over the finance portfolio, News24 and Newsnote report the ANC cited 'new demands' by partners, EWN reports the ANC said MMC posts were being negotiated at national level, and SABC News reports the ANC in Tshwane hopes the appointment issues will be resolved soon.",
         "The Citizen reports a fight over positions stalled the announcement, News24 reports the ANC's 2027 succession fight simmers beneath the stand-off, and Fullview reports the ANC met Mashaba's 48-hour deadline in Johannesburg as Tshwane failed to announce its MMCs.",
@@ -12152,6 +12190,18 @@
           "h": "Capital City blackout: Moya’s new mayoral committee must prioritise Tshwane’s failing electricity grid",
           "d": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVFpUV1owYVlCekZ6WlY3amJERHJRTEdLanZYVFJsY1RZeGlzWE4tQU9ILWt6anBVbXE4QzJMbTdZZHBpczRMZmJRYjJPZU5rN3BWeWwwWndPMEVRUVNMYkxweDJTWWl3Q3dwNHNObENHYVdwRnRFb041UGNOek9GTG5xTFFUanF6TkJlQ1JlaVJ0dWJaNzlJdGdTb0hVRlZFTkJHcHk1eHVYVHFBay0zb2hhM0NzVXRHNDhDSGxqN3d6MkNrN25rNG85a3E5Qko4TVpialpqSV96VzVT?oc=5"
+        },
+        {
+          "src": "ActionSA",
+          "h": "Rebuilding Tshwane Together: Executive Mayor announces new Mayoral Committee",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHVrcDNzZDFGa095MWFqemZscWR3clZJazRMVUV1RVZySE05M09CbWlzQ1MyS2hxQ1ZaLW1tc1JFb1ExU2ZQZUdWdk5xbVBPblJzUTc4YndHZEtMX1l2TV9MZ1NNQXV6cXAyaHphbklkeDM2dDk0Ny0zME82YVBWeVRlZ1Bpb2xUUGUyazUwUnlXZHVwNkZBZVF3eFRTM0QyVkhXMDFNbw?oc=5"
+        },
+        {
+          "src": "African Insider",
+          "h": "EFF and MK Party absent as Moya announces new Tshwane Mayoral Committee",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeEg0ODJ2MG1mYkEwTEV0czFJUXRsbXJHb2RPSlVWWk94MDRTQl9INmdTYVVHdjhFTzRCQzAzblZqWDFvS3lFb2J3N21GYXdESlIwTlg3eW1UdGxaZGlHSC1jUXlGVE1CSmt5bFRBbmF1NW4tZFRUY185S0JIWWhHb3otMHhTcEEwRDFUaVo5VU9ybTNLT2dyM1hwbGVETWxBNHhEU29Rd2wxNjFZNmlyMDhB?oc=5"
         }
       ],
       "sec": [
@@ -14512,6 +14562,13 @@
     "62f218ed5027",
     "4bcb0b0e50fa",
     "8578dc4c46d0",
-    "b86e9d0b4c14"
+    "b86e9d0b4c14",
+    "e4ba9627aa02",
+    "78471476b20b",
+    "02e86b2a44a1",
+    "e029ade4df97",
+    "d649617641a2",
+    "4233b64a89c2",
+    "4708b3604866"
   ]
 }
