@@ -38,7 +38,7 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
     const voices = (s) => {
       const V = D.voices || [], sa = V.filter((v) => v.scope !== "International"), intl = V.filter((v) => v.scope === "International");
       // tracker pages (SA at WEF): one Voices section with South Africa | International tabs, as on the Coalitions Tracker
-      if (D.page && s === "all") {
+      if (D.page && s === "all" && V.length) {
         const none = (w) => `<p class="mk-vnone">No ${w} articles from the voices we follow yet.</p>`;
         const grid = (l) => l.length ? `<div class="pr-vgrid">${l.map(vcard).join("")}</div>` : "";
         return `<section class="pl-sec pr-voices mk-voices"><h3 class="pl-sh">Voices</h3>
