@@ -201,3 +201,11 @@
 .mk-sc button i { font-style: normal; font-weight: 500; color: var(--muted2); margin-left: 4px; }
 /* SA at WEF: reporters' photos square on light pink, rounded like the key people */
 .pr-wef .pr-voice > img, .pr-wef .pr-voice > .pr-ini { width: 56px; height: 56px; border-radius: 10px; background: #fbf0ee; object-fit: cover; object-position: center top; filter: none; }
+/* an "i" beside a key person's name (SA at WEF: Lagarde) */
+.pr-pinfo { vertical-align: .1em; }
+.pr-pinfo .pl-info { width: 18px; height: 18px; margin-left: 6px; font-size: 11px; line-height: 16px; }
+.pr-pres .pr-pinfo .pl-infopop { font-size: 14px; font-weight: 400; color: #333; }
+.pr-pres span.pr-pinfo { display: inline-block; position: relative; }
+.pr-pres span.pr-pinfo .pl-infopop { display: block; }
+.pr-pres span.pr-pinfo .pl-infopop[hidden] { display: none; }
+@media (max-width: 620px) { .pr-pres span.pr-pinfo { display: inline; position: static; } }
