@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-04",
-    "time": "03:21"
+    "time": "05:44"
   },
   "items": [
     {
@@ -3568,6 +3568,30 @@
       "src": "African Insider",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTZOUmx2QVFjck9ySW5KVzBrYnJ0TnlrNU9XdjEyRnBNa1pSZ1hOTmNFRmhSMEFpNlZldlRJN1lHdS1tWDF5M2lFT1o1Y1JuMjJ5aXJsMWYtTnQtNzJDVlEzR0l2VHRNTmtqTEE0Z20xZWJScl9SNkhURzAxZllid3paYV9TRWdoYy1MenhTaklROUdKSGdTZFlacjZYWkNEWUJ0SzJMR2M?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-35368bf6b5",
+      "j": "makin",
+      "d": "2026-12-04",
+      "kind": "Show",
+      "place": "National",
+      "h": "Should the DA Quit the GNU?, ActionSA vs the ANC, Spain Turns Right and Warren Buffett",
+      "s": "A Talking Sense panel discusses whether the DA should quit the GNU, with Marius Roodt mapping the coalitions formed after the local elections, including the ANC with ActionSA, the EFF and MK in the three Gauteng metros.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=3nGamyjOCYs",
+      "auto": true
+    },
+    {
+      "id": "a-ec6f65e28f",
+      "j": "cyril",
+      "d": "2026-12-04",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa fires back at DA: ANC won’t be ‘lame ducks’ over GNU threat",
+      "s": "The Citizen reports Ramaphosa has hit back at the DA, saying the ANC will not be 'lame ducks' over the DA's threat about the GNU.",
+      "src": "The Citizen",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcl9OeGR6RS1LYzNqUDRWTkJfTlZZU2hjd1plaDBEVWMwM2U4R0RHY0Z6OTVjYmZsX1NVb25aVlBUcTAxRWxKRWhPcjIwMXRqdXlLenE2a1RvNlNZWXQ4c1ZubmFLVnZXMGlVdTZaMTZlMzVqUm81SWM1ei1JY0hvbE5zMmRMaF81a09ZaVJFSFIxSllZNks2cGRoOFFoay1NN01QYUdDVG9hdXh2Z1JNN2xTcjJ4M1U?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3736,7 +3760,9 @@
       "a-39b209c90c",
       "a-c42581b620",
       "a-120280124b",
-      "a-e6227d42bc"
+      "a-e6227d42bc",
+      "a-35368bf6b5",
+      "a-ec6f65e28f"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -6322,6 +6348,12 @@
         "h": "South Africa’s Eight Metro Mayors: Who Got the Top Jobs?",
         "d": "2026-12-03",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzV213RjBsT3lCUGJ3U1lCTnVqSDFEZy0xNWNYZUlZWjVIMmpFN1VpWHBIaVVDdThoQ3g0TkNTbFN5WjNFUWplQldId0pSR0JnUDBaMmRmaHlaQ0VoRE5B?oc=5"
+      },
+      {
+        "src": "News24",
+        "h": "Mpumelelo Mkhabela | What the ANC understood about breakaway parties that the DA did not",
+        "d": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWGY3VnNjQnJ5dDhVdXYydnZrVWRxazQtZHlkMW1oY3ZxajFDbHE5ZUhpUFBJRlo3UGp4MUF4SVlUT1lGcnFnV3BMVGJVR1BGMnY1UGR0U2NUV2ppd3JaaVJ2YU42eDB6MUpsdEQ3U0djaVo1M2NhX0tULVM2QjdaOGJmTXZObVVXSjBXYmpRRTFYdmtnMEhNSHktMHlVU2ZUV3NCU1RBbmFvY09wZk1ydlZ3VVVBY09rcEpsNzVrZWE5SWlleUpYcUxYei12Tlk0TjNPcGRWMUQ?oc=5"
       }
     ],
     "gnu": [
@@ -6596,11 +6628,11 @@
       "cat": "eThekwini",
       "place": "eThekwini",
       "h": "MK’s Mxolisi Phakathi is elected eThekwini mayor with ANC support and pledges to fix water within 100 days",
-      "dek": "SABC News, News24, eNCA, The Witness, Daily Maverick, The Citizen, DailyNews and others report the MK Party’s Mxolisi Phakathi has been elected eThekwini mayor through a deal with the ANC, and SABC News and Central News South Africa report he has set a 100-day target to resolve the water crisis. EWN, The Mercury, IOL and Briefly News report on his visits to Durban's hijacked buildings, where EWN says he was 'heartbroken' by living conditions.",
+      "dek": "SABC News, News24, eNCA, The Witness, Daily Maverick, The Citizen, DailyNews and others report the MK Party’s Mxolisi Phakathi has been elected eThekwini mayor through a deal with the ANC, and SABC News and Central News South Africa report he has set a 100-day target to resolve the water crisis. EWN, The Mercury, IOL, Pretoria News and Briefly News report on his focus on Durban's hijacked buildings, where EWN says he was 'heartbroken' by living conditions.",
       "brief": [
         "SABC News, DailyNews, The Witness, eNCA, IOL, The National, Central News South Africa and others report Phakathi was elected mayor with ANC help; Scrolla.Africa reports MK took eThekwini after a rival turned down an offer of the mayor's chair, and TimesLIVE reports Phakathi pledged 'radical change'.",
         "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, and IOL, the Weekend Argus and the Sunday Tribune report he warns the Southern Aqueduct will not end the crisis; the Cape Times reports he has called for stronger water-loss monitoring.",
-        "IOL and TimesLIVE report Phakathi targeted hijacked buildings in an early morning Durban operation, IOL and The Mercury report he vows daily inspections in his first 100 days, EWN reports he is 'heartbroken' over living conditions there, and Briefly News calls them a dangerous place to call home.",
+        "IOL and TimesLIVE report Phakathi targeted hijacked buildings in an early morning Durban operation, IOL, The Mercury and Pretoria News report he vows daily inspections in his first 100 days, EWN reports he is 'heartbroken' over living conditions there, and Briefly News calls them a dangerous place to call home.",
         "IOL reports eThekwini is owed R50 billion as the council debates a new R2 billion loan, that the DA backs Phakathi's call for a cross-party service-delivery drive, and that Mncwango has called for annual lifestyle audits of councillors.",
         "News24 reports the executive committee has ten seats shared among four parties, MK's Thabani Luthuli was elected deputy mayor and the ANC's Thabani Nyawose kept the speaker's post; IOL and EWN report five councillors, including former mayor Cyril Xaba, resigned from council."
       ],
@@ -7884,6 +7916,12 @@
           "h": "WATCH: New eThekwini mayor targets hijacked building and homelessness in Durban operation",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbE9FbFpiSkt2WDB3dUlnMWxKVWJjckhYNHZid0JuLU9PZ0I0WEJJMXRGNjhDdUxjQVpzcUpwZTBvbTg5dVFCaUNGcUJmUjJXVWhZeDRqdFhlNVdBRkFuZ1ZwcHY2a19kTmpyeHFrendpR1RhQmQtRko1WHlmY1VyS1AwWXo0Wnk2bmp2czNSRmoyMjF5T05UV0Mwdk1uYUxuS1R2dDNEbV9OSjF1cWJDaDBlb09wUHloSC15YXJlLU1lc1h3RkRiUy1TSG93N2p1?oc=5"
+        },
+        {
+          "src": "Pretoria News",
+          "h": "Watch: eThekwini mayor vows daily inspections of hijacked buildings during first 100 days",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TZmFQVjdySlI1S0VSOTg0VzB5THJlT2thd0pkUnRxYTNEWDdzQlFFUF85bGxtdF9FcXBELXNfRXE1VTItV25POHBoa2tMX3dZOWJnS1dmMjFZd1JRLWFOMGZvemdsUG9w?oc=5"
         }
       ],
       "sec": [
@@ -9961,6 +9999,12 @@
           "h": "Coalitions reveal an ANC running out of options",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkFRQkpOODBKM1pseHBXZ1hZOWNoejVQVUhhR21fQzBkZ1FjUXQ0bEZ3bnZJaklRUTVtZDVvMlp2WWY3d2tnU0NtS21OdHlENjEyUk5kTVVtRGRDNTBCUkhqOVVPc01KcEF0dFJCenkzaFBWVXRrT2pmQkJLdFpTNVJoVDFfQ2tDTklwQUFB?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "Susan Booysen | Resurrecting the crushed ANC, coalition by coalition",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQkNoNzlDZkktT2lNMlpXTDY5MEFJZ2dORjdndkJtRVgxRnFEeEpSQXpzOVhfeDQ1VXRmOG5YN1B3VDJmTDU3c3cxWDA4WlBaZFlaaWhBeGFNV0pNUzZQMWZZaXIyQjVGR2UyUXlMWkRWb2NrRG5lUWxFVkZkek15ZHRPMjJEc3RBUXlDVjJoeDlJYXJ4UnNaRWtxMnNqemRsQWVxQzc0QmdEaHVZRW9CbEg1SGtIdWJINE9HMQ?oc=5"
         }
       ],
       "sec": [
@@ -10519,13 +10563,13 @@
       "cat": "Johannesburg",
       "place": "Johannesburg",
       "h": "Mashaba completes his Joburg mayoral committee and prepares a 100-day turnaround plan amid an early clash with the ANC",
-      "dek": "eNCA, EWN, News24, IOL, the Sunday Independent, The Common Sense and Inside Politic report Johannesburg mayor Herman Mashaba's mayoral committee is now complete, with EWN reporting three ANC councillors have been sworn in. News24, IOL, African Insider, Politicsweb, The Citizen and others report early cracks as the ANC accuses him of undermining partners, and Engineering News and African Times report he convened a three-day lekgotla, with Inside Metros reporting he will unveil a 100-day turnaround plan on Monday and The Citizen reporting he vows to get the city working again.",
+      "dek": "eNCA, EWN, News24, IOL, the Sunday Independent, The Common Sense and Inside Politic report Johannesburg mayor Herman Mashaba's mayoral committee is now complete, with EWN reporting three ANC councillors have been sworn in. News24, IOL, African Insider, Politicsweb, The Citizen and others report early cracks as the ANC accuses him of undermining partners, and Engineering News and African Times report he convened a three-day lekgotla, with Inside Metros reporting he will unveil a 100-day turnaround plan on Monday and The National reporting SAMWU wants him to honour a R10.3bn wage deal.",
       "brief": [
         "TimesLIVE, eNCA, Business Day, IOL, the Sowetan, the Mail & Guardian and The Star report Mashaba announced his mayoral committee; IOL, News24, YFM and 2oceansvibe News reported he first named seven of 10 MMCs with three ANC seats empty, YFM saying the ANC had failed to submit nominees.",
         "eNCA and EWN report the committee is now complete, EWN saying three ANC councillors have been sworn in; IOL and the Sunday Independent report Mashaba appointed three ANC councillors to the final MMC posts, Inside Politic reports the ANC has taken four portfolios, and Townpress Newspaper and The South African Star report he has made Michael Beaumont chief of staff.",
         "The ANC in Johannesburg says, in a statement carried by Politicsweb, that Mashaba undermined coalition partners in his MMC announcement; IOL reports the ANC accuses him of breaching coalition agreements, News24 and African Insider report the ANC's Johannesburg region has broken ranks, and The Citizen reports the alliance against the DA is described as 'doomed' as coalition fights erupt.",
-        "Daily Maverick reports he has handed Joburg's purse strings to the ANC, and Sunday World reports MK's Bongani Baloyi has secured a critical portfolio; SABC News and Central News South Africa report Baloyi has vowed to tackle the city's water shortages, Business Day columnist Anthony Butler argues Mashaba may have bitten off more than he can chew, and an opinion piece in The Witness argues he has inherited a crime scene.",
-        "Engineering News and African Times report Mashaba convened a three-day lekgotla on a turnaround plan, Inside Metros reports he will unveil a 100-day turnaround plan on Monday, and The Citizen reports he vows to get Johannesburg working again; Bloomberg reports he has vowed urgent interventions on power and finances, News24 reports Joburg again owes Eskom billions, and Inside Politic and Howl.Link report he will 'renegotiate' a R10bn wage deal."
+        "Daily Maverick reports he has handed Joburg's purse strings to the ANC, and Sunday World reports MK's Bongani Baloyi has secured a critical portfolio; SABC News and Central News South Africa report Baloyi has vowed to tackle the city's water shortages, Business Day columnist Anthony Butler argues Mashaba may have bitten off more than he can chew, an opinion piece in The Witness argues he has inherited a crime scene, and an opinion piece in The Citizen argues Joburg needs government, not endless coalition negotiations.",
+        "Engineering News and African Times report Mashaba convened a three-day lekgotla on a turnaround plan, Inside Metros reports he will unveil a 100-day turnaround plan on Monday, and The Citizen reports he vows to get Johannesburg working again; Bloomberg reports he has vowed urgent interventions on power and finances, News24 reports Joburg again owes Eskom billions, Inside Politic and Howl.Link report he will 'renegotiate' a R10bn wage deal, and The National reports SAMWU wants him to honour the R10.3bn deal."
       ],
       "auto": true,
       "id": "mashaba-first-days",
@@ -11364,6 +11408,18 @@
           "h": "Joburg’s new executive faces water crisis and unfunded budget",
           "d": "2026-12-01",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY2FiaVlNbnZsRzN6QzM4Y2E0MHVWLWNobk5kc0NVRG82UXpNZjNhRFpEQ3RjR245Qzl5TjU3QkpYb3FBaFNCbkhIYjBlNnlydVM5N3NQRjhjQXBtbTVPbjZkYzhHeERPVFNSWlM2T3h5a0FGRUp3bTVKT3BMbWFkRkFJdkRnM2pmYVFQa2paNVVUVk5SRjVuQ3I4NFhNajlRS2NlR0Nka2M?oc=5"
+        },
+        {
+          "src": "thenational.co.za",
+          "h": "SAMWU wants Mashaba to honour Joburg workers' R10.3bn wage deal",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRm5MQVdPNXVyYndPXzJ1RlMtcEhCSVluS3dSa3JrcjI5N0NVcXFXZ3BjTEV1ZmlqU0tkb1RGbTM4RDBLN0ZmYUdLRDF1QVUtN1VpYXdwRmx0TXJDdHlkalpBYlJBOEJGMW5EdWUzQVZtcVNsUm5rbkNyYmNBNG9QUmxmby1mc0ZEQkNZVWsxZVo0TmVXd0dJMVA4U25kR24wa19Fb1FFeks?oc=5"
+        },
+        {
+          "src": "The Citizen",
+          "h": "Joburg needs government, not endless coalition negotiations",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZjRMa3RQNEM3cVA1dW9wNmpQSGlGcWtha2Fpdk9qczNTRm9hUzNCeXdVaUM1R3AteGl2NjJjTEVJd3JEb1NSMF9MXzdYV2JndWdJSGNrRlNZal9fUGRTOUpqWXRzdTVuUnlIeV9CTmVQRk1GVkdaX2VFVzZaTHFsSWkybnZNWVYtaVJOMkdObTRQOEpXeDZYVGphQS1fTWM?oc=5"
         }
       ],
       "sec": [
@@ -11377,11 +11433,11 @@
       "cat": "Tshwane",
       "place": "Tshwane",
       "h": "Moya postpones naming her Tshwane mayoral committee, now expected on Friday",
-      "dek": "IOL, Jacaranda FM, eNCA, EWN, SABC News, Business Day and The Common Sense report the City of Tshwane postponed the announcement of mayor Nasiphi Moya's new mayoral committee, and SABC News now reports it will be announced on Friday. News24 and Newsnote report the ANC attributes the delay to last-minute or 'new demands' by coalition partners, and EWN reports the ANC says the positions are being negotiated at national level.",
+      "dek": "IOL, Jacaranda FM, eNCA, EWN, SABC News, Business Day and The Common Sense report the City of Tshwane postponed the announcement of mayor Nasiphi Moya's new mayoral committee, and SABC News now reports it will be announced on Friday. News24 and Newsnote report the ANC attributes the delay to last-minute or 'new demands' by coalition partners, and News24 reports the ANC's 2027 succession fight simmers beneath the stand-off.",
       "brief": [
         "IOL, Jacaranda FM, eNCA, EWN and The Common Sense report Tshwane postponed the announcement of Moya's mayoral committee; SABC News and Business Day report the delay came as coalition talks persisted, and SABC News now reports the committee will be announced on Friday.",
         "News24 reports the ANC cites last-minute demands as Moya postponed the MMC announcement, Newsnote reports the ANC attributes the delay to 'new demands' by coalition partners, IOL reports the ANC has explained the postponement, and EWN reports the ANC says MMC positions are being negotiated at national level.",
-        "The Citizen reports a fight over positions stalled the Tshwane MMC announcement, and Fullview reports the ANC met Mashaba's 48-hour deadline in Johannesburg as Tshwane failed to announce its MMCs.",
+        "The Citizen reports a fight over positions stalled the Tshwane MMC announcement, News24 reports the ANC's 2027 succession fight simmers beneath the Tshwane coalition stand-off, and Fullview reports the ANC met Mashaba's 48-hour deadline in Johannesburg as Tshwane failed to announce its MMCs.",
         "IOL and Central News South Africa had reported Moya was set to unveil her MMCs, with Central News South Africa putting the announcement at 17:00.",
         "Pretoria News reports Moya vaguely addressed water and power outages in a TikTok livestream."
       ],
@@ -11504,6 +11560,12 @@
           "h": "Tshwane’s new Mayoral Committee to be announced on Friday",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR1lTLS1GQ3JQRDkzSmlTVmd1RjBNLVRNazNabUZSRzhQb19FcjB5OUlYUHlVcG4wbXU2LU45MUhGWFNwdldPcFpXalJVS3FNVktXVm5EMXJibGc3dzRJQ2Fmb3l0Z3BybXBDSWhweTZERjV5VTlIOXJRYnl0UzNCTEJJYlhxZ3RhdTJLX0FyUHgxbDRPekE?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "ANC’s 2027 succession fight simmers beneath Tshwane coalition stand-off",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYXRwYjNQN2NuejU4OHltLThWSVNmYi1uWFZ6cElOUkpkSVRkbUthWnFrd2NVTGNJcElfRzFEeEFrYTJiLVlNekFBT0w5ZDZyU2VXVFd5ek11MWpxU2xPejF6WkhzcE9TdEl3UGhRcnF2QTZoLTJNUEZLYmpRalZUa1hUbm03TmtDNFJUd0prVE5hTHhROVlDQlpHQWprSU9aZzBYMVZLc294NmRqVjlwd0YwVkpjTUE?oc=5"
         }
       ],
       "sec": [
@@ -13594,6 +13656,16 @@
     "e6227d42bcf3",
     "a0e7be6031ba",
     "f4e109eacc39",
-    "57eb2466f138"
+    "57eb2466f138",
+    "329aa3e89053",
+    "35368bf6b581",
+    "a6e6623fb8d9",
+    "ec6f65e28fa3",
+    "2794f087fce1",
+    "d2b2205b3644",
+    "67d7786888d1",
+    "0cb1d32bb85f",
+    "b8a2b50f2cd1",
+    "1469361b63d3"
   ]
 }
