@@ -115,7 +115,7 @@
     const committee = (code) => {
       const T = COMM[code]; if (!T) return "";
       const when = T.date ? new Date(T.date + "T12:00:00Z").toLocaleDateString("en-ZA", { day: "numeric", month: "long", year: "numeric" }) : "30 November 2026";
-      return `<h3 class="my-sub">Mayoral committee</h3><p class="my-cnote">${T.people.length} members named on ${when}${/still to be filled/.test(T.note || "") ? "; three posts are still to be filled" : /names to be added/.test(T.note || "") ? "; the ANC’s three members were sworn in on 1 December, names to be added" : ""}. <a href="${T.page || "mayors-tracker.html"}">${T.page ? "Their coverage" : "Their coverage on the Mayors Tracker"}</a></p>
+      return `<h3 class="my-sub">Mayoral committee</h3><p class="my-cnote">${T.people.length} members named on ${when}${/still to be filled/.test(T.note || "") ? "; three posts are still to be filled" : /names still to be added/.test(T.note || "") ? "; the committee is complete, and two ANC members’ names are still to be added" : /names to be added/.test(T.note || "") ? "; the ANC’s three members were sworn in on 1 December, names to be added" : ""}. <a href="${T.page || "mayors-tracker.html"}">${T.page ? "Their coverage" : "Their coverage on the Mayors Tracker"}</a></p>
         <ol class="my-list my-comm">${T.people.map((x) => { const pc = PCODE[x.party] || ""; return `<li class="my-tile">${photo(x.img, x.n, pc, "my-tph")}<span class="my-tt"><b>${x.n}</b><span class="my-crole">${x.role}</span>${pc ? `<span class="my-tp"><i style="background:${col(pc)}"></i>${PN[pc] || x.party}</span>` : ""}</span></li>`; }).join("")}</ol>`;
     };
     const M = {}; fc.features.forEach((f) => { M[f.properties.id] = f.properties; });
