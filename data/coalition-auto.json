@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-04",
-    "time": "17:17"
+    "time": "19:11"
   },
   "items": [
     {
@@ -3784,6 +3784,30 @@
       "src": "Pretoria News",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96a1BocWtiTE9EYUEwYVN0OFJSUFR6WWsxcVNTcnk4Q3BzekZaTGVsb0VXc2lPdmNmUEJEUkppYzlzczVMOVV5eWp6YXBFRG0wYko2U3Rzc3NwbGVoNTlhR0JtOVlxaEpm?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-fab74f6256",
+      "j": "sham",
+      "d": "2026-12-04",
+      "kind": "Video",
+      "place": "National",
+      "h": "Jacob Zuma Has Outsmarted the ANC Again!",
+      "s": "Mike Sham asks whether Jacob Zuma has emerged as the biggest political winner despite losing votes, unpacking the ANC's coalition gamble, Ramaphosa's future and MK's growing influence.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=I8rM-jioZWE",
+      "auto": true
+    },
+    {
+      "id": "a-6bdb66a47a",
+      "j": "herman",
+      "d": "2026-12-04",
+      "kind": "Article",
+      "place": "National",
+      "h": "\"Perhaps I am blind or naive\": Mashaba questions GNU's record",
+      "s": "Briefly News reports Mashaba has questioned the record of the government of national unity, saying 'perhaps I am blind or naive'.",
+      "src": "Briefly News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQXNFWmt6eURBTmVIZW1XcFc5cXRSaUkwaVZNUmgzVlF3SXU2N3VJQXdSQXBxeXFCZ1MwYnNKWTVheDZ5bENxZUYyLXhzdzZEWEpRRi12V1VBa2htQmpZRGMtZU5ycUdIaUl1V244YnBhREtFMXFIMjd4Z1A4NTdKaFN0amVCN0d3OEVNNElTczNtV3lYMHJIVGJwYi12dw?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3887,7 +3911,8 @@
       "a-0296244abc",
       "a-75f827ad34",
       "a-4d8774517b",
-      "a-1d0e8ce664"
+      "a-1d0e8ce664",
+      "a-fab74f6256"
     ],
     "ramaphosa": [
       "a-8b8a61c941",
@@ -3956,7 +3981,8 @@
       "a-e6227d42bc",
       "a-35368bf6b5",
       "a-ec6f65e28f",
-      "a-ce8e4995b6"
+      "a-ce8e4995b6",
+      "a-6bdb66a47a"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -11771,6 +11797,18 @@
           "h": "In case you missed it: Alliance against DA 'doomed' | ANC MP remarks reach UN | Drivers arrested at 216km/h speed",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVOUFQZEJmYkV2WVI5b2Z5MUJ6WDVzS2QwazdZR1JVZXlwdVhXSm9WNV9LdkZTSnBkWWxpNnM2NlY4YWt6Zm4yRGc2UkhDUERJdDJLYk5kZVRNcHZNd011dktJVVcySmFGV2ZVVVRmYS1nSnRkX21iVA?oc=5"
+        },
+        {
+          "src": "thestar.co.za",
+          "h": "R4bn under scrutiny: What the City of Johannesburg’s new disciplinary crackdown means for taxpayers",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYUQyZzQ4ZzN1NTY4VGFlSjhJcmJfNEdkLVc0S3pvbVo1VUoyWGJCU0RRa3dUWnNWcE9EM29EOEY5eTVJRmotOWVnZkxXbmNYOWl6VGtpSkpGMXQzVTZsMmh2a05ocGN1TDdGMy04RXBPMzgwSnZZZWhPd2tfZ2RTRGtKdEZrenZ3azBGUFljT2tIZmJEX3Q2YUFsUlE0S01GWEFuWjlHeVNrakRFUVBEdlRrQUszRjFlNG14a2tfekE1UW05UzhjWUZ6NjFrMGNpZGlXZ2M4OA?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Joburg’s new executive faces water crisis and unfunded budget",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNG9YZXhiSVAyQjRiR01RWHJubVVTQUNpQ2xnUDhWdURNYmtaTWx1S2NTZjVKS1I3aHFhRDVzaEc4ekRCZ2FkSEhpakhJQ0hRV2xreE9vZEdac3h1alpXYmFJODhmaUxkTll6U21SZTdWcjRyLWd4VmlVSE1ONnBXMFY5Tml5cGs4UUFHUkxKMWxjTWVUendidWkwMm1CS3hRMm1aNVZmbWUyVU9CRHVJ?oc=5"
         }
       ],
       "sec": [
@@ -12034,6 +12072,24 @@
           "h": "ANC in Tshwane hopes mayoral appointment issues will be resolved soon",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmJ3ay1sZU9lcWoxZ1M1blJfY1lvMGNkb1hxNlRKUE5nc1NhMkVpSVNKMkVlZld2YWM0WS1SVFJnT0dJZ2Z0TnRISzNOd25VcTdYOEZmOWRLemtHbTdvT0NndlJoa01MdHNWSjRmamluQVM1SmZ5ZnItQWJzN2JNazNoZnpQMkIwUFJwZGZQczJNdTdORTlQR0liQ0V6Z3pJRmNFODNtWQ?oc=5"
+        },
+        {
+          "src": "Sowetan",
+          "h": "Tshwane mayor Nasiphi Moya unveils her mayoral committee",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkFxb2d2VWtJUGlDanFUODM3alFTOVVRaGFJVVF3MThTTzgxdkVlZEcxZ1pIY1h1bXZlVXJMRXBFQkZSS3BHdXFhYTJ2bHpGY0FtVHdTbENaelo3V2NhTlBpWDd6SE5kYlRsVDU0bWdxbVZtSkFrT2lhU28zNXpZNmJKajN1Q2VHNXhVaGhiamlyNUpybGpYZTNmYmNOS0tZ?oc=5"
+        },
+        {
+          "src": "thenational.co.za",
+          "h": "Tshwane coalition tensions surface as Moya announces MMCs",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObGh6TjY0a1pWTlVGTEVGWVdoWkY1V29LSkFuNlZFbGJ2QnJhN3JWNzZ6N0FheDFIY1liblpnUFhpd1p2dFNwejJGdDR4SzI0VTZsZjI4NjVtUHFmQ1FfdXpHRVJlSFBUNnVYU1Y1alJ6RzU5RGpmc2dyQTdZY0E0WHplWXRzb2pQNUk3TE9ZaHd2Q3lRVE02TlZTZXM2RURCMEE?oc=5"
+        },
+        {
+          "src": "Polity.org.za",
+          "h": "Capital City blackout: Moya’s new mayoral committee must prioritise Tshwane’s failing electricity grid",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVFpUV1owYVlCekZ6WlY3amJERHJRTEdLanZYVFJsY1RZeGlzWE4tQU9ILWt6anBVbXE4QzJMbTdZZHBpczRMZmJRYjJPZU5rN3BWeWwwWndPMEVRUVNMYkxweDJTWWl3Q3dwNHNObENHYVdwRnRFb041UGNOek9GTG5xTFFUanF6TkJlQ1JlaVJ0dWJaNzlJdGdTb0hVRlZFTkJHcHk1eHVYVHFBay0zb2hhM0NzVXRHNDhDSGxqN3d6MkNrN25rNG85a3E5Qko4TVpialpqSV96VzVT?oc=5"
         }
       ],
       "sec": [
@@ -12147,13 +12203,13 @@
     {
       "cat": "Tshwane",
       "place": "Tshwane",
-      "h": "The EFF withdraws from the Tshwane coalition a week after it was signed",
-      "dek": "eNCA, IOL, BusinessTech, Joburg ETC, Newsnote and newsday.co.za report the EFF has pulled out of the ActionSA-ANC coalition in Tshwane within a week of the agreement. IOL reports the EFF accuses the ANC of seeking control, Joburg ETC says it quit over ANC 'conditions', and Newsnote reports it vows to operate as an independent party.",
+      "h": "The EFF withdraws from the Tshwane coalition after Moya names her mayoral committee",
+      "dek": "eNCA, IOL, Daily Maverick, EWN, Jacaranda FM, Pretoria News, News24, BusinessTech and others report the EFF has pulled out of the ActionSA-ANC coalition in Tshwane within a week of the agreement, after Nasiphi Moya named her mayoral committee. Daily Maverick and Jacaranda FM report the EFF accuses the ANC of trying to control the city, and Central News South Africa reports the EFF's Omphile Maotwe remains deputy mayor.",
       "brief": [
-        "eNCA, BusinessTech and newsday.co.za report the EFF has withdrawn from the Tshwane coalition about a week after it was signed.",
-        "IOL reports the EFF accuses the ANC of seeking control, and Joburg ETC reports it quit over ANC 'conditions'.",
-        "Newsnote reports the EFF vows to operate as an independent party, and a video on Colonel Chris Wyatt's channel says the move leaves Tshwane's local government in uncertainty.",
-        "On SMWX's Week in Review, Tshego Makola and Otsile Nkadimeng discuss the EFF's exit alongside the Tshwane MMC delays and threats of early elections in June 2027."
+        "eNCA, BusinessTech, News24 and newsday.co.za report the EFF has withdrawn from the Tshwane coalition about a week after it was signed; EWN and Pretoria News report it exited after Moya unveiled her mayoral committee.",
+        "Daily Maverick reports the EFF blames the ANC's attempt to 'control the city', Jacaranda FM and IOL report it accuses the ANC of seeking control, and Joburg ETC reports it quit over ANC 'conditions'.",
+        "Central News South Africa reports the EFF has withdrawn but Omphile Maotwe remains deputy mayor, and Newsnote reports the EFF vows to operate as an independent party.",
+        "A video on Colonel Chris Wyatt's channel says the move leaves Tshwane's local government in uncertainty, and on SMWX's Week in Review Tshego Makola and Otsile Nkadimeng discuss the exit alongside the MMC delays and threats of early elections in June 2027."
       ],
       "auto": true,
       "id": "eff-quits-tshwane",
@@ -12198,6 +12254,42 @@
           "h": "EFF Dumps Tshwane Coalition, Vows to Operate as Independent Party",
           "d": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSTRHYjl6LUswY0UtbGxKcHFobGkxMDIwMzhMNzN1b08zZVhUZjlzY0lsLVlPRl9uTUdCbjZlcDhRQmgzMGRyMkxLMkFsaF9tUXBERmhWalh3Y2I2WlU4LWFzcWhiemM2dEpwTWFrSlpLbVdzRXdvSy1QVFBWRm5IT0lxYnBYRWgtZE93LWY2S2wyUQ?oc=5"
+        },
+        {
+          "src": "Pretoria News",
+          "h": "Tshwane coalition cracks as EFF pulls out after Moya names Mayoral Committee",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMzQ1alNzSXhvS3FubG1zWmtJU2E2MGRRU0VWVy1DSnIzdGppa1E1N2ZFd05GT2NGZjRUbEZkQUItS1NHOVhSN21mNnNhTXh0MU8yRFpGd3V6cWxocmVhdzVycjNlMFhaVWYyYUFvcnhJRkV0dmZydm90YWYtVEozQ3g0UjBST2JNUFdyZllucjZ6OEpJclpEQUJWN1U5dXZXU05KTVltb0RrbWQxSXNncFo2N0Fib3hQOUg0UQ?oc=5"
+        },
+        {
+          "src": "Daily Maverick",
+          "h": "EFF withdraws from Tshwane coalition, blaming ANC’s attempt to ‘control the city’",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOMzNRelRiNjRERkQ5RUhvQUlhSnBabDk3TjVrT3RiVDRabnhrcmNzSndZNDdpdTRCX05oR3IyT3Q5R1ZCY2dwQWtKLTRkZTNaeDlJNnJYZm9YSlRMZTNocG1FdElUV3U2aTNJdDl6WkhFUExFV0QtVHhHUmZEeDBKU082TkZ1YXZkSE1ldkt1dXZOYzhTVzVMb3dNN3N2dURfcmpXNDgwM08zM09RNG9oenA1X05FbWFOU0ZEOUx6a3Qxdm9ueWU1a0NhV1NqaGhUeDB3NWtkcFc5THhiS3g4X2JhMTZwN2Q5bjV4R1VqQVJ3VjUzb05vZWJLRTJkZ2ZXOFVEYXJ2Z1lyZ0kzTVdvU1Z0RW5uOFJ3cHJiQUItLUx4MS1uOTRKWlRwckkxUWlodmc?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "EFF quits Tshwane coalition; Nelson Mandela Bay mayor plans R1bn cut: Today’s top 7 stories",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTEVfNGx5czczS0tlLTZUSjRRUFZELVg5dzFxemF5dWQtY0ptdVhrbE1rcnloaHRoZlFZZ09WSVNCUXViSUFjc3pxaDlRc0pSTFE1N2NNdkdJV2xpcWFJY1Eya3p5MnlaRXFydHNLU2ZsU3B4YW5fNmJrdXdjUWpFUUxVVTZ2Sy1mamdhTHpEcUxNQVFxeGxSaG8xdnpmb2dkSEM2TWYwdjY2cV9Lb1dWNmJoU3JSS0NaenZQSGc2M1RrZTNwTEZDM0l1ZWlVREZoUklF?oc=5"
+        },
+        {
+          "src": "Jacaranda FM",
+          "h": "EFF pulls out of Tshwane coalition, accuses ANC of seeking to control the municipality",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb3RLRXFmMmlWcnVmcDU2V19uQy11QXFYVm00UzFwUzJoZ0FJbFItSWVHb2EzVFI4MnlZeEowdkU2amJEcXhfZ3VyejFZcnJ5UHVzZFdnYmRXUVVqbmVjQUpEU0JmREhjNzhoM2VzUlpNTnp0SXRuQU5IYmJ4TDZrVzFyM1NHRlhwQnpZUG0yZVkyQkpLY3FR?oc=5"
+        },
+        {
+          "src": "EWN",
+          "h": "EFF exits Tshwane coalition after Nasiphi Moya unveils mayoral committee",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNDEyNktNbzFOd0YxamxncWZubElFQkpFQTYyYXBMY2Jnb1A2ZVdudlY2X0kwZ3ZPNU9Bc1lHS3NvY3Bic2NQS1NyWTFZR2VNY0NkZ1AyaThmbGx4a0NHYXVfeFlPUmZla3lpRXA5VXRsODUyUG5RdUF5OURrOExWSG5PM3ZxYlZDeWsxczlDSXZ1dlFsTk9lVjMwQUJINEJHNmVLWUk4OUI?oc=5"
+        },
+        {
+          "src": "Central News South Africa",
+          "h": "EFF Withdraws From Tshwane Coalition, but Omphile Maotwe Remains Deputy Mayor",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnRXdG1pZmxjWlZUYlRTOUdlX21kVkc1VlUtWThkS2pET0VzNUx1YTM3UWVDNFprdDZiWHNubUhhbjlYdjhMLWFMMjFuSUVVM2c4cmliTVZ4b09nOWd0aEdnekZDZUNScjQzWWE4ZWQxb2dfdzVQeThzN0VEMm5YTUtSNHBlMXRqcWw4WEpkSUdkeTVxdXplaGhTNkRjekpETE9EX2l3?oc=5"
         }
       ],
       "sec": [
@@ -14305,6 +14397,26 @@
     "c28dd9cf6442",
     "81d96e3e9d54",
     "4268117f667d",
-    "0a36f4851b0c"
+    "0a36f4851b0c",
+    "bae1c8ad8588",
+    "8c02f34ce76f",
+    "e3b583517b1b",
+    "bfea311733a6",
+    "68cbc483f0f4",
+    "c85e13cb5d98",
+    "fd3a039f833a",
+    "fab74f6256ae",
+    "85f4dbfa127a",
+    "e112c3524752",
+    "7e197b808a4a",
+    "4f2bbfc95a7b",
+    "47e7e98b806f",
+    "6445ce497e4b",
+    "31301c0fba6f",
+    "c3d88a0826ef",
+    "0caf684940a8",
+    "6bdb66a47aed",
+    "40b5131e217d",
+    "28f24ad88be0"
   ]
 }
