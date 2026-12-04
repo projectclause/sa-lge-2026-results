@@ -65,10 +65,10 @@
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
-      "sec": 128,
-      "hash": "1f83f78fc5a2",
-      "chars": 1794,
-      "at": "2026-12-04T05:25:10Z"
+      "sec": 132,
+      "hash": "a3f321da7e40",
+      "chars": 1854,
+      "at": "2026-12-04T07:34:43Z"
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
@@ -170,10 +170,10 @@
     },
     "mk-gauteng-demands": {
       "file": "audio/mk-gauteng-demands.mp3",
-      "sec": 72,
-      "hash": "162ca9053277",
-      "chars": 1086,
-      "at": "2026-12-04T05:25:10Z"
+      "sec": 77,
+      "hash": "cfa0af1c8aee",
+      "chars": 1168,
+      "at": "2026-12-04T07:34:43Z"
     },
     "mk-pr-lists": {
       "file": "audio/mk-pr-lists.mp3",
@@ -212,10 +212,10 @@
     },
     "tshwane-mayoral-committee": {
       "file": "audio/tshwane-mayoral-committee.mp3",
-      "sec": 114,
-      "hash": "f530e2332813",
-      "chars": 1626,
-      "at": "2026-12-04T03:48:09Z"
+      "sec": 111,
+      "hash": "fb8c173c5622",
+      "chars": 1580,
+      "at": "2026-12-04T07:34:43Z"
     },
     "western-cape": {
       "file": "audio/western-cape.mp3",
@@ -226,7 +226,7 @@
     }
   },
   "month": "2026-12",
-  "used": 125547,
+  "used": 130149,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
