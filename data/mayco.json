@@ -12,7 +12,7 @@
       "page": "mayors-johannesburg.html",
       "seats": 10,
       "announced": "2026-11-30",
-      "note": "The committee is complete: three ANC councillors were sworn in on 1 December, EWN reports. Two of their names are still to be added.",
+      "note": "The committee is complete: three ANC councillors were sworn in on 1 December, EWN reports. One name is still to be added.",
       "members": [
         {
           "k": "radebe",
@@ -80,18 +80,23 @@
           "alt": [
             "Phumlani Mngomezulu"
           ]
+        },
+        {
+          "k": "neti",
+          "n": "Nontsikelelo Thelma Neti",
+          "port": "Health and Social Development",
+          "party": "ANC",
+          "img": "assets/mayors/johannesburg/nontsikelelo-neti.jpg",
+          "alt": [
+            "Thelma Neti",
+            "Nontsikelelo Neti"
+          ]
         }
       ],
       "vacant": [
         {
           "n": "ANC member",
           "port": "Human Settlements",
-          "party": "ANC",
-          "sworn": "2026-12-01"
-        },
-        {
-          "n": "ANC member",
-          "port": "Health and Social Development",
           "party": "ANC",
           "sworn": "2026-12-01"
         }
@@ -309,7 +314,8 @@
             "koma",
             "baloyi",
             "mabaso",
-            "mngomezulu"
+            "mngomezulu",
+            "neti"
           ],
           "logo": "ewn"
         },
@@ -328,7 +334,8 @@
             "koma",
             "baloyi",
             "mabaso",
-            "mngomezulu"
+            "mngomezulu",
+            "neti"
           ]
         },
         {
@@ -346,7 +353,8 @@
             "koma",
             "baloyi",
             "mabaso",
-            "mngomezulu"
+            "mngomezulu",
+            "neti"
           ],
           "logo": "iol"
         },
@@ -365,7 +373,8 @@
             "koma",
             "baloyi",
             "mabaso",
-            "mngomezulu"
+            "mngomezulu",
+            "neti"
           ],
           "logo": "news24"
         },
@@ -437,7 +446,8 @@
           "h": "Joburg’s mayoral team is complete, with these services in ANC hands",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1BUN3QwdkZTVXNqYkh6UEtlWVpWUlYxVFhvRE5HYkRpTVFHZmJTeFRWUWxSaDlUbWhld2Y3Qlg4VjZiSGpLcmNQUUpQZnU5NEE1SnNBdXowOXpyS0JUSmZWc2RUTlhNZy1yeHZkbE9QakxXb3NsSmJHZHJ3eUtyd1VwaUU0ejJtQldLZTdPeG04TE8t?oc=5",
           "who": [
-            "mngomezulu"
+            "mngomezulu",
+            "neti"
           ]
         },
         {
@@ -448,9 +458,21 @@
           "h": "Joburg’s Mayoral Committee now complete",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU1dOS2VxSUNLTFNuMlozUm9mLUhiQVdrRy1neWVua1lSVVIwam5HSjFYQWVqYlVoNXdUS2lPMF9zZkNFdk95aWNrQjFvNF9DMTQ5b2lxSDRESndnVWZiSnp0Y2NJa1JnU2xUZmV1enVrUFpKa1BVcHVKRzRMZ0J0eXNn?oc=5",
           "who": [
-            "mngomezulu"
+            "mngomezulu",
+            "neti"
           ],
           "logo": "enca"
+        },
+        {
+          "id": "c23",
+          "d": "2026-12-02",
+          "t": "2026-12-02T10:14:38Z",
+          "src": "Sunday Independent",
+          "h": "Mashaba appoints three ANC councillors to Johannesburg mayoral committee",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FTEkyNl8ySjZkTjRacXlGZnlBcEtDSmFmUU9feS1pcC00U1FRcWpGNTdOeExsNmhieXh6dWRVNnA1RVluMHRwZmQ5TVJDbzRmSWRkLUdYX3NaWHNJLWVXVnVRQVA3elJ3eTBLS1dBOW5kVlhXVEZHNEI4TnI?oc=5",
+          "who": [
+            "neti"
+          ]
         }
       ]
     },
