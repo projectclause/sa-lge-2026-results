@@ -12,7 +12,7 @@
       "page": "mayors-johannesburg.html",
       "seats": 10,
       "announced": "2026-11-30",
-      "note": "The committee is complete: three ANC councillors were sworn in on 1 December, EWN reports. One name is still to be added.",
+      "note": "",
       "members": [
         {
           "k": "radebe",
@@ -91,16 +91,16 @@
             "Thelma Neti",
             "Nontsikelelo Neti"
           ]
-        }
-      ],
-      "vacant": [
+        },
         {
-          "n": "ANC member",
-          "port": "Human Settlements",
+          "k": "ndlela",
+          "n": "Makhosazana Ndlela",
+          "port": "Housing and Human Settlements",
           "party": "ANC",
-          "sworn": "2026-12-01"
+          "img": "assets/mayors/johannesburg/makhosazana-ndlela.jpg"
         }
       ],
+      "vacant": [],
       "reports": [
         {
           "id": "c1",
@@ -315,7 +315,8 @@
             "baloyi",
             "mabaso",
             "mngomezulu",
-            "neti"
+            "neti",
+            "ndlela"
           ],
           "logo": "ewn"
         },
@@ -354,7 +355,8 @@
             "baloyi",
             "mabaso",
             "mngomezulu",
-            "neti"
+            "neti",
+            "ndlela"
           ],
           "logo": "iol"
         },
@@ -374,7 +376,8 @@
             "baloyi",
             "mabaso",
             "mngomezulu",
-            "neti"
+            "neti",
+            "ndlela"
           ],
           "logo": "news24"
         },
@@ -459,7 +462,8 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU1dOS2VxSUNLTFNuMlozUm9mLUhiQVdrRy1neWVua1lSVVIwam5HSjFYQWVqYlVoNXdUS2lPMF9zZkNFdk95aWNrQjFvNF9DMTQ5b2lxSDRESndnVWZiSnp0Y2NJa1JnU2xUZmV1enVrUFpKa1BVcHVKRzRMZ0J0eXNn?oc=5",
           "who": [
             "mngomezulu",
-            "neti"
+            "neti",
+            "ndlela"
           ],
           "logo": "enca"
         },
@@ -471,7 +475,31 @@
           "h": "Mashaba appoints three ANC councillors to Johannesburg mayoral committee",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FTEkyNl8ySjZkTjRacXlGZnlBcEtDSmFmUU9feS1pcC00U1FRcWpGNTdOeExsNmhieXh6dWRVNnA1RVluMHRwZmQ5TVJDbzRmSWRkLUdYX3NaWHNJLWVXVnVRQVA3elJ3eTBLS1dBOW5kVlhXVEZHNEI4TnI?oc=5",
           "who": [
-            "neti"
+            "neti",
+            "ndlela"
+          ]
+        },
+        {
+          "id": "c24",
+          "d": "2026-12-02",
+          "t": "2026-12-02T02:05:29Z",
+          "src": "News24",
+          "h": "‘A train that can’t stop’: Mashaba on why he refused to wait for the ANC",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjg0d1dPTkxfX1lTTEYyX0ZsblJTc29EUXp2YlktU2hYNXFJaTdIaGVxV0MyWHlsa00wUnU1R3htejVMTWZfTWc5cWQ5Y0JKZjhuZGJDWGJjTm1iNmJGYzBDQlFJRzBxYVUxYWVjZW5JbnFGVFRjTGtGa3kzZWxFdDdDRUR5TXF0Z1c2d3FwTXZOWG1YY1FvX2lFblJsa210SFJEbVJUQVdKUnFLdHd3RGRZQ2Q0SGtZTDZwRg?oc=5",
+          "who": [
+            "ndlela"
+          ],
+          "logo": "news24"
+        },
+        {
+          "id": "c25",
+          "d": "2026-12-01",
+          "t": "2026-12-01T06:56:45Z",
+          "src": "Smile 90.4FM",
+          "h": "Mashaba irks the ANC three days into their Joburg coalition",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZmRsUFNkZjVibTkyYzdKRElXR2tlQ2psZzdqQ092bEpyNWp0MmphSm5wQVlzd0dEWmpyTm9OWGVfVGdTcnNlbFlQQWd0ZUhGbUFCT2gzRUI5THBHRWdXYTJGVmkzWGpnd1NGdGlGODJGTmpKdDZFTTctSWo5MHFCQVdmeXV6UDdrWWc?oc=5",
+          "who": [
+            "ndlela"
           ]
         }
       ]
