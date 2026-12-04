@@ -110,7 +110,7 @@
   ]).then(([HIST, fc, CANDS, LEANS, MT, MC]) => {
     // each metro's mayoral committee: Johannesburg from the Mayors Tracker's data, others from data/mayco.json
     const COMM = MT && MT.team && (MT.team.people || []).length ? { JHB: MT.team } : {};
-    Object.entries((MC && MC.cities) || {}).forEach(([k, c]) => { const code = k.toUpperCase(); if (!COMM[code] && (c.members || []).length) COMM[code] = { page: c.page, date: c.announced, people: c.members.map((m) => ({ n: m.n, img: m.img, party: m.party, role: [m.role, m.port].filter(Boolean).join(" · ") })) }; });
+    Object.entries((MC && MC.cities) || {}).forEach(([k, c]) => { const code = k.toUpperCase(); if (!COMM[code] && (c.members || []).length) COMM[code] = { page: c.page, date: c.announced, people: c.members.filter((m) => m.port !== "Deputy Mayor").map((m) => ({ n: m.n, img: m.img, party: m.party, role: [m.role, m.port].filter(Boolean).join(" · ") })) }; });
     const PCODE = { ActionSA: "ASA", ANC: "ANC", DA: "DA", MK: "MK", IFP: "IFP", EFF: "EFF" };
     const committee = (code) => {
       const T = COMM[code]; if (!T) return "";
