@@ -198,3 +198,4 @@
 /* SA at WEF: key people as square photos on blue */
 .pr-wef .pr-people .pr-pres img, .pr-wef .pr-people .pr-ini { border-radius: 10px; background: #bfe0f6; object-position: center top; }
 .pr-wef .pr-people .pr-ini { color: #1d3a57; }
+.mk-sc button i { font-style: normal; font-weight: 500; color: var(--muted2); margin-left: 4px; }
