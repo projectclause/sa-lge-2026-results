@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-04",
-    "time": "20:07"
+    "time": "20:14"
   },
   "items": [
     {
@@ -3831,6 +3831,18 @@
       "s": "A video on Zizipho Lubelwana's channel reports the EFF has walked away from the Tshwane coalition and asks whether it is a good move.",
       "src": "YouTube",
       "url": "https://www.youtube.com/watch?v=ZtcEeEvxxHo",
+      "auto": true
+    },
+    {
+      "id": "a-2ad67d8007",
+      "j": "moya",
+      "d": "2026-12-04",
+      "kind": "Statement",
+      "place": "Tshwane",
+      "h": "New Tshwane Mayoral Committee announced with three portfolios unassigned - Nasiphi Moya",
+      "s": "Nasiphi Moya announces the new Tshwane mayoral committee, with three portfolios left unassigned.",
+      "src": "Politicsweb",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEhkUm93VXltazdoWXpXVzgzdFJfRGxFQTVLZkprX0RsWmx4REFCek1haHpISTRzNHNxa1VSTG1WQ0JVOUZwbEZhRDJhM2xMMFRqSjY5VEgzMWVVX3ZOVFNGRDdWM3MwZkVDYWVLNGN3RFB4S19ueFpjbEdtUldBdnVYZHJCeU82a0ZGR1NWQkZPbG9tNkdXbjFjaXlld0otOUhVU21VSktTQzRQRzRvaTJEdWx6emN5YkhmdQ?oc=5",
       "auto": true
     }
   ],
@@ -11873,7 +11885,8 @@
         "a-4665bc9ffe",
         "a-dd6b7d191f",
         "a-e36f25ae47",
-        "a-441086c8b9"
+        "a-441086c8b9",
+        "a-2ad67d8007"
       ],
       "coverage": [
         {
@@ -12334,6 +12347,12 @@
           "h": "EFF announces withdrawal from Tshwane coalition after just a week",
           "d": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObDhXc25NazA0U25Gc013azhSTklsOEE4TmNVLXBSODV0cUdyQ0Jha3FEdXdzVHo1MDFTX2hpdXRicFRYTFNpeGxJbDR5NXp1a29YSklhM19zN2dWcXVEUEZlTFlScFNIbTVMOXlsT1pNcVJHU3djQTZndE9pc3FGaWswUWlXQkpoSENaV1U4NEk2czdERmRFRDZDNGV4cUkzcGc?oc=5"
+        },
+        {
+          "src": "Politicsweb",
+          "h": "EFF says it is no longer in a Tshwane coalition after refusing ANC conditions",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWlExRk5ydDZFTXcyOW9FLWp0NmRYVl9FZENXUzMwY2V4dEs4aXJOWnk0UFRrQ1NENFpxcmFMdDU1dXYyajljWWstZTQyd2VRM2pGMWVzdlo0SDlfZ1lMTWlmWmZIUEx5U3pNOERvT2VEalVNaU1CTUNaOGxKaVBrNVFXelFUTWxrUXFFenhsWTFYVHJZYWQ0Umg0R2tTQW5mekdmdTg2U0lkc0J0NG1XMFR3?oc=5"
         }
       ],
       "sec": [
@@ -14468,6 +14487,9 @@
     "d54cb2accbd0",
     "816a47281c6e",
     "37d9840347de",
-    "4ab37e2dcf3f"
+    "4ab37e2dcf3f",
+    "2ad67d800788",
+    "2140fbdb9eaf",
+    "0662951c3e5b"
   ]
 }
