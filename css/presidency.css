@@ -196,5 +196,5 @@
 /* SA at WEF: the page name in place of the Presidential Brief logo */
 .pr-sublogo.pr-subtxt { line-height: 1; font-weight: 800; font-size: 15px; letter-spacing: .01em; color: inherit; text-decoration: none; white-space: nowrap; }
 /* SA at WEF: key people as square photos on blue */
-.pr-wef .pr-people .pr-pres img, .pr-wef .pr-people .pr-ini { border-radius: 0; background: #1e4c96; object-position: center top; }
-.pr-wef .pr-people .pr-ini { color: #fff; }
+.pr-wef .pr-people .pr-pres img, .pr-wef .pr-people .pr-ini { border-radius: 0; background: #bfe0f6; object-position: center top; }
+.pr-wef .pr-people .pr-ini { color: #1d3a57; }
