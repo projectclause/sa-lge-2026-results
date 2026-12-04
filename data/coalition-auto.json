@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-04",
-    "time": "14:12"
+    "time": "15:29"
   },
   "items": [
     {
@@ -3712,6 +3712,30 @@
       "src": "DailyNews.co.za",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa1JIY1UzWlB1ZWlHTThzSXdVa3VqQ1pVZUdycV9WVE5nY014UHlTY25La21DYUpSZDVuWlJla2pFR3pRM2cyUUdUSFZ3MnIwUFFDUGhnMGMwMHY5XzZYUjA1Y3czMEQ3VkQ1ckFmM3A3ZWRldndNa1oyWVhBcXZBR3B6dVpsNmxOcmppSXM4MzFhSkVDX0t6YjNpT040WnM0TURIR2ljd0Y0YlFTVXRaaGZUb0VGX1d0dGxoTm8zQ1VQNmFwZGprUHZB?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-ce8e4995b6",
+      "j": "cyril",
+      "d": "2026-12-03",
+      "kind": "Article",
+      "place": "National",
+      "h": "South Africa's Ramaphosa says ball is in DA's court on future of coalition",
+      "s": "Reuters reports Ramaphosa says the ball is in the DA's court on the future of the coalition.",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOFlnTWFrOTdsSjlHOFFFRzRRd2JjV1VUaXJGeE84dG5WWFlWV3AtVGlyTTFxZm1walVWa2o2S0RqLXlwby02QUFiNVVNOVo3UlZPWWMxX1RWTmRVQjdEY1JGdFF3djBkMzN3ckJiUTE2TndWRWdwaDRxcmllZVdrSmY4aWVjMG0tRlpCQlhXNWJYRmxURTBzNWkzcmtoenpGOHcwOEwzTmVxTXQ2dEtET05n?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-38e49d3b7c",
+      "j": "helen",
+      "d": "2026-12-02",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "Zille Rejects Claims of Secret ANC Deal to Oust Mashaba in 2019",
+      "s": "Central News South Africa reports Zille rejects claims of a secret deal with the ANC to oust Mashaba in 2019.",
+      "src": "Central News South Africa",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX0x4UUlnUVBtS2dpV2lVYzRjMm12c3YwX19MdzBXQmtUYWV2SkR2S0R2X0pkaEg5YmVmemo0cFk1VGwxUWNaYXBNa0E3RlFETTJzQ3lERmZFWk1LdEVkeE9tRkQ4SnlUeTZiSHZMdXl0bFdmTHVQdGFLa3hsWmtIbEVzSjNfdFRfLVBGMTNiS3pxc25V?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -3883,7 +3907,8 @@
       "a-120280124b",
       "a-e6227d42bc",
       "a-35368bf6b5",
-      "a-ec6f65e28f"
+      "a-ec6f65e28f",
+      "a-ce8e4995b6"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -8092,6 +8117,12 @@
           "h": "eThekwini Exco proposes return of debt-relief programme",
           "d": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRHZ5SE1DTlltYnVZXzJORi13Sjlya2p5T3NzRFpXc3JxSmZEa0VpZDVleVJGLVVPTkJ1VzA3Mm9iXzhQRlRRdHU3YXVFelVSUWhLMU1kcVdSWmRadERuMXpIa3FWOGZUbTU1ZDNSLXhZMFJpcm4tNUlfSkxyZ0xLTUxpb0hKRjZoZkhaWUY1QnJKdXJiZy1teG0wRlk?oc=5"
+        },
+        {
+          "src": "Inside Metros",
+          "h": "Phakathi prioritises water at first eThekwini exco meeting",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN2JuT21kRzRBakJUUndDSy1FcXp5ckl6a00wVmNnNWlCUmc5cVNzRVpaT3dvOFd4Ym9wODR4ZGNnYU9US20xazRMLWI3ZFBYVlc0ZkJLbW53X3BrNG5wVHhybzdSTmJ3dzN1SDhBeUgyY2dEZzR4RVBnQzI3ZXJzaGl6LUxfM00tVFBWZzBMQ09zSXVyWl9FX2JxaVQxQQ?oc=5"
         }
       ],
       "sec": [
@@ -8553,7 +8584,8 @@
         "a-c04491259d",
         "a-3203374f86",
         "a-dcf96e5e9a",
-        "a-711c706a29"
+        "a-711c706a29",
+        "a-38e49d3b7c"
       ],
       "coverage": [
         {
@@ -11666,14 +11698,14 @@
     {
       "cat": "Tshwane",
       "place": "Tshwane",
-      "h": "Moya names a partial Tshwane mayoral committee without the EFF after delays and battles over the finance portfolio",
-      "dek": "Jacaranda FM, IOL and eNCA report Tshwane mayor Nasiphi Moya has unveiled her long-awaited mayoral committee, with IOL reporting eight MMC appointments and the EFF left out. The announcement followed a postponement that News24 and Newsnote report the ANC attributed to last-minute or 'new demands' by coalition partners, and IOL reported battles over the finance portfolio.",
+      "h": "Moya names her Tshwane mayoral committee with portfolios still open after delays and battles over finance",
+      "dek": "Jacaranda FM, IOL, eNCA, Polity.org.za, Business Day and The Citizen report Tshwane mayor Nasiphi Moya has unveiled her long-awaited mayoral committee, with IOL reporting the EFF left out, Briefly News reporting MK left out and Nova News reporting three portfolios left open. EWN reports the EFF is expected to take two outstanding portfolios as Moya promises a 100-day plan, while News24 reports she named the committee without the ANC in the room after a postponement the ANC attributed to new demands by partners.",
       "brief": [
-        "Jacaranda FM reports Moya unveiled a partial mayoral committee with the EFF missing, IOL reports the EFF was left out as she announced eight MMC appointments, and eNCA reports she unveiled the long-awaited committee; TimesLIVE and Joburg ETC streamed the announcement live.",
-        "IOL, Jacaranda FM, eNCA, EWN and The Common Sense reported Tshwane postponed the announcement; SABC News and Business Day reported the delay came as coalition talks persisted.",
-        "IOL reported battles over the finance portfolio; News24 reports the ANC cited last-minute demands, Newsnote reports it attributed the delay to 'new demands' by coalition partners, and EWN reports the ANC said MMC positions were being negotiated at national level.",
-        "The Citizen reports a fight over positions stalled the announcement, News24 reports the ANC's 2027 succession fight simmers beneath the Tshwane coalition stand-off, and Fullview reports the ANC met Mashaba's 48-hour deadline in Johannesburg as Tshwane failed to announce its MMCs.",
-        "Pretoria News reports Moya vaguely addressed water and power outages in a TikTok livestream, and Inside Politic reports pandemonium as the mayor and deputy mayor led a by-law enforcement operation in Marabastad."
+        "Jacaranda FM, eNCA, Polity.org.za, Business Day and The Citizen report Moya unveiled her mayoral committee; IOL reports the EFF was left out as she announced eight MMC appointments, Briefly News reports MK was left out, and Nova News reports three portfolios were left open; TimesLIVE and Joburg ETC streamed the announcement live.",
+        "EWN reports Moya has promised a 100-day plan and the EFF is expected to take two outstanding portfolios; News24 reports she named the committee without the ANC in the room, under the headline 'Not a good start'.",
+        "IOL, Jacaranda FM, eNCA, EWN and The Common Sense reported the announcement was postponed; SABC News and Business Day said coalition talks persisted, IOL reported battles over the finance portfolio, News24 and Newsnote report the ANC cited last-minute or 'new demands' by partners, and EWN reports the ANC said MMC posts were being negotiated at national level.",
+        "The Citizen reports a fight over positions stalled the announcement, News24 reports the ANC's 2027 succession fight simmers beneath the stand-off, and Fullview reports the ANC met Mashaba's 48-hour deadline in Johannesburg as Tshwane failed to announce its MMCs.",
+        "The DA says the new committee must prioritise Tshwane's failing electricity grid; Pretoria News reports Moya vaguely addressed water and power outages in a TikTok livestream, and Inside Politic reports pandemonium as the mayor and deputy mayor led a by-law operation in Marabastad."
       ],
       "auto": true,
       "id": "tshwane-mayoral-committee",
@@ -11845,6 +11877,54 @@
           "h": "EFF left out as Tshwane Mayor Nasiphi Moya announces eight MMC appointments",
           "d": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR2JxV0NUQVdZd3ItSFQwMzhBZ2NjbE5FekxkY2gtLUJ1UTlRUWszWWh3VUZZb3Y5QnZZd05iTVJUbkRQbEl0VFBTdVdLS3FhTUIySHVfdEpRR24tV09MYWVGYU5SV2lTMDY0dmlaRHFLQ0xrUWd0TjVFb19Xb2FZNEJwaERtLXVPVkdGNk5qQXRhZ0gzOVR2TUhhTHVYMU95N0ZrRFJfVnpOVld1YnVZMzBTZXRDa0M3VzFV?oc=5"
+        },
+        {
+          "src": "Briefly News",
+          "h": "“Good team from ActionSA”: Moya unveils Tshwane committee, MK Party left out",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSkIzajg4SVVJUkxNbkpzeDlhN2Zjal84TnN0Z3oxMFp1WUNGeGFtVzRKblZPZkZJRUpvUmtYdzZIWk9fVElFUkZWVGZZRncwTDQ5M0NiSGZtRUVOVjNnVi1zcE0xMGg0SE8wQ052RW41ODlUa2pIVVRzRVdpanlCQjA2VVd2YVZpZHk3d3V3QkFlUFRlNDJYRjh2UWgwRWFMM2FFTWNUOEF5NlZudUt2eVZsVHpxY2czQzFZcQ?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "‘Not a good start’: Tshwane Mayor Nasiphi Moya names Mayco without ANC in the room",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHc0RXV1ZzJLLTlmdmNCTEFGM2pGU1FPb0hyY05mOTBzUWU4cjdHUk5LcEY4ZGRPNVdkTFp4Sy1lc3Nsb0lqQTVOYTFwQ3RhZVN4aXZtMmxYdUE0V1k3SUdvbzRDUWo0Y29ZLWd6M1VyRWdUeHJXYmRmaEczZWV6b1dIRUp4ZzM4TFlEdGE4LVl2dXo1SU0yek9TUEQ2a2E5TEM4MGp1alVKcGR2V25RS0ZmMVdtS1p3akRGSnhadm9keVE?oc=5"
+        },
+        {
+          "src": "Polity.org.za",
+          "h": "Tshwane mayor unveils new coalition mayoral committee",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYlBWUnZaSU9VNnN5NzRnb1IwajQyX0k3SHljTC1YaW5XVFpyTDVGVGhISTBZTGdQdVJGYl90RXRfOVQ2aVpmTWE2SzEzRDZjZFdrbWI4SGttU3JNU0pvZHhYeDVLMHZST1J4TXpUWTgzT2RPUFFNb1NMRV90VFRNV3RPNjQ0aTRIc3B1SjFxcGgxNkMzUnZMaXBoVGtMVm8?oc=5"
+        },
+        {
+          "src": "Business Day",
+          "h": "Tshwane mayor Nasiphi Moya unveils her mayoral committee",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTEVJT1RaQ3dReU93MEVfd0o0T3VrVnVuWTBlZFF5NGkyZHk4QXROZS03d2xYQWhwQ0w1VnRleXdNc2hycFlVeVdNaXlYSmpSY2JjR3p2cHF4SmJwOEJ6UjRNMUtUX2ZWTFhubXNvTUVaeUpfSkNKRUFwM1ZlcmhTeHE5bGdCV051bVoxMkh1ek5OYy1IcUo5cHE0bXc0ZWZ6NHBrSWJn?oc=5"
+        },
+        {
+          "src": "https://novanews.co.za/",
+          "h": "Tshwane mayor Nasiphi Moya names new mayoral committee, leaves three portfolios open",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ucE15clpuMk5uYnZ3ZTEtb2NMT3dXakNRaWFjWFVkNS0tTW5FUExuQkxUcXRfZkVtV3pBSWd3WGRsRkpaTU9ocDFFbVRDT19YUkJ2NmFEakJBWTBqZnVnNE5tWExYaHRUdDFXMTFjdGlSQQ?oc=5"
+        },
+        {
+          "src": "The Citizen",
+          "h": "Moya unveils Tshwane Mayoral Committee",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZURRQ3dFMTNncDhGNnNERTMtVjIzOFBDamdoWTB1NEFGRE1vamxYbnJXeGwyZ1lmUXNpcGdCeE1zODk2bHBhcUdnMnhyY1dzQ2R3czFUUVVkcmYydWdLei13Qi0teFBuV19kLW40UWFydmRTODFCT0JQdTNONklWQ2FDMF8yYWEyVnJNN1pGeGd1VXoxUWpSTEc5ZG4yTm8?oc=5"
+        },
+        {
+          "src": "EWN",
+          "h": "Moya promises 100-day plan for Tshwane as EFF expected to take two outstanding portfolios",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSVQ0MlJxVTZNX2xaVnRMa2xkUFdtTW9XTUs0bjFsUTdYc01HYk1zdjdpenA5eUZGblJEV3FxWl9oazNCLWFrZ2dfSjN0cU81eERzUExmcENyN3ZZYVl3ZV9NYU0za0NmNnNhMml0SklSUjlOZ0NkRWo0UFJlT3R3RVpXS2ZXb1lDNU51VGpHZlJhWlFOTlZoNWMteEtMcnBEVXpoaU9fWEVUdjg3emFfaVZUR2dEUHNiSG5yek1kTQ?oc=5"
+        },
+        {
+          "src": "Democratic Alliance",
+          "h": "Capital City blackout: Moya’s new mayoral committee must prioritise Tshwane’s failing electricity grid",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc2xFbzZSMHk2ZXNCVS1LT2dNRktadlJfaG9hNm1fMjg5TEFoZlN1X1F5ZUp2R2xNUnlJbDNUdkM2cHlGbWpHNXFXQTJCWmpUSk01OFdocURUXzk4YUtMZDdJc25qN1FfT1NTNHAzYzJJRjNTLVpSWktxcGlTUFItLXBCcE9ydkJiV3ZYa0pzWkxPN0l5NjhpMVAwTjVJemlRQ3phNmlVdGZ4UnpiVmc2UGw5eEUxLTVCdVJuS3FBWmd6NXhEaXdKdg?oc=5"
         }
       ],
       "sec": [
@@ -14018,6 +14098,19 @@
     "651c1ced40ec",
     "421a92d2c2db",
     "2c8df6336062",
-    "ebe32e388ee4"
+    "ebe32e388ee4",
+    "3e958c7dbac0",
+    "18ff79e062fd",
+    "0122b04838de",
+    "9624c476e96e",
+    "468de6095d2f",
+    "8ba886b854af",
+    "38c221b551f9",
+    "a9df19c16509",
+    "f6fcf3e2c88a",
+    "ce8e4995b6a5",
+    "4deb892eb545",
+    "38e49d3b7c8b",
+    "f2fa0e836f51"
   ]
 }
