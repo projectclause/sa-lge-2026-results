@@ -56,6 +56,13 @@
       "chars": 1658,
       "at": "2026-12-03T17:13:03Z"
     },
+    "eff-quits-tshwane": {
+      "file": "audio/eff-quits-tshwane.mp3",
+      "sec": 75,
+      "hash": "8d647a69bb73",
+      "chars": 993,
+      "at": "2026-12-04T15:21:32Z"
+    },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
       "sec": 118,
@@ -226,7 +233,7 @@
     }
   },
   "month": "2026-12",
-  "used": 143153,
+  "used": 144146,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }

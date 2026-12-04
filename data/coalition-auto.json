@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-04",
-    "time": "15:29"
+    "time": "17:17"
   },
   "items": [
     {
@@ -3736,6 +3736,54 @@
       "src": "Central News South Africa",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX0x4UUlnUVBtS2dpV2lVYzRjMm12c3YwX19MdzBXQmtUYWV2SkR2S0R2X0pkaEg5YmVmemo0cFk1VGwxUWNaYXBNa0E3RlFETTJzQ3lERmZFWk1LdEVkeE9tRkQ4SnlUeTZiSHZMdXl0bFdmTHVQdGFLa3hsWmtIbEVzSjNfdFRfLVBGMTNiS3pxc25V?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-b2939381b8",
+      "j": "otsile",
+      "d": "2026-12-04",
+      "kind": "Show",
+      "place": "Tshwane",
+      "h": "Unpacking: Tshwane shambles! | ANC, ActionSA, EFF, MKP, DA",
+      "s": "On SMWX's Week in Review, Tshego Makola and Otsile Nkadimeng discuss the week's coalition twists, including Tshwane's delayed MMC announcement, threats of early elections in June 2027 and the EFF's withdrawal from the Tshwane coalition.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=jCH8KjSJmuo",
+      "auto": true
+    },
+    {
+      "id": "a-e5ef501672",
+      "j": "wyatt",
+      "d": "2026-12-04",
+      "kind": "Video",
+      "place": "Tshwane",
+      "h": "Tshwane Coalition Collapse: Why the EFF Really Walked Away",
+      "s": "A video on Colonel Chris Wyatt's channel says the EFF has withdrawn from the Tshwane coalition with ActionSA and the ANC a week after it was signed and will now operate as an independent party.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=XUDZS3qc6kQ",
+      "auto": true
+    },
+    {
+      "id": "a-f8ff1bd15d",
+      "j": "wyatt",
+      "d": "2026-12-04",
+      "kind": "Video",
+      "place": "Tshwane",
+      "h": "ActionsSA's Tshwane Coalition Collapses! Chris Wyatt Reports",
+      "s": "A video on Colonel Chris Wyatt's channel reports that ActionSA's Tshwane coalition has collapsed.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=8eQ1Xsaij6Q",
+      "auto": true
+    },
+    {
+      "id": "a-4268117f66",
+      "j": "phakathi",
+      "d": "2026-12-02",
+      "kind": "Video",
+      "place": "eThekwini",
+      "h": "WATCH: eThekwini mayor warns Southern Aqueduct will not end water crisis",
+      "s": "Pretoria News carries a video of eThekwini mayor Mxolisi Phakathi warning that the Southern Aqueduct will not end the water crisis.",
+      "src": "Pretoria News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96a1BocWtiTE9EYUEwYVN0OFJSUFR6WWsxcVNTcnk4Q3BzekZaTGVsb0VXc2lPdmNmUEJEUkppYzlzczVMOVV5eWp6YXBFRG0wYko2U3Rzc3NwbGVoNTlhR0JtOVlxaEpm?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -6634,6 +6682,12 @@
         "h": "Will the GNU survive the current coalitions in metros? #smwx #2026election",
         "d": "2026-12-04",
         "url": "https://www.youtube.com/watch?v=kiQ1QDZTKu4"
+      },
+      {
+        "src": "SABC News",
+        "h": "SACP reiterates its opposition to DA participation in GNU",
+        "d": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVXNKQXhHdHdnSHNYdjU2QlJEQnpJSTFkOWFucWlONGNTcFRVLVlmdkJlVzlZcnZXQm02WWZQYlZCcFNxb2dWQ2Jmb3hJdUxPU0tiMUlVTVQwTWl5cVQyeW5STmhCMmRzQUduQ1o4ZVdXellJNDRFZlNDSHFfazlEYU1ISlYzbmFDMVQxZExNSVF6TmRvVjVV?oc=5"
       }
     ],
     "pr-seats": [
@@ -6831,7 +6885,8 @@
         "a-7a8ccf439b",
         "a-64fee07c22",
         "a-7a4c96a749",
-        "a-3dae337599"
+        "a-3dae337599",
+        "a-4268117f66"
       ],
       "coverage": [
         {
@@ -8554,6 +8609,12 @@
           "h": "EFF challenges Odendaal over control of finance portfolio",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHoyX0ZfV0VaX3ZuTUduU2h4aXYzNXZ2LTM1N0EzSDJwck5tMjB2b1NTekUxT25PbmVUckdmWkFQQUhKOU5tMlB1T0ZrSnh6VWJCQWtyUHpZZ0pmZVRyMlUtT3B6cVAyWkhVcU9oWmIzTHd6R0JkbVBYUjlzV0hPd2lRMkFnOFlyMVVISWdVdDFTdkladHlz?oc=5"
+        },
+        {
+          "src": "News24",
+          "h": "Nelson Mandela Bay mayor freezes travel, plans R1bn in cuts to stave off bankruptcy",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRWhhM0RzZ2NkZDZnUkRlbExPaGFiQm5UZXVyN1ZEQXFHNF9QaVVKVHVjWW81bWIzb0QzNE0tSzFUcFBPTkkyaTVLRXFjby1Ed3VDR0x0bzZUVWYyZW5mN3FYMWdVMjBBT2dINWVLSXQwNjNTOGd2RS1IRzZHNGxaeGxrQVY2cDZHTElzam9peDhicjJDQVZqWDFGR2hyQ002dlZibGJab1p2Vmp6Rl9aUkZLMFNjU2I2anRaUV9RQ2xFZ0xfVWpnSDFSUldmRkxBNmc?oc=5"
         }
       ],
       "sec": [
@@ -9640,6 +9701,18 @@
           "h": "Why Emfuleni Is a Warning for South African Democracy",
           "d": "2026-12-04",
           "url": "https://www.youtube.com/watch?v=PrueQ9ft4c4"
+        },
+        {
+          "src": "The Common Sense",
+          "h": "DA’s Chabalala Elected Emfuleni Mayor as ANC Loses Control",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcHItcGZRa3V2d0FUTDdhdldZdHhwSTIyVGcxY1VmXzcxR3dCZlhVQnNQYWpNbDVoXy0wWmJ2N0EyMm44ZzN5aXh4anlsT0F1dDVZMmVTU2tuMkNMdGFIYVk2R0pFR3gtT3FvS1NEOEhWSFpoQTZfUkpqVzYteHpaVnlVb1VYWHo0X2d5T0NaUkgtcFZyWlM1eFFsLVNzajVC?oc=5"
+        },
+        {
+          "src": "eNCA",
+          "h": "DA threatens court action if Emfuleni council meeting is derailed",
+          "d": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaC00UDNDQlRpa3ZWcGJ6R1V1bVdMUy1EU2FXWGluVm8yWGFHQWRiVG43aXI1UXE5ampyM2NYNkhaQWhGQ2I1STBrTGpkbVhPTmFxa3BGdGZneDg1SEVsZklRcnFLZ3pBZjFTSjE1U1JDTU1pU1RiMFlDcVIyRklpb0w1dXNWMDZZeXZNUEZLemwydw?oc=5"
         }
       ],
       "sec": [
@@ -10251,6 +10324,12 @@
           "h": "ANC calls back 9 000 candidates",
           "d": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nMkdHRkEweF9mdnZlb3ZrV2RSVXlEZzZGZ0xETDhSV2pONnMxbV9HaG1EZ2w3QnpNajVHZEdwQ25relRsak02MHBNdVVRN1FzOUZYSjFwbnJjU3ZBc1c2eG1ObzlaZUgzM2laV1lLckJ6S3IzUmJR?oc=5"
+        },
+        {
+          "src": "thenational.co.za",
+          "h": "ANC to issue ‘marching orders’ to councillors at 2027 Jan 8 rally",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOE1JNTFBNkxxQ2RlQnU5R2dwV1NIQVNHMzdzN0NrelBWNXVabUJpRFFaMHhJcHp3NE8zNlBNR3hYc2JNaXlFaGMtUFJhS0YyZVpZSHZlQUhFSlJPcl9kT2JMNURmM0J4Qk9zREdIVWxZRDU5dWFIV0FvbWc5TzJtUG5EdkpRdFJkUkZoMUpSTUtJdm96b1FZeF9DLWozOERIbktvaFN5ZG1UQQ?oc=5"
         }
       ],
       "sec": [
@@ -11686,6 +11765,12 @@
           "h": "Joburg mayoral committee enters 2nd of its 3-day lekgotla",
           "d": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVExvWjdmckl3WUJnQ3plYWUtdlpLMUM3bGVpR0JvODZ2SlczamNzUXNXMDJWSUlrYjZXVFFOQ0Y2RU9rLXhxUWVRZDBuMFlndXlWdklpVzVXT3V1bXZTWFNMYXlnMHFWY0E4MVQ4Y3lsSDQyX1Z3YlBzZld6cE5EMlcyblZrYWZOUDJ4Rjc2bEdxbHFP?oc=5"
+        },
+        {
+          "src": "The Citizen",
+          "h": "In case you missed it: Alliance against DA 'doomed' | ANC MP remarks reach UN | Drivers arrested at 216km/h speed",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVOUFQZEJmYkV2WVI5b2Z5MUJ6WDVzS2QwazdZR1JVZXlwdVhXSm9WNV9LdkZTSnBkWWxpNnM2NlY4YWt6Zm4yRGc2UkhDUERJdDJLYk5kZVRNcHZNd011dktJVVcySmFGV2ZVVVRmYS1nSnRkX21iVA?oc=5"
         }
       ],
       "sec": [
@@ -11698,12 +11783,12 @@
     {
       "cat": "Tshwane",
       "place": "Tshwane",
-      "h": "Moya names her Tshwane mayoral committee with portfolios still open after delays and battles over finance",
-      "dek": "Jacaranda FM, IOL, eNCA, Polity.org.za, Business Day and The Citizen report Tshwane mayor Nasiphi Moya has unveiled her long-awaited mayoral committee, with IOL reporting the EFF left out, Briefly News reporting MK left out and Nova News reporting three portfolios left open. EWN reports the EFF is expected to take two outstanding portfolios as Moya promises a 100-day plan, while News24 reports she named the committee without the ANC in the room after a postponement the ANC attributed to new demands by partners.",
+      "h": "Moya names her Tshwane mayoral committee, with ActionSA and the ANC taking four portfolios each",
+      "dek": "Jacaranda FM, IOL, eNCA, Polity.org.za, Business Day, The Citizen and Inside Politic report Tshwane mayor Nasiphi Moya has unveiled her long-awaited mayoral committee, and SABC News reports ActionSA and the ANC get four portfolios each. Sunday World reports MK is back in the coalition despite snubbing Moya's re-election, while News24 reports she named the committee without the ANC in the room after a postponement the ANC attributed to new demands by partners.",
       "brief": [
-        "Jacaranda FM, eNCA, Polity.org.za, Business Day and The Citizen report Moya unveiled her mayoral committee; IOL reports the EFF was left out as she announced eight MMC appointments, Briefly News reports MK was left out, and Nova News reports three portfolios were left open; TimesLIVE and Joburg ETC streamed the announcement live.",
-        "EWN reports Moya has promised a 100-day plan and the EFF is expected to take two outstanding portfolios; News24 reports she named the committee without the ANC in the room, under the headline 'Not a good start'.",
-        "IOL, Jacaranda FM, eNCA, EWN and The Common Sense reported the announcement was postponed; SABC News and Business Day said coalition talks persisted, IOL reported battles over the finance portfolio, News24 and Newsnote report the ANC cited last-minute or 'new demands' by partners, and EWN reports the ANC said MMC posts were being negotiated at national level.",
+        "Jacaranda FM, eNCA, Polity.org.za, Business Day, The Citizen and Inside Politic report Moya unveiled her mayoral committee; IOL reports the EFF was left out as she announced eight MMC appointments, Briefly News reports MK was left out, Nova News reports three portfolios were left open, and SABC News reports ActionSA and the ANC get four portfolios each.",
+        "EWN reported the EFF was expected to take two outstanding portfolios as Moya promised a 100-day plan; Sunday World reports MK is back in the Tshwane coalition despite snubbing her re-election, and News24 reports she named the committee without the ANC in the room, under the headline 'Not a good start'.",
+        "IOL, Jacaranda FM, eNCA, EWN and The Common Sense reported the announcement was postponed; IOL reported battles over the finance portfolio, News24 and Newsnote report the ANC cited 'new demands' by partners, EWN reports the ANC said MMC posts were being negotiated at national level, and SABC News reports the ANC in Tshwane hopes the appointment issues will be resolved soon.",
         "The Citizen reports a fight over positions stalled the announcement, News24 reports the ANC's 2027 succession fight simmers beneath the stand-off, and Fullview reports the ANC met Mashaba's 48-hour deadline in Johannesburg as Tshwane failed to announce its MMCs.",
         "The DA says the new committee must prioritise Tshwane's failing electricity grid; Pretoria News reports Moya vaguely addressed water and power outages in a TikTok livestream, and Inside Politic reports pandemonium as the mayor and deputy mayor led a by-law operation in Marabastad."
       ],
@@ -11925,6 +12010,30 @@
           "h": "Capital City blackout: Moya’s new mayoral committee must prioritise Tshwane’s failing electricity grid",
           "d": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc2xFbzZSMHk2ZXNCVS1LT2dNRktadlJfaG9hNm1fMjg5TEFoZlN1X1F5ZUp2R2xNUnlJbDNUdkM2cHlGbWpHNXFXQTJCWmpUSk01OFdocURUXzk4YUtMZDdJc25qN1FfT1NTNHAzYzJJRjNTLVpSWktxcGlTUFItLXBCcE9ydkJiV3ZYa0pzWkxPN0l5NjhpMVAwTjVJemlRQ3phNmlVdGZ4UnpiVmc2UGw5eEUxLTVCdVJuS3FBWmd6NXhEaXdKdg?oc=5"
+        },
+        {
+          "src": "Inside Politic",
+          "h": "Tshwane mayor Nasiphi Moya announces new mayoral committee",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYU1HMTNwdTdTbEFOUmpvUDBfOHU2bFhEZ3BhTHZQQ19nWThweGt4ejFwQW9yYVdNVUxSZUlMUnN2Z0xqdzBvM2dONkZxRTd4T3VUcmkxN0VKMHNtLWFla1BvRFI2Q1oxTE53YTlVZV81ZTg2Nm5yWXZLWUo1cXVKS1JGTXNDemM5cG5mQmtma3k?oc=5"
+        },
+        {
+          "src": "Johannesburg Sunday World",
+          "h": "MK Party back in Tshwane coalition despite snubbing Moya’s re-election",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaHhxclIzWUV6a3VvT0I2SHdTN29FWXNkLVQxb0I4Q3RiRXN3NE1VTEZNeXI4MTN5WEZiZXEtT05peFZqRXpyY1lCS3d2c21QdjFWUGhFWjhnZzI1VV9fR2dxZE9oeGJOQXd3NkNqbDV4ZnRmeUpNY0NHRFNlLWh3aFR5VmdRS2w2VzlWZFg2c0RWZmVIUmxvb0x5TGlyWVctdENGMVNacC0?oc=5"
+        },
+        {
+          "src": "SABC News",
+          "h": "ActionSA , ANC get four portfolios each in Tshwane committee",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjF3d0RMTXFZWlNqakpLMnZOa2RheDVKZi1JQldONjJrcngwaHBSOE83YXhwLVJFbWZSYld2TE1UQ0tSa3VNUGdaUmZQQVdsTlhIR3ZDYksycDcyVnFaeThEdzQxemRXQm84d3RmMjVodkxPcXdEajB0aHhHZHpfaWRaR09rTEFSNmx2ZUtoYmNPcjRfaENWLQ?oc=5"
+        },
+        {
+          "src": "SABC News",
+          "h": "ANC in Tshwane hopes mayoral appointment issues will be resolved soon",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmJ3ay1sZU9lcWoxZ1M1blJfY1lvMGNkb1hxNlRKUE5nc1NhMkVpSVNKMkVlZld2YWM0WS1SVFJnT0dJZ2Z0TnRISzNOd25VcTdYOEZmOWRLemtHbTdvT0NndlJoa01MdHNWSjRmamluQVM1SmZ5ZnItQWJzN2JNazNoZnpQMkIwUFJwZGZQczJNdTdORTlQR0liQ0V6Z3pJRmNFODNtWQ?oc=5"
         }
       ],
       "sec": [
@@ -12034,6 +12143,69 @@
       "voices": {
       },
       "first": "2026-12-03"
+    },
+    {
+      "cat": "Tshwane",
+      "place": "Tshwane",
+      "h": "The EFF withdraws from the Tshwane coalition a week after it was signed",
+      "dek": "eNCA, IOL, BusinessTech, Joburg ETC, Newsnote and newsday.co.za report the EFF has pulled out of the ActionSA-ANC coalition in Tshwane within a week of the agreement. IOL reports the EFF accuses the ANC of seeking control, Joburg ETC says it quit over ANC 'conditions', and Newsnote reports it vows to operate as an independent party.",
+      "brief": [
+        "eNCA, BusinessTech and newsday.co.za report the EFF has withdrawn from the Tshwane coalition about a week after it was signed.",
+        "IOL reports the EFF accuses the ANC of seeking control, and Joburg ETC reports it quit over ANC 'conditions'.",
+        "Newsnote reports the EFF vows to operate as an independent party, and a video on Colonel Chris Wyatt's channel says the move leaves Tshwane's local government in uncertainty.",
+        "On SMWX's Week in Review, Tshego Makola and Otsile Nkadimeng discuss the EFF's exit alongside the Tshwane MMC delays and threats of early elections in June 2027."
+      ],
+      "auto": true,
+      "id": "eff-quits-tshwane",
+      "items": [
+        "a-b2939381b8",
+        "a-e5ef501672",
+        "a-f8ff1bd15d"
+      ],
+      "coverage": [
+        {
+          "src": "newsday.co.za",
+          "h": "The EFF pulls out of the Tshwane coalition within a week",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWQ2SGJseVBPWFFpbDJ4a0FGWURrUmhXUFAtRXpxcUFHTFpsVl9MOFVGV0ZlV0xBdnRLZmhwdEFWaGZIbS10bVBGa2xVUnJ3N1VaQ2g3R0U2cS1BYVl3c0picDNueFR5ZjR3Yy1WenByMk1HbkdkQ3Z0OVhVVzR0VTduaHBJSVVLRFppN3RvWDRKUGFKbHJiR283bk42Y2s?oc=5"
+        },
+        {
+          "src": "eNCA",
+          "h": "EFF withdraws from Tshwane coalition",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1veGNiVlJDcnhPSHl4cFlhajJIS0YtQ1BabkhMNHJNZl9fVG02eTFNMkxSUGFNSGhXN1FxT19BTE12cXFIaEFLbF9WSjFBMWRnM2k0N3UyUWVlbnZuU256NVEzcklEdEl2TGZvTWxYaFRSUmNudGlpZg?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "EFF quits Tshwane coalition, accuses ANC of seeking control",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VckZzaGJudHNnRTJ2OTk4LVYweDVJOXdPOEx6SnVac1p3MURONU1RQkVMbkhuTzdaTWRRWU1fSm5HWUhYVl9WODI2Y2VZbEJhNHdUbXZuZkRjMEJXbVE?oc=5"
+        },
+        {
+          "src": "Joburg ETC",
+          "h": "EFF quits Tshwane coalition over ANC 'conditions'",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSzdpZ2R4eWR6S2FJS2N0NUFCdWRuUENRWUdlU2xMTWRqbE5TUlplTFpoUVdqRlhoSkh0OUhWdHJnWXJBdzlITGlJSWZna2FDT2Qya3FPWDFuT0hrajZmVENOS19MQ1NndldabkFtRUpRczRTY1lodW45bGZDR09Pb29UbV9kdzFYY2hjNw?oc=5"
+        },
+        {
+          "src": "BusinessTech",
+          "h": "EFF pulls out of ActionSA-ANC coalition in Tshwane after a week",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTno2STBNS3JnN0xUXzNaY0VBQU1SMWJfMG9sekJXNEQzYmxxMl96T25Ob1RaeUdJNEQ4ekZhRVd4QlZCenVWRkxQR2ZVbjFZVmFXbDNRMWRzZTJPaVFfT3g3LUtZc200OHFyVjZ2aDNYWjg5bGVQQm5tY2hHcDdzcjd4ajJUU3RBdXd0TEl1OEFCWnVkcmtvbTBhT0R5c1ZZaXJSMGYtM0xYTEJuNjJ2d1lzM3U?oc=5"
+        },
+        {
+          "src": "newsnote",
+          "h": "EFF Dumps Tshwane Coalition, Vows to Operate as Independent Party",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSTRHYjl6LUswY0UtbGxKcHFobGkxMDIwMzhMNzN1b08zZVhUZjlzY0lsLVlPRl9uTUdCbjZlcDhRQmgzMGRyMkxLMkFsaF9tUXBERmhWalh3Y2I2WlU4LWFzcWhiemM2dEpwTWFrSlpLbVdzRXdvSy1QVFBWRm5IT0lxYnBYRWgtZE93LWY2S2wyUQ?oc=5"
+        }
+      ],
+      "sec": [
+
+      ],
+      "voices": {
+      },
+      "first": "2026-12-04"
     }
   ],
   "channels": {
@@ -14111,6 +14283,28 @@
     "ce8e4995b6a5",
     "4deb892eb545",
     "38e49d3b7c8b",
-    "f2fa0e836f51"
+    "f2fa0e836f51",
+    "b2939381b828",
+    "fd7daec7bc42",
+    "e5ef50167220",
+    "5a6cc4c457fb",
+    "dfcb693e5b5a",
+    "8304656d23dc",
+    "d295857fb154",
+    "d73047a4a585",
+    "8b894586a124",
+    "3cadd451afab",
+    "a418833fa0de",
+    "d7742ad6e13a",
+    "32cffd34fc86",
+    "70b34b707fc5",
+    "f8ff1bd15dbe",
+    "ae1fee03593f",
+    "c7522204b785",
+    "87f5f5f4b1c9",
+    "c28dd9cf6442",
+    "81d96e3e9d54",
+    "4268117f667d",
+    "0a36f4851b0c"
   ]
 }
