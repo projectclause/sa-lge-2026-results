@@ -209,3 +209,12 @@
 .pr-pres span.pr-pinfo .pl-infopop { display: block; }
 .pr-pres span.pr-pinfo .pl-infopop[hidden] { display: none; }
 @media (max-width: 620px) { .pr-pres span.pr-pinfo { display: inline; position: static; } }
+/* first three reports, the rest behind "Show more" */
+.pr-more > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; margin: 12px 0 4px; padding: 8px 14px; border: 1px solid var(--text); border-radius: 999px; font-size: 14px; font-weight: 700; }
+.pr-more > summary::-webkit-details-marker { display: none; }
+.pr-more > summary::after { content: ""; width: 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg) translateY(-2px); }
+.pr-more[open] > summary::after { transform: rotate(-135deg) translate(-2px, 0); }
+.pr-more .pr-more-c, .pr-more[open] .pr-more-o { display: none; }
+.pr-more[open] .pr-more-c { display: inline; }
+.pr-more > .pr-cov { margin-top: 0; }
+@media (hover: hover) { .pr-more > summary:hover { background: var(--text); color: #fff; } }
