@@ -1583,3 +1583,16 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
   .wt-sp { height: 18px; } .wt-bar { margin: 4px 0; }
   .wt-ph { bottom: 1px; right: 4px; font-size: 9px; }
 }
+/* SA at WEF strip: deep navy panel */
+.tk[data-wef] { background: #051c2c; border-bottom-color: #14384f; color: #fff; }
+.tk[data-wef] .tk-p { border-right-color: #14384f; }
+.tk[data-wef] .tk-h { color: #00a9f4; }
+.tk[data-wef] .tk-ch { color: #5f8aa6; }
+.tk[data-wef] .wt-l b { color: #fff; }
+.tk[data-wef] .wt-l span { color: #9db3c3; }
+.tk[data-wef] .wt-v { color: #fff; }
+.tk[data-wef] .wt-f { color: #a9bfcf; }
+.tk[data-wef] .wt-f em { background: #0e3a57; color: #bfe6fb; }
+.tk[data-wef] .wt-bar { background: #14384f; }
+.tk[data-wef] .wt-bar > span { background: #00a9f4; }
+@media (max-width: 720px) { .tk[data-wef] .tk-p:first-child { border-right-color: #14384f !important; } }
