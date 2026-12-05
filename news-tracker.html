@@ -65,6 +65,19 @@
     .pnt-stage { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; padding-top: 14px; padding-bottom: 32px; }
     .pnt-map { position: relative; height: min(76vh, 760px); min-height: 520px; overflow: hidden; border-radius: 12px; background: #fbfbfc; border: 1px solid var(--pnt-rule); }
     .pnt-svg { display: block; width: 100%; height: 100%; cursor: grab; }
+    .pnt-zc { position: absolute; right: 12px; bottom: 12px; z-index: 6; display: flex; flex-direction: column; border: 1px solid #d6dae1; border-radius: 10px; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.08); overflow: hidden; }
+    .pnt-zc button { all: unset; box-sizing: border-box; width: 36px; height: 36px; display: grid; place-items: center; cursor: pointer; color: #121212; }
+    .pnt-zc button + button { border-top: 1px solid #e6e8ec; }
+    .pnt-zc button:hover { background: #f2f3f5; }
+    .pnt-zc button:focus-visible { outline: 2px solid #1f5fc2; outline-offset: -2px; }
+    .pnt-zc svg { width: 16px; height: 16px; }
+    .pnt-zc .pnt-fs-off, .pnt-fs-now .pnt-zc .pnt-fs-on { display: none; }
+    .pnt-fs-now .pnt-zc .pnt-fs-off { display: inline; }
+    .bx-stage.pnt-fs-now { position: fixed; inset: 0; z-index: 3000; width: 100vw; height: 100vh; height: 100dvh; max-width: none; margin: 0; overflow: hidden; grid-template-rows: auto minmax(0, 1fr) auto; }
+    .bx-stage:fullscreen { width: 100vw; height: 100vh; }
+    .bx-stage.pnt-fs-now .pnt-mapcol { display: flex; flex-direction: column; min-height: 0; }
+    .bx-stage.pnt-fs-now .pnt-map { flex: 1 1 auto; height: auto !important; min-height: 0 !important; }
+    body.pnt-fs-lock { overflow: hidden; }
     .pnt-svg:active { cursor: grabbing; }
     .pnt-scene { transition: opacity .45s ease; }
     .pnt-scene.pnt-dim { opacity: .25; }
@@ -533,6 +546,7 @@
             <div class="pnt-reel" hidden aria-hidden="true"><div class="pnt-num"></div><div class="pnt-rl"></div></div>
             <div class="pnt-surge" role="status"></div>
             <div class="pnt-tip" hidden></div>
+            <div class="pnt-zc" role="group" aria-label="Map zoom"><button type="button" data-z="in" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" data-z="out" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" data-z="fit" aria-label="Show the whole map" title="Show the whole map"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v3M8 11.5v3M1.5 8h3M11.5 8h3M5 8a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" data-z="fs" aria-label="Full screen" aria-pressed="false" title="Full screen"><span class="pnt-fs-on"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2.5H2.5V6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="pnt-fs-off"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 6H6V2.5M13.5 6H10V2.5M10 13.5V10h3.5M6 13.5V10H2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></div>
             <div class="pnt-panel" hidden><button class="pnt-px" type="button" aria-label="Close">×</button><h2></h2><p class="pnt-pd"></p><p class="pnt-pm"></p><p class="pnt-pg"></p><ul class="pnt-plist"></ul><a class="pnt-pa" href="#"></a></div>
           </div>
           <p class="pnt-hint"></p>
@@ -777,12 +791,38 @@
       if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fit(zg));
       ringG = zg.append("g");
       // a plain scroll scrolls the page; pinch or Ctrl/⌘ + wheel zooms the map
-      zoom = d3.zoom().filter((e) => (e.type !== "wheel" || e.ctrlKey || e.metaKey) && !e.button).scaleExtent([0.6, 8]).on("zoom", (e) => zg.attr("transform", e.transform));
+      zoom = d3.zoom().filter((e) => (e.type !== "wheel" || e.ctrlKey || e.metaKey || !!document.querySelector(".pnt-fs-now")) && !e.button).scaleExtent([0.6, 8]).on("zoom", (e) => zg.attr("transform", e.transform));
       svg.call(zoom).on("dblclick.zoom", null);
+      zoomControls();
       nodeSel.on("mouseenter", (e, n) => { if (!TOUCH) tip(n, e.currentTarget); })
         .on("mouseleave", () => { if (!TOUCH) tip(null); })
         .on("click", (e, n) => { e.stopPropagation(); if (n.type === "story") { tip(null); focus(n); } else if (n.type === "piece" && n.j && S.J[n.j] && (!TOUCH || S.tipped === n)) { tip(null); S.tipped = null; profile(n.j); } else if (TOUCH) { tip(n, e.currentTarget); S.tipped = n; } });
       svg.on("click", () => { tip(null); focus(null); });
+    }
+
+    // zoom buttons and full screen; they work while the timeline plays (only the map's transform changes)
+    function zoomControls() {
+      const st = $(".bx-stage") || $(".pnt-mapcol"), fsBtn = $('.pnt-zc [data-z="fs"]');
+      const native = !!(st.requestFullscreen && document.fullscreenEnabled);
+      const setFs = (on) => {
+        st.classList.toggle("pnt-fs-now", on); document.body.classList.toggle("pnt-fs-lock", on);
+        fsBtn.setAttribute("aria-pressed", String(on)); fsBtn.setAttribute("aria-label", on ? "Exit full screen" : "Full screen"); fsBtn.title = on ? "Exit full screen" : "Full screen";
+      };
+      document.addEventListener("fullscreenchange", () => setFs(document.fullscreenElement === st));
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && st.classList.contains("pnt-fs-now") && !document.fullscreenElement) setFs(false); });
+      $(".pnt-zc").addEventListener("click", (e) => {
+        const b = e.target.closest("button"); if (!b) return;
+        e.stopPropagation();
+        const z = b.dataset.z, t = svg.transition().duration(RM ? 0 : 300);
+        if (z === "in") t.call(zoom.scaleBy, 1.6);
+        else if (z === "out") t.call(zoom.scaleBy, 1 / 1.6);
+        else if (z === "fit") t.call(zoom.transform, d3.zoomIdentity);
+        else if (z === "fs") {
+          const on = !st.classList.contains("pnt-fs-now");
+          if (native) { if (on) st.requestFullscreen().catch(() => setFs(true)); else if (document.fullscreenElement) document.exitFullscreen(); else setFs(false); }
+          else setFs(on);
+        }
+      });
     }
 
     // label the five biggest stories just outside their clusters
