@@ -3,7 +3,7 @@
 // LIVE countdown ends, one slot (picked at random) animates out and a different card (picked at random) animates in.
 (function () {
   "use strict";
-  const el = document.querySelector(".tk"); if (!el) return;
+  const el = document.querySelector(".tk"); if (!el || el.hasAttribute("data-wef")) return;
   const PC = { ANC: "#f2c40f", DA: "#1f5fc2", MK: "#2c8c4e", EFF: "#d63a3a", IFP: "#9b9b9b", ASA: "#06b616", FFP: "#f08a24", PA: "#7a4fb5", UDM: "#8b5a2b" };
   const col = (id) => (window.SAPARTY ? window.SAPARTY.col(id) : PC[id] || "#8a8a8a");
   const norm = (p) => ({ MKP: "MK", ActionSA: "ASA", "VF PLUS": "FFP" }[p] || p);

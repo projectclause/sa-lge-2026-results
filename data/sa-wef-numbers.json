@@ -1,0 +1,19 @@
+{
+  "note": "Indicator cards for the SA at WEF results strip. PLACEHOLDER values: replace v, s and series with official figures (and set placeholder to false) before publishing.",
+  "placeholder": true,
+  "cards": [
+    { "k": "gdp", "h": "GDP growth", "l": "Real GDP growth", "v": "x.x%", "s": "Year on year, latest quarter", "src": "Stats SA", "series": [3, 4, 2, 5, 4, 6, 5, 7], "pitch": "Pitch: above 3%" },
+    { "k": "jobs", "h": "Jobs", "l": "Unemployment rate", "v": "xx.x%", "s": "Official definition, latest QLFS", "src": "Stats SA", "series": [8, 8, 7, 8, 7, 7, 6, 6], "pitch": "Pitch: 1m jobs by 2030" },
+    { "k": "cpi", "h": "Inflation", "l": "CPI inflation", "v": "x.x%", "s": "Against the 3% target", "src": "Stats SA · SARB", "series": [8, 7, 6, 5, 5, 4, 4, 3] },
+    { "k": "repo", "h": "Interest rates", "l": "Repo rate", "v": "x.xx%", "s": "After the latest MPC decision", "src": "SARB", "series": [8, 8, 7, 7, 6, 6, 5, 5] },
+    { "k": "zar", "h": "Rand", "l": "Rand per US dollar", "v": "R xx.xx", "s": "End of last week", "src": "SARB", "series": [5, 6, 5, 7, 6, 5, 4, 4] },
+    { "k": "fdi", "h": "Investment", "l": "Foreign direct investment", "v": "R xx bn", "s": "Net inflows, latest quarter", "src": "SARB", "series": [3, 5, 2, 4, 6, 3, 5, 6], "pitch": "Pitch: “a solid investment case”" },
+    { "k": "debt", "h": "Public finances", "l": "Government debt", "v": "xx.x%", "s": "Of GDP, Treasury projection", "src": "National Treasury", "series": [5, 6, 6, 7, 7, 8, 8, 8] },
+    { "k": "power", "h": "Electricity", "l": "Eskom energy availability", "v": "xx%", "s": "Of capacity, last 4 weeks", "src": "Eskom", "series": [3, 2, 4, 5, 6, 6, 7, 7] },
+    { "k": "jobs-target", "h": "Jobs target", "l": "1 million more jobs by 2030", "v": "x of 1m", "s": "Jobs added since the target was set", "src": "Stats SA QLFS · IOL, Jacaranda FM", "bar": 22 },
+    { "k": "growth-target", "h": "Growth target", "l": "Growth above 3%", "v": "x.x%", "s": "Latest growth · gold line marks 3%", "src": "Stats SA · SAnews", "bar": 40, "mark": 75 },
+    { "k": "sp", "h": "Credit rating", "l": "S&P Global", "v": "XX", "s": "Outlook · last action: date", "src": "S&P Global" },
+    { "k": "moodys", "h": "Credit rating", "l": "Moody’s", "v": "XX", "s": "Outlook · last action: date", "src": "Moody’s" },
+    { "k": "fitch", "h": "Credit rating", "l": "Fitch", "v": "XX", "s": "Outlook · last action: date", "src": "Fitch" }
+  ]
+}
