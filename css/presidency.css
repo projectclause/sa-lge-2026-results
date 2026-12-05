@@ -229,3 +229,7 @@
 .ask .gnt-fab img { width: 22px; height: 22px; flex: none; }
 .ask .gnt-fab:hover { border-color: #121212; }
 .ask .gnt-fab.gnt-hide { opacity: 0; transform: translateY(10px); pointer-events: none; }
+/* GNU YouTube TV: from the 3rd channel on, blurred behind a subscribe prompt (js/presidency.js lockYouTube) */
+.mk-beat[data-beat="yt"] .pr-vgrid { position: relative; }
+.mk-beat[data-beat="yt"].pr-locked .pr-blur { filter: blur(6px); pointer-events: none; user-select: none; }
+.mk-beat[data-beat="yt"].pr-locked .pr-vgrid { min-height: 420px; }

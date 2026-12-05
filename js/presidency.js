@@ -84,7 +84,34 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
         ${voices(s)}
         ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs, 3)}</details>`).join("")}</section>` : ""}
         <section class="pl-sec"><h3 class="pl-sh">All reports <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps, 3)}</section>`;
-
+      lockYouTube();
+    }
+    // YouTube TV (GNU): from place page.ytLockFrom on, the cards are blurred behind a subscribe prompt, as on the Coalitions Tracker
+    const subscribed = () => { try { return !!((window.PRE && PRE.me().email) || localStorage.getItem("pre-signed") === "1"); } catch (e) { return false; } };
+    function lockYouTube() {
+      const from = D.page && D.page.ytLockFrom; if (!from) return;
+      const beat = root.querySelector('.mk-beat[data-beat="yt"]'), wrap = beat && beat.querySelector(".pr-vgrid"); if (!wrap) return;
+      wrap.querySelectorAll(".pl-ytlock").forEach((x) => x.remove());
+      const cards = [...wrap.children];
+      if (subscribed() || cards.length < from) { beat.classList.remove("pr-locked"); return; }
+      beat.classList.add("pr-locked"); beat.style.setProperty("--lock-from", from);
+      cards.forEach((c, i) => c.classList.toggle("pr-blur", i >= from - 1));
+      const lock = document.createElement("div");
+      lock.className = "pl-ytlock";
+      lock.innerHTML = `<p><b>See the full YouTube TV ranking</b><span>Places ${from} to ${cards.length} are for Preamble subscribers. It’s free.</span></p><button type="button">Subscribe to see all</button>`;
+      wrap.appendChild(lock);
+      const place = () => { const a = cards[from - 2], b = cards[from - 1]; lock.style.top = Math.max(a.offsetTop + a.offsetHeight, b.offsetTop) + "px"; };
+      place(); if (window.ResizeObserver) new ResizeObserver(place).observe(wrap);
+      lock.querySelector("button").onclick = async () => {
+        if (!window.PRE) return;
+        const v = await PRE.ask({ title: "Subscribe to see YouTube TV", note: "The full ranking of the YouTube channels covering the GNU is for Preamble subscribers. It’s free.",
+          fields: [{ name: "email", label: "Email address", type: "email", auto: "email" }], button: "Subscribe and see all" });
+        if (!v) return;
+        PRE.send({ email: v.email, page: location.pathname + "#youtube-tv" }).catch(() => {});
+        PRE.remember({ email: v.email });
+        try { localStorage.setItem("pre-signed", "1"); } catch (e) {}
+        lockYouTube();
+      };
     }
     render();
     addEventListener("hashchange", render);
