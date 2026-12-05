@@ -64,7 +64,7 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
       const [lead, ...rest] = stories;
       // Key people and former presidents: the shared row of faces with a profile panel (js/people-rail.js)
       const when = (r) => { const t = r.t || r.d; return t.length > 10 ? agoT(t) : ago(t); };
-      const people = window.PRail((D.people || [P, D.deputy, D.minister]).filter(Boolean).map((x) => ({ ...x, rs: reps.filter((r) => (r.who || []).includes(x.k)) })), { title: (D.page && D.page.peopleTitle) || "Key people", label: (D.page && D.page.peopleTitle) || "Key people", list: covL, when });
+      const people = window.PRail((D.people || [P, D.deputy, D.minister, ...(D.team || [])]).filter(Boolean).map((x) => ({ ...x, rs: reps.filter((r) => (r.who || []).includes(x.k)) })), { title: (D.page && D.page.peopleTitle) || "Key people", label: (D.page && D.page.peopleTitle) || "Key people", list: covL, when });
       const former = window.PRail((D.former || []).map((x) => ({ ...x, role: x.role + (x.note ? ` · ${x.note}` : ""), short: x.role.split(" of ")[0], rs: (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) })) })), { title: "Former presidents", list: covL, when, unit: "article", label: "Former presidents" });
       root.innerHTML = `
         <header class="pl-ed pr-ed">
