@@ -46,5 +46,9 @@
   const yt = (d, y) => { if (y && y.order && d.youtube_tv) d.youtube_tv = Object.assign({}, d.youtube_tv, { order: y.order, views7: y.views7, updated: y.updated, checked: y.checked }); return d; };
   // data/coalition-replies.json (written hourly by tools/coalition-replies.rb): key players' latest published responses
   const load = () => Promise.all([get("data/coalition-feed.json"), get("data/coalition-auto.json").catch(() => null), get("data/youtube-tv.json").catch(() => null), get("data/coalition-replies.json").catch(() => null)]).then(([d, a, y, r]) => { const o = yt(merge(d, a), y); o.replies = r || {}; return o; });
-  window.PreambleFeed = { load, merge };
+  // one download shared by every script on the page (the tracker, Save, the notification and the search box each ask for
+  // it); a copy is handed out so no script changes another's data, and after a minute the next ask fetches afresh
+  let memo = null, at = 0;
+  const shared = () => { if (!memo || Date.now() - at > 6e4) { at = Date.now(); memo = load(); memo.catch(() => { memo = null; }); } return memo.then((d) => (typeof structuredClone === "function" ? structuredClone(d) : JSON.parse(JSON.stringify(d)))); };
+  window.PreambleFeed = { load: shared, merge };
 })();
