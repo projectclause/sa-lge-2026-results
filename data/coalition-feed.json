@@ -984,6 +984,15 @@
       "org": "Frank Dialogue",
       "beat": "analysis"
     },
+    "cabanac": {
+      "n": "Roman Cabanac",
+      "o": "X",
+      "img": "assets/journalists/roman-cabanac.jpg",
+      "role": "Commentator, founder of MorningShot",
+      "group": "voice",
+      "org": "X",
+      "beat": "analysis"
+    },
     "byron": {
       "n": "Byron Shepherd",
       "o": "MorningShot",
@@ -1935,6 +1944,17 @@
       "s": "Replying to Clement Manyathela on X, Mlotshwa said he does not trust people who claim to have voted ActionSA but believe the DA is its best coalition partner.",
       "src": "X",
       "url": "https://x.com/TheRealClementM/status/2119759604150145390"
+    },
+    {
+      "id": "rc-unity",
+      "j": "cabanac",
+      "d": "2026-12-04",
+      "kind": "Post",
+      "place": "Gauteng metros",
+      "h": "“Kim Kardashian marriages last longer than black unity coalitions”",
+      "s": "On X on 4 December, Cabanac posted that “Kim Kardashian marriages last longer than black unity coalitions in South Africa” and, the same day, “I see black unity is working out.”",
+      "src": "X",
+      "url": "https://x.com/RomanCabanac"
     },
     {
       "id": "pn-arrog",
@@ -6067,6 +6087,7 @@
         ]
       ],
       "items": [
+        "rc-unity",
         "c-mashaba",
         "h-702",
         "a-gnu2",
