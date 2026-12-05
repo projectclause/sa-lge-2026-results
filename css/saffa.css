@@ -352,3 +352,8 @@
   .sf-c-row b { font-size: 18px; }
   .sf-c-row span { font-size: 12px; }
 }
+/* desktop: a smaller title and intro */
+@media (min-width: 621px) {
+  .sf-title { font-size: min(40px, calc((min(100vw, 760px) - 64px) / 14.8)); }
+  .sf-head .sf-dek { font-size: 16.5px; max-width: 620px; }
+}
