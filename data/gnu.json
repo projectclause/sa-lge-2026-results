@@ -5,7 +5,7 @@
   "key": "gnu",
   "title": "Government of National Unity",
   "peopleTitle": "Key players",
-  "info": "Preamble’s GNU tracker gathers reporting on South Africa’s Government of National Unity, the national coalition formed in 2024, from established news outlets in South Africa and around the world. Its key players are the cabinet ministers who serve in it, listed as on Parliament’s record of the national executive (2 December 2026): DA ministers on blue, ANC ministers on yellow. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official government page."
+  "info": "Preamble’s GNU tracker gathers reporting on South Africa’s Government of National Unity, the national coalition formed in 2024, from established news outlets in South Africa and around the world. Its key players are the cabinet ministers who serve in it, listed as on Parliament’s record of the national executive (2 December 2026), and former DA leader John Steenhuisen, now a deputy minister: DA ministers on blue, ANC ministers on yellow. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official government page."
  },
  "people": [
   {
@@ -273,6 +273,15 @@
    "short": "Women",
    "party": "ANC",
    "bg": "#ffdd55"
+  },
+  {
+   "k": "steenhuisen",
+   "n": "John Steenhuisen",
+   "role": "Deputy Minister of Trade, Industry and Competition · DA",
+   "short": "Deputy, Trade",
+   "party": "DA",
+   "img": "assets/gnu/steenhuisen.webp",
+   "bg": "#dcebf9"
   }
  ],
  "reports": [
@@ -454,6 +463,18 @@
    "who": []
   },
   {
+   "id": "g28",
+   "d": "2026-11-19",
+   "scope": "South Africa",
+   "src": "Newsbrief",
+   "h": "Steenhuisen says South Africa still has access to US market",
+   "url": "https://newsbrief.co.za/news/2026/11/steenhuisen-says-south-africa-still-has-access-to-us-market-20y",
+   "who": [
+    "steenhuisen",
+    "tau"
+   ]
+  },
+  {
    "id": "g20",
    "d": "2026-11-18",
    "scope": "International",
@@ -511,6 +532,18 @@
     "tau",
     "godongwana",
     "mantashe"
+   ]
+  },
+  {
+   "id": "g29",
+   "d": "2026-11-12",
+   "scope": "South Africa",
+   "src": "The South African",
+   "h": "Where is John Steenhuisen?",
+   "url": "https://www.thesouthafrican.com/lifestyle/where-is-john-steenhuisen/",
+   "who": [
+    "steenhuisen",
+    "aucamp"
    ]
   },
   {
