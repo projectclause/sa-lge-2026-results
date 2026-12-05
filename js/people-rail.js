@@ -20,7 +20,7 @@
     const max = Math.max(1, ...ps.map((p) => p.rs.length));
     const sel = (o.sel && ps.find((p) => p.x.k === o.sel)) || ps[0];
     const bg = (x) => (x.bg ? ` style="background:${esc(x.bg)}"` : "");
-    const pic = (x) => (x.img ? `<img src="${esc(x.img)}" alt=""${bg(x)} loading="lazy">` : `<i class="pr-rini" aria-hidden="true">${esc(x.ini || ini(x.n))}</i>`);
+    const pic = (x) => (x.img ? `<img src="${esc(x.img)}" alt=""${bg(x)} loading="lazy">` : `<i class="pr-rini"${bg(x)} aria-hidden="true">${esc(x.ini || ini(x.n))}</i>`);
     const info = (x) => (x.info ? `<span class="pl-infow pr-pinfo"><button type="button" class="pl-info" aria-expanded="false" aria-controls="${id}-i-${esc(x.k)}" aria-label="Who is ${esc(x.n)}?">i</button><span class="pl-infopop" id="${id}-i-${esc(x.k)}" role="note" hidden>${esc(x.info)}</span></span>` : "");
     const short = (x) => esc(x.short || String(x.role || "").split(" of ")[0]);
     const sur = (x) => esc(x.surname || (/^to be named$/i.test(x.n) ? "To be named" : String(x.n).split(" ").slice(-1)[0]));

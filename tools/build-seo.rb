@@ -302,6 +302,7 @@ pages = {
   "mayors-cape-town.html" => { "@type" => "WebPage", "name" => "Cape Town: Mayor Geordin Hill-Lewis and his mayoral committee", "description" => "Who sits on Cape Town Mayor Geordin Hill-Lewis's mayoral committee after the 2026 local elections, and the reports that name each member." },
   "mayors-nelson-mandela-bay.html" => { "@type" => "WebPage", "name" => "Nelson Mandela Bay: Mayor Retief Odendaal and his mayoral committee", "description" => "Who sits on Nelson Mandela Bay Mayor Retief Odendaal’s mayoral committee after the 2026 local elections, and the reports that name each member." },
   "mayors-tshwane.html" => { "@type" => "WebPage", "name" => "Tshwane: Mayor Nasiphi Moya and her mayoral committee", "description" => "Who sits on Tshwane Mayor Nasiphi Moya's mayoral committee after the 2026 local elections, and the reports that name each member." },
+  "gnu.html" => { "@type" => "WebPage", "name" => "GNU: Government of National Unity tracker", "description" => "What South African and international outlets report about South Africa’s Government of National Unity: the DA and ANC rift, the cabinet ministers who serve in it, and every original report." },
   "sa-wef.html" => { "@type" => "WebPage", "name" => "SA at WEF", "description" => "What South African and international outlets report about South Africa at the World Economic Forum: Team South Africa's pitch for Davos 2027, the people leading it, and every original report." },
   "mayors-ethekwini.html" => { "@type" => "WebPage", "name" => "eThekwini: Mayor Mxolisi Phakathi and his council leaders", "description" => "Who leads eThekwini with Mayor Mxolisi Phakathi after the 2026 local elections, and the reports that name each member." },
   "mayors-johannesburg.html" => { "@type" => "WebPage", "name" => "Johannesburg: Mayor Herman Mashaba and his mayoral committee", "description" => "Who sits on Johannesburg Mayor Herman Mashaba’s mayoral committee after the 2026 local elections, which portfolio each member holds, and what outlets report about them, with links to every original report." },
@@ -332,6 +333,7 @@ urls << ["#{SITE}/mayors-johannesburg.html", "2026-11-30", "daily", "0.6"]
 urls << ["#{SITE}/mayors-cape-town.html", "2026-11-30", "daily", "0.6"]
 urls << ["#{SITE}/mayors-tshwane.html", "2026-12-04", "daily", "0.6"]
 urls << ["#{SITE}/mayors-nelson-mandela-bay.html", "2026-12-05", "daily", "0.6"]
+urls << ["#{SITE}/gnu.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/sa-wef.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/mayors-ethekwini.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/saffa.html", "2026-11-26", "monthly", "0.6"]
