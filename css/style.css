@@ -1560,3 +1560,26 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
 /* a name shown in full on desktop and short on phones (SA at WEF) */
 .tab-s { display: none; }
 @media (max-width: 720px) { .tab-l { display: none; } .tab-s { display: inline; } }
+/* SA at WEF: indicator cards in the results strip (js/wef-ticker.js) */
+.tk[data-wef] .tk-slot { color: inherit; text-decoration: none; }
+.wt-card { min-width: 0; }
+.wt-b { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; }
+.wt-l { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+.wt-l b { font-size: 14.5px; font-weight: 800; }
+.wt-l span { font-size: 12px; color: var(--muted2); }
+.wt-v { flex: none; font-size: 26px; font-weight: 800; line-height: 1; color: #0f2a44; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wt-sp { width: 100%; height: 26px; display: block; }
+.wt-bar { position: relative; display: block; height: 10px; background: #eef0f3; margin: 8px 0; }
+.wt-bar > span { display: block; height: 100%; width: 0; background: #0f2a44; transition: width .8s cubic-bezier(.2, .7, .2, 1); }
+.wt-bar i { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #c99a2e; }
+.wt-f { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 700; color: var(--ink2); text-transform: uppercase; letter-spacing: .02em; white-space: nowrap; overflow: hidden; }
+.wt-f em { font-style: normal; text-transform: none; background: #e6f1fa; color: #0f2a44; padding: 1px 6px; border-radius: 4px; overflow: hidden; text-overflow: ellipsis; }
+.wt-ph { position: absolute; right: 8px; bottom: 2px; font-size: 10px; font-weight: 700; color: #8a6d00; background: #fff4d6; padding: 0 5px; border-radius: 3px; }
+@media (max-width: 720px) {
+  .tk[data-wef] .tk-row > .tk-slot:nth-child(4) { display: none; }
+  .wt-v { font-size: 19px; } .wt-l b { font-size: 12.5px; } .wt-l span { font-size: 10.5px; }
+  .wt-b { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .wt-f { display: none; } .wt-l span { display: none; } .tk[data-wef] .tk-card { gap: 2px; }
+  .wt-sp { height: 18px; } .wt-bar { margin: 4px 0; }
+  .wt-ph { bottom: 1px; right: 4px; font-size: 9px; }
+}
