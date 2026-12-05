@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-05",
-    "time": "17:54"
+    "time": "18:56"
   },
   "items": [
     {
@@ -3964,6 +3964,18 @@
       "src": "eNCA",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYWDBPU3hXSmItOWFIRlRNdUFOMXhjb19kVnZBb0t2UkEtOHpXdHFtc3BuR2tXWWlZMXBkVkkzR0d2aDdMV3JLaVpJUG10bTR1QTJNaHNfeGQyUE5yRFpkSVh2WXUwS0s3amZ1RVdHN3Z2T0E1WlV6VDVOZzlmQVU?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-123eb7aad6",
+      "j": "cyril",
+      "d": "2026-12-05",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa Accuses DA of Being Confused About Its Role in the GNU",
+      "s": "Central News South Africa reports Ramaphosa has accused the DA of being confused about its role in the government of national unity.",
+      "src": "Central News South Africa",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnlYTHNzTTZSR2dTakdXcG43amhVNFphcXBXY1dlT2ljQ0dJa2ZUVnBTVnU4U1NLalp3VldFMTVhbjZNUWhvQUFNYmxKdHVYam1heEE0MTliU2dENFBVaTFTeHdEY3ZhcXNJU29oRDZXNlc4N1ZYTTRqOVlHWnJFOWwzRW9BcEx5UE5uVzU0ZUQ0a0lGN3c?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -4143,7 +4155,8 @@
       "a-e029ade4df",
       "a-10408695d8",
       "a-4b7344f15a",
-      "a-c267f2c7d3"
+      "a-c267f2c7d3",
+      "a-123eb7aad6"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -7061,7 +7074,7 @@
       "brief": [
         "SABC News, DailyNews, The Witness, eNCA, IOL, The National, Central News South Africa and others report Phakathi was elected mayor with ANC help; Scrolla.Africa reports MK took eThekwini after a rival turned down an offer of the mayor's chair, and TimesLIVE reports Phakathi pledged 'radical change'.",
         "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, DailyNews reports he says the crisis is giving him sleepless nights, and IOL, the Weekend Argus, the Sunday Tribune and The Star report he warns the Southern Aqueduct will not end the crisis; the Cape Times reports he has called for stronger water-loss monitoring.",
-        "IOL and TimesLIVE report Phakathi targeted hijacked buildings in an early morning Durban operation, DailyNews reports 52 people were arrested in a Point area raid and Pretoria News reports 52 foreign nationals were arrested in the operation; IOL, The Mercury and Pretoria News report he vows daily inspections in his first 100 days, EWN reports he is 'heartbroken' over living conditions there, and Briefly News calls them a dangerous place to call home.",
+        "IOL and TimesLIVE report Phakathi targeted hijacked buildings in an early morning Durban operation, DailyNews and The Mercury report 52 people were arrested in a Point area raid and Pretoria News reports 52 foreign nationals were arrested in the operation; IOL, The Mercury and Pretoria News report he vows daily inspections in his first 100 days, EWN reports he is 'heartbroken' over living conditions there, and Briefly News calls them a dangerous place to call home.",
         "IOL reports eThekwini is owed R50 billion as the council debates a new R2 billion loan, DailyNews reports the executive committee has proposed the return of a debt-relief programme, and IOL reports the DA backs Phakathi's call for a cross-party service-delivery drive and Mncwango has called for annual lifestyle audits of councillors.",
         "News24 reports the executive committee has ten seats shared among four parties, MK's Thabani Luthuli was elected deputy mayor and the ANC's Thabani Nyawose kept the speaker's post; IOL and EWN report five councillors, including former mayor Cyril Xaba, resigned from council."
       ],
@@ -8415,6 +8428,12 @@
           "h": "eThekwini moves to reclaim hijacked Durban building earmarked for demolition",
           "d": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSVgwNWkySlpMY3loaGg5YzJNRTdIODh4ZnhXV0xNejNvaXMtZU1jNEgtOVAyZlRLNDhTWjdENk1HUXQ4LVNFdHZMYS1CS1ctWkJ5b3ZXQS0wVzR6aUtEdVlrc2VHUUJDYXhXdzliRHBmODByNHQ3STc4X0puaXVPR3RpNjZrNHBDNmUwc1AwZmJvdlV1MzJUd2w3V3k5VnIzUGxGX3VzUDJkVjh4UFg5WWdCdF9ZbE83SnBvd0R3?oc=5"
+        },
+        {
+          "src": "themercury.co.za",
+          "h": "Durban hijacked building crackdown: 52 arrested in Point Area raid",
+          "d": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXVrQ19fOUF4blppUGRsaGVyeXk3ZXd1UGJjQVJnWWdpS0FKRkNHUm9lMUlWYTI0WVBac2xPOXJadm9OMmdHbmhrNEFYSlVFdGxfZjhONWFOR3lSdEkzVzh5WkhiSFZCQV9VUWN0bEJKaGpxeXlzdmV0dTltOF9NM3FwVTdVMU9QckpEX1Zodk1sX3ZaR3c3LUtJSHY2WjdvVmFpYkJVRE9ZV0VNZUN3TXNlQmJXejZuSmYweWRDLWV0QQ?oc=5"
         }
       ],
       "sec": [
@@ -8852,6 +8871,12 @@
           "h": "Nelson Mandela Bay mayor freezes travel, plans R1bn in cuts to stave off bankruptcy",
           "d": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRWhhM0RzZ2NkZDZnUkRlbExPaGFiQm5UZXVyN1ZEQXFHNF9QaVVKVHVjWW81bWIzb0QzNE0tSzFUcFBPTkkyaTVLRXFjby1Ed3VDR0x0bzZUVWYyZW5mN3FYMWdVMjBBT2dINWVLSXQwNjNTOGd2RS1IRzZHNGxaeGxrQVY2cDZHTElzam9peDhicjJDQVZqWDFGR2hyQ002dlZibGJab1p2Vmp6Rl9aUkZLMFNjU2I2anRaUV9RQ2xFZ0xfVWpnSDFSUldmRkxBNmc?oc=5"
+        },
+        {
+          "src": "EWN",
+          "h": "LGE 2026: Get to know your Buffalo City mayoral candidates",
+          "d": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY0g1aUpFUGxGTlZGN0Z1cVItdk1rU1ppUFBERGloTk1VSVVpRjNKLTMtZWZ5ZlBzMW1JVUpKa2x5azhDSE5DVHN4QnFYaXJsVWVKWW9NTzNieF9BTDNlMzBMNlZPeERGX3ZwcGZtcDNTRUdlZ0VLbXlKWURXZk9WY0cyYzFlS0k?oc=5"
         }
       ],
       "sec": [
@@ -12520,9 +12545,9 @@
       "cat": "Tshwane",
       "place": "Tshwane",
       "h": "The EFF withdraws from the Tshwane coalition after Moya names her mayoral committee",
-      "dek": "eNCA, SABC News, IOL, Daily Maverick, EWN, Jacaranda FM, Pretoria News, News24, BusinessTech, African Insider and others report the EFF has pulled out of the ActionSA-ANC coalition in Tshwane within a week of the agreement, after Nasiphi Moya named her mayoral committee. IOL, Daily Maverick and Jacaranda FM report the EFF accuses the ANC of trying to control the city, Inside Politic and Central News South Africa report the EFF's Omphile Maotwe keeps the deputy mayor post, and The Citizen reports the ANC warns that post may be at risk.",
+      "dek": "eNCA, SABC News, IOL, Daily Maverick, EWN, Jacaranda FM, Pretoria News, News24, BusinessTech, Central News South Africa, African Insider and others report the EFF has pulled out of the ActionSA-ANC coalition in Tshwane within a week of the agreement, after Nasiphi Moya named her mayoral committee. IOL, Daily Maverick and Jacaranda FM report the EFF accuses the ANC of trying to control the city, Inside Politic and Central News South Africa report the EFF's Omphile Maotwe keeps the deputy mayor post, and The Citizen reports the ANC warns that post may be at risk.",
       "brief": [
-        "eNCA, BusinessTech, News24 and newsday.co.za report the EFF has withdrawn from the Tshwane coalition about a week after it was signed, SABC News reports the EFF announced its withdrawal after just a week and, in a separate piece, that the withdrawal highlights fragile politics, EWN and Pretoria News report it exited after Moya unveiled her mayoral committee, and African Insider reports the coalition is cracking as the EFF walks away.",
+        "eNCA, BusinessTech, News24 and newsday.co.za report the EFF has withdrawn from the Tshwane coalition about a week after it was signed, Central News South Africa reports the withdrawal came just days after the new administration took office, SABC News reports the EFF announced its withdrawal after just a week and, in a separate piece, that the withdrawal highlights fragile politics, EWN and Pretoria News report it exited after Moya unveiled her mayoral committee, and African Insider reports the coalition is cracking as the EFF walks away.",
         "Daily Maverick reports the EFF blames the ANC's attempt to 'control the city', IOL reports it accuses the ANC of a power grab, Jacaranda FM reports it accuses the ANC of seeking control, and Joburg ETC reports it quit over ANC 'conditions'.",
         "Inside Politic and Central News South Africa report the EFF has quit but keeps the deputy mayor post held by Omphile Maotwe, and Newsnote reports the EFF vows to operate as an independent party.",
         "The Citizen reports the ANC says it is hopeful the EFF will 'come back to their senses' and warns the deputy mayor post may be at risk, and in a separate piece examines what the withdrawal means for the EFF's future; the DA's Cilliers Brink says, in a statement carried by Politicsweb, that Tshwane residents deserve stability, not coalition chaos.",
@@ -12657,6 +12682,12 @@
           "h": "‘EFF withdrawal from Tshwane coalition highlights fragile politics’",
           "d": "2026-12-05",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjhpTHJCN1lPQUx2dlUzMjdaRWlfOXFOLTVlRGhYSGhycVVBS25lT0d3a3RvUzd2Z2JpR2dJOHVxczUwVzZRXzlzWE5YY0VfanZLOUc0bkVSVzF5X3NRLWRqd1FXcjZoREVtRDloZ183dnNmLUlZWlAxZmszc0NrZnRxNjA0Qy1qa21nUktRdXI3LU5ubDBYUERlNlF5RDZTRFE?oc=5"
+        },
+        {
+          "src": "Central News South Africa",
+          "h": "EFF Withdraws from Tshwane Coalition Just Days After New Administration Takes Office",
+          "d": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUUdjaFZMSWVobFZTOFl3WE1XYmZLZU1maGY5aHgzVkpLVkY0dU04VFM5dlFCNmdORHUteG9WRXpiN0NCSGdGX2hzcnQ3eWZaakhCXzl3TnNkS09KOEtHMUd5dGVaZzNZQ2pMUmdOOTdzR1psc2liZkNTN05MTHNzdWFJQS1fMWFmRVJGRmFOMFE5WngtZlQyNEdkb2MwTFBZUTBnaE5TOGtGNWdCX3NvbQ?oc=5"
         }
       ],
       "sec": [
@@ -14851,6 +14882,10 @@
     "a199365d99f1",
     "7a7ee6b7d982",
     "aee926ca1599",
-    "0ca9079b8c53"
+    "0ca9079b8c53",
+    "123eb7aad61c",
+    "4a6437b78b2f",
+    "d8ab6e30ef4d",
+    "efc4ebca5025"
   ]
 }
