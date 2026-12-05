@@ -1004,6 +1004,15 @@
       "org": "X",
       "beat": "analysis"
     },
+    "timcohen": {
+      "n": "Tim Cohen",
+      "o": "Financial Mail",
+      "img": "assets/journalists/tim-cohen.jpg",
+      "role": "Columnist, Financial Mail",
+      "group": "voice",
+      "org": "FM",
+      "beat": "analysis"
+    },
     "byron": {
       "n": "Byron Shepherd",
       "o": "MorningShot",
@@ -1988,6 +1997,17 @@
       "s": "Reacting on X late on 5 November to early results that put the DA ahead in Gauteng’s metros, Thembekwayo questioned whether ANC Johannesburg mayor Dada Morero would return, Briefly News reported.",
       "src": "Briefly News",
       "url": "https://briefly.co.za/entertainment/celebrities/258107-vusi-thembekwayo-reacts-ancs-dada-morero-losing-johannesburg-election-results/"
+    },
+    {
+      "id": "tc-rand",
+      "j": "timcohen",
+      "d": "2026-11-30",
+      "kind": "Analysis",
+      "place": "Gauteng metros",
+      "h": "Is the rand putting a price on Gauteng’s coalition deals?",
+      "s": "In the Financial Mail, Cohen asks how much of the rand’s November slide came from the coalition deals that kept the DA out of Johannesburg, Tshwane and Ekurhuleni. He notes the rand firmed straight after the vote and the serious selling came as the coalition arithmetic became clear, while a strong dollar and falling gold and platinum prices also weighed on it.",
+      "src": "Financial Mail",
+      "url": "https://fm.co.za/news-and-fox/2026-11-29-is-the-rand-putting-a-price-on-gauteng-s-coalition-deals/"
     },
     {
       "id": "pn-arrog",
@@ -4646,6 +4666,7 @@
         ]
       ],
       "items": [
+        "tc-rand",
         "vt-smwx",
         "vt-dada",
         "pn-vote",
@@ -6600,6 +6621,12 @@
       "n": "eNCA",
       "badge": "eNCA",
       "logo": "enca"
+    },
+    {
+      "k": "FM",
+      "n": "Financial Mail",
+      "badge": "FM",
+      "logo": "financialmail"
     },
     {
       "k": "SMWX",
