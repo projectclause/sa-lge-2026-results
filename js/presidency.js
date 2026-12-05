@@ -10,7 +10,7 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
   const LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   const day = (d) => { const [, m, dd] = d.split("-").map(Number); return `${dd} ${MON[m - 1]}`; };
   const longDay = (d) => { const [y, m, dd] = d.split("-").map(Number); return `${dd} ${LONG[m - 1]} ${y}`; };
-  const logo = (r) => (r.logo ? `<img class="pr-logo" src="assets/logos-sm/${esc(r.logo)}.png" alt="${esc(r.src)}" title="${esc(r.src)}">` : `<b class="pr-src">${esc(r.src)}</b>`);
+  const logo = (r) => ((r.logo || OLOGO_PR[r.src] || (window.PRAIL_LOGOS || {})[r.src]) ? `<img class="pr-logo" src="assets/logos-sm/${esc(r.logo || OLOGO_PR[r.src] || (window.PRAIL_LOGOS || {})[r.src])}.png" alt="${esc(r.src)}" title="${esc(r.src)}">` : `<b class="pr-src">${esc(r.src)}</b>`);
   // "today", "yesterday", "3 days ago" or "12 Nov" for a report date (dates are days, not times)
   const ago = (d) => { const t = new Date(d + "T12:00:00+02:00"), now = new Date(), n = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate())) / 864e5); return n <= 0 ? "today" : n === 1 ? "yesterday" : n < 7 ? `${n} days ago` : day(d); };
   // "2 hours ago", "yesterday", "3 days ago" for a timestamp
