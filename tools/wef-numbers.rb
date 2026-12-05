@@ -52,7 +52,7 @@ card(cards, "gdp") do
   s = imf("NGDP_RPCH").select { |y, _| y.between?(TODAY.year - 8, TODAY.year) }
   weo["gdp"] = s
   y, v = s.last
-  { "k" => "gdp", "h" => "GDP growth", "l" => "Real GDP growth", "v" => pct(v), "s" => "#{y}, IMF estimate · gold line: 3%",
+  { "k" => "gdp", "h" => "GDP growth", "l" => "Real GDP growth", "v" => pct(v), "s" => "#{y}, IMF estimate · red line: 3%",
     "src" => "IMF · Stats SA", "series" => s.map(&:last), "g" => "area", "tgt" => 3, "pitch" => "Pitch: above 3%" }
 end
 card(cards, "jobs") do
@@ -64,7 +64,7 @@ end
 card(cards, "cpi") do
   s = sarb("CPI1000F", (TODAY << 24).to_s)
   d, v = s.last
-  { "k" => "cpi", "h" => "Inflation", "l" => "CPI inflation", "v" => pct(v), "s" => "#{mon(d)} · gold line: 3% target", "src" => "Stats SA · SARB",
+  { "k" => "cpi", "h" => "Inflation", "l" => "CPI inflation", "v" => pct(v), "s" => "#{mon(d)} · red line: 3% target", "src" => "Stats SA · SARB",
     "series" => s.last(24).map(&:last), "g" => "area", "tgt" => 3 }
 end
 card(cards, "repo") do
@@ -94,7 +94,7 @@ card(cards, "debt") do
 end
 card(cards, "growth-target") do
   y, v = weo.fetch("gdp").last
-  { "k" => "growth-target", "h" => "Growth target", "l" => "Growth above 3%", "v" => pct(v), "s" => "#{y} growth, IMF estimate · gold line: 3%",
+  { "k" => "growth-target", "h" => "Growth target", "l" => "Growth above 3%", "v" => pct(v), "s" => "#{y} growth, IMF estimate · red line: 3%",
     "src" => "IMF · SAnews", "bar" => [[v / 4.0 * 100, 0].max, 100].min.round(1), "mark" => 75 }
 end
 

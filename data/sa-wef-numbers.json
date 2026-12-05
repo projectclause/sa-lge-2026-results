@@ -7,7 +7,7 @@
       "h": "GDP growth",
       "l": "Real GDP growth",
       "v": "1.0%",
-      "s": "2026, IMF estimate · gold line: 3%",
+      "s": "2026, IMF estimate · red line: 3%",
       "src": "IMF · Stats SA",
       "series": [
         1.6,
@@ -50,7 +50,7 @@
       "h": "Inflation",
       "l": "CPI inflation",
       "v": "5.2%",
-      "s": "Oct 2026 · gold line: 3% target",
+      "s": "Oct 2026 · red line: 3% target",
       "src": "Stats SA · SARB",
       "series": [
         3.0,
@@ -225,7 +225,7 @@
       "h": "Growth target",
       "l": "Growth above 3%",
       "v": "1.0%",
-      "s": "2026 growth, IMF estimate · gold line: 3%",
+      "s": "2026 growth, IMF estimate · red line: 3%",
       "src": "IMF · SAnews",
       "bar": 25.0,
       "mark": 75
