@@ -6,7 +6,8 @@
   "title": "Government of National Unity",
   "peopleTitle": "Key players",
   "info": "Preamble’s GNU tracker gathers reporting on South Africa’s Government of National Unity, the national coalition formed in 2024, from established news outlets in South Africa and around the world. Its key players are the cabinet ministers who serve in it, listed as on Parliament’s record of the national executive (2 December 2026), and former DA leader John Steenhuisen, now a deputy minister: DA ministers on blue, ANC ministers on yellow. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official government page.",
-  "beats": true
+  "beats": true,
+  "views_checked": "2026-12-05"
  },
  "people": [
   {
@@ -1123,6 +1124,100 @@
    "beat": "reporting"
   },
   {
+   "k": "yt-sizwe",
+   "n": "Sizwe Mpofu-Walsh",
+   "o": "SMWX",
+   "role": "Political commentator, host of SMWX",
+   "scope": "South Africa",
+   "n7": 2,
+   "last": "2026-12-04T11:13:00Z",
+   "arts": [
+    {
+     "h": "Will the GNU survive the current coalitions in metros?",
+     "src": "YouTube",
+     "t": "2026-12-04T11:13:00Z",
+     "url": "https://www.youtube.com/watch?v=kiQ1QDZTKu4",
+     "logo": "smwx"
+    },
+    {
+     "h": "Ramaphosa hits back at Hill-Lewis over GNU",
+     "src": "YouTube",
+     "t": "2026-12-03T16:30:00Z",
+     "url": "https://www.youtube.com/watch?v=WgKPjEMxFsk",
+     "logo": "smwx"
+    }
+   ],
+   "latest": {
+    "h": "Will the GNU survive the current coalitions in metros?",
+    "src": "YouTube",
+    "t": "2026-12-04T11:13:00Z",
+    "url": "https://www.youtube.com/watch?v=kiQ1QDZTKu4",
+    "logo": "smwx"
+   },
+   "logo": "smwx",
+   "img": "assets/journalists/sizwe-mpofu-walsh.jpg",
+   "beat": "yt",
+   "channel": "UCk_qa4ssROH8aUDbgQXE5dA",
+   "views7raw": 1005897,
+   "views7": "1.01M"
+  },
+  {
+   "k": "yt-mabaso",
+   "n": "Thomas Mabaso",
+   "o": "The 360 Experience",
+   "role": "Host, The 360 Experience (YouTube)",
+   "scope": "South Africa",
+   "beat": "yt",
+   "arts": [
+    {
+     "h": "DA Threatens to QUIT GNU, Ramaphosa Fires Back: “We Will Respond!”",
+     "src": "YouTube",
+     "t": "2026-12-03T12:00:00Z",
+     "url": "https://www.youtube.com/watch?v=dFqanuoE3Ek"
+    }
+   ],
+   "latest": {
+    "h": "DA Threatens to QUIT GNU, Ramaphosa Fires Back: “We Will Respond!”",
+    "src": "YouTube",
+    "t": "2026-12-03T12:00:00Z",
+    "url": "https://www.youtube.com/watch?v=dFqanuoE3Ek"
+   },
+   "last": "2026-12-03T12:00:00Z",
+   "n7": 1,
+   "img": "assets/journalists/thomas-mabaso.jpg",
+   "channel": "UCyYM-tRrBw781WWrkM1H1TA",
+   "views7raw": 337732,
+   "views7": "338K"
+  },
+  {
+   "k": "yt-petzer",
+   "n": "Willem Petzer",
+   "o": "Willem Petzer",
+   "role": "Commentator (YouTube)",
+   "scope": "South Africa",
+   "beat": "yt",
+   "arts": [
+    {
+     "h": "Geordin Hill-Lewis Says GNU Will Be Dissolved — What Happens to South Africa When It Collapses",
+     "src": "YouTube",
+     "t": "2026-12-02T12:00:00Z",
+     "url": "https://www.youtube.com/watch?v=T3CqCjBHnt4"
+    }
+   ],
+   "latest": {
+    "h": "Geordin Hill-Lewis Says GNU Will Be Dissolved — What Happens to South Africa When It Collapses",
+    "src": "YouTube",
+    "t": "2026-12-02T12:00:00Z",
+    "url": "https://www.youtube.com/watch?v=T3CqCjBHnt4"
+   },
+   "last": "2026-12-02T12:00:00Z",
+   "n7": 1,
+   "img": "assets/journalists/willem-petzer.jpg",
+   "channel": "UCL9XqdTB-blGd4_nW70youw",
+   "views7raw": 327672,
+   "views7": "328K"
+  },
+  {
    "k": "yt-makin",
    "n": "Gabriel Makin",
    "o": "The Common Sense",
@@ -1162,7 +1257,47 @@
    },
    "logo": "thecommonsense",
    "img": "assets/journalists/gabriel-makin.jpg",
-   "beat": "yt"
+   "beat": "yt",
+   "channel": "UCYMmtAnXXWMYxdkDZ-K7DRg",
+   "views7raw": 234011,
+   "views7": "234K"
+  },
+  {
+   "k": "yt-roux",
+   "n": "Riaan Roux",
+   "o": "The Riaan Roux Show",
+   "role": "Host, The Riaan Roux Show (YouTube)",
+   "scope": "South Africa",
+   "beat": "yt",
+   "arts": [
+    {
+     "h": "Ramaphosa vs Hill-Lewis: Who Runs Home Affairs If the DA Leaves the GNU?",
+     "src": "YouTube",
+     "t": "2026-12-04T12:00:00Z",
+     "url": "https://www.youtube.com/watch?v=Jyk4klI8cGY",
+     "logo": "riaanrouxshow"
+    },
+    {
+     "h": "The ANC Blames the DA. Is the GNU in Trouble?",
+     "src": "YouTube",
+     "t": "2026-11-11T12:00:00Z",
+     "url": "https://www.youtube.com/watch?v=D3RqYF_JclE",
+     "logo": "riaanrouxshow"
+    }
+   ],
+   "latest": {
+    "h": "Ramaphosa vs Hill-Lewis: Who Runs Home Affairs If the DA Leaves the GNU?",
+    "src": "YouTube",
+    "t": "2026-12-04T12:00:00Z",
+    "url": "https://www.youtube.com/watch?v=Jyk4klI8cGY"
+   },
+   "last": "2026-12-04T12:00:00Z",
+   "n7": 1,
+   "img": "assets/journalists/riaan-roux.jpg",
+   "logo": "riaanrouxshow",
+   "channel": "UCopQ5C8ikFE8lfmdogVJqgA",
+   "views7raw": 231564,
+   "views7": "232K"
   },
   {
    "k": "yt-sham",
@@ -1204,126 +1339,10 @@
    },
    "logo": "stateofthenation",
    "img": "assets/journalists/mike-sham.jpg",
-   "beat": "yt"
-  },
-  {
-   "k": "yt-roux",
-   "n": "Riaan Roux",
-   "o": "The Riaan Roux Show",
-   "role": "Host, The Riaan Roux Show (YouTube)",
-   "scope": "South Africa",
    "beat": "yt",
-   "arts": [
-    {
-     "h": "Ramaphosa vs Hill-Lewis: Who Runs Home Affairs If the DA Leaves the GNU?",
-     "src": "YouTube",
-     "t": "2026-12-04T12:00:00Z",
-     "url": "https://www.youtube.com/watch?v=Jyk4klI8cGY",
-     "logo": "riaanrouxshow"
-    },
-    {
-     "h": "The ANC Blames the DA. Is the GNU in Trouble?",
-     "src": "YouTube",
-     "t": "2026-11-11T12:00:00Z",
-     "url": "https://www.youtube.com/watch?v=D3RqYF_JclE",
-     "logo": "riaanrouxshow"
-    }
-   ],
-   "latest": {
-    "h": "Ramaphosa vs Hill-Lewis: Who Runs Home Affairs If the DA Leaves the GNU?",
-    "src": "YouTube",
-    "t": "2026-12-04T12:00:00Z",
-    "url": "https://www.youtube.com/watch?v=Jyk4klI8cGY"
-   },
-   "last": "2026-12-04T12:00:00Z",
-   "n7": 1,
-   "img": "assets/journalists/riaan-roux.jpg",
-   "logo": "riaanrouxshow"
-  },
-  {
-   "k": "yt-sizwe",
-   "n": "Sizwe Mpofu-Walsh",
-   "o": "SMWX",
-   "role": "Political commentator, host of SMWX",
-   "scope": "South Africa",
-   "n7": 2,
-   "last": "2026-12-04T11:13:00Z",
-   "arts": [
-    {
-     "h": "Will the GNU survive the current coalitions in metros?",
-     "src": "YouTube",
-     "t": "2026-12-04T11:13:00Z",
-     "url": "https://www.youtube.com/watch?v=kiQ1QDZTKu4",
-     "logo": "smwx"
-    },
-    {
-     "h": "Ramaphosa hits back at Hill-Lewis over GNU",
-     "src": "YouTube",
-     "t": "2026-12-03T16:30:00Z",
-     "url": "https://www.youtube.com/watch?v=WgKPjEMxFsk",
-     "logo": "smwx"
-    }
-   ],
-   "latest": {
-    "h": "Will the GNU survive the current coalitions in metros?",
-    "src": "YouTube",
-    "t": "2026-12-04T11:13:00Z",
-    "url": "https://www.youtube.com/watch?v=kiQ1QDZTKu4",
-    "logo": "smwx"
-   },
-   "logo": "smwx",
-   "img": "assets/journalists/sizwe-mpofu-walsh.jpg",
-   "beat": "yt"
-  },
-  {
-   "k": "yt-mabaso",
-   "n": "Thomas Mabaso",
-   "o": "The 360 Experience",
-   "role": "Host, The 360 Experience (YouTube)",
-   "scope": "South Africa",
-   "beat": "yt",
-   "arts": [
-    {
-     "h": "DA Threatens to QUIT GNU, Ramaphosa Fires Back: “We Will Respond!”",
-     "src": "YouTube",
-     "t": "2026-12-03T12:00:00Z",
-     "url": "https://www.youtube.com/watch?v=dFqanuoE3Ek"
-    }
-   ],
-   "latest": {
-    "h": "DA Threatens to QUIT GNU, Ramaphosa Fires Back: “We Will Respond!”",
-    "src": "YouTube",
-    "t": "2026-12-03T12:00:00Z",
-    "url": "https://www.youtube.com/watch?v=dFqanuoE3Ek"
-   },
-   "last": "2026-12-03T12:00:00Z",
-   "n7": 1,
-   "img": "assets/journalists/thomas-mabaso.jpg"
-  },
-  {
-   "k": "yt-petzer",
-   "n": "Willem Petzer",
-   "o": "Willem Petzer",
-   "role": "Commentator (YouTube)",
-   "scope": "South Africa",
-   "beat": "yt",
-   "arts": [
-    {
-     "h": "Geordin Hill-Lewis Says GNU Will Be Dissolved — What Happens to South Africa When It Collapses",
-     "src": "YouTube",
-     "t": "2026-12-02T12:00:00Z",
-     "url": "https://www.youtube.com/watch?v=T3CqCjBHnt4"
-    }
-   ],
-   "latest": {
-    "h": "Geordin Hill-Lewis Says GNU Will Be Dissolved — What Happens to South Africa When It Collapses",
-    "src": "YouTube",
-    "t": "2026-12-02T12:00:00Z",
-    "url": "https://www.youtube.com/watch?v=T3CqCjBHnt4"
-   },
-   "last": "2026-12-02T12:00:00Z",
-   "n7": 1,
-   "img": "assets/journalists/willem-petzer.jpg"
+   "channel": "UCMHEDVFW5sUeHr5KMIOHuyg",
+   "views7raw": 209041,
+   "views7": "209K"
   },
   {
    "k": "yt-stephanza",
@@ -1350,35 +1369,10 @@
    "last": "2026-12-01T12:00:00Z",
    "n7": 1,
    "img": "assets/journalists/stephanza.jpg",
-   "logo": "stephanza"
-  },
-  {
-   "k": "yt-masilela",
-   "n": "Thapelo “TJ” Masilela",
-   "o": "Palatable Politics",
-   "role": "Host, Palatable Politics",
-   "scope": "South Africa",
-   "n7": 0,
-   "last": "2026-11-25T11:00:00Z",
-   "arts": [
-    {
-     "h": "Coalition chaos in Gauteng?",
-     "src": "YouTube",
-     "t": "2026-11-25T11:00:00Z",
-     "url": "https://www.youtube.com/watch?v=gqKZhPWZ7-o",
-     "logo": "palatablepolitics"
-    }
-   ],
-   "latest": {
-    "h": "Coalition chaos in Gauteng?",
-    "src": "YouTube",
-    "t": "2026-11-25T11:00:00Z",
-    "url": "https://www.youtube.com/watch?v=gqKZhPWZ7-o",
-    "logo": "palatablepolitics"
-   },
-   "logo": "palatablepolitics",
-   "img": "assets/journalists/tj-masilela.jpg",
-   "beat": "yt"
+   "logo": "stephanza",
+   "channel": "UC3iw8WCtXidH9VetnXZS7-Q",
+   "views7raw": 184796,
+   "views7": "185K"
   },
   {
    "k": "yt-corder",
@@ -1406,7 +1400,41 @@
    },
    "logo": "threebeanies",
    "img": "assets/journalists/dan-corder.jpg",
-   "beat": "yt"
+   "beat": "yt",
+   "channel": "UCboT_OiT6Asv3M-pQBC3Z4Q",
+   "views7raw": 8795,
+   "views7": "9K"
+  },
+  {
+   "k": "yt-masilela",
+   "n": "Thapelo “TJ” Masilela",
+   "o": "Palatable Politics",
+   "role": "Host, Palatable Politics",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-25T11:00:00Z",
+   "arts": [
+    {
+     "h": "Coalition chaos in Gauteng?",
+     "src": "YouTube",
+     "t": "2026-11-25T11:00:00Z",
+     "url": "https://www.youtube.com/watch?v=gqKZhPWZ7-o",
+     "logo": "palatablepolitics"
+    }
+   ],
+   "latest": {
+    "h": "Coalition chaos in Gauteng?",
+    "src": "YouTube",
+    "t": "2026-11-25T11:00:00Z",
+    "url": "https://www.youtube.com/watch?v=gqKZhPWZ7-o",
+    "logo": "palatablepolitics"
+   },
+   "logo": "palatablepolitics",
+   "img": "assets/journalists/tj-masilela.jpg",
+   "beat": "yt",
+   "channel": "UCMCj_4yQBzA2yqBEEi4-3CQ",
+   "views7raw": 7239,
+   "views7": "7K"
   }
  ],
  "voices_note": "Journalists whose own articles on the Government of National Unity we found, newest first."
