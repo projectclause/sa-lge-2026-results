@@ -1,0 +1,1054 @@
+{
+ "note": "GNU: reporting on South Africa’s Government of National Unity. Headlines are each outlet’s own; summaries Preamble’s.",
+ "updated": "2026-12-05",
+ "page": {
+  "key": "gnu",
+  "title": "Government of National Unity",
+  "peopleTitle": "Key players",
+  "info": "Preamble’s GNU tracker gathers reporting on South Africa’s Government of National Unity, the national coalition formed in 2024, from established news outlets in South Africa and around the world. Its key players are the cabinet ministers who serve in it, listed as on Parliament’s record of the national executive (2 December 2026): DA ministers on blue, ANC ministers on yellow. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official government page."
+ },
+ "people": [
+  {
+   "k": "aucamp",
+   "n": "Willie Aucamp",
+   "role": "Minister of Agriculture · DA",
+   "short": "Agriculture",
+   "party": "DA",
+   "bg": "#dcebf9"
+  },
+  {
+   "k": "gwarube",
+   "n": "Siviwe Gwarube",
+   "role": "Minister of Basic Education · DA",
+   "short": "Basic Education",
+   "party": "DA",
+   "bg": "#dcebf9"
+  },
+  {
+   "k": "malatsi",
+   "n": "Solly Malatsi",
+   "role": "Minister of Communications and Digital Technologies · DA",
+   "short": "Communications",
+   "party": "DA",
+   "bg": "#dcebf9"
+  },
+  {
+   "k": "hlabisa",
+   "n": "Velenkosini Hlabisa",
+   "role": "Minister of Cooperative Governance and Traditional Affairs · IFP",
+   "short": "Cooperative Governance",
+   "party": "IFP",
+   "img": "assets/gnu/hlabisa.webp",
+   "bg": "#eef0f2"
+  },
+  {
+   "k": "groenewald",
+   "n": "Pieter Groenewald",
+   "role": "Minister of Correctional Services · FF Plus",
+   "short": "Correctional Services",
+   "party": "FF Plus",
+   "img": "assets/gnu/groenewald.webp",
+   "bg": "#eef0f2"
+  },
+  {
+   "k": "motshekga",
+   "n": "Angie Motshekga",
+   "role": "Minister of Defence and Military Veterans · ANC",
+   "short": "Defence",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "kramokgopa",
+   "n": "Kgosientsho Ramokgopa",
+   "role": "Minister of Electricity and Energy · ANC",
+   "short": "Electricity and Energy",
+   "party": "ANC",
+   "img": "assets/gnu/kramokgopa.webp",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "meth",
+   "n": "Nomakhosazana Meth",
+   "role": "Minister of Employment and Labour · ANC",
+   "short": "Employment and Labour",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "godongwana",
+   "n": "Enoch Godongwana",
+   "role": "Minister of Finance · ANC",
+   "short": "Finance",
+   "party": "ANC",
+   "img": "assets/gnu/godongwana.webp",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "maynier",
+   "n": "David Maynier",
+   "role": "Minister of Forestry, Fisheries and the Environment · DA",
+   "short": "Forestry",
+   "party": "DA",
+   "bg": "#dcebf9"
+  },
+  {
+   "k": "motsoaledi",
+   "n": "Aaron Motsoaledi",
+   "role": "Minister of Health · ANC",
+   "short": "Health",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "manamela",
+   "n": "Buti Manamela",
+   "role": "Minister of Higher Education · ANC",
+   "short": "Higher Education",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "schreiber",
+   "n": "Leon Schreiber",
+   "role": "Minister of Home Affairs · DA",
+   "short": "Home Affairs",
+   "party": "DA",
+   "bg": "#dcebf9"
+  },
+  {
+   "k": "simelane",
+   "n": "Thembi Simelane",
+   "role": "Minister of Human Settlements · ANC",
+   "short": "Human Settlements",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "lamola",
+   "n": "Ronald Lamola",
+   "role": "Minister of International Relations and Cooperation · ANC",
+   "short": "International Relations and Cooperation",
+   "party": "ANC",
+   "img": "assets/gnu/lamola.webp",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "kubayi",
+   "n": "Mmamoloko Kubayi",
+   "role": "Minister of Justice and Constitutional Development · ANC",
+   "short": "Justice",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "nyhontso",
+   "n": "Mzwanele Nyhontso",
+   "role": "Minister of Land Reform and Rural Development · PAC",
+   "short": "Land Reform and Rural Development",
+   "party": "PAC",
+   "bg": "#eef0f2"
+  },
+  {
+   "k": "mantashe",
+   "n": "Gwede Mantashe",
+   "role": "Minister of Mineral and Petroleum Resources · ANC",
+   "short": "Mineral and Petroleum Resources",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "mramokgopa",
+   "n": "Maropene Ramokgopa",
+   "role": "Minister of Planning, Monitoring and Evaluation · ANC",
+   "short": "Planning",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "cachalia",
+   "n": "Firoz Cachalia",
+   "role": "Acting Minister of Police · ANC",
+   "short": "Police (Acting)",
+   "party": "ANC",
+   "img": "assets/gnu/cachalia.webp",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "buthelezi",
+   "n": "Mzamo Buthelezi",
+   "role": "Minister of Public Service and Administration · IFP",
+   "short": "Public Service and Administration",
+   "party": "IFP",
+   "bg": "#eef0f2"
+  },
+  {
+   "k": "macpherson",
+   "n": "Dean Macpherson",
+   "role": "Minister of Public Works and Infrastructure · DA",
+   "short": "Public Works and Infrastructure",
+   "party": "DA",
+   "bg": "#dcebf9"
+  },
+  {
+   "k": "nzimande",
+   "n": "Blade Nzimande",
+   "role": "Minister of Science, Technology and Innovation · ANC",
+   "short": "Science",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "ndabeni",
+   "n": "Stella Ndabeni-Abrahams",
+   "role": "Minister of Small Business Development · ANC",
+   "short": "Small Business Development",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "pule",
+   "n": "Dina Pule",
+   "role": "Minister of Social Development · ANC",
+   "short": "Social Development",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "mckenzie",
+   "n": "Gayton McKenzie",
+   "role": "Minister of Sport, Arts and Culture · PA",
+   "short": "Sport",
+   "party": "PA",
+   "img": "assets/gnu/mckenzie.webp",
+   "bg": "#eef0f2"
+  },
+  {
+   "k": "delille",
+   "n": "Patricia de Lille",
+   "role": "Minister of Tourism · GOOD",
+   "short": "Tourism",
+   "party": "GOOD",
+   "img": "assets/gnu/delille.webp",
+   "bg": "#eef0f2"
+  },
+  {
+   "k": "tau",
+   "n": "Parks Tau",
+   "role": "Minister of Trade, Industry and Competition · ANC",
+   "short": "Trade",
+   "party": "ANC",
+   "img": "assets/gnu/tau.webp",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "creecy",
+   "n": "Barbara Creecy",
+   "role": "Minister of Transport · ANC",
+   "short": "Transport",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "ntshavheni",
+   "n": "Khumbudzo Ntshavheni",
+   "role": "Minister in the Presidency · ANC",
+   "short": "Presidency",
+   "party": "ANC",
+   "img": "assets/gnu/ntshavheni.webp",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "majodina",
+   "n": "Pemmy Majodina",
+   "role": "Minister of Water and Sanitation · ANC",
+   "short": "Water and Sanitation",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  },
+  {
+   "k": "chikunga",
+   "n": "Sindisiwe Chikunga",
+   "role": "Minister of Women, Youth and Persons with Disabilities · ANC",
+   "short": "Women",
+   "party": "ANC",
+   "bg": "#ffdd55"
+  }
+ ],
+ "reports": [
+  {
+   "id": "g1",
+   "d": "2026-12-05",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "h": "DA confused about its role within GNU: Ramaphosa",
+   "url": "https://elections.sabcnews.com/elections2026/election-news/article/da-confused-about-its-role-within-gnu-ramaphosa/",
+   "who": []
+  },
+  {
+   "id": "g2",
+   "d": "2026-12-05",
+   "scope": "South Africa",
+   "src": "eNCA",
+   "h": "‘The ground has shifted’ - Mckenzie slams DA’s GNU stance",
+   "url": "https://www.enca.com/news/ground-has-shifted-mckenzie-slams-das-gnu-stance",
+   "who": [
+    "mckenzie"
+   ]
+  },
+  {
+   "id": "g3",
+   "d": "2026-12-04",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "h": "What Ramaphosa thinks of DA’s GNU threat",
+   "url": "https://www.citizen.co.za/news/south-africa/politics/ramaphosa-fires-back-da-anc-wont-be-lame-ducks-over-gnu-threat/",
+   "who": []
+  },
+  {
+   "id": "g4",
+   "d": "2026-12-03",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "h": "ANC ready to respond to DA’s GNU decision, Ramaphosa says",
+   "url": "https://www.sabcnews.com/sabcnews/ramaphosa-says-anc-ready-to-respond-to-das-gnu-decision/",
+   "who": []
+  },
+  {
+   "id": "g5",
+   "d": "2026-12-03",
+   "scope": "South Africa",
+   "src": "eNCA",
+   "h": "Ramaphosa: ANC will not be held to ransom over GNU",
+   "url": "https://www.enca.com/news-top-stories-videos/ramaphosa-anc-will-not-be-held-ransom-over-gnu",
+   "who": []
+  },
+  {
+   "id": "g6",
+   "d": "2026-12-03",
+   "scope": "South Africa",
+   "src": "IOL",
+   "h": "Ramaphosa hits back at DA over threat to reconsider GNU participation",
+   "url": "https://iol.co.za/news/politics/2026-12-03-ramaphosa-hits-back-at-da-over-threat-to-reconsider-gnu-participation/",
+   "who": []
+  },
+  {
+   "id": "g7",
+   "d": "2026-12-03",
+   "scope": "South Africa",
+   "src": "News24",
+   "h": "‘We are not going to sit there like lame ducks’: Ramaphosa on DA’s threat to leave GNU",
+   "url": "https://www.news24.com/politics/we-are-not-going-to-sit-there-like-lame-ducks-ramaphosa-on-das-threat-to-leave-gnu-20261203-0644",
+   "who": []
+  },
+  {
+   "id": "g8",
+   "d": "2026-12-03",
+   "scope": "South Africa",
+   "src": "BusinessTech",
+   "h": "Ramaphosa ready to blame the DA for quitting the GNU after the ANC locked it out of local government coalitions",
+   "url": "https://businesstech.co.za/news/business-opinion/887629/ramaphosa-ready-to-blame-the-da-for-quitting-the-gnu-after-the-anc-locked-it-out-of-local-government-coalitions/",
+   "who": []
+  },
+  {
+   "id": "g9",
+   "d": "2026-12-02",
+   "scope": "South Africa",
+   "src": "Business Day",
+   "h": "RICHARD CALLAND | Will the GNU survive municipal coalition turmoil?",
+   "url": "https://www.businessday.co.za/opinion/2026-12-02-richard-calland-will-the-gnu-survive-municipal-coalition-turmoil/",
+   "who": []
+  },
+  {
+   "id": "g10",
+   "d": "2026-12-01",
+   "scope": "South Africa",
+   "src": "BusinessTech",
+   "h": "Geordin Hill-Lewis reveals four things the DA will look for to decide its future in the Government of National Unity",
+   "url": "https://businesstech.co.za/news/government/887107/geordin-hill-lewis-reveals-four-things-the-da-will-look-for-to-decide-its-future-in-the-government-of-national-unity/",
+   "who": []
+  },
+  {
+   "id": "g11",
+   "d": "2026-11-30",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "h": "‘Too important to abandon’: DA unlikely to quit GNU despite coalition tensions",
+   "url": "https://www.citizen.co.za/news/south-africa/politics/da-unlikely-to-quit-gnu-despite-coalition-tensions/",
+   "who": []
+  },
+  {
+   "id": "g12",
+   "d": "2026-11-30",
+   "scope": "South Africa",
+   "src": "Financial Mail",
+   "h": "Is the rand putting a price on Gauteng’s coalition deals?",
+   "url": "https://fm.co.za/news-and-fox/2026-11-29-is-the-rand-putting-a-price-on-gauteng-s-coalition-deals/",
+   "who": [
+    "godongwana"
+   ]
+  },
+  {
+   "id": "g13",
+   "d": "2026-11-29",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "h": "GNU’s future in the balance as ANC-DA relations hit the rocks",
+   "url": "https://www.dailymaverick.co.za/article/2026-11-29-gnus-future-in-the-balance-as-anc-da-relations-hit-the-rocks/",
+   "who": []
+  },
+  {
+   "id": "g14",
+   "d": "2026-11-29",
+   "scope": "South Africa",
+   "src": "IOL",
+   "h": "Hill-Lewis says DA will ‘carefully’ consider its future in GNU after Gauteng metro coalition losses",
+   "url": "https://iol.co.za/news/politics/2026-11-29-hill-lewis-says-da-will-carefully-consider-its-future-in-gnu-after-gauteng-metro-coalition-losses/",
+   "who": []
+  },
+  {
+   "id": "g15",
+   "d": "2026-11-29",
+   "scope": "South Africa",
+   "src": "Sunday Times",
+   "h": "DA to rethink GNU role after coalition snubs",
+   "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-da-to-rethink-gnu-role-after-coalition-snubs/",
+   "who": []
+  },
+  {
+   "id": "g16",
+   "d": "2026-11-28",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "h": "DA to reassess future in GNU amid ANC tensions: Hill-Lewis",
+   "url": "https://www.sabcnews.com/sabcnews/da-to-reassess-future-in-gnu-amid-anc-tensions-hill-lewis/",
+   "who": []
+  },
+  {
+   "id": "g17",
+   "d": "2026-11-24",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "h": "Mayoral vote in eThekwini delayed as parties horse-trade for KZN power",
+   "url": "https://www.dailymaverick.co.za/article/2026-11-24-mayoral-vote-in-ethekwini-delayed-as-parties-horse-trade-for-kzn-power/",
+   "who": [
+    "macpherson"
+   ]
+  },
+  {
+   "id": "g18",
+   "d": "2026-11-23",
+   "scope": "South Africa",
+   "src": "IOL",
+   "h": "‘Don’t threaten us’: ANC hits back at DA over GNU threats",
+   "url": "https://iol.co.za/lge2026/2026-11-23-dont-threaten-us-anc-hits-back-at-da-over-gnu-threats/",
+   "who": []
+  },
+  {
+   "id": "g19",
+   "d": "2026-11-19",
+   "scope": "International",
+   "src": "Bloomberg",
+   "h": "DA to remain part of unity government for now",
+   "url": "https://www.moneyweb.co.za/news/south-africa/da-to-remain-part-of-unity-government-for-now/",
+   "who": []
+  },
+  {
+   "id": "g20",
+   "d": "2026-11-18",
+   "scope": "International",
+   "src": "Reuters",
+   "h": "South African rand slips as dollar strength, local government uncertainties weigh",
+   "url": "https://www.cnbcafrica.com/2026/south-african-rand-slips-as-dollar-strength-local-government-uncertainties-weigh",
+   "who": []
+  },
+  {
+   "id": "g21",
+   "d": "2026-11-17",
+   "scope": "International",
+   "src": "Reuters",
+   "h": "South African rand at seven-month low as traders track coalition talks after local vote",
+   "url": "https://www.msn.com/en-us/money/economy/south-african-rand-at-seven-month-low-as-traders-track-coalition-talks-after-local-vote/ar-AA2hCb9n",
+   "who": []
+  },
+  {
+   "id": "g22",
+   "d": "2026-11-16",
+   "scope": "International",
+   "src": "Bloomberg",
+   "h": "South Africa’s rand is heading towards R17 against the US dollar",
+   "url": "https://dailyinvestor.com/finance/164944/south-africas-rand-is-heading-towards-r17-against-the-us-dollar/",
+   "who": []
+  },
+  {
+   "id": "g23",
+   "d": "2026-11-15",
+   "scope": "South Africa",
+   "src": "Sunday Times",
+   "h": "ANC plots life without DA: GNU on the line as coalition talks start",
+   "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-14-anc-plots-life-without-the-da-gnu-on-the-line-as-coalition-talks-start/",
+   "who": []
+  },
+  {
+   "id": "g24",
+   "d": "2026-11-13",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "h": "Gayton McKenzie Predicts DA Will Be Biggest Loser in 2026 Coalition Negotiations",
+   "url": "https://briefly.co.za/politics/258865-gayton-mckenzie-predicts-da-biggest-loser-2026-coalition-negotiations/",
+   "who": [
+    "mckenzie"
+   ]
+  },
+  {
+   "id": "g25",
+   "d": "2026-11-12",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "h": "ANC NEC to decide Gauteng coalition strategy as DA to meet ActionSA",
+   "url": "https://www.dailymaverick.co.za/article/2026-11-11-anc-nec-to-decide-gauteng-coalition-strategy-as-da-to-meet-actionsa/",
+   "who": [
+    "tau",
+    "godongwana",
+    "mantashe"
+   ]
+  },
+  {
+   "id": "g26",
+   "d": "2026-11-09",
+   "scope": "International",
+   "src": "Bloomberg",
+   "h": "ANC to review coalition ties after voting setback",
+   "url": "https://www.moneyweb.co.za/news/south-africa/anc-to-review-coalition-ties-after-voting-setback/",
+   "who": []
+  },
+  {
+   "id": "g27",
+   "d": "2026-10-15",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "h": "ANCYL calls for DA ministers to be removed from Cabinet",
+   "url": "https://elections.sabcnews.com/election-news/article/ancyl-calls-for-da-ministers-to-be-removed-from/",
+   "who": [
+    "aucamp",
+    "gwarube",
+    "malatsi",
+    "maynier",
+    "schreiber",
+    "macpherson"
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "ball",
+   "cat": "DA and the GNU",
+   "h": "Ramaphosa: the ball is in the DA’s court",
+   "dek": "President Cyril Ramaphosa said on Thursday, 3 December, that the DA is entitled to decide its own future in the Government of National Unity, but that the ANC will not “sit there like lame ducks”, outlets including SABC News, eNCA, IOL and News24 report.",
+   "brief": [
+    "SABC News, eNCA and IOL report he said “the ball is firmly in their court” and that the DA “must expect that we will respond”",
+    "In an SABC interview reported on 5 December, he said the DA may have “a bit of an identity crisis”, acting as both a governing partner and the opposition, and that he is not worried about the GNU’s stability",
+    "eNCA reports Sport, Arts and Culture Minister Gayton McKenzie, the Patriotic Alliance leader, called the DA’s threat to review its participation an “empty threat”, saying “the ground has shifted”",
+    "BusinessTech reports the DA has given no indication that it intends to withdraw"
+   ],
+   "r": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7",
+    "g8"
+   ]
+  },
+  {
+   "id": "review",
+   "cat": "DA review",
+   "h": "DA weighs its place in the GNU after being shut out of Gauteng’s metros",
+   "dek": "DA leader Geordin Hill-Lewis says the party will “carefully” consider whether to stay in the GNU after it was locked out of Johannesburg, Tshwane and Ekurhuleni despite winning the most votes in each, IOL, SABC News and the Sunday Times report.",
+   "brief": [
+    "IOL reports he said there was “no rush” and that the decision has “profound implications for the country, for the economy”",
+    "In a speech on 1 December, BusinessTech reports, he listed four signs the DA will watch for: racialised rhetoric, populist economic policy, isolationist foreign policy and capitulation to the politics of the ANC’s new local partners",
+    "The Citizen reports he said: “If the ANC is committed to the GNU principles, we’re in. If it engages revanchism, they can count us out”",
+    "IOL reports ANC spokesperson Mahlengi Bhengu said on 23 November: “We don’t take kindly to threats”",
+    "The Citizen reports analysts, including Unisa’s Dirk Kotzé, say the DA is unlikely to quit; in Business Day, Richard Calland writes it will probably stay for the time being"
+   ],
+   "r": [
+    "g9",
+    "g10",
+    "g11",
+    "g13",
+    "g14",
+    "g15",
+    "g16",
+    "g18"
+   ]
+  },
+  {
+   "id": "anc",
+   "cat": "ANC",
+   "h": "ANC weighs life without the DA",
+   "dek": "After its worst election result on 4 November, members of the ANC’s national executive committee pushed to treat the DA as a partner of last resort and to review the national partnership, Bloomberg and the Sunday Times report.",
+   "brief": [
+    "Bloomberg reported on 9 November that some NEC members would argue the tie-up with the DA cost the ANC votes",
+    "The Sunday Times reports most NEC members who spoke wanted the DA to be the “last resort” in coalition talks, with ActionSA the first preference",
+    "Daily Maverick reports the ANC’s coalition task team, led by secretary-general Fikile Mbalula, includes ministers Parks Tau, Enoch Godongwana and Gwede Mantashe",
+    "SABC News reported in October that the ANC Youth League called for DA ministers to be removed from Cabinet",
+    "Briefly News reports McKenzie predicted the DA would be shut out of the Gauteng metros but was unlikely to leave the GNU"
+   ],
+   "r": [
+    "g23",
+    "g24",
+    "g25",
+    "g26",
+    "g27",
+    "g17"
+   ]
+  },
+  {
+   "id": "rand",
+   "cat": "Markets",
+   "h": "Rand slides as investors watch the GNU",
+   "dek": "The rand fell to its weakest level in months in November as investors watched coalition talks that raised questions about the GNU’s stability, Reuters and Bloomberg report.",
+   "brief": [
+    "Reuters reports the rand traded at 17.15 to the dollar on 18 November; PSG’s Johann Els said dollar strength was the main cause, with GNU concerns secondary",
+    "Bloomberg reported on 19 November that Hill-Lewis said leaving the GNU “isn’t ever off the table”",
+    "Financial Mail reports the rand was down 3.8% for November when S&P lifted South Africa’s foreign-currency rating to BB+"
+   ],
+   "r": [
+    "g12",
+    "g19",
+    "g20",
+    "g21",
+    "g22"
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "k": "tshangela",
+   "n": "Lebo Tshangela",
+   "o": "SABC News",
+   "role": "Journalist, SABC News",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-05T05:12:00Z",
+   "arts": [
+    {
+     "h": "DA confused about its role within GNU: Ramaphosa",
+     "src": "SABC News",
+     "t": "2026-12-05T05:12:00Z",
+     "url": "https://elections.sabcnews.com/elections2026/election-news/article/da-confused-about-its-role-within-gnu-ramaphosa/"
+    }
+   ],
+   "latest": {
+    "h": "DA confused about its role within GNU: Ramaphosa",
+    "src": "SABC News",
+    "t": "2026-12-05T05:12:00Z",
+    "url": "https://elections.sabcnews.com/elections2026/election-news/article/da-confused-about-its-role-within-gnu-ramaphosa/"
+   },
+   "logo": "sabcnews"
+  },
+  {
+   "k": "patel",
+   "n": "Faizel Patel",
+   "o": "The Citizen",
+   "role": "Senior journalist, The Citizen",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-04T02:30:38Z",
+   "arts": [
+    {
+     "h": "What Ramaphosa thinks of DA’s GNU threat",
+     "src": "The Citizen",
+     "t": "2026-12-04T02:30:38Z",
+     "url": "https://www.citizen.co.za/news/south-africa/politics/ramaphosa-fires-back-da-anc-wont-be-lame-ducks-over-gnu-threat/"
+    }
+   ],
+   "latest": {
+    "h": "What Ramaphosa thinks of DA’s GNU threat",
+    "src": "The Citizen",
+    "t": "2026-12-04T02:30:38Z",
+    "url": "https://www.citizen.co.za/news/south-africa/politics/ramaphosa-fires-back-da-anc-wont-be-lame-ducks-over-gnu-threat/"
+   },
+   "logo": "citizen"
+  },
+  {
+   "k": "majadibodu",
+   "n": "Simon Majadibodu",
+   "o": "IOL",
+   "role": "Journalist, IOL",
+   "scope": "South Africa",
+   "n7": 3,
+   "last": "2026-12-03T13:00:00Z",
+   "arts": [
+    {
+     "h": "Ramaphosa responds as DA weighs future in GNU",
+     "src": "IOL",
+     "t": "2026-12-03T13:00:00Z",
+     "url": "https://iol.co.za/mercury/news/2026-12-03-ramaphosa-responds-as-da-weighs-future-in-gnu/"
+    },
+    {
+     "h": "Ramaphosa hits back at DA over threat to reconsider GNU participation",
+     "src": "IOL",
+     "t": "2026-12-03T10:49:17Z",
+     "url": "https://iol.co.za/news/politics/2026-12-03-ramaphosa-hits-back-at-da-over-threat-to-reconsider-gnu-participation/"
+    },
+    {
+     "h": "Hill-Lewis says DA will ‘carefully’ consider its future in GNU after Gauteng metro coalition losses",
+     "src": "IOL",
+     "t": "2026-11-29T08:39:00Z",
+     "url": "https://iol.co.za/news/politics/2026-11-29-hill-lewis-says-da-will-carefully-consider-its-future-in-gnu-after-gauteng-metro-coalition-losses/"
+    }
+   ],
+   "latest": {
+    "h": "Ramaphosa responds as DA weighs future in GNU",
+    "src": "IOL",
+    "t": "2026-12-03T13:00:00Z",
+    "url": "https://iol.co.za/mercury/news/2026-12-03-ramaphosa-responds-as-da-weighs-future-in-gnu/"
+   },
+   "logo": "iol"
+  },
+  {
+   "k": "sibiya",
+   "n": "Bongani Sibiya",
+   "o": "SABC News",
+   "role": "Journalist, SABC News",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-03T09:12:55Z",
+   "arts": [
+    {
+     "h": "ANC ready to respond to DA’s GNU decision, Ramaphosa says",
+     "src": "SABC News",
+     "t": "2026-12-03T09:12:55Z",
+     "url": "https://www.sabcnews.com/sabcnews/ramaphosa-says-anc-ready-to-respond-to-das-gnu-decision/"
+    }
+   ],
+   "latest": {
+    "h": "ANC ready to respond to DA’s GNU decision, Ramaphosa says",
+    "src": "SABC News",
+    "t": "2026-12-03T09:12:55Z",
+    "url": "https://www.sabcnews.com/sabcnews/ramaphosa-says-anc-ready-to-respond-to-das-gnu-decision/"
+   },
+   "logo": "sabcnews"
+  },
+  {
+   "k": "calland",
+   "n": "Richard Calland",
+   "o": "BD",
+   "role": "Columnist, Business Day",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-02T03:00:00Z",
+   "arts": [
+    {
+     "h": "RICHARD CALLAND | Will the GNU survive municipal coalition turmoil?",
+     "src": "Business Day",
+     "t": "2026-12-02T03:00:00Z",
+     "url": "https://www.businessday.co.za/opinion/2026-12-02-richard-calland-will-the-gnu-survive-municipal-coalition-turmoil/"
+    }
+   ],
+   "latest": {
+    "h": "RICHARD CALLAND | Will the GNU survive municipal coalition turmoil?",
+    "src": "Business Day",
+    "t": "2026-12-02T03:00:00Z",
+    "url": "https://www.businessday.co.za/opinion/2026-12-02-richard-calland-will-the-gnu-survive-municipal-coalition-turmoil/"
+   },
+   "logo": "businessday"
+  },
+  {
+   "k": "cohen",
+   "n": "Tim Cohen",
+   "o": "Financial Mail",
+   "role": "Columnist, Financial Mail",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-11-30T22:04:00Z",
+   "arts": [
+    {
+     "h": "Is the rand putting a price on Gauteng’s coalition deals?",
+     "src": "Financial Mail",
+     "t": "2026-11-30T22:04:00Z",
+     "url": "https://fm.co.za/news-and-fox/2026-11-29-is-the-rand-putting-a-price-on-gauteng-s-coalition-deals/"
+    }
+   ],
+   "latest": {
+    "h": "Is the rand putting a price on Gauteng’s coalition deals?",
+    "src": "Financial Mail",
+    "t": "2026-11-30T22:04:00Z",
+    "url": "https://fm.co.za/news-and-fox/2026-11-29-is-the-rand-putting-a-price-on-gauteng-s-coalition-deals/"
+   }
+  },
+  {
+   "k": "naki",
+   "n": "Eric Mthobeli Naki",
+   "o": "The Citizen",
+   "role": "Political editor, The Citizen",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-11-30T05:30:00Z",
+   "arts": [
+    {
+     "h": "‘Too important to abandon’: DA unlikely to quit GNU despite coalition tensions",
+     "src": "The Citizen",
+     "t": "2026-11-30T05:30:00Z",
+     "url": "https://www.citizen.co.za/news/south-africa/politics/da-unlikely-to-quit-gnu-despite-coalition-tensions/"
+    }
+   ],
+   "latest": {
+    "h": "‘Too important to abandon’: DA unlikely to quit GNU despite coalition tensions",
+    "src": "The Citizen",
+    "t": "2026-11-30T05:30:00Z",
+    "url": "https://www.citizen.co.za/news/south-africa/politics/da-unlikely-to-quit-gnu-despite-coalition-tensions/"
+   },
+   "logo": "citizen"
+  },
+  {
+   "k": "lsimelane",
+   "n": "Lunga Simelane",
+   "o": "Daily Maverick",
+   "role": "Journalist, Daily Maverick",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-11-29T07:56:00Z",
+   "arts": [
+    {
+     "h": "GNU’s future in the balance as ANC-DA relations hit the rocks",
+     "src": "Daily Maverick",
+     "t": "2026-11-29T07:56:00Z",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-29-gnus-future-in-the-balance-as-anc-da-relations-hit-the-rocks/"
+    },
+    {
+     "h": "ANC NEC to decide Gauteng coalition strategy as DA to meet ActionSA",
+     "src": "Daily Maverick",
+     "t": "2026-11-11T22:00:00Z",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-11-anc-nec-to-decide-gauteng-coalition-strategy-as-da-to-meet-actionsa/"
+    }
+   ],
+   "latest": {
+    "h": "GNU’s future in the balance as ANC-DA relations hit the rocks",
+    "src": "Daily Maverick",
+    "t": "2026-11-29T07:56:00Z",
+    "url": "https://www.dailymaverick.co.za/article/2026-11-29-gnus-future-in-the-balance-as-anc-da-relations-hit-the-rocks/"
+   },
+   "img": "assets/journalists/lunga-simelane.jpg",
+   "logo": "dailymaverick"
+  },
+  {
+   "k": "mashishi",
+   "n": "Naledi Mashishi",
+   "o": "Daily Maverick",
+   "role": "Journalist, Daily Maverick",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-11-29T07:56:00Z",
+   "arts": [
+    {
+     "h": "GNU’s future in the balance as ANC-DA relations hit the rocks",
+     "src": "Daily Maverick",
+     "t": "2026-11-29T07:56:00Z",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-29-gnus-future-in-the-balance-as-anc-da-relations-hit-the-rocks/"
+    }
+   ],
+   "latest": {
+    "h": "GNU’s future in the balance as ANC-DA relations hit the rocks",
+    "src": "Daily Maverick",
+    "t": "2026-11-29T07:56:00Z",
+    "url": "https://www.dailymaverick.co.za/article/2026-11-29-gnus-future-in-the-balance-as-anc-da-relations-hit-the-rocks/"
+   },
+   "logo": "dailymaverick"
+  },
+  {
+   "k": "mokone",
+   "n": "Thabo Mokone",
+   "o": "Sunday Times",
+   "role": "Parliamentary editor, Sunday Times",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-11-28T22:00:00Z",
+   "arts": [
+    {
+     "h": "DA to rethink GNU role after coalition snubs",
+     "src": "Sunday Times",
+     "t": "2026-11-28T22:00:00Z",
+     "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-da-to-rethink-gnu-role-after-coalition-snubs/"
+    },
+    {
+     "h": "ANC plots life without DA: GNU on the line as coalition talks start",
+     "src": "Sunday Times",
+     "t": "2026-11-14T22:00:00Z",
+     "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-14-anc-plots-life-without-the-da-gnu-on-the-line-as-coalition-talks-start/"
+    }
+   ],
+   "latest": {
+    "h": "DA to rethink GNU role after coalition snubs",
+    "src": "Sunday Times",
+    "t": "2026-11-28T22:00:00Z",
+    "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-da-to-rethink-gnu-role-after-coalition-snubs/"
+   },
+   "logo": "sundaytimes"
+  },
+  {
+   "k": "arde",
+   "n": "Greg Ardé",
+   "o": "Daily Maverick",
+   "role": "Journalist, Daily Maverick",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-24T21:05:00Z",
+   "arts": [
+    {
+     "h": "Mayoral vote in eThekwini delayed as parties horse-trade for KZN power",
+     "src": "Daily Maverick",
+     "t": "2026-11-24T21:05:00Z",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-24-mayoral-vote-in-ethekwini-delayed-as-parties-horse-trade-for-kzn-power/"
+    }
+   ],
+   "latest": {
+    "h": "Mayoral vote in eThekwini delayed as parties horse-trade for KZN power",
+    "src": "Daily Maverick",
+    "t": "2026-11-24T21:05:00Z",
+    "url": "https://www.dailymaverick.co.za/article/2026-11-24-mayoral-vote-in-ethekwini-delayed-as-parties-horse-trade-for-kzn-power/"
+   },
+   "logo": "dailymaverick"
+  },
+  {
+   "k": "moichela",
+   "n": "Kamogelo Moichela",
+   "o": "IOL",
+   "role": "Journalist, IOL",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-23T11:39:00Z",
+   "arts": [
+    {
+     "h": "‘Don’t threaten us’: ANC hits back at DA over GNU threats",
+     "src": "IOL",
+     "t": "2026-11-23T11:39:00Z",
+     "url": "https://iol.co.za/lge2026/2026-11-23-dont-threaten-us-anc-hits-back-at-da-over-gnu-threats/"
+    }
+   ],
+   "latest": {
+    "h": "‘Don’t threaten us’: ANC hits back at DA over GNU threats",
+    "src": "IOL",
+    "t": "2026-11-23T11:39:00Z",
+    "url": "https://iol.co.za/lge2026/2026-11-23-dont-threaten-us-anc-hits-back-at-da-over-gnu-threats/"
+   },
+   "img": "assets/journalists/kamogelo-moichela.jpg",
+   "logo": "iol"
+  },
+  {
+   "k": "cele",
+   "n": "S’thembile Cele",
+   "o": "Bloomberg",
+   "role": "Reporter, Bloomberg",
+   "scope": "International",
+   "n7": 0,
+   "last": "2026-11-19T10:55:27Z",
+   "arts": [
+    {
+     "h": "DA to remain part of unity government for now",
+     "src": "Bloomberg",
+     "t": "2026-11-19T10:55:27Z",
+     "url": "https://www.moneyweb.co.za/news/south-africa/da-to-remain-part-of-unity-government-for-now/"
+    },
+    {
+     "h": "ANC to review coalition ties after voting setback",
+     "src": "Bloomberg",
+     "t": "2026-11-09T13:14:49Z",
+     "url": "https://www.moneyweb.co.za/news/south-africa/anc-to-review-coalition-ties-after-voting-setback/"
+    }
+   ],
+   "latest": {
+    "h": "DA to remain part of unity government for now",
+    "src": "Bloomberg",
+    "t": "2026-11-19T10:55:27Z",
+    "url": "https://www.moneyweb.co.za/news/south-africa/da-to-remain-part-of-unity-government-for-now/"
+   },
+   "img": "assets/journalists/sthembile-cele.jpg",
+   "logo": "bloomberg"
+  },
+  {
+   "k": "timsina",
+   "n": "Nilutpal Timsina",
+   "o": "Reuters",
+   "role": "Reporter, Reuters",
+   "scope": "International",
+   "n7": 0,
+   "last": "2026-11-18T13:58:29Z",
+   "arts": [
+    {
+     "h": "South African rand slips as dollar strength, local government uncertainties weigh",
+     "src": "Reuters",
+     "t": "2026-11-18T13:58:29Z",
+     "url": "https://www.cnbcafrica.com/2026/south-african-rand-slips-as-dollar-strength-local-government-uncertainties-weigh"
+    },
+    {
+     "h": "South African rand at seven-month low as traders track coalition talks after local vote",
+     "src": "Reuters",
+     "t": "2026-11-17T11:12:22Z",
+     "url": "https://www.msn.com/en-us/money/economy/south-african-rand-at-seven-month-low-as-traders-track-coalition-talks-after-local-vote/ar-AA2hCb9n"
+    }
+   ],
+   "latest": {
+    "h": "South African rand slips as dollar strength, local government uncertainties weigh",
+    "src": "Reuters",
+    "t": "2026-11-18T13:58:29Z",
+    "url": "https://www.cnbcafrica.com/2026/south-african-rand-slips-as-dollar-strength-local-government-uncertainties-weigh"
+   },
+   "logo": "reuters"
+  },
+  {
+   "k": "tandwa",
+   "n": "Lizeka Tandwa",
+   "o": "Sunday Times",
+   "role": "Journalist, Sunday Times",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-14T22:00:00Z",
+   "arts": [
+    {
+     "h": "ANC plots life without DA: GNU on the line as coalition talks start",
+     "src": "Sunday Times",
+     "t": "2026-11-14T22:00:00Z",
+     "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-14-anc-plots-life-without-the-da-gnu-on-the-line-as-coalition-talks-start/"
+    }
+   ],
+   "latest": {
+    "h": "ANC plots life without DA: GNU on the line as coalition talks start",
+    "src": "Sunday Times",
+    "t": "2026-11-14T22:00:00Z",
+    "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-14-anc-plots-life-without-the-da-gnu-on-the-line-as-coalition-talks-start/"
+   },
+   "img": "assets/journalists/lizeka-tandwa.jpg",
+   "logo": "sundaytimes"
+  },
+  {
+   "k": "butale",
+   "n": "Mbalenhle Butale",
+   "o": "Briefly News",
+   "role": "Journalist, Briefly News",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-13T08:57:47Z",
+   "arts": [
+    {
+     "h": "Gayton McKenzie Predicts DA Will Be Biggest Loser in 2026 Coalition Negotiations",
+     "src": "Briefly News",
+     "t": "2026-11-13T08:57:47Z",
+     "url": "https://briefly.co.za/politics/258865-gayton-mckenzie-predicts-da-biggest-loser-2026-coalition-negotiations/"
+    }
+   ],
+   "latest": {
+    "h": "Gayton McKenzie Predicts DA Will Be Biggest Loser in 2026 Coalition Negotiations",
+    "src": "Briefly News",
+    "t": "2026-11-13T08:57:47Z",
+    "url": "https://briefly.co.za/politics/258865-gayton-mckenzie-predicts-da-biggest-loser-2026-coalition-negotiations/"
+   },
+   "logo": "briefly"
+  }
+ ],
+ "voices_note": "Journalists whose own articles on the Government of National Unity we found, newest first."
+}

@@ -218,3 +218,5 @@
 .pr-more[open] .pr-more-c { display: inline; }
 .pr-more > .pr-cov { margin-top: 0; }
 @media (hover: hover) { .pr-more > summary:hover { background: var(--text); color: #fff; } }
+/* GNU tracker: ministers' photos are already black and white; keep the party background (DA blue, ANC yellow) in colour */
+.pr-gnu .pr-ring img, .pr-gnu .pr-pan > img { filter: none; }

@@ -61,7 +61,7 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
       const [lead, ...rest] = stories;
       // Key people and former presidents: the shared row of faces with a profile panel (js/people-rail.js)
       const when = (r) => { const t = r.t || r.d; return t.length > 10 ? agoT(t) : ago(t); };
-      const people = window.PRail((D.people || [P, D.deputy, D.minister]).filter(Boolean).map((x) => ({ ...x, rs: reps.filter((r) => (r.who || []).includes(x.k)) })), { title: "Key people", list: covL, when });
+      const people = window.PRail((D.people || [P, D.deputy, D.minister]).filter(Boolean).map((x) => ({ ...x, rs: reps.filter((r) => (r.who || []).includes(x.k)) })), { title: (D.page && D.page.peopleTitle) || "Key people", label: (D.page && D.page.peopleTitle) || "Key people", list: covL, when });
       const former = window.PRail((D.former || []).map((x) => ({ ...x, role: x.role + (x.note ? ` · ${x.note}` : ""), short: x.role.split(" of ")[0], rs: (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) })) })), { title: "Former presidents", list: covL, when, unit: "article", label: "Former presidents" });
       root.innerHTML = `
         <header class="pl-ed pr-ed">
@@ -74,7 +74,7 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
           <h2>${esc(lead.h)}</h2>
           <p class="pl-dek">${esc(lead.dek)}</p>
           <section class="pl-brief"><h2>In brief</h2>${brief(lead)}</section>
-          ${D.page ? (() => { const id = "wef-" + lead.id, pg = (location.pathname.split("/").pop() || "sa-wef.html"); return `<div class="ls-bar ls-lead" data-id="${esc(id)}" data-url="https://preamble.co.za/${esc(pg)}" data-text="${esc([lead.h, lead.dek, (lead.brief || []).length ? "In brief. " + lead.brief.map((b) => (/[.!?…’'"]$/.test(b) ? b : b + ".")).join(" ") : ""].filter(Boolean).join(" \n"))}"><button type="button" class="sv-btn ls-ic" data-id="${esc(id)}" data-h="${esc(lead.h)}" data-cat="${esc(D.page.title)}" data-href="${esc(pg)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span></span></button></div>`; })() : ""}
+          ${D.page ? (() => { const id = (D.page.key || "wef") + "-" + lead.id, pg = (location.pathname.split("/").pop() || "sa-wef.html"); return `<div class="ls-bar ls-lead" data-id="${esc(id)}" data-url="https://preamble.co.za/${esc(pg)}" data-text="${esc([lead.h, lead.dek, (lead.brief || []).length ? "In brief. " + lead.brief.map((b) => (/[.!?…’'"]$/.test(b) ? b : b + ".")).join(" ") : ""].filter(Boolean).join(" \n"))}"><button type="button" class="sv-btn ls-ic" data-id="${esc(id)}" data-h="${esc(lead.h)}" data-cat="${esc(D.page.title)}" data-href="${esc(pg)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span></span></button></div>`; })() : ""}
           ${people}${former}
           <h3 class="pl-sh pr-sh">Coverage</h3>${cov(lead.rs, 3)}
         </article>` : `${people}${former}<p class="po-note">No reports in this view yet.</p>`}
