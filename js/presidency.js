@@ -43,9 +43,12 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
       if (D.page && s === "all" && V.length) {
         const none = (w) => `<p class="mk-vnone">No ${w} articles from the voices we follow yet.</p>`;
         const grid = (l) => l.length ? `<div class="pr-vgrid">${l.map(vcard).join("")}</div>` : "";
+        // GNU: South African voices under Analysis & commentary | Reporting | Public Broadcaster tabs, as on the Mayors Tracker
+        const beats = (l) => { const T = [["analysis", "Analysis &amp; commentary"], ["reporting", "Reporting"], ["pb", "Public Broadcaster"]].map(([k, t]) => [k, t, l.filter((v) => (v.beat || "reporting") === k)]).filter((t) => t[2].length);
+          return `<div class="pl-vtabs" role="tablist">${T.map(([k, t, vs], i) => `<button type="button" role="tab" data-beat="${k}" aria-selected="${i === 0}">${t} <i>${vs.length}</i></button>`).join("")}</div>${T.map(([k, , vs], i) => `<div class="pl-beat mk-beat" data-beat="${k}"${i ? " hidden" : ""}>${grid(vs)}</div>`).join("")}`; };
         return `<section class="pl-sec pr-voices mk-voices"><h3 class="pl-sh">Voices</h3>
           <div class="mk-sc" role="tablist" aria-label="Voices"><button type="button" role="tab" data-sc="sa" aria-selected="true">South Africa <i>${sa.length}</i></button><button type="button" role="tab" data-sc="intl" aria-selected="false">International <i>${intl.length}</i></button></div>
-          <div class="mk-scp" data-sc="sa">${grid(sa) || none("South African")}</div><div class="mk-scp" data-sc="intl" hidden>${grid(intl) || none("international")}</div></section>`;
+          <div class="mk-scp" data-sc="sa">${(D.page.beats && sa.length) ? beats(sa) : (grid(sa) || none("South African"))}</div><div class="mk-scp" data-sc="intl" hidden>${grid(intl) || none("international")}</div></section>`;
       }
       return (s !== "intl" ? vgroup("Voices · South Africa", sa) : "") + (s !== "sa" ? vgroup("Voices · International", intl) : "");
     };
@@ -88,6 +91,8 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
     root.addEventListener("click", (e) => {
       const sc = e.target.closest(".mk-sc button");
       if (sc) { const sec = sc.closest(".mk-voices"); sec.querySelectorAll(".mk-sc button").forEach((x) => x.setAttribute("aria-selected", String(x === sc))); sec.querySelectorAll(".mk-scp").forEach((x) => (x.hidden = x.dataset.sc !== sc.dataset.sc)); return; }
+      const tb = e.target.closest(".pl-vtabs button");
+      if (tb) { const sec = tb.closest(".mk-scp"); sec.querySelectorAll(".pl-vtabs button").forEach((x) => x.setAttribute("aria-selected", String(x === tb))); sec.querySelectorAll(".mk-beat").forEach((x) => { x.hidden = x.dataset.beat !== tb.dataset.beat; }); return; }
       const b = e.target.closest(".pr-vbtn"); if (!b) return;
       const sec = b.closest(".pr-voices"), open = sec.classList.toggle("pr-vall"), n = sec.querySelectorAll(".pr-vmore").length;
       b.setAttribute("aria-expanded", open); b.textContent = open ? "Show fewer" : `Show ${n} more`;
