@@ -103,6 +103,6 @@ old = OLD["cards"].to_h { |c| [c["k"], c] }
 list = order.map { |k| cards[k] || old[k] }.compact
 abort "no figures fetched; keeping #{OUT}" if cards.empty?
 out = { "note" => "Written by tools/wef-numbers.rb from the SARB web API, the IMF DataMapper and the World Bank API. Do not edit by hand.",
-        "updated" => TODAY.to_s, "cards" => list }
+        "updated" => (list == OLD["cards"] && OLD["updated"]) || TODAY.to_s, "cards" => list } # date moves only when a figure does
 File.write(OUT, JSON.pretty_generate(out) + "\n")
 puts "#{list.size} cards (#{cards.size} fetched now)"
