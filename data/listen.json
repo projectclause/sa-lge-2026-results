@@ -58,10 +58,10 @@
     },
     "eff-quits-tshwane": {
       "file": "audio/eff-quits-tshwane.mp3",
-      "sec": 108,
-      "hash": "3ef581022b8e",
-      "chars": 1521,
-      "at": "2026-12-04T18:11:26Z"
+      "sec": 120,
+      "hash": "529d3ab3c37b",
+      "chars": 1717,
+      "at": "2026-12-05T07:23:47Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
@@ -79,10 +79,10 @@
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
-      "sec": 148,
-      "hash": "bd18dee5b3b5",
-      "chars": 2207,
-      "at": "2026-12-04T11:10:29Z"
+      "sec": 149,
+      "hash": "52e0e17ccf50",
+      "chars": 2217,
+      "at": "2026-12-05T01:35:20Z"
     },
     "gnu": {
       "file": "audio/gnu.mp3",
@@ -219,10 +219,10 @@
     },
     "tshwane-mayoral-committee": {
       "file": "audio/tshwane-mayoral-committee.mp3",
-      "sec": 160,
-      "hash": "009f28fc2fbd",
-      "chars": 2303,
-      "at": "2026-12-04T22:02:52Z"
+      "sec": 165,
+      "hash": "88a8ec8c82db",
+      "chars": 2374,
+      "at": "2026-12-05T06:11:03Z"
     },
     "western-cape": {
       "file": "audio/western-cape.mp3",
@@ -233,7 +233,7 @@
     }
   },
   "month": "2026-12",
-  "used": 155522,
+  "used": 161830,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
