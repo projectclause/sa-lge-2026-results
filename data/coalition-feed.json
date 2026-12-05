@@ -993,6 +993,15 @@
       "org": "X",
       "beat": "analysis"
     },
+    "vusi": {
+      "n": "Vusi Thembekwayo",
+      "o": "X",
+      "img": "assets/journalists/vusi-thembekwayo.jpg",
+      "role": "Entrepreneur, investor and author",
+      "group": "voice",
+      "org": "X",
+      "beat": "analysis"
+    },
     "byron": {
       "n": "Byron Shepherd",
       "o": "MorningShot",
@@ -1955,6 +1964,28 @@
       "s": "On X on 4 December, Cabanac posted that “Kim Kardashian marriages last longer than black unity coalitions in South Africa” and, the same day, “I see black unity is working out.”",
       "src": "X",
       "url": "https://x.com/RomanCabanac"
+    },
+    {
+      "id": "vt-smwx",
+      "j": "vusi",
+      "d": "2026-12-01",
+      "kind": "Interview",
+      "place": "City of Johannesburg",
+      "h": "On SMWX, Thembekwayo unpacks the DA’s exclusion from the Johannesburg government",
+      "s": "Speaking to Sizwe Mpofu-Walsh on SMWX, Thembekwayo discussed the DA failing to get into a coalition to govern Johannesburg. As summarised by Herman Mashaba on X, he said no party should have felt entitled in negotiations since none had won a majority, and that coalitions require effort, mutual respect and a willingness to understand one another, putting residents’ interests above self-interest.",
+      "src": "SMWX",
+      "url": "https://www.tiktok.com/@smwxclips/video/7714130506891169042"
+    },
+    {
+      "id": "vt-dada",
+      "j": "vusi",
+      "d": "2026-11-05",
+      "kind": "Post",
+      "place": "City of Johannesburg",
+      "h": "“Soooooo? Dada is not coming back? Wow! These results are WOW!”",
+      "s": "Reacting on X late on 5 November to early results that put the DA ahead in Gauteng’s metros, Thembekwayo questioned whether ANC Johannesburg mayor Dada Morero would return, Briefly News reported.",
+      "src": "Briefly News",
+      "url": "https://briefly.co.za/entertainment/celebrities/258107-vusi-thembekwayo-reacts-ancs-dada-morero-losing-johannesburg-election-results/"
     },
     {
       "id": "pn-arrog",
@@ -4613,6 +4644,8 @@
         ]
       ],
       "items": [
+        "vt-smwx",
+        "vt-dada",
         "pn-vote",
         "p-zille",
         "c-mashaba",
