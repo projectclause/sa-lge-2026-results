@@ -16,10 +16,10 @@
     },
     "anc-regions": {
       "file": "audio/anc-regions.mp3",
-      "sec": 148,
-      "hash": "ecfb69df62df",
-      "chars": 2147,
-      "at": "2026-12-04T09:23:28Z"
+      "sec": 154,
+      "hash": "4fa1ec7bc80d",
+      "chars": 2232,
+      "at": "2026-12-05T17:57:05Z"
     },
     "auto-cape-town": {
       "file": "audio/auto-cape-town.mp3",
@@ -58,17 +58,17 @@
     },
     "eff-quits-tshwane": {
       "file": "audio/eff-quits-tshwane.mp3",
-      "sec": 120,
-      "hash": "529d3ab3c37b",
-      "chars": 1717,
-      "at": "2026-12-05T07:23:47Z"
+      "sec": 158,
+      "hash": "913a8f42dcb2",
+      "chars": 2326,
+      "at": "2026-12-05T17:00:18Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
-      "sec": 118,
-      "hash": "5ceab4624bfd",
-      "chars": 1683,
-      "at": "2026-12-01T06:30:13Z"
+      "sec": 128,
+      "hash": "10667b1c94b3",
+      "chars": 1848,
+      "at": "2026-12-05T11:05:02Z"
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
@@ -79,10 +79,10 @@
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
-      "sec": 149,
-      "hash": "52e0e17ccf50",
-      "chars": 2217,
-      "at": "2026-12-05T01:35:20Z"
+      "sec": 163,
+      "hash": "d409d8871c94",
+      "chars": 2426,
+      "at": "2026-12-05T17:00:18Z"
     },
     "gnu": {
       "file": "audio/gnu.mp3",
@@ -177,10 +177,10 @@
     },
     "mk-gauteng-demands": {
       "file": "audio/mk-gauteng-demands.mp3",
-      "sec": 85,
-      "hash": "8455b753e05a",
-      "chars": 1289,
-      "at": "2026-12-04T20:20:52Z"
+      "sec": 93,
+      "hash": "badbe76d5e77",
+      "chars": 1415,
+      "at": "2026-12-05T14:19:50Z"
     },
     "mk-pr-lists": {
       "file": "audio/mk-pr-lists.mp3",
@@ -219,21 +219,21 @@
     },
     "tshwane-mayoral-committee": {
       "file": "audio/tshwane-mayoral-committee.mp3",
-      "sec": 165,
-      "hash": "88a8ec8c82db",
-      "chars": 2374,
-      "at": "2026-12-05T06:11:03Z"
+      "sec": 177,
+      "hash": "7e2269c741c1",
+      "chars": 2554,
+      "at": "2026-12-05T13:14:28Z"
     },
     "western-cape": {
       "file": "audio/western-cape.mp3",
-      "sec": 106,
-      "hash": "5ae2773daf58",
-      "chars": 1506,
-      "at": "2026-12-02T18:18:24Z"
+      "sec": 113,
+      "hash": "d566b7e12499",
+      "chars": 1600,
+      "at": "2026-12-05T15:57:35Z"
     }
   },
   "month": "2026-12",
-  "used": 161830,
+  "used": 182885,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
