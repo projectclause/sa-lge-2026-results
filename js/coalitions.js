@@ -163,6 +163,9 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
   const replyLine = (k, p) => { const r = p.group === "player" && (D.replies || {})[k]; return r ? `<span class="pl-reply">Response · ${esc(r.src)}: “${esc(r.h)}”</span>` : ""; };
   const card = ([k, p], n) => `<button type="button" class="pl-voice${n >= TOPN ? " pl-vx" : ""}" data-k="${k}" aria-pressed="false">${p.img ? `<img src="${p.img}" alt="">` : `<i class="pl-av" aria-hidden="true">${esc(p.n.split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase())}</i>`}<span>${nameTag(p, partyMark(p))}<span>${esc(p.role || p.o)}</span>${replyLine(k, p)}${lastLine(k)}</span><em>${cnt(k)}</em></button>`;
   const grid = (list, label) => `<div class="pl-vgrid"><div class="pl-voices">${list.map(card).join("")}</div>${list.length > TOPN ? `<button type="button" class="pl-vall" aria-expanded="false" data-n="${list.length}" data-l="${label}">Show all ${list.length} ${label}</button>` : ""}</div>`;
+  // key players use the shared row of faces (js/people-rail.js): each panel lists the pieces they wrote, said or posted
+  const whenD = (d) => { const n = Math.round((Date.parse(new Date(Date.now() + 2 * 36e5).toISOString().slice(0, 10)) - Date.parse(d)) / 864e5); return n <= 0 ? "today" : n === 1 ? "yesterday" : n < 7 ? n + " days ago" : day(d); };
+  const plist = (rs) => `<ul class="pr-cov">${rs.map((i) => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener"><span class="pr-meta"><b>${esc(i.src || "")}</b>${i.kind ? `<span>${esc(i.kind)}</span>` : ""}<time>${day(i.d)}</time></span><span class="pr-h">${esc(i.h)}</span></a></li>`).join("")}</ul>`;
   function peopleSections() {
     const J = Object.entries(D.journalists);
     const an = atSlot(pairUp(pinTop(rankV(J.filter(([, p]) => p.group === "voice" && (p.slot || (!p.pb && p.beat !== "reporting"))))))), rp = rankV(J.filter(([, p]) => !p.pb && p.beat === "reporting"));
@@ -181,7 +184,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
       </section>
       <section class="pl-sec pl-ppl"><h3 class="pl-sh">Key players</h3>
         <p class="pl-gsub">The politicians in the talks · the people deciding the deals first</p>
-        ${grid(pl, "key players")}
+        ${window.PRail ? window.PRail(pl.map(([k, p]) => ({ ...p, k, role: p.role || p.o, meta: partyMark(p), rs: D.items.filter((i) => byK(i, k)) })), { list: plist, when: (i) => whenD(i.d), unit: "piece", label: "Key players" }) : grid(pl, "key players")}
       </section>`;
   }
   // YouTube TV is for subscribers past the top 3: places 4 onwards are blurred, with a subscribe button over them
