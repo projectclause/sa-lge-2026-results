@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-06",
-    "time": "00:52"
+    "time": "01:51"
   },
   "items": [
     {
@@ -3999,6 +3999,18 @@
       "s": "Peter Bruce argues in a TimesLIVE column that the DA should not walk away from the government of national unity.",
       "src": "TimesLIVE",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemM2aTd0UVlJdFc1N0MtaXVSQWdDbjBnUU0tZkxsTkJ6dDhZeU9IYW9JR194a253ejlPa0d3eU5LaEliS0x6TWd6THJHeUg3OEkta2VlVF9FMDhtcGNRVkVrQkFMdml2RExveWpHc3lHWC1rcFlJeC02Nl9PWlpqUzl3RFl6dnJmdC1GeXRWbGVBVHF5MlZpajlzR0lQZ0E?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-ad1a41afbb",
+      "j": "julius",
+      "d": "2026-12-05",
+      "kind": "Reported",
+      "place": "National",
+      "h": "EFF to reflect on losses in LGE 2026: Malema",
+      "s": "SABC News reports Malema says the EFF will reflect on its losses in the 2026 local government elections.",
+      "src": "SABC News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd2drT09WWm0yOVhMTEVMSkwteTU5WHY5WXR5YnpzSnNmd0RsSmNaQzN5WkgzUDFib1diNnJ6U0ctUnRJd0tiNHBIMDZQWWdxc0dGOXEyVklhNnowMm9tT0J0UUQ1Ny1XcFYzVzFaZ3FiNlFyTnRSSGFZQV9XaVZ1TkpzSkFHNFF1ZkNmLXpNdE1XaTFEUHdjU3AxbUs3SGc1eGV2UnFQRURfYWtzeVl0YQ?oc=5",
       "auto": true
     }
   ],
@@ -12488,7 +12500,8 @@
         "a-65e74c457d",
         "a-2bb1275b81",
         "a-d42e80778f",
-        "a-f4e109eacc"
+        "a-f4e109eacc",
+        "a-ad1a41afbb"
       ],
       "coverage": [
         {
@@ -14948,6 +14961,7 @@
     "a29f5a36a7d9",
     "34e8e01da670",
     "08fb0bf3dfaf",
-    "c52b5433b979"
+    "c52b5433b979",
+    "ad1a41afbb78"
   ]
 }
