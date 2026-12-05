@@ -1,0 +1,53 @@
+# Keeps the SA at WEF economy strip (data/sa-wef-numbers.json, shown by js/wef-ticker.js) current.
+# tools/wef-numbers.rb reads free, keyless public APIs: the Reserve Bank (CPI, policy rate, rand per dollar),
+# the IMF DataMapper (GDP growth, unemployment, government debt) and the World Bank (foreign direct investment).
+# The rand changes every weekday (the SARB publishes its 10:30 rate), the policy rate after each MPC meeting, CPI
+# monthly and the IMF and World Bank figures a few times a year, so twice each weekday is enough.
+# A source that fails keeps its last good card. Run it by hand: GitHub > Actions > "SA at WEF numbers" > Run workflow.
+name: SA at WEF numbers
+
+on:
+  schedule:
+    - cron: "23 9 * * 1-5"  # 11:23 SAST, after the SARB's 10:30 rand rate
+    - cron: "47 15 * * 1-5" # 17:47 SAST, picks up late updates (e.g. an MPC decision or CPI release)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wef-numbers
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+
+      - name: Fetch the figures
+        run: ruby tools/wef-numbers.rb
+
+      - name: Publish if anything changed
+        run: |
+          git add data/sa-wef-numbers.json
+          if git diff --cached --quiet; then echo "No new figures."; exit 0; fi
+          git config user.name "preamble-tracker[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "SA at WEF numbers: $(TZ=Africa/Johannesburg date '+%-d %b %H:%M') SAST"
+          for n in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main || { git rebase --abort; git reset --hard origin/main; ruby tools/wef-numbers.rb; git add data/sa-wef-numbers.json; git commit -m "SA at WEF numbers (rebuilt)" || exit 0; }
+            sleep 5
+          done
+          exit 1
