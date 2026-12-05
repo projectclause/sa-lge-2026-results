@@ -14,11 +14,11 @@ const OLOGO_MC = {"702": "702", "BD": "businessday", "Business Day": "businessda
   const ago = (d) => { const t = new Date(d + "T12:00:00+02:00"), now = new Date(), n = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate())) / 864e5); return n <= 0 ? "today" : n === 1 ? "yesterday" : n < 7 ? `${n} days ago` : day(d); };
   const initials = (n) => n.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
   const face = (x) => (x.img ? `<img src="${esc(x.img)}" alt="${esc(x.n)}" loading="lazy">` : `<i class="pr-ini" aria-hidden="true">${x.n === "To be named" || x.sworn ? "?" : initials(x.n)}</i>`);
-  const logo = (r) => ((r.logo || OLOGO_MC[r.src] || (window.PRAIL_LOGOS || {})[r.src]) ? `<img class="pr-logo" src="assets/logos-sm/${esc(r.logo || OLOGO_MC[r.src] || (window.PRAIL_LOGOS || {})[r.src])}.png" alt="${esc(r.src)}" title="${esc(r.src)}">` : `<b class="pr-src">${esc(r.src)}</b>`);
+  const logo = (r) => ((r.logo || OLOGO_MC[r.src] || (window.PRAIL_LOGOS || {})[r.src]) ? `<img loading="lazy" class="pr-logo" src="assets/logos-sm/${esc(r.logo || OLOGO_MC[r.src] || (window.PRAIL_LOGOS || {})[r.src])}.png" alt="${esc(r.src)}" title="${esc(r.src)}">` : `<b class="pr-src">${esc(r.src)}</b>`);
   const cov = (rs) => `<ul class="pr-cov">${rs.slice().sort((a, b) => (b.t || b.d).localeCompare(a.t || a.d)).map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="pr-meta">${logo(r)}<time>${day(r.d)}</time></span><span class="pr-h">${esc(r.h)}</span></a></li>`).join("")}</ul>`;
   // party logos beside each member's party
   const PL = { ANC: "anc", DA: "da", MK: "mk", EFF: "eff", ActionSA: "asa", IFP: "ifp", "VF Plus": "ffp", "FF Plus": "ffp", PA: "pa", ACDP: "acdp", UDM: "udm", SACP: "sacp", ATM: "atm", PAC: "pac", "Al Jama-ah": "aj", RISE: "rise", "Rise Mzansi": "rise", GOOD: "good" };
-  const plogo = (p) => (PL[p] ? `<img class="mk-plogo" src="assets/logos-sm/${PL[p]}.png" alt="">` : "");
+  const plogo = (p) => (PL[p] ? `<img loading="lazy" class="mk-plogo" src="assets/logos-sm/${PL[p]}.png" alt="">` : "");
   // "2 hours ago", "yesterday", "3 days ago" for a timestamp
   const agoT = (iso) => { const h = (Date.now() - Date.parse(iso)) / 36e5; return h < 1 ? "under an hour ago" : h < 24 ? `${Math.floor(h)} hour${Math.floor(h) === 1 ? "" : "s"} ago` : ago(iso.slice(0, 10)); };
   const get = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
@@ -54,7 +54,7 @@ const OLOGO_MC = {"702": "702", "BD": "businessday", "Business Day": "businessda
     const NM = (C.names || []).map((w) => w.toLowerCase());
     const vcard = (v) => {
       const arts = v.mine.map((x) => ({ ...x, d: x.t.slice(0, 10) })), last = arts.map((x) => x.t).sort().pop(), top = arts.slice().sort((a, b) => b.t.localeCompare(a.t))[0];
-      const card = `${face(v)}<span><b class="pr-vnm">${esc(v.n)}${v.flag ? `<img class="pr-vflag" src="assets/flags/${v.flag[0]}.png" alt="${esc(v.flag[1])}" title="${esc(v.o)} · ${esc(v.flag[1])}">` : ""}${(v.logo || OLOGO_MC[v.o]) ? `<img class="pr-vlogo" src="assets/logos-sm/${esc(v.logo || OLOGO_MC[v.o])}.png" alt="${esc(v.o)}" title="${esc(v.o)}">` : ""}</b><span>${esc(v.o || v.role)}</span><i class="pl-vlast pr-last">Latest ${agoT(last)}</i><span class="pr-vh">${esc(top.h)}</span></span><em class="pr-cnt" title="Their articles naming the mayor or the city">${arts.length}</em>`;
+      const card = `${face(v)}<span><b class="pr-vnm">${esc(v.n)}${v.flag ? `<img loading="lazy" class="pr-vflag" src="assets/flags/${v.flag[0]}.png" alt="${esc(v.flag[1])}" title="${esc(v.o)} · ${esc(v.flag[1])}">` : ""}${(v.logo || OLOGO_MC[v.o]) ? `<img loading="lazy" class="pr-vlogo" src="assets/logos-sm/${esc(v.logo || OLOGO_MC[v.o])}.png" alt="${esc(v.o)}" title="${esc(v.o)}">` : ""}</b><span>${esc(v.o || v.role)}</span><i class="pl-vlast pr-last">Latest ${agoT(last)}</i><span class="pr-vh">${esc(top.h)}</span></span><em class="pr-cnt" title="Their articles naming the mayor or the city">${arts.length}</em>`;
       return `<details class="pr-vdet"><summary class="pr-voice">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(arts)}</details>`;
     };
     const V = NM.length ? (D.voices || []).map((v) => ({ ...v, mine: (v.arts || []).filter((x) => NM.some((w) => x.h.toLowerCase().includes(w))) })).filter((v) => v.mine.length)
@@ -88,7 +88,7 @@ const OLOGO_MC = {"702": "702", "BD": "businessday", "Business Day": "businessda
     const updE = (e) => [...itemsOf(e).map((i) => i.d), ...(e.coverage || []).map((c) => c.d)].filter(Boolean).sort().pop() || "";
     const outletsE = (e) => new Set([...itemsOf(e).map((i) => i.src), ...(e.coverage || []).map((c) => c.src)]).size;
     const peopleE = (e) => [...new Set(itemsOf(e).map((i) => i.j))].map((k) => JJ[k]).filter((p) => p && p.img);
-    const fc = (ps, cls, max) => `<span class="${cls}">${ps.slice(0, max).map((p) => `<img src="${esc(p.img)}" alt="${esc(p.n)}" title="${esc(p.n)}">`).join("")}${ps.length > max ? `<i class="pl-more-n">+${ps.length - max}</i>` : ""}</span>`;
+    const fc = (ps, cls, max) => `<span class="${cls}">${ps.slice(0, max).map((p) => `<img loading="lazy" src="${esc(p.img)}" alt="${esc(p.n)}" title="${esc(p.n)}">`).join("")}${ps.length > max ? `<i class="pl-more-n">+${ps.length - max}</i>` : ""}</span>`;
     const tops = FE.slice().sort((x, y) => updE(y).localeCompare(updE(x)));
     // all pieces: the Coalitions Tracker's pieces about the city, the mayor's reports and the committee's, newest first
     const who = (r) => (r.who || []).map((k) => (k === K ? mayor : C.members.find((m) => m.k === k))).filter(Boolean)[0];
@@ -96,7 +96,7 @@ const OLOGO_MC = {"702": "702", "BD": "businessday", "Business Day": "businessda
     FI.filter((i) => re.test(i.h) && JJ[i.j]).forEach((i) => { seenH.add(i.h.toLowerCase()); all.push({ d: i.d, t: i.d, img: JJ[i.j].img, by: JJ[i.j].n, kind: i.kind, h: i.h, s: i.s, src: i.src, url: i.url }); });
     [...about, ...reps].forEach((r) => { if (seenH.has(r.h.toLowerCase())) return; seenH.add(r.h.toLowerCase()); const w = who(r); all.push({ d: r.d, t: r.t || r.d, img: w && w.img, by: w ? w.n : r.src, kind: r.src, h: r.h, src: r.src, url: r.url }); });
     all.sort((x, y) => (y.t || y.d).localeCompare(x.t || x.d));
-    const piece = (it, n) => `<details class="pl-piece${n >= 10 ? " mk-x" : ""}"><summary>${it.img ? `<img src="${esc(it.img)}" alt="">` : `<i class="pr-ini" aria-hidden="true">${initials(it.by)}</i>`}<span class="pl-pt"><span class="pl-pm">${day(it.d)} · ${esc(it.by)} · ${esc(it.kind)}</span><b>${esc(it.h)}</b></span><span class="pl-plus" aria-hidden="true"></span></summary>
+    const piece = (it, n) => `<details class="pl-piece${n >= 10 ? " mk-x" : ""}"><summary>${it.img ? `<img loading="lazy" src="${esc(it.img)}" alt="">` : `<i class="pr-ini" aria-hidden="true">${initials(it.by)}</i>`}<span class="pl-pt"><span class="pl-pm">${day(it.d)} · ${esc(it.by)} · ${esc(it.kind)}</span><b>${esc(it.h)}</b></span><span class="pl-plus" aria-hidden="true"></span></summary>
       <div class="pl-pb">${it.s ? `<p>${esc(it.s)}</p>` : ""}<a href="${esc(it.url)}" target="_blank" rel="noopener">${it.kind === "Video" ? "Watch" : "Read"} on ${esc(it.src)} →</a></div></details>`;
     // edition time: the newest report on the mayor or the committee
     // edition: the newest report with a time, in South African time; a dated-only report counts for its day

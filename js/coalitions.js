@@ -23,7 +23,7 @@ let D, BY = {}, LASTD = new Map(); // LASTD: each voice’s latest piece date, f
 // parties (key players) and outlets (voices): logo or name badge, in a fixed order
 const ORG = (k) => (D.orgs || []).find((o) => o.k === k) || { k, n: k, badge: k };
 const orgRank = (k) => { const i = (D.orgs || []).findIndex((o) => o.k === k); return i < 0 ? 99 : i; };
-const orgMark = (k, cls) => { const o = ORG(k); return o.logo ? `<span class="${cls}"><img src="assets/logos-sm/${o.logo}.png" alt=""></span>` : `<span class="${cls} pl-ob">${esc(o.badge || o.n)}</span>`; };
+const orgMark = (k, cls) => { const o = ORG(k); return o.logo ? `<span class="${cls}"><img loading="lazy" src="assets/logos-sm/${o.logo}.png" alt=""></span>` : `<span class="${cls} pl-ob">${esc(o.badge || o.n)}</span>`; };
 const byOrg = (list) => { const m = new Map(); list.slice().sort((a, b) => orgRank(a[1].org) - orgRank(b[1].org)).forEach((x) => { const k = x[1].org; if (!m.has(k)) m.set(k, []); m.get(k).push(x); }); return [...m.entries()]; };
 
   const itemsOf = (e) => e.items.map((id) => BY[id]).filter(Boolean).sort((a, b) => a.d.localeCompare(b.d));
@@ -122,10 +122,10 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
     }, true);
     addEventListener("hashchange", close);
   })();
-  const faces = (ps, cls, max = 99) => `<span class="${cls}">${ps.slice(0, max).map((p) => `<img src="${p.img}" alt="${esc(p.n)}" title="${esc(p.n)}">`).join("")}${ps.length > max ? `<i class="pl-more-n" title="${esc(and(ps.slice(max).map((p) => p.n)))}">+${ps.length - max}</i>` : ""}</span>`;
+  const faces = (ps, cls, max = 99) => `<span class="${cls}">${ps.slice(0, max).map((p) => `<img loading="lazy" src="${p.img}" alt="${esc(p.n)}" title="${esc(p.n)}">`).join("")}${ps.length > max ? `<i class="pl-more-n" title="${esc(and(ps.slice(max).map((p) => p.n)))}">+${ps.length - max}</i>` : ""}</span>`;
   const piece = (it) => { const p = D.journalists[it.j]; return `
     <details class="pl-piece">
-      <summary><img src="${p.img}" alt=""><span class="pl-pt"><span class="pl-pm">${day(it.d)} · ${esc(p.n)} · ${esc(it.kind)}</span><b>${esc(it.h)}</b></span><span class="pl-plus" aria-hidden="true"></span></summary>
+      <summary><img loading="lazy" src="${p.img}" alt=""><span class="pl-pt"><span class="pl-pm">${day(it.d)} · ${esc(p.n)} · ${esc(it.kind)}</span><b>${esc(it.h)}</b></span><span class="pl-plus" aria-hidden="true"></span></summary>
       <div class="pl-pb"><p>${esc(it.s)}</p><a href="${esc(it.url)}" target="_blank" rel="noopener">${it.kind === "Video" ? "Watch" : "Read"} on ${esc(it.src)}${it.pay ? " · subscribers" : ""} →</a></div>
     </details>`; };
 
@@ -158,14 +158,14 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
     return `<i class="pl-vlast">Latest ${t}</i>`;
   };
   // key players: their party's logo beside the name, where international voices carry a flag; voices: their outlet's logo, once we have one
-  const partyMark = (p) => { const o = p.logo ? { logo: p.logo, n: p.logoName || p.o } : ORG(p.org); return o.logo ? `<img class="pl-vflag pl-plogo" src="assets/logos-sm/${o.logo}.png" alt="${esc(o.n || p.org)}" title="${esc(o.n || p.org)}">` : ""; };
+  const partyMark = (p) => { const o = p.logo ? { logo: p.logo, n: p.logoName || p.o } : ORG(p.org); return o.logo ? `<img loading="lazy" class="pl-vflag pl-plogo" src="assets/logos-sm/${o.logo}.png" alt="${esc(o.n || p.org)}" title="${esc(o.n || p.org)}">` : ""; };
   // right of reply: a key player's latest published response, the outlet's headline quoted and credited
   const replyLine = (k, p) => { const r = p.group === "player" && (D.replies || {})[k]; return r ? `<span class="pl-reply">Response · ${esc(r.src)}: “${esc(r.h)}”</span>` : ""; };
-  const card = ([k, p], n) => `<button type="button" class="pl-voice${n >= TOPN ? " pl-vx" : ""}" data-k="${k}" aria-pressed="false">${p.img ? `<img src="${p.img}" alt="">` : `<i class="pl-av" aria-hidden="true">${esc(p.n.split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase())}</i>`}<span>${nameTag(p, partyMark(p))}<span>${esc(p.role || p.o)}</span>${replyLine(k, p)}${lastLine(k)}</span><em>${cnt(k)}</em></button>`;
+  const card = ([k, p], n) => `<button type="button" class="pl-voice${n >= TOPN ? " pl-vx" : ""}" data-k="${k}" aria-pressed="false">${p.img ? `<img loading="lazy" src="${p.img}" alt="">` : `<i class="pl-av" aria-hidden="true">${esc(p.n.split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase())}</i>`}<span>${nameTag(p, partyMark(p))}<span>${esc(p.role || p.o)}</span>${replyLine(k, p)}${lastLine(k)}</span><em>${cnt(k)}</em></button>`;
   const grid = (list, label) => `<div class="pl-vgrid"><div class="pl-voices">${list.map(card).join("")}</div>${list.length > TOPN ? `<button type="button" class="pl-vall" aria-expanded="false" data-n="${list.length}" data-l="${label}">Show all ${list.length} ${label}</button>` : ""}</div>`;
   // key players use the shared row of faces (js/people-rail.js): each panel lists the pieces they wrote, said or posted
   const whenD = (d) => { const n = Math.round((Date.parse(new Date(Date.now() + 2 * 36e5).toISOString().slice(0, 10)) - Date.parse(d)) / 864e5); return n <= 0 ? "today" : n === 1 ? "yesterday" : n < 7 ? n + " days ago" : day(d); };
-  const plist = (rs) => `<ul class="pr-cov">${rs.map((i) => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener"><span class="pr-meta">${(window.PRAIL_LOGOS || {})[i.src] ? `<img class="pr-logo" src="assets/logos-sm/${PRAIL_LOGOS[i.src]}.png" alt="${esc(i.src)}" title="${esc(i.src)}">` : `<b>${esc(i.src || "")}</b>`}${i.kind ? `<span>${esc(i.kind)}</span>` : ""}<time>${day(i.d)}</time></span><span class="pr-h">${esc(i.h)}</span></a></li>`).join("")}</ul>`;
+  const plist = (rs) => `<ul class="pr-cov">${rs.map((i) => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener"><span class="pr-meta">${(window.PRAIL_LOGOS || {})[i.src] ? `<img loading="lazy" class="pr-logo" src="assets/logos-sm/${PRAIL_LOGOS[i.src]}.png" alt="${esc(i.src)}" title="${esc(i.src)}">` : `<b>${esc(i.src || "")}</b>`}${i.kind ? `<span>${esc(i.kind)}</span>` : ""}<time>${day(i.d)}</time></span><span class="pr-h">${esc(i.h)}</span></a></li>`).join("")}</ul>`;
   function peopleSections() {
     const J = Object.entries(D.journalists);
     const an = atSlot(pairUp(pinTop(rankV(J.filter(([, p]) => p.group === "voice" && (p.slot || (!p.pb && p.beat !== "reporting"))))))), rp = rankV(J.filter(([, p]) => !p.pb && p.beat === "reporting"));
@@ -310,7 +310,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
     const tag = p.group === "player" ? "Key player" : p.pb ? "Public Broadcaster" : p.beat === "reporting" ? "Reporting" : "Analysis";
     return `
           <div class="pl-voicecard${lead ? " pl-lead3" : ""}" id="says-${k}">
-            <div class="pl-vh"><img src="${p.img}" alt=""><span>${nameTag(p)}<span>${esc(p.role)}${lead ? ` · <i class="pl-vtag">${tag}</i>` : ""}</span></span></div>
+            <div class="pl-vh"><img loading="lazy" src="${p.img}" alt=""><span>${nameTag(p)}<span>${esc(p.role)}${lead ? ` · <i class="pl-vtag">${tag}</i>` : ""}</span></span></div>
             <p class="pl-vsays">${esc((e.voices || {})[k] || "")}</p>
             ${mine.map(piece).join("")}
           </div>`;
@@ -328,7 +328,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
         <p class="pl-dek pl-evdek">${esc(e.dek)}</p>
         <p class="pl-credit">Preamble’s AI summary of ${reports(e).length} reports from ${outletLine(e)}. Updated ${day(updated(e))}.</p>
         <div class="ls-bar" data-id="${esc(e.id)}"><button type="button" class="sv-btn ls-ic" data-id="${esc(e.id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span></span></button></div>
-        ${R.top.length ? `<section class="pl-drive" aria-label="Who’s driving this"><h2>Who’s driving this</h2><div class="pl-drv${R.top.length > 3 ? " pl-drv4" : ""}">${R.top.map(([k, p]) => `<a class="pl-drvi" href="#says-${k}"><img src="${p.img}" alt=""><span><b>${esc(p.n)}</b><em>${esc(firstLine((e.voices || {})[k]) || p.role)}</em></span></a>`).join("")}</div></section>` : ""}
+        ${R.top.length ? `<section class="pl-drive" aria-label="Who’s driving this"><h2>Who’s driving this</h2><div class="pl-drv${R.top.length > 3 ? " pl-drv4" : ""}">${R.top.map(([k, p]) => `<a class="pl-drvi" href="#says-${k}"><img loading="lazy" src="${p.img}" alt=""><span><b>${esc(p.n)}</b><em>${esc(firstLine((e.voices || {})[k]) || p.role)}</em></span></a>`).join("")}</div></section>` : ""}
         <section class="pl-brief"><h2>In brief</h2><ul>${e.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul></section>
         <section class="pl-tl"><h2>How it came to this</h2><ol>${tl.slice(0, SHOW).join("")}</ol>${tl.length > SHOW ? `<ol class="pl-tl-more" hidden>${tl.slice(SHOW).join("")}</ol><button type="button" class="pl-more">Show the full timeline</button>` : ""}</section>
         ${e.sec.map(([t, p]) => `<section class="pl-body"><h2>${esc(t)}</h2><p>${esc(p)}</p></section>`).join("")}
@@ -356,7 +356,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
 
   // ---------- International: the same structure as the South Africa edition, built from coverage outside the country ----------
   const initials = (n) => n.split(/\s+/).map((w) => w[0]).filter((c) => /[A-Za-z]/.test(c)).slice(0, 2).join("").toUpperCase();
-  const face = (v) => v.img ? `<img src="${v.img}" alt="">` : `<i class="pl-av" aria-hidden="true">${esc(initials(v.n))}</i>`;
+  const face = (v) => v.img ? `<img loading="lazy" src="${v.img}" alt="">` : `<i class="pl-av" aria-hidden="true">${esc(initials(v.n))}</i>`;
   let IX;
   function ix() {
     if (IX) return IX;
@@ -372,15 +372,15 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
       // editor’s swap: a voice can take another voice’s place in the order ("swap": "<key>")
       r.slice().forEach((k) => { const w = V[k].swap, i = r.indexOf(k), j = r.indexOf(w); if (w && j >= 0 && i > j) { r[j] = k; r[i] = w; } });
       return r; };
-    const iFaces = (ks, cls, max = 99) => `<span class="${cls}">${ks.slice(0, max).map((k) => V[k].img ? `<img src="${V[k].img}" alt="${esc(V[k].n)}" title="${esc(V[k].n)}">` : `<i class="pl-avs" title="${esc(V[k].n)}">${esc(initials(V[k].n))}</i>`).join("")}${ks.length > max ? `<i class="pl-more-n">+${ks.length - max}</i>` : ""}</span>`;
+    const iFaces = (ks, cls, max = 99) => `<span class="${cls}">${ks.slice(0, max).map((k) => V[k].img ? `<img loading="lazy" src="${V[k].img}" alt="${esc(V[k].n)}" title="${esc(V[k].n)}">` : `<i class="pl-avs" title="${esc(V[k].n)}">${esc(initials(V[k].n))}</i>`).join("")}${ks.length > max ? `<i class="pl-more-n">+${ks.length - max}</i>` : ""}</span>`;
     const outLine = (list) => { const o = outs(list); return `${o.length} outlet${o.length > 1 ? "s" : ""}, including ${esc(and(o.slice(0, 3)))}`; };
     const by = (p) => p.j.length ? and(p.j.map((k) => V[k].n)) : p.by || p.src;
     // country where each outlet is based, shown as a small flag after the date
     const CC = { gb: "United Kingdom", us: "United States", qa: "Qatar", fr: "France", de: "Germany", es: "Spain", ar: "Argentina", it: "Italy", nl: "Netherlands", eg: "Egypt", lb: "Lebanon", dz: "Algeria", jp: "Japan", az: "Azerbaijan", ru: "Russia" };
     const HOME = { "Financial Times": "gb", "Reuters": "gb", "Bloomberg": "us", "Bloomberg Opinion": "us", "The New York Times": "us", "AP": "us", "BBC": "gb", "Al Jazeera": "qa", "Semafor": "us", "The Washington Post": "us", "The Economist": "gb", "AFP via France 24": "fr", "The Africa Report": "fr", "African Business": "gb", "Good Authority": "us", "RFI": "fr", "Les Echos": "fr", "DW": "de", "Der Spiegel": "de", "FAZ": "de", "El País": "es", "France 24": "fr", "Infobae": "ar", "Il Post": "it", "Il Sole 24 Ore": "it", "Nigrizia": "it", "IARI": "it", "NOS": "nl", "Reformatorisch Dagblad": "nl", "Ad-Diyar": "lb", "Africa News (Algeria)": "dz", "Youm7": "eg", "Al-Bawaba News": "eg", "Newsweek Japan": "jp", "Operativ Məlumat Mərkəzi": "az", "Konrad-Adenauer-Stiftung": "de", "Rossiyskaya Gazeta": "ru" };
     // international voices: their outlet’s country flag beside the name, as tall as the outlet line below it
-    const vflag = (v) => { const c = HOME[v.o]; return c ? `<img class="pl-vflag" src="assets/flags/${c}.png" alt="${esc(CC[c])}" title="${esc(v.o)} · ${esc(CC[c])}">` : ""; };
-    const flag = (p) => { const c = HOME[p.src]; return c ? `<img class="pl-flag" src="assets/flags/${c}.png" alt="${esc(CC[c])}" title="${esc(p.src)} · ${esc(CC[c])}">` : ""; };
+    const vflag = (v) => { const c = HOME[v.o]; return c ? `<img loading="lazy" class="pl-vflag" src="assets/flags/${c}.png" alt="${esc(CC[c])}" title="${esc(v.o)} · ${esc(CC[c])}">` : ""; };
+    const flag = (p) => { const c = HOME[p.src]; return c ? `<img loading="lazy" class="pl-flag" src="assets/flags/${c}.png" alt="${esc(CC[c])}" title="${esc(p.src)} · ${esc(CC[c])}">` : ""; };
     const trs = (p) => p.lang && p.s ? `<span class="pl-trs${p.sfull ? "" : " pl-trs-x"}">${p.sfull ? `<b>Translated from ${esc(p.lang)}:</b> ` : ""}${esc(p.s)}</span>` : "";
     const lang = (p) => p.lang ? `<i class="pl-lang" title="Originally in ${esc(p.lang)}: ${esc(p.orig || "")}">${esc(p.lang)}</i>` : "";
     const ipiece = (p) => `

@@ -80,5 +80,7 @@
 
   const wait = (n) => { const ask = document.querySelector(".ask"); if (ask) return Promise.resolve(ask); return n > 0 ? new Promise((r) => setTimeout(r, 100)).then(() => wait(n - 1)) : Promise.reject(); };
   const load = () => window.PreambleFeed ? PreambleFeed.load() : fetch("data/coalition-feed.json", { cache: "no-cache" }).then((r) => r.json());
-  Promise.all([wait(50), load()]).then(([ask, D]) => start(ask, D)).catch(() => {});
+  // the tracker feed is large: fetch it only once the page itself has loaded and the browser is idle
+  const idle = () => new Promise((r) => { const go = () => (window.requestIdleCallback ? requestIdleCallback(r, { timeout: 4000 }) : setTimeout(r, 1500)); document.readyState === "complete" ? go() : addEventListener("load", go, { once: true }); });
+  idle().then(() => Promise.all([wait(50), load()])).then(([ask, D]) => start(ask, D)).catch(() => {});
 })();
