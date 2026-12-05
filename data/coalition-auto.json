@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-05",
-    "time": "12:00"
+    "time": "13:00"
   },
   "items": [
     {
@@ -3927,6 +3927,18 @@
       "s": "SABC News reports Ramaphosa says the DA is confused about its role within the government of national unity.",
       "src": "SABC News",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMGp6N0xQN1JrNHhCR0sxTFJOYWtSaGg0UUlUSXgwQlNUNDFXZWlVMUZKcTQ0UW9KQjNUOXkxYkJwaXdEWDZoLWY5R3JuQnItSG5lVzAyUzlFQWdfbkhTNVFrQ3JMeTJKRjctRmZaYVdyd3dCbkIxRXA2MlYtQS01TlQ3SGlDVE9oU3c?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-9fb101be64",
+      "j": "hlabisa",
+      "d": "2026-12-05",
+      "kind": "Article",
+      "place": "National",
+      "h": "Hlabisa lauds metros, municipalities for constituting councils",
+      "s": "SABC News reports IFP president Velenkosini Hlabisa has praised metros and municipalities for constituting their councils.",
+      "src": "SABC News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaEluR3NaSjQ3bU1SR1h1WnQ5c1BYeUZTMXNFak9ZVFFaSEJieXRVRkZCdlRVX2todnkzRUZVWVZ1S3lqY3B5QVRVaDNOZUpUb29GaXJpTU13VnRZWEV0X0hnMzdqZGYwS0I0eXpEWEE2UVJoU3UxTW9JVnA5Y1JKb0JjYzVlN2MtOXpnUUdKdU15a2pqR1hWWEgwM29USHVnU0lKM2h5a2hjb3p3c196S05SZXotTkJtMUNESXZPQUx5VlQ1UFNCQg?oc=5",
       "auto": true
     }
   ],
@@ -8372,6 +8384,12 @@
           "h": "Durban hijacked building crackdown: 52 arrested in Point Area raid",
           "d": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNHhtMzdYTkswRFljM25hT0lsS1dyRlJDcG9kbjdpY19RZlJSMEd5QS1KWmhRRkJycjBYRF9uNVFYUWF6NWNWUTlwM2V0d1p3aFZzYXluLWg3WXJwT0swVUVVUWFVZTUyZWV2RHAwTGlQTG9nNnU1M1RlZ1YzWFlMQ3FBZnRTeWlOSEp3RWQzR1JOaVRVTGFLaHhUbHlzWVJoMUYwWVRDNE9NNWk1Uzl3RWVTeERVdGp0VHduclBONm4?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "eThekwini moves to reclaim hijacked Durban building earmarked for demolition",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSVgwNWkySlpMY3loaGg5YzJNRTdIODh4ZnhXV0xNejNvaXMtZU1jNEgtOVAyZlRLNDhTWjdENk1HUXQ4LVNFdHZMYS1CS1ctWkJ5b3ZXQS0wVzR6aUtEdVlrc2VHUUJDYXhXdzliRHBmODByNHQ3STc4X0puaXVPR3RpNjZrNHBDNmUwc1AwZmJvdlV1MzJUd2w3V3k5VnIzUGxGX3VzUDJkVjh4UFg5WWdCdF9ZbE83SnBvd0R3?oc=5"
         }
       ],
       "sec": [
@@ -9094,12 +9112,12 @@
     {
       "cat": "Ekurhuleni",
       "place": "Ekurhuleni",
-      "h": "The ANC's Mziyanda Mketsu is elected Ekurhuleni mayor and promises a 100-day service delivery report",
-      "dek": "The Citizen, IOL, EWN, eNCA and Central News South Africa report the ANC's Mziyanda Mketsu has been elected executive mayor of Ekurhuleni, and BusinessTech reports the ANC has taken the metro with ActionSA and the EFF. EWN reports Mketsu has promised a 100-day service delivery report, and the DA calls the new coalition a 'Madlanga Coalition of Corruption'.",
+      "h": "The ANC's Mziyanda Mketsu is elected Ekurhuleni mayor and prepares to unveil his executive team",
+      "dek": "The Citizen, IOL, EWN, eNCA and Central News South Africa report the ANC's Mziyanda Mketsu has been elected executive mayor of Ekurhuleni, and BusinessTech reports the ANC has taken the metro with ActionSA and the EFF. EWN reports Mketsu has promised a 100-day service delivery report, Central News South Africa reports he is to unveil his executive team and priorities, and the DA calls the new coalition a 'Madlanga Coalition of Corruption'.",
       "brief": [
         "The Citizen, IOL, EWN, eNCA and Central News South Africa report Mketsu was elected Ekurhuleni mayor; EWN and Townpress Newspaper report he vowed zero tolerance for corruption, EWN reports he promised a 100-day service delivery report accounting for every rand, and Central News South Africa reports he promised 30-, 60- and 100-day performance updates.",
-        "EWN reports the DA's Rasilingwane slammed a 'cabal' after losing the mayoral vote, BusinessTech reports the ANC took Ekurhuleni with ActionSA and the EFF, and The Common Sense reports the DA has vowed to hold the new Johannesburg and Ekurhuleni governments to account.",
-        "The DA, in a statement carried by Politicsweb, calls the new governing arrangement a 'Madlanga Coalition of Corruption' and a blow to service delivery.",
+        "Central News South Africa reports Mketsu is to unveil his executive team and outline priorities for the sixth administration.",
+        "EWN reports the DA's Rasilingwane slammed a 'cabal' after losing the mayoral vote, BusinessTech reports the ANC took Ekurhuleni with ActionSA and the EFF, and the DA, in a statement carried by Politicsweb, calls the new arrangement a 'Madlanga Coalition of Corruption'; The Common Sense reports the DA has vowed to hold the new Johannesburg and Ekurhuleni governments to account.",
         "IOL reports the council supported a motion to establish a deputy mayor position; the Cape Argus reports Mashaba has confirmed Xolani Khumalo as deputy mayor, and EWN reports Khumalo is not expecting to be elected yet.",
         "IOL, Business Day, EWN, Inside Politic and Townpress Newspaper report the EFF's Nthabiseng Tshivhenga was re-elected speaker with 142 votes; The Star reports Kagiso Lerutla presided over the inaugural council meeting."
       ],
@@ -9653,6 +9671,12 @@
           "h": "WATCH: Mziyanda Mketsu elected Ekurhuleni executive mayor as new council leadership takes shape",
           "d": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM0luYTBwSUIzaGZ5R2FGVE1SZzc4TTQ3RmRwOW9MbGV4MTNhcktuNlJEMnJWYUJndXJKTURpZUJQWTNleENha1puVVljVWRqR1lZMW9JempvODBKR2NEX0cwdHk0WlhNenVSMWdaRFNTUjNHcE50aHc3QTlJMHZ3eHZweWlZNVB3allVZFhORjAzX3p3Q19JNXpGd1p6cm5vR3BjeE9VZTBMYzdRd2hQdm0yYVZTdy1wN1VNcldhVS1yLUFPbEczdHZEbWdndU5o?oc=5"
+        },
+        {
+          "src": "Central News South Africa",
+          "h": "Ekurhuleni Mayor to Unveil Executive Team and Outline Priorities for Sixth Administration",
+          "d": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWVZOdDIzbUY5NkprdWZwS3VUd0lLRnlGM2NsVEN5aDZhREpMa0tNUFV3eXJHeTVXUnJfSTBOWjh0M2h2TXRlc0pkcUFESU43cEh2NzZ5aXRLbEdkSW0zRHYtLTZZNzNCQ09IQlpvdzBLOGNCYkYtSlFqdkNSRGdYWHZsTldvbGhabllqN3V5VEo5eUpQRWdVQnZUNC04WGpxNlRMWDcyYWluOGdScmJJVnpYcDd2TFE?oc=5"
         }
       ],
       "sec": [
@@ -12020,6 +12044,12 @@
           "h": "The R26 billion disaster waiting for Herman Mashaba",
           "d": "2026-12-05",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUgtSmhFSTQ2a3VsZnR0Q1RzSU5xZzZsdDhEVklBVE83YmF0UGVWVm9MYmhSS2JONzhQX2JMdVlJWHFYWmo4MG54SEd4cWNvQUdiZjgxVm5HNlUxemZSdURCMnVqZlFsM0s0SjRSNkV3eHhTOEw2Vnl5Wk03c0ZwQmFrc3YxcDRJaFhCSDZpakJzQUZ6VURjZDlueHNTbjBialN1Qg?oc=5"
+        },
+        {
+          "src": "EWN",
+          "h": "Joburg to target illegal water connections as supply systems come under pressure",
+          "d": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0ZCOHYxMmRaZFZKQTUtUnA0cU5JdURQSlRtalVwTlpoVHFJSGxFeVMwdEliZ1gzSmxULTRfaGNuYlU5VHNqUEpyUDZaTFV0UXRmOGtMeFJqRlZ1czEzX01RMnB2UHRtWTZwMEhodjhTcFI5NUxsSFFtbnIxVlg5ZThxeVNyVnVrcVpkOHFNQkZNS1hwYldUV0xoNjMxOHdZY19NSWdn?oc=5"
         }
       ],
       "sec": [
@@ -14745,6 +14775,10 @@
     "6192162dbbeb",
     "dbda3c7fb0ea",
     "ef94efb16652",
-    "1539d71eabbc"
+    "1539d71eabbc",
+    "3453959cff48",
+    "9fb101be6436",
+    "50f80aa0ce13",
+    "bd2f7c6b7aad"
   ]
 }
