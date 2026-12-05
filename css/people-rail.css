@@ -38,3 +38,5 @@
 .pr-rbox + .pr-rbox { margin-top: 18px; }
 @media (max-width: 560px) { .pr-pan > .pr-rini { float: left; width: 56px; height: 56px; margin: 2px 12px 6px 0; font-size: 20px; } }
 .pr-panb > p img { height: 16px; width: auto; max-width: 60px; vertical-align: -3px; margin: 0 6px 0 0; border-radius: 0; background: none; }
+/* the Key people heading: a thin light grey rule, sitting a little closer to the words */
+.pr-rbox > .pr-keyh, .pl-sec:has(> .pr-rbox) > .pl-sh { border-bottom: 1px solid #dcdcdc; padding-bottom: 6px; }
