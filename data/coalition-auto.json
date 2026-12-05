@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-05",
-    "time": "18:56"
+    "time": "19:53"
   },
   "items": [
     {
@@ -3975,6 +3975,18 @@
       "s": "Central News South Africa reports Ramaphosa has accused the DA of being confused about its role in the government of national unity.",
       "src": "Central News South Africa",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnlYTHNzTTZSR2dTakdXcG43amhVNFphcXBXY1dlT2ljQ0dJa2ZUVnBTVnU4U1NLalp3VldFMTVhbjZNUWhvQUFNYmxKdHVYam1heEE0MTliU2dENFBVaTFTeHdEY3ZhcXNJU29oRDZXNlc4N1ZYTTRqOVlHWnJFOWwzRW9BcEx5UE5uVzU0ZUQ0a0lGN3c?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-1f524472f2",
+      "j": "cyril",
+      "d": "2026-12-04",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa rejects calls for resignation amid ANC’s electoral decline",
+      "s": "SABC News reports Ramaphosa has rejected calls for his resignation amid the ANC's electoral decline.",
+      "src": "SABC News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX0FHcjAtYy1RSzZNVEZ6QUhjOVVmS1cxbVRfdlhPMjkzdGZzYVhWbWdoclZ4dVJzOHJhb212MENlQmFINU5BUk52Ykl5OEJJR1ZibVZzOTBZZ1VjZW90VnAzZ2hLRldtWGJmLWU2YkxlRjF6T3Q0TmlfR09nVzJmWTU0bjFsYk94TWptQWxITWMyWWZlUm93WTdodzctVlRKTHpsUQ?oc=5",
       "auto": true
     }
   ],
@@ -10206,7 +10218,7 @@
         "Polity.org.za reports the ANC has unveiled a coalition co-operation accord to stabilise 139 hung councils, and News24 reports the public accord puts coalition partners on a 100-day clock; EWN quotes an analyst warning of a 'death spiral'.",
         "IOL reports the ANC says no party is excluded from coalition talks and that Mantashe says the party must be prepared to serve in opposition; The Citizen reports Mbalula said 'the ANC did not win this election' as the party sealed coalition agreements, and the Daily Sun reports the ANC has called back 9,000 candidates.",
         "IOL reports the ANC Youth League has declared the DA and right-wing parties a no-go area for coalition deals, that Mkhize warned against a DA coalition in a 2024 letter, and that the SACP drew a line over coalition support; The Common Sense reports the SACP called a Sol Plaatje deal with the DA a 'betrayal'.",
-        "TimesLIVE and Business Day report Ramaphosa says he is 'not resigning' after the election setback, Briefly News reports him dismissing resignation rumours, IOL reports Mbalula says the claims are not true, SABC News reports Ramaphosa urged members to raise concerns within party structures, and Business Day reports Lamola has rejected calls for ANC leaders to resign."
+        "TimesLIVE and Business Day report Ramaphosa says he is 'not resigning' after the election setback, SABC News reports he rejects calls for resignation amid the ANC's electoral decline, Briefly News reports him dismissing resignation rumours, IOL reports Mbalula says the claims are not true, SABC News reports Ramaphosa urged members to raise concerns within party structures, and Business Day reports Lamola has rejected calls for ANC leaders to resign."
       ],
       "auto": true,
       "id": "anc-regions",
@@ -10230,7 +10242,8 @@
         "a-05a23b5172",
         "a-7e1e299d8e",
         "a-1e7860761f",
-        "a-84c59e99e1"
+        "a-84c59e99e1",
+        "a-1f524472f2"
       ],
       "coverage": [
         {
@@ -14886,6 +14899,8 @@
     "123eb7aad61c",
     "4a6437b78b2f",
     "d8ab6e30ef4d",
-    "efc4ebca5025"
+    "efc4ebca5025",
+    "6a4fd07d5582",
+    "1f524472f2a5"
   ]
 }
