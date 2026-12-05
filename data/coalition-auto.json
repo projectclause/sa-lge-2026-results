@@ -1,8 +1,8 @@
 {
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
-    "date": "2026-12-05",
-    "time": "23:54"
+    "date": "2026-12-06",
+    "time": "00:52"
   },
   "items": [
     {
@@ -3988,6 +3988,18 @@
       "src": "SABC News",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX0FHcjAtYy1RSzZNVEZ6QUhjOVVmS1cxbVRfdlhPMjkzdGZzYVhWbWdoclZ4dVJzOHJhb212MENlQmFINU5BUk52Ykl5OEJJR1ZibVZzOTBZZ1VjZW90VnAzZ2hLRldtWGJmLWU2YkxlRjF6T3Q0TmlfR09nVzJmWTU0bjFsYk94TWptQWxITWMyWWZlUm93WTdodzctVlRKTHpsUQ?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-a29f5a36a7",
+      "j": "bruce",
+      "d": "2026-12-06",
+      "kind": "Column",
+      "place": "National",
+      "h": "PETER BRUCE | The DA should not walk away from the GNU",
+      "s": "Peter Bruce argues in a TimesLIVE column that the DA should not walk away from the government of national unity.",
+      "src": "TimesLIVE",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemM2aTd0UVlJdFc1N0MtaXVSQWdDbjBnUU0tZkxsTkJ6dDhZeU9IYW9JR194a253ejlPa0d3eU5LaEliS0x6TWd6THJHeUg3OEkta2VlVF9FMDhtcGNRVkVrQkFMdml2RExveWpHc3lHWC1rcFlJeC02Nl9PWlpqUzl3RFl6dnJmdC1GeXRWbGVBVHF5MlZpajlzR0lQZ0E?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -4168,7 +4180,8 @@
       "a-10408695d8",
       "a-4b7344f15a",
       "a-c267f2c7d3",
-      "a-123eb7aad6"
+      "a-123eb7aad6",
+      "a-a29f5a36a7"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -6924,6 +6937,12 @@
         "h": "DA reviews GNU future after ANC backs rivals in Gauteng metros",
         "d": "2026-12-05",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRWZHSm0weERYUFN6bVJwSDA5TEJGdnB0Rm5XcXpKNWRFRWphOE9yWThOU0ZZNEFKc3lzY0tkaEFoTTFPanlacWhMNkFpUDNvT1Izc0R4YmFnOUh4UVdvNEFhVjMxVHJJQUYzV1JFYTcxSzZtX2xrRE1LWVJ1dGI4VEoyNlR4VEF2cThvX2pQWjZKcDJhN1ZWVnpSb1NmYjQzVjVqRW55RQ?oc=5"
+      },
+      {
+        "src": "Financial Mail",
+        "h": "NATASHA MARRIAN: The DA’s GNU dilemma: Can the centre still hold?",
+        "d": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUNmRTBzcXVfcGxSY09oV3VQRnJzUGpMREJ5aC1OaUI0ZHJFSGhJM21Pd3FjWF85OHY1bVBNWWd4dmZXaVNjbENEVWRqQVJ2NzFkSkpvNXpJM3g1V3dLSm9acnFhTDNOZHFmMnVWdnNBZExRRkwwekdfVzVZVmVRMy1HVzVKOTBrSVRtSXJVcHJIWVhRdzVLMkZ5RVlDam9i?oc=5"
       }
     ],
     "pr-seats": [
@@ -14925,6 +14944,10 @@
     "a0802edae64c",
     "9e44b4084f31",
     "cc72a9940961",
-    "1e9b4848076b"
+    "1e9b4848076b",
+    "a29f5a36a7d9",
+    "34e8e01da670",
+    "08fb0bf3dfaf",
+    "c52b5433b979"
   ]
 }
