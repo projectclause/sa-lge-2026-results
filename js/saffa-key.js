@@ -20,6 +20,7 @@
   const face = (p, c) => p.img ? `<img class="${c}" src="${esc(p.img)}" alt="" loading="lazy">` : `<i class="${c} sf-ib-ini" aria-hidden="true">${esc(ini(p))}</i>`;
   const CN = { us: "United States", gb: "United Kingdom", es: "Spain", ch: "Switzerland", il: "Israel", za: "South Africa", nl: "Netherlands", de: "Germany", fr: "France", ae: "United Arab Emirates", au: "Australia", ca: "Canada" };
   const flag = (p) => p.cc ? `<img class="sf-ib-flag" src="assets/flags/${esc(p.cc)}.png" alt="${esc(CN[p.cc] || "")}" title="Lives in ${esc(p.lives)}">` : "";
+  const born = (p) => p.born && !/^not confirmed$/i.test(p.born) ? `<i class="sf-kp-born">Born in ${esc(p.born.split(";")[0].trim())}</i>` : "";
   const ALL = "Everywhere";
   const REG = ["North America", "Europe", "Australia & Oceania", "Middle East & Asia", "Africa", "South America"];
   const IND = ["Tech & investing", "Business & finance", "Film & TV", "Music", "Sport", "Books, ideas & public life"];
@@ -49,7 +50,7 @@
         const t = ps[0], w = week(t), a = arts(t)[0], rest = ps.slice(1);
         return `<div class="sf-ib-card" role="button" tabindex="0" data-g="${esc(g)}" aria-expanded="${open === g}">
           <div class="sf-ib-k"><b>${esc(g)}</b><span>${n ? `${n} ${n === 1 ? "article" : "articles"} this week` : "No articles this week"}</span></div>
-          <div class="sf-ib-top">${face(t, "sf-ib-ph")}<div><h3>${esc(t.n)}${flag(t)}</h3><small>${esc(t.role)}</small><span class="sf-ib-lt">${w ? `${w} ${w === 1 ? "article" : "articles"} in 7 days` : a ? `Last article ${esc(ago(a.t))}` : "No coverage found"}</span></div></div>
+          <div class="sf-ib-top">${face(t, "sf-ib-ph")}<div><h3>${esc(t.n)}${flag(t)}</h3><small>${esc(t.role)}</small>${born(t)}<span class="sf-ib-lt">${w ? `${w} ${w === 1 ? "article" : "articles"} in 7 days` : a ? `Last article ${esc(ago(a.t))}` : "No coverage found"}</span></div></div>
           ${latest(a, "sf-ib-hl")}
           <div class="sf-ib-more">${rest.length ? `<span class="sf-ib-fc">${rest.slice(0, 6).map((p) => face(p, "sf-ib-mini")).join("")}</span><span class="sf-ib-go">${rest.length} more ›</span>` : `<span class="sf-ib-go">See coverage ›</span>`}</div>
         </div>`;
@@ -57,7 +58,7 @@
       const row = (p, i) => {
         const a = arts(p), w = week(p), on = who === p.id;
         return `<div class="sf-ib-row${w ? "" : " sf-ib-z"}">
-          <button type="button" class="sf-ib-rb" data-k="${esc(p.id)}" aria-expanded="${on}"><span class="sf-ib-rk">${i + 1}</span>${face(p, "sf-ib-rph")}<span class="sf-ib-rt"><b>${esc(p.n)}${flag(p)}</b><small>${esc(p.role)}</small>${p.born && !/^not confirmed$/i.test(p.born) ? `<i class="sf-kp-born">Born in ${esc(p.born.split(";")[0].trim())}</i>` : ""}</span><em title="${w ? `Articles naming ${esc(p.n)} in the past 7 days` : "No articles in the past 7 days"}">${w}</em></button>
+          <button type="button" class="sf-ib-rb" data-k="${esc(p.id)}" aria-expanded="${on}"><span class="sf-ib-rk">${i + 1}</span>${face(p, "sf-ib-rph")}<span class="sf-ib-rt"><b>${esc(p.n)}${flag(p)}</b><small>${esc(p.role)}</small>${born(p)}</span><em title="${w ? `Articles naming ${esc(p.n)} in the past 7 days` : "No articles in the past 7 days"}">${w}</em></button>
           ${a[0] && !on ? `<p class="sf-ib-rh"><span>${esc(a[0].src)}, ${esc(ago(a[0].t))}:</span> <a href="${esc(a[0].url)}" target="_blank" rel="noopener">${esc(a[0].h)}</a></p>` : ""}
           ${on ? (a.length ? `<ol class="sf-kp-list sf-ib-list">${a.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.h)}</a><span>${esc(x.src)}${x.t ? " · " + esc(ago(x.t)) : ""}</span></li>`).join("")}</ol>` : `<p class="sf-kp-none">No news coverage found.</p>`) : ""}
         </div>`;
