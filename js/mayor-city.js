@@ -125,13 +125,13 @@ const OLOGO_MC = {"702": "702", "BD": "businessday", "Business Day": "businessda
       ${tops.length ? `<section class="pl-sec pl-top3"><h3 class="pl-sh">Top stories</h3>
         ${tops.map((e, n) => `<a class="pl-row${n >= 3 ? " mk-x" : ""}" href="coalitions.html#${esc(e.id)}"><span class="pl-rt"><b>${esc(e.h)}</b><span>${esc(e.cat)} · ${day(updE(e))} · ${outletsE(e)} outlets</span></span>${fc(peopleE(e), "pl-fc pl-fc-s", 4)}</a>`).join("")}
         ${tops.length > 3 ? `<button type="button" class="pl-stmore mk-more" aria-expanded="false" data-sel=".pl-top3 .pl-row">Show ${tops.length - 3} more stories</button>` : ""}</section>` : ""}
-      ${voices}
       <section class="pl-sec">
         <h3 class="pl-sh">Key players</h3>
         <p class="pl-gsub">${C.sub ? esc(C.sub) : "The mayor and the mayoral committee"} · ${C.seats ? `${named} of ${C.seats} members named` : `${named} members named so far`}</p>
         ${C.note ? `<p class="mk-note">${esc(C.note)}</p>` : ""}
         ${players}
       </section>
+      ${voices}
       ${all.length ? `<section class="pl-sec pl-allsec mk-all"><h3 class="pl-sh">All pieces, newest first</h3><div class="pl-all">${all.map(piece).join("")}</div>
         ${all.length > 10 ? `<button type="button" class="pl-stmore mk-more" aria-expanded="false" data-sel=".mk-all .pl-piece">Show ${all.length - 10} more pieces</button>` : ""}</section>` : ""}`;
     // "Show more" under top stories and all pieces
