@@ -303,3 +303,52 @@
   .sf-ib-rh, .sf-ib-list { margin-left: 0; }
 }
 .sf-ib-top .sf-kp-born { margin-top: 3px; font-size: 12.5px; }
+
+/* Globe controls (option A): find a country, South Africans / Missions switches, then the region pills; the picked
+   country's card sits under the globe */
+.sf-find { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; width: 100%; max-width: 640px; }
+.sf-srch { position: relative; flex: 1 1 280px; display: flex; align-items: center; gap: 8px; border: 1.5px solid var(--sf-ink); border-radius: 999px; padding: 0 16px; background: #fff; }
+.sf-srch svg { width: 16px; height: 16px; flex: none; fill: none; stroke: var(--sf-ink); stroke-width: 2.4; }
+.sf-srch input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; padding: 11px 0; font: 500 15px/1.2 var(--font); color: var(--sf-ink); -webkit-appearance: none; appearance: none; }
+.sf-srch:focus-within { box-shadow: 0 0 0 3px rgba(0, 122, 77, .18); }
+.sf-sugg { position: absolute; z-index: 20; top: calc(100% + 6px); left: 0; right: 0; margin: 0; padding: 6px; list-style: none; background: #fff; border: 1px solid var(--rule2); border-radius: 14px; box-shadow: 0 12px 30px rgba(0, 0, 0, .14); text-align: left; }
+.sf-sugg li { display: flex; justify-content: space-between; gap: 10px; padding: 9px 10px; border-radius: 9px; cursor: pointer; font-size: 14.5px; }
+.sf-sugg li span { flex: none; font-size: 12.5px; color: var(--muted); }
+.sf-sugg li:hover, .sf-sugg li.on { background: #f1f8f4; }
+.sf-sugg .sf-sugg-none { cursor: default; color: var(--muted2); font-size: 13.5px; }
+.sf-show { display: inline-flex; gap: 4px; padding: 3px; border: 1px solid var(--rule2); border-radius: 999px; background: #fff; }
+.sf-show button { display: inline-flex; align-items: center; gap: 6px; border: 0; border-radius: 999px; background: none; color: var(--muted2); font: 700 13px/1 var(--font); padding: 8px 12px; cursor: pointer; }
+.sf-show button[aria-pressed="true"] { background: var(--sf-ink); color: #fff; }
+.sf-show i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.sf-sw-p { background: #2f9e6e; }
+.sf-sw-m { background: #fff; border: 2px solid var(--sf-ink); }
+.sf-show button[aria-pressed="false"] i { opacity: .4; }
+.sf-card { position: relative; max-width: 640px; margin: 6px auto 14px; padding: 16px 18px; border: 1px solid #e4e4e4; border-radius: 16px; background: #fff; box-shadow: 0 8px 30px rgba(0, 0, 0, .08); text-align: left; }
+.sf-card[hidden] { display: none; }
+.sf-c-x { position: absolute; top: 10px; right: 10px; width: 30px; height: 30px; border: 1px solid var(--rule2); border-radius: 50%; background: #fff; color: var(--sf-ink); font-size: 13px; cursor: pointer; }
+.sf-c-k { margin: 0; font-size: 11.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--sf-green); }
+.sf-card h3 { margin: 2px 36px 0 0; font-family: var(--sf-serif); font-size: 26px; font-weight: 600; letter-spacing: -.01em; line-height: 1.1; }
+.sf-card h3 span { color: var(--muted2); font-size: 20px; }
+.sf-c-big { margin: 6px 0 0; font-size: 30px; font-weight: 800; line-height: 1.15; }
+.sf-c-big small { margin-left: 6px; font-size: 13px; font-weight: 500; color: var(--muted); }
+.sf-c-none { margin: 8px 0 0; font-size: 14px; color: var(--muted2); }
+.sf-c-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 14px; padding-top: 12px; border-top: 1px solid #eee; }
+.sf-c-row b { display: block; font-size: 20px; }
+.sf-c-row span { font-size: 12.5px; line-height: 1.35; color: var(--muted2); }
+.sf-c-row i { font-style: normal; color: var(--muted); }
+.sf-c-kp { display: flex; align-items: center; gap: 16px; margin-top: 12px; font-size: 13px; font-weight: 700; color: var(--sf-ink); text-decoration: none; }
+.sf-c-kp:hover span:last-child { text-decoration: underline; }
+.sf-c-fc { display: flex; flex: none; }
+.sf-c-fc img, .sf-c-fc i { width: 30px; height: 30px; border-radius: 50%; border: 2px solid #fff; object-fit: cover; object-position: center top; filter: grayscale(1); background: #f0f0f0; display: inline-grid; place-items: center; font-style: normal; font-size: 10px; }
+.sf-c-fc > * + * { margin-left: -9px; }
+@media (max-width: 620px) {
+  .sf-find { flex-direction: column; align-items: stretch; }
+  .sf-srch { flex: none; }
+  .sf-show { align-self: center; }
+  .sf-c-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .sf-c-row div { display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: baseline; }
+  .sf-c-big small { display: block; margin: 2px 0 0; }
+  .sf-c-row { gap: 10px; }
+  .sf-c-row b { font-size: 18px; }
+  .sf-c-row span { font-size: 12px; }
+}

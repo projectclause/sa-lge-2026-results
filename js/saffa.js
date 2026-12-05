@@ -15,6 +15,7 @@
     const people = D.diaspora.slice().sort((a, b) => b.n - a.n), missions = D.missions;
     const byMap = new Map(people.map((p) => [p.map, p]));
     const isCG = (m) => /consul/i.test(m.type);
+    const misByMap = d3.group(missions, (m) => m.map);
     // countries broken down by state or province (US, Australia, Canada): their census figures by region
     const STATE = new Map(ST.map((c) => [c.map, c]));
     const regOf = new Map(); ST.forEach((c) => c.regions.forEach((r) => { r.country = c; regOf.set(c.gu + "-" + r.id, r); }));
@@ -155,7 +156,8 @@
     function hideTip() { tip.hidden = true; }
     function pick(d, el) {
       hot = d; draw(); syncList();
-      const c = proj(d.ll); if (c) showTip(d, c[0], c[1]);
+      if (d.fl) { const c = proj(d.ll); if (c) showTip(d, c[0], c[1]); return; }
+      hideTip(); card(d);
     }
     [bubs, mis].forEach((sel) => sel
       .on("mouseenter", function (e, d) { const c = proj(d.ll); hot = d; draw(); showTip(d, c[0], c[1]); })
@@ -164,13 +166,20 @@
     subs.on("mouseenter", function (e, f) { const r = regOf.get(f.properties.c + "-" + f.properties.id), c = proj(r.ll); if (!c) return; hot = r; draw(); showTip(r, c[0], c[1]); })
       .on("mouseleave", () => { hot = null; draw(); hideTip(); })
       .on("click", function (e, f) { e.stopPropagation(); stop(); pick(regOf.get(f.properties.c + "-" + f.properties.id)); });
+    lands.style("cursor", (f) => byMap.has(f.properties.n) || misByMap.has(f.properties.n) ? "pointer" : null)
+      .on("click", function (e, f) { const n = f.properties.n, d = byMap.get(n) || (misByMap.get(n) || [])[0]; if (!d) return; e.stopPropagation(); stop(); pick(d); });
     svg.on("click", () => { hot = null; draw(); hideTip(); syncList(); });
 
     // ---------- controls ----------
-    document.querySelectorAll(".sf-seg button").forEach((b) => b.addEventListener("click", () => {
-      show = b.dataset.show; document.querySelectorAll(".sf-seg button").forEach((x) => x.setAttribute("aria-pressed", x === b));
-      hot = null; hideTip(); flightsOn(show === "flights"); setKey(); draw();
-    }));
+    // South Africans and Missions switches (both on to start); either can be turned off
+    const sw = [...root.querySelectorAll(".sf-show button")];
+    const on = (l) => { const b = sw.find((x) => x.dataset.l === l); return !b || b.getAttribute("aria-pressed") === "true"; };
+    function setShow(v) {
+      if (v === "both") sw.forEach((b) => b.setAttribute("aria-pressed", "true"));
+      show = on("people") && on("missions") ? "both" : on("people") ? "people" : on("missions") ? "missions" : "none";
+      hideTip(); flightsOn(show === "flights"); setKey(); draw();
+    }
+    sw.forEach((b) => b.addEventListener("click", () => { b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") !== "true"); hot = null; setShow(); }));
     const go = root.querySelector(".sf-go");
     go.innerHTML = VIEWS.map(([n], i) => `<button type="button" data-i="${i}">${esc(n)}</button>`).join("");
     go.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; hideTip(); hot = null; const v = VIEWS[+b.dataset.i][1]; fly([-v[0], -v[1]]); });
@@ -274,10 +283,10 @@
       .map(({ m, i }) => `<button type="button" class="sf-mrow" data-i="${i}"><span><b>${esc(m.city)}</b><br><span>${esc(m.country)}</span></span><em>${esc(m.type)}</em></button>`).join("")).join("");
     pPanel.addEventListener("click", (e) => {
       const rr = e.target.closest(".sf-rrow");
-      if (rr) { const r = regOf.get(rr.dataset.r); if (show === "missions" || show === "flights") document.querySelector('.sf-seg [data-show="both"]').click(); hot = r; syncList(); hideTip(); fly(r.ll, () => pick(r)); return; }
+      if (rr) { const r = regOf.get(rr.dataset.r); if (show === "missions" || show === "flights") setShow("both"); hot = r; syncList(); hideTip(); fly(r.ll, () => pick(r)); return; }
     });
-    pPanel.addEventListener("click", (e) => { const b = e.target.closest(".sf-row"); if (!b) return; const p = people[+b.dataset.i]; const st = STATE.get(p.map); if (st) { const box2 = pPanel.querySelector(`.sf-regs[data-c="${st.gu}"]`); box2.hidden = false; } if (show === "missions" || show === "flights") document.querySelector('.sf-seg [data-show="both"]').click(); hot = p; syncList(); hideTip(); fly(p.ll, () => pick(p)); });
-    mPanel.addEventListener("click", (e) => { const b = e.target.closest(".sf-mrow"); if (!b) return; const m = missions[+b.dataset.i]; if (show === "people" || show === "flights") document.querySelector('.sf-seg [data-show="both"]').click(); hot = m; syncList(); hideTip(); fly(m.ll, () => pick(m)); });
+    pPanel.addEventListener("click", (e) => { const b = e.target.closest(".sf-row"); if (!b) return; const p = people[+b.dataset.i]; const st = STATE.get(p.map); if (st) { const box2 = pPanel.querySelector(`.sf-regs[data-c="${st.gu}"]`); box2.hidden = false; } if (show === "missions" || show === "flights") setShow("both"); hot = p; syncList(); hideTip(); fly(p.ll, () => pick(p)); });
+    mPanel.addEventListener("click", (e) => { const b = e.target.closest(".sf-mrow"); if (!b) return; const m = missions[+b.dataset.i]; if (show === "people" || show === "flights") setShow("both"); hot = m; syncList(); hideTip(); fly(m.ll, () => pick(m)); });
     function syncList() {
       pPanel.querySelectorAll(".sf-row").forEach((b) => b.classList.toggle("sf-hot", hot === people[+b.dataset.i]));
       const hi = people.indexOf(hot), hr = hot && hot.country ? people.findIndex((q) => q.map === hot.country.map) : -1;
@@ -297,10 +306,68 @@
     setKey();
     root.querySelector(".sf-src").innerHTML = `People: South African-born residents of each country, from each country's own census or statistics office where available, otherwise the UN's International Migrant Stock (2020), as compiled on Wikipedia's <a href="https://en.wikipedia.org/wiki/South_African_diaspora" target="_blank" rel="noopener">South African diaspora</a> page. Figures come from different years and some are estimates (marked ~), so they are not exactly comparable. The worldwide total is the UN's 2020 estimate. The list shows the ${people.length} countries with the largest communities. Missions: South Africa's embassies, high commissions, consulates and other offices abroad, from DIRCO's list as compiled on Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_South_Africa" target="_blank" rel="noopener">list of diplomatic missions of South Africa</a>; missions to the UN are not shown. States, provinces and regions: ${ST.map((c) => `${esc(c.name)}, ${esc(c.source)} (${esc(c.year)})`).join("; ")}. Map outlines: Natural Earth (via world-atlas, sane-topojson and chizu); UK regions combined from Natural Earth’s council areas. Updated ${esc(D.updated)}.`;
 
+    // ---------- selected country card (under the globe) ----------
+    const cardEl = root.querySelector(".sf-card");
+    const CCMAP = { us: "United States of America", gb: "United Kingdom", au: "Australia", ch: "Switzerland", es: "Spain", il: "Israel", nl: "Netherlands", de: "Germany", fr: "France", ae: "United Arab Emirates", ca: "Canada", nz: "New Zealand" };
+    let KEYP = [];
+    d3.json("data/saffa-key.json").then((k) => { KEYP = k; }).catch(() => {});
+    const nameOf = (map) => (byMap.get(map) || {}).name || ((misByMap.get(map) || [])[0] || {}).country || map;
+    function card(d) {
+      if (!cardEl) return;
+      const map = d.country && d.country.regions ? d.country.map : d.map, sub = d.country && d.country.regions ? d : null;
+      const p = byMap.get(map), ms = misByMap.get(map) || [], rank = p ? people.indexOf(p) + 1 : 0;
+      const kp = KEYP.filter((k) => CCMAP[k.cc] === map);
+      const fig = sub ? `<p class="sf-c-big">${fmt(sub.n)}<small>South African-born residents in ${esc(sub.name)} · ${esc(sub.country.source)}, ${esc(sub.country.year)}</small></p>`
+        : p ? `<p class="sf-c-big">${p.approx ? "~" : ""}${fmt(p.n)}<small>South African-born residents · ${yearNote(p)}</small></p>` : `<p class="sf-c-none">No count of South Africans living here in our sources.</p>`;
+      const ini = (n) => n.split(/\s+/).map((w) => w[0]).slice(0, 2).join("");
+      cardEl.innerHTML = `<button type="button" class="sf-c-x" aria-label="Close">✕</button>
+        <p class="sf-c-k">Selected ${sub ? esc(sub.country.unit) : "country"}</p><h3>${esc(sub ? sub.name : nameOf(map))}${sub ? `<span>, ${esc(nameOf(map))}</span>` : ""}</h3>${fig}
+        <div class="sf-c-row">
+          <div><b>${rank ? "#" + rank : "–"}</b><span>${rank ? `largest South African community abroad, of ${people.length}` : "not among the largest communities"}</span></div>
+          <div><b>${ms.length}</b><span>${ms.length ? `South African ${ms.length === 1 ? "mission" : "missions"}: ${ms.map((m) => `${esc(m.city)} <i>(${esc(m.type.toLowerCase())})</i>`).join(", ")}` : "South African missions"}</span></div>
+          <div><b>${kp.length}</b><span>key South Africans living here</span></div>
+        </div>
+        ${kp.length ? `<a class="sf-c-kp" href="#sf-kp-h"><span class="sf-c-fc">${kp.slice(0, 5).map((k) => k.img ? `<img src="${esc(k.img)}" alt="" loading="lazy">` : `<i>${esc(ini(k.n))}</i>`).join("")}</span><span>${kp.slice(0, 3).map((k) => esc(k.n)).join(", ")}${kp.length > 3 ? ` and ${kp.length - 3} more` : ""} ›</span></a>` : ""}`;
+      cardEl.hidden = false;
+      cardEl.querySelector(".sf-c-x").onclick = () => { cardEl.hidden = true; hot = null; draw(); syncList(); };
+      if (cardEl.getBoundingClientRect().top > innerHeight - 80) cardEl.scrollIntoView({ behavior: REDUCE ? "auto" : "smooth", block: "nearest" });
+    }
+
+    // ---------- find a country ----------
+    const fIn = root.querySelector(".sf-srch input"), fList = root.querySelector(".sf-sugg");
+    if (fIn) {
+      const norm = (t) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      const IDX = [...people.map((p) => ({ t: p.name, sub: `${p.approx ? "~" : ""}${fmt(p.n)} South Africans`, d: p })),
+        ...[...misByMap].filter(([m]) => !byMap.has(m)).map(([m, l]) => ({ t: l[0].country, sub: `${l.length} ${l.length === 1 ? "mission" : "missions"}`, d: l[0] })),
+        ...allReg.map((r) => ({ t: r.name, sub: `${esc(r.country.unit[0].toUpperCase() + r.country.unit.slice(1))}, ${r.country.name}`, d: r })),
+        ...missions.filter((m) => !/^\s*$/.test(m.city || "")).map((m) => ({ t: m.city, sub: `${m.type}, ${m.country}`, d: m }))];
+      let hits = [], at = -1;
+      const go2 = (h) => { fIn.value = h.t; fList.hidden = true; fIn.blur(); const d = h.d; if (show !== "both") setShow("both"); if (d.country && d.country.regions) { const b = pPanel.querySelector(`.sf-regs[data-c="${d.country.gu}"]`); if (b) b.hidden = false; } hot = d; syncList(); hideTip(); fly(d.ll, () => pick(d)); };
+      const list = () => {
+        const q = norm(fIn.value.trim()); at = -1;
+        if (!q) { fList.hidden = true; return; }
+        const seen = new Set();
+        hits = IDX.filter((h) => norm(h.t).includes(q)).sort((a, b) => (norm(b.t).startsWith(q) - norm(a.t).startsWith(q)) || IDX.indexOf(a) - IDX.indexOf(b))
+          .filter((h) => { const k = h.t + h.sub; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 7);
+        fList.innerHTML = hits.length ? hits.map((h, i) => `<li role="option" data-i="${i}"><b>${esc(h.t)}</b><span>${esc(h.sub)}</span></li>`).join("") : `<li class="sf-sugg-none">No South Africans or missions found for “${esc(fIn.value.trim())}”</li>`;
+        fList.hidden = false;
+      };
+      fIn.addEventListener("input", list);
+      fIn.addEventListener("focus", () => { if (fIn.value.trim()) list(); });
+      fIn.addEventListener("keydown", (e) => {
+        const li = [...fList.querySelectorAll("li[data-i]")];
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); if (!li.length) return; at = (at + (e.key === "ArrowDown" ? 1 : -1) + li.length) % li.length; li.forEach((x, i) => x.classList.toggle("on", i === at)); }
+        else if (e.key === "Enter") { e.preventDefault(); const h = hits[at < 0 ? 0 : at]; if (h) go2(h); }
+        else if (e.key === "Escape") fList.hidden = true;
+      });
+      fList.addEventListener("mousedown", (e) => { const li = e.target.closest("li[data-i]"); if (!li) return; e.preventDefault(); go2(hits[+li.dataset.i]); });
+      document.addEventListener("click", (e) => { if (!e.target.closest(".sf-srch")) fList.hidden = true; });
+    }
+
     // for the ask bar: turn the globe to a country, state or mission and show its card
     window.SAFFA = {
       data: { people, missions, states: ST, total: D.total, world: W.features.map((f) => f.properties.n) },
-      focus(d) { if (!d) return; if (show !== "both") document.querySelector('.sf-seg [data-show="both"]').click(); if (d.country && d.country.regions) { const b = pPanel.querySelector(`.sf-regs[data-c="${d.country.gu}"]`); if (b) b.hidden = false; } hot = d; syncList(); hideTip(); root.querySelector(".sf-globe").scrollIntoView({ behavior: REDUCE ? "auto" : "smooth", block: "center" }); fly(d.ll, () => pick(d)); }
+      focus(d) { if (!d) return; if (show !== "both") setShow("both"); if (d.country && d.country.regions) { const b = pPanel.querySelector(`.sf-regs[data-c="${d.country.gu}"]`); if (b) b.hidden = false; } hot = d; syncList(); hideTip(); root.querySelector(".sf-globe").scrollIntoView({ behavior: REDUCE ? "auto" : "smooth", block: "center" }); fly(d.ll, () => pick(d)); }
     };
     size();
     addEventListener("resize", size);
