@@ -162,3 +162,29 @@
   addEventListener("hashchange", () => { if (cur && !document.querySelector(`.ls-bar[data-id="${cur.id}"]`)) { stop(); cur = null; } });
   scan();
 })();
+
+// "In brief" everywhere on the site: the first three points show, the rest open from "See N more" (and close again).
+// Lists drawn later (tracker pages redraw on a timer or a tab change) are picked up as they appear.
+(function () {
+  const css = ".bm-x{display:none!important}.bm-btn{display:inline-flex;align-items:center;gap:6px;margin:12px 0 0;padding:7px 14px;border:1px solid var(--text,#121212);border-radius:999px;background:none;color:inherit;font:inherit;font-size:14px;font-weight:700;cursor:pointer}.bm-btn::after{content:\"\";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}.bm-btn[aria-expanded=true]::after{transform:rotate(-135deg) translate(-2px,0)}@media (hover:hover){.bm-btn:hover{background:var(--text,#121212);color:#fff}}";
+  const SHOW = 3;
+  function fold(ul) {
+    if (ul.dataset.bm) return; ul.dataset.bm = "1";
+    const li = [...ul.children].filter((x) => x.tagName === "LI");
+    if (li.length <= SHOW) return;
+    li.slice(SHOW).forEach((x) => x.classList.add("bm-x"));
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "bm-btn"; b.setAttribute("aria-expanded", "false");
+    const label = () => (b.getAttribute("aria-expanded") === "true" ? "See less" : `See ${li.length - SHOW} more`);
+    b.textContent = label();
+    b.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); const open = b.getAttribute("aria-expanded") !== "true"; b.setAttribute("aria-expanded", String(open)); li.slice(SHOW).forEach((x) => x.classList.toggle("bm-x", !open)); b.textContent = label(); });
+    ul.after(b);
+  }
+  const scan = () => document.querySelectorAll(".pl-brief ul, ul.pr-brief").forEach(fold);
+  function start() {
+    const s = document.createElement("style"); s.textContent = css; document.head.appendChild(s);
+    scan();
+    let t = 0; new MutationObserver(() => { if (!t) t = requestAnimationFrame(() => { t = 0; scan(); }); }).observe(document.body, { childList: true, subtree: true });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();
