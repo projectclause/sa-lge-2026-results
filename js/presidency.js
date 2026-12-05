@@ -44,7 +44,7 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
         const none = (w) => `<p class="mk-vnone">No ${w} articles from the voices we follow yet.</p>`;
         const grid = (l) => l.length ? `<div class="pr-vgrid">${l.map(vcard).join("")}</div>` : "";
         // GNU: South African voices under Analysis & commentary | Reporting | Public Broadcaster tabs, as on the Mayors Tracker
-        const beats = (l) => { const T = [["analysis", "Analysis &amp; commentary"], ["reporting", "Reporting"], ["pb", "Public Broadcaster"], ["yt", "YouTube TV"]].map(([k, t]) => [k, t, l.filter((v) => (v.beat || "reporting") === k)]).filter((t) => t[2].length);
+        const beats = (l) => { const T = [["yt", "YouTube TV"], ["analysis", "Analysis &amp; commentary"], ["reporting", "Reporting"], ["pb", "Public Broadcaster"]].map(([k, t]) => [k, t, l.filter((v) => (v.beat || "reporting") === k)]).filter((t) => t[2].length);
           return `<div class="pl-vtabs" role="tablist">${T.map(([k, t, vs], i) => `<button type="button" role="tab" data-beat="${k}" aria-selected="${i === 0}">${t} <i>${vs.length}</i></button>`).join("")}</div>${T.map(([k, , vs], i) => `<div class="pl-beat mk-beat" data-beat="${k}"${i ? " hidden" : ""}>${grid(vs)}</div>`).join("")}`; };
         return `<section class="pl-sec pr-voices mk-voices"><h3 class="pl-sh">Voices</h3>
           <div class="mk-sc" role="tablist" aria-label="Voices"><button type="button" role="tab" data-sc="sa" aria-selected="true">South Africa <i>${sa.length}</i></button><button type="button" role="tab" data-sc="intl" aria-selected="false">International <i>${intl.length}</i></button></div>
