@@ -211,9 +211,6 @@
     .ed-brief li>span{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#777;padding-top:3px}
     .ed-brief em{font-style:normal;color:#c8102e;font-weight:600}.ed-brief .ed-mu{color:#666}
     .ed-head .ed-byline{display:flex;align-items:center;gap:10px;margin:14px 0 18px}
-    .ed-faces{display:inline-flex}.ed-faces:empty{display:none}
-    .ed-faces img,.ed-faces i{width:30px;height:30px;border-radius:50%;object-fit:cover;object-position:top;filter:grayscale(1);background:#eee;display:inline-grid;place-items:center;font:700 10.5px "DM Sans",sans-serif;font-style:normal;margin-right:-10px;border:2px solid #fff;box-sizing:border-box}
-    .ed-faces+span{margin-left:10px}
     .ed-b-tv{display:flex;flex-wrap:wrap;gap:8px 22px}
     .ed-tv{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
     .ed-tv .ed-sq{display:block;width:32px;height:32px;flex:none;border-radius:7px;overflow:hidden;background:#eee;border:1px solid #dedede;box-sizing:border-box}
@@ -505,7 +502,7 @@
 <h2 class="ed-title" id="greet">Here’s how the coalitions story spread and went global today.</h2>
 <p class="ed-lede" aria-live="polite"></p>
 <ul class="ed-brief"><li><span>Went global</span><div class="ed-b-gl"></div></li><li><span>Key players</span><div class="ed-b-tv" data-g="player"></div></li><li><span>Busiest voices</span><div class="ed-b-tv" data-g="voice"></div></li><li><span>Tracked so far</span><div class="ed-b-ct"></div></li></ul>
-<p class="ed-byline"><span class="ed-faces" aria-hidden="true"></span><span>By <b>Preamble</b> <span class="ed-sep">·</span> <span id="ed-updated"></span></span></p>
+<p class="ed-byline"><span id="ed-updated"></span></p>
 </header>
     <div class="pnt-in bf-brief">
       <p class="pnt-counts">&nbsp;</p>
@@ -934,7 +931,6 @@
         el.style.transform = `translateY(${k * 29}px)`; el.style.opacity = "1";
       });
       S.prevRank = top.map((t) => t.j);
-      const t3 = top.slice(0, 3);
       const tini = (n) => (n || "?").split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
       // two lines in the briefing: key players (articles about them) and the busiest voices (pieces they wrote or presented)
       const all = Object.entries(tally).map(([j, s]) => ({ j, n: s.size })).sort((a, b) => b.n - a.n || (S.J[a.j]?.n || "").localeCompare(S.J[b.j]?.n || ""));
@@ -942,12 +938,6 @@
         const pl = box.dataset.g === "player", list = all.filter((t) => (S.J[t.j]?.group === "player") === pl).slice(0, 3);
         box.innerHTML = list.length ? list.map((t) => { const p = S.J[t.j] || {}; return `<span class="ed-tv">${p.img ? `<b class="ed-sq"><img src="${esc(p.img)}" alt="" width="32" height="32" loading="lazy"></b>` : `<i>${esc(tini(p.n))}</i>`}<button type="button" class="pnt-go" data-j="${esc(t.j)}">${esc(p.n || t.j)}</button> <em title="${pl ? "articles about them" : "pieces"}">${t.n}</em></span>`; }).join("") : '<span class="ed-mu">None yet.</span>';
         box.querySelectorAll("img").forEach((im) => { im.onerror = () => { const i = document.createElement("i"); const w = im.parentNode; i.textContent = tini(w.nextElementSibling.textContent); w.replaceWith(i); }; });
-      });
-      const fc = $(".ed-faces"); fc.innerHTML = "";
-      t3.forEach((t) => {
-        const p = S.J[t.j] || {}, ini = (p.n || "?").split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
-        const fb = () => { const i = document.createElement("i"); i.textContent = ini; return i; };
-        if (p.img) { const im = new Image(); im.src = p.img; im.alt = ""; im.width = im.height = 30; im.onerror = () => im.replaceWith(fb()); fc.append(im); } else fc.append(fb());
       });
     }
 
