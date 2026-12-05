@@ -5,7 +5,8 @@
   "key": "gnu",
   "title": "Government of National Unity",
   "peopleTitle": "Key players",
-  "info": "Preamble’s GNU tracker gathers reporting on South Africa’s Government of National Unity, the national coalition formed in 2024, from established news outlets in South Africa and around the world. Its key players are the cabinet ministers who serve in it, listed as on Parliament’s record of the national executive (2 December 2026), and former DA leader John Steenhuisen, now a deputy minister: DA ministers on blue, ANC ministers on yellow. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official government page."
+  "info": "Preamble’s GNU tracker gathers reporting on South Africa’s Government of National Unity, the national coalition formed in 2024, from established news outlets in South Africa and around the world. Its key players are the cabinet ministers who serve in it, listed as on Parliament’s record of the national executive (2 December 2026), and former DA leader John Steenhuisen, now a deputy minister: DA ministers on blue, ANC ministers on yellow. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official government page.",
+  "beats": true
  },
  "people": [
   {
@@ -700,7 +701,8 @@
     "url": "https://elections.sabcnews.com/elections2026/election-news/article/da-confused-about-its-role-within-gnu-ramaphosa/"
    },
    "logo": "sabcnews",
-   "img": "assets/journalists/lebo-tshangela.jpg"
+   "img": "assets/journalists/lebo-tshangela.jpg",
+   "beat": "pb"
   },
   {
    "k": "patel",
@@ -725,7 +727,8 @@
     "url": "https://www.citizen.co.za/news/south-africa/politics/ramaphosa-fires-back-da-anc-wont-be-lame-ducks-over-gnu-threat/"
    },
    "logo": "citizen",
-   "img": "assets/journalists/faizel-patel.jpg"
+   "img": "assets/journalists/faizel-patel.jpg",
+   "beat": "reporting"
   },
   {
    "k": "majadibodu",
@@ -762,7 +765,8 @@
     "url": "https://iol.co.za/mercury/news/2026-12-03-ramaphosa-responds-as-da-weighs-future-in-gnu/"
    },
    "logo": "iol",
-   "img": "assets/journalists/simon-majadibodu.jpg"
+   "img": "assets/journalists/simon-majadibodu.jpg",
+   "beat": "reporting"
   },
   {
    "k": "sibiya",
@@ -786,7 +790,8 @@
     "t": "2026-12-03T09:12:55Z",
     "url": "https://www.sabcnews.com/sabcnews/ramaphosa-says-anc-ready-to-respond-to-das-gnu-decision/"
    },
-   "logo": "sabcnews"
+   "logo": "sabcnews",
+   "beat": "pb"
   },
   {
    "k": "calland",
@@ -810,7 +815,8 @@
     "t": "2026-12-02T03:00:00Z",
     "url": "https://www.businessday.co.za/opinion/2026-12-02-richard-calland-will-the-gnu-survive-municipal-coalition-turmoil/"
    },
-   "logo": "businessday"
+   "logo": "businessday",
+   "beat": "analysis"
   },
   {
    "k": "cohen",
@@ -835,7 +841,8 @@
     "url": "https://fm.co.za/news-and-fox/2026-11-29-is-the-rand-putting-a-price-on-gauteng-s-coalition-deals/"
    },
    "logo": "financialmail",
-   "img": "assets/journalists/tim-cohen.jpg"
+   "img": "assets/journalists/tim-cohen.jpg",
+   "beat": "analysis"
   },
   {
    "k": "naki",
@@ -859,7 +866,8 @@
     "t": "2026-11-30T05:30:00Z",
     "url": "https://www.citizen.co.za/news/south-africa/politics/da-unlikely-to-quit-gnu-despite-coalition-tensions/"
    },
-   "logo": "citizen"
+   "logo": "citizen",
+   "beat": "reporting"
   },
   {
    "k": "lsimelane",
@@ -890,7 +898,8 @@
     "url": "https://www.dailymaverick.co.za/article/2026-11-29-gnus-future-in-the-balance-as-anc-da-relations-hit-the-rocks/"
    },
    "img": "assets/journalists/lunga-simelane.jpg",
-   "logo": "dailymaverick"
+   "logo": "dailymaverick",
+   "beat": "reporting"
   },
   {
    "k": "mashishi",
@@ -914,7 +923,8 @@
     "t": "2026-11-29T07:56:00Z",
     "url": "https://www.dailymaverick.co.za/article/2026-11-29-gnus-future-in-the-balance-as-anc-da-relations-hit-the-rocks/"
    },
-   "logo": "dailymaverick"
+   "logo": "dailymaverick",
+   "beat": "reporting"
   },
   {
    "k": "mokone",
@@ -944,7 +954,8 @@
     "t": "2026-11-28T22:00:00Z",
     "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-da-to-rethink-gnu-role-after-coalition-snubs/"
    },
-   "logo": "sundaytimes"
+   "logo": "sundaytimes",
+   "beat": "reporting"
   },
   {
    "k": "arde",
@@ -968,7 +979,8 @@
     "t": "2026-11-24T21:05:00Z",
     "url": "https://www.dailymaverick.co.za/article/2026-11-24-mayoral-vote-in-ethekwini-delayed-as-parties-horse-trade-for-kzn-power/"
    },
-   "logo": "dailymaverick"
+   "logo": "dailymaverick",
+   "beat": "reporting"
   },
   {
    "k": "moichela",
@@ -993,7 +1005,8 @@
     "url": "https://iol.co.za/lge2026/2026-11-23-dont-threaten-us-anc-hits-back-at-da-over-gnu-threats/"
    },
    "img": "assets/journalists/kamogelo-moichela.jpg",
-   "logo": "iol"
+   "logo": "iol",
+   "beat": "reporting"
   },
   {
    "k": "cele",
@@ -1080,7 +1093,8 @@
     "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-14-anc-plots-life-without-the-da-gnu-on-the-line-as-coalition-talks-start/"
    },
    "img": "assets/journalists/lizeka-tandwa.jpg",
-   "logo": "sundaytimes"
+   "logo": "sundaytimes",
+   "beat": "reporting"
   },
   {
    "k": "butale",
@@ -1104,7 +1118,8 @@
     "t": "2026-11-13T08:57:47Z",
     "url": "https://briefly.co.za/politics/258865-gayton-mckenzie-predicts-da-biggest-loser-2026-coalition-negotiations/"
    },
-   "logo": "briefly"
+   "logo": "briefly",
+   "beat": "reporting"
   }
  ],
  "voices_note": "Journalists whose own articles on the Government of National Unity we found, newest first."
