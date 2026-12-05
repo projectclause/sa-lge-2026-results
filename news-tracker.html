@@ -201,6 +201,12 @@
     .ed-faces{display:inline-flex}.ed-faces:empty{display:none}
     .ed-faces img,.ed-faces i{width:30px;height:30px;border-radius:50%;object-fit:cover;object-position:top;filter:grayscale(1);background:#eee;display:inline-grid;place-items:center;font:700 10.5px "DM Sans",sans-serif;font-style:normal;margin-right:-10px;border:2px solid #fff;box-sizing:border-box}
     .ed-faces+span{margin-left:10px}
+    .ed-b-tv{display:flex;flex-wrap:wrap;gap:8px 22px}
+    .ed-tv{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+    .ed-tv .ed-sq{display:block;width:32px;height:32px;flex:none;border-radius:7px;overflow:hidden;background:#eee;border:1px solid #dedede;box-sizing:border-box}
+    .ed-tv .ed-sq img{margin:-1px}
+    .ed-tv .ed-sq img{display:block;width:32px;height:32px;transform:scale(1.45);filter:grayscale(1)}
+    .ed-tv i{width:32px;height:32px;flex:none;border-radius:7px;object-fit:cover;object-position:top;filter:grayscale(1);background:#eee;display:inline-grid;place-items:center;font:700 11px "DM Sans",sans-serif;font-style:normal;color:#555}
     .bf-brief .pnt-counts,.bf-brief .pnt-today{display:none!important}
     @media (max-width:620px){.ed-head .ed-title{font-size:29px}.ed-lede{font-size:17px}.ed-brief li{grid-template-columns:1fr;gap:3px}}
     .greet{margin:0;padding:12px 0 0;border:0;border-top:1px solid var(--fg);font:italic 400 17px/1.4 "DM Sans",sans-serif;color:var(--fg);min-height:1.4em}
@@ -853,7 +859,9 @@
       });
       S.prevRank = top.map((t) => t.j);
       const t3 = top.slice(0, 3);
-      $(".ed-b-tv").innerHTML = t3.length ? t3.map((t) => `<button type="button" class="pnt-go" data-j="${esc(t.j)}">${esc(S.J[t.j]?.n || t.j)}</button> <em>${t.n}</em>`).join('<span class="ed-mu"> · </span>') : '<span class="ed-mu">No pieces yet.</span>';
+      const tini = (n) => (n || "?").split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+      $(".ed-b-tv").innerHTML = t3.length ? t3.map((t) => { const p = S.J[t.j] || {}; return `<span class="ed-tv">${p.img ? `<b class="ed-sq"><img src="${esc(p.img)}" alt="" width="32" height="32" loading="lazy"></b>` : `<i>${esc(tini(p.n))}</i>`}<button type="button" class="pnt-go" data-j="${esc(t.j)}">${esc(p.n || t.j)}</button> <em>${t.n}</em></span>`; }).join("") : '<span class="ed-mu">No pieces yet.</span>';
+      $(".ed-b-tv").querySelectorAll("img").forEach((im) => { im.onerror = () => { const i = document.createElement("i"); const w = im.parentNode; i.textContent = tini(w.nextElementSibling.textContent); w.replaceWith(i); }; });
       const fc = $(".ed-faces"); fc.innerHTML = "";
       t3.forEach((t) => {
         const p = S.J[t.j] || {}, ini = (p.n || "?").split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
