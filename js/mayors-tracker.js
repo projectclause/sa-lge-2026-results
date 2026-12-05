@@ -50,17 +50,11 @@ const OLOGO_MT = {"702": "702", "BD": "businessday", "Business Day": "businessda
       const P = null;
       const brief = (st) => `<ul class="pr-brief">${st.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`;
       const [lead, ...rest] = stories;
-      const people = `<h3 class="pl-sh pr-keyh">The metro mayors</h3>
-        <div class="pr-people pr-mayors">${(D.mayors || []).map((x) => { const mine = reps.filter((r) => (r.who || []).includes(x.k)); const last = mine.map((r) => r.t || r.d).sort().pop(); const card = `${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}${x.party ? ` · ${esc(x.party)}` : ""}</span>${last ? `<i class="pl-vlast pr-last">Latest ${last.length > 10 ? agoT(last) : ago(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles about them in this view">${mine.length}</em>`;
-          // tap a card to open the list of articles about them, newest first
-          return mine.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(mine)}</details>` : `<div class="pr-pres">${card}</div>`; }).join("")}</div>`;
-      // former presidents: their own articles live only in each card's drop-down (not in the stories or report counts)
-      // the mayors' teams (for now Johannesburg): photo, name and role, no article list
-      const team = D.team && (D.team.people || []).length ? `<h3 class="pl-sh pr-keyh">${esc(D.team.title)} <span class="pl-covn">${new Set(D.team.people.flatMap((x) => (x.arts || []).map((r) => r.h))).size} articles · ${esc(D.team.note || "")}</span></h3><div class="pr-people pr-mayors pr-team">${D.team.people.map((x) => {
-        const arts = x.arts || [], last = arts.map((r) => r.t).sort().pop();
-        const card = `${face(x)}<span><b>${esc(x.n)}</b><span>${esc(x.role)}${x.party ? ` · ${esc(x.party)}` : ""}</span>${last ? `<i class="pl-vlast pr-last">Latest ${agoT(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles naming them in the past 30 days">${arts.length}</em>`;
-        return arts.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(arts)}</details>` : `<div class="pr-pres">${card}</div>`;
-      }).join("")}</div>` : "";
+      // the metro mayors and the mayor's team: the shared row of faces with a profile panel (js/people-rail.js)
+      const when = (r) => { const t = r.t || r.d; return t.length > 10 ? agoT(t) : ago(t); };
+      const people = window.PRail((D.mayors || []).map((x) => ({ ...x, role: x.role + (x.party ? ` · ${x.party}` : ""), short: x.role.replace(/^Mayor of /, ""), rs: reps.filter((r) => (r.who || []).includes(x.k)) })), { title: "The metro mayors", list: cov, when, label: "The metro mayors" });
+      const team = D.team && (D.team.people || []).length ? window.PRail(D.team.people.map((x, i) => ({ ...x, k: x.k || "t" + i, role: x.role + (x.party ? ` · ${x.party}` : ""), short: x.role.replace(/^MMC for /, "").split(" and ")[0], rs: (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) })) })),
+        { title: esc(D.team.title), sub: `<p class="pl-gsub">${new Set(D.team.people.flatMap((x) => (x.arts || []).map((r) => r.h))).size} articles in the past 30 days${D.team.note ? ` · ${esc(D.team.note)}` : ""}</p>`, list: cov, when, unit: "article", label: D.team.title }) : "";
       const former = "" && (D.former || []).length ? `<h3 class="pl-sh pr-keyh">Former presidents</h3><div class="pr-people pr-former">${D.former.map((x) => {
         const arts = (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) }));
         const last = arts.map((a) => a.t).sort().pop();

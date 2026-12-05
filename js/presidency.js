@@ -59,31 +59,10 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
       const P = D.president;
       const brief = (st) => `<ul class="pr-brief">${st.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`;
       const [lead, ...rest] = stories;
-      const people = `<h3 class="pl-sh pr-keyh">Key people</h3>
-        <div class="pr-people">${(D.people || [P, D.deputy, D.minister]).filter(Boolean).map((x) => { const mine = reps.filter((r) => (r.who || []).includes(x.k)); const last = mine.map((r) => r.t || r.d).sort().pop(); const card = `${face(x)}<span><b>${esc(x.n)}${x.info ? `<span class="pl-infow pr-pinfo"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-pi-${esc(x.k)}" aria-label="Who is ${esc(x.n)}?">i</button><span class="pl-infopop" id="pr-pi-${esc(x.k)}" role="note" hidden>${esc(x.info)}</span></span>` : ""}</b><span>${esc(x.role)}</span>${last ? `<i class="pl-vlast pr-last">Latest ${last.length > 10 ? agoT(last) : ago(last)}</i>` : ""}</span><em class="pr-cnt" title="Articles about them in this view">${mine.length}</em>`;
-          // tap a card to open the list of articles about them, newest first
-          return mine.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(mine)}</details>` : `<div class="pr-pres">${card}</div>`; }).join("")}</div>`;
-      // SA at WEF: a swipeable row of faces (the red ring is each person's share of the coverage) and, under it, a
-      // panel for the person picked (the most reported to start): their role, report count and their reports
-      const RAIL = D.page ? (() => {
-        const ps = (D.people || []).map((x) => ({ x, mine: reps.filter((r) => (r.who || []).includes(x.k)).sort((a, b) => (b.t || b.d).localeCompare(a.t || a.d)) }));
-        if (!ps.length) return "";
-        const max = Math.max(1, ...ps.map((p) => p.mine.length)), sel = ps.reduce((a, b) => (b.mine.length > a.mine.length ? b : a));
-        const short = (r) => esc(r.split(" of ")[0]);
-        const bg = (x) => (x.bg ? ` style="background:${esc(x.bg)}"` : "");
-        const info = (x) => (x.info ? `<span class="pl-infow pr-pinfo"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-pi-${esc(x.k)}" aria-label="Who is ${esc(x.n)}?">i</button><span class="pl-infopop" id="pr-pi-${esc(x.k)}" role="note" hidden>${esc(x.info)}</span></span>` : "");
-        return `<h3 class="pl-sh pr-keyh">Key people <span class="pr-rnote">ring = share of coverage</span></h3>
-          <div class="pr-rail" role="tablist" aria-label="Key people">${ps.map(({ x, mine }) => `<button type="button" role="tab" class="pr-ra" data-k="${esc(x.k)}" aria-selected="${x === sel.x}"><span class="pr-ring" style="--p:${Math.round(mine.length / max * 100)}%"><img src="${esc(x.img)}" alt=""${bg(x)} loading="lazy"></span><span class="pr-rc">${mine.length}</span><b>${esc(x.n.split(" ").slice(-1)[0])}</b><small>${short(x.role)}</small></button>`).join("")}</div>
-          ${ps.map(({ x, mine }) => { const last = mine.length ? (mine[0].t || mine[0].d) : null;
-            return `<div class="pr-pan" role="tabpanel" data-k="${esc(x.k)}"${x === sel.x ? "" : " hidden"}><img src="${esc(x.img)}" alt=""${bg(x)} loading="lazy"><div class="pr-panb"><h4>${esc(x.n)}${info(x)}</h4><p>${esc(x.role)} · ${mine.length ? `${mine.length} report${mine.length === 1 ? "" : "s"}, latest ${last.length > 10 ? agoT(last) : ago(last)}` : "no reports yet in this view"}</p>${mine.length ? cov(mine, 3) : ""}</div></div>`; }).join("")}`;
-      })() : "";
-      // former presidents: their own articles live only in each card's drop-down (not in the stories or report counts)
-      const former = (D.former || []).length ? `<h3 class="pl-sh pr-keyh">Former presidents</h3><div class="pr-people pr-former">${D.former.map((x) => {
-        const arts = (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) }));
-        const last = arts.map((a) => a.t).sort().pop();
-        const card = `${face(x)}<span><b>${esc(x.n)}${x.info ? `<span class="pl-infow pr-pinfo"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-pi-${esc(x.k)}" aria-label="Who is ${esc(x.n)}?">i</button><span class="pl-infopop" id="pr-pi-${esc(x.k)}" role="note" hidden>${esc(x.info)}</span></span>` : ""}</b><span>${esc(x.role)}${x.note ? ` · ${esc(x.note)}` : ""}</span>${last ? `<i class="pl-vlast pr-last">Latest ${agoT(last)}</i>` : ""}</span><em class="pr-cnt" title="Recent articles">${arts.length}</em>`;
-        return arts.length ? `<details class="pr-pdet"><summary class="pr-pres">${card}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(arts)}</details>` : `<div class="pr-pres">${card}</div>`;
-      }).join("")}</div>` : "";
+      // Key people and former presidents: the shared row of faces with a profile panel (js/people-rail.js)
+      const when = (r) => { const t = r.t || r.d; return t.length > 10 ? agoT(t) : ago(t); };
+      const people = window.PRail((D.people || [P, D.deputy, D.minister]).filter(Boolean).map((x) => ({ ...x, rs: reps.filter((r) => (r.who || []).includes(x.k)) })), { title: "Key people", list: covL, when });
+      const former = window.PRail((D.former || []).map((x) => ({ ...x, role: x.role + (x.note ? ` · ${x.note}` : ""), short: x.role.split(" of ")[0], rs: (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) })) })), { title: "Former presidents", list: covL, when, unit: "article", label: "Former presidents" });
       root.innerHTML = `
         <header class="pl-ed pr-ed">
           ${D.page ? "" : '<img class="pr-mast" src="assets/presidency/presidential-brief-logo.png" alt="Presidential Brief by Preamble" width="807" height="474">'}
@@ -96,9 +75,9 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
           <p class="pl-dek">${esc(lead.dek)}</p>
           <section class="pl-brief"><h2>In brief</h2>${brief(lead)}</section>
           ${D.page ? (() => { const id = "wef-" + lead.id, pg = (location.pathname.split("/").pop() || "sa-wef.html"); return `<div class="ls-bar ls-lead" data-id="${esc(id)}" data-url="https://preamble.co.za/${esc(pg)}" data-text="${esc([lead.h, lead.dek, (lead.brief || []).length ? "In brief. " + lead.brief.map((b) => (/[.!?…’'"]$/.test(b) ? b : b + ".")).join(" ") : ""].filter(Boolean).join(" \n"))}"><button type="button" class="sv-btn ls-ic" data-id="${esc(id)}" data-h="${esc(lead.h)}" data-cat="${esc(D.page.title)}" data-href="${esc(pg)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span></span></button></div>`; })() : ""}
-          ${D.page ? RAIL : people}${former}
+          ${people}${former}
           <h3 class="pl-sh pr-sh">Coverage</h3>${cov(lead.rs, 3)}
-        </article>` : `${D.page ? RAIL : people}${former}<p class="po-note">No reports in this view yet.</p>`}
+        </article>` : `${people}${former}<p class="po-note">No reports in this view yet.</p>`}
         ${voices(s)}
         ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs, 3)}</details>`).join("")}</section>` : ""}
         <section class="pl-sec"><h3 class="pl-sh">All reports <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps, 3)}</section>`;
@@ -107,8 +86,6 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
     render();
     addEventListener("hashchange", render);
     root.addEventListener("click", (e) => {
-      const ra = e.target.closest(".pr-ra");
-      if (ra) { const box = ra.closest(".pr-lead") || root; box.querySelectorAll(".pr-ra").forEach((x) => x.setAttribute("aria-selected", String(x === ra))); box.querySelectorAll(".pr-pan").forEach((p) => { p.hidden = p.dataset.k !== ra.dataset.k; }); return; }
       const sc = e.target.closest(".mk-sc button");
       if (sc) { const sec = sc.closest(".mk-voices"); sec.querySelectorAll(".mk-sc button").forEach((x) => x.setAttribute("aria-selected", String(x === sc))); sec.querySelectorAll(".mk-scp").forEach((x) => (x.hidden = x.dataset.sc !== sc.dataset.sc)); return; }
       const b = e.target.closest(".pr-vbtn"); if (!b) return;

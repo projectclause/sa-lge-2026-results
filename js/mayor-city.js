@@ -43,6 +43,13 @@ const OLOGO_MC = {"702": "702", "BD": "businessday", "Business Day": "businessda
     const lastM = about.map((r) => r.d).sort().pop();
     const mcard = `${face(mayor)}<span><b>${esc(mayor.n)}</b><span class="mk-port">Mayor</span><span class="mk-party">${plogo(mayor.party)}${esc(mayor.party)}</span>${lastM ? `<i class="pl-vlast pr-last">Latest ${ago(lastM)}</i>` : ""}</span><em class="pr-cnt" title="Reports about the mayor">${about.length}</em>`;
     const lead = about.length ? `<details class="pr-pdet mk-lead"><summary class="pr-pres">${mcard}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(about)}</details>` : `<div class="pr-pres mk-lead">${mcard}</div>`;
+    // the mayor and the committee: the shared row of faces with a profile panel (js/people-rail.js); the mayor is picked first
+    const when = (r) => (r.t ? agoT(r.t) : ago(r.d));
+    const players = window.PRail([
+      { ...mayor, k: K, role: `Mayor · ${mayor.party}`, short: "Mayor", meta: plogo(mayor.party), rs: about },
+      ...C.members.map((m) => ({ ...m, role: [m.role, m.port === m.role ? "" : m.port].filter(Boolean).join(" · ") + ` · ${m.party}`, short: m.port || m.role, meta: plogo(m.party), ini: m.n === "To be named" ? "?" : "", rs: reps.filter((r) => (r.who || []).includes(m.k)) })),
+      ...(C.vacant || []).map((v, i) => ({ ...v, k: "vac" + i, ini: "?", role: [v.port, v.party].filter(Boolean).join(" · "), short: v.port || v.party, meta: plogo(v.party), none: v.sworn ? `sworn in ${day(v.sworn)}, name to be added` : "seat not yet filled", rs: [] })),
+    ], { list: cov, when, sel: K, label: "Key players" });
     // Voices, as on the Mayors Tracker: journalists whose own articles name this mayor or city in the headline
     const NM = (C.names || []).map((w) => w.toLowerCase());
     const vcard = (v) => {
@@ -123,7 +130,7 @@ const OLOGO_MC = {"702": "702", "BD": "businessday", "Business Day": "businessda
         <h3 class="pl-sh">Key players</h3>
         <p class="pl-gsub">${C.sub ? esc(C.sub) : "The mayor and the mayoral committee"} · ${C.seats ? `${named} of ${C.seats} members named` : `${named} members named so far`}</p>
         ${C.note ? `<p class="mk-note">${esc(C.note)}</p>` : ""}
-        <div class="pr-people mk-people">${lead}${C.members.map(member).join("")}${(C.vacant || []).map(vacant).join("")}</div>
+        ${players}
       </section>
       ${all.length ? `<section class="pl-sec pl-allsec mk-all"><h3 class="pl-sh">All pieces, newest first</h3><div class="pl-all">${all.map(piece).join("")}</div>
         ${all.length > 10 ? `<button type="button" class="pl-stmore mk-more" aria-expanded="false" data-sel=".mk-all .pl-piece">Show ${all.length - 10} more pieces</button>` : ""}</section>` : ""}`;
