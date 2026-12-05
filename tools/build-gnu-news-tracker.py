@@ -25,7 +25,7 @@ rep("Every report, column and video about South Africa’s 2026 coalition talks,
     "Every report, column and video on South Africa’s Government of National Unity that Preamble’s GNU tracker follows, traced from the outlet that published it to the story it belongs to.")
 rep("Here’s how the coalitions story spread and went global today.", "Here’s how the GNU story spread and went global today.")
 rep("Here’s how the coalitions story has spread so far.", "Here’s how the GNU story has spread so far.")
-rep('placeholder="Search the tracker: who covered the Joburg mayor talks?"', 'placeholder="Search the tracker: who covered the DA and the GNU?"')
+rep('placeholder="Search the tracker: who covered the Joburg mayor talks?"', 'placeholder="Search the GNU: ministers, parties, Cabinet, the budget…"')
 rep('aria-label="Search the News Tracker"', 'aria-label="Search the GNU News Tracker"')
 rep("The coalition story network", "The GNU story network")
 rep("Network map of coalition stories", "Network map of GNU stories")
@@ -43,6 +43,21 @@ rep("PreambleFeed.load().then((D) => {\n      build(D);", "GNUFeed.load().then((
 s = s.replace("</style>", "    .ed-kicker .gnt-back { margin-right: 8px; color: inherit; text-decoration: none; font-weight: 700; }\n  </style>", 1)
 rep('${com ? "COMMENTARY" : "ARTICLE"}', '${c.kind === "Video" ? "VIDEO" : com && c.kind === "Column" ? "COMMENTARY" : "ARTICLE"}')
 rep('src="assets/news-tracker-map.jpg" alt="The News Tracker network map', 'src="assets/gnu-news-tracker-map.jpg" alt="The GNU News Tracker network map')
+# search: GNU wording, web results from Exa (js/gnu-search.js), and the bar pinned to the bottom of the screen on the whole page
+rep("Search every report, column and video in the News Tracker.", "Search every report, column and video on the GNU, plus the wider web.", 0)
+rep("Subscribe to search the tracker", "Subscribe to search the GNU", 0)
+rep('<script src="js/feed.js', '<script src="js/gnu-search.js?v=20261205gx"></script>\n  <script src="js/feed.js')
+rep(".ed-ask { position: static; transform: none; width: auto; max-width: 680px; margin: 14px 0 14px; }",
+    ".bx-srch .ed-ask { position: static; transform: none; width: auto; }\n    body:not(.bx-on) { padding-bottom: 96px; }\n"
+    "    .gx-web { margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); }\n"
+    "    .gx-h { margin: 0 0 6px; font: 700 12px \"DM Sans\", sans-serif; letter-spacing: .08em; text-transform: uppercase; }\n"
+    "    .gx-h span { font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--muted); }\n"
+    "    .gx-wait { margin: 4px 0; font-size: 14px; color: var(--muted); }\n"
+    "    .gx-res { margin: 8px 0 0; padding: 0 0 0 18px; } .gx-res li { margin: 0 0 12px; font-size: 15px; line-height: 1.35; }\n"
+    "    .gx-res a { color: var(--fg); font-weight: 600; text-decoration: none; } .gx-res a:hover { text-decoration: underline; }\n"
+    "    .gx-m { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }\n"
+    "    .gx-q { display: block; margin-top: 4px; font-size: 13.5px; color: #3a3a3a; quotes: \"“\" \"”\"; }\n"
+    "    .gx-fine { margin: 4px 0 0; font-size: 12px; color: var(--muted); }")
 (ROOT / "gnu-news-tracker.html").write_text(s, encoding="utf-8")
 left = [m for m in ["Joburg", "oalition"] if m in s]
 print("written; still mentions:", {m: s.count(m) for m in left})

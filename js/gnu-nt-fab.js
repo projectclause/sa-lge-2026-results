@@ -9,9 +9,7 @@
     a.setAttribute("aria-label", "Open the GNU News Tracker"); a.title = "GNU News Tracker";
     a.innerHTML = '<img src="assets/news-tracker-icon.svg" alt="" width="22" height="22"><span>GNU News Tracker</span>';
     ask.insertBefore(a, ask.querySelector(".ask-thread") || ask.firstChild);
-    // phones: tuck it away while scrolling down, as the notification card does
-    let lastY = scrollY;
-    addEventListener("scroll", () => { const y = scrollY; if (innerWidth <= 720) a.classList.toggle("gnt-hide", y > lastY + 4 && y > 200 ? true : y < lastY - 4 || y < 200 ? false : a.classList.contains("gnt-hide")); lastY = y; }, { passive: true });
+    // stays put above the search bar for the whole page (no hiding on scroll)
     return true;
   };
   if (!add()) { const mo = new MutationObserver(() => { if (add()) mo.disconnect(); }); mo.observe(document.body, { childList: true, subtree: true }); }
