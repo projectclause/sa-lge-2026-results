@@ -504,7 +504,7 @@
 <p class="ed-kicker">Preamble News Tracker <span class="info-wrap"><button class="info" type="button" aria-expanded="false" aria-controls="info-pop" aria-label="About the News Tracker">i</button><span class="info-pop" id="info-pop" role="tooltip" hidden>Every report, column and video about South Africa’s 2026 coalition talks, traced from the outlet that published it to the story it belongs to. Press play to watch the coverage build, day by day.</span></span> <span class="beta">BETA</span></p>
 <h2 class="ed-title" id="greet">Here’s how the coalitions story spread and went global today.</h2>
 <p class="ed-lede" aria-live="polite"></p>
-<ul class="ed-brief"><li><span>Went global</span><div class="ed-b-gl"></div></li><li><span>Trending voices</span><div class="ed-b-tv"></div></li><li><span>Tracked so far</span><div class="ed-b-ct"></div></li></ul>
+<ul class="ed-brief"><li><span>Went global</span><div class="ed-b-gl"></div></li><li><span>Key players</span><div class="ed-b-tv" data-g="player"></div></li><li><span>Busiest voices</span><div class="ed-b-tv" data-g="voice"></div></li><li><span>Tracked so far</span><div class="ed-b-ct"></div></li></ul>
 <p class="ed-byline"><span class="ed-faces" aria-hidden="true"></span><span>By <b>Preamble</b> <span class="ed-sep">·</span> <span id="ed-updated"></span></span></p>
 </header>
     <div class="pnt-in bf-brief">
@@ -936,8 +936,13 @@
       S.prevRank = top.map((t) => t.j);
       const t3 = top.slice(0, 3);
       const tini = (n) => (n || "?").split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
-      $(".ed-b-tv").innerHTML = t3.length ? t3.map((t) => { const p = S.J[t.j] || {}; return `<span class="ed-tv">${p.img ? `<b class="ed-sq"><img src="${esc(p.img)}" alt="" width="32" height="32" loading="lazy"></b>` : `<i>${esc(tini(p.n))}</i>`}<button type="button" class="pnt-go" data-j="${esc(t.j)}">${esc(p.n || t.j)}</button> <em>${t.n}</em></span>`; }).join("") : '<span class="ed-mu">No pieces yet.</span>';
-      $(".ed-b-tv").querySelectorAll("img").forEach((im) => { im.onerror = () => { const i = document.createElement("i"); const w = im.parentNode; i.textContent = tini(w.nextElementSibling.textContent); w.replaceWith(i); }; });
+      // two lines in the briefing: key players (articles about them) and the busiest voices (pieces they wrote or presented)
+      const all = Object.entries(tally).map(([j, s]) => ({ j, n: s.size })).sort((a, b) => b.n - a.n || (S.J[a.j]?.n || "").localeCompare(S.J[b.j]?.n || ""));
+      document.querySelectorAll(".ed-b-tv").forEach((box) => {
+        const pl = box.dataset.g === "player", list = all.filter((t) => (S.J[t.j]?.group === "player") === pl).slice(0, 3);
+        box.innerHTML = list.length ? list.map((t) => { const p = S.J[t.j] || {}; return `<span class="ed-tv">${p.img ? `<b class="ed-sq"><img src="${esc(p.img)}" alt="" width="32" height="32" loading="lazy"></b>` : `<i>${esc(tini(p.n))}</i>`}<button type="button" class="pnt-go" data-j="${esc(t.j)}">${esc(p.n || t.j)}</button> <em title="${pl ? "articles about them" : "pieces"}">${t.n}</em></span>`; }).join("") : '<span class="ed-mu">None yet.</span>';
+        box.querySelectorAll("img").forEach((im) => { im.onerror = () => { const i = document.createElement("i"); const w = im.parentNode; i.textContent = tini(w.nextElementSibling.textContent); w.replaceWith(i); }; });
+      });
       const fc = $(".ed-faces"); fc.innerHTML = "";
       t3.forEach((t) => {
         const p = S.J[t.j] || {}, ini = (p.n || "?").split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
