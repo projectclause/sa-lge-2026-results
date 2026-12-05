@@ -1121,6 +1121,174 @@
    },
    "logo": "briefly",
    "beat": "reporting"
+  },
+  {
+   "k": "yt-makin",
+   "n": "Gabriel Makin",
+   "o": "The Common Sense",
+   "role": "Research director, Social Research Foundation; host, Conversations with Gabriel",
+   "scope": "South Africa",
+   "n7": 2,
+   "last": "2026-12-05T03:00:00Z",
+   "arts": [
+    {
+     "h": "Should the DA Quit the GNU? 2029, Home Affairs, the ANC’s Split and a Reform Coalition",
+     "src": "YouTube",
+     "t": "2026-12-05T03:00:00Z",
+     "url": "https://www.youtube.com/watch?v=q7e0PcUmSAM",
+     "logo": "thecommonsense"
+    },
+    {
+     "h": "Should the DA Quit the GNU?, ActionSA vs the ANC, Spain Turns Right and Warren Buffett",
+     "src": "YouTube",
+     "t": "2026-12-04T03:00:00Z",
+     "url": "https://www.youtube.com/watch?v=3nGamyjOCYs",
+     "logo": "thecommonsense"
+    }
+   ],
+   "latest": {
+    "h": "Should the DA Quit the GNU? 2029, Home Affairs, the ANC’s Split and a Reform Coalition",
+    "src": "YouTube",
+    "t": "2026-12-05T03:00:00Z",
+    "url": "https://www.youtube.com/watch?v=q7e0PcUmSAM",
+    "logo": "thecommonsense"
+   },
+   "logo": "thecommonsense",
+   "img": "assets/journalists/gabriel-makin.jpg",
+   "beat": "yt"
+  },
+  {
+   "k": "yt-sham",
+   "n": "Michael “Mike” Sham",
+   "o": "State of the Nation",
+   "role": "Host, State of the Nation (YouTube)",
+   "scope": "South Africa",
+   "n7": 2,
+   "last": "2026-12-04T16:00:00Z",
+   "arts": [
+    {
+     "h": "Jacob Zuma Has Outsmarted the ANC Again!",
+     "src": "YouTube",
+     "t": "2026-12-04T16:00:00Z",
+     "url": "https://www.youtube.com/watch?v=I8rM-jioZWE",
+     "logo": "stateofthenation"
+    },
+    {
+     "h": "Frans Cronje: South Africa Is Breaking Apart – Here’s What Comes Next",
+     "src": "YouTube",
+     "t": "2026-11-30T16:00:00Z",
+     "url": "https://www.youtube.com/watch?v=w3aBGE05x8E",
+     "logo": "stateofthenation"
+    },
+    {
+     "h": "John Endres: The ANC, EFF & MK Are Heading for Defeat!",
+     "src": "YouTube",
+     "t": "2026-11-23T16:00:00Z",
+     "url": "https://www.youtube.com/watch?v=Dl15l8eC1qk",
+     "logo": "stateofthenation"
+    }
+   ],
+   "latest": {
+    "h": "Jacob Zuma Has Outsmarted the ANC Again!",
+    "src": "YouTube",
+    "t": "2026-12-04T16:00:00Z",
+    "url": "https://www.youtube.com/watch?v=I8rM-jioZWE",
+    "logo": "stateofthenation"
+   },
+   "logo": "stateofthenation",
+   "img": "assets/journalists/mike-sham.jpg",
+   "beat": "yt"
+  },
+  {
+   "k": "yt-sizwe",
+   "n": "Sizwe Mpofu-Walsh",
+   "o": "SMWX",
+   "role": "Political commentator, host of SMWX",
+   "scope": "South Africa",
+   "n7": 2,
+   "last": "2026-12-04T11:13:00Z",
+   "arts": [
+    {
+     "h": "Will the GNU survive the current coalitions in metros?",
+     "src": "YouTube",
+     "t": "2026-12-04T11:13:00Z",
+     "url": "https://www.youtube.com/watch?v=kiQ1QDZTKu4",
+     "logo": "smwx"
+    },
+    {
+     "h": "Ramaphosa hits back at Hill-Lewis over GNU",
+     "src": "YouTube",
+     "t": "2026-12-03T16:30:00Z",
+     "url": "https://www.youtube.com/watch?v=WgKPjEMxFsk",
+     "logo": "smwx"
+    }
+   ],
+   "latest": {
+    "h": "Will the GNU survive the current coalitions in metros?",
+    "src": "YouTube",
+    "t": "2026-12-04T11:13:00Z",
+    "url": "https://www.youtube.com/watch?v=kiQ1QDZTKu4",
+    "logo": "smwx"
+   },
+   "logo": "smwx",
+   "img": "assets/journalists/sizwe-mpofu-walsh.jpg",
+   "beat": "yt"
+  },
+  {
+   "k": "yt-masilela",
+   "n": "Thapelo “TJ” Masilela",
+   "o": "Palatable Politics",
+   "role": "Host, Palatable Politics",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-25T11:00:00Z",
+   "arts": [
+    {
+     "h": "Coalition chaos in Gauteng?",
+     "src": "YouTube",
+     "t": "2026-11-25T11:00:00Z",
+     "url": "https://www.youtube.com/watch?v=gqKZhPWZ7-o",
+     "logo": "palatablepolitics"
+    }
+   ],
+   "latest": {
+    "h": "Coalition chaos in Gauteng?",
+    "src": "YouTube",
+    "t": "2026-11-25T11:00:00Z",
+    "url": "https://www.youtube.com/watch?v=gqKZhPWZ7-o",
+    "logo": "palatablepolitics"
+   },
+   "logo": "palatablepolitics",
+   "img": "assets/journalists/tj-masilela.jpg",
+   "beat": "yt"
+  },
+  {
+   "k": "yt-corder",
+   "n": "Dan Corder",
+   "o": "Three Beanies Network",
+   "role": "Host, Three Beanies Network",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-17T12:27:00Z",
+   "arts": [
+    {
+     "h": "GNU Breakup? Will ANC ActionSA Alliance End DA In National Government?",
+     "src": "YouTube",
+     "t": "2026-11-17T12:27:00Z",
+     "url": "https://www.youtube.com/watch?v=LIzA8aOOJh8",
+     "logo": "threebeanies"
+    }
+   ],
+   "latest": {
+    "h": "GNU Breakup? Will ANC ActionSA Alliance End DA In National Government?",
+    "src": "YouTube",
+    "t": "2026-11-17T12:27:00Z",
+    "url": "https://www.youtube.com/watch?v=LIzA8aOOJh8",
+    "logo": "threebeanies"
+   },
+   "logo": "threebeanies",
+   "img": "assets/journalists/dan-corder.jpg",
+   "beat": "yt"
   }
  ],
  "voices_note": "Journalists whose own articles on the Government of National Unity we found, newest first."
