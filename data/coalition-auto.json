@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-05",
-    "time": "01:00"
+    "time": "03:31"
   },
   "items": [
     {
@@ -3868,6 +3868,18 @@
       "src": "NewsGhana",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ1pJcExuZnk0c09sXzNRMXBYcEpxYmFhMkp2ZzYyVGdyNnhzVHZzcXVSYzR5NFlmdDl3RUtPSEhBOXZvN0RaOWdNTjNVVEg3LUxPSHVGbXE2WklIbm43SENRT19jUWcyVEFfNnVTeHBudzlfSS1fZmY3OUFFTHJTNA?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-5a757da990",
+      "j": "phakathi",
+      "d": "2026-12-02",
+      "kind": "Video",
+      "place": "eThekwini",
+      "h": "WATCH: eThekwini mayor warns Southern Aqueduct will not end water crisis",
+      "s": "The Star carries a video in which eThekwini mayor Mxolisi Phakathi warns that the Southern Aqueduct will not end the city's water crisis.",
+      "src": "thestar.co.za",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTXRHajVGRjdVeDJfM18xQnFPLVVvMTZRRkFabV9fcmtFekdDRHFwQTdYU0JBMTZIY2lwblBfaks5ZDBJMkFVSkczaENKU1dJbzQwbXBRSHFpWU01R3VtZExzYkFla00tcWl6OUZKMW9GWmdjRnBZd2t1UlpZRkptQWNFazRpdTNQYVFRWnNDWG9TQTNkanFmT1ljZWJveW95QmszVVVaSFRRUTBrbUNvb18tcTlBNGRyclE?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -6949,7 +6961,7 @@
       "dek": "SABC News, News24, eNCA, The Witness, Daily Maverick, The Citizen, DailyNews and others report the MK Party’s Mxolisi Phakathi has been elected eThekwini mayor through a deal with the ANC, and SABC News and Central News South Africa report he has set a 100-day target to resolve the water crisis. EWN, The Mercury, IOL, Pretoria News and Briefly News report on his focus on Durban's hijacked buildings, and DailyNews reports the executive committee has proposed bringing back a debt-relief programme.",
       "brief": [
         "SABC News, DailyNews, The Witness, eNCA, IOL, The National, Central News South Africa and others report Phakathi was elected mayor with ANC help; Scrolla.Africa reports MK took eThekwini after a rival turned down an offer of the mayor's chair, and TimesLIVE reports Phakathi pledged 'radical change'.",
-        "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, DailyNews reports he says the crisis is giving him sleepless nights, and IOL, the Weekend Argus and the Sunday Tribune report he warns the Southern Aqueduct will not end the crisis; the Cape Times reports he has called for stronger water-loss monitoring.",
+        "SABC News and Central News South Africa report Phakathi set a 100-day target to resolve the water crisis, DailyNews reports he says the crisis is giving him sleepless nights, and IOL, the Weekend Argus, the Sunday Tribune and The Star report he warns the Southern Aqueduct will not end the crisis; the Cape Times reports he has called for stronger water-loss monitoring.",
         "IOL and TimesLIVE report Phakathi targeted hijacked buildings in an early morning Durban operation, IOL, The Mercury and Pretoria News report he vows daily inspections in his first 100 days, EWN reports he is 'heartbroken' over living conditions there, and Briefly News calls them a dangerous place to call home.",
         "IOL reports eThekwini is owed R50 billion as the council debates a new R2 billion loan, DailyNews reports the executive committee has proposed the return of a debt-relief programme, and IOL reports the DA backs Phakathi's call for a cross-party service-delivery drive and Mncwango has called for annual lifestyle audits of councillors.",
         "News24 reports the executive committee has ten seats shared among four parties, MK's Thabani Luthuli was elected deputy mayor and the ANC's Thabani Nyawose kept the speaker's post; IOL and EWN report five councillors, including former mayor Cyril Xaba, resigned from council."
@@ -6980,7 +6992,8 @@
         "a-64fee07c22",
         "a-7a4c96a749",
         "a-3dae337599",
-        "a-4268117f66"
+        "a-4268117f66",
+        "a-5a757da990"
       ],
       "coverage": [
         {
@@ -14577,6 +14590,7 @@
     "4233b64a89c2",
     "4708b3604866",
     "e1a972bf21a3",
-    "a0ca265c5f99"
+    "a0ca265c5f99",
+    "5a757da990b5"
   ]
 }
