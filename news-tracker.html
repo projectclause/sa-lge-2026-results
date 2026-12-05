@@ -592,6 +592,7 @@
     function headline(full) { const el = $("#greet"); if (el.textContent !== full) el.textContent = full; }
     $("#greet").textContent = `${GREET}.`;
 
+    let MAP_READY = new Promise(() => {});
     const S = { tok: 0, playing: false, cur: 0, days: [], nodes: [], links: [], focus: null, hidden: new Set(), prevRank: [] };
 
     /* ---------- data: live feed + hourly additions, joined by js/feed.js ---------- */
@@ -693,6 +694,41 @@
       }
       order.forEach((o, k) => { const a = (k / order.length) * 2 * Math.PI - Math.PI / 2; o.fx = R * Math.cos(a); o.fy = R * Math.sin(a); o.x = o.fx; o.y = o.fy; });
       S.nodes.forEach((n) => { n.full = size(n, n.total || 0); });
+      // the force layout is heavy (2,000+ nodes, 400 ticks): run it off the main thread so the briefing shows at once
+      // positions are cached per browser, keyed by the exact graph, so a repeat visit skips the layout
+      let h = 5381; const sig = (FACES ? "f" : "d") + S.nodes.map((n) => n.id + ":" + n.full.toFixed(1)).join("|") + "#" + S.links.map((l) => l.source + ">" + l.target + (l.weak ? "w" : "")).join("|");
+      for (let i = 0; i < sig.length; i++) h = ((h << 5) + h + sig.charCodeAt(i)) | 0;
+      const CK = "pnt-layout-" + (FACES ? "f" : "d"), key = String(h);
+      const place = (xy) => {
+        const byId = new Map(S.nodes.map((n) => [n.id, n]));
+        xy.forEach(([x, y], i) => { S.nodes[i].x = x; S.nodes[i].y = y; });
+        S.links.forEach((l) => { l.source = byId.get(l.source); l.target = byId.get(l.target); });
+      };
+      try { const c = JSON.parse(localStorage.getItem(CK) || "null"); if (c && c.k === key && c.xy.length === S.nodes.length) { place(c.xy); return Promise.resolve(); } } catch (err) {}
+      return new Promise((done) => {
+        let w = null;
+        try {
+          const cdn = document.querySelector('script[src*="d3.min.js"]').src, own = new URL("js/vendor/d3.min.js", location.href).href;
+          const code = `try{importScripts(${JSON.stringify(cdn)})}catch(e){importScripts(${JSON.stringify(own)})}onmessage=(e)=>{const{nodes,links,faces}=e.data;` +
+            `const sim=d3.forceSimulation(nodes).force("link",d3.forceLink(links).id((n)=>n.id).distance((l)=>l.weak?120:28).strength((l)=>l.weak?0.02:0.5))` +
+            `.force("charge",d3.forceManyBody().strength((n)=>n.type==="story"?-260:n.type==="outlet"?0:-14))` +
+            `.force("radial",d3.forceRadial((n)=>n.type==="story"?330:420).strength((n)=>n.type==="story"?0.5:n.type==="outlet"?0:0.12))` +
+            `.force("collide",d3.forceCollide((n)=>n.full+1.5).iterations(2)).stop();for(let i=0;i<400;i++)sim.tick();postMessage(nodes.map((n)=>[n.x,n.y]));};`;
+          w = new Worker(URL.createObjectURL(new Blob([code], { type: "text/javascript" })));
+        } catch (err) { w = null; }
+        const local = () => { if (w) w.terminate(); w = null; setTimeout(() => { layoutHere(); done(); }, 0); };
+        if (!w) return local();
+        w.onerror = local;
+        w.onmessage = (e) => {
+          place(e.data);
+          try { localStorage.setItem(CK, JSON.stringify({ k: key, xy: e.data })); } catch (err) {}
+          w.terminate(); done();
+        };
+        w.postMessage({ nodes: S.nodes.map((n) => { const o = { id: n.id, type: n.type, full: n.full }; if (n.fx != null) { o.fx = n.fx; o.fy = n.fy; o.x = n.x; o.y = n.y; } return o; }),
+          links: S.links.map((l) => ({ source: l.source, target: l.target, weak: !!l.weak })) });
+      });
+    }
+    function layoutHere() {
       const sim = d3.forceSimulation(S.nodes)
         .force("link", d3.forceLink(S.links).id((n) => n.id).distance((l) => l.weak ? 120 : 28).strength((l) => l.weak ? 0.02 : 0.5))
         .force("charge", d3.forceManyBody().strength((n) => n.type === "story" ? -260 : n.type === "outlet" ? 0 : -14))
@@ -789,7 +825,7 @@
     // set every node and link to the state of day S.cur; nodes that appear now pop in
     function render(animate) {
       const shown = inWin;
-      nodeSel.each(function (n) {
+      if (nodeSel) nodeSel.each(function (n) {
         const k = n.kids ? n.kids.filter(shown).length : n.grp ? n.grp.filter(shown).length : 0;
         const r = visible(n) ? size(n, k) : 0;
         const el = d3.select(this);
@@ -799,8 +835,8 @@
         if (was === 0 && r > 0) el.interrupt().attr("r", 0).transition().duration(500).ease(d3.easeBackOut).attr("r", r);
         else if (was !== r) el.interrupt().transition().duration(350).attr("r", r);
       });
-      linkSel.style("display", (l) => visible(l.source) && visible(l.target) ? null : "none");
-      if (S.focus) mark(S.focus);
+      if (linkSel) linkSel.style("display", (l) => visible(l.source) && visible(l.target) ? null : "none");
+      if (S.focus && nodeSel) mark(S.focus);
       if (annSel) annSel.style("display", (s) => visible(s) ? null : "none")
         .select(".sub").text((s) => { const k = s.kids.filter(shown).length; return `${k} ${k === 1 ? "piece" : "pieces"}`; });
       counts(); trending(); bar(); global(); today(); topStories(); hist(); if (document.body.classList.contains("bx-on")) { if (S.focus) inspect(S.focus); }
@@ -973,11 +1009,11 @@
       e.stopPropagation();
       const locked = $(".bf-x").classList.contains("bf-lock");
       if (b.dataset.s && locked) { const s = S.stories.find((x) => x.id === b.dataset.s); if (s) location.href = `coalitions.html#${encodeURIComponent(s.ev)}`; return; }
-      unlock(() => {
+      MAP_READY.then(() => unlock(() => {
         if (b.dataset.j) profile(b.dataset.j);
         else { const s = S.stories.find((x) => x.id === b.dataset.s); if (s) focus(s); }
         $(".pnt-map").scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "center" });
-      });
+      }));
     });
 
 
@@ -1090,7 +1126,7 @@
       if (!$(".bf-x").classList.contains("bf-lock")) return then && then();
       if (S.gate) S.gate(go); else go();
     }
-    $(".bf-explore").addEventListener("click", () => unlock());
+    $(".bf-explore").addEventListener("click", () => MAP_READY.then(() => unlock()));
     document.querySelectorAll(".bf-seg").forEach((g) => g.addEventListener("click", (e) => {
       const b = e.target.closest("button"); if (!b) return;
       g.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
@@ -1336,7 +1372,12 @@
 
     if (!window.d3 || !window.PreambleFeed) { $(".pnt-map").innerHTML = '<p class="pnt-err">The tracker could not load. Please refresh the page.</p>'; return; }
     PreambleFeed.load().then((D) => {
-      build(D); layout(); draw(); legend(); controls(); storyList();
+      build(D);
+      S.cur = S.days.length - 1; // idle: full, at the latest day
+      { const t = parse(S.days[S.cur]); $("#ed-updated").textContent = `Updated ${t.getUTCDate()} ${MON[t.getUTCMonth()]} ${t.getUTCFullYear()}`; }
+      try { counts(); trending(); global(); today(); topStories(); hist(); } catch (err) { console.warn(err); }
+      return (MAP_READY = layout()).then(() => {
+      draw(); legend(); controls(); storyList();
       { const ed = D.edition || {}; $(".bx-upd").textContent = ed.time ? `Updated ${ed.time} SAST` : ""; }
       if (location.hash === "#explore") setTimeout(() => unlock(), 300);
       document.querySelectorAll(".pnt-view a").forEach((a) => { if ((a.dataset.v === "faces") === FACES) a.setAttribute("aria-current", "true"); });
@@ -1356,9 +1397,8 @@
         });
         $(".pnt-legend").after(btn);
       }
-      S.cur = S.days.length - 1; // idle: full, at the latest day
-      { const t = parse(S.days[S.cur]); $("#ed-updated").textContent = `Updated ${t.getUTCDate()} ${MON[t.getUTCMonth()]} ${t.getUTCFullYear()}`; }
       render(true); feedTo(S.cur);
+      });
     }).catch((err) => {
       console.warn(err);
       $(".pnt-map").innerHTML = '<p class="pnt-err">The tracker data could not load. Please refresh the page.</p>';
