@@ -1406,6 +1406,84 @@
           "logo": "capetimes"
         }
       ]
+    },
+    "nma": {
+      "city": "Nelson Mandela Bay",
+      "names": [
+        "Odendaal",
+        "Nelson Mandela Bay",
+        "NMB",
+        "Gqeberha",
+        "Port Elizabeth"
+      ],
+      "page": "mayors-nelson-mandela-bay.html",
+      "seats": 10,
+      "mayor_port": "Budget and Treasury",
+      "note": "Executive Mayor Retief Odendaal keeps Budget and Treasury himself. His ten-member mayoral committee has five members from the DA, two from the UDM and one each from the FF Plus, the PAC and ActionSA.",
+      "vacant": [],
+      "members": [
+        {
+          "k": "van-der-westhuizen",
+          "n": "Andries van der Westhuizen",
+          "port": "Infrastructure and Engineering",
+          "party": "DA"
+        },
+        {
+          "k": "faldtman",
+          "n": "Georgina Faldtman",
+          "port": "Electricity and Energy",
+          "party": "DA"
+        },
+        {
+          "k": "grobbelaar",
+          "n": "Jason Grobbelaar",
+          "port": "Safety and Security",
+          "party": "DA"
+        },
+        {
+          "k": "kepe",
+          "n": "Ondela Kepe",
+          "port": "Human Settlements",
+          "party": "DA"
+        },
+        {
+          "k": "senekal",
+          "n": "Werner Senekal",
+          "port": "Corporate Services",
+          "party": "DA"
+        },
+        {
+          "k": "fayindlala",
+          "n": "Sipho Chris Fayindlala",
+          "port": "Public Health",
+          "party": "UDM"
+        },
+        {
+          "k": "bobani",
+          "n": "Xoliswa Bobani",
+          "port": "Constituency Services",
+          "party": "UDM"
+        },
+        {
+          "k": "harrington",
+          "n": "Bill Harrington",
+          "port": "Roads, Transport and Stormwater",
+          "party": "FF Plus"
+        },
+        {
+          "k": "kamana",
+          "n": "Bassie Kamana",
+          "port": "Economic Development, Tourism and Agriculture",
+          "party": "PAC"
+        },
+        {
+          "k": "jonas",
+          "n": "Nonkqubela Jonas",
+          "port": "Sport, Recreation, Arts and Culture",
+          "party": "ActionSA"
+        }
+      ],
+      "reports": []
     }
   }
 }
