@@ -60,9 +60,11 @@
   // the 2026 Results page shows stronger party colours, matching its vote-share bar
   const STRONG = root.classList.contains("rs-dm");
 
-  Promise.all([d3.json("data/sa-wards-v2.json"), d3.json("data/wards-final-2026.json"), d3.json("data/mayors.json")]).then(([W, R, M]) => {
-    F = R; window.MAYORS = M;
-    document.dispatchEvent(new CustomEvent("mayors-ready"));
+  // the mayors list is small and the council results below the map need it: hand it over as soon as it arrives,
+  // without waiting for the much larger ward outlines and results
+  const mayorsP = d3.json("data/mayors.json").then((M) => { window.MAYORS = M; document.dispatchEvent(new CustomEvent("mayors-ready")); return M; });
+  Promise.all([d3.json("data/sa-wards-v2.json"), d3.json("data/wards-final-2026.json"), mayorsP]).then(([W, R]) => {
+    F = R;
     G = [];
     const nums = (d) => (d.match(/-?\d+(\.\d+)?/g) || []).map(Number);
     // ward outlines are stored compactly (about half the download): numbers are hundredths, the first point of each
