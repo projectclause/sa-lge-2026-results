@@ -177,10 +177,10 @@
     },
     "mk-gauteng-demands": {
       "file": "audio/mk-gauteng-demands.mp3",
-      "sec": 85,
-      "hash": "8455b753e05a",
-      "chars": 1289,
-      "at": "2026-12-04T20:20:52Z"
+      "sec": 93,
+      "hash": "badbe76d5e77",
+      "chars": 1415,
+      "at": "2026-12-05T14:19:50Z"
     },
     "mk-pr-lists": {
       "file": "audio/mk-pr-lists.mp3",
@@ -233,7 +233,7 @@
     }
   },
   "month": "2026-12",
-  "used": 172886,
+  "used": 174301,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
