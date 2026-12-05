@@ -1144,6 +1144,13 @@
      "t": "2026-12-04T03:00:00Z",
      "url": "https://www.youtube.com/watch?v=3nGamyjOCYs",
      "logo": "thecommonsense"
+    },
+    {
+     "h": "ANC Shuns the DA, GNU at Risk, Bond Markets, MKP and EFF: What the ANC’s Choice Means",
+     "src": "YouTube",
+     "t": "2026-11-17T12:00:00Z",
+     "url": "https://www.youtube.com/watch?v=QzyA5YdjLWs",
+     "logo": "thecommonsense"
     }
    ],
    "latest": {
@@ -1200,6 +1207,36 @@
    "beat": "yt"
   },
   {
+   "k": "yt-roux",
+   "n": "Riaan Roux",
+   "o": "The Riaan Roux Show",
+   "role": "Host, The Riaan Roux Show (YouTube)",
+   "scope": "South Africa",
+   "beat": "yt",
+   "arts": [
+    {
+     "h": "Ramaphosa vs Hill-Lewis: Who Runs Home Affairs If the DA Leaves the GNU?",
+     "src": "YouTube",
+     "t": "2026-12-04T12:00:00Z",
+     "url": "https://www.youtube.com/watch?v=Jyk4klI8cGY"
+    },
+    {
+     "h": "The ANC Blames the DA. Is the GNU in Trouble?",
+     "src": "YouTube",
+     "t": "2026-11-11T12:00:00Z",
+     "url": "https://www.youtube.com/watch?v=D3RqYF_JclE"
+    }
+   ],
+   "latest": {
+    "h": "Ramaphosa vs Hill-Lewis: Who Runs Home Affairs If the DA Leaves the GNU?",
+    "src": "YouTube",
+    "t": "2026-12-04T12:00:00Z",
+    "url": "https://www.youtube.com/watch?v=Jyk4klI8cGY"
+   },
+   "last": "2026-12-04T12:00:00Z",
+   "n7": 1
+  },
+  {
    "k": "yt-sizwe",
    "n": "Sizwe Mpofu-Walsh",
    "o": "SMWX",
@@ -1233,6 +1270,78 @@
    "logo": "smwx",
    "img": "assets/journalists/sizwe-mpofu-walsh.jpg",
    "beat": "yt"
+  },
+  {
+   "k": "yt-mabaso",
+   "n": "Thomas Mabaso",
+   "o": "The 360 Experience",
+   "role": "Host, The 360 Experience (YouTube)",
+   "scope": "South Africa",
+   "beat": "yt",
+   "arts": [
+    {
+     "h": "DA Threatens to QUIT GNU, Ramaphosa Fires Back: “We Will Respond!”",
+     "src": "YouTube",
+     "t": "2026-12-03T12:00:00Z",
+     "url": "https://www.youtube.com/watch?v=dFqanuoE3Ek"
+    }
+   ],
+   "latest": {
+    "h": "DA Threatens to QUIT GNU, Ramaphosa Fires Back: “We Will Respond!”",
+    "src": "YouTube",
+    "t": "2026-12-03T12:00:00Z",
+    "url": "https://www.youtube.com/watch?v=dFqanuoE3Ek"
+   },
+   "last": "2026-12-03T12:00:00Z",
+   "n7": 1
+  },
+  {
+   "k": "yt-petzer",
+   "n": "Willem Petzer",
+   "o": "Willem Petzer",
+   "role": "Commentator (YouTube)",
+   "scope": "South Africa",
+   "beat": "yt",
+   "arts": [
+    {
+     "h": "Geordin Hill-Lewis Says GNU Will Be Dissolved — What Happens to South Africa When It Collapses",
+     "src": "YouTube",
+     "t": "2026-12-02T12:00:00Z",
+     "url": "https://www.youtube.com/watch?v=T3CqCjBHnt4"
+    }
+   ],
+   "latest": {
+    "h": "Geordin Hill-Lewis Says GNU Will Be Dissolved — What Happens to South Africa When It Collapses",
+    "src": "YouTube",
+    "t": "2026-12-02T12:00:00Z",
+    "url": "https://www.youtube.com/watch?v=T3CqCjBHnt4"
+   },
+   "last": "2026-12-02T12:00:00Z",
+   "n7": 1
+  },
+  {
+   "k": "yt-stephanza",
+   "n": "StephanZA",
+   "o": "StephanZA",
+   "role": "Commentator (YouTube)",
+   "scope": "South Africa",
+   "beat": "yt",
+   "arts": [
+    {
+     "h": "ANC Seeks to Blow Up GNU as the Party Faces Collapse",
+     "src": "YouTube",
+     "t": "2026-12-01T12:00:00Z",
+     "url": "https://www.youtube.com/watch?v=rPkPVl9k8m0"
+    }
+   ],
+   "latest": {
+    "h": "ANC Seeks to Blow Up GNU as the Party Faces Collapse",
+    "src": "YouTube",
+    "t": "2026-12-01T12:00:00Z",
+    "url": "https://www.youtube.com/watch?v=rPkPVl9k8m0"
+   },
+   "last": "2026-12-01T12:00:00Z",
+   "n7": 1
   },
   {
    "k": "yt-masilela",
