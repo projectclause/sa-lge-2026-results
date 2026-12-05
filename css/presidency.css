@@ -218,3 +218,21 @@
 .pr-more[open] .pr-more-c { display: inline; }
 .pr-more > .pr-cov { margin-top: 0; }
 @media (hover: hover) { .pr-more > summary:hover { background: var(--text); color: #fff; } }
+/* SA at WEF key people: a row of faces with a coverage ring, and a panel for the person picked */
+.pr-rnote { float: right; font-weight: 500; text-transform: none; letter-spacing: 0; color: var(--muted2); }
+.pr-rail { display: flex; gap: 10px; align-items: flex-start; overflow-x: auto; padding: 6px 2px 10px; scrollbar-width: none; }
+.pr-rail::-webkit-scrollbar { display: none; }
+.pr-ra { flex: none; width: 84px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; position: relative; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: center; cursor: pointer; }
+.pr-ring { display: block; width: 76px; height: 76px; margin: 0 auto; border-radius: 50%; padding: 3px; background: conic-gradient(#c8102e var(--p), #e4e4e4 0); }
+.pr-ring img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid #fff; display: block; background: #bfe0f6; filter: none; }
+.pr-ra[aria-selected="true"] .pr-ring { outline: 2px solid var(--text); outline-offset: 3px; }
+.pr-rc { position: absolute; top: 60px; left: 50%; transform: translateX(-50%); background: var(--text); color: #fff; font-size: 12px; font-weight: 800; border-radius: 10px; padding: 1px 7px; border: 2px solid #fff; }
+.pr-ra b { display: block; font-size: 13.5px; margin-top: 12px; line-height: 1.2; }
+.pr-ra small { display: block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 11.5px; color: var(--muted2); line-height: 1.25; }
+.pr-pan { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; border: 1px solid var(--rule2); border-radius: 14px; padding: 16px; margin: 6px 0 4px; }
+.pr-pan[hidden] { display: none; }
+.pr-pan > img { width: 96px; height: 96px; border-radius: 12px; object-fit: cover; object-position: center top; background: #bfe0f6; }
+.pr-panb h4 { margin: 0; font-size: 20px; }
+.pr-panb > p { margin: 2px 0 6px; color: var(--muted2); font-size: 15px; }
+.pr-panb .pr-cov { margin-top: 4px; }
+@media (max-width: 560px) { .pr-pan { display: block; padding: 12px; } .pr-pan::after { content: ""; display: table; clear: both; } .pr-pan > img { float: left; width: 56px; height: 56px; margin: 2px 12px 6px 0; } .pr-panb > p { overflow: hidden; } .pr-panb .pr-cov, .pr-panb .pr-more { clear: both; } .pr-panb h4 { font-size: 18px; } .pr-rnote { display: none; } }
