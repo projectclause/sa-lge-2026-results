@@ -41,12 +41,12 @@ const OLOGO_MC = {"702": "702", "BD": "businessday", "Business Day": "businessda
     const about = D.reports.filter((r) => (r.who || []).includes(K));
     // the mayor leads the cards: opens into the reports about them
     const lastM = about.map((r) => r.d).sort().pop();
-    const mcard = `${face(mayor)}<span><b>${esc(mayor.n)}</b><span class="mk-port">Mayor</span><span class="mk-party">${plogo(mayor.party)}${esc(mayor.party)}</span>${lastM ? `<i class="pl-vlast pr-last">Latest ${ago(lastM)}</i>` : ""}</span><em class="pr-cnt" title="Reports about the mayor">${about.length}</em>`;
+    const mcard = `${face(mayor)}<span><b>${esc(mayor.n)}</b><span class="mk-port">Mayor${C.mayor_port ? ` · ${esc(C.mayor_port)}` : ""}</span><span class="mk-party">${plogo(mayor.party)}${esc(mayor.party)}</span>${lastM ? `<i class="pl-vlast pr-last">Latest ${ago(lastM)}</i>` : ""}</span><em class="pr-cnt" title="Reports about the mayor">${about.length}</em>`;
     const lead = about.length ? `<details class="pr-pdet mk-lead"><summary class="pr-pres">${mcard}<i class="pr-chev" aria-hidden="true"></i></summary>${cov(about)}</details>` : `<div class="pr-pres mk-lead">${mcard}</div>`;
     // the mayor and the committee: the shared row of faces with a profile panel (js/people-rail.js); the mayor is picked first
     const when = (r) => (r.t ? agoT(r.t) : ago(r.d));
     const players = window.PRail([
-      { ...mayor, k: K, role: `Mayor · ${mayor.party}`, short: "Mayor", meta: plogo(mayor.party), rs: about },
+      { ...mayor, k: K, role: `Mayor${C.mayor_port ? ` · ${C.mayor_port}` : ""} · ${mayor.party}`, short: "Mayor", meta: plogo(mayor.party), rs: about },
       ...C.members.map((m) => ({ ...m, role: [m.role, m.port === m.role ? "" : m.port].filter(Boolean).join(" · ") + ` · ${m.party}`, short: m.port || m.role, meta: plogo(m.party), ini: m.n === "To be named" ? "?" : "", rs: reps.filter((r) => (r.who || []).includes(m.k)) })),
       ...(C.vacant || []).map((v, i) => ({ ...v, k: "vac" + i, ini: "?", role: [v.port, v.party].filter(Boolean).join(" · "), short: v.port || v.party, meta: plogo(v.party), none: v.sworn ? `sworn in ${day(v.sworn)}, name to be added` : "seat not yet filled", rs: [] })),
     ], { list: cov, when, sel: K, label: "Key players" });
