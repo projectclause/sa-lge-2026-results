@@ -189,6 +189,20 @@
     .ed-kicker .beta{display:inline-block;margin-left:6px;font:600 9px/1 "DM Sans",sans-serif;letter-spacing:.1em;padding:3px 5px 2px;border:1px solid var(--line);border-radius:2px;color:var(--muted);background:transparent;vertical-align:1px}
     .ed-title{margin:0 0 14px;font:700 44px/1.06 "DM Sans",sans-serif;letter-spacing:-.025em}
     .ed-byline{margin:0 0 18px;font:500 13px/1.4 "DM Sans",sans-serif;color:var(--muted)}.ed-byline b{color:var(--fg);font-weight:700}.ed-sep{margin:0 4px}
+    .ed-head{max-width:760px}
+    .ed-head .ed-title{font:600 40px/1.06 "Cooper Hewitt","DM Sans",sans-serif;letter-spacing:-.01em;margin:0 0 14px}
+    .ed-lede{margin:0 0 16px;font:400 19px/1.6 "DM Sans",sans-serif;color:#222}.ed-lede b,.ed-lede button.pnt-go{font-weight:700}
+    .ed-lede button.pnt-go,.ed-brief button.pnt-go{text-decoration-color:#bbb}
+    .ed-brief{margin:0;padding:0;list-style:none;border-top:1px solid var(--fg)}
+    .ed-brief li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid #e6e6e6;font:400 15px/1.4 "DM Sans",sans-serif}
+    .ed-brief li>span{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#777;padding-top:3px}
+    .ed-brief em{font-style:normal;color:#c8102e;font-weight:600}.ed-brief .ed-mu{color:#666}
+    .ed-head .ed-byline{display:flex;align-items:center;gap:10px;margin:14px 0 18px}
+    .ed-faces{display:inline-flex}.ed-faces:empty{display:none}
+    .ed-faces img,.ed-faces i{width:30px;height:30px;border-radius:50%;object-fit:cover;object-position:top;filter:grayscale(1);background:#eee;display:inline-grid;place-items:center;font:700 10.5px "DM Sans",sans-serif;font-style:normal;margin-right:-10px;border:2px solid #fff;box-sizing:border-box}
+    .ed-faces+span{margin-left:10px}
+    .bf-brief .pnt-counts,.bf-brief .pnt-today{display:none!important}
+    @media (max-width:620px){.ed-head .ed-title{font-size:29px}.ed-lede{font-size:17px}.ed-brief li{grid-template-columns:1fr;gap:3px}}
     .greet{margin:0;padding:12px 0 0;border:0;border-top:1px solid var(--fg);font:italic 400 17px/1.4 "DM Sans",sans-serif;color:var(--fg);min-height:1.4em}
     .pnt-ctrl{max-width:1100px;margin:0 auto;padding:14px 0 0;border:0;gap:14px}
     .pnt-play{background:transparent!important;color:var(--fg)!important;border:1px solid var(--fg)!important;border-radius:999px!important;font:600 13px "DM Sans",sans-serif!important;padding:7px 16px 7px 13px!important;min-width:0}
@@ -470,7 +484,9 @@
     <header class="ed-head bf-brief"><h1 hidden>Preamble News Tracker</h1>
 <p class="ed-kicker">Preamble News Tracker <span class="info-wrap"><button class="info" type="button" aria-expanded="false" aria-controls="info-pop" aria-label="About the News Tracker">i</button><span class="info-pop" id="info-pop" role="tooltip" hidden>Every report, column and video about South Africa’s 2026 coalition talks, traced from the outlet that published it to the story it belongs to. Press play to watch the coverage build, day by day.</span></span> <span class="beta">BETA</span></p>
 <h2 class="ed-title" id="greet">Here’s how the coalitions story spread and went global today.</h2>
-<p class="ed-byline">By <b>Preamble</b> <span class="ed-sep">·</span> <span id="ed-updated"></span></p>
+<p class="ed-lede" aria-live="polite"></p>
+<ul class="ed-brief"><li><span>Went global</span><div class="ed-b-gl"></div></li><li><span>Trending voices</span><div class="ed-b-tv"></div></li><li><span>Tracked so far</span><div class="ed-b-ct"></div></li></ul>
+<p class="ed-byline"><span class="ed-faces" aria-hidden="true"></span><span>By <b>Preamble</b> <span class="ed-sep">·</span> <span id="ed-updated"></span></span></p>
 </header>
     <div class="pnt-in bf-brief">
       <p class="pnt-counts">&nbsp;</p>
@@ -565,23 +581,27 @@
     const sleep = (ms, tok) => new Promise((res) => setTimeout(() => res(tok === S.tok), ms));
 
     /* ---------- greeting: Africa/Johannesburg time, types itself once ---------- */
-    (function greet() {
+    const GREET = (() => { const h = +new Intl.DateTimeFormat("en-ZA", { timeZone: "Africa/Johannesburg", hour: "numeric", hourCycle: "h23" }).format(new Date()); return h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening"; })();
+    let typed = false;
+    // the headline: the greeting plus the day's fastest-growing story; types itself the first time
+    function headline(full) {
       const el = $("#greet");
-      const h = +new Intl.DateTimeFormat("en-ZA", { timeZone: "Africa/Johannesburg", hour: "numeric", hourCycle: "h23" }).format(new Date());
-      const g = h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
-      const full = `${g}, here’s how the coalitions story spread and went global today.`;
+      if (el.getAttribute("aria-label") === full) return;
       el.setAttribute("aria-label", full); el.textContent = "";
-      if (RM) { el.textContent = full; return; }
+      if (RM || typed) { el.textContent = full; return; }
+      typed = true;
       const txt = document.createElement("span"); txt.setAttribute("aria-hidden", "true");
       const caret = document.createElement("span"); caret.className = "pnt-caret"; caret.setAttribute("aria-hidden", "true");
       el.append(txt, caret);
       let i = 0;
       (function next() {
+        if (el.getAttribute("aria-label") !== full) return;
         if (i >= full.length) { setTimeout(() => { caret.classList.add("pnt-gone"); setTimeout(() => caret.remove(), 450); }, 900); return; }
         const ch = full[i++]; txt.textContent += ch;
-        setTimeout(next, 28 + Math.random() * 34 + (ch === "," ? 260 : 0));
+        setTimeout(next, 22 + Math.random() * 26 + (ch === "." ? 260 : 0));
       })();
-    })();
+    }
+    $("#greet").textContent = `${GREET}.`;
 
     const S = { tok: 0, playing: false, cur: 0, days: [], nodes: [], links: [], focus: null, hidden: new Set(), prevRank: [] };
 
@@ -807,6 +827,7 @@
       const ou = S.outlets.filter((o) => o.day <= S.cur).length;
       const pl = (n, a, b) => `${n} ${n === 1 ? a : b}`;
       $(".pnt-counts").textContent = `${pl(st, "story", "stories")} · ${pl(pc, "voice piece", "voice pieces")} · ${pl(rp, "report", "reports")} · ${pl(ou, "outlet", "outlets")}`;
+      $(".ed-b-ct").innerHTML = `<em>${st}</em> ${st === 1 ? "story" : "stories"} · <em>${pc}</em> voice ${pc === 1 ? "piece" : "pieces"} · <em>${rp}</em> ${rp === 1 ? "report" : "reports"} · <em>${ou}</em> ${ou === 1 ? "outlet" : "outlets"}`;
     }
 
     function bar() {
@@ -848,6 +869,14 @@
         el.style.transform = `translateY(${k * 29}px)`; el.style.opacity = "1";
       });
       S.prevRank = top.map((t) => t.j);
+      const t3 = top.slice(0, 3);
+      $(".ed-b-tv").innerHTML = t3.length ? t3.map((t) => `<button type="button" class="pnt-go" data-j="${esc(t.j)}">${esc(S.J[t.j]?.n || t.j)}</button> <em>${t.n}</em>`).join('<span class="ed-mu"> · </span>') : '<span class="ed-mu">No pieces yet.</span>';
+      const fc = $(".ed-faces"); fc.innerHTML = "";
+      t3.forEach((t) => {
+        const p = S.J[t.j] || {}, ini = (p.n || "?").split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+        const fb = () => { const i = document.createElement("i"); i.textContent = ini; return i; };
+        if (p.img) { const im = new Image(); im.src = p.img; im.alt = ""; im.width = im.height = 30; im.onerror = () => im.replaceWith(fb()); fc.append(im); } else fc.append(fb());
+      });
     }
 
     /* ---------- notification column ---------- */
@@ -882,6 +911,7 @@
       const label = d === S.days.length - 1 ? "What changed today" : `What changed on ${shortDate(S.days[d])}`;
       $(".pnt-th").textContent = label;
       const ul = $(".pnt-tl");
+      brief(d, kids);
       if (!kids.length) { ul.innerHTML = "<li>No new pieces or reports on this day.</li>"; return; }
       const best = (key) => { const m = d3.rollup(kids, (v) => v.length, key); return d3.greatest([...m], (x) => x[1]); };
       const st = best((c) => c.story), ou = best((c) => c.outlet);
@@ -897,6 +927,23 @@
       if (glob.length) li.push(`<li><span>Went global</span><button type="button" class="pnt-go" data-s="${esc(glob[0].id)}">${esc(glob[0].label)}</button><em>first reported abroad by ${esc(glob[0].glob.src)}</em></li>`);
       ul.innerHTML = li.join("");
     }
+    // the written briefing at the top: headline, lede and the "went global" line, all from the day showing
+    function brief(d, kids) {
+      const when = d === S.days.length - 1 ? "today" : `on ${shortDate(S.days[d])}`;
+      const lede = $(".ed-lede");
+      if (!kids.length) { headline(`${GREET}. Here’s how the coalitions story has spread so far.`); lede.textContent = `No new pieces or reports were added ${when}.`; return; }
+      const best = (key, arr = kids) => { const m = d3.rollup(arr, (v) => v.length, key); return d3.greatest([...m], (x) => x[1]); };
+      const st = best((c) => c.story), ou = best((c) => c.outlet);
+      const nStories = new Set(kids.map((c) => c.story)).size;
+      const top = (keep) => { const m = d3.rollup(kids.filter((c) => c.type === "piece" && c.j && keep(S.J[c.j] || {})), (v) => new Set(v.map((c) => c.item)).size, (c) => c.j); return d3.greatest([...m], (x) => x[1]); };
+      const vo = top((p) => p.group === "player"), rep = top((p) => p.group !== "player");
+      const lab = String(st[0].label).trim();
+      headline(`${GREET}. ${lab}${/[.?!]$/.test(lab) ? "" : "."}`);
+      const nm = (j) => `<button type="button" class="pnt-go" data-j="${esc(j)}">${esc(S.J[j]?.n || j)}</button>`;
+      let h = `<button type="button" class="pnt-go" data-s="${esc(st[0].id)}">The story</button> drew <b>${pl2(st[1], "new piece or report", "new pieces and reports")}</b> ${when}${nStories > 1 ? ", more than any other story" : ""}.`;
+      if (ou) h += ` <b>${esc(ou[0].label)}</b> was the busiest outlet${vo ? `, and ${nm(vo[0])} the key player most written about` : rep ? `, and ${nm(rep[0])} the busiest voice` : ""}.`;
+      lede.innerHTML = h;
+    }
     // when each story was first reported by an international outlet (as of the day showing)
     function global() {
       S.stories.forEach((s) => {
@@ -907,6 +954,8 @@
       const top = d3.sort(S.stories.filter((s) => s.intlNow.size && s.day <= S.cur), (s) => -s.intlNow.size).slice(0, 5);
       $(".pnt-gl").innerHTML = top.length ? top.map((s, i) => `<li><i>${i + 1}</i><div><button type="button" class="pnt-go" data-s="${esc(s.id)}">${esc(s.label)}</button><span>${pl2(s.intlNow.size, "international outlet", "international outlets")} · first ${esc(s.glob.src)}, ${dayMon(s.glob.d)}</span></div></li>`).join("")
         : "<li><span>No story has reached international outlets yet.</span></li>";
+      const g = top[0];
+      $(".ed-b-gl").innerHTML = g ? `<button type="button" class="pnt-go" data-s="${esc(g.id)}">${esc(g.label)}</button> <span class="ed-mu">· ${pl2(g.intlNow.size, "international outlet", "international outlets")}, first ${esc(g.glob.src)}</span>` : '<span class="ed-mu">No story has reached international outlets yet.</span>';
     }
     // a voice's profile in the panel: their pieces up to the day showing, the stories they covered
     function profile(j) {
