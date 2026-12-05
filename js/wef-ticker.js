@@ -10,10 +10,17 @@
     const pts = v.map((y, i) => `${(i * w / (v.length - 1)).toFixed(1)},${(h - 4 - (y - min) * (h - 8) / r).toFixed(1)}`);
     const [x, y] = pts[pts.length - 1].split(",");
     return `<svg class="wt-sp" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts.join(" ")}" fill="none" stroke="#0f2a44" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/><circle cx="${x}" cy="${y}" r="3" fill="#0f2a44"/></svg>`; };
+  // three graph styles: "area" (shaded, with a dashed gold target line), "cols" (one bar per period, latest dark), "line"
+  const area = (c) => { const v = c.series, w = 120, h = 30, all = v.concat(c.tgt != null ? [c.tgt] : []), max = Math.max(...all), min = Math.min(...all), r = max - min || 1;
+    const Y = (y) => (h - 4 - (y - min) * (h - 8) / r).toFixed(1), pts = v.map((y, i) => `${(i * w / (v.length - 1)).toFixed(1)},${Y(y)}`).join(" ");
+    return `<svg class="wt-sp" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wg-${c.k}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0f2a44" stop-opacity=".28"/><stop offset="1" stop-color="#0f2a44" stop-opacity="0"/></linearGradient></defs><polygon points="0,${h} ${pts} ${w},${h}" fill="url(#wg-${c.k})"/>${c.tgt != null ? `<line x1="0" x2="${w}" y1="${Y(c.tgt)}" y2="${Y(c.tgt)}" stroke="#c99a2e" stroke-width="1.5" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>` : ""}<polyline points="${pts}" fill="none" stroke="#0f2a44" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>`; };
+  const cols = (c) => { const v = c.series, w = 120, h = 30, max = Math.max(...v), bw = w / v.length;
+    return `<svg class="wt-sp" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">${v.map((y, i) => { const bh = Math.max(2, y / max * (h - 2)); return `<rect x="${(i * bw + 1.5).toFixed(1)}" y="${(h - bh).toFixed(1)}" width="${(bw - 3).toFixed(1)}" height="${bh.toFixed(1)}" rx="1.5" fill="${i === v.length - 1 ? "#0f2a44" : "#c9d6e3"}"/>`; }).join("")}</svg>`; };
+  const graph = (c) => (c.g === "area" ? area(c) : c.g === "cols" ? cols(c) : spark(c.series));
   const card = (c) => `<span class="tk-card wt-card" data-k="${esc(c.k)}">
       <span class="tk-h">${esc(c.h)}${CHEV}</span>
       <span class="wt-b"><span class="wt-l"><b>${esc(c.l)}</b><span>${esc(c.s)}</span></span><span class="wt-v">${esc(c.v)}</span></span>
-      ${c.series ? spark(c.series) : c.bar != null ? `<span class="wt-bar"><span data-w="${c.bar}"></span>${c.mark ? `<i style="left:${c.mark}%"></i>` : ""}</span>` : ""}
+      ${c.series ? graph(c) : c.bar != null ? `<span class="wt-bar"><span data-w="${c.bar}"></span>${c.mark ? `<i style="left:${c.mark}%"></i>` : ""}</span>` : ""}
       <span class="wt-f"><span>${esc(c.src)}</span>${c.pitch ? `<em>${esc(c.pitch)}</em>` : ""}</span>
     </span>`;
   fetch("data/sa-wef-numbers.json", { cache: "no-cache" }).then((r) => r.json()).then((D) => {
