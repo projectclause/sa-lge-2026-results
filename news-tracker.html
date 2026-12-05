@@ -582,25 +582,8 @@
 
     /* ---------- greeting: Africa/Johannesburg time, types itself once ---------- */
     const GREET = (() => { const h = +new Intl.DateTimeFormat("en-ZA", { timeZone: "Africa/Johannesburg", hour: "numeric", hourCycle: "h23" }).format(new Date()); return h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening"; })();
-    let typed = false;
-    // the headline: the greeting plus the day's fastest-growing story; types itself the first time
-    function headline(full) {
-      const el = $("#greet");
-      if (el.getAttribute("aria-label") === full) return;
-      el.setAttribute("aria-label", full); el.textContent = "";
-      if (RM || typed) { el.textContent = full; return; }
-      typed = true;
-      const txt = document.createElement("span"); txt.setAttribute("aria-hidden", "true");
-      const caret = document.createElement("span"); caret.className = "pnt-caret"; caret.setAttribute("aria-hidden", "true");
-      el.append(txt, caret);
-      let i = 0;
-      (function next() {
-        if (el.getAttribute("aria-label") !== full) return;
-        if (i >= full.length) { setTimeout(() => { caret.classList.add("pnt-gone"); setTimeout(() => caret.remove(), 450); }, 900); return; }
-        const ch = full[i++]; txt.textContent += ch;
-        setTimeout(next, 22 + Math.random() * 26 + (ch === "." ? 260 : 0));
-      })();
-    }
+    // the headline: the greeting plus the day's fastest-growing story
+    function headline(full) { const el = $("#greet"); if (el.textContent !== full) el.textContent = full; }
     $("#greet").textContent = `${GREET}.`;
 
     const S = { tok: 0, playing: false, cur: 0, days: [], nodes: [], links: [], focus: null, hidden: new Set(), prevRank: [] };
