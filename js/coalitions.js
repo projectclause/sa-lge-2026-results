@@ -72,7 +72,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
       <div class="pl-how-new" hidden><p class="pl-how-h">New</p><p>Published a piece on the coalition talks today. The tag clears at midnight, South African time.</p></div>
       <div class="pl-how-yt" hidden><p class="pl-how-h">YouTube views</p><p class="pl-how-ytt"></p></div>
       <div class="pl-how-intl" hidden><p class="pl-how-h">International</p><p>Reported by a news outlet based outside South Africa, such as Reuters, the BBC or The New York Times.</p></div>
-      <div class="pl-how-pb" hidden><p class="pl-how-h">Public Broadcaster</p><p>South African Broadcasting Corporation (<a href="https://www.sabc.co.za/sabc/about-us/" target="_blank" rel="noopener">SABC</a>) is South Africa's national public broadcaster.</p></div>
+      <div class="pl-how-pb" hidden><p class="pl-how-h">Public Broadcaster</p><p>South African Broadcasting Corporation (<a href="https://www.sabc.co.za/sabc/about-us/" target="_blank" rel="noopener">SABC</a>) is South Africa's national public broadcaster.</p><p>The British Broadcasting Corporation (<a href="https://www.bbc.co.uk/aboutthebbc" target="_blank" rel="noopener">BBC</a>) is the United Kingdom's national public broadcaster.</p></div>
       <div class="pl-how-c">
       <p class="pl-how-h">How we rank voices</p>
       <p>A score out of 100 from the last 30 days of coverage:</p>
