@@ -127,3 +127,6 @@
 .pi-svg .pi-nb:focus, .pi-svg .pi-pick:focus { outline: none; }
 .pi-svg .pi-nt { font-size: 12px; font-weight: 600; fill: #5a5a5a; }
 .pi-svg .pi-pick { cursor: pointer; opacity: .45; } .pi-svg .pi-pick.on { opacity: 1; } .pi-svg .pi-pick.on .pi-face-ring { stroke: #121212; stroke-width: 1.5; }
+
+/* Title: Cooper Hewitt Semibold, the site headline face (loaded in style.css) */
+.pi-wrap .pi-h1 { font-family: "Cooper Hewitt", "DM Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 600; letter-spacing: -.01em; }
