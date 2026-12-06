@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-06",
-    "time": "06:03"
+    "time": "07:11"
   },
   "items": [
     {
@@ -4012,6 +4012,18 @@
       "src": "SABC News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd2drT09WWm0yOVhMTEVMSkwteTU5WHY5WXR5YnpzSnNmd0RsSmNaQzN5WkgzUDFib1diNnJ6U0ctUnRJd0tiNHBIMDZQWWdxc0dGOXEyVklhNnowMm9tT0J0UUQ1Ny1XcFYzVzFaZ3FiNlFyTnRSSGFZQV9XaVZ1TkpzSkFHNFF1ZkNmLXpNdE1XaTFEUHdjU3AxbUs3SGc1eGV2UnFQRURfYWtzeVl0YQ?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-21416af5b2",
+      "j": "makin",
+      "d": "2026-12-06",
+      "kind": "Video",
+      "place": "Tshwane",
+      "h": "How ActionSA Made the ANC Carry the Blame",
+      "s": "Gabriel Makin argues that governing alongside the ANC let ActionSA's Nasiphi Moya claim credit for improvements in Tshwane while blaming the ANC for what was not working, and asks whether ActionSA could repeat the strategy across Gauteng.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=vBUTQGaVhsM",
+      "auto": true
     }
   ],
   "attach": {
@@ -4097,7 +4109,8 @@
       "a-c8b2ee32e6",
       "a-52c39b3757",
       "a-88ba5fa45c",
-      "a-efb2d5fcb8"
+      "a-efb2d5fcb8",
+      "a-21416af5b2"
     ],
     "da-offer": [
       "a-7ec03aa2b8",
@@ -15014,6 +15027,7 @@
     "fe0a15657bae",
     "da29ff6116f9",
     "ab2846b3263a",
-    "0094849b789f"
+    "0094849b789f",
+    "21416af5b219"
   ]
 }
