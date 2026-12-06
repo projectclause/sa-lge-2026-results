@@ -46,13 +46,13 @@
       if (won) { const b = f.append("g").attr("transform", `translate(${r * 0.72},${r * 0.72})`); b.append("circle").attr("r", 7).attr("class", "pi-badge"); b.append("path").attr("d", "M-3.2 0.2 L-1 2.4 L3.3 -2.2").attr("class", "pi-badge-t"); }
     }
     const N = D.next;
-    root.innerHTML = `<p class="pi-k">Party Intelligence · ${esc(D.party)}</p>
+    root.innerHTML = `
       <h1 class="pi-h1">How the ANC votes for its leaders</h1>
       <p class="pi-dek">Every vote count for the ANC’s top officials at its elective national conferences, since democracy, from Bloemfontein in 1994 to Nasrec in 2022: who stood, who won, and by how many votes each loser fell short, as announced by the party’s electoral officials and reported at the time.</p>
       <p class="pi-byline">By <b>Preamble</b> · Updated ${day(D.updated)}</p>
       <section class="pi-next"><h2>Next: ${esc(N.h)}</h2><p class="pi-when">${esc(N.when)}</p><ul>${N.points.map((p) => `<li>${esc(p.t)} <span class="pi-cite"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)}</a>, ${day(p.d)}</span></li>`).join("")}</ul></section>
       <section class="pi-sec pi-first"><h2>The races for the Top 7</h2>
-        <p>Each bar is one race: the winner’s share from the left, the opponent’s from the right, as on our results strip. The dashed line marks half the votes. Where more than one person lost, use the arrows to see each opponent.</p>
+        <p>Every candidate in every race, with their votes and how far they finished behind the winner. Races won by fewer than 60 votes are marked close.</p>
         <div class="pi-tabs" role="tablist">${C.map((c, i) => `<button type="button" role="tab" data-c="${c.id}" aria-selected="${i === 0}">${c.id}<small>${esc(c.place.split(",")[0])}</small></button>`).join("")}</div>
         <p class="pi-meta"></p><p class="pi-note"></p>
         <div class="pi-viz pi-races-viz"></div>
@@ -68,109 +68,39 @@
     const hideTip = () => tip.style("opacity", 0);
 
     let cur = C[0].id;
-    const OPP = new Map();
 
-    // ---------- chart 1: the races, one stacked bar each ----------
+    // ---------- chart 1: the races, a results table each ----------
     const box1 = root.querySelector(".pi-races-viz");
-    const svg1 = d3.select(box1).append("svg").attr("class", "pi-svg").attr("role", "img");
+    // a round black-and-white photo for the tables, or initials where we have no photo
+    const avatar = (n, won) => `<span class="pi-av${won ? " won" : ""}">${PH[n] ? `<img src="${esc(PH[n])}" alt="" loading="lazy">` : `<i>${esc(initials(n))}</i>`}</span>`;
     function drawRaces(animate) {
-      const W = box1.clientWidth, narrow = W < 620, conf = C.find((c) => c.id === cur), races = ALL.get(cur);
-      const x = d3.scaleLinear().domain([0, 1]).range([0, W]);
-      let y = 18;
-      races.forEach((r) => {
-        r.y = y;
-        r.h = (r.cands.length === 1 ? 88 : narrow ? 124 : 94) + (r.cands.length > 2 ? 44 : 0);
-        y += r.h;
-      });
-      const H = y + 4;
-      const t = svg1.transition().duration(animate ? DUR : 0);
-      svg1.attr("width", W).attr("viewBox", `0 0 ${W} ${H}`).attr("aria-label", `Vote shares in the ANC top-official races at the ${conf.n}, ${conf.id}`);
-      t.attr("height", H);
+      const conf = C.find((c) => c.id === cur), races = ALL.get(cur);
+      box1.innerHTML = races.map((r) => {
+        const n = r.cands.length, top = r.cands[0].v || 0;
+        const close = r.margin != null && r.margin < 60;
+        const right = r.unopp ? "Elected unopposed" : r.nocount ? "Contested · vote counts not published"
+          : `${close ? `<span class="pi-pill">close</span>` : ""}won by <b>${num(r.margin)}</b> votes<span class="pi-tot"> · ${num(r.tot)} counted</span>`;
+        const rows = r.cands.map((c, i) => {
+          const w = i === 0, bar = c.v != null && top ? c.v / top : 0;
+          const behind = w ? `<span class="pi-el">Elected</span>` : c.lost != null ? `<span class="pi-lost">−${num(c.lost)}</span>` : `<span class="pi-dash">–</span>`;
+          return `<div class="pi-tr${w ? " w" : ""}" role="row">
+            <span role="cell">${avatar(c.n, w)}</span>
+            <span class="pi-nm" role="cell">${esc(c.n)}${w ? ` <span class="pi-ck" aria-label="elected">✓</span>` : ""}${c.tag && !r.unopp ? ` <span class="pi-tag">(${esc(c.tag)})</span>` : ""}</span>
+            <span class="pi-bar" role="cell" aria-hidden="true"><i data-w="${bar}"></i></span>
+            <span class="pi-v" role="cell">${c.v != null ? num(c.v) : "–"}</span>
+            <span class="pi-sh" role="cell">${c.v != null && n > 1 ? pct(c.s) : "–"}</span>
+            <span class="pi-bh" role="cell">${behind}</span></div>`;
+        }).join("");
+        return `<div class="pi-race${close ? " close" : ""}" role="table" aria-label="${esc(r.pos)}, ${conf.id}">
+          <div class="pi-rh"><h3>${esc(r.pos)}</h3><span class="pi-rr">${right}</span></div>
+          <div class="pi-th" role="row"><span></span><span role="columnheader">Candidate</span><span></span><span role="columnheader">Votes</span><span class="pi-sh" role="columnheader">Share</span><span role="columnheader">Behind</span></div>
+          ${rows}</div>`;
+      }).join("");
+      // bars grow from zero when a conference is chosen
+      const bars = box1.querySelectorAll(".pi-bar i");
+      const set = () => bars.forEach((b) => { b.style.width = (+b.dataset.w * 100) + "%"; });
+      if (animate && !RM) { bars.forEach((b) => { b.style.width = "0"; }); requestAnimationFrame(() => requestAnimationFrame(set)); } else set();
 
-      // the half-way line, once across every bar
-      svg1.selectAll("g.pi-half").data([0]).join((e) => { const g = e.append("g").attr("class", "pi-half"); g.append("text").attr("class", "pi-ax").attr("text-anchor", "middle").attr("y", 10).text("50%"); return g; })
-        .attr("transform", `translate(${x(0.5)},0)`);
-
-      const rows = svg1.selectAll("g.pi-row").data(races, (r) => r.key).join(
-        (e) => e.append("g").attr("class", "pi-row").attr("opacity", 0).attr("transform", (r) => `translate(0,${r.y})`),
-        (u) => u,
-        (x) => x.transition().duration(animate ? DUR / 2 : 0).attr("opacity", 0).remove());
-      rows.transition().duration(animate ? DUR : 0).attr("opacity", 1).attr("transform", (r) => `translate(0,${r.y})`);
-
-      // one race on one line, as on the results strip: the winner from the left, the opponent from the right.
-      // Where more than one person lost, arrows step through the opponents.
-      function drawRow(node, r, animate) {
-        const g = d3.select(node), B = 60, BH = 16, AR = 16, dur = animate ? DUR : 0;
-        const blank = r.unopp || r.nocount, n = r.cands.length;
-        const k = Math.min(OPP.get(r.conf + r.key) || 1, n - 1);
-        const w = r.cands[0], o = n > 1 ? r.cands[k] : null;
-        const parts = [{ id: "track", x0: 0, x1: 1, fill: "#eef0f2" }];
-        if (!blank) {
-          parts.push({ id: "w", c: w, x0: 0, x1: w.s, fill: FILL[0] });
-          if (o) parts.push({ id: "o", c: o, x0: 1 - o.s, x1: 1, fill: FILL[1] });
-        }
-        g.selectAll("rect.pi-seg").data(parts, (s) => s.id).join(
-          (e) => e.append("rect").attr("class", "pi-seg").attr("y", B).attr("height", BH).attr("x", (s) => (s.id === "o" ? x(1) : 0)).attr("width", 0),
-          (u) => u,
-          (ex) => ex.transition().duration(dur).attr("width", 0).remove())
-          .on("pointerenter", (ev, s) => s.c ? showTip(ev, tipRace({ c: s.c, r })) : blank ? showTip(ev, tipRace({ c: w, r })) : null)
-          .on("pointermove", moveTip).on("pointerleave", hideTip)
-          .attr("fill", (s) => s.fill)
-          .transition().duration(dur)
-          .attr("x", (s) => x(s.x0) + (s.id === "o" ? 1 : 0))
-          .attr("width", (s) => Math.max(0, x(s.x1) - x(s.x0) - (s.id === "w" ? 1 : s.id === "o" ? 1 : 0)));
-        g.selectAll("line.pi-mid").data(blank ? [] : [0]).join("line").attr("class", "pi-mid").attr("x1", x(0.5)).attr("x2", x(0.5)).attr("y1", B - 5).attr("y2", B + BH + 5);
-
-        // words: redrawn each time, faded in
-        g.selectAll(".pi-w").remove();
-        const words = g.append("g").attr("class", "pi-w").attr("opacity", 0);
-        words.transition().delay(animate ? DUR * 0.3 : 0).duration(animate ? DUR * 0.5 : 0).attr("opacity", 1);
-        words.append("text").attr("class", "pi-pos").attr("y", 12).text((narrow ? r.pos.replace(/Deputy Secretary-General/, "Deputy SG") : r.pos).toUpperCase());
-        const head = r.unopp ? "unopposed" : r.nocount ? "contested" : r.margin != null ? `won by ${num(r.margin)} votes` : "";
-        if (blank) words.append("text").attr("class", "pi-inbar").attr("x", 10).attr("y", B + 12).text(r.unopp ? "Elected unopposed" : "Contested · vote counts not published");
-        const hd = words.append("text").attr("class", "pi-won").attr("x", W).attr("y", 12).attr("text-anchor", "end").text(head);
-        if (r.margin != null && r.margin < 60) {
-          const hw = hd.node().getComputedTextLength(), px = W - hw - 52;
-          words.append("rect").attr("class", "pi-pill").attr("x", px).attr("y", 0).attr("width", 44).attr("height", 17).attr("rx", 8.5);
-          words.append("text").attr("class", "pi-pill-t").attr("x", px + 22).attr("y", 12.5).attr("text-anchor", "middle").text("close");
-        }
-        face(words, w.n, AR, 36, AR, true);
-        const wl = words.append("text").attr("class", "pi-cand pi-win").attr("y", 42).attr("x", AR * 2 + 10);
-        wl.append("tspan").text(w.n);
-        wl.append("tspan").attr("class", "pi-num").text(w.v == null ? (r.nocount ? "  won" : "") : `  ${num(w.v)} · ${pct(w.s)}`);
-        if (o) {
-          const cy = narrow ? B + BH + 26 : 36;
-          face(words, o.n, narrow ? AR : W - AR, cy, AR, false);
-          const rl = words.append("text").attr("class", "pi-cand").attr("y", cy + 6).attr("x", narrow ? AR * 2 + 10 : W - AR * 2 - 10).attr("text-anchor", narrow ? "start" : "end");
-          rl.append("tspan").text(o.n);
-          rl.append("tspan").attr("class", "pi-num").text(o.v == null ? "  lost" : `  ${num(o.v)} · ${pct(o.s)}`);
-          if (o.lost != null) rl.append("tspan").attr("class", "pi-lost").text(`  lost by ${num(o.lost)}${o.tag ? ` (${o.tag})` : ""}`);
-          // on a phone a long name can push "lost by" off the edge: drop the share there (it's on the bar and in the tooltip)
-          if (narrow && AR * 2 + 10 + rl.node().getComputedTextLength() > W && o.v != null) rl.select(".pi-num").text(`  ${num(o.v)}`);
-        }
-        if (n > 2) {
-          // the carousel: ‹ Opponent 1 of 2 ›
-          const cy = r.h - 30, nav = words.append("g").attr("class", "pi-nav").attr("transform", `translate(${W},${cy})`);
-          const go = (d) => { OPP.set(r.conf + r.key, ((k - 1 + d + (n - 1)) % (n - 1)) + 1); hideTip(); drawRow(node, r, true); };
-          const btn = (dx, d, label, path) => {
-            const b = nav.append("g").attr("class", "pi-nb").attr("transform", `translate(${dx},0)`).attr("role", "button").attr("tabindex", 0).attr("aria-label", label)
-              .on("click", () => go(d)).on("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go(d); } });
-            b.append("circle").attr("r", 13); b.append("path").attr("d", path);
-          };
-          btn(-13, 1, "Next opponent", "M-2.5 -5 L2.5 0 L-2.5 5");
-          nav.append("text").attr("class", "pi-nt").attr("x", -34).attr("y", 4.5).attr("text-anchor", "end").text(`Opponent ${k} of ${n - 1}`);
-          const tw = nav.select(".pi-nt").node().getComputedTextLength();
-          btn(-34 - tw - 21, -1, "Previous opponent", "M2.5 -5 L-2.5 0 L2.5 5");
-          // the other opponents as small faces you can tap, left of the arrows
-          r.cands.slice(1).forEach((c, j) => {
-            const fx = AR * 0.7 + j * 26, f = words.append("g").attr("class", "pi-pick" + (j + 1 === k ? " on" : "")).attr("role", "button").attr("tabindex", 0).attr("aria-label", "Show " + c.n)
-              .on("click", () => { OPP.set(r.conf + r.key, j + 1); drawRow(node, r, true); })
-              .on("keydown", (ev) => { if (ev.key === "Enter") { OPP.set(r.conf + r.key, j + 1); drawRow(node, r, true); } });
-            face(f, c.n, fx + 11, cy, 11, false);
-          });
-        }
-      }
-      rows.each(function (r) { drawRow(this, r, animate); });
 
       const P = root.querySelector(".pi-first");
       P.querySelector(".pi-meta").innerHTML = `<span><b>${esc(conf.n)}</b></span><span>${esc(conf.place)}</span>${conf.announced ? `<span>Results announced ${day(conf.announced)}</span>` : `<span>${esc(conf.date)}</span>`}${conf.stats.map(([k, v]) => `<span>${esc(k)}: <b>${num(v)}</b></span>`).join("")}`;
