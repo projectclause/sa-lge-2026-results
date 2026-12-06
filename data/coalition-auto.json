@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-06",
-    "time": "13:55"
+    "time": "15:05"
   },
   "items": [
     {
@@ -4096,6 +4096,18 @@
       "src": "SABC News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeHo3dzI2YTU3WDZPTm5QNmQ4MDBHUTFkTjFXSndmNlVKUm1OZUhpa1NfWnZYenlsbXJ0YXlxSmdiTG5SSXFINmwydGFDR3VITzJfRzhsNUFleDRjNXBVekQwWEVFSUw2QU9aWUdoQXdFWWQzMXJGcHNWLTRWbFo5WElrVEJITUhnNDhld1ZmaEF3dFlmbjRj?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-6b9cbe32f2",
+      "j": "cyril",
+      "d": "2026-12-03",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa says ball is in DA’s court on future of coalition",
+      "s": "Sunday World reports Ramaphosa says the ball is in the DA's court on the future of the coalition.",
+      "src": "Johannesburg Sunday World",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUtRNTExOFNFbUw4N0hYbWFmSnhWdWFqdjhFS1E2VldMLUpSV21URVlmUGN5MFFIX1JzaEVIYktnX0plc0N6Q21SdUVKcC1JTjEyRFNJLU5CMzdWcWpQMFFRMkRfcmNxS3FQMzdFdjRENk1DUllHcGdRR2hCUk04R2x1WUJ4cW9rS0EtbnhFTFY0VFJCM1RyQzRR?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -4278,7 +4290,8 @@
       "a-4b7344f15a",
       "a-c267f2c7d3",
       "a-123eb7aad6",
-      "a-a29f5a36a7"
+      "a-a29f5a36a7",
+      "a-6b9cbe32f2"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -8619,6 +8632,12 @@
           "h": "Phakathi wastes no time as he takes charge of eThekwini",
           "d": "2026-12-06",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWhpa0MtQTdPaVYxV2hhWXBKSnN0ZE9ydW5XV2NOVTNBd0hNQmFFNlJHUXZnSTRZUVFXeEJMdk1tbWJqcWh1VzRCTmZxWlJJVlhwU1ZkZ3dUMC1kWl9BNzAyd25CNnpXcmJwWVB6M2RoNHB0a2c2SmZnYWFwa1pZem4wbkx1Rk9wS3Q1cFRibmxIMVU4TmFhMXNmSVNTellMbkV0cmJMa3JLeGIxZW9mYVNaMmpLU09qcG9Zakd2bFI?oc=5"
+        },
+        {
+          "src": "Cape Times",
+          "h": "eThekwini owed R50 billion as council debates new R2 billion loan",
+          "d": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmliYWJweGotZ0tIVWNFVUd4QU5ta3JlVGZiSzV0ckc3b1ZLeVkxbUc1Q3hSOVdOdmJTa051TGpuS0lvOFRDWkhFeFItQkxtQTMyZVVUQnp5V3hTQ0tCUEtvUXUzZmRpUlhxdDF0MTZKREZSNWVaX0toSjh3dV9DSUg5bUFNbWtlQnVPWUt3NmFWNEJLN2dwZEFnVVZrMEZ6ckNpSlp5MktSTklsaUhiNHZoTUVPbW9TbElXMzRPQWdpNGx6U1Nad1J0bDNVdWwyUmdKNjdJSHRMdw?oc=5"
         }
       ],
       "sec": [
@@ -15223,6 +15242,9 @@
     "cc8fad8a5151",
     "909fc68c55a7",
     "58b801710577",
-    "032773184913"
+    "032773184913",
+    "ef78b1cc3cca",
+    "b66c07c453d5",
+    "6b9cbe32f234"
   ]
 }
