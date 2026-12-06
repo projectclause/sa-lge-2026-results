@@ -61,3 +61,6 @@
 .pi-tip b { font-weight: 800; }
 .pi-yr { font-weight: 800; color: #121212; }
 @media (max-width: 620px) { .pi-svg .pi-cand { font-size: 14px; } }
+.pi-svg .pi-inbar { font-size: 12px; font-weight: 600; fill: #6b6b6b; }
+.pi-svg .pi-lost { font-weight: 700; fill: #c8102e; font-size: 13px; }
+.pi-none { margin: 6px 0 0; font-size: 13px; color: #6b6b6b; }
