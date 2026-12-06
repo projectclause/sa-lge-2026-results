@@ -836,6 +836,39 @@
       "who": [
         "musker"
       ]
+    },
+    {
+      "id": "p66",
+      "d": "2026-12-05",
+      "scope": "South Africa",
+      "src": "Inside Politics",
+      "h": "Morolong urges journalists to tell Africa’s stories at SADC Media Awards",
+      "url": "https://insidepolitic.co.za/morolong-urges-journalists-to-tell-africas-stories-at-sadc-media-awards-launch/",
+      "who": [
+        "morolong"
+      ]
+    },
+    {
+      "id": "p67",
+      "d": "2026-12-01",
+      "scope": "International",
+      "src": "Xinhua",
+      "h": "South African official highlights media role in strengthening ties with China",
+      "url": "https://english.news.cn/20261201/c207da90bbf24c558de03c7b9b089a6a/c.html",
+      "who": [
+        "morolong"
+      ]
+    },
+    {
+      "id": "p68",
+      "d": "2026-11-20",
+      "scope": "South Africa",
+      "src": "SAnews",
+      "h": "Morolong maps out a digital-first public service",
+      "url": "https://www.sanews.gov.za/south-africa/morolong-maps-out-digital-first-public-service",
+      "who": [
+        "morolong"
+      ]
     }
   ],
   "stories": [
@@ -1720,6 +1753,13 @@
     "img": "assets/presidency/khumbudzo-ntshavheni.webp"
   },
   "team": [
+    {
+      "k": "morolong",
+      "n": "Kenny Morolong",
+      "role": "Deputy Minister in the Presidency",
+      "short": "Deputy Minister",
+      "img": "assets/presidency/kenny-morolong.webp"
+    },
     {
       "k": "musker",
       "n": "Saul Musker",
