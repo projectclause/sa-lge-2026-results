@@ -52,7 +52,7 @@
       <p class="pi-byline">By <b>Preamble</b> · Updated ${day(D.updated)}</p>
       <section class="pi-next"><h2>Next: ${esc(N.h)}</h2><p class="pi-when">${esc(N.when)}</p><ul>${N.points.map((p) => `<li>${esc(p.t)} <span class="pi-cite"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)}</a>, ${day(p.d)}</span></li>`).join("")}</ul></section>
       <section class="pi-sec pi-first"><h2>The races for the Top 7</h2>
-        <p>Each race leads with its margin: how many votes separated the winner from the runner-up, in red where it was under 60. The bar shows every candidate’s share of the votes counted, and the dashed line marks half.</p>
+        <p>Every candidate in every race, with their votes and how far they finished behind the winner. Races won by fewer than 60 votes are marked close.</p>
         <div class="pi-tabs" role="tablist">${C.map((c, i) => `<button type="button" role="tab" data-c="${c.id}" aria-selected="${i === 0}">${c.id}<small>${esc(c.place.split(",")[0])}</small></button>`).join("")}</div>
         <p class="pi-meta"></p><p class="pi-note"></p>
         <div class="pi-viz pi-races-viz"></div>
@@ -69,100 +69,38 @@
 
     let cur = C[0].id;
 
-    // ---------- chart 1: the races, one stacked bar each ----------
+    // ---------- chart 1: the races, a results table each ----------
     const box1 = root.querySelector(".pi-races-viz");
-    const svg1 = d3.select(box1).append("svg").attr("class", "pi-svg").attr("role", "img");
+    // a round black-and-white photo for the tables, or initials where we have no photo
+    const avatar = (n, won) => `<span class="pi-av${won ? " won" : ""}">${PH[n] ? `<img src="${esc(PH[n])}" alt="" loading="lazy">` : `<i>${esc(initials(n))}</i>`}</span>`;
     function drawRaces(animate) {
-      const W = box1.clientWidth, narrow = W < 620, conf = C.find((c) => c.id === cur), races = ALL.get(cur);
-      // left: the margin in big type; right: who beat whom, a full-field bar, and anyone else who stood
-      const L = narrow ? 78 : 128, X0 = L + (narrow ? 14 : 24), RW = W - X0;
-      const x = d3.scaleLinear().domain([0, 1]).range([X0, W]);
-      let y = 8;
-      races.forEach((r) => {
-        const n = r.cands.length, also = Math.max(0, n - 2);
-        r.lay = { nm: 42, nm2: narrow && n > 1 ? 80 : null };
-        r.lay.bar = (r.lay.nm2 || r.lay.nm) + 20;
-        const ex = r.unopp || r.nocount ? 24 : 0;
-        r.lay.also = r.lay.bar + 30 + ex;
-        r.y = y;
-        r.h = r.lay.bar + 8 + ex + (also ? (narrow ? also * 19 : 19) + 14 : 0) + 30;
-        if (r.margin != null && r.margin < 60) r.h = Math.max(r.h, narrow ? 100 : 112); // room for "close race" under the number
-        y += r.h;
-      });
-      const H = y;
-      const t = svg1.transition().duration(animate ? DUR : 0);
-      svg1.attr("width", W).attr("viewBox", `0 0 ${W} ${H}`).attr("aria-label", `Margins and vote shares in the ANC top-official races at the ${conf.n}, ${conf.id}`);
-      t.attr("height", H);
-      svg1.selectAll("g.pi-half").remove();
-
-      const rows = svg1.selectAll("g.pi-row").data(races, (r) => r.key).join(
-        (e) => e.append("g").attr("class", "pi-row").attr("opacity", 0).attr("transform", (r) => `translate(0,${r.y})`),
-        (u) => u,
-        (x) => x.transition().duration(animate ? DUR / 2 : 0).attr("opacity", 0).remove());
-      rows.transition().duration(animate ? DUR : 0).attr("opacity", 1).attr("transform", (r) => `translate(0,${r.y})`);
-
-      function drawRow(node, r, animate) {
-        const g = d3.select(node), A = r.lay, B = A.bar, BH = 8, AR = 15, dur = animate ? DUR : 0;
-        const blank = r.unopp || r.nocount, n = r.cands.length, w = r.cands[0], o = n > 1 ? r.cands[1] : null;
-        // every candidate on one bar, in vote order
-        const parts = [{ id: "track", x0: 0, x1: 1, fill: "#eef0f2" }];
-        if (!blank) { let acc = 0; r.cands.forEach((c, i) => { if (c.v == null) return; parts.push({ id: "c" + i, c, x0: acc, x1: acc + c.s, fill: FILL[Math.min(i, 3)] }); acc += c.s; }); }
-        g.selectAll("rect.pi-seg").data(parts, (s) => s.id).join(
-          (e) => e.append("rect").attr("class", "pi-seg").attr("y", B).attr("height", BH).attr("x", X0).attr("width", 0),
-          (u) => u,
-          (ex) => ex.transition().duration(dur).attr("width", 0).remove())
-          .on("pointerenter", (ev, s) => s.c ? showTip(ev, tipRace({ c: s.c, r })) : blank ? showTip(ev, tipRace({ c: w, r })) : null)
-          .on("pointermove", moveTip).on("pointerleave", hideTip)
-          .attr("fill", (s) => s.fill)
-          .transition().duration(dur)
-          .attr("y", B)
-          .attr("x", (s) => x(s.x0) + (s.x0 > 0 ? 1 : 0))
-          .attr("width", (s) => Math.max(0, x(s.x1) - x(s.x0) - (s.x0 > 0 ? 1 : 0) - (s.id !== "track" && s.x1 < 0.9999 ? 1 : 0)));
-        g.selectAll("line.pi-mid").data(blank ? [] : [0]).join("line").attr("class", "pi-mid").attr("x1", x(0.5)).attr("x2", x(0.5)).attr("y1", B - 5).attr("y2", B + BH + 5);
-        g.selectAll("line.pi-rule").data([0]).join("line").attr("class", "pi-rule").attr("x1", 0).attr("x2", W).attr("y1", r.h - 12).attr("y2", r.h - 12);
-
-        g.selectAll(".pi-w").remove();
-        const words = g.append("g").attr("class", "pi-w").attr("opacity", 0);
-        words.transition().delay(animate ? DUR * 0.3 : 0).duration(animate ? DUR * 0.5 : 0).attr("opacity", 1);
-        // the margin, first and large; red when under 60 votes
+      const conf = C.find((c) => c.id === cur), races = ALL.get(cur);
+      box1.innerHTML = races.map((r) => {
+        const n = r.cands.length, top = r.cands[0].v || 0;
         const close = r.margin != null && r.margin < 60;
-        words.append("text").attr("class", "pi-big" + (close ? " close" : "") + (r.margin == null ? " none" : "")).attr("x", 0).attr("y", narrow ? 46 : 50)
-          .text(r.margin != null ? num(r.margin) : "–");
-        words.append("text").attr("class", "pi-bigsub").attr("x", 0).attr("y", narrow ? 64 : 70)
-          .text(r.unopp ? "unopposed" : r.nocount ? "no count" : narrow ? "vote margin" : "vote margin");
-        if (close) words.append("text").attr("class", "pi-bigsub pi-closet").attr("x", 0).attr("y", narrow ? 80 : 88).text("close race");
+        const right = r.unopp ? "Elected unopposed" : r.nocount ? "Contested · vote counts not published"
+          : `${close ? `<span class="pi-pill">close</span>` : ""}won by <b>${num(r.margin)}</b> votes<span class="pi-tot"> · ${num(r.tot)} counted</span>`;
+        const rows = r.cands.map((c, i) => {
+          const w = i === 0, bar = c.v != null && top ? c.v / top : 0;
+          const behind = w ? `<span class="pi-el">Elected</span>` : c.lost != null ? `<span class="pi-lost">−${num(c.lost)}</span>` : `<span class="pi-dash">–</span>`;
+          return `<div class="pi-tr${w ? " w" : ""}" role="row">
+            <span role="cell">${avatar(c.n, w)}</span>
+            <span class="pi-nm" role="cell">${esc(c.n)}${w ? ` <span class="pi-ck" aria-label="elected">✓</span>` : ""}${c.tag && !r.unopp ? ` <span class="pi-tag">(${esc(c.tag)})</span>` : ""}</span>
+            <span class="pi-bar" role="cell" aria-hidden="true"><i data-w="${bar}"></i></span>
+            <span class="pi-v" role="cell">${c.v != null ? num(c.v) : "–"}</span>
+            <span class="pi-sh" role="cell">${c.v != null && n > 1 ? pct(c.s) : "–"}</span>
+            <span class="pi-bh" role="cell">${behind}</span></div>`;
+        }).join("");
+        return `<div class="pi-race${close ? " close" : ""}" role="table" aria-label="${esc(r.pos)}, ${conf.id}">
+          <div class="pi-rh"><h3>${esc(r.pos)}</h3><span class="pi-rr">${right}</span></div>
+          <div class="pi-th" role="row"><span></span><span role="columnheader">Candidate</span><span></span><span role="columnheader">Votes</span><span class="pi-sh" role="columnheader">Share</span><span role="columnheader">Behind</span></div>
+          ${rows}</div>`;
+      }).join("");
+      // bars grow from zero when a conference is chosen
+      const bars = box1.querySelectorAll(".pi-bar i");
+      const set = () => bars.forEach((b) => { b.style.width = (+b.dataset.w * 100) + "%"; });
+      if (animate && !RM) { bars.forEach((b) => { b.style.width = "0"; }); requestAnimationFrame(() => requestAnimationFrame(set)); } else set();
 
-        words.append("text").attr("class", "pi-pos").attr("x", X0).attr("y", 12).text((narrow ? r.pos.replace(/Deputy Secretary-General/, "Deputy SG") : r.pos).toUpperCase());
-        // "Winner 2 476 beat Runner-up 1 897"
-        face(words, w.n, X0 + AR, A.nm - 5, AR, true);
-        const wl = words.append("text").attr("class", "pi-cand pi-win").attr("y", A.nm).attr("x", X0 + AR * 2 + 9);
-        wl.append("tspan").text(w.n);
-        if (!r.unopp) wl.append("tspan").attr("class", "pi-num").text(w.v != null ? `  ${num(w.v)}` : "  won");
-        if (o) {
-          let ox, oy = A.nm;
-          if (A.nm2) { oy = A.nm2; ox = X0; } else ox = X0 + AR * 2 + 9 + wl.node().getComputedTextLength() + 12;
-          const bt = words.append("text").attr("class", "pi-beat").attr("x", ox).attr("y", oy).text("beat");
-          const bx = ox + bt.node().getComputedTextLength() + 8;
-          face(words, o.n, bx + AR, oy - 5, AR, false);
-          const rl = words.append("text").attr("class", "pi-cand").attr("y", oy).attr("x", bx + AR * 2 + 9);
-          rl.append("tspan").text(o.n);
-          if (o.v != null) rl.append("tspan").attr("class", "pi-num").text(`  ${num(o.v)}`);
-          // a long name on a phone: step the type down, then drop the count (it is on the bar's tooltip)
-          const fits = () => bx + AR * 2 + 9 + rl.node().getComputedTextLength() <= W;
-          if (!fits()) rl.style("font-size", "13px");
-          if (!fits()) rl.select(".pi-num").remove();
-        }
-        if (blank) words.append("text").attr("class", "pi-inbar").attr("x", X0 + 8).attr("y", B + BH + 16).text(r.unopp ? "Elected unopposed" : "Contested · vote counts not published");
-        // everyone else who stood
-        const rest = r.cands.slice(2);
-        if (rest.length) {
-          const item = (c) => `${c.n}${c.v != null ? " " + num(c.v) : ""}${c.tag ? " (" + c.tag + ")" : ""}`;
-          const ay = A.also;
-          if (narrow) rest.forEach((c, j) => words.append("text").attr("class", "pi-also").attr("x", X0).attr("y", ay + j * 19).text((j ? "" : "Also ran: ") + item(c)));
-          else words.append("text").attr("class", "pi-also").attr("x", X0).attr("y", ay).text("Also ran: " + rest.map(item).join(" · "));
-        }
-      }
-      rows.each(function (r) { drawRow(this, r, animate); });
 
       const P = root.querySelector(".pi-first");
       P.querySelector(".pi-meta").innerHTML = `<span><b>${esc(conf.n)}</b></span><span>${esc(conf.place)}</span>${conf.announced ? `<span>Results announced ${day(conf.announced)}</span>` : `<span>${esc(conf.date)}</span>`}${conf.stats.map(([k, v]) => `<span>${esc(k)}: <b>${num(v)}</b></span>`).join("")}`;
