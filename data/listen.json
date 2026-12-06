@@ -72,10 +72,10 @@
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
-      "sec": 145,
-      "hash": "317a73321622",
-      "chars": 2060,
-      "at": "2026-12-04T23:04:52Z"
+      "sec": 149,
+      "hash": "3a97964b59f5",
+      "chars": 2127,
+      "at": "2026-12-06T16:59:41Z"
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
@@ -233,7 +233,7 @@
     }
   },
   "month": "2026-12",
-  "used": 209082,
+  "used": 211209,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
