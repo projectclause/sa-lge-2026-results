@@ -107,10 +107,10 @@
     },
     "i-cities": {
       "file": "audio/i-cities.mp3",
-      "sec": 81,
-      "hash": "5002fa02624c",
-      "chars": 1183,
-      "at": "2026-11-28T03:02:04Z"
+      "sec": 96,
+      "hash": "fbe1a4a1bb81",
+      "chars": 1446,
+      "at": "2026-12-06T01:21:36Z"
     },
     "i-gnu": {
       "file": "audio/i-gnu.mp3",
@@ -233,7 +233,7 @@
     }
   },
   "month": "2026-12",
-  "used": 185386,
+  "used": 186832,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
