@@ -304,6 +304,7 @@ pages = {
   "mayors-tshwane.html" => { "@type" => "WebPage", "name" => "Tshwane: Mayor Nasiphi Moya and her mayoral committee", "description" => "Who sits on Tshwane Mayor Nasiphi Moya's mayoral committee after the 2026 local elections, and the reports that name each member." },
   "gnu.html" => { "@type" => "WebPage", "name" => "GNU: Government of National Unity tracker", "description" => "What South African and international outlets report about South Africa’s Government of National Unity: the DA and ANC rift, the cabinet ministers who serve in it, and every original report." },
   "sa-wef.html" => { "@type" => "WebPage", "name" => "SA at WEF", "description" => "What South African and international outlets report about South Africa at the World Economic Forum: Team South Africa's pitch for Davos 2027, the people leading it, and every original report." },
+  "party-intelligence.html" => { "@type" => "WebPage", "name" => "Party Intelligence: how the ANC votes for its leaders", "description" => "Every vote count for the ANC’s top officials at its elective national conferences since 1994: who stood, who won, and by how many votes each loser fell short." },
   "mayors-ethekwini.html" => { "@type" => "WebPage", "name" => "eThekwini: Mayor Mxolisi Phakathi and his council leaders", "description" => "Who leads eThekwini with Mayor Mxolisi Phakathi after the 2026 local elections, and the reports that name each member." },
   "mayors-johannesburg.html" => { "@type" => "WebPage", "name" => "Johannesburg: Mayor Herman Mashaba and his mayoral committee", "description" => "Who sits on Johannesburg Mayor Herman Mashaba’s mayoral committee after the 2026 local elections, which portfolio each member holds, and what outlets report about them, with links to every original report." },
   "presidency.html" => { "@type" => "WebPage", "name" => "Presidency Tracker", "description" => "What South African and international outlets report about President Cyril Ramaphosa, Deputy President Paul Mashatile and the Minister in the Presidency, Khumbudzo Ntshavheni, grouped into stories with links to every original report." },
@@ -336,6 +337,7 @@ urls << ["#{SITE}/mayors-nelson-mandela-bay.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/gnu.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/gnu-news-tracker.html", "2026-12-05", "daily", "0.5"]
 urls << ["#{SITE}/sa-wef.html", "2026-12-05", "daily", "0.6"]
+urls << ["#{SITE}/party-intelligence.html", "2026-12-06", "weekly", "0.6"]
 urls << ["#{SITE}/mayors-ethekwini.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/saffa.html", "2026-11-26", "monthly", "0.6"]
 urls << ["#{SITE}/presidential-brief.html", "2026-11-27", "monthly", "0.6"]
