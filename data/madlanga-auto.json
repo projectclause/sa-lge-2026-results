@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-05T23:53:42Z",
+  "updated": "2026-12-06T07:21:36Z",
   "today": {
     "day": null,
     "live": null,
     "stand": null
   },
   "reports": [
+    {
+      "src": "IOL",
+      "logo": "iol",
+      "h": "JMPD graft takes centre stage as Madlanga prepares to resume",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUdiMTJvVTRrUEVwdUpKVnp5SXV3RXAxYlJwNU5WSmRpZE5fdEVJeWZvbmVQeVpha1FjMGJVTzJZWmJISWMwTXQ1WFZiV2xKaUpBUWdqX0RFMENHbkNuWUhPeXBsNWkyQ29OTWZSc0pncnlFUFkwVTN0ZmhoSmNQOURYeWtnZExQZTA5WHFMcnNrZTBwSEZiSTEtalhPQ1ROVFU3ZG15T2piSUZqNEx2T2tJNA?oc=5",
+      "d": "2026-12-06T04:05:08Z"
+    },
     {
       "src": "Cape Argus",
       "logo": null,
@@ -28,6 +35,13 @@
       "d": "2026-12-05T04:00:00Z"
     },
     {
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "Witness T implicates Clive Naicker as mastermind behind Wentworth killing",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR1N0Y3BRd2h1NmNUdWxYNnhqV0dTNTI0ZF9DLVNTT0pLQXZxbzhPUVJVaHJtY1YyLXN1TnRoc0pjS0RKY1lOUExIVElRNVFYdWZ5V3ZYbzJLRmRzaldZaUNTNVdfdVNmcVRvczBtWnR6NF9GdU5pZUlMQTB5S09KMlFRRzJfU1FwdGc2VlZCMlMyUjBVMnlrSXlUc1JLR3dnMndIajlWWTliRlZ1WE5Udl9tWGNBQ196bzVfZWVuMHlSZi1VLWdSVUVXeWVtLTBLZWFianBsNzU?oc=5",
+      "d": "2026-12-05T01:29:18Z"
+    },
+    {
       "src": "SABC News",
       "logo": "sabcnews",
       "h": "Cachalia to appear before Madlanga Commission on 15 December",
@@ -38,6 +52,13 @@
   "people": {
     "witness-t": {
       "lines": [
+        {
+          "src": "The Citizen",
+          "logo": "citizen",
+          "h": "Witness T implicates Clive Naicker as mastermind behind Wentworth killing",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR1N0Y3BRd2h1NmNUdWxYNnhqV0dTNTI0ZF9DLVNTT0pLQXZxbzhPUVJVaHJtY1YyLXN1TnRoc0pjS0RKY1lOUExIVElRNVFYdWZ5V3ZYbzJLRmRzaldZaUNTNVdfdVNmcVRvczBtWnR6NF9GdU5pZUlMQTB5S09KMlFRRzJfU1FwdGc2VlZCMlMyUjBVMnlrSXlUc1JLR3dnMndIajlWWTliRlZ1WE5Udl9tWGNBQ196bzVfZWVuMHlSZi1VLWdSVUVXeWVtLTBLZWFianBsNzU?oc=5",
+          "d": "2026-12-05T01:29:18Z"
+        },
         {
           "src": "IOL",
           "logo": "iol",
@@ -50,7 +71,7 @@
           "logo": "iol",
           "h": "R150,000 bribery claim: Prosecutor Roshiela Benimadho opens fraud case against Witness T",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYjJtc0ZYN0R0QlEtb1ZYN3NhazVKVDFZbWU0dHpmMEtJbGJVeENkczVOWklaMlJncWZYS21NX1pBOUNwb1IwRUxmYURrZTdQZE5kME5VdV9PTE9mMmRLUmxsTkhaMFdIQ3VhSkN6eG1Mcnkzc1l1V1NKLW1zU2ZIUlVxR09rRWZSUEd2Z0xZb1VRSGlIM1JybFFocC1JNzV0cXlQV1lEUlRLdmVoaFNSZENzRUc2eUNNOFFDdEYxLVE3ZTBSeXItQQ?oc=5",
-          "d": "2026-12-02T13:58:17Z"
+          "d": "2026-12-02T13:55:13Z"
         },
         {
           "src": "IOL",
@@ -114,13 +135,6 @@
           "h": "‘Witness T’ accuses Naicker of murdering own niece, says she gathered evidence against him",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ3oxYV9qQ0Qza2FyVmRFRlZpS1hFcjBuR25sREJGRFBFQkxfMEQzZzh4TDV3QUpudHJWSmM1STJzdGIzdVYzcVVKZnp4d0tsUW9LUjJqWW9mekh0cHZfd1JsTkNzZGp4d0l1WFNLQlZPRUVieWRpYjdZcFloTXV3MWZram5iVGV3Q1VOZGtNZHVIUV84a3JuNXhpQ3JOTlFaXzlCbG5Fa0ljLVZhSGtacy1ENnFsOUdiR1ZIU3JXbTN1QjIwT0xaZ2pOR1ExZl9MQVJWcXVLYVU3N2hxd0FMdS1uOFUyTlpM?oc=5",
           "d": "2026-11-27T02:01:54Z"
-        },
-        {
-          "src": "EWN",
-          "logo": "ewn",
-          "h": "Witness T links KZN tow truck operator Clive Naicker to murders, police infiltration",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlhWcmJYUXg4Mzh2Zkl3cmpsYTRTSi1ESG1Lb0M2YmdvVW9jcVRvMm9vajRDb0ZNRm54NXVJTUlpS1JlU1FQdTlQMXAxcm1nN2t3NW0zeHlqeU5DR1NtVGJWdFhVWThEaG9uV1IyZlp1YVgyM2xGTk1EM1Z2YkJaYTkzSFdiTktsUmVZenVibGZFWDdqS00weVNQWjZpQ2xQOHcwOXNFcy1HLU9ZYkN3VzZ0TzZPdHc?oc=5",
-          "d": "2026-11-26T13:47:08Z"
         }
       ],
       "st": "t"
@@ -360,6 +374,13 @@
     "clive-naicker": {
       "lines": [
         {
+          "src": "The Citizen",
+          "logo": "citizen",
+          "h": "Witness T implicates Clive Naicker as mastermind behind Wentworth killing",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR1N0Y3BRd2h1NmNUdWxYNnhqV0dTNTI0ZF9DLVNTT0pLQXZxbzhPUVJVaHJtY1YyLXN1TnRoc0pjS0RKY1lOUExIVElRNVFYdWZ5V3ZYbzJLRmRzaldZaUNTNVdfdVNmcVRvczBtWnR6NF9GdU5pZUlMQTB5S09KMlFRRzJfU1FwdGc2VlZCMlMyUjBVMnlrSXlUc1JLR3dnMndIajlWWTliRlZ1WE5Udl9tWGNBQ196bzVfZWVuMHlSZi1VLWdSVUVXeWVtLTBLZWFianBsNzU?oc=5",
+          "d": "2026-12-05T01:29:18Z"
+        },
+        {
           "src": "IOL",
           "logo": "iol",
           "h": "‘Unfair to paint us as drug traffickers’: Naicker hits back at industry claims | Madlanga Commission",
@@ -449,6 +470,13 @@
         {
           "src": "IOL",
           "logo": "iol",
+          "h": "Carrim’s lawyers accuse Madlanga Commission of ‘malicious harm’ as court orders engagement",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdmRxaXM0eVV6akFmUGJPV05uU1FJUFBQVHFmWUpVTE1ncXdWYng0V3lFSjFoUnM5X0hYbzVDRzJYRWxMemswNzNnN0hZSF8xUklSbm4wbFVudFZsZWM3QUM2WVV6ci1JVUJoVld1dm1UOVN2eVJ2VFh3NDhyUTRkbG1Sa3JuWVBzVzZuZjc1YjdiTVFsbnpJdlp0SWlUZk94RHdxWjhQMlcxTGpOUF8xc1hsRXlTVU96bFpfcmRoUDRRU3Ytc1NEOGJ0RER4Z0t3QWQwZHpB?oc=5",
+          "d": "2026-11-30T08:00:00Z"
+        },
+        {
+          "src": "IOL",
+          "logo": "iol",
           "h": "Madlanga Commission considers referring Carrim's lawyer to Legal Practice Council",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWEVCeW1TLUNrVHNqNlQtMUFMT0RQdTdJaG9jN1czRlBjenBCeEppYjE0TTNoa3FUbExOaW5uLVlRZ2hHRDc4bE1fc051ckNLanpnOGJhYW5Uc2tjdzdWMklXWGp4ZmVDcDFORFdhM2tTYmZULVU4ejd4bklDQWxlUlczZFJxWWozV2JrcXRlcmpHV1NqelVxa2RJRG4xNWZFVXBneVVoaXp3S29IV3I1eTJhc3VNU3I0WnU1WHdFQlY?oc=5",
           "d": "2026-11-30T08:00:00Z"
@@ -458,13 +486,6 @@
           "logo": "iol",
           "h": "Madlanga Commission takes aim at Carrim’s lawyer over ‘scandalous’ court claims, weighs LPC referral",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMXZVczlxZ28wM2c3UzV0eHBHLTJxZWJ1bFhfb0tLbXFVVVpkVTVrVEtzSU5MbS1ULVVnMlpRQTFWVzN1QUtVM1pieHQwaDAyRXVrM3hTNGNpSG5qQkFVQ3RteEZxX1J5cWRtVU1kSFQ2TWZlY3lEbk5JU2lXWlNOd0tiRlRES3A0UTZaN0FYR1V4UFVaUUVFRkpwQjY0QWZNdzh3dWtGM3VvcDVaNHVrc1VVUjR6Z1FvSGRncUZBQTlPaWVPbmlsVi1wVXJLQ1dlNDhOS2JFM3c0QWM5X3pGYUdB?oc=5",
-          "d": "2026-11-30T08:00:00Z"
-        },
-        {
-          "src": "IOL",
-          "logo": "iol",
-          "h": "Carrim’s lawyers accuse Madlanga Commission of ‘malicious harm’ as court orders engagement",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdmRxaXM0eVV6akFmUGJPV05uU1FJUFBQVHFmWUpVTE1ncXdWYng0V3lFSjFoUnM5X0hYbzVDRzJYRWxMemswNzNnN0hZSF8xUklSbm4wbFVudFZsZWM3QUM2WVV6ci1JVUJoVld1dm1UOVN2eVJ2VFh3NDhyUTRkbG1Sa3JuWVBzVzZuZjc1YjdiTVFsbnpJdlp0SWlUZk94RHdxWjhQMlcxTGpOUF8xc1hsRXlTVU96bFpfcmRoUDRRU3Ytc1NEOGJ0RER4Z0t3QWQwZHpB?oc=5",
           "d": "2026-11-30T08:00:00Z"
         },
         {
@@ -810,7 +831,7 @@
     },
     "alex-patrick": {
       "n7": 0,
-      "last": "2026-10-21T07:00:00Z",
+      "last": "2026-09-28T07:00:00Z",
       "items": [
 
       ]
