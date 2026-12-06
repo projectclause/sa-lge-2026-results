@@ -7220,6 +7220,15 @@
         "role": "Writer, Konrad-Adenauer-Stiftung",
         "beat": "analysis",
         "img": "assets/journalists/gregor-jaecke.jpg"
+      },
+      "ngcobo": {
+        "n": "Khanyisile Ngcobo",
+        "o": "BBC",
+        "role": "Journalist, BBC",
+        "beat": "reporting",
+        "score": 12.0,
+        "img": "assets/journalists/khanyisile-ngcobo.jpg",
+        "pb": true
       }
     },
     "pieces": [
@@ -7975,6 +7984,16 @@
         "h": "Cyril Ramaphosa is letting South Africa drift into chaos",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRXVHWnEtQ25PLVZZRHhmNGY0WHd4U25BNlY5aWRNN2prTkRFQUE4RTRXcFhRS1g0aTlHVTRMLXhyVURmUmVVNlFWakJENDA3OGh4NlJNMTRORkZTOW9XWW0tN1lKYlN5c0xsQ3luYmwtYVBHNlh4M1pfaURSNHVtMUpNbm1wNjlLejJQcV9NQjFOV1lOQU5VRmxsdDZGblV6MmdXYi1JMEhJUV9qZzhTUXRDSW5ab1U?oc=5",
         "pay": true
+      },
+      {
+        "id": "bb3",
+        "d": "2026-12-05",
+        "j": [
+          "ngcobo"
+        ],
+        "src": "BBC",
+        "h": "‘It’s unfair’: South Africans voted for change and some are not happy the ANC is back",
+        "url": "https://www.bbc.com/news/articles/c893rn6153qdo"
       }
     ],
     "stories": [
@@ -8099,6 +8118,7 @@
         "h": "South Africa’s cities move to coalition rule",
         "dek": "Straight after the results, Bloomberg and Reuters reported that the biggest cities would be run by coalitions, and AP described high-stakes talks after the ANC’s worst result. Two weeks on, Bloomberg’s S’thembile Cele wrote that post-election bartering was counting for more than votes, while the FT and the BBC reported the ANC fighting to keep control of key cities. By 27 November the councils had chosen: Bloomberg, Reuters, the FT and The New York Times reported Herman Mashaba elected in Johannesburg in an ANC-backed deal.",
         "p": [
+          "bb3",
           "an1",
           "b1",
           "r1",
@@ -8129,6 +8149,7 @@
         ],
         "place": "South Africa’s metros",
         "brief": [
+          "The BBC’s Khanyisile Ngcobo reports that some voters who backed the DA in Gauteng are unhappy the ANC is back in power in the big cities through coalition deals, and that this raises questions about whether the DA and ANC can keep governing the country together",
           "Bloomberg reported on 8 November that South Africa’s cities faced coalition rule as voters spurned the ANC",
           "Reuters reported the ANC took a beating, setting up tough coalition talks",
           "AP reported high-stakes coalition talks after the ANC’s worst results",
@@ -8151,7 +8172,8 @@
           "peyton": "Reported that voters’ rebuff of the ANC was speeding up the shift to coalition politics.",
           "parakozov": "Co-wrote Reuters’ report that the ANC’s beating set up tough coalition talks.",
           "magome": "Reported on the high-stakes coalition talks after the ANC’s worst results.",
-          "jaecke": "Wrote for the Konrad-Adenauer-Stiftung that the vote sped up the shift to coalition government in the cities."
+          "jaecke": "Wrote for the Konrad-Adenauer-Stiftung that the vote sped up the shift to coalition government in the cities.",
+          "ngcobo": "Reported that some DA voters in Gauteng are unhappy the ANC is back in power in the big cities through coalition deals."
         }
       },
       {
