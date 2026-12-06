@@ -786,5 +786,65 @@
         ]
       ]
     }
+  ],
+  "photos": {
+    "Cyril Ramaphosa": "assets/party-intelligence/cyril-ramaphosa.webp",
+    "Jacob Zuma": "assets/party-intelligence/jacob-zuma.webp",
+    "Kgalema Motlanthe": "assets/party-intelligence/kgalema-motlanthe.webp",
+    "Nelson Mandela": "assets/party-intelligence/nelson-mandela.webp",
+    "Thabo Mbeki": "assets/party-intelligence/thabo-mbeki.webp",
+    "Paul Mashatile": "assets/party-intelligence/paul-mashatile.webp",
+    "Gwede Mantashe": "assets/party-intelligence/gwede-mantashe.webp",
+    "Ronald Lamola": "assets/party-intelligence/ronald-lamola.webp",
+    "Maropene Ramokgopa": "assets/party-intelligence/maropene-ramokgopa.webp",
+    "Fikile Mbalula": "assets/party-intelligence/fikile-mbalula.webp",
+    "Nomvula Mokonyane": "assets/party-intelligence/nomvula-mokonyane.webp",
+    "Mzwandile Masina": "assets/party-intelligence/mzwandile-masina.webp",
+    "Gwen Ramokgopa": "assets/party-intelligence/gwen-ramokgopa.webp",
+    "Senzo Mchunu": "assets/party-intelligence/senzo-mchunu.webp",
+    "Thandi Modise": "assets/party-intelligence/thandi-modise.webp",
+    "Baleka Mbete": "assets/party-intelligence/baleka-mbete.webp",
+    "Tina Joemat-Pettersson": "assets/party-intelligence/tina-joemat-pettersson.webp",
+    "Tokyo Sexwale": "assets/party-intelligence/tokyo-sexwale.webp",
+    "Mosiuoa Lekota": "assets/party-intelligence/mosiuoa-lekota.webp",
+    "Thoko Didiza": "assets/party-intelligence/thoko-didiza.webp"
+  },
+  "photoCredits": [
+    {
+      "n": "Baleka Mbete",
+      "u": "https://commons.wikimedia.org/wiki/File:Baleka_Mbete.jpg",
+      "a": "Ali Khara",
+      "l": "CC BY 4.0"
+    },
+    {
+      "n": "Mosiuoa Lekota",
+      "u": "https://commons.wikimedia.org/wiki/File:Mosiuoa_Lekota,_December_1999.jpg",
+      "a": "R. D. Ward",
+      "l": "Public domain"
+    },
+    {
+      "n": "Thandi Modise",
+      "u": "https://commons.wikimedia.org/wiki/File:Spotkanie_premier_Beaty_Szyd%C5%82o_z_Thandi_Modise_(cropped).jpg",
+      "a": "Kancelaria Premiera",
+      "l": "Public domain"
+    },
+    {
+      "n": "Thoko Didiza",
+      "u": "https://commons.wikimedia.org/wiki/File:Minister_Thoko_Didiza.png",
+      "a": "eNCA",
+      "l": "CC BY 3.0"
+    },
+    {
+      "n": "Tina Joemat-Pettersson",
+      "u": "https://commons.wikimedia.org/wiki/File:Tina_Joemat-Peterson.png",
+      "a": "Importemps",
+      "l": "CC BY-SA 3.0"
+    },
+    {
+      "n": "Tokyo Sexwale",
+      "u": "https://commons.wikimedia.org/wiki/File:Tokyo_Sexwale-wef-crop.jpg",
+      "a": "World Economic Forum",
+      "l": "CC BY-SA 2.0"
+    }
   ]
 }

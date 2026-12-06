@@ -64,3 +64,14 @@
 .pi-svg .pi-inbar { font-size: 12px; font-weight: 600; fill: #6b6b6b; }
 .pi-svg .pi-lost { font-weight: 700; fill: #c8102e; font-size: 13px; }
 .pi-none { margin: 6px 0 0; font-size: 13px; color: #6b6b6b; }
+.pi-svg .pi-face-bg { fill: #eef0f2; }
+.pi-svg .pi-face image { filter: grayscale(1); }
+.pi-svg .pi-face-ring { fill: none; stroke: #d6dae1; stroke-width: 1; }
+.pi-svg .pi-face.won .pi-face-ring { stroke: #121212; stroke-width: 1.5; }
+.pi-svg .pi-ini { font-weight: 800; fill: #6b6b6b; }
+.pi-svg .pi-badge { fill: #17683a; stroke: #fff; stroke-width: 1.5; }
+.pi-svg .pi-badge-t { fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pi-cp { display: inline-flex; align-items: center; gap: 8px; }
+.pi-cp img, .pi-cp i { flex: none; width: 32px; height: 32px; border-radius: 50%; object-fit: cover; object-position: top; filter: grayscale(1); background: #eef0f2; }
+.pi-cp i { display: inline-grid; place-items: center; font: 800 12px "DM Sans", sans-serif; font-style: normal; color: #6b6b6b; }
+.pi-credit { margin: 14px 0 0; font-size: 12px; line-height: 1.6; color: #8a8f97; } .pi-credit a { color: inherit; }

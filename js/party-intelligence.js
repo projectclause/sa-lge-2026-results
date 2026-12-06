@@ -29,6 +29,22 @@
 
   fetch("data/party-intelligence.json", { cache: "no-cache" }).then((r) => r.json()).then((D) => {
     const C = D.conferences, ALL = new Map(C.map((c) => [c.id, prep(c)]));
+    const PH = D.photos || {};
+    let fid = 0;
+    const initials = (n) => n.split(/[\s-]+/).filter((w) => /^[A-Z]/.test(w)).map((w) => w[0]).slice(0, 2).join("");
+    // a round black-and-white photo, or the person's initials where we have no photo
+    function face(g, name, cx, cy, r, won) {
+      const f = g.append("g").attr("class", "pi-face" + (won ? " won" : "")).attr("transform", `translate(${cx},${cy})`);
+      f.append("circle").attr("r", r).attr("class", "pi-face-bg");
+      const src = PH[name];
+      if (src) {
+        const id = "pi-clip-" + (++fid);
+        f.append("clipPath").attr("id", id).append("circle").attr("r", r);
+        f.append("image").attr("href", src).attr("x", -r).attr("y", -r).attr("width", r * 2).attr("height", r * 2).attr("preserveAspectRatio", "xMidYMin slice").attr("clip-path", `url(#${id})`);
+      } else f.append("text").attr("class", "pi-ini").attr("text-anchor", "middle").attr("y", r * 0.36).style("font-size", r * 0.8 + "px").text(initials(name));
+      f.append("circle").attr("r", r).attr("class", "pi-face-ring");
+      if (won) { const b = f.append("g").attr("transform", `translate(${r * 0.72},${r * 0.72})`); b.append("circle").attr("r", 7).attr("class", "pi-badge"); b.append("path").attr("d", "M-3.2 0.2 L-1 2.4 L3.3 -2.2").attr("class", "pi-badge-t"); }
+    }
     const N = D.next;
     root.innerHTML = `<p class="pi-k">Party Intelligence · ${esc(D.party)}</p>
       <h1 class="pi-h1">How the ANC votes for its leaders</h1>
@@ -62,7 +78,7 @@
       let y = 18;
       races.forEach((r) => {
         r.y = y; r.extra = r.cands.slice(2);
-        r.h = (r.cands.length === 1 ? 66 : narrow ? 92 : 72) + (r.extra.length ? 18 * (narrow ? r.extra.length : 1) : 0);
+        r.h = (r.cands.length === 1 ? 88 : narrow ? 124 : 94) + r.extra.length * 28;
         y += r.h;
       });
       const H = y + 4;
@@ -81,7 +97,7 @@
       rows.transition().duration(animate ? DUR : 0).attr("opacity", 1).attr("transform", (r) => `translate(0,${r.y})`);
 
       rows.each(function (r) {
-        const g = d3.select(this), B = 40, BH = 16;
+        const g = d3.select(this), B = 60, BH = 16, AR = 16;
         // bars: transition between conferences, so a change in shares can be seen
         let acc = 0;
         const blank = r.unopp || r.nocount;
@@ -112,20 +128,26 @@
           words.append("text").attr("class", "pi-pill-t").attr("x", px + 22).attr("y", 12.5).attr("text-anchor", "middle").text("close");
         }
         const w = r.cands[0];
-        const wl = words.append("text").attr("class", "pi-cand pi-win").attr("y", 33);
-        wl.append("tspan").attr("class", "pi-tick").text("✓ ");
+        face(words, w.n, AR, 36, AR, true);
+        const wl = words.append("text").attr("class", "pi-cand pi-win").attr("y", 42).attr("x", AR * 2 + 10);
         wl.append("tspan").text(w.n);
         wl.append("tspan").attr("class", "pi-num").text(w.v == null ? (r.nocount ? "  won" : "") : `  ${num(w.v)} · ${pct(w.s)}`);
         if (r.cands[1]) {
-          const ru = r.cands[1], ry = narrow ? B + BH + 20 : 33;
-          const rl = words.append("text").attr("class", "pi-cand").attr("y", ry).attr("x", narrow ? 0 : W).attr("text-anchor", narrow ? "start" : "end");
+          const ru = r.cands[1], cy = narrow ? B + BH + 26 : 36;
+          face(words, ru.n, narrow ? AR : W - AR, cy, AR, false);
+          const rl = words.append("text").attr("class", "pi-cand").attr("y", cy + 6).attr("x", narrow ? AR * 2 + 10 : W - AR * 2 - 10).attr("text-anchor", narrow ? "start" : "end");
           rl.append("tspan").text(ru.n);
           rl.append("tspan").attr("class", "pi-num").text(ru.v == null ? "  lost" : `  ${num(ru.v)} · ${pct(ru.s)}`);
           if (ru.lost != null) rl.append("tspan").attr("class", "pi-lost").text(`  lost by ${num(ru.lost)}`);
+          // on a phone a long name can push "lost by" off the edge: drop the share there (it's on the bar and in the tooltip)
+          if (narrow && AR * 2 + 10 + rl.node().getComputedTextLength() > W && ru.v != null) rl.select(".pi-num").text(`  ${num(ru.v)}`);
         }
-        const also = r.extra.map((c) => c.v == null ? `${c.n} · lost` : `${c.n} ${num(c.v)} · ${pct(c.s)} · lost by ${num(c.lost)}${c.tag ? ` (${c.tag})` : ""}`);
-        (narrow ? also : also.length ? [also.join(";  ")] : []).forEach((t, k, a) =>
-          words.append("text").attr("class", "pi-also").attr("y", r.h - 10 - (a.length - 1 - k) * 18).text("Also: " + t));
+        r.extra.forEach((c, k) => {
+          const cy = r.h - 16 - (r.extra.length - 1 - k) * 28;
+          face(words, c.n, 11, cy, 11, false);
+          words.append("text").attr("class", "pi-also").attr("x", 30).attr("y", cy + 4.5)
+            .text(c.v == null ? `${c.n} · lost` : `${c.n} ${num(c.v)} · ${pct(c.s)} · lost by ${num(c.lost)}${c.tag ? ` (${c.tag})` : ""}`);
+        });
       });
 
       const P = root.querySelector(".pi-first");
@@ -182,8 +204,10 @@
     const multi = [...P.entries()].filter(([, v]) => Object.keys(v).length > 1).sort((a, b) => Object.keys(b[1]).length - Object.keys(a[1]).length || a[0].localeCompare(b[0]));
     const years = C.map((c) => c.id).slice().reverse();
     root.querySelector(".pi-car-sec").innerHTML = `<h2>Same faces, different races</h2><p>Everyone who stood for a top post at more than one of these conferences. Bold means they won.</p>
-      <div class="pi-scroll"><table class="pi-car"><thead><tr><th>Person</th>${years.map((y) => `<th>${y}</th>`).join("")}</tr></thead><tbody>${multi.map(([n, v]) => `<tr><td><b>${esc(n)}</b></td>${years.map((y) => { const x = v[y]; return `<td>${x ? `<span class="${x.won ? "w" : "l"}">${esc(x.pos)}</span><small>${x.v == null ? (x.nc ? (x.won ? "won, count not published" : "lost, count not published") : "unopposed") : num(x.v) + " votes" + (x.won ? "" : ` · lost by ${num(x.lost)}`)}</small>` : ""}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
+      <div class="pi-scroll"><table class="pi-car"><thead><tr><th>Person</th>${years.map((y) => `<th>${y}</th>`).join("")}</tr></thead><tbody>${multi.map(([n, v]) => `<tr><td><span class="pi-cp">${PH[n] ? `<img src="${esc(PH[n])}" alt="" width="32" height="32" loading="lazy">` : `<i>${esc(initials(n))}</i>`}<b>${esc(n)}</b></span></td>${years.map((y) => { const x = v[y]; return `<td>${x ? `<span class="${x.won ? "w" : "l"}">${esc(x.pos)}</span><small>${x.v == null ? (x.nc ? (x.won ? "won, count not published" : "lost, count not published") : "unopposed") : num(x.v) + " votes" + (x.won ? "" : ` · lost by ${num(x.lost)}`)}</small>` : ""}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
 
+    const CR = D.photoCredits || [];
+    if (CR.length) root.querySelector(".pi-car-sec").insertAdjacentHTML("beforeend", `<p class="pi-credit">Photos: Preamble, and Wikimedia Commons: ${CR.map((c) => `<a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.n)}</a> (${esc(c.a)}, ${esc(c.l)})`).join("; ")}. Shown in black and white.</p>`);
     drawRaces(false); drawGaps(false);
     root.addEventListener("click", (e) => {
       const b = e.target.closest(".pi-tabs button"); if (!b || b.dataset.c === cur) return;
