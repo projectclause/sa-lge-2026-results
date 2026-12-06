@@ -1599,3 +1599,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
 
 /* voices at a public broadcaster (SABC, BBC) */
 .pl-voice .pl-pbpill, .pr-voice .pl-pbpill { justify-self: start; display: inline-block; width: max-content; margin: 4px 0 2px; padding: 3px 9px; border-radius: 999px; background: #e3f4e8; border: 1px solid #8fd0a4; color: #17683a; font-weight: 700; font-style: normal; font-size: 11.5px; font-weight: 600; line-height: 1.3; white-space: nowrap; }
+/* home grey band: seven links fit on one line on desktop, so World Economic Forum reads "SA at WEF" here */
+.hm-links a[href="sa-wef.html"] .tab-l { display: none; } .hm-links a[href="sa-wef.html"] .tab-s { display: inline; }
+@media (min-width: 721px) { .hm-links-row { column-gap: 30px; } }
