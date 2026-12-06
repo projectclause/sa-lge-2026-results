@@ -51,10 +51,10 @@
     },
     "eastern-cape-metros": {
       "file": "audio/eastern-cape-metros.mp3",
-      "sec": 121,
-      "hash": "f3f5723e2594",
-      "chars": 1658,
-      "at": "2026-12-03T17:13:03Z"
+      "sec": 129,
+      "hash": "d42e74a093eb",
+      "chars": 1810,
+      "at": "2026-12-06T17:56:40Z"
     },
     "eff-quits-tshwane": {
       "file": "audio/eff-quits-tshwane.mp3",
@@ -233,7 +233,7 @@
     }
   },
   "month": "2026-12",
-  "used": 211209,
+  "used": 213019,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
