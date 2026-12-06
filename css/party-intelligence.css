@@ -35,3 +35,29 @@
 .pi-car th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #6b6b6b; }
 .pi-car td small { display: block; color: #6b6b6b; font-size: 12px; } .pi-car .w { font-weight: 800; } .pi-car .l { color: #9a9a9a; }
 .pi-scroll { overflow-x: auto; }
+/* d3 charts */
+.pi-first { margin-top: 0; }
+.pi-viz { position: relative; width: 100%; margin: 8px 0 0; }
+.pi-svg { display: block; overflow: visible; font-family: "DM Sans", sans-serif; }
+.pi-svg .pi-pos { font-size: 11.5px; font-weight: 800; letter-spacing: .08em; fill: #6b6b6b; }
+.pi-svg .pi-won { font-size: 12.5px; font-weight: 600; fill: #6b6b6b; }
+.pi-svg .pi-pill { fill: #fde4e8; } .pi-svg .pi-pill-t { font-size: 11px; font-weight: 800; fill: #c8102e; }
+.pi-svg .pi-cand { font-size: 15px; font-weight: 600; fill: #3a3a3a; } .pi-svg .pi-cand.pi-win { font-weight: 800; fill: #121212; }
+.pi-svg .pi-tick { fill: #17683a; font-weight: 800; }
+.pi-svg .pi-num { font-weight: 500; fill: #6b6b6b; font-variant-numeric: tabular-nums; }
+.pi-svg .pi-also { font-size: 12.5px; fill: #6b6b6b; }
+.pi-svg .pi-seg { cursor: default; }
+.pi-svg .pi-mid { stroke: #121212; stroke-width: 1.5; stroke-dasharray: 3 3; opacity: .55; }
+.pi-svg .pi-ax { font-size: 11px; fill: #8a8f97; }
+.pi-svg .pi-grid { stroke: #eceef1; stroke-width: 1; }
+.pi-svg .pi-rule { stroke: #e3e5e9; stroke-width: 1; }
+.pi-svg .pi-band { fill: #fde4e8; opacity: .7; }
+.pi-svg .pi-rl { font-size: 13px; font-weight: 700; fill: #3a3a3a; }
+.pi-svg .pi-dot .pi-hit { fill: transparent; }
+.pi-svg .pi-dot .pi-c { fill: #c3c8cf; stroke: #fff; stroke-width: 2; }
+.pi-svg .pi-dot.on .pi-c { fill: #121212; }
+.pi-svg .pi-dl { paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; font-size: 11.5px; font-weight: 700; fill: #121212; font-variant-numeric: tabular-nums; }
+.pi-tip { position: fixed; z-index: 60; pointer-events: none; max-width: 260px; padding: 8px 10px; border-radius: 8px; background: #121212; color: #fff; font: 400 13px/1.45 "DM Sans", sans-serif; box-shadow: 0 6px 20px rgba(0,0,0,.18); transition: opacity .12s; }
+.pi-tip b { font-weight: 800; }
+.pi-yr { font-weight: 800; color: #121212; }
+@media (max-width: 620px) { .pi-svg .pi-cand { font-size: 14px; } }

@@ -1,38 +1,187 @@
-// Party Intelligence: the ANC's elective conference vote counts, from data/party-intelligence.json
+// Party Intelligence: the ANC's elective conference vote counts, from data/party-intelligence.json, drawn with d3
 (function () {
   "use strict";
-  const root = document.querySelector(".pi-root"); if (!root) return;
+  const root = document.querySelector(".pi-root"); if (!root || !window.d3) return;
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const day = (d) => { const [y, m, dd] = d.split("-"); return `${+dd} ${MON[+m - 1]} ${y}`; };
-  const num = (n) => n.toLocaleString("en-ZA").replace(/,/g, " ");
+  const num = (n) => n.toLocaleString("en-ZA").replace(/[,\s ]/g, " ");
+  const pct = (v) => (v * 100).toFixed(1) + "%";
+  const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const DUR = RM ? 0 : 650;
+  // the seven top posts; before 2022 there was one deputy secretary-general, so it sits on the first DSG row
+  const ROWS = [
+    ["pres", "President", "President"], ["dp", "Deputy President", "Deputy Pres."], ["chair", "National Chairperson", "Chair"],
+    ["sg", "Secretary-General", "Sec-General"], ["dsg1", "Deputy Secretary-General", "Deputy SG"], ["dsg2", "Second Deputy Secretary-General", "2nd Deputy SG"],
+    ["tg", "Treasurer-General", "Treasurer"]];
+  const rowKey = (pos) => ({ "President": "pres", "Deputy President": "dp", "National Chairperson": "chair", "Secretary-General": "sg", "Deputy Secretary-General": "dsg1", "First Deputy Secretary-General": "dsg1", "Second Deputy Secretary-General": "dsg2", "Treasurer-General": "tg" }[pos]);
+  const FILL = ["#121212", "#8a9099", "#c3c8cf", "#dde1e6"];
+
+  // one race, worked out once: shares, margin, who won
+  const prep = (conf) => conf.races.map((r) => {
+    const got = r.c.filter((c) => c[1] != null), tot = d3.sum(got, (c) => c[1]);
+    const cands = r.c.map((c, i) => ({ n: c[0], v: c[1], tag: c[2] || "", i, s: c[1] == null ? 1 : c[1] / tot }));
+    const margin = got.length > 1 ? got[0][1] - got[1][1] : null;
+    return { key: rowKey(r.pos), pos: r.pos, cands, tot, margin, gap: margin == null ? null : margin / tot, conf: conf.id, unopp: got.length === 0 };
+  });
+
   fetch("data/party-intelligence.json", { cache: "no-cache" }).then((r) => r.json()).then((D) => {
-    const C = D.conferences;
-    const race = (r) => {
-      const got = r.c.filter((c) => c[1] != null), tot = got.reduce((s, c) => s + c[1], 0), max = Math.max(1, ...got.map((c) => c[1]));
-      const margin = got.length > 1 ? got[0][1] - got[1][1] : null;
-      const head = r.c.length === 1 && r.c[0][1] == null ? "unopposed" : margin != null ? `won by ${num(margin)}${margin < 60 ? ' <i class="pi-close">close</i>' : ""}` : "";
-      return `<article class="pi-race"><h3>${esc(r.pos)}<span>${head}</span></h3>${r.c.map((c, i) => `<div class="pi-c${i === 0 ? " pi-win" : ""}"><div class="pi-cn"><b>${esc(c[0])}</b>${c[2] ? `<i class="pi-tag">${esc(c[2])}</i>` : ""}<em>${c[1] == null ? "" : `${num(c[1])} · ${(c[1] / tot * 100).toFixed(1)}%`}</em></div>${c[1] == null ? "" : `<div class="pi-bar"><i style="width:${(c[1] / max * 100).toFixed(1)}%"></i></div>`}</div>`).join("")}</article>`;
-    };
-    const conf = (c) => `<p class="pi-meta"><span><b>${esc(c.n)}</b></span><span>${esc(c.place)}</span><span>Results announced ${day(c.announced)}</span>${c.stats.map(([k, v]) => `<span>${esc(k)}: <b>${num(v)}</b></span>`).join("")}</p>${c.note ? `<p class="pi-note">${esc(c.note)}</p>` : ""}
-      <div class="pi-races">${c.races.map(race).join("")}</div>
-      <p class="pi-src">Sources: ${c.src.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(" · ")}. Percentages are each candidate’s share of the votes counted for that race’s candidates.</p>`;
-    // the same people across conferences: every race a person stood in
-    const P = new Map();
-    C.forEach((c) => c.races.forEach((r) => r.c.forEach((x, i) => { if (!P.has(x[0])) P.set(x[0], {}); P.get(x[0])[c.id] = { pos: r.pos, v: x[1], won: i === 0 }; })));
-    const multi = [...P.entries()].filter(([, v]) => Object.keys(v).length > 1).sort((a, b) => Object.keys(b[1]).length - Object.keys(a[1]).length || a[0].localeCompare(b[0]));
-    const years = C.map((c) => c.id).slice().reverse();
-    const careers = `<section class="pi-sec"><h2>Same faces, different races</h2><p>Everyone who stood for a top post at more than one of these conferences. Bold means they won.</p>
-      <div class="pi-scroll"><table class="pi-car"><thead><tr><th>Person</th>${years.map((y) => `<th>${y}</th>`).join("")}</tr></thead><tbody>${multi.map(([n, v]) => `<tr><td><b>${esc(n)}</b></td>${years.map((y) => { const x = v[y]; return `<td>${x ? `<span class="${x.won ? "w" : "l"}">${esc(x.pos)}</span><small>${x.v == null ? "unopposed" : num(x.v) + " votes"}</small>` : ""}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div></section>`;
+    const C = D.conferences, ALL = new Map(C.map((c) => [c.id, prep(c)]));
     const N = D.next;
     root.innerHTML = `<p class="pi-k">Party Intelligence · ${esc(D.party)}</p>
       <h1 class="pi-h1">How the ANC votes for its leaders</h1>
       <p class="pi-dek">Every vote count for the ANC’s top officials at its elective national conferences, from Polokwane in 2007 to Nasrec in 2022, as announced by the party’s electoral officials and reported at the time.</p>
       <p class="pi-asof">Updated ${day(D.updated)}</p>
       <section class="pi-next"><h2>Next: ${esc(N.h)}</h2><p class="pi-when">${esc(N.when)}</p><ul>${N.points.map((p) => `<li>${esc(p.t)} <span class="pi-cite"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)}</a>, ${day(p.d)}</span></li>`).join("")}</ul></section>
-      <div class="pi-tabs" role="tablist">${C.map((c, i) => `<button type="button" role="tab" data-c="${c.id}" aria-selected="${i === 0}">${c.id}<small>${esc(c.place.split(",")[0])}</small></button>`).join("")}</div>
-      ${C.map((c, i) => `<div class="pi-conf" data-c="${c.id}"${i ? " hidden" : ""}>${conf(c)}</div>`).join("")}
-      ${careers}`;
-    root.addEventListener("click", (e) => { const b = e.target.closest(".pi-tabs button"); if (!b) return; root.querySelectorAll(".pi-tabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b))); root.querySelectorAll(".pi-conf").forEach((x) => (x.hidden = x.dataset.c !== b.dataset.c)); });
-  }).catch(() => { root.innerHTML = '<p class="pi-load">Party Intelligence could not load. Please refresh the page.</p>'; });
+      <section class="pi-sec pi-first"><h2>The races for the Top 7</h2>
+        <p>Each bar is one race, split by each candidate’s share of the votes. The dashed line marks half the votes. Pick a conference to see how each race went.</p>
+        <div class="pi-tabs" role="tablist">${C.map((c, i) => `<button type="button" role="tab" data-c="${c.id}" aria-selected="${i === 0}">${c.id}<small>${esc(c.place.split(",")[0])}</small></button>`).join("")}</div>
+        <p class="pi-meta"></p><p class="pi-note"></p>
+        <div class="pi-viz pi-races-viz"></div>
+        <p class="pi-src"></p></section>
+      <section class="pi-sec"><h2>How close was each race?</h2>
+        <p>The winning margin in every race since 2007, in percentage points of the votes cast for that race. <b class="pi-yr"></b> is in black; the other three conferences are in grey. The shaded strip marks races won by under 2 points.</p>
+        <div class="pi-viz pi-gap-viz"></div></section>
+      <section class="pi-sec pi-car-sec"></section>`;
+
+    const tip = d3.select("body").append("div").attr("class", "pi-tip").attr("role", "tooltip").style("opacity", 0);
+    const showTip = (ev, html) => { tip.html(html).style("opacity", 1); moveTip(ev); };
+    const moveTip = (ev) => { const t = tip.node(), w = t.offsetWidth, h = t.offsetHeight; let x = ev.clientX + 14, y = ev.clientY - h - 12; if (x + w > innerWidth - 8) x = ev.clientX - w - 14; if (y < 8) y = ev.clientY + 18; tip.style("left", Math.max(8, x) + "px").style("top", y + "px"); };
+    const hideTip = () => tip.style("opacity", 0);
+
+    let cur = C[0].id;
+
+    // ---------- chart 1: the races, one stacked bar each ----------
+    const box1 = root.querySelector(".pi-races-viz");
+    const svg1 = d3.select(box1).append("svg").attr("class", "pi-svg").attr("role", "img");
+    function drawRaces(animate) {
+      const W = box1.clientWidth, narrow = W < 620, conf = C.find((c) => c.id === cur), races = ALL.get(cur);
+      const x = d3.scaleLinear().domain([0, 1]).range([0, W]);
+      let y = 18;
+      races.forEach((r) => {
+        r.y = y; r.extra = r.cands.slice(2);
+        r.h = (narrow && r.cands.length > 1 ? 92 : 72) + (r.extra.length ? 18 * (narrow ? r.extra.length : 1) : 0);
+        y += r.h;
+      });
+      const H = y + 4;
+      const t = svg1.transition().duration(animate ? DUR : 0);
+      svg1.attr("width", W).attr("viewBox", `0 0 ${W} ${H}`).attr("aria-label", `Vote shares in the ANC top-official races at the ${conf.n}, ${conf.id}`);
+      t.attr("height", H);
+
+      // the half-way line, once across every bar
+      svg1.selectAll("g.pi-half").data([0]).join((e) => { const g = e.append("g").attr("class", "pi-half"); g.append("text").attr("class", "pi-ax").attr("text-anchor", "middle").attr("y", 10).text("50%"); return g; })
+        .attr("transform", `translate(${x(0.5)},0)`);
+
+      const rows = svg1.selectAll("g.pi-row").data(races, (r) => r.key).join(
+        (e) => e.append("g").attr("class", "pi-row").attr("opacity", 0).attr("transform", (r) => `translate(0,${r.y})`),
+        (u) => u,
+        (x) => x.transition().duration(animate ? DUR / 2 : 0).attr("opacity", 0).remove());
+      rows.transition().duration(animate ? DUR : 0).attr("opacity", 1).attr("transform", (r) => `translate(0,${r.y})`);
+
+      rows.each(function (r) {
+        const g = d3.select(this), B = 40, BH = 16;
+        // bars: transition between conferences, so a change in shares can be seen
+        let acc = 0;
+        const segs = r.cands.map((c) => { const s = { c, r, x0: acc, x1: acc + c.s }; acc += c.s; return s; });
+        g.selectAll("rect.pi-seg").data(segs, (s, i) => i).join(
+          (e) => e.append("rect").attr("class", "pi-seg").attr("y", B).attr("height", BH).attr("rx", 4).attr("x", 0).attr("width", 0),
+          (u) => u,
+          (ex) => ex.transition().duration(animate ? DUR : 0).attr("width", 0).remove())
+          .on("pointerenter", (ev, s) => showTip(ev, tipRace(s)))
+          .on("pointermove", moveTip).on("pointerleave", hideTip)
+          .transition().duration(animate ? DUR : 0)
+          .attr("x", (s) => x(s.x0) + (s.c.i ? 1 : 0))
+          .attr("width", (s) => Math.max(0, x(s.x1) - x(s.x0) - (s.c.i ? 1 : 0) - (s.c.i < segs.length - 1 ? 1 : 0)))
+          .attr("fill", (s) => FILL[Math.min(s.c.i, 3)]);
+        g.selectAll("line.pi-mid").data([0]).join("line").attr("class", "pi-mid").attr("x1", x(0.5)).attr("x2", x(0.5)).attr("y1", B - 5).attr("y2", B + BH + 5);
+
+        // words: redrawn each time, faded in
+        g.selectAll(".pi-w").remove();
+        const words = g.append("g").attr("class", "pi-w").attr("opacity", 0);
+        words.transition().delay(animate ? DUR * 0.4 : 0).duration(animate ? DUR * 0.6 : 0).attr("opacity", 1);
+        words.append("text").attr("class", "pi-pos").attr("y", 12).text((narrow ? r.pos.replace(/Deputy Secretary-General/, "Deputy SG") : r.pos).toUpperCase());
+        const head = r.unopp ? "unopposed" : r.margin != null ? `won by ${num(r.margin)} votes` : "";
+        const hd = words.append("text").attr("class", "pi-won").attr("x", W).attr("y", 12).attr("text-anchor", "end").text(head);
+        if (r.margin != null && r.margin < 60) {
+          const hw = hd.node().getComputedTextLength(), px = W - hw - 52;
+          words.append("rect").attr("class", "pi-pill").attr("x", px).attr("y", 0).attr("width", 44).attr("height", 17).attr("rx", 8.5);
+          words.append("text").attr("class", "pi-pill-t").attr("x", px + 22).attr("y", 12.5).attr("text-anchor", "middle").text("close");
+        }
+        const w = r.cands[0];
+        const wl = words.append("text").attr("class", "pi-cand pi-win").attr("y", 33);
+        wl.append("tspan").attr("class", "pi-tick").text("✓ ");
+        wl.append("tspan").text(w.n);
+        wl.append("tspan").attr("class", "pi-num").text(w.v == null ? "  unopposed" : `  ${num(w.v)} · ${pct(w.s)}`);
+        if (r.cands[1]) {
+          const ru = r.cands[1], ry = narrow ? B + BH + 20 : 33;
+          const rl = words.append("text").attr("class", "pi-cand").attr("y", ry).attr("x", narrow ? 0 : W).attr("text-anchor", narrow ? "start" : "end");
+          rl.append("tspan").text(ru.n);
+          rl.append("tspan").attr("class", "pi-num").text(`  ${num(ru.v)} · ${pct(ru.s)}`);
+        }
+        const also = r.extra.map((c) => `${c.n} ${num(c.v)} · ${pct(c.s)}${c.tag ? ` (${c.tag})` : ""}`);
+        (narrow ? also : also.length ? [also.join(";  ")] : []).forEach((t, k, a) =>
+          words.append("text").attr("class", "pi-also").attr("y", r.h - 10 - (a.length - 1 - k) * 18).text("Also: " + t));
+      });
+
+      const P = root.querySelector(".pi-first");
+      P.querySelector(".pi-meta").innerHTML = `<span><b>${esc(conf.n)}</b></span><span>${esc(conf.place)}</span><span>Results announced ${day(conf.announced)}</span>${conf.stats.map(([k, v]) => `<span>${esc(k)}: <b>${num(v)}</b></span>`).join("")}`;
+      const note = P.querySelector(".pi-note"); note.textContent = conf.note || ""; note.hidden = !conf.note;
+      P.querySelector(".pi-src").innerHTML = `Sources: ${conf.src.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(" · ")}. Shares are each candidate’s share of the votes counted for that race’s candidates.${conf.id === "2022" ? "" : " The ANC elected six top officials until 2022, when it added a second deputy secretary-general."}`;
+    }
+    const tipRace = (s) => {
+      const c = s.c, r = s.r;
+      if (c.v == null) return `<b>${esc(c.n)}</b><br>${esc(r.pos)}, ${r.conf}<br>Elected unopposed`;
+      return `<b>${esc(c.n)}</b>${c.i === 0 ? " ✓" : ""}<br>${esc(r.pos)}, ${r.conf}<br>${num(c.v)} votes · ${pct(c.s)} of ${num(r.tot)}${c.tag ? `<br>${esc(c.tag)}` : ""}`;
+    };
+
+    // ---------- chart 2: winning margins, every race since 2007 ----------
+    const box2 = root.querySelector(".pi-gap-viz");
+    const svg2 = d3.select(box2).append("svg").attr("class", "pi-svg").attr("role", "img").attr("aria-label", "Winning margins in every ANC top-official race since 2007");
+    const pts = C.flatMap((c) => ALL.get(c.id).filter((r) => r.gap != null));
+    function drawGaps(animate) {
+      const W = box2.clientWidth, narrow = W < 620, L = narrow ? 96 : 250, R = 12, top = 26, rowH = 36;
+      const x = d3.scaleLinear().domain([0, 70]).range([L, W - R]);
+      const yb = d3.scaleBand().domain(ROWS.map((r) => r[0])).range([top, top + ROWS.length * rowH]).paddingInner(0);
+      const H = top + ROWS.length * rowH + 8;
+      svg2.attr("width", W).attr("height", H).attr("viewBox", `0 0 ${W} ${H}`);
+      svg2.selectAll("rect.pi-band").data([0]).join("rect").attr("class", "pi-band").attr("x", x(0)).attr("y", top - 4).attr("width", x(2) - x(0)).attr("height", ROWS.length * rowH + 4);
+      const ticks = [0, 10, 20, 30, 40, 50, 60, 70];
+      svg2.selectAll("line.pi-grid").data(ticks).join("line").attr("class", "pi-grid").attr("x1", (d) => x(d)).attr("x2", (d) => x(d)).attr("y1", top - 4).attr("y2", H - 8);
+      svg2.selectAll("text.pi-ax").data(ticks).join("text").attr("class", "pi-ax").attr("text-anchor", "middle").attr("x", (d) => x(d)).attr("y", 12).text((d) => (d === 70 ? "70 pts" : d));
+      svg2.selectAll("line.pi-rule").data(ROWS).join("line").attr("class", "pi-rule").attr("x1", 0).attr("x2", W).attr("y1", (r) => yb(r[0]) + rowH).attr("y2", (r) => yb(r[0]) + rowH);
+      svg2.selectAll("text.pi-rl").data(ROWS).join("text").attr("class", "pi-rl").attr("x", 0).attr("y", (r) => yb(r[0]) + rowH / 2 + 4).text((r) => (narrow ? r[2] : r[1]));
+      const dots = svg2.selectAll("g.pi-dot").data(pts, (p) => p.conf + p.key).join((e) => {
+        const g = e.append("g").attr("class", "pi-dot");
+        g.append("circle").attr("class", "pi-hit").attr("r", 12);
+        g.append("circle").attr("class", "pi-c");
+        g.append("text").attr("class", "pi-dl").attr("x", 10).attr("y", 4);
+        return g;
+      });
+      dots.on("pointerenter", (ev, p) => showTip(ev, `<b>${p.conf} · ${esc(p.pos)}</b><br>${esc(p.cands[0].n)} beat ${esc(p.cands[1].n)} by ${num(p.margin)} votes<br>${(p.gap * 100).toFixed(1)} points of ${num(p.tot)}`))
+        .on("pointermove", moveTip).on("pointerleave", hideTip);
+      dots.attr("transform", (p) => `translate(${x(p.gap * 100)},${yb(p.key) + rowH / 2})`);
+      dots.classed("on", (p) => p.conf === cur);
+      dots.filter((p) => p.conf === cur).raise();
+      dots.select("circle.pi-c").transition().duration(animate ? DUR : 0).attr("r", (p) => (p.conf === cur ? 6.5 : 5));
+      dots.select("text.pi-dl").text((p) => (p.conf === cur ? `${num(p.margin)} votes` : ""))
+        .attr("text-anchor", (p) => (x(p.gap * 100) > W - 90 ? "end" : "start")).attr("x", (p) => (x(p.gap * 100) > W - 90 ? -10 : 10));
+      root.querySelector(".pi-yr").textContent = cur;
+    }
+
+    // ---------- the same people across conferences ----------
+    const P = new Map();
+    C.forEach((c) => c.races.forEach((r) => r.c.forEach((x, i) => { if (!P.has(x[0])) P.set(x[0], {}); P.get(x[0])[c.id] = { pos: r.pos, v: x[1], won: i === 0 }; })));
+    const multi = [...P.entries()].filter(([, v]) => Object.keys(v).length > 1).sort((a, b) => Object.keys(b[1]).length - Object.keys(a[1]).length || a[0].localeCompare(b[0]));
+    const years = C.map((c) => c.id).slice().reverse();
+    root.querySelector(".pi-car-sec").innerHTML = `<h2>Same faces, different races</h2><p>Everyone who stood for a top post at more than one of these conferences. Bold means they won.</p>
+      <div class="pi-scroll"><table class="pi-car"><thead><tr><th>Person</th>${years.map((y) => `<th>${y}</th>`).join("")}</tr></thead><tbody>${multi.map(([n, v]) => `<tr><td><b>${esc(n)}</b></td>${years.map((y) => { const x = v[y]; return `<td>${x ? `<span class="${x.won ? "w" : "l"}">${esc(x.pos)}</span><small>${x.v == null ? "unopposed" : num(x.v) + " votes"}</small>` : ""}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
+
+    drawRaces(false); drawGaps(false);
+    root.addEventListener("click", (e) => {
+      const b = e.target.closest(".pi-tabs button"); if (!b || b.dataset.c === cur) return;
+      root.querySelectorAll(".pi-tabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+      cur = b.dataset.c; drawRaces(true); drawGaps(true);
+    });
+    let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { drawRaces(false); drawGaps(false); }, 120); });
+  }).catch((err) => { console.error(err); root.innerHTML = '<p class="pi-load">Party Intelligence could not load. Please refresh the page.</p>'; });
 })();
