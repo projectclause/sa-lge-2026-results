@@ -44,8 +44,10 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
         const none = (w) => `<p class="mk-vnone">No ${w} articles from the voices we follow yet.</p>`;
         const grid = (l) => l.length ? `<div class="pr-vgrid">${l.map(vcard).join("")}</div>` : "";
         // GNU: South African voices under Analysis & commentary | Reporting | Public Broadcaster tabs, as on the Mayors Tracker
-        const beats = (l) => { const T = [["yt", "YouTube TV"], ["analysis", "Analysis &amp; commentary"], ["reporting", "Reporting"], ["pb", "Public Broadcaster"]].map(([k, t]) => [k, t, l.filter((v) => (v.beat || "reporting") === k)]).filter((t) => t[2].length);
-          return `<div class="pl-vtabs" role="tablist">${T.map(([k, t, vs], i) => `<button type="button" role="tab" data-beat="${k}" aria-selected="${i === 0}">${t} <i>${vs.length}</i></button>`).join("")}</div>${T.map(([k, , vs], i) => `<div class="pl-beat mk-beat" data-beat="${k}"${i ? " hidden" : ""}>${grid(vs)}</div>`).join("")}`; };
+        // All (newest first) leads; All and YouTube TV show 8 cards, the rest open from "Show more"
+        const grid8 = (l) => l.length ? `<div class="pr-vgrid">${l.map((v, i) => (i < 8 ? vcard(v) : vcard(v).replace(/^<(details|div) class="/, '<$1 class="pr-vmore '))).join("")}</div>${l.length > 8 ? `<button type="button" class="mk-vbtn" aria-expanded="false">Show ${l.length - 8} more</button>` : ""}` : "";
+        const beats = (l) => { const T = [["all", "All", l.slice().sort((a, b) => String(b.last || "").localeCompare(String(a.last || "")))], ...[["yt", "YouTube TV"], ["analysis", "Analysis &amp; commentary"], ["reporting", "Reporting"], ["pb", "Public Broadcaster"]].map(([k, t]) => [k, t, l.filter((v) => (v.beat || "reporting") === k)])].filter((t) => t[2].length);
+          return `<div class="pl-vtabs" role="tablist">${T.map(([k, t, vs], i) => `<button type="button" role="tab" data-beat="${k}" aria-selected="${i === 0}">${t} <i>${vs.length}</i></button>`).join("")}</div>${T.map(([k, , vs], i) => `<div class="pl-beat mk-beat" data-beat="${k}"${i ? " hidden" : ""}>${k === "all" || k === "yt" ? grid8(vs) : grid(vs)}</div>`).join("")}`; };
         return `<section class="pl-sec pr-voices mk-voices"><h3 class="pl-sh">Voices</h3>
           <div class="mk-sc" role="tablist" aria-label="Voices"><button type="button" role="tab" data-sc="sa" aria-selected="true">South Africa <i>${sa.length}</i></button><button type="button" role="tab" data-sc="intl" aria-selected="false">International <i>${intl.length}</i></button></div>
           <div class="mk-scp" data-sc="sa">${(D.page.beats && sa.length) ? beats(sa) : (grid(sa) || none("South African"))}</div><div class="mk-scp" data-sc="intl" hidden>${grid(intl) || none("international")}</div></section>`;
@@ -120,6 +122,8 @@ const OLOGO_PR = {"702": "702", "BD": "businessday", "Business Day": "businessda
       if (sc) { const sec = sc.closest(".mk-voices"); sec.querySelectorAll(".mk-sc button").forEach((x) => x.setAttribute("aria-selected", String(x === sc))); sec.querySelectorAll(".mk-scp").forEach((x) => (x.hidden = x.dataset.sc !== sc.dataset.sc)); return; }
       const tb = e.target.closest(".pl-vtabs button");
       if (tb) { const sec = tb.closest(".mk-scp"); sec.querySelectorAll(".pl-vtabs button").forEach((x) => x.setAttribute("aria-selected", String(x === tb))); sec.querySelectorAll(".mk-beat").forEach((x) => { x.hidden = x.dataset.beat !== tb.dataset.beat; }); return; }
+      const mb = e.target.closest(".mk-vbtn");
+      if (mb) { const bt = mb.closest(".mk-beat"), open = bt.classList.toggle("mk-open"), n = bt.querySelectorAll(".pr-vmore").length; mb.setAttribute("aria-expanded", open); mb.textContent = open ? "Show fewer" : `Show ${n} more`; if (!open) bt.closest(".mk-voices").scrollIntoView({ block: "start" }); return; }
       const b = e.target.closest(".pr-vbtn"); if (!b) return;
       const sec = b.closest(".pr-voices"), open = sec.classList.toggle("pr-vall"), n = sec.querySelectorAll(".pr-vmore").length;
       b.setAttribute("aria-expanded", open); b.textContent = open ? "Show fewer" : `Show ${n} more`;

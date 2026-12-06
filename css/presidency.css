@@ -94,7 +94,7 @@
 /* phones: the first 8 voices in each group, then a button for the rest */
 .pr-vbtn { display: none; }
 @media (max-width: 720px) {
-  .pr-voices:not(.pr-vall) .pr-vmore { display: none; }
+  .pr-voices:not(.pr-vall):not(.mk-voices) .pr-vmore { display: none; }
   .pr-vbtn { display: block; width: 100%; margin-top: 8px; padding: 11px 12px; border: 1px solid var(--rule2); background: #fff; color: var(--text); font: 600 14px/1.2 var(--font); cursor: pointer; }
   .pr-vbtn::after { content: ""; display: inline-block; width: 7px; height: 7px; margin-left: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); }
   .pr-vall .pr-vbtn::after { transform: rotate(-135deg) translate(-2px, -1px); }
@@ -236,3 +236,9 @@
 
 /* voices at a public broadcaster (SABC, BBC) */
 .pl-voice .pl-pbpill, .pr-voice .pl-pbpill { justify-self: start; display: inline-block; width: max-content; margin: 4px 0 2px; padding: 3px 9px; border-radius: 999px; background: #e3f4e8; border: 1px solid #8fd0a4; color: #17683a; font-weight: 700; font-style: normal; font-size: 11.5px; font-weight: 600; line-height: 1.3; white-space: nowrap; }
+
+/* GNU voices: All and YouTube TV show 8 cards, then "Show more" (all screen sizes) */
+.mk-beat:not(.mk-open) .pr-vmore { display: none; }
+.mk-vbtn { display: block; width: 100%; margin-top: 8px; padding: 11px 12px; border: 1px solid var(--rule2, #d6dae1); background: #fff; color: var(--text, #121212); font: 600 14px/1.2 var(--font, "DM Sans", sans-serif); cursor: pointer; }
+.mk-vbtn::after { content: ""; display: inline-block; width: 7px; height: 7px; margin-left: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); }
+.mk-open .mk-vbtn::after { transform: rotate(-135deg) translate(-2px, -1px); }
