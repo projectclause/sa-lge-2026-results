@@ -49,7 +49,7 @@
     root.innerHTML = `<p class="pi-k">Party Intelligence · ${esc(D.party)}</p>
       <h1 class="pi-h1">How the ANC votes for its leaders</h1>
       <p class="pi-dek">Every vote count for the ANC’s top officials at its elective national conferences, since democracy, from Bloemfontein in 1994 to Nasrec in 2022: who stood, who won, and by how many votes each loser fell short, as announced by the party’s electoral officials and reported at the time.</p>
-      <p class="pi-asof">Updated ${day(D.updated)}</p>
+      <p class="pi-byline">By <b>Preamble</b> · Updated ${day(D.updated)}</p>
       <section class="pi-next"><h2>Next: ${esc(N.h)}</h2><p class="pi-when">${esc(N.when)}</p><ul>${N.points.map((p) => `<li>${esc(p.t)} <span class="pi-cite"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)}</a>, ${day(p.d)}</span></li>`).join("")}</ul></section>
       <section class="pi-sec pi-first"><h2>The races for the Top 7</h2>
         <p>Each bar is one race, split by each candidate’s share of the votes. The dashed line marks half the votes. Pick a conference to see how each race went.</p>
@@ -58,7 +58,7 @@
         <div class="pi-viz pi-races-viz"></div>
         <p class="pi-src"></p></section>
       <section class="pi-sec"><h2>How close was each race?</h2>
-        <p>The winning margin in every race since 1994 that went to a vote with a published count, in percentage points of the votes cast for that race. <b class="pi-yr"></b> is in black; the other three conferences are in grey. The shaded strip marks races won by under 2 points.</p>
+        <p>The winning margin in every race since 1994 that went to a vote with a published count, in percentage points of the votes cast for that race. <b class="pi-yr"></b> is in black; the other conferences are in grey. The shaded strip marks races won by under 2 points.</p>
         <div class="pi-viz pi-gap-viz"></div></section>
       <section class="pi-sec pi-car-sec"></section>`;
 

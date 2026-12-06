@@ -75,3 +75,43 @@
 .pi-cp img, .pi-cp i { flex: none; width: 32px; height: 32px; border-radius: 50%; object-fit: cover; object-position: top; filter: grayscale(1); background: #eef0f2; }
 .pi-cp i { display: inline-grid; place-items: center; font: 800 12px "DM Sans", sans-serif; font-style: normal; color: #6b6b6b; }
 .pi-credit { margin: 14px 0 0; font-size: 12px; line-height: 1.6; color: #8a8f97; } .pi-credit a { color: inherit; }
+
+/* ---- Editorial design: a centred newspaper column (serif headlines and body, Franklin-style labels) ---- */
+.pi-wrap { --serif: "Source Serif 4", Georgia, "Times New Roman", serif; --sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  max-width: 920px; margin: 0 auto; padding: 28px 20px 140px; font-family: var(--serif); color: #121212; background: #fff; }
+.pi-root > * { margin-left: auto; margin-right: auto; }
+.pi-root > .pi-k, .pi-root > .pi-h1, .pi-root > .pi-dek, .pi-root > .pi-byline { max-width: 700px; text-align: center; }
+.pi-k { font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #121212; margin: 8px auto 14px; }
+.pi-k::after { content: ""; display: block; width: 36px; height: 2px; background: #c8102e; margin: 10px auto 0; }
+.pi-h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(32px, 6.4vw, 52px); line-height: 1.08; letter-spacing: -.01em; margin: 0 auto 14px; }
+.pi-dek { font-family: var(--serif); font-size: clamp(18px, 2.4vw, 21px); line-height: 1.45; color: #363636; margin: 0 auto 16px; }
+.pi-byline { font-family: var(--sans); font-size: 13px; color: #5a5a5a; margin: 0 auto 30px; padding-bottom: 22px; border-bottom: 1px solid #dcdcdc; }
+.pi-byline b { color: #121212; font-weight: 700; }
+.pi-next { max-width: 700px; border: 0; border-top: 3px solid #121212; border-bottom: 1px solid #dcdcdc; border-radius: 0; background: none; padding: 14px 0 18px; margin: 0 auto 40px; }
+.pi-next h2 { font-family: var(--sans); font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 4px; }
+.pi-next .pi-when { font-family: var(--serif); font-size: 22px; font-weight: 700; color: #121212; margin: 0 0 10px; }
+.pi-next ul { padding-left: 20px; } .pi-next li { font-family: var(--serif); font-size: 17px; line-height: 1.55; margin: 0 0 8px; }
+.pi-cite { font-family: var(--sans); font-size: 12px; color: #6b6b6b; }
+.pi-sec { margin: 48px auto 0; padding-top: 0; }
+.pi-sec > h2 { font-family: var(--serif); font-weight: 700; font-size: clamp(24px, 3.6vw, 30px); line-height: 1.15; text-align: center; max-width: 700px; margin: 0 auto 8px; }
+.pi-sec > p { font-family: var(--serif); font-size: 17px; line-height: 1.5; color: #4a4a4a; text-align: center; max-width: 640px; margin: 0 auto 18px; }
+.pi-tabs { justify-content: center; gap: 0; border-bottom: 1px solid #dcdcdc; margin: 0 auto 16px; padding: 0; }
+.pi-tabs button { border: 0; border-bottom: 3px solid transparent; border-radius: 0; background: none; padding: 10px 12px 9px; font-family: var(--sans); font-size: 14px; font-weight: 700; color: #727272; }
+.pi-tabs button[aria-selected="true"] { background: none; color: #121212; border-bottom-color: #121212; }
+.pi-tabs small { display: block; margin: 2px 0 0; font-size: 11px; font-weight: 500; letter-spacing: .02em; }
+.pi-meta { justify-content: center; font-family: var(--sans); font-size: 13px; color: #5a5a5a; }
+.pi-note { text-align: center; font-family: var(--serif); font-style: italic; font-size: 15px; color: #5a5a5a; max-width: 640px; margin: 0 auto 18px; }
+.pi-src, .pi-credit { font-family: var(--sans); font-size: 12px; color: #727272; border-top: 1px solid #ececec; padding-top: 10px; }
+.pi-src a, .pi-credit a { color: #326891; }
+.pi-svg { font-family: "Libre Franklin", "Helvetica Neue", Arial, sans-serif; }
+.pi-svg .pi-pos { font-size: 11px; letter-spacing: .1em; fill: #121212; }
+.pi-svg .pi-cand { font-size: 15px; } .pi-svg .pi-won { font-size: 12px; }
+.pi-svg .pi-lost { fill: #c8102e; }
+.pi-car { font-family: var(--sans); font-size: 13.5px; }
+.pi-car th { border-bottom: 2px solid #121212; color: #121212; font-size: 11px; }
+.pi-car td { border-bottom: 1px solid #ececec; }
+.pi-tip { font-family: "Libre Franklin", Arial, sans-serif; border-radius: 2px; background: #fff; color: #121212; border: 1px solid #121212; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+.pi-none { text-align: center; font-family: var(--sans); }
+@media (max-width: 620px) { .pi-tabs { justify-content: flex-start; } .pi-sec > h2, .pi-sec > p { text-align: left; } }
+.pi-wrap .pi-meta, .pi-wrap .pi-meta b { font-family: var(--sans); font-size: 13px; }
+@media (max-width: 620px) { .pi-dek { font-size: 17.5px; } .pi-h1 { font-size: 34px; } .pi-sec > p { font-size: 16px; } }
