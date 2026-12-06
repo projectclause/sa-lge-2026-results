@@ -181,3 +181,4 @@
   .pi-rr { font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) { .pi-bar i { transition: none; } }
+.pi-races-viz .pi-bar, .pi-races-viz .pi-bar i { border-radius: 0; } /* square, like the results bars */
