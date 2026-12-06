@@ -1,0 +1,132 @@
+/* Party Intelligence: ANC elective conference vote counts */
+.pi-wrap { max-width: 1060px; margin: 0 auto; padding: 18px 16px 120px; font-family: "DM Sans", sans-serif; color: #121212; }
+.pi-k { margin: 6px 0 4px; font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #c8102e; }
+.pi-h1 { margin: 0 0 8px; font-size: clamp(30px, 6vw, 44px); line-height: 1.05; letter-spacing: -.02em; font-weight: 800; }
+.pi-dek { margin: 0 0 6px; max-width: 720px; font-size: 17px; line-height: 1.5; color: #3a3a3a; }
+.pi-asof { margin: 0 0 18px; font-size: 13px; color: #6b6b6b; }
+.pi-next { border: 1px solid #121212; border-radius: 12px; padding: 14px 16px; margin: 0 0 22px; background: #fffdf5; }
+.pi-next h2 { margin: 0 0 2px; font-size: 20px; } .pi-next .pi-when { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: #7a5a00; }
+.pi-next ul { margin: 0; padding-left: 18px; } .pi-next li { margin: 0 0 6px; font-size: 15px; line-height: 1.45; }
+.pi-cite { font-size: 12.5px; color: #6b6b6b; white-space: nowrap; } .pi-cite a { color: inherit; }
+.pi-tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 0 14px; padding-bottom: 2px; }
+.pi-tabs button { flex: none; border: 1px solid #d6dae1; background: #fff; border-radius: 999px; padding: 8px 14px; font: 700 14px "DM Sans", sans-serif; color: #444; cursor: pointer; }
+.pi-tabs button[aria-selected="true"] { background: #121212; border-color: #121212; color: #fff; }
+.pi-tabs small { font-weight: 500; opacity: .75; margin-left: 4px; }
+.pi-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 6px; font-size: 14px; color: #3a3a3a; }
+.pi-meta b { color: #121212; }
+.pi-note { margin: 0 0 14px; font-size: 13px; color: #6b6b6b; }
+.pi-races { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.pi-race { border: 1px solid #e3e5e9; border-radius: 12px; padding: 12px 14px; background: #fff; }
+.pi-race h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; display: flex; justify-content: space-between; gap: 8px; }
+.pi-race h3 span { font-weight: 600; letter-spacing: 0; text-transform: none; color: #6b6b6b; font-size: 12.5px; }
+.pi-c { margin: 0 0 8px; } .pi-c:last-child { margin-bottom: 0; }
+.pi-cn { display: flex; justify-content: space-between; gap: 8px; font-size: 14.5px; }
+.pi-cn b { font-weight: 800; } .pi-cn em { font-style: normal; font-variant-numeric: tabular-nums; color: #3a3a3a; }
+.pi-win .pi-cn::before { content: "✓"; color: #17683a; font-weight: 800; margin-right: 4px; }
+.pi-win .pi-cn { justify-content: flex-start; } .pi-win .pi-cn em { margin-left: auto; }
+.pi-bar { height: 8px; border-radius: 4px; background: #eef0f2; margin-top: 4px; overflow: hidden; }
+.pi-bar i { display: block; height: 100%; border-radius: 4px; background: #9aa0a8; }
+.pi-win .pi-bar i { background: #121212; }
+.pi-tag { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: #f1f1ef; font-size: 11px; font-weight: 700; color: #6b6b6b; }
+.pi-close { display: inline-block; padding: 1px 8px; border-radius: 999px; background: #fde4e8; color: #c8102e; font-size: 11px; font-weight: 800; }
+.pi-src { margin: 14px 0 0; font-size: 13px; color: #6b6b6b; line-height: 1.6; } .pi-src a { color: #1d4ea8; }
+.pi-sec { margin: 30px 0 0; } .pi-sec h2 { margin: 0 0 4px; font-size: 22px; } .pi-sec > p { margin: 0 0 12px; font-size: 14.5px; color: #6b6b6b; }
+.pi-car { width: 100%; border-collapse: collapse; font-size: 14px; } .pi-car th, .pi-car td { padding: 8px 6px; border-bottom: 1px solid #e3e5e9; text-align: left; vertical-align: top; }
+.pi-car th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #6b6b6b; }
+.pi-car td small { display: block; color: #6b6b6b; font-size: 12px; } .pi-car .w { font-weight: 800; } .pi-car .l { color: #9a9a9a; }
+.pi-scroll { overflow-x: auto; }
+/* d3 charts */
+.pi-first { margin-top: 0; }
+.pi-viz { position: relative; width: 100%; margin: 8px 0 0; }
+.pi-svg { display: block; overflow: visible; font-family: "DM Sans", sans-serif; }
+.pi-svg .pi-pos { font-size: 11.5px; font-weight: 800; letter-spacing: .08em; fill: #6b6b6b; }
+.pi-svg .pi-won { font-size: 12.5px; font-weight: 600; fill: #6b6b6b; }
+.pi-svg .pi-pill { fill: #fde4e8; } .pi-svg .pi-pill-t { font-size: 11px; font-weight: 800; fill: #c8102e; }
+.pi-svg .pi-cand { font-size: 15px; font-weight: 600; fill: #3a3a3a; } .pi-svg .pi-cand.pi-win { font-weight: 800; fill: #121212; }
+.pi-svg .pi-tick { fill: #17683a; font-weight: 800; }
+.pi-svg .pi-num { font-weight: 500; fill: #6b6b6b; font-variant-numeric: tabular-nums; }
+.pi-svg .pi-also { font-size: 12.5px; fill: #6b6b6b; }
+.pi-svg .pi-seg { cursor: default; }
+.pi-svg .pi-mid { stroke: #121212; stroke-width: 1.5; stroke-dasharray: 3 3; opacity: .55; }
+.pi-svg .pi-ax { font-size: 11px; fill: #8a8f97; }
+.pi-svg .pi-grid { stroke: #eceef1; stroke-width: 1; }
+.pi-svg .pi-rule { stroke: #e3e5e9; stroke-width: 1; }
+.pi-svg .pi-band { fill: #fde4e8; opacity: .7; }
+.pi-svg .pi-rl { font-size: 13px; font-weight: 700; fill: #3a3a3a; }
+.pi-svg .pi-dot .pi-hit { fill: transparent; }
+.pi-svg .pi-dot .pi-c { fill: #c3c8cf; stroke: #fff; stroke-width: 2; }
+.pi-svg .pi-dot.on .pi-c { fill: #121212; }
+.pi-svg .pi-dl { paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; font-size: 11.5px; font-weight: 700; fill: #121212; font-variant-numeric: tabular-nums; }
+.pi-tip { position: fixed; z-index: 60; pointer-events: none; max-width: 260px; padding: 8px 10px; border-radius: 8px; background: #121212; color: #fff; font: 400 13px/1.45 "DM Sans", sans-serif; box-shadow: 0 6px 20px rgba(0,0,0,.18); transition: opacity .12s; }
+.pi-tip b { font-weight: 800; }
+.pi-yr { font-weight: 800; color: #121212; }
+@media (max-width: 620px) { .pi-svg .pi-cand { font-size: 14px; } }
+.pi-svg .pi-inbar { font-size: 12px; font-weight: 600; fill: #6b6b6b; }
+.pi-svg .pi-lost { font-weight: 700; fill: #c8102e; font-size: 13px; }
+.pi-none { margin: 6px 0 0; font-size: 13px; color: #6b6b6b; }
+.pi-svg .pi-face-bg { fill: #eef0f2; }
+.pi-svg .pi-face image { filter: grayscale(1); }
+.pi-svg .pi-face-ring { fill: none; stroke: #d6dae1; stroke-width: 1; }
+.pi-svg .pi-face.won .pi-face-ring { stroke: #121212; stroke-width: 1.5; }
+.pi-svg .pi-ini { font-weight: 800; fill: #6b6b6b; }
+.pi-svg .pi-badge { fill: #17683a; stroke: #fff; stroke-width: 1.5; }
+.pi-svg .pi-badge-t { fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pi-cp { display: inline-flex; align-items: center; gap: 8px; }
+.pi-cp img, .pi-cp i { flex: none; width: 32px; height: 32px; border-radius: 50%; object-fit: cover; object-position: top; filter: grayscale(1); background: #eef0f2; }
+.pi-cp i { display: inline-grid; place-items: center; font: 800 12px "DM Sans", sans-serif; font-style: normal; color: #6b6b6b; }
+.pi-credit { margin: 14px 0 0; font-size: 12px; line-height: 1.6; color: #8a8f97; } .pi-credit a { color: inherit; }
+
+/* ---- Editorial design: a centred newspaper column (serif headlines and body, Franklin-style labels) ---- */
+.pi-wrap { --serif: "Source Serif 4", Georgia, "Times New Roman", serif; --sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  max-width: 920px; margin: 0 auto; padding: 28px 20px 140px; font-family: var(--serif); color: #121212; background: #fff; }
+.pi-root > * { margin-left: auto; margin-right: auto; }
+.pi-root > .pi-k, .pi-root > .pi-h1, .pi-root > .pi-dek, .pi-root > .pi-byline { max-width: 700px; text-align: center; }
+.pi-k { font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #121212; margin: 8px auto 14px; }
+.pi-k::after { content: ""; display: block; width: 36px; height: 2px; background: #c8102e; margin: 10px auto 0; }
+.pi-h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(32px, 6.4vw, 52px); line-height: 1.08; letter-spacing: -.01em; margin: 0 auto 14px; }
+.pi-dek { font-family: var(--serif); font-size: clamp(18px, 2.4vw, 21px); line-height: 1.45; color: #363636; margin: 0 auto 16px; }
+.pi-byline { font-family: var(--sans); font-size: 13px; color: #5a5a5a; margin: 0 auto 30px; padding-bottom: 22px; border-bottom: 1px solid #dcdcdc; }
+.pi-byline b { color: #121212; font-weight: 700; }
+.pi-next { max-width: 700px; border: 0; border-top: 3px solid #121212; border-bottom: 1px solid #dcdcdc; border-radius: 0; background: none; padding: 14px 0 18px; margin: 0 auto 40px; }
+.pi-next h2 { font-family: var(--sans); font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 4px; }
+.pi-next .pi-when { font-family: var(--serif); font-size: 22px; font-weight: 700; color: #121212; margin: 0 0 10px; }
+.pi-next ul { padding-left: 20px; } .pi-next li { font-family: var(--serif); font-size: 17px; line-height: 1.55; margin: 0 0 8px; }
+.pi-cite { font-family: var(--sans); font-size: 12px; color: #6b6b6b; }
+.pi-sec { margin: 48px auto 0; padding-top: 0; }
+.pi-sec > h2 { font-family: var(--serif); font-weight: 700; font-size: clamp(24px, 3.6vw, 30px); line-height: 1.15; text-align: center; max-width: 700px; margin: 0 auto 8px; }
+.pi-sec > p { font-family: var(--serif); font-size: 17px; line-height: 1.5; color: #4a4a4a; text-align: center; max-width: 640px; margin: 0 auto 18px; }
+.pi-tabs { justify-content: center; gap: 0; border-bottom: 1px solid #dcdcdc; margin: 0 auto 16px; padding: 0; }
+.pi-tabs button { border: 0; border-bottom: 3px solid transparent; border-radius: 0; background: none; padding: 10px 12px 9px; font-family: var(--sans); font-size: 14px; font-weight: 700; color: #727272; }
+.pi-tabs button[aria-selected="true"] { background: none; color: #121212; border-bottom-color: #121212; }
+.pi-tabs small { display: block; margin: 2px 0 0; font-size: 11px; font-weight: 500; letter-spacing: .02em; }
+.pi-meta { justify-content: center; font-family: var(--sans); font-size: 13px; color: #5a5a5a; }
+.pi-note { text-align: center; font-family: var(--serif); font-style: italic; font-size: 15px; color: #5a5a5a; max-width: 640px; margin: 0 auto 18px; }
+.pi-src, .pi-credit { font-family: var(--sans); font-size: 12px; color: #727272; border-top: 1px solid #ececec; padding-top: 10px; }
+.pi-src a, .pi-credit a { color: #326891; }
+.pi-svg { font-family: "Libre Franklin", "Helvetica Neue", Arial, sans-serif; }
+.pi-svg .pi-pos { font-size: 11px; letter-spacing: .1em; fill: #121212; }
+.pi-svg .pi-cand { font-size: 15px; } .pi-svg .pi-won { font-size: 12px; }
+.pi-svg .pi-lost { fill: #c8102e; }
+.pi-car { font-family: var(--sans); font-size: 13.5px; }
+.pi-car th { border-bottom: 2px solid #121212; color: #121212; font-size: 11px; }
+.pi-car td { border-bottom: 1px solid #ececec; }
+.pi-tip { font-family: "Libre Franklin", Arial, sans-serif; border-radius: 2px; background: #fff; color: #121212; border: 1px solid #121212; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+.pi-none { text-align: center; font-family: var(--sans); }
+@media (max-width: 620px) { .pi-tabs { justify-content: flex-start; } .pi-sec > h2, .pi-sec > p { text-align: left; } }
+.pi-wrap .pi-meta, .pi-wrap .pi-meta b { font-family: var(--sans); font-size: 13px; }
+@media (max-width: 620px) { .pi-dek { font-size: 17.5px; } .pi-h1 { font-size: 34px; } .pi-sec > p { font-size: 16px; } }
+/* body text in DM Sans; headlines stay serif */
+.pi-wrap { --sans: "DM Sans", "Helvetica Neue", Arial, sans-serif; font-family: var(--sans); }
+.pi-dek, .pi-next li, .pi-sec > p, .pi-note, .pi-wrap .pi-meta, .pi-wrap .pi-meta b { font-family: var(--sans); }
+.pi-dek { font-size: clamp(17px, 2.2vw, 19.5px); line-height: 1.5; }
+.pi-next li { font-size: 16px; } .pi-sec > p { font-size: 16px; } .pi-note { font-size: 14.5px; }
+.pi-svg, .pi-tip { font-family: "DM Sans", "Helvetica Neue", Arial, sans-serif; }
+.pi-svg .pi-nb { cursor: pointer; } .pi-svg .pi-nb circle { fill: #fff; stroke: #121212; stroke-width: 1.2; }
+.pi-svg .pi-nb path { fill: none; stroke: #121212; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pi-svg .pi-nb:hover circle, .pi-svg .pi-nb:focus circle { fill: #121212; } .pi-svg .pi-nb:hover path, .pi-svg .pi-nb:focus path { stroke: #fff; }
+.pi-svg .pi-nb:focus, .pi-svg .pi-pick:focus { outline: none; }
+.pi-svg .pi-nt { font-size: 12px; font-weight: 600; fill: #5a5a5a; }
+.pi-svg .pi-pick { cursor: pointer; opacity: .45; } .pi-svg .pi-pick.on { opacity: 1; } .pi-svg .pi-pick.on .pi-face-ring { stroke: #121212; stroke-width: 1.5; }
+
+/* Title: Cooper Hewitt Semibold, the site headline face (loaded in style.css) */
+.pi-wrap .pi-h1 { font-family: "Cooper Hewitt", "DM Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 600; letter-spacing: -.01em; }

@@ -1,0 +1,880 @@
+{
+  "updated": "2026-12-06",
+  "party": "ANC",
+  "next": {
+    "h": "56th National Conference",
+    "when": "Scheduled for December 2027",
+    "points": [
+      {
+        "t": "The ANC’s next elective conference is scheduled for December 2027, where a successor to Cyril Ramaphosa will be elected with the rest of the top seven.",
+        "src": "The Citizen",
+        "d": "2026-11-11",
+        "url": "https://www.citizen.co.za/news/south-africa/politics/panyaza-lesufi-rejects-anc-presidency-calls-ahead-2027-leadership-race/"
+      },
+      {
+        "t": "Second deputy secretary-general Maropene Ramokgopa told the Sunday Times she wants the conference brought forward to April 2027, and will argue for it when the NEC meets for its January retreat.",
+        "src": "Sunday Times",
+        "d": "2026-12-06",
+        "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-12-05-ramokgopa-calls-for-early-anc-national-conference/"
+      },
+      {
+        "t": "Northern Cape chair Zamani Saul and NEC member Zweli Mkhize have made similar calls for an earlier conference.",
+        "src": "The Citizen",
+        "d": "2026-12-06",
+        "url": "https://www.citizen.co.za/news/could-we-have-a-new-anc-president-as-early-as-april/"
+      }
+    ]
+  },
+  "conferences": [
+    {
+      "id": "2022",
+      "n": "55th National Conference",
+      "place": "Nasrec, Johannesburg",
+      "date": "December 2022",
+      "announced": "2022-12-19",
+      "stats": [
+        [
+          "Eligible voters",
+          4436
+        ],
+        [
+          "Votes cast",
+          4386
+        ],
+        [
+          "Ballots counted",
+          4384
+        ]
+      ],
+      "note": "Two ballots were confiscated after delegates photographed them.",
+      "races": [
+        {
+          "pos": "President",
+          "c": [
+            [
+              "Cyril Ramaphosa",
+              2476
+            ],
+            [
+              "Zweli Mkhize",
+              1897
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy President",
+          "c": [
+            [
+              "Paul Mashatile",
+              2178
+            ],
+            [
+              "Oscar Mabuyane",
+              1858
+            ],
+            [
+              "Ronald Lamola",
+              315
+            ]
+          ]
+        },
+        {
+          "pos": "National Chairperson",
+          "c": [
+            [
+              "Gwede Mantashe",
+              2062
+            ],
+            [
+              "Stanley Mathabatha",
+              2018
+            ],
+            [
+              "David Masondo",
+              230
+            ]
+          ]
+        },
+        {
+          "pos": "Secretary-General",
+          "c": [
+            [
+              "Fikile Mbalula",
+              1692
+            ],
+            [
+              "Phumulo Masualle",
+              1590
+            ],
+            [
+              "Mdumiseni Ntuli",
+              1080
+            ]
+          ]
+        },
+        {
+          "pos": "First Deputy Secretary-General",
+          "c": [
+            [
+              "Nomvula Mokonyane",
+              2195
+            ],
+            [
+              "Tina Joemat-Pettersson",
+              2145
+            ]
+          ]
+        },
+        {
+          "pos": "Second Deputy Secretary-General",
+          "c": [
+            [
+              "Maropene Ramokgopa",
+              2373
+            ],
+            [
+              "Ronalda Nalumango",
+              1948
+            ]
+          ]
+        },
+        {
+          "pos": "Treasurer-General",
+          "c": [
+            [
+              "Gwen Ramokgopa",
+              1809
+            ],
+            [
+              "Pule Mabe",
+              1652
+            ],
+            [
+              "Bejani Chauke",
+              590
+            ],
+            [
+              "Mzwandile Masina",
+              281,
+              "withdrew"
+            ]
+          ]
+        }
+      ],
+      "src": [
+        [
+          "Politicsweb: results as announced",
+          "https://www.politicsweb.co.za/documents/cyril-ramaphosa-reelected-anc-president"
+        ],
+        [
+          "SABC News",
+          "https://www.sabcnews.com/sabcnews/president-ramaphosa-retains-anc-leadership/"
+        ],
+        [
+          "ANC: 55th National Conference report",
+          "https://www.anc1912.org.za/wp-content/uploads/2023/03/ANC-55th-National-Conference-Report-and-Resolutions.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "2017",
+      "n": "54th National Conference",
+      "place": "Nasrec, Johannesburg",
+      "date": "December 2017",
+      "announced": "2017-12-18",
+      "stats": [
+        [
+          "Approved voting delegates",
+          4776
+        ],
+        [
+          "Voted",
+          4708
+        ]
+      ],
+      "note": "68 approved delegates’ votes were unaccounted for, more than the 24-vote margin in the secretary-general race (Moneyweb).",
+      "races": [
+        {
+          "pos": "President",
+          "c": [
+            [
+              "Cyril Ramaphosa",
+              2440
+            ],
+            [
+              "Nkosazana Dlamini-Zuma",
+              2261
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy President",
+          "c": [
+            [
+              "David Mabuza",
+              2538
+            ],
+            [
+              "Lindiwe Sisulu",
+              2159
+            ]
+          ]
+        },
+        {
+          "pos": "National Chairperson",
+          "c": [
+            [
+              "Gwede Mantashe",
+              2418
+            ],
+            [
+              "Nathi Mthethwa",
+              2269
+            ]
+          ]
+        },
+        {
+          "pos": "Secretary-General",
+          "c": [
+            [
+              "Ace Magashule",
+              2360
+            ],
+            [
+              "Senzo Mchunu",
+              2336
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy Secretary-General",
+          "c": [
+            [
+              "Jessie Duarte",
+              2474
+            ],
+            [
+              "Zingiswa Losi",
+              2213
+            ]
+          ]
+        },
+        {
+          "pos": "Treasurer-General",
+          "c": [
+            [
+              "Paul Mashatile",
+              2517
+            ],
+            [
+              "Maite Nkoana-Mashabane",
+              2178
+            ]
+          ]
+        }
+      ],
+      "src": [
+        [
+          "News24: the ANC’s new top six",
+          "https://www.news24.com/southafrica/news/meet-the-ancs-new-top-6-20171218"
+        ],
+        [
+          "Moneyweb: the missing votes",
+          "https://www.moneyweb.co.za/news/south-africa/the-missing-votes-fiasco/"
+        ],
+        [
+          "ANC: 54th National Conference report",
+          "https://www.anc1912.org.za/wp-content/uploads/2023/12/ANC-54th-National-Conference-Report.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "2012",
+      "n": "53rd National Conference",
+      "place": "Mangaung, Free State",
+      "date": "December 2012",
+      "announced": "2012-12-18",
+      "stats": [
+        [
+          "Votes in the presidential race",
+          3977
+        ]
+      ],
+      "note": "Jessie Duarte was elected deputy secretary-general unopposed.",
+      "races": [
+        {
+          "pos": "President",
+          "c": [
+            [
+              "Jacob Zuma",
+              2983
+            ],
+            [
+              "Kgalema Motlanthe",
+              991
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy President",
+          "c": [
+            [
+              "Cyril Ramaphosa",
+              3018
+            ],
+            [
+              "Mathews Phosa",
+              470
+            ],
+            [
+              "Tokyo Sexwale",
+              463
+            ]
+          ]
+        },
+        {
+          "pos": "National Chairperson",
+          "c": [
+            [
+              "Baleka Mbete",
+              3010
+            ],
+            [
+              "Thandi Modise",
+              939
+            ]
+          ]
+        },
+        {
+          "pos": "Secretary-General",
+          "c": [
+            [
+              "Gwede Mantashe",
+              3058
+            ],
+            [
+              "Fikile Mbalula",
+              901
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy Secretary-General",
+          "c": [
+            [
+              "Jessie Duarte",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "Treasurer-General",
+          "c": [
+            [
+              "Zweli Mkhize",
+              2988
+            ],
+            [
+              "Paul Mashatile",
+              961
+            ]
+          ]
+        }
+      ],
+      "src": [
+        [
+          "IOL (Sapa): results wrap",
+          "https://iol.co.za/news/politics/2012-12-18-overwhelming-support-for-zuma-and-allies/"
+        ],
+        [
+          "Politicsweb: results",
+          "https://www.politicsweb.co.za/politics/jacob-zuma-reelected-anc-president"
+        ]
+      ]
+    },
+    {
+      "id": "2007",
+      "n": "52nd National Conference",
+      "place": "Polokwane, Limpopo",
+      "date": "December 2007",
+      "announced": "2007-12-18",
+      "stats": [
+        [
+          "Ballots issued",
+          3983
+        ],
+        [
+          "Ballots returned",
+          3974
+        ]
+      ],
+      "note": "",
+      "races": [
+        {
+          "pos": "President",
+          "c": [
+            [
+              "Jacob Zuma",
+              2329
+            ],
+            [
+              "Thabo Mbeki",
+              1505
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy President",
+          "c": [
+            [
+              "Kgalema Motlanthe",
+              2346
+            ],
+            [
+              "Nkosazana Dlamini-Zuma",
+              1444
+            ]
+          ]
+        },
+        {
+          "pos": "National Chairperson",
+          "c": [
+            [
+              "Baleka Mbete",
+              2326
+            ],
+            [
+              "Joel Netshitenzhe",
+              1475
+            ]
+          ]
+        },
+        {
+          "pos": "Secretary-General",
+          "c": [
+            [
+              "Gwede Mantashe",
+              2378
+            ],
+            [
+              "Mosiuoa Lekota",
+              1432
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy Secretary-General",
+          "c": [
+            [
+              "Thandi Modise",
+              2304
+            ],
+            [
+              "Thoko Didiza",
+              1455
+            ]
+          ]
+        },
+        {
+          "pos": "Treasurer-General",
+          "c": [
+            [
+              "Mathews Phosa",
+              2328
+            ],
+            [
+              "Phumzile Mlambo-Ngcuka",
+              1374
+            ]
+          ]
+        }
+      ],
+      "src": [
+        [
+          "ANC: results for the election of ANC officials (archived)",
+          "https://web.archive.org/web/20080629130037/http:/www.anc.org.za/ancdocs/pr/2007/pr1219.html"
+        ],
+        [
+          "Moneyweb: Jacob Zuma triumphant",
+          "https://www.moneyweb.co.za/archive/jacob-zuma-triumphant/"
+        ]
+      ]
+    },
+    {
+      "id": "2002",
+      "n": "51st National Conference",
+      "place": "Stellenbosch, Western Cape",
+      "date": "December 2002",
+      "announced": "2002-12-16",
+      "stats": [],
+      "note": "No top post went to a vote: the provinces nominated only the incumbents and no one was nominated from the floor. Thenjiwe Mtintso did not stand again as deputy secretary-general.",
+      "races": [
+        {
+          "pos": "President",
+          "c": [
+            [
+              "Thabo Mbeki",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy President",
+          "c": [
+            [
+              "Jacob Zuma",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "National Chairperson",
+          "c": [
+            [
+              "Mosiuoa Lekota",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "Secretary-General",
+          "c": [
+            [
+              "Kgalema Motlanthe",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy Secretary-General",
+          "c": [
+            [
+              "Sankie Mthembi-Mahanyele",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "Treasurer-General",
+          "c": [
+            [
+              "Mendi Msimang",
+              null,
+              "unopposed"
+            ]
+          ]
+        }
+      ],
+      "src": [
+        [
+          "Mail & Guardian (Sapa): ANC knuckles down to work, 17 Dec 2002",
+          "https://mg.co.za/news/south-africa/2002-12-17-anc-knuckles-down-to-work/"
+        ],
+        [
+          "News24: Manuel tops ANC NEC list, 20 Dec 2002",
+          "https://www.news24.com/manuel-tops-anc-nec-list-20021220"
+        ],
+        [
+          "Wikipedia: 51st National Conference",
+          "https://en.wikipedia.org/wiki/51st_National_Conference_of_the_African_National_Congress"
+        ]
+      ]
+    },
+    {
+      "id": "1997",
+      "n": "50th National Conference",
+      "place": "Mafikeng, North West",
+      "date": "December 1997",
+      "announced": "1997-12-18",
+      "stats": [
+        [
+          "Delegates who voted for the NEC",
+          3064
+        ]
+      ],
+      "note": "Winnie Madikizela-Mandela was nominated for deputy president from the floor, but declined before the count of her seconders was announced (officials privately put it at 125, short of the 25% needed). The Mail & Guardian reported Mavivi Myakayaka-Manzini’s vote as 1 179; the Sowetan reported 1 172.",
+      "races": [
+        {
+          "pos": "President",
+          "c": [
+            [
+              "Thabo Mbeki",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy President",
+          "c": [
+            [
+              "Jacob Zuma",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "National Chairperson",
+          "c": [
+            [
+              "Mosiuoa Lekota",
+              1775
+            ],
+            [
+              "Steve Tshwete",
+              859
+            ]
+          ]
+        },
+        {
+          "pos": "Secretary-General",
+          "c": [
+            [
+              "Kgalema Motlanthe",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy Secretary-General",
+          "c": [
+            [
+              "Thenjiwe Mtintso",
+              1398
+            ],
+            [
+              "Mavivi Myakayaka-Manzini",
+              1179
+            ]
+          ]
+        },
+        {
+          "pos": "Treasurer-General",
+          "c": [
+            [
+              "Mendi Msimang",
+              null,
+              "unopposed"
+            ]
+          ]
+        }
+      ],
+      "src": [
+        [
+          "Mail & Guardian: New left bloc battles for the ANC’s soul, 19 Dec 1997",
+          "https://mg.co.za/news/south-africa/1997-12-19-new-left-bloc-battles-for-the-anc-s-soul/"
+        ],
+        [
+          "Sapa: Winnie saves face at ANC conference, 17 Dec 1997",
+          "https://justice.gov.za/trc/media%5C1997%5C9712/s971217c.htm"
+        ],
+        [
+          "Tom Lodge, Southern Africa Report",
+          "https://web.archive.org/web/20140714201659/www.africafiles.org/article.asp?ID=3806"
+        ],
+        [
+          "Wikipedia: 50th National Conference",
+          "https://en.wikipedia.org/wiki/50th_National_Conference_of_the_African_National_Congress"
+        ]
+      ]
+    },
+    {
+      "id": "1994",
+      "n": "49th National Conference",
+      "place": "Bloemfontein, Free State",
+      "date": "December 1994",
+      "announced": "",
+      "stats": [],
+      "note": "Four officials were returned unopposed. For treasurer-general, Henry Makgothi and Sam Motsuenyane withdrew, leaving Arnold Stofile unopposed. The vote counts for deputy secretary-general were not found in the reports of the time.",
+      "races": [
+        {
+          "pos": "President",
+          "c": [
+            [
+              "Nelson Mandela",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy President",
+          "c": [
+            [
+              "Thabo Mbeki",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "National Chairperson",
+          "c": [
+            [
+              "Jacob Zuma",
+              1670
+            ],
+            [
+              "Pallo Jordan",
+              255
+            ],
+            [
+              "Jeff Radebe",
+              227
+            ]
+          ]
+        },
+        {
+          "pos": "Secretary-General",
+          "c": [
+            [
+              "Cyril Ramaphosa",
+              null,
+              "unopposed"
+            ]
+          ]
+        },
+        {
+          "pos": "Deputy Secretary-General",
+          "nocount": true,
+          "c": [
+            [
+              "Cheryl Carolus",
+              null
+            ],
+            [
+              "Sankie Nkondo",
+              null
+            ],
+            [
+              "Thandi Modise",
+              null
+            ]
+          ]
+        },
+        {
+          "pos": "Treasurer-General",
+          "c": [
+            [
+              "Arnold Stofile",
+              null,
+              "unopposed"
+            ]
+          ]
+        }
+      ],
+      "src": [
+        [
+          "The Namibian: ANC shuffles its leaders, 21 Dec 1994 (via Wikipedia)",
+          "https://en.wikipedia.org/wiki/49th_National_Conference_of_the_African_National_Congress"
+        ],
+        [
+          "taz (AFP): Mandela als Vorsitzender bestätigt, 21 Dec 1994",
+          "https://taz.de/Mandela-als-Vorsitzender-bestaetigt/!1528198/"
+        ],
+        [
+          "Nelson Mandela Foundation: The Presidential Years, 1994 conference",
+          "https://tpy.nelsonmandela.org/pages/part-vi-anc-and-the-transition/17-anc-and-the-transition/17-1-1994-conference"
+        ]
+      ]
+    }
+  ],
+  "photos": {
+    "Cyril Ramaphosa": "assets/party-intelligence/cyril-ramaphosa.webp",
+    "Jacob Zuma": "assets/party-intelligence/jacob-zuma.webp",
+    "Kgalema Motlanthe": "assets/party-intelligence/kgalema-motlanthe.webp",
+    "Nelson Mandela": "assets/party-intelligence/nelson-mandela.webp",
+    "Thabo Mbeki": "assets/party-intelligence/thabo-mbeki.webp",
+    "Paul Mashatile": "assets/party-intelligence/paul-mashatile.webp",
+    "Gwede Mantashe": "assets/party-intelligence/gwede-mantashe.webp",
+    "Ronald Lamola": "assets/party-intelligence/ronald-lamola.webp",
+    "Maropene Ramokgopa": "assets/party-intelligence/maropene-ramokgopa.webp",
+    "Fikile Mbalula": "assets/party-intelligence/fikile-mbalula.webp",
+    "Nomvula Mokonyane": "assets/party-intelligence/nomvula-mokonyane.webp",
+    "Mzwandile Masina": "assets/party-intelligence/mzwandile-masina.webp",
+    "Gwen Ramokgopa": "assets/party-intelligence/gwen-ramokgopa.webp",
+    "Senzo Mchunu": "assets/party-intelligence/senzo-mchunu.webp",
+    "Thandi Modise": "assets/party-intelligence/thandi-modise.webp",
+    "Baleka Mbete": "assets/party-intelligence/baleka-mbete.webp",
+    "Tina Joemat-Pettersson": "assets/party-intelligence/tina-joemat-pettersson.webp",
+    "Tokyo Sexwale": "assets/party-intelligence/tokyo-sexwale.webp",
+    "Mosiuoa Lekota": "assets/party-intelligence/mosiuoa-lekota.webp",
+    "Thoko Didiza": "assets/party-intelligence/thoko-didiza.webp",
+    "Zweli Mkhize": "assets/party-intelligence/zweli-mkhize.webp",
+    "Nkosazana Dlamini-Zuma": "assets/party-intelligence/nkosazana-dlamini-zuma.webp",
+    "Ace Magashule": "assets/party-intelligence/ace-magashule.webp",
+    "David Mabuza": "assets/party-intelligence/david-mabuza.webp",
+    "Phumzile Mlambo-Ngcuka": "assets/party-intelligence/phumzile-mlambo-ngcuka.webp",
+    "Lindiwe Sisulu": "assets/party-intelligence/lindiwe-sisulu.webp",
+    "Nathi Mthethwa": "assets/party-intelligence/nathi-mthethwa.webp",
+    "David Masondo": "assets/party-intelligence/david-masondo.webp",
+    "Bejani Chauke": "assets/party-intelligence/bejani-chauke.webp",
+    "Jessie Duarte": "assets/party-intelligence/jessie-duarte.webp",
+    "Cheryl Carolus": "assets/party-intelligence/cheryl-carolus.webp",
+    "Pallo Jordan": "assets/party-intelligence/pallo-jordan.webp",
+    "Jeff Radebe": "assets/party-intelligence/jeff-radebe.webp",
+    "Mathews Phosa": "assets/party-intelligence/mathews-phosa.webp",
+    "Ronalda Nalumango": "assets/party-intelligence/ronalda-nalumango.webp",
+    "Oscar Mabuyane": "assets/party-intelligence/oscar-mabuyane.webp",
+    "Phumulo Masualle": "assets/party-intelligence/phumulo-masualle.webp",
+    "Maite Nkoana-Mashabane": "assets/party-intelligence/maite-nkoana-mashabane.webp",
+    "Steve Tshwete": "assets/party-intelligence/steve-tshwete.webp",
+    "Arnold Stofile": "assets/party-intelligence/arnold-stofile.webp",
+    "Mendi Msimang": "assets/party-intelligence/mendi-msimang.webp",
+    "Sankie Mthembi-Mahanyele": "assets/party-intelligence/sankie-mthembi-mahanyele.webp",
+    "Zingiswa Losi": "assets/party-intelligence/zingiswa-losi.webp",
+    "Joel Netshitenzhe": "assets/party-intelligence/joel-netshitenzhe.webp",
+    "Stanley Mathabatha": "assets/party-intelligence/stanley-mathabatha.webp",
+    "Pule Mabe": "assets/party-intelligence/pule-mabe.webp",
+    "Mavivi Myakayaka-Manzini": "assets/party-intelligence/mavivi-myakayaka-manzini.webp",
+    "Mdumiseni Ntuli": "assets/party-intelligence/mdumiseni-ntuli.webp",
+    "Thenjiwe Mtintso": "assets/party-intelligence/thenjiwe-mtintso.webp",
+    "Sankie Nkondo": "assets/party-intelligence/sankie-nkondo.webp"
+  },
+  "photoCredits": [
+    {
+      "n": "Baleka Mbete",
+      "u": "https://commons.wikimedia.org/wiki/File:Baleka_Mbete.jpg",
+      "a": "Ali Khara",
+      "l": "CC BY 4.0"
+    },
+    {
+      "n": "Mosiuoa Lekota",
+      "u": "https://commons.wikimedia.org/wiki/File:Mosiuoa_Lekota,_December_1999.jpg",
+      "a": "R. D. Ward",
+      "l": "Public domain"
+    },
+    {
+      "n": "Thandi Modise",
+      "u": "https://commons.wikimedia.org/wiki/File:Spotkanie_premier_Beaty_Szyd%C5%82o_z_Thandi_Modise_(cropped).jpg",
+      "a": "Kancelaria Premiera",
+      "l": "Public domain"
+    },
+    {
+      "n": "Thoko Didiza",
+      "u": "https://commons.wikimedia.org/wiki/File:Minister_Thoko_Didiza.png",
+      "a": "eNCA",
+      "l": "CC BY 3.0"
+    },
+    {
+      "n": "Tina Joemat-Pettersson",
+      "u": "https://commons.wikimedia.org/wiki/File:Tina_Joemat-Peterson.png",
+      "a": "Importemps",
+      "l": "CC BY-SA 3.0"
+    },
+    {
+      "n": "Tokyo Sexwale",
+      "u": "https://commons.wikimedia.org/wiki/File:Tokyo_Sexwale-wef-crop.jpg",
+      "a": "World Economic Forum",
+      "l": "CC BY-SA 2.0"
+    }
+  ]
+}
