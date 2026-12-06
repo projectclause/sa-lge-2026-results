@@ -134,3 +134,14 @@
 /* Title size matches the SAFFA title (css/saffa.css .sf-title) */
 .pi-wrap .pi-h1 { font-size: min(40px, calc((min(100vw, 760px) - 64px) / 14.8)); line-height: 1.04; letter-spacing: -.012em; text-wrap: balance; }
 @media (max-width: 620px) { .pi-wrap .pi-h1 { font-size: calc((100vw - 66px) / 16.2); } }
+
+/* Top 7 races, margin first */
+.pi-svg .pi-big { font-family: "Cooper Hewitt", "DM Sans", system-ui, sans-serif; font-weight: 600; font-size: 40px; fill: #121212; font-variant-numeric: tabular-nums; }
+.pi-svg .pi-big.close { fill: #c8102e; }
+.pi-svg .pi-big.none { fill: #b9bec5; }
+.pi-svg .pi-bigsub { font-size: 12px; font-weight: 500; fill: #6b6f76; }
+.pi-svg .pi-closet { fill: #c8102e; font-weight: 600; }
+.pi-svg .pi-beat { font-size: 14px; fill: #6b6f76; }
+.pi-svg .pi-also { font-size: 13.5px; fill: #6b6f76; }
+.pi-svg .pi-rule { stroke: #e3e5e8; stroke-width: 1; }
+@media (max-width: 620px) { .pi-svg .pi-big { font-size: 30px; } .pi-svg .pi-also { font-size: 12.5px; } }
