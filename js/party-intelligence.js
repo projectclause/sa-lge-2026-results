@@ -46,7 +46,7 @@
       if (won) { const b = f.append("g").attr("transform", `translate(${r * 0.72},${r * 0.72})`); b.append("circle").attr("r", 7).attr("class", "pi-badge"); b.append("path").attr("d", "M-3.2 0.2 L-1 2.4 L3.3 -2.2").attr("class", "pi-badge-t"); }
     }
     const N = D.next;
-    root.innerHTML = `<p class="pi-k">Party Intelligence · ${esc(D.party)}</p>
+    root.innerHTML = `
       <h1 class="pi-h1">How the ANC votes for its leaders</h1>
       <p class="pi-dek">Every vote count for the ANC’s top officials at its elective national conferences, since democracy, from Bloemfontein in 1994 to Nasrec in 2022: who stood, who won, and by how many votes each loser fell short, as announced by the party’s electoral officials and reported at the time.</p>
       <p class="pi-byline">By <b>Preamble</b> · Updated ${day(D.updated)}</p>
