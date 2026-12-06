@@ -103,7 +103,7 @@
         const blank = r.unopp || r.nocount;
         const segs = blank ? [{ c: r.cands[0], r, x0: 0, x1: 1, blank: true }] : r.cands.map((c) => { const s = { c, r, x0: acc, x1: acc + c.s }; acc += c.s; return s; });
         g.selectAll("rect.pi-seg").data(segs, (s, i) => i).join(
-          (e) => e.append("rect").attr("class", "pi-seg").attr("y", B).attr("height", BH).attr("rx", 4).attr("x", 0).attr("width", 0),
+          (e) => e.append("rect").attr("class", "pi-seg").attr("y", B).attr("height", BH).attr("rx", 0).attr("x", 0).attr("width", 0),
           (u) => u,
           (ex) => ex.transition().duration(animate ? DUR : 0).attr("width", 0).remove())
           .on("pointerenter", (ev, s) => showTip(ev, tipRace(s)))
