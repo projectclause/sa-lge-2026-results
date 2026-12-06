@@ -1,0 +1,37 @@
+/* Party Intelligence: ANC elective conference vote counts */
+.pi-wrap { max-width: 1060px; margin: 0 auto; padding: 18px 16px 120px; font-family: "DM Sans", sans-serif; color: #121212; }
+.pi-k { margin: 6px 0 4px; font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #c8102e; }
+.pi-h1 { margin: 0 0 8px; font-size: clamp(30px, 6vw, 44px); line-height: 1.05; letter-spacing: -.02em; font-weight: 800; }
+.pi-dek { margin: 0 0 6px; max-width: 720px; font-size: 17px; line-height: 1.5; color: #3a3a3a; }
+.pi-asof { margin: 0 0 18px; font-size: 13px; color: #6b6b6b; }
+.pi-next { border: 1px solid #121212; border-radius: 12px; padding: 14px 16px; margin: 0 0 22px; background: #fffdf5; }
+.pi-next h2 { margin: 0 0 2px; font-size: 20px; } .pi-next .pi-when { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: #7a5a00; }
+.pi-next ul { margin: 0; padding-left: 18px; } .pi-next li { margin: 0 0 6px; font-size: 15px; line-height: 1.45; }
+.pi-cite { font-size: 12.5px; color: #6b6b6b; white-space: nowrap; } .pi-cite a { color: inherit; }
+.pi-tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 0 14px; padding-bottom: 2px; }
+.pi-tabs button { flex: none; border: 1px solid #d6dae1; background: #fff; border-radius: 999px; padding: 8px 14px; font: 700 14px "DM Sans", sans-serif; color: #444; cursor: pointer; }
+.pi-tabs button[aria-selected="true"] { background: #121212; border-color: #121212; color: #fff; }
+.pi-tabs small { font-weight: 500; opacity: .75; margin-left: 4px; }
+.pi-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 6px; font-size: 14px; color: #3a3a3a; }
+.pi-meta b { color: #121212; }
+.pi-note { margin: 0 0 14px; font-size: 13px; color: #6b6b6b; }
+.pi-races { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.pi-race { border: 1px solid #e3e5e9; border-radius: 12px; padding: 12px 14px; background: #fff; }
+.pi-race h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; display: flex; justify-content: space-between; gap: 8px; }
+.pi-race h3 span { font-weight: 600; letter-spacing: 0; text-transform: none; color: #6b6b6b; font-size: 12.5px; }
+.pi-c { margin: 0 0 8px; } .pi-c:last-child { margin-bottom: 0; }
+.pi-cn { display: flex; justify-content: space-between; gap: 8px; font-size: 14.5px; }
+.pi-cn b { font-weight: 800; } .pi-cn em { font-style: normal; font-variant-numeric: tabular-nums; color: #3a3a3a; }
+.pi-win .pi-cn::before { content: "✓"; color: #17683a; font-weight: 800; margin-right: 4px; }
+.pi-win .pi-cn { justify-content: flex-start; } .pi-win .pi-cn em { margin-left: auto; }
+.pi-bar { height: 8px; border-radius: 4px; background: #eef0f2; margin-top: 4px; overflow: hidden; }
+.pi-bar i { display: block; height: 100%; border-radius: 4px; background: #9aa0a8; }
+.pi-win .pi-bar i { background: #121212; }
+.pi-tag { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: #f1f1ef; font-size: 11px; font-weight: 700; color: #6b6b6b; }
+.pi-close { display: inline-block; padding: 1px 8px; border-radius: 999px; background: #fde4e8; color: #c8102e; font-size: 11px; font-weight: 800; }
+.pi-src { margin: 14px 0 0; font-size: 13px; color: #6b6b6b; line-height: 1.6; } .pi-src a { color: #1d4ea8; }
+.pi-sec { margin: 30px 0 0; } .pi-sec h2 { margin: 0 0 4px; font-size: 22px; } .pi-sec > p { margin: 0 0 12px; font-size: 14.5px; color: #6b6b6b; }
+.pi-car { width: 100%; border-collapse: collapse; font-size: 14px; } .pi-car th, .pi-car td { padding: 8px 6px; border-bottom: 1px solid #e3e5e9; text-align: left; vertical-align: top; }
+.pi-car th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #6b6b6b; }
+.pi-car td small { display: block; color: #6b6b6b; font-size: 12px; } .pi-car .w { font-weight: 800; } .pi-car .l { color: #9a9a9a; }
+.pi-scroll { overflow-x: auto; }
