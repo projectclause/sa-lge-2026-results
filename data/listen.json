@@ -65,10 +65,10 @@
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
-      "sec": 132,
-      "hash": "cce324f61b3b",
-      "chars": 1898,
-      "at": "2026-12-06T09:02:23Z"
+      "sec": 135,
+      "hash": "3b1c5e6770d1",
+      "chars": 1963,
+      "at": "2026-12-06T15:58:04Z"
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
@@ -79,10 +79,10 @@
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
-      "sec": 186,
-      "hash": "ba2910601d5c",
-      "chars": 2766,
-      "at": "2026-12-06T13:09:10Z"
+      "sec": 193,
+      "hash": "da679c8bd371",
+      "chars": 2857,
+      "at": "2026-12-06T15:58:04Z"
     },
     "gnu": {
       "file": "audio/gnu.mp3",
@@ -233,7 +233,7 @@
     }
   },
   "month": "2026-12",
-  "used": 204262,
+  "used": 209082,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
