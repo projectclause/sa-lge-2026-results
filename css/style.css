@@ -1596,3 +1596,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
 .tk[data-wef] .wt-bar { background: #14384f; }
 .tk[data-wef] .wt-bar > span { background: #00a9f4; }
 @media (max-width: 720px) { .tk[data-wef] .tk-p:first-child { border-right-color: #14384f !important; } }
+
+/* voices at a public broadcaster (SABC, BBC) */
+.pl-voice .pl-pbpill, .pr-voice .pl-pbpill { justify-self: start; display: inline-block; width: max-content; margin: 4px 0 2px; padding: 3px 9px; border-radius: 999px; background: #e3f4e8; border: 1px solid #8fd0a4; color: #17683a; font-weight: 700; font-style: normal; font-size: 11.5px; font-weight: 600; line-height: 1.3; white-space: nowrap; }

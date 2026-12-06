@@ -233,3 +233,6 @@
 .mk-beat[data-beat="yt"] .pr-vgrid { position: relative; }
 .mk-beat[data-beat="yt"].pr-locked .pr-blur { filter: blur(6px); pointer-events: none; user-select: none; }
 .mk-beat[data-beat="yt"].pr-locked .pr-vgrid { min-height: 420px; }
+
+/* voices at a public broadcaster (SABC, BBC) */
+.pl-voice .pl-pbpill, .pr-voice .pl-pbpill { justify-self: start; display: inline-block; width: max-content; margin: 4px 0 2px; padding: 3px 9px; border-radius: 999px; background: #e3f4e8; border: 1px solid #8fd0a4; color: #17683a; font-weight: 700; font-style: normal; font-size: 11.5px; font-weight: 600; line-height: 1.3; white-space: nowrap; }
