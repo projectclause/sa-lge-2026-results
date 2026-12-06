@@ -142,10 +142,10 @@
     },
     "kzn-councils": {
       "file": "audio/kzn-councils.mp3",
-      "sec": 126,
-      "hash": "b2e87a72ada3",
-      "chars": 1779,
-      "at": "2026-12-02T18:03:16Z"
+      "sec": 133,
+      "hash": "771b6fd01b73",
+      "chars": 1863,
+      "at": "2026-12-06T04:07:20Z"
     },
     "malema-rerun": {
       "file": "audio/malema-rerun.mp3",
@@ -233,7 +233,7 @@
     }
   },
   "month": "2026-12",
-  "used": 189478,
+  "used": 191341,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
