@@ -52,7 +52,7 @@
       <p class="pi-byline">By <b>Preamble</b> · Updated ${day(D.updated)}</p>
       <section class="pi-next"><h2>Next: ${esc(N.h)}</h2><p class="pi-when">${esc(N.when)}</p><ul>${N.points.map((p) => `<li>${esc(p.t)} <span class="pi-cite"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)}</a>, ${day(p.d)}</span></li>`).join("")}</ul></section>
       <section class="pi-sec pi-first"><h2>The races for the Top 7</h2>
-        <p>Each bar is one race, split by each candidate’s share of the votes. The dashed line marks half the votes. Pick a conference to see how each race went.</p>
+        <p>Each bar is one race: the winner’s share from the left, the opponent’s from the right, as on our results strip. The dashed line marks half the votes. Where more than one person lost, use the arrows to see each opponent.</p>
         <div class="pi-tabs" role="tablist">${C.map((c, i) => `<button type="button" role="tab" data-c="${c.id}" aria-selected="${i === 0}">${c.id}<small>${esc(c.place.split(",")[0])}</small></button>`).join("")}</div>
         <p class="pi-meta"></p><p class="pi-note"></p>
         <div class="pi-viz pi-races-viz"></div>
@@ -68,6 +68,7 @@
     const hideTip = () => tip.style("opacity", 0);
 
     let cur = C[0].id;
+    const OPP = new Map();
 
     // ---------- chart 1: the races, one stacked bar each ----------
     const box1 = root.querySelector(".pi-races-viz");
@@ -77,8 +78,8 @@
       const x = d3.scaleLinear().domain([0, 1]).range([0, W]);
       let y = 18;
       races.forEach((r) => {
-        r.y = y; r.extra = r.cands.slice(2);
-        r.h = (r.cands.length === 1 ? 88 : narrow ? 124 : 94) + r.extra.length * 28;
+        r.y = y;
+        r.h = (r.cands.length === 1 ? 88 : narrow ? 124 : 94) + (r.cands.length > 2 ? 44 : 0);
         y += r.h;
       });
       const H = y + 4;
@@ -96,28 +97,34 @@
         (x) => x.transition().duration(animate ? DUR / 2 : 0).attr("opacity", 0).remove());
       rows.transition().duration(animate ? DUR : 0).attr("opacity", 1).attr("transform", (r) => `translate(0,${r.y})`);
 
-      rows.each(function (r) {
-        const g = d3.select(this), B = 60, BH = 16, AR = 16;
-        // bars: transition between conferences, so a change in shares can be seen
-        let acc = 0;
-        const blank = r.unopp || r.nocount;
-        const segs = blank ? [{ c: r.cands[0], r, x0: 0, x1: 1, blank: true }] : r.cands.map((c) => { const s = { c, r, x0: acc, x1: acc + c.s }; acc += c.s; return s; });
-        g.selectAll("rect.pi-seg").data(segs, (s, i) => i).join(
-          (e) => e.append("rect").attr("class", "pi-seg").attr("y", B).attr("height", BH).attr("rx", 0).attr("x", 0).attr("width", 0),
+      // one race on one line, as on the results strip: the winner from the left, the opponent from the right.
+      // Where more than one person lost, arrows step through the opponents.
+      function drawRow(node, r, animate) {
+        const g = d3.select(node), B = 60, BH = 16, AR = 16, dur = animate ? DUR : 0;
+        const blank = r.unopp || r.nocount, n = r.cands.length;
+        const k = Math.min(OPP.get(r.conf + r.key) || 1, n - 1);
+        const w = r.cands[0], o = n > 1 ? r.cands[k] : null;
+        const parts = [{ id: "track", x0: 0, x1: 1, fill: "#eef0f2" }];
+        if (!blank) {
+          parts.push({ id: "w", c: w, x0: 0, x1: w.s, fill: FILL[0] });
+          if (o) parts.push({ id: "o", c: o, x0: 1 - o.s, x1: 1, fill: FILL[1] });
+        }
+        g.selectAll("rect.pi-seg").data(parts, (s) => s.id).join(
+          (e) => e.append("rect").attr("class", "pi-seg").attr("y", B).attr("height", BH).attr("x", (s) => (s.id === "o" ? x(1) : 0)).attr("width", 0),
           (u) => u,
-          (ex) => ex.transition().duration(animate ? DUR : 0).attr("width", 0).remove())
-          .on("pointerenter", (ev, s) => showTip(ev, tipRace(s)))
+          (ex) => ex.transition().duration(dur).attr("width", 0).remove())
+          .on("pointerenter", (ev, s) => s.c ? showTip(ev, tipRace({ c: s.c, r })) : blank ? showTip(ev, tipRace({ c: w, r })) : null)
           .on("pointermove", moveTip).on("pointerleave", hideTip)
-          .transition().duration(animate ? DUR : 0)
-          .attr("x", (s) => x(s.x0) + (s.c.i ? 1 : 0))
-          .attr("width", (s) => Math.max(0, x(s.x1) - x(s.x0) - (s.c.i ? 1 : 0) - (s.c.i < segs.length - 1 ? 1 : 0)))
-          .attr("fill", (s) => (s.blank ? "#eef0f2" : FILL[Math.min(s.c.i, 3)]));
+          .attr("fill", (s) => s.fill)
+          .transition().duration(dur)
+          .attr("x", (s) => x(s.x0) + (s.id === "o" ? 1 : 0))
+          .attr("width", (s) => Math.max(0, x(s.x1) - x(s.x0) - (s.id === "w" ? 1 : s.id === "o" ? 1 : 0)));
         g.selectAll("line.pi-mid").data(blank ? [] : [0]).join("line").attr("class", "pi-mid").attr("x1", x(0.5)).attr("x2", x(0.5)).attr("y1", B - 5).attr("y2", B + BH + 5);
 
         // words: redrawn each time, faded in
         g.selectAll(".pi-w").remove();
         const words = g.append("g").attr("class", "pi-w").attr("opacity", 0);
-        words.transition().delay(animate ? DUR * 0.4 : 0).duration(animate ? DUR * 0.6 : 0).attr("opacity", 1);
+        words.transition().delay(animate ? DUR * 0.3 : 0).duration(animate ? DUR * 0.5 : 0).attr("opacity", 1);
         words.append("text").attr("class", "pi-pos").attr("y", 12).text((narrow ? r.pos.replace(/Deputy Secretary-General/, "Deputy SG") : r.pos).toUpperCase());
         const head = r.unopp ? "unopposed" : r.nocount ? "contested" : r.margin != null ? `won by ${num(r.margin)} votes` : "";
         if (blank) words.append("text").attr("class", "pi-inbar").attr("x", 10).attr("y", B + 12).text(r.unopp ? "Elected unopposed" : "Contested · vote counts not published");
@@ -127,28 +134,43 @@
           words.append("rect").attr("class", "pi-pill").attr("x", px).attr("y", 0).attr("width", 44).attr("height", 17).attr("rx", 8.5);
           words.append("text").attr("class", "pi-pill-t").attr("x", px + 22).attr("y", 12.5).attr("text-anchor", "middle").text("close");
         }
-        const w = r.cands[0];
         face(words, w.n, AR, 36, AR, true);
         const wl = words.append("text").attr("class", "pi-cand pi-win").attr("y", 42).attr("x", AR * 2 + 10);
         wl.append("tspan").text(w.n);
         wl.append("tspan").attr("class", "pi-num").text(w.v == null ? (r.nocount ? "  won" : "") : `  ${num(w.v)} · ${pct(w.s)}`);
-        if (r.cands[1]) {
-          const ru = r.cands[1], cy = narrow ? B + BH + 26 : 36;
-          face(words, ru.n, narrow ? AR : W - AR, cy, AR, false);
+        if (o) {
+          const cy = narrow ? B + BH + 26 : 36;
+          face(words, o.n, narrow ? AR : W - AR, cy, AR, false);
           const rl = words.append("text").attr("class", "pi-cand").attr("y", cy + 6).attr("x", narrow ? AR * 2 + 10 : W - AR * 2 - 10).attr("text-anchor", narrow ? "start" : "end");
-          rl.append("tspan").text(ru.n);
-          rl.append("tspan").attr("class", "pi-num").text(ru.v == null ? "  lost" : `  ${num(ru.v)} · ${pct(ru.s)}`);
-          if (ru.lost != null) rl.append("tspan").attr("class", "pi-lost").text(`  lost by ${num(ru.lost)}`);
+          rl.append("tspan").text(o.n);
+          rl.append("tspan").attr("class", "pi-num").text(o.v == null ? "  lost" : `  ${num(o.v)} · ${pct(o.s)}`);
+          if (o.lost != null) rl.append("tspan").attr("class", "pi-lost").text(`  lost by ${num(o.lost)}${o.tag ? ` (${o.tag})` : ""}`);
           // on a phone a long name can push "lost by" off the edge: drop the share there (it's on the bar and in the tooltip)
-          if (narrow && AR * 2 + 10 + rl.node().getComputedTextLength() > W && ru.v != null) rl.select(".pi-num").text(`  ${num(ru.v)}`);
+          if (narrow && AR * 2 + 10 + rl.node().getComputedTextLength() > W && o.v != null) rl.select(".pi-num").text(`  ${num(o.v)}`);
         }
-        r.extra.forEach((c, k) => {
-          const cy = r.h - 16 - (r.extra.length - 1 - k) * 28;
-          face(words, c.n, 11, cy, 11, false);
-          words.append("text").attr("class", "pi-also").attr("x", 30).attr("y", cy + 4.5)
-            .text(c.v == null ? `${c.n} · lost` : `${c.n} ${num(c.v)} · ${pct(c.s)} · lost by ${num(c.lost)}${c.tag ? ` (${c.tag})` : ""}`);
-        });
-      });
+        if (n > 2) {
+          // the carousel: ‹ Opponent 1 of 2 ›
+          const cy = r.h - 30, nav = words.append("g").attr("class", "pi-nav").attr("transform", `translate(${W},${cy})`);
+          const go = (d) => { OPP.set(r.conf + r.key, ((k - 1 + d + (n - 1)) % (n - 1)) + 1); hideTip(); drawRow(node, r, true); };
+          const btn = (dx, d, label, path) => {
+            const b = nav.append("g").attr("class", "pi-nb").attr("transform", `translate(${dx},0)`).attr("role", "button").attr("tabindex", 0).attr("aria-label", label)
+              .on("click", () => go(d)).on("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go(d); } });
+            b.append("circle").attr("r", 13); b.append("path").attr("d", path);
+          };
+          btn(-13, 1, "Next opponent", "M-2.5 -5 L2.5 0 L-2.5 5");
+          nav.append("text").attr("class", "pi-nt").attr("x", -34).attr("y", 4.5).attr("text-anchor", "end").text(`Opponent ${k} of ${n - 1}`);
+          const tw = nav.select(".pi-nt").node().getComputedTextLength();
+          btn(-34 - tw - 21, -1, "Previous opponent", "M2.5 -5 L-2.5 0 L2.5 5");
+          // the other opponents as small faces you can tap, left of the arrows
+          r.cands.slice(1).forEach((c, j) => {
+            const fx = AR * 0.7 + j * 26, f = words.append("g").attr("class", "pi-pick" + (j + 1 === k ? " on" : "")).attr("role", "button").attr("tabindex", 0).attr("aria-label", "Show " + c.n)
+              .on("click", () => { OPP.set(r.conf + r.key, j + 1); drawRow(node, r, true); })
+              .on("keydown", (ev) => { if (ev.key === "Enter") { OPP.set(r.conf + r.key, j + 1); drawRow(node, r, true); } });
+            face(f, c.n, fx + 11, cy, 11, false);
+          });
+        }
+      }
+      rows.each(function (r) { drawRow(this, r, animate); });
 
       const P = root.querySelector(".pi-first");
       P.querySelector(".pi-meta").innerHTML = `<span><b>${esc(conf.n)}</b></span><span>${esc(conf.place)}</span>${conf.announced ? `<span>Results announced ${day(conf.announced)}</span>` : `<span>${esc(conf.date)}</span>`}${conf.stats.map(([k, v]) => `<span>${esc(k)}: <b>${num(v)}</b></span>`).join("")}`;

@@ -121,3 +121,9 @@
 .pi-dek { font-size: clamp(17px, 2.2vw, 19.5px); line-height: 1.5; }
 .pi-next li { font-size: 16px; } .pi-sec > p { font-size: 16px; } .pi-note { font-size: 14.5px; }
 .pi-svg, .pi-tip { font-family: "DM Sans", "Helvetica Neue", Arial, sans-serif; }
+.pi-svg .pi-nb { cursor: pointer; } .pi-svg .pi-nb circle { fill: #fff; stroke: #121212; stroke-width: 1.2; }
+.pi-svg .pi-nb path { fill: none; stroke: #121212; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pi-svg .pi-nb:hover circle, .pi-svg .pi-nb:focus circle { fill: #121212; } .pi-svg .pi-nb:hover path, .pi-svg .pi-nb:focus path { stroke: #fff; }
+.pi-svg .pi-nb:focus, .pi-svg .pi-pick:focus { outline: none; }
+.pi-svg .pi-nt { font-size: 12px; font-weight: 600; fill: #5a5a5a; }
+.pi-svg .pi-pick { cursor: pointer; opacity: .45; } .pi-svg .pi-pick.on { opacity: 1; } .pi-svg .pi-pick.on .pi-face-ring { stroke: #121212; stroke-width: 1.5; }
