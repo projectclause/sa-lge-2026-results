@@ -130,3 +130,7 @@
 
 /* Title: Cooper Hewitt Semibold, the site headline face (loaded in style.css) */
 .pi-wrap .pi-h1 { font-family: "Cooper Hewitt", "DM Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 600; letter-spacing: -.01em; }
+
+/* Title size matches the SAFFA title (css/saffa.css .sf-title) */
+.pi-wrap .pi-h1 { font-size: min(40px, calc((min(100vw, 760px) - 64px) / 14.8)); line-height: 1.04; letter-spacing: -.012em; text-wrap: balance; }
+@media (max-width: 620px) { .pi-wrap .pi-h1 { font-size: calc((100vw - 66px) / 16.2); } }
