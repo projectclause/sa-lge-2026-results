@@ -115,3 +115,9 @@
 @media (max-width: 620px) { .pi-tabs { justify-content: flex-start; } .pi-sec > h2, .pi-sec > p { text-align: left; } }
 .pi-wrap .pi-meta, .pi-wrap .pi-meta b { font-family: var(--sans); font-size: 13px; }
 @media (max-width: 620px) { .pi-dek { font-size: 17.5px; } .pi-h1 { font-size: 34px; } .pi-sec > p { font-size: 16px; } }
+/* body text in DM Sans; headlines stay serif */
+.pi-wrap { --sans: "DM Sans", "Helvetica Neue", Arial, sans-serif; font-family: var(--sans); }
+.pi-dek, .pi-next li, .pi-sec > p, .pi-note, .pi-wrap .pi-meta, .pi-wrap .pi-meta b { font-family: var(--sans); }
+.pi-dek { font-size: clamp(17px, 2.2vw, 19.5px); line-height: 1.5; }
+.pi-next li { font-size: 16px; } .pi-sec > p { font-size: 16px; } .pi-note { font-size: 14.5px; }
+.pi-svg, .pi-tip { font-family: "DM Sans", "Helvetica Neue", Arial, sans-serif; }
