@@ -182,3 +182,6 @@
 }
 @media (prefers-reduced-motion: reduce) { .pi-bar i { transition: none; } }
 .pi-races-viz .pi-bar, .pi-races-viz .pi-bar i { border-radius: 0; } /* square, like the results bars */
+/* Colour A: the winner in ANC yellow, as on the results strip */
+.pi-races-viz .pi-tr.w .pi-bar i { background: #f2c40f; }
+.pi-races-viz .pi-av.won { box-shadow: 0 0 0 2.5px #f2c40f; }
