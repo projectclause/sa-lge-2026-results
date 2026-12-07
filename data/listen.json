@@ -58,17 +58,17 @@
     },
     "eff-quits-tshwane": {
       "file": "audio/eff-quits-tshwane.mp3",
-      "sec": 161,
-      "hash": "b9cc0c4839af",
-      "chars": 2353,
-      "at": "2026-12-07T12:12:04Z"
+      "sec": 171,
+      "hash": "33bebc872ae0",
+      "chars": 2537,
+      "at": "2026-12-07T15:19:56Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
-      "sec": 156,
-      "hash": "430930d13dce",
-      "chars": 2119,
-      "at": "2026-12-07T12:12:04Z"
+      "sec": 154,
+      "hash": "9419cf5222ad",
+      "chars": 2145,
+      "at": "2026-12-07T15:19:56Z"
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
@@ -79,10 +79,10 @@
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
-      "sec": 193,
-      "hash": "da679c8bd371",
-      "chars": 2857,
-      "at": "2026-12-06T15:58:04Z"
+      "sec": 190,
+      "hash": "986609976a0a",
+      "chars": 2816,
+      "at": "2026-12-07T15:19:56Z"
     },
     "gnu": {
       "file": "audio/gnu.mp3",
@@ -149,10 +149,10 @@
     },
     "kzn-gnu-intact": {
       "file": "audio/kzn-gnu-intact.mp3",
-      "sec": 37,
-      "hash": "10753ae32fdf",
-      "chars": 499,
-      "at": "2026-12-07T12:12:04Z"
+      "sec": 57,
+      "hash": "5f2dc819d269",
+      "chars": 803,
+      "at": "2026-12-07T15:19:56Z"
     },
     "malema-rerun": {
       "file": "audio/malema-rerun.mp3",
@@ -240,7 +240,7 @@
     }
   },
   "month": "2026-12",
-  "used": 246986,
+  "used": 255287,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
