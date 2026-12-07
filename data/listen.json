@@ -58,17 +58,17 @@
     },
     "eff-quits-tshwane": {
       "file": "audio/eff-quits-tshwane.mp3",
-      "sec": 171,
-      "hash": "33bebc872ae0",
-      "chars": 2537,
-      "at": "2026-12-07T15:19:56Z"
+      "sec": 180,
+      "hash": "aebe5d0a86db",
+      "chars": 2638,
+      "at": "2026-12-07T18:14:14Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
-      "sec": 154,
-      "hash": "9419cf5222ad",
-      "chars": 2145,
-      "at": "2026-12-07T15:19:56Z"
+      "sec": 166,
+      "hash": "7cd93e9a6edb",
+      "chars": 2315,
+      "at": "2026-12-07T18:14:14Z"
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
@@ -240,7 +240,7 @@
     }
   },
   "month": "2026-12",
-  "used": 260373,
+  "used": 265326,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
