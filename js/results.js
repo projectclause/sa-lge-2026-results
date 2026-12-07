@@ -62,8 +62,8 @@ window.INITIALS = (id) => String(id).split(/\s+/).filter((w) => !/^(of|the|for|a
   });
   window.SHARE.panel = natShare;
   // breaking news: when set, this headline leads the home page whichever council is showing
-  // 1 December: the metro mayors name their mayoral committees (reports listed in the Mayors Tracker and the Coalitions Tracker)
-  const COMMITTEES = ["EFF quits Tshwane coalition", "as Moya names her committee", "Nasiphi Moya has named Tshwane’s mayoral committee and set out a 100-day plan, Sowetan and YFM report, and the EFF has withdrawn from the coalition, blaming the ANC’s attempt to “control the city”, Daily Maverick reports; the EFF’s Omphile Maotwe remains deputy mayor, Central News reports. In Johannesburg, IOL reports the ANC accuses Herman Mashaba of unlawfully appointing MMCs, and in Nelson Mandela Bay, Retief Odendaal has frozen travel and plans R1bn in cuts, News24 reports."];
+  // 7 December: Ekurhuleni’s mayoral committee; earlier (1 December) the metro mayors named their committees (reports listed in the Mayors Tracker and the Coalitions Tracker)
+  const COMMITTEES = ["EFF pulls out of Ekurhuleni’s committee", "hours after Mketsu names his MMCs", "Ekurhuleni mayor Mziyanda Mketsu named four ANC and three ActionSA MMCs on Sunday, eNCA reports, and the EFF withdrew its appointee, Dineo Matsi, hours later, saying the line-up was the opposite of what the partners had agreed, Sowetan and EWN report. MK, which got no post, says it has not left the coalition and will meet its partners on Monday, The Citizen and IOL report. In Tshwane, the EFF has already left Nasiphi Moya’s coalition, Daily Maverick reports."];
   let BREAKING = COMMITTEES;
   // when Mashaba is confirmed elected (js/elected.js), "Mashaba Makes History" leads the home page
   let JHB_NOW = null;
@@ -110,7 +110,7 @@ const HEADLINES = {
   JHB: ["Herman Mashaba", "expected to be elected Mayor of Johannesburg", "ActionSA\u2019s Herman Mashaba is expected to be elected by the new council under a coalition deal."],
       TSH: ["Nasiphi Moya", "re\u2011elected Mayor of Tshwane", "ActionSA’s Nasiphi Moya was re-elected Mayor of Tshwane (Pretoria) by the new council on 26 November, under a deal with the ANC, the EFF and MK."],
   MAN: ["Vumile Nikelo", "elected Mayor of Mangaung", "The ANC’s Vumile Nikelo was elected Executive Mayor of Mangaung by the new council, Central News reported on 29 November, as the metro enters its first coalition government."],
-  EKU: ["Mziyanda Mketsu", "elected Mayor of Ekurhuleni", "The ANC’s Mziyanda Mketsu was elected Mayor of Ekurhuleni by the new council on Friday, 27 November, under a deal with ActionSA, the EFF, MK and the SACP."]
+  EKU: ["Mziyanda Mketsu", "names his mayoral committee, and the EFF pulls out", "Ekurhuleni’s ANC mayor named four ANC and three ActionSA MMCs on Sunday, 6 December, eNCA reports. The EFF withdrew its appointee hours later, Sowetan reports, and MK, which got no post, says it has not left the coalition, The Citizen reports."]
 };
 const hl = document.querySelector(".rs-headline"), H = BREAKING || (code === "JHB" && JHB_NOW) || HEADLINES[code];
 hl.hidden = !H;

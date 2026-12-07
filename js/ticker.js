@@ -89,11 +89,11 @@
       { key: "m-CPT-spk", html: mayor("CPT", "Felicity Purchase", "assets/faces/circ/felicity-purchase.png", "DA", () => "DA · DA majority council", "Re-elected Speaker of Cape Town") },
       { key: "m-TSH-spk", html: mayor("TSH", "Naeem Patel", "assets/faces/circ/naeem-patel.png", "ANC", () => "ANC · 119 votes", "Elected Speaker of Tshwane") },
       { key: "m-ETH-spk", html: mayor("ETH", "Thabani Nyawose", "assets/mayors/ethekwini/thabani-nyawose.jpg", "ANC", () => "ANC · MK-led coalition", "Re-elected Speaker of eThekwini") },
-      { key: "m-EKU-dep", html: mayor("EKU", "Xolani Khumalo*", "assets/faces/circ/khumalo.png", "ASA", () => "ActionSA · *Position to be made in Johannesburg", "Ekurhuleni deputy mayor") },
+      { key: "m-EKU-dep", html: mayor("EKU", "Xolani Khumalo", "assets/faces/circ/khumalo.png", "ASA", () => "ActionSA · named 6 December", "Ekurhuleni Public Safety MMC") },
       { key: "m-NMA", html: mayor("NMA", "Retief Odendaal", "assets/faces/circ/retief-odendaal.png", "DA", () => "DA · multiparty coalition", "Elected Mayor of Nelson Mandela Bay") },
       { key: "m-NMA-dep", html: mayor("NMA", "Lance Grootboom", "assets/faces/grootboom-acdp.png", "ACDP", () => "ACDP · DA-led coalition", "Expected deputy mayor") },
       { key: "m-MAN", html: mayor("MAN", "Vumile Nikelo", "assets/faces/circ/vumile-nikelo.png", "ANC", () => "ANC · first coalition government", "Elected Mayor of Mangaung") },
-      { key: "m-EKU", html: mayor("EKU", "Mziyanda Mketsu", "assets/faces/circ/mziyanda-mketsu.png", "ANC", () => "ANC · with ActionSA, EFF, MK and SACP", "Elected Mayor of Ekurhuleni") },
+      { key: "m-EKU", html: mayor("EKU", "Mziyanda Mketsu", "assets/faces/circ/mziyanda-mketsu.png", "ANC", () => "ANC · EFF pulls out of his mayoral committee", "Elected Mayor of Ekurhuleni") },
       { key: "w-nat", html: winner({ kind: "nat", title: "South Africa" }) }
     ].concat(PROVS.map(([c, n]) => ({ key: "w-" + c, html: winner({ kind: "prov", code: c, title: n }) })))
      .concat(Object.keys(MNAME).map((c) => ({ key: "w-" + c, html: winner({ kind: "metro", code: c, title: MNAME[c] }) })));
