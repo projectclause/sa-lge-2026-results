@@ -65,10 +65,10 @@
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
-      "sec": 168,
-      "hash": "1bf66938f296",
-      "chars": 2428,
-      "at": "2026-12-07T03:10:10Z"
+      "sec": 193,
+      "hash": "b53728b6a2e0",
+      "chars": 2691,
+      "at": "2026-12-07T06:28:15Z"
     },
     "emfuleni": {
       "file": "audio/emfuleni.mp3",
@@ -163,10 +163,10 @@
     },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
-      "sec": 197,
-      "hash": "3d775a5c549e",
-      "chars": 2848,
-      "at": "2026-12-04T09:23:28Z"
+      "sec": 202,
+      "hash": "0e5f0bdbbbb3",
+      "chars": 2926,
+      "at": "2026-12-07T06:28:15Z"
     },
     "mk": {
       "file": "audio/mk.mp3",
@@ -233,7 +233,7 @@
     }
   },
   "month": "2026-12",
-  "used": 219817,
+  "used": 225434,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
