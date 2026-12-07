@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-07",
-    "time": "12:27"
+    "time": "14:07"
   },
   "items": [
     {
@@ -4252,6 +4252,54 @@
       "src": "SABC News",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbXJLM0J2b1lmZm1NOXpqZDVUbVNtbE5famFLTVR2Qk44SngtWmhBMGRES1hPTG5iLVI3R1pTcjI5R2Q5TlRHS3N2aTdOY1M0N1BNWlkzMTBYOThON3F0NHpiNGZ6TTc2eVJEaDZoT3dfRXI4T0JVLTIxN2ZCVUxFLXoydC1nelp0MHhPU1QtSk45RFFRSkk4M05GNDh4NGs?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-8a34e4597d",
+      "j": "herman",
+      "d": "2026-12-07",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "‘25 years to address Joburg infrastructure backlog’ - Mashaba",
+      "s": "eNCA reports Mashaba says it will take 25 years to address Johannesburg's infrastructure backlog.",
+      "src": "eNCA",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmNQZDBEamdpeTFPMUpMUzN4MUh6M3ZhXzFMd1JxRkdsTlFoYl9CVV9YamVlWDhzdVZsVXNPcnJkcUh1ZDF6eHdqMTdhdnZtTmI3WGhhQmRPNUxfQkc1WEFLVS1sT2hEN2hHX3E5WVJMNFd4a3JCdWk1dF81bE5fTFlYSVJ3TTdTcjFQQ2pJNDdLdTlJQVlYQkp2YUtJZUZz?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-894edc6c2f",
+      "j": "herman",
+      "d": "2026-12-07",
+      "kind": "Video",
+      "place": "Johannesburg",
+      "h": "WATCH LIVE 🔴 | Executive Mayor Herman Mashaba Unveils Joburg’s 100-Day Action Plan - YouTube",
+      "s": "Howl.Link carries a live broadcast of Mashaba unveiling Johannesburg's 100-day action plan.",
+      "src": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE44elN5Ym5tSFRVSmlwUE5xSDdvN0NIU0VVSVNaeklmSTRTc2QwZU5EV0dBVVNqbVRNWXlF?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-2cf4eb6d61",
+      "j": "herman",
+      "d": "2026-12-07",
+      "kind": "Video",
+      "place": "Johannesburg",
+      "h": "WATCH LIVE | Herman Mashaba unveils Joburg’s 100-day action plan",
+      "s": "Business Day carries a live broadcast of Mashaba unveiling Johannesburg's 100-day action plan.",
+      "src": "Business Day",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUl9jOXZRck1XYkQtakVJRUZZbWFGTTVid2FRekx6RWxxSzd0R2pqb3BodHRoamdPRXh3R0ZEUHRkLXlmcXkyeGpTVm9NeTdfVmloekhKeVhrc2ZrZTcwWnd5WGJzSTBUMEpsQ1lIR0wyb003bnZEdU9LRzZHVks2UEh4YXhoclpnZzVfY1dsR2U4MFplM2h5ZlRTNFNfcGJIeTh5dmNmekpMTHAw?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-520756c921",
+      "j": "corder",
+      "d": "2026-12-07",
+      "kind": "Video",
+      "place": "National",
+      "h": "Ramaphosa To Lose Presidency Early? Gauteng Coalitions A Mess Already",
+      "s": "Dan Corder asks whether Ramaphosa is under threat after Geordin Hill-Lewis floated a no-confidence vote and some in the ANC suggested an early elective conference, and says the Gauteng coalitions are already a mess.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=iDGqNrrZiig",
+      "auto": true
     }
   ],
   "attach": {
@@ -7260,6 +7308,12 @@
         "h": "SACP Calls on ANC to End its Partnership with DA in the GNU",
         "d": "2026-12-07",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWx3VzBFT01EVnN0M0ZhM2xmQUFMaHlDbFRXd0QwTXdrQWY0VFVaTkY2Yk1aNDBMQ2t6VzZ6NUZ1OVlTMmpQQzRqNUItM0ZqTHA1M09lRkZveVJkMmhva1hLQ2k3RDRvUzJCNXVQNjZodS13OWhFZnV5MS1Pa1VkSTk1SU9wcTRmcEJn?oc=5"
+      },
+      {
+        "src": "YouTube",
+        "h": "Leaving the GNU Is the DA’s Nuclear Option",
+        "d": "2026-12-07",
+        "url": "https://www.youtube.com/watch?v=A1GGkT0A_3k"
       }
     ],
     "pr-seats": [
@@ -10875,7 +10929,8 @@
         "a-84c59e99e1",
         "a-1f524472f2",
         "a-eeec64f38a",
-        "a-b5edbae6a0"
+        "a-b5edbae6a0",
+        "a-520756c921"
       ],
       "coverage": [
         {
@@ -11872,14 +11927,14 @@
     {
       "cat": "Johannesburg",
       "place": "Johannesburg",
-      "h": "Mashaba unveils Joburg's 100-day action plan after completing his mayoral committee amid an early clash with the ANC",
-      "dek": "eNCA, EWN, News24, IOL, the Sunday Independent, The Common Sense and Inside Politic report Johannesburg mayor Herman Mashaba's mayoral committee is now complete, and News24, IOL, African Insider, Politicsweb, The Citizen and others report early cracks as the ANC accuses him of undermining partners. The Sowetan, eNCA and SABC News carried live broadcasts of Mashaba unveiling the coalition government's 100-day action plan, which Central News South Africa reports is set to set the tone for the new administration, while The National reports SAMWU wants him to honour a R10.3bn wage deal.",
+      "h": "Mashaba unveils Joburg's 100-day action plan as IOL reports the city has just eight days' cash",
+      "dek": "eNCA, EWN, News24, IOL, the Sunday Independent, The Common Sense and Inside Politic report Johannesburg mayor Herman Mashaba's mayoral committee is now complete, and News24, IOL, African Insider, Politicsweb, The Citizen and others report early cracks as the ANC accuses him of undermining partners. ActionSA says Mashaba has announced a 100-day action plan called Operation Fix Joburg, IOL reports the plan comes as the city has just eight days' cash, and eNCA reports Mashaba says it will take 25 years to address the infrastructure backlog.",
       "brief": [
-        "TimesLIVE, eNCA, Business Day, IOL, the Sowetan, the Mail & Guardian and The Star report Mashaba announced his mayoral committee; IOL, News24, YFM and 2oceansvibe News reported he first named seven of 10 MMCs with three ANC seats empty, YFM saying the ANC had failed to submit nominees.",
-        "eNCA and EWN report the committee is now complete, EWN saying three ANC councillors have been sworn in; IOL and the Sunday Independent report Mashaba appointed three ANC councillors to the final MMC posts, Inside Politic reports the ANC has taken four portfolios, and Townpress Newspaper and The South African Star report he has made Michael Beaumont chief of staff.",
-        "The ANC in Johannesburg says, in a statement carried by Politicsweb, that Mashaba undermined coalition partners in his MMC announcement; IOL reports the ANC accuses him of breaching coalition agreements, News24 and African Insider report the ANC's Johannesburg region has broken ranks, and The Citizen reports the alliance against the DA is described as 'doomed' as coalition fights erupt.",
-        "Daily Maverick reports he has handed Joburg's purse strings to the ANC, and Sunday World reports MK's Bongani Baloyi has secured a critical portfolio; SABC News and Central News South Africa report Baloyi has vowed to tackle the city's water shortages, EWN reports he has outlined a plan to tackle leaks and shortages, Business Day columnist Anthony Butler argues Mashaba may have bitten off more than he can chew, opinion pieces in The Witness and The Citizen argue he has inherited a crime scene and that Joburg needs government, not endless coalition negotiations, and Pindula News reports he told illegal foreigners to 'start running'.",
-        "Engineering News and African Times report Mashaba convened a three-day lekgotla on a turnaround plan, and the Sowetan, eNCA and SABC News livestreamed his media briefing unveiling the 100-day action plan, which Central News South Africa reports is set to set the tone for the new coalition government; Bloomberg reports he has vowed urgent interventions on power and finances, News24 reports Joburg again owes Eskom billions, Inside Politic and Howl.Link report he will 'renegotiate' a R10bn wage deal, and The National reports SAMWU wants him to honour the R10.3bn deal."
+        "TimesLIVE, eNCA, Business Day, IOL, the Sowetan, the Mail & Guardian and The Star report Mashaba announced his mayoral committee; eNCA and EWN report it is now complete, IOL and the Sunday Independent report he appointed three ANC councillors to the final MMC posts, and Townpress Newspaper and The South African Star report he has made Michael Beaumont chief of staff.",
+        "The ANC in Johannesburg says, in a statement carried by Politicsweb, that Mashaba undermined coalition partners in his MMC announcement; IOL reports the ANC accuses him of breaching coalition agreements, News24 and African Insider report the ANC's Johannesburg region has broken ranks, and The Citizen reports the alliance against the DA is described as 'doomed'.",
+        "Daily Maverick reports he has handed Joburg's purse strings to the ANC, and Sunday World reports MK's Bongani Baloyi has secured a critical portfolio, with SABC News, Central News South Africa and EWN reporting he has vowed to tackle water leaks and shortages; Business Day columnist Anthony Butler argues Mashaba may have bitten off more than he can chew.",
+        "EWN reported Mashaba was to unveil the coalition's 100-day turnaround plan, the Sowetan, eNCA, SABC News, Business Day and Howl.Link carried live broadcasts of the unveiling, and ActionSA says the plan, called Operation Fix Joburg, is meant to kickstart the city's turnaround; IOL reports Johannesburg has just eight days' cash, and eNCA reports Mashaba says it will take 25 years to address the infrastructure backlog.",
+        "Engineering News and African Times report Mashaba convened a three-day lekgotla on a turnaround plan; Bloomberg reports he has vowed urgent interventions on power and finances, News24 reports Joburg again owes Eskom billions, Inside Politic and Howl.Link report he will 'renegotiate' a R10bn wage deal, and The National reports SAMWU wants him to honour the R10.3bn deal."
       ],
       "auto": true,
       "id": "mashaba-first-days",
@@ -11915,7 +11970,10 @@
         "a-5a8ef5a435",
         "a-889c0282a6",
         "a-a704c29fe8",
-        "a-b835fdb619"
+        "a-b835fdb619",
+        "a-8a34e4597d",
+        "a-894edc6c2f",
+        "a-2cf4eb6d61"
       ],
       "coverage": [
         {
@@ -12835,6 +12893,24 @@
           "h": "Mashaba’s 100-Day Action Plan to Set the Tone for Johannesburg’s New Coalition Government",
           "d": "2026-12-07",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDdiQUdQU2xUMDZiTkFPSzczQ1Q1MmZPWHZMakFjVkpnTHNEYzRYZFBGQVNjUWg3U3BNYVpNWnlZWmEwb1V1dzBSODV4X0lnbk1UWUhuczFUX1R1Z0Z3Q3JIelVfSUdlRTJpdnlDZmgzaWR1aTZLcDZoSFZ5Q0lnem5LVGtPOFNXLVpsYnZURlVvZ3lhdXFBS0N6QWNmZ3ZDVWM5VTc1LWxibkZ0dllMZVJFUXg?oc=5"
+        },
+        {
+          "src": "ActionSA",
+          "h": "Operation Fix Joburg: Executive Mayor Mashaba Announces 100-Day Action Plan to Kickstart Joburg’s Turnaround",
+          "d": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQzBqckdBUnZnUWxCSlhEcEF6V3dWdE5fMkc2Z2U0MjVSb2Z4Mm5wcDc3dEpjY1c3U2FyNC1ueHVld0Z5eDBHcldlWkJhMXJXOVJvN0pNblNhOHo4aGdocUt0eTBBODMtMVZjMFRvWV9wQm5ma3BSeFFYZDZTaUNBZFMzWkFGbUNHU1lXMHBOX1BTUk9VR2xWLVpfNkhVa1dUV0ZVV3pDYW1xT2NFYy1ET28yaVBkakVMdWV0U2ZsaWY3cFZZUjhrMHBDaFRmbWhl?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Mashaba's 100-day rescue plan: Johannesburg has just eight days' cash",
+          "d": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEhHLWpySlVuLW5YNGdpaXRMLXFMRUQzdzJVWnFGSzJTeGliWUlMNEctUTR1Q001WVlibEZMXzVBYnhYZVd0bXRNQVVSQ3hUX2tOREFMckVOcl92XzR5cGV4d0N3UUYxeUdyVXZnY2s2NW1oX1dYbERNOGxNcEVGTDVjVU1DQl9qcnlBRzFDMFQ2d3VkRmdJY0VaSkNwWksxTVpucjBNY2Z6SjdhSWRV?oc=5"
+        },
+        {
+          "src": "EWN",
+          "h": "Mashaba to unveil Joburg coalition’s 100-day turnaround plan",
+          "d": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRqbmhFNVVPVHVQUVM2ZW0zcTU0NUpPSGpJckJ2Q1VyUF9jT29TWlFXX2NpaS1aaXU5OW1yY0c3aVdmVGp6VXJUMl9WdHVhYW11bnV5Y0xRV1pvZ1BsSGMzV1FoOGFnQlpURldMeEhDNFRXSkVnTVZQemdmbTdqQmhjR0ZZYWtBY3MwaFVWM0RYakgwUFFWdQ?oc=5"
         }
       ],
       "sec": [
@@ -13505,6 +13581,41 @@
       "voices": {
       },
       "first": "2026-12-04"
+    },
+    {
+      "cat": "KwaZulu-Natal",
+      "place": "KwaZulu-Natal",
+      "h": "The DA says KwaZulu-Natal's unity government is unaffected by municipal coalition changes",
+      "dek": "IOL reports the DA says KwaZulu-Natal's provincial unity government is unaffected by changes in municipal coalitions. Wisevoter reports the DA says the provincial unity government remains intact.",
+      "brief": [
+        "IOL reports, in a video, that the DA says the KwaZulu-Natal unity government is unaffected by municipal coalition changes.",
+        "Wisevoter reports the DA says the provincial unity government remains intact."
+      ],
+      "auto": true,
+      "id": "kzn-gnu-intact",
+      "items": [
+
+      ],
+      "coverage": [
+        {
+          "src": "IOL",
+          "h": "WATCH: DA says KwaZulu-Natal unity government unaffected by municipal coalition changes",
+          "d": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMW04ZlVlZ2N3SWQzaUlHVnBqUVgwaVFuaHQzZ3V5cnY2OHlOblpLM2tTaVg4aHNDelJsVDBKU201SFJWZ3VEZ0R2QS1MTVF2cHBYdXNNbDB0ZGplcTNNZE1NaXpxZTNRYUQ0T3lBd19oNUU0LVZ4a19YQnFQR1RYUzFTdkN2cUlJZjIxcVRoXzdtUUpWcndZWGdCZmJkM1Q0WWU0VFA2ZkNwVGJUemJxWnQ1YVNxLVBNMlQ5NnhjXzVLYm5CQnhCNmZCVQ?oc=5"
+        },
+        {
+          "src": "Wisevoter",
+          "h": "DA Says Provincial Unity Government Remains Intact",
+          "d": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeU1zOEZqTEswRXA0UTdzS0p0TWRjb0NtOEZkd2o2cHFoVDI3YzQ5YlhtYmpManNLX2N1R0pJRGR5RVdfN2E3cy14UnUtdmw4NnhCbDhyU3U1Rm5MaTlFYktRZUc5ck8tVUJSRmdKX054TTI5M0V3cWtKVWxGb0phU3hoNFlzcDFfTDhBZk9LMVZpcGpB?oc=5"
+        }
+      ],
+      "sec": [
+
+      ],
+      "voices": {
+      },
+      "first": "2026-12-07"
     }
   ],
   "channels": {
@@ -15849,6 +15960,19 @@
     "c78c0dbb388b",
     "2be37cdd1dde",
     "e1a495820269",
-    "24c1fc268131"
+    "24c1fc268131",
+    "8a34e4597d3f",
+    "fa46d277a7e1",
+    "894edc6c2feb",
+    "2cf4eb6d6135",
+    "277f9a59ddab",
+    "5fa71163208d",
+    "520756c9213d",
+    "9fe340bf4d15",
+    "17e6a7da5c82",
+    "543db8151b01",
+    "a0697f7fd05f",
+    "016801f355bd",
+    "ff44937aad99"
   ]
 }
