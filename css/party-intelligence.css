@@ -187,3 +187,5 @@
 .pi-races-viz .pi-av.won { box-shadow: 0 0 0 2.5px #f2c40f; }
 /* Section headings in Cooper Hewitt Semibold, like the title */
 .pi-wrap .pi-sec > h2 { font-family: "Cooper Hewitt", "DM Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 600; letter-spacing: -.01em; }
+/* Every title on the page in Cooper Hewitt Semibold */
+.pi-wrap .pi-next h2, .pi-wrap .pi-next .pi-when, .pi-wrap .pi-races-viz .pi-rh h3 { font-family: "Cooper Hewitt", "DM Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 600; }
