@@ -142,10 +142,10 @@
     },
     "kzn-councils": {
       "file": "audio/kzn-councils.mp3",
-      "sec": 133,
-      "hash": "771b6fd01b73",
-      "chars": 1863,
-      "at": "2026-12-06T04:07:20Z"
+      "sec": 139,
+      "hash": "c241cf71f406",
+      "chars": 1946,
+      "at": "2026-12-07T10:31:42Z"
     },
     "malema-rerun": {
       "file": "audio/malema-rerun.mp3",
@@ -163,10 +163,10 @@
     },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
-      "sec": 202,
-      "hash": "0e5f0bdbbbb3",
-      "chars": 2926,
-      "at": "2026-12-07T06:28:15Z"
+      "sec": 203,
+      "hash": "48db96c5a393",
+      "chars": 2975,
+      "at": "2026-12-07T10:31:42Z"
     },
     "mk": {
       "file": "audio/mk.mp3",
@@ -177,10 +177,10 @@
     },
     "mk-gauteng-demands": {
       "file": "audio/mk-gauteng-demands.mp3",
-      "sec": 93,
-      "hash": "badbe76d5e77",
-      "chars": 1415,
-      "at": "2026-12-05T14:19:50Z"
+      "sec": 101,
+      "hash": "dd84e9e7367d",
+      "chars": 1554,
+      "at": "2026-12-07T10:31:42Z"
     },
     "mk-pr-lists": {
       "file": "audio/mk-pr-lists.mp3",
@@ -233,7 +233,7 @@
     }
   },
   "month": "2026-12",
-  "used": 229830,
+  "used": 236305,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
