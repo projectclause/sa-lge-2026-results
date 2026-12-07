@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-07",
-    "time": "17:15"
+    "time": "18:21"
   },
   "items": [
     {
@@ -4360,6 +4360,42 @@
       "src": "Jacaranda FM",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkdqdkFJMHhIdTBmalFXeFVkMERwcXRZVm9RUFNibVJnZzR6dzlBWElxNlZEUl9YSUF0QVFQcnhINHZ2al9ULWlsLW1HUVNEbXFTTGJ5ekM4am1OeXM0ZW9LRlZBMVN2M3BaZG52MkY5SWZWM3NJcHpGdnZiaENCSGY0elhZVG16SjF0MGwtRV9qZngxMGNz?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-9f90f0b9d9",
+      "j": "cyril",
+      "d": "2026-12-07",
+      "kind": "Article",
+      "place": "National",
+      "h": "‘When they say go, I say yes’: Ramaphosa on possible ANC recall",
+      "s": "IOL reports Ramaphosa, speaking on a possible ANC recall, says 'when they say go, I say yes'.",
+      "src": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMFZwanBkbTBkVDFJYnZiVnpkcVhoR0FBRkJmc0VjekhINWZxa05EZExCYmJ3WjJibkxuS1RISWZHMWNSVGlpeFZiOWxqSlNtWWU4dnlwXzUxMG5qNmFhYjI0eXEwS2xzTEY1ZUx5M1MzWUc5a3dBcWtDbURKc29wbWFwNWs4NFk1MFk3R0dVYlRwNGx1RmR4QmhqcElYNXAyaVJRcg?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-9c63c45deb",
+      "j": "otsile",
+      "d": "2026-12-07",
+      "kind": "Video",
+      "place": "National",
+      "h": "New GNU looming in South Africa?",
+      "s": "Otsile Nkadimeng asks whether the latest coalition shifts could lead to a reconfigured Government of National Unity, and discusses Ramaphosa's SABC interview and calls for an early ANC elective conference.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=gfyTYhYDNn0",
+      "auto": true
+    },
+    {
+      "id": "a-9bb8e2ee9f",
+      "j": "wyatt",
+      "d": "2026-12-07",
+      "kind": "Video",
+      "place": "Johannesburg",
+      "h": "Mashaba's Johannesburg is about to run out of money",
+      "s": "A video on Colonel Chris Wyatt's channel examines Mashaba's report that Johannesburg has only eight days of cash left and what it means for residents.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=M5w1RPUy-H4",
+      "auto": true
     }
   ],
   "attach": {
@@ -4546,7 +4582,8 @@
       "a-a29f5a36a7",
       "a-6b9cbe32f2",
       "a-e43dfc8e40",
-      "a-ebad72878b"
+      "a-ebad72878b",
+      "a-9c63c45deb"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -9459,6 +9496,12 @@
           "h": "RUN IN THE PARK: Retief Odendaal laces up to tackle Nelson Mandela Bay's 'crisis mode'",
           "d": "2026-12-07",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTV5bjBBRUd2N3F6SDRhVUdYZjFvZ0VpRDF5bjctYVBNeGxtV095RzJ2bEU2Um5BcWZpZFl6aVZpZEJ3OXUzLXpEQ3JrWEJPbmZERkRxMk9WaUpEOW10Q181emhtdzNHZkI3cEU3MGVxR2hqZFRscVhpYUpCaTFKY1J3TXhHVUZ3QkNvN0tPemo4b29IV1U5SkdKZFdWWVh0Vnc?oc=5"
+        },
+        {
+          "src": "EWN",
+          "h": "Nelson Mandela Bay mayor sets February 2027 deadline to fill key senior vacancies",
+          "d": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWHFpbEdod245VlZyNnk5QmpiUzFuMzIyN3NhMlVpakhNY1VxeFZLV29kdFloNVkxZEtxcExsWFpoT3h5VVoybG9nOUM3Vnh3ZDlHczhHS0U3MTZILWNsLUZsTEZpMFd2RVRqOGl6MlhOS0RXbFU3dHFQeXNtU0l1Z19LZU1TRFIwbldPM0JyNFJMT1pndVF5X3FDZEMxWHVveTBOTFZldG5yT21YbHdobWQ3azM?oc=5"
         }
       ],
       "sec": [
@@ -9744,13 +9787,13 @@
     {
       "cat": "Ekurhuleni",
       "place": "Ekurhuleni",
-      "h": "The ANC's Mziyanda Mketsu is elected Ekurhuleni mayor, but the EFF's place in his coalition unravels",
-      "dek": "The Citizen, IOL, EWN, eNCA and Central News South Africa report the ANC's Mziyanda Mketsu has been elected executive mayor of Ekurhuleni, and The Citizen, the Sowetan, The Bulrushes and fullview.co.za report he has named his mayoral committee. EWN, eNCA, TimesLIVE, the Sowetan and Business Day report the EFF has pulled its MMC, and Central News South Africa reports the coalition is under pressure as the EFF and MK challenge the mayoral committee.",
+      "h": "The ANC's Mziyanda Mketsu is elected Ekurhuleni mayor as the EFF reverses its withdrawal from his mayoral committee",
+      "dek": "The Citizen, IOL, EWN, eNCA and Central News South Africa report the ANC's Mziyanda Mketsu has been elected executive mayor of Ekurhuleni, and The Citizen, the Sowetan, The Bulrushes and fullview.co.za report he has named his mayoral committee. EWN, eNCA, TimesLIVE, the Sowetan and Business Day reported the EFF had pulled its MMC, but EWN now reports the EFF has reversed that decision and Dineo Matsi will stay on as MMC.",
       "brief": [
         "The Citizen, IOL, EWN, eNCA and Central News South Africa report Mketsu was elected Ekurhuleni mayor; EWN and Townpress Newspaper report he vowed zero tolerance for corruption, and EWN and Central News South Africa report he promised 100-day performance reporting.",
-        "The Citizen reports Mketsu has named new mayoral committee members, The Bulrushes reports seven members, the Sowetan and fullview.co.za list the new MMCs, and eNCA reports the ANC comes out on top with more vacancies left.",
-        "Fullview.co.za and News24 report the EFF and MK were left out of the executive, SABC News reports both are dissatisfied, BusinessTech reports the coalition is on the rocks, the Daily Sun reports a coalition war over MMC picks, and Central News South Africa reports the coalition is under pressure as the EFF and MK challenge the mayoral committee.",
-        "EWN reports the EFF has pulled out of the mayoral committee, TimesLIVE, the Sowetan and Business Day report its MMC was withdrawn hours after appointment, SABC News reports EFF MMC Dineo Matsi walked out after being sworn in, and IOL and DailyNews report the EFF accuses the ANC and ActionSA of bad faith; African Insider and The Citizen report MK has turned on the ANC, and Central News South Africa reports MK rejects reports it is leaving the coalition.",
+        "The Citizen reports Mketsu has named new mayoral committee members, The Bulrushes reports seven members, the Sowetan and fullview.co.za list the new MMCs, and eNCA reports the ANC comes out on top with more vacancies left; fullview.co.za and News24 report the EFF and MK were left out of the executive, BusinessTech reports the coalition is on the rocks, and Central News South Africa reports the EFF and MK are challenging the mayoral committee.",
+        "EWN reported the EFF had pulled out of the mayoral committee, TimesLIVE, the Sowetan and Business Day reported its MMC was withdrawn hours after appointment, SABC News reported EFF MMC Dineo Matsi walked out after being sworn in, and IOL and DailyNews report the EFF accuses the ANC and ActionSA of bad faith; Inside Politic reports the EFF snubbed the post as MK stays put.",
+        "EWN now reports the EFF has reversed its decision and confirmed Dineo Matsi will stay on as an Ekurhuleni MMC; African Insider and The Citizen report MK has turned on the ANC, and Central News South Africa reports MK rejects reports it is leaving the coalition.",
         "The DA, in a statement carried by Politicsweb, calls the arrangement a 'Madlanga Coalition of Corruption'; IOL, Business Day and EWN report the EFF's Nthabiseng Tshivhenga was re-elected speaker with 142 votes, and IOL reports the council supported establishing a deputy mayor position."
       ],
       "auto": true,
@@ -10466,6 +10509,18 @@
           "h": "Ekurhuleni Coalition Under Pressure as EFF and MK Party Challenge Mayoral Committee",
           "d": "2026-12-07",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY0puT1RocVRYOWF4djZFanRRTGtBYzAwQTZqZlBTVlVCakFQT3Y2T3JSMGxMaEFBMndtTzV2MENBU0d3WVEtSk94VXdZUTYwZm93NVZMdFhjSEs2SlJVRHFVYkJueERiT2haZnVXZGQyVkw4d0FzdC1JOUREYzI5RFlwd2JZeGxLZDZqWFo1ekwwNGF6ajBsZ3dHamhNRUI5dTZ2eVpody1GZUZGRk1v?oc=5"
+        },
+        {
+          "src": "Inside Politic",
+          "h": "EFF snubs Ekurhuleni mayoral committee post as MKP stays put",
+          "d": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQV94UkptZHRiNWhuQ1BpSlFhV0JtT3FKMWlyNGpSSXh6ZVVYcWwyQXJtdVVZQU5jUTZOV29tUVNRWmhsZ0pXUmRVRUlhcHlpUnF0dzY2Ti1CekVwTjU0dWZiUFNsM0daWGI3R2dma3kxRzJaSFVqSy15MWdRaDVmMVV0QmF3c1BHam9DNmtrVlp2eUk?oc=5"
+        },
+        {
+          "src": "EWN",
+          "h": "EFF reverses decision, confirms Dineo Matsi will stay on as Ekurhuleni MMC",
+          "d": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNlozTEhNaEVoalBmM3I1WUVmbk43V205R3FyQW9PZ1VwTURKaURFTU9iUV9VSEpRTHhDcks0R3AwZEZ2VlpodW1wT1E0UnAzMmdGNl9FWTRoTzQ4WjVDRkhOZkttLWlyUG9DVkRXWEdxdXpkT2NvUUhndS1yWF9ZTHlPcmVjUFlGRDJqNDlEODZtX21jQklSZ2FqeWhCNWY4eE8zZGY4RjVsdw?oc=5"
         }
       ],
       "sec": [
@@ -11003,7 +11058,8 @@
         "a-1f524472f2",
         "a-eeec64f38a",
         "a-b5edbae6a0",
-        "a-520756c921"
+        "a-520756c921",
+        "a-9f90f0b9d9"
       ],
       "coverage": [
         {
@@ -12018,6 +12074,12 @@
           "h": "DA Says ANC Rejects Coalition Offer in KwaZulu-Natal",
           "d": "2026-12-07",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2d6X0hQeWcyQXRwRzNCSko1SXM1eUJILXdKbGdZQlllRnFYNXUyUXJFc29kdGt2YVNObGdHdTBSendQYXFCa2RYX04xQkw0QjY4bFZtblBpSHk2RVZrOHE0aG1jaTBtR0MzRTdUeWsxVURfdXp5eWZpOGpwUlNJU20wMHBBWUFkRDJrVGNEUVZ6SVdpZnJoSTlPYw?oc=5"
+        },
+        {
+          "src": "Briefly News",
+          "h": "R2,000 samp row: DA explains why ANC refused to work with party in eThekwini",
+          "d": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVXhSTXFWTWhKaWFITFQzNDk2ZmF1UFVXektoZk1jRFNhM2tzbFJ5WWxNLVVOMVJod1dMLUxfOFU0ckpGWXIybkxSVHdCb1dFLXRFVk9pOE1abnJqRDRQLTZGNEptS041M28tQXFuTmoyWS11NVlTc0xfYXRBaG1Bc2J2S0hnTFpPSVB3TXRsRzZVRnNDUVBkR0QtaUMxQjlmd1JJbkZyRnhUUG9UR2laLUg0d242Zl9MWmYyd0ZSdWNQRlNFc1E?oc=5"
         }
       ],
       "sec": [
@@ -12078,7 +12140,8 @@
         "a-894edc6c2f",
         "a-2cf4eb6d61",
         "a-23e0f5e0fb",
-        "a-839c85ab82"
+        "a-839c85ab82",
+        "a-9bb8e2ee9f"
       ],
       "coverage": [
         {
@@ -13765,6 +13828,12 @@
           "h": "Tshwane CFO Gareth Mnisi resigns as DA questions ‘soft landing’ over tender allegations – Y WORLD",
           "d": "2026-12-07",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkZOVzlzdFRrTFE0cTlHLWhRdWhGUzVMX18zUThkWFRRSUNEdnB3SUVhTzFLTC10c0Z3blBtcE9PY0hwY29kUGg5UGxCeUpMbzJzQ1RIWXc1SG1nTjVuRU5MY3RsSFIydjFwc3EtU1k1Smhrc3R5ZFdVS1BGN25BU0RidjdiOVY0QjZWU1djREZCSG5DaDAtb3ZTc2pCNmdEWHh6Q2dBblNVbkdDblI5djdvTkxXOTdWQzhz?oc=5"
+        },
+        {
+          "src": "Fullview",
+          "h": "Tshwane Mayor unveils a mayoral committee as EFF leaves coalition.",
+          "d": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY2daWm1fNkE3cHB5YmhVUmdCZUJsYzhnb1F2WWItM3RIZHc2Smx4Vk1FVEU2bVFRQy1YbFlHNmRxTkRUQ1VPSnozb2NVZkVHcDlKVWxGYXktYjdSSmhjbWljbG1PTWJLX2Uyam9meWppUTlpY19SMmltRzItNjBPMDRWYTItVTA?oc=5"
         }
       ],
       "sec": [
@@ -16224,6 +16293,19 @@
     "4e277f78c427",
     "74c481688b31",
     "fc73849a8f52",
-    "c297f3fd8913"
+    "c297f3fd8913",
+    "9f90f0b9d90c",
+    "633accb5ea4d",
+    "536ffdfe8ace",
+    "9c63c45debbb",
+    "df93ff892a1e",
+    "9bb8e2ee9f9f",
+    "a5c2ad8c911a",
+    "fe96b8acc171",
+    "6762d0bd577e",
+    "40402c0d1aa3",
+    "942a2e8b4fa5",
+    "66dfa31a689b",
+    "c60bda1884b4"
   ]
 }
