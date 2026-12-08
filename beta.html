@@ -64,7 +64,11 @@
     .story h3 { font-size: 21px; line-height: 1.22; letter-spacing: -.01em; margin: 0 0 8px; }
     /* titles in Cooper Hewitt Semibold, the site headline face */
     @font-face { font-family: "Cooper Hewitt"; src: url("assets/fonts/CooperHewitt-Semibold.woff2?v=2") format("woff2"), url("assets/fonts/CooperHewitt-Semibold.woff?v=2") format("woff"); font-weight: 600; font-style: normal; font-display: swap; }
-    .story h3, .c-head b { font-family: "Cooper Hewitt", "DM Sans", system-ui, sans-serif; font-weight: 600; }
+    .story h3 { font-family: "Cooper Hewitt", "DM Sans", system-ui, sans-serif; font-weight: 600; }
+    /* card titles: DM Sans, capitals */
+    .c-head .ts { display: none; }
+    @media (max-width: 700px) { .c-head .tl { display: none; } .c-head .ts { display: inline; } }
+    .c-head b { font-family: "DM Sans", system-ui, sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; font-size: 15px; }
     .story h3 a:hover { text-decoration: underline; }
     .story p { margin: 0; font-size: 14.5px; line-height: 1.5; color: #333; }
     .story .m { font-size: 12.5px; color: var(--muted2); margin-top: 8px; display: block; }
@@ -180,7 +184,7 @@
     const ring = (p, max, cls = "", count) => `<span class="ring${p.former ? " former" : ""} ${cls}" style="--p:${Math.round(p.rs.length / max * 100)}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i>${ini(p.n)}</i>`}${count ? `<span class="n"${p.former ? ' style="background:#8a8a8a"' : ""}>${p.rs.length}</span>` : ""}</span>`;
     const creamImg = (u) => "assets/journalists-cream/" + String(u).split("/").pop().replace(/\.[a-z]+$/i, "") + ".jpg";
     const square = (v) => v.img ? `<span class="sqw"><img class="sq cream" src="${esc(creamImg(v.img))}" alt="" onerror="this.onerror=null;this.classList.remove('cream');this.src='${esc(v.img)}'"></span>` : `<i class="sq">${ini(v.n)}</i>`;
-    const head = (M) => `<div class="c-head"><span class="live${M.live ? "" : " q"}"></span><b><a href="${esc(M.t.url)}">${esc(M.t.name)}</a></b><span>${M.live ? "Active today" : "Quiet · " + ago(M.s.last, D.today)}</span></div>`;
+    const head = (M) => `<div class="c-head"><b><a href="${esc(M.t.url)}">${M.t.k === "gnu" ? `<span class="tl">${esc(M.t.name)}</span><span class="ts">${esc(M.t.short)}</span>` : esc(M.t.name)}</a></b><span>${M.live ? "Active today" : "Quiet · " + ago(M.s.last, D.today)}</span></div>`;
     const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
     const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${plog(p)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${(k ? fresh(p.rs, k) : p.rs).slice(0, 2).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : '<p class="empty">Their latest reports are in a story already on this page.</p>')}</div>`;
