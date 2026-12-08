@@ -357,7 +357,7 @@
     // ?strip=b: one number = all reports on the city's key people (the mayor, their committee and team).
     (async () => {
       const ORDER = [["jhb", "JHB", ["Johannesburg", "Joburg", "Jozi"]], ["cpt", "CPT", ["Cape Town"]], ["eth", "ETH", ["eThekwini", "Durban"]], ["tsh", "TSH", ["Tshwane", "Pretoria"]], ["eku", "EKU", ["Ekurhuleni"]], ["nma", "NMB", ["Nelson Mandela Bay", "Gqeberha", "Port Elizabeth"]], ["buf", "BUF", ["Buffalo City", "East London"]], ["man", "MAN", ["Mangaung", "Bloemfontein"]]];
-      const LOGO = { jhb: 1, cpt: 1, eth: 1, tsh: 1, eku: 1, buf: 1, man: 1 };
+      const LOGO = { jhb: 1, cpt: 1, eth: 1, tsh: 1, eku: 1, nma: 1, buf: 1, man: 1 };
       const mode = new URLSearchParams(location.search).get("strip") || "a";
       const mt = D.trackers.find((t) => t.k === "mayors"); if (!mt) return;
       const [mayco, mtj] = await Promise.all(["data/mayco.json", "data/mayors-tracker.json"].map((f) => fetch(f + "?v=" + Date.now()).then((r) => r.json()).catch(() => ({}))));
