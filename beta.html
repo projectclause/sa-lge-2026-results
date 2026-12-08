@@ -241,6 +241,8 @@
     const olog = (src, logo) => OL(src, logo) ? `<img class="ologo" src="assets/logos-sm/${esc(OL(src, logo))}.png" alt="${esc(src)}" title="${esc(src)}">` : esc(src);
     const PFILE = { ANC: "anc", DA: "da", IFP: "ifp", ActionSA: "asa", MK: "mk", EFF: "eff", "FF Plus": "ffp", PAC: "pac", PA: "pa", GOOD: "good", UDM: "udm", ATM: "atm", AIC: "aic", ACDP: "acdp", "Rise Mzansi": "rise", BOSA: "bosa", UAT: "uat", NCC: "ncc", "Al Jama-ah": "aj", SACP: "sacp", APC: "apc" };
     const PARTY = {}; D.trackers.forEach((t) => (t.people || []).forEach((x) => { if (x.party && !PARTY[x.n]) PARTY[x.n] = x.party; }));
+    // the President and Deputy President carry no party field in the tracker files; both are ANC
+    PARTY["Cyril Ramaphosa"] = PARTY["Cyril Ramaphosa"] || "ANC"; PARTY["Paul Mashatile"] = PARTY["Paul Mashatile"] || "ANC";
     const plog = (p) => { const pt = p.party || PARTY[p.n]; return pt && PFILE[pt] ? `<img class="plogo" src="assets/logos-sm/${PFILE[pt]}.png" alt="${esc(pt)}" title="${esc(pt)}">` : ""; };
     const ring = (p, max, cls = "", count) => `<span class="ring${p.former ? " former" : ""} ${cls}" style="--p:${Math.round(p.rs.length / max * 100)}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i>${ini(p.n)}</i>`}${count ? `<span class="n"${p.former ? ' style="background:#8a8a8a"' : ""}>${p.rs.length}</span>` : ""}</span>`;
     const creamImg = (u) => "assets/journalists-cream/" + String(u).split("/").pop().replace(/\.[a-z]+$/i, "") + ".jpg";
