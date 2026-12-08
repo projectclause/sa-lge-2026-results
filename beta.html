@@ -76,6 +76,10 @@
     .watch { background: var(--soft); border-radius: 12px; padding: 10px 12px; font-size: 13.5px; line-height: 1.4; }
     .watch b { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--red); margin-bottom: 2px; }
     .pick { border: 1px solid var(--rule); border-radius: 14px; padding: 12px 14px; }
+    .vprev { position: relative; }
+    .vprev .pick { padding-right: 44px; }
+    .vx { position: absolute; top: 8px; right: 8px; width: 30px; height: 30px; border: 0; border-radius: 50%; background: #f0f0f0; color: #333; font-size: 19px; line-height: 30px; padding: 0; cursor: pointer; }
+    .vx:hover { background: #e2e2e2; }
     .pick .who { display: flex; gap: 10px; align-items: center; margin-bottom: 6px; }
     .pick .who b { font-size: 15px; display: block; }
     .pick .who small { font-size: 12.5px; color: var(--muted2); }
@@ -202,7 +206,7 @@
     const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
     const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${plog(p)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : '<p class="empty">Their latest reports are in a story already on this page.</p>')}</div>`;
-    const pickV = (v) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}</div>`; };
+    const pickV = (v) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || v.last || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}</div>`; };
     const noVoices = '<p class="empty">No one covering this story yet.</p>';
 
     // A: the card you sent, tidied: players → the picked person → story → watch → voices
@@ -285,12 +289,14 @@
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
     cols.addEventListener("click", (e) => {
       const card = e.target.closest(".card"); if (!card) return; M = Ms[card.dataset.k];
+      // × on a person-covering-the-story preview closes it
+      if (e.target.closest(".vx")) { card.querySelector(".vslot").innerHTML = ""; card.querySelectorAll("[data-v2]").forEach((x) => x.setAttribute("aria-pressed", "false")); return; }
       const pb = e.target.closest("[data-p]"), vb = e.target.closest("[data-v2]");
       if (!pb && !vb) return;
       card.querySelectorAll("[data-p],[data-v2]").forEach((x) => x.setAttribute("aria-pressed", String(x === (pb || vb))));
       const html = pb ? pickP(M.ppl[+pb.dataset.p], M.max, M.t.k) : pickV(M.vs[+vb.dataset.v2]);
       const v = card.dataset.v;
-      if (v === "A") { if (pb) card.querySelector(".slot").innerHTML = html; else card.querySelector(".vslot").innerHTML = `<div style="margin-top:10px">${html}</div>`; }
+      if (v === "A") { if (pb) card.querySelector(".slot").innerHTML = html; else card.querySelector(".vslot").innerHTML = `<div class="vprev" style="margin-top:10px"><button class="vx" type="button" aria-label="Close preview" title="Close">×</button>${html}</div>`; }
       if (v === "B") card.querySelector(".slot2").innerHTML = `<div style="padding:0 18px 14px">${html}</div>`;
       if (v === "C") card.querySelector(".slot3").innerHTML = `<div style="padding-bottom:14px">${html}</div>`;
     });
