@@ -41,3 +41,6 @@
 /* the Key people heading: a thin light grey rule, sitting a little closer to the words */
 .pr-rbox > .pr-keyh, .pl-sec:has(> .pr-rbox) > .pl-sh { border-bottom: 1px solid #dcdcdc; padding-bottom: 6px; }
 .pr-rbox .pr-logo { height: 16px; width: auto; max-width: 110px; object-fit: contain; vertical-align: -3px; }
+/* People from a previous administration: a dotted grey circle instead of the coverage ring */
+.pr-former .pr-ring { background: none; padding: 0; border: 3px dotted #8a8a8a; }
+.pr-former .pr-rc { background: #8a8a8a; }

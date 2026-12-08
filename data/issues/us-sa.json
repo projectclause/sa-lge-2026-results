@@ -65,6 +65,24 @@
    "role": "Prime Minister of Israel",
    "short": "Israel PM",
    "img": "assets/issues/benjamin-netanyahu.webp"
+  },
+  {
+   "k": "biden",
+   "n": "Joe Biden",
+   "role": "Former President of the United States (2021–2025)",
+   "short": "Former President",
+   "img": "assets/issues/joe-biden.webp",
+   "former": true,
+   "none": "previous administration"
+  },
+  {
+   "k": "harris",
+   "n": "Kamala Harris",
+   "role": "Former Vice President of the United States (2021–2025)",
+   "short": "Former VP",
+   "img": "assets/issues/kamala-harris.webp",
+   "former": true,
+   "none": "previous administration"
   }
  ],
  "reports": [

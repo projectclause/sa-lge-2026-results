@@ -1,7 +1,8 @@
 // Key people, shared by the Presidency, SA at WEF, Mayors Tracker and city pages: a swipeable row of faces (the red ring
 // is each person's share of the reports, the bubble their count) and, under it, a panel for the person picked (the one with
 // the latest story to start): photo, name, role, report count and their three latest reports, with the rest behind "Show more".
-// PRail(list, o) returns the HTML. Each person: { k, n, img, bg, info, role, short, meta, rs, ini }.
+// PRail(list, o) returns the HTML. Each person: { k, n, img, bg, info, role, short, meta, rs, ini, former }.
+// former: true draws a dotted grey circle instead of the coverage ring, for people from a previous administration.
 // o: { title, note, list(rs) -> <ul> HTML, when(rs) -> "5 hours ago", unit, sel }
 (function () {
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -26,8 +27,8 @@
     const sur = (x) => esc(x.surname || (/^to be named$/i.test(x.n) ? "To be named" : String(x.n).split(" ").slice(-1)[0]));
     const reps = (rs) => (rs.length > 4 ? `${o.list(rs.slice(0, 3))}<details class="pr-more"><summary><span class="pr-more-o">Show ${rs.length - 3} more ${unit}s</span><span class="pr-more-c">Show fewer</span></summary>${o.list(rs.slice(3))}</details>` : o.list(rs));
     const line = (x, rs) => (rs.length ? `${rs.length} ${unit}${rs.length === 1 ? "" : "s"}, latest ${esc(o.when(rs[0]))}` : x.none || `no ${unit}s yet`);
-    return `<div class="pr-rbox">${o.title ? `<h3 class="pl-sh pr-keyh">${o.title} <span class="pr-rnote">ring = share of coverage</span></h3>` : ""}${o.sub || ""}
-      <div class="pr-rail" role="tablist" aria-label="${esc(o.label || "Key people")}">${ps.map(({ x, rs }) => `<button type="button" role="tab" class="pr-ra" data-k="${esc(x.k)}" aria-selected="${x === sel.x}"><span class="pr-ring" style="--p:${Math.round(rs.length / max * 100)}%">${pic(x)}</span><span class="pr-rc">${rs.length}</span><b>${sur(x)}</b><small>${short(x)}</small></button>`).join("")}</div>
+    return `<div class="pr-rbox">${o.title ? `<h3 class="pl-sh pr-keyh">${o.title} <span class="pr-rnote">ring = share of coverage${ps.some((p) => p.x.former) ? " · dotted = previous administration" : ""}</span></h3>` : ""}${o.sub || ""}
+      <div class="pr-rail" role="tablist" aria-label="${esc(o.label || "Key people")}">${ps.map(({ x, rs }) => `<button type="button" role="tab" class="pr-ra${x.former ? " pr-former" : ""}" data-k="${esc(x.k)}" aria-selected="${x === sel.x}"><span class="pr-ring" style="--p:${Math.round(rs.length / max * 100)}%">${pic(x)}</span><span class="pr-rc">${rs.length}</span><b>${sur(x)}</b><small>${short(x)}</small></button>`).join("")}</div>
       ${ps.map(({ x, rs }) => `<div class="pr-pan" role="tabpanel" data-k="${esc(x.k)}"${x === sel.x ? "" : " hidden"}>${pic(x)}<div class="pr-panb"><h4>${esc(x.n)}${info(x)}</h4><p>${x.meta || ""}${esc(x.role || "")} · ${line(x, rs)}</p>${rs.length ? reps(rs) : ""}</div></div>`).join("")}</div>`;
   };
   document.addEventListener("click", (e) => {
