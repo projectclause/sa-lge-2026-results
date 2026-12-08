@@ -22,14 +22,19 @@
     .col > h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 4px; }
     .col > p { font-size: 13.5px; color: var(--muted); margin: 0 0 12px; min-height: 40px; }
     .card { background: #fff; border-radius: 22px; border: 1px solid var(--rule); overflow: hidden; }
+    /* LIVE line, as on the home page and trackers */
+    .live { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 18px 0 0; font-size: 17px; color: #c0272d; }
+    .live-b { background: #c0272d; color: #fff; font-weight: 800; font-size: 15px; letter-spacing: .06em; padding: 4px 9px; border-radius: 3px; }
+    .live-c { color: var(--muted2); font-size: 15px; }
+    .live-dot { font-style: normal; }
+    .live-c b { font-variant-numeric: tabular-nums; display: inline-block; min-width: 2ch; text-align: right; }
+    @media (max-width: 520px) { .live { gap: 2px 8px; font-size: 14px; } .live-b { font-size: 12px; padding: 3px 7px; } .live-c { font-size: 13px; flex-basis: 100%; } .live-c .live-dot { display: none; } }
     .c-head { display: flex; align-items: center; gap: 9px; padding: 16px 18px 0; }
     .c-head b { font-size: 16.5px; min-width: 0; line-height: 1.25; }
     .c-head > span:last-child { white-space: nowrap; }
     .c-head b a:hover { color: var(--red); }
     .c-head > span:last-child { margin-left: auto; font-size: 12.5px; color: var(--muted2); }
     .c-head .when-t.fresh { color: #c8102e; }
-    .live { width: 9px; height: 9px; border-radius: 50%; background: #1b8a3d; box-shadow: 0 0 0 4px #e5f3e8; flex: none; }
-    .live.q { background: #b9b9b9; box-shadow: 0 0 0 4px #f0f0f0; }
     .clbl { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted2); margin: 0 0 8px; display: flex; }
     .clbl small { margin-left: auto; letter-spacing: 0; text-transform: none; font-weight: 500; }
     /* key players: circles with the coverage ring */
@@ -154,6 +159,7 @@
     <div class="mh-tools"><button class="ib" data-search><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span> <kbd>/</kbd></button></div>
   </div></header>
   <main class="wrap">
+    <p class="live" data-files="data/presidency.json,data/gnu.json,data/issues/us-sa.json,data/mayors-tracker.json,data/sa-wef.json"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p>
     <div class="intro" id="intro"></div>
     <div class="grid" id="cols"><p class="meta">Loading…</p></div>
   </main>
@@ -161,6 +167,7 @@
   <script src="js/people-rail.js?v=20261209k"></script>
   <script src="js/beta-data.js?v=20261209b"></script>
   <script src="js/beta-search.js?v=20261208b"></script>
+  <script src="js/live.js?v=20261209b"></script>
   <script>
   (async () => {
     const D = await HomeData(); const { esc, day, ago } = HD;
