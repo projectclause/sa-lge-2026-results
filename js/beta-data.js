@@ -44,7 +44,7 @@
       }
       const d = ds[di++];
       const byId = Object.fromEntries((d.reports || []).map((r) => [r.id, r]));
-      const ppl = [d.president, d.deputy, d.minister, ...(d.team && Array.isArray(d.team) ? d.team : []), ...(d.people || []), ...(d.mayors || []), ...(d.team && Array.isArray(d.team.people) ? d.team.people.filter((p) => p.key) : [])].filter(Boolean);
+      const ppl = [d.president, d.deputy, d.minister, ...(d.team && Array.isArray(d.team) ? d.team : []), ...(d.people || []), ...(d.mayors || [])].filter(Boolean);
       ppl.forEach((p) => { if (!people[p.n]) people[p.n] = { ...p, rs: [], trackers: new Set() }; people[p.n]._keys = (people[p.n]._keys || {}); people[p.n]._keys[t.k] = p.k; if (!people[p.n].img && p.img) people[p.n].img = p.img; });
       const keyToName = Object.fromEntries(ppl.map((p) => [p.k, p.n]));
       (d.reports || []).forEach((r) => {

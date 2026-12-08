@@ -6,7 +6,8 @@
   "use strict";
   const el = document.querySelector(".live"); if (!el) return;
   const tEl = el.querySelector(".live-time"), nEl = el.querySelector(".live-n");
-  const FILES = ["data/wards-final-2026.json", "data/municipalities.geojson", "data/metro-pr-2026.json", "data/mayors-elected.json"];
+  // a page can name its own files to watch (data-files="a.json,b.json"); the Beta page watches the trackers
+  const FILES = el.dataset.files ? el.dataset.files.split(",") : ["data/wards-final-2026.json", "data/municipalities.geojson", "data/metro-pr-2026.json", "data/mayors-elected.json"];
   const FEEDS = document.querySelector(".pl") ? ["data/coalition-feed.json", "data/coalition-auto.json", "data/youtube-tv.json", "data/coalition-replies.json"] : [];
   const stamp = () => {
     const d = new Date();
