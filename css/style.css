@@ -426,6 +426,7 @@ button.rs-council { cursor: pointer; font: inherit; color: inherit; }
 .live { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 8px 0 0; font-size: 17px; color: #c0272d; }
 .live-b { background: #c0272d; color: #fff; font-weight: 800; font-size: 15px; letter-spacing: .06em; padding: 4px 9px; border-radius: 3px; }
 .live-c { color: var(--muted2); font-size: 15px; }
+.live-dot { font-style: normal; }
 .live-c b { font-variant-numeric: tabular-nums; display: inline-block; min-width: 2ch; text-align: right; }
 .rs-top { align-items: flex-start; }
 
@@ -875,6 +876,9 @@ body.has-ask { padding-bottom: 96px; }
   .live { gap: 2px 8px; font-size: 14px; }
   .live-b { font-size: 12px; padding: 3px 7px; }
   .live-c { font-size: 13px; }
+  /* on phones the countdown takes its own line, without a stray dot */
+  .live-c { flex-basis: 100%; }
+  .live-c .live-dot { display: none; }
 }
 
 /* "Signup to Preamble" prompt */
