@@ -53,7 +53,7 @@ const OLOGO_MT = {"702": "702", "BD": "businessday", "Business Day": "businessda
       // the metro mayors and the mayor's team: the shared row of faces with a profile panel (js/people-rail.js)
       const when = (r) => { const t = r.t || r.d; return t.length > 10 ? agoT(t) : ago(t); };
       const people = window.PRail((D.mayors || []).map((x) => ({ ...x, role: x.role + (x.party ? ` · ${x.party}` : ""), short: x.role.replace(/^Mayor of /, ""), rs: reps.filter((r) => (r.who || []).includes(x.k)) })), { title: "The metro mayors", list: cov, when, label: "The metro mayors" });
-      const team = D.team && (D.team.people || []).length ? window.PRail(D.team.people.map((x, i) => ({ ...x, k: x.k || "t" + i, role: x.role + (x.party ? ` · ${x.party}` : ""), short: x.role.replace(/^MMC for /, "").split(" and ")[0], rs: (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) })) })),
+      const team = D.team && (D.team.people || []).length ? window.PRail(D.team.people.map((x, i) => ({ ...x, k: x.k || "t" + i, role: x.role + (x.party ? ` · ${x.party}` : ""), short: x.short || x.role.replace(/^MMC for /, "").split(" and ")[0], rs: (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) })) })),
         { title: esc(D.team.title), sub: `<p class="pl-gsub">${new Set(D.team.people.flatMap((x) => (x.arts || []).map((r) => r.h))).size} articles in the past 30 days${D.team.note ? ` · ${esc(D.team.note)}` : ""}</p>`, list: cov, when, unit: "article", label: D.team.title }) : "";
       const former = "" && (D.former || []).length ? `<h3 class="pl-sh pr-keyh">Former presidents</h3><div class="pr-people pr-former">${D.former.map((x) => {
         const arts = (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) }));
