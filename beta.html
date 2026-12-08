@@ -54,12 +54,8 @@
     .voices { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 4px; }
     .voices::-webkit-scrollbar { display: none; }
     .vc { flex: none; width: 70px; text-align: center; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; color: inherit; }
-    /* people covering the story: a warm tint behind the photo; multiply turns the photo's white background into the tint */
-    :root { --vbg: #faf6e9; }
-    .sqw { display: inline-block; border-radius: 14px; background: var(--vbg); line-height: 0; flex: none; }
-    .sqw .sq { background: transparent; mix-blend-mode: multiply; border-color: #e3dcc6; }
-    i.sq { background: var(--vbg); border-color: #e3dcc6; }
-    .mini .sqw { border-radius: 10px; } .row .sqw { border-radius: 9px; }
+    /* people covering the story: a cream background behind the section; the photos themselves are untouched */
+    .pad.covering { background: #f7efd6; }
     .vc .sqw { display: block; width: max-content; margin: 0 auto; }
     .vc .sq { margin: 0 auto; }
     .vc[aria-pressed="true"] .sq { outline: 2px solid var(--text); outline-offset: 2px; }
@@ -194,7 +190,7 @@
       <div class="pad"><p class="clbl">Important people in this story</p><div class="players">${M.ppl.map((p, i) => `<button class="pl" data-p="${i}" aria-pressed="${i === 0}">${ring(p, M.max, "", true)}<b>${esc(sur(p))}${plog(p)}</b><small>${esc(p.short || (p.role || "").split(" of ")[0])}</small></button>`).join("")}</div>
         <div class="slot" style="margin-top:10px">${M.ppl[0] ? pickP(M.ppl[0], M.max) : ""}</div></div>
       <div class="pad hr">${storyBox(M)}${M.watch ? `<div style="margin-top:12px">${watchBox(M)}</div>` : ""}</div>
-      <div class="pad hr"><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b></button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
+      <div class="pad hr covering"><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b></button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
       <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span>Open tracker →</span></a></article>`;
 
     // B: story first, faces as a compact strip underneath, the latest voice quoted
