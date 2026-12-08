@@ -54,6 +54,13 @@
     .voices { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 4px; }
     .voices::-webkit-scrollbar { display: none; }
     .vc { flex: none; width: 70px; text-align: center; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; color: inherit; }
+    /* people covering the story: a warm tint behind the photo; multiply turns the photo's white background into the tint */
+    :root { --vbg: #faf6e9; }
+    .sqw { display: inline-block; border-radius: 14px; background: var(--vbg); line-height: 0; flex: none; }
+    .sqw .sq { background: transparent; mix-blend-mode: multiply; border-color: #e3dcc6; }
+    i.sq { background: var(--vbg); border-color: #e3dcc6; }
+    .mini .sqw { border-radius: 10px; } .row .sqw { border-radius: 9px; }
+    .vc .sqw { display: block; width: max-content; margin: 0 auto; }
     .vc .sq { margin: 0 auto; }
     .vc[aria-pressed="true"] .sq { outline: 2px solid var(--text); outline-offset: 2px; }
     .vc b { display: block; font-size: 12px; margin-top: 6px; line-height: 1.2; }
@@ -174,7 +181,7 @@
     const PARTY = {}; D.trackers.forEach((t) => (t.people || []).forEach((x) => { if (x.party && !PARTY[x.n]) PARTY[x.n] = x.party; }));
     const plog = (p) => { const pt = p.party || PARTY[p.n]; return pt && PFILE[pt] ? `<img class="plogo" src="assets/logos-sm/${PFILE[pt]}.png" alt="${esc(pt)}" title="${esc(pt)}">` : ""; };
     const ring = (p, max, cls = "", count) => `<span class="ring${p.former ? " former" : ""} ${cls}" style="--p:${Math.round(p.rs.length / max * 100)}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i>${ini(p.n)}</i>`}${count ? `<span class="n"${p.former ? ' style="background:#8a8a8a"' : ""}>${p.rs.length}</span>` : ""}</span>`;
-    const square = (v) => v.img ? `<img class="sq" src="${esc(v.img)}" alt="">` : `<i class="sq">${ini(v.n)}</i>`;
+    const square = (v) => v.img ? `<span class="sqw"><img class="sq" src="${esc(v.img)}" alt=""></span>` : `<i class="sq">${ini(v.n)}</i>`;
     const head = (M) => `<div class="c-head"><span class="live${M.live ? "" : " q"}"></span><b><a href="${esc(M.t.url)}">${esc(M.t.name)}</a></b><span>${M.live ? "Active today" : "Quiet · " + ago(M.s.last, D.today)}</span></div>`;
     const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
