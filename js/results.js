@@ -62,8 +62,8 @@ window.INITIALS = (id) => String(id).split(/\s+/).filter((w) => !/^(of|the|for|a
   });
   window.SHARE.panel = natShare;
   // breaking news: when set, this headline leads the home page whichever council is showing
-  // 8 December: the EFF reverses its Ekurhuleni walkout; Mashaba’s 100-day plan
-  const COMMITTEES = ["EFF’s MMC stays in Ekurhuleni", "a day after the party pulled her out", "The EFF has reversed its decision and confirmed Dineo Matsi will stay on as an Ekurhuleni MMC, EWN reports, and says coalition talks with its partners continue. In Johannesburg, Herman Mashaba has cut 71 political posts, KAYA 959 reports, as Businessfront reports the city has only eight days of cash."];
+  // 9 December: Mashaba’s 100-day plan meets a R220bn hole; the EFF digs in over Tshwane’s finances
+  const COMMITTEES = ["Mashaba’s 100-day plan meets a R220bn hole", "as the EFF digs in over Tshwane’s finances", "Daily Maverick reports Herman Mashaba’s 100-day plan faces a R220bn hole in Johannesburg, where he has cut 71 political posts to save R28.4m, IOL reports. In Tshwane, the EFF is digging in over control of the city’s R56-billion finances, EWN reports, and wants its coalition partners back at the negotiating table."];
   let BREAKING = COMMITTEES;
   // when Mashaba is confirmed elected (js/elected.js), "Mashaba Makes History" leads the home page
   let JHB_NOW = null;
