@@ -1,0 +1,622 @@
+{
+ "note": "US–SA Relations (preview): reporting on relations between the United States and South Africa. Headlines are each outlet’s own; summaries Preamble’s.",
+ "updated": "2026-12-08",
+ "page": {
+  "key": "us-sa",
+  "title": "US–SA Relations",
+  "peopleTitle": "Key players",
+  "info": "Preamble’s US–SA Relations tracker gathers reporting on relations between the United States and South Africa from established news outlets in South Africa and around the world. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble."
+ },
+ "people": [
+  {
+   "k": "trump",
+   "n": "Donald Trump",
+   "role": "President of the United States",
+   "short": "US President"
+  },
+  {
+   "k": "cyril",
+   "n": "Cyril Ramaphosa",
+   "role": "President of South Africa",
+   "short": "President",
+   "img": "assets/presidency/cyril-ramaphosa.webp"
+  },
+  {
+   "k": "meyer",
+   "n": "Roelf Meyer",
+   "role": "South Africa’s Ambassador to the US",
+   "short": "SA envoy to US"
+  },
+  {
+   "k": "bozell",
+   "n": "L. Brent Bozell III",
+   "role": "US Ambassador to South Africa",
+   "short": "US envoy to SA",
+   "surname": "Bozell"
+  },
+  {
+   "k": "brigety",
+   "n": "Reuben E. Brigety II",
+   "role": "Former US Ambassador to South Africa (2022–2025)",
+   "short": "Former US envoy",
+   "surname": "Brigety",
+   "img": "assets/issues/reuben-brigety.webp"
+  },
+  {
+   "k": "tau",
+   "n": "Parks Tau",
+   "role": "Minister of Trade, Industry and Competition",
+   "short": "Trade",
+   "img": "assets/gnu/tau.webp"
+  },
+  {
+   "k": "lamola",
+   "n": "Ronald Lamola",
+   "role": "Minister of International Relations",
+   "short": "Intl Relations",
+   "img": "assets/gnu/lamola.webp"
+  },
+  {
+   "k": "bibi",
+   "n": "Benjamin Netanyahu",
+   "role": "Prime Minister of Israel",
+   "short": "Israel PM"
+  }
+ ],
+ "reports": [
+  {
+   "id": "u1",
+   "d": "2026-12-07",
+   "scope": "International",
+   "src": "AP",
+   "logo": "ap",
+   "h": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
+   "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43",
+   "who": [
+    "trump",
+    "cyril"
+   ]
+  },
+  {
+   "id": "u2",
+   "d": "2026-12-07",
+   "scope": "International",
+   "src": "Quartz",
+   "logo": null,
+   "h": "Trump administration bars South Africa’s president from G20 summit",
+   "url": "https://qz.com/trump-administration-barred-south-africa-g20-summit-120726",
+   "who": [
+    "trump",
+    "cyril"
+   ]
+  },
+  {
+   "id": "u3",
+   "d": "2026-12-07",
+   "scope": "International",
+   "src": "The Times of India",
+   "logo": null,
+   "h": "From white farmer genocide claims to Hamas: Why Trump wants South Africa out of G20",
+   "url": "https://timesofindia.indiatimes.com/world/us/from-white-farmer-genocide-claims-to-hamas-why-trump-wants-south-africa-out-of-g20/articleshow/136518565.cms",
+   "who": [
+    "trump",
+    "cyril"
+   ]
+  },
+  {
+   "id": "u4",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "US sends SA an AGOA letter of demand",
+   "url": "https://www.news24.com/business/economy/us-sends-sa-an-agoa-letter-of-demand-20261208-0547",
+   "who": [
+    "tau"
+   ]
+  },
+  {
+   "id": "u5",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "Moneyweb",
+   "logo": null,
+   "h": "SA reviews new US demands as duty-free access nears end",
+   "url": "https://www.moneyweb.co.za/news/south-africa/sa-reviews-new-us-demands-as-duty-free-access-nears-end/",
+   "who": [
+    "tau"
+   ]
+  },
+  {
+   "id": "u6",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "SAPeople",
+   "logo": null,
+   "h": "South Africa faces new United States demands with 24 days left on AGOA",
+   "url": "https://www.sapeople.com/news/south-africa-new-united-states-demands-24-days-left-on-agoa-parks-tau/",
+   "who": [
+    "tau",
+    "trump",
+    "cyril"
+   ]
+  },
+  {
+   "id": "u7",
+   "d": "2026-12-08",
+   "scope": "International",
+   "src": "ThePrint",
+   "logo": null,
+   "h": "US exclusion of South Africa undermines G20’s founding principles: Envoy Sooklal",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUTBGcFBwOG92MWpleV9WOXU1dmVYV05JbzY2dzE3Y01oZ3g0RU1NdDVtaG52TmNxNEtOUHBESTJ5ZUNOVk5wQ0pfaEc2QkpDMC04cmRtSzB6MkZEZkd1S1BBc3BnUl9UM2RzX2ZQbmNnQzlXRzhhaDR2OWFTaUFuZWNBMG9HVmxOenNCOTQyVFNQNEZHX3lraEJnMjJvOVpmOXlMM3VoM05FdWlFeGdIRGdfVU10RkZw0gG4AUFVX3lxTE5RMEZwUHA4b3YxamV5X1Y5dTV2ZVhXTklvNjZ3MTdjTWhneDRFTU10NW1obnZOY3E0S05QcERJMnllQ05WTnBDSl9oRzZCSkMwLThyZG1LMHoyRkRmR3VLUEFzcGdSX1QzZHNfZlBuY2dDOVdHOGFoNHY5YVNpQW5lY0Ewb0dWbE56c0I5NDJUU1A0RkdfeWtoQmcyMm85WmY5eUwzdWgzTkV1aUV4Z0hEZ19VTXRGRnA?oc=5",
+   "who": []
+  },
+  {
+   "id": "u8",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "logo": "briefly",
+   "h": "Only member excluded: SA vows to attend next G20 summit",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXk5UllmcWhVc3RieUZLXzE2OUtmblppbjZuU0ZRNE5Oa3B2Nkw2Q3k2VVNmOGVIX19EbkQ1bUhNU3U5dFE4RkhjWG5kNjNMSzY2VnZBRE5EbUxIOWZXOVBSUmtkZ2NfRWFxdDNNYjJmNnpSM0hqT0drUkh6RldaQ05qMHJfaFRQWllsQ1FiaDAxY05pT1MtR05NN1EyNE43TjZoQQ?oc=5",
+   "who": []
+  },
+  {
+   "id": "u9",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "newsday.co.za",
+   "logo": null,
+   "h": "Donald Trump did not take Cyril Ramaphosa’s call and they have not spoken since the fateful White House visit",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYkhyQ3llNkdLc2o0eXJad1dwcnZfM2xmNXFNX0NMTlRTQzFkZ3I1TXRhT2xTdXNPZFAyUXppUWswZ1ZvQnZTTklXS1dEWHVLQ1ExdUxnSVM5aEs4TTROR3NLQWZLVXc2M00wZWZ3V0I1Vm1jbDJ3ckhoWmtXUXB5UTMwbHFXcnVsa2RWWkVWX1FmeldodDEtbnltREN0dU9VLTVhdjUtaE90cENDTkJQXzRtQ3I4UTlwdUtmX28wTG4xWTNWa3hibENyV29tbFUwMVBfdFAyVzVELUxmcm9rYXVhZUE?oc=5",
+   "who": [
+    "trump",
+    "cyril"
+   ]
+  },
+  {
+   "id": "u10",
+   "d": "2026-12-07",
+   "scope": "International",
+   "src": "PBS",
+   "logo": null,
+   "h": "U.S. aid cuts threaten HIV treatment and research in South Africa",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcjlOTFBRMkZHbHhIamNKQ2RoSVVpR0N0dWYtVk1VWGFIYnpxWThpcXFOc1VnZVZDU1NWbl9oZi1nb0F2aGNuaHZaTVRjenFjNktGYnVQOTY5RzRONkN1VjBiY19UZmRfdk5DQUtmQTRnWEZyblFvNU56d1BQQnhqcHRBQ2p0WnlRaXVFbUlWWUZZVkUweS16ZmFzdXNoTFE?oc=5",
+   "who": []
+  },
+  {
+   "id": "u11",
+   "d": "2026-11-29",
+   "scope": "International",
+   "src": "The New York Times",
+   "logo": null,
+   "h": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTEwNk40TkQzU3dQZU5KdXBPbkhxcG10QTRMaDhoQWVnbkVfNld6SzM5cC03cFJjNEZWR1hyb0NXUnUyaFUtNWhWYTB3cV9nRndrOEc2VmsxbUNSLXRZMmlmMzNDX0luWkxjQzNEazRNMkJzVE14WnYzVlpXVVV0QzUxT1R6RkU?oc=5",
+   "who": [
+    "trump"
+   ]
+  },
+  {
+   "id": "u12",
+   "d": "2026-11-27",
+   "scope": "International",
+   "src": "Dallas News",
+   "logo": null,
+   "h": "Texas continues to lead the U.S. in resettling white South African refugees",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnB6akRWVFVFRlBPSzdzenFraGRGOTlsVkNSdmppSWN2aVk5UmZmTjI2Yk9KSXhrclVhcFhmcFBnUWZlNDNGZjRmMTlwblhhdnFVMUFvaHdMUmo4UXN3SjVtbkpUbDdacDFWN2RmUXFwdWtIXzYwWU0xN0pEMG4wdXktOFMtUGRWbGRQNWlnam4wM0FvenFPeVB1dGhIVVNoV21MRWtn?oc=5",
+   "who": []
+  },
+  {
+   "id": "u13",
+   "d": "2026-11-24",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "‘Not really holding any hope’ for saving AGOA: SA is turning to new markets, says Ramaphosa",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQejN4bV9FYUw4RDJWXzJTNE82QkktV3ZfVE9LVWxLTTJFQW9hMlJodFFseTFyLU9FZTVlODJTUDZHUUV6di1mY1k1T1ktZUhnVk5kX1JCdVV2Q2l1SlZVXzdzajNkaW90RHEwbnNMSk41SHQtZ2xxUXhzUU5CbDcybGl6TzR4bUhLcU5SOWtmWFQzeXVtNGxYNnZIY2NSYmh0aXJwTE5XXzBGMU5CUDJZMUlaSU1rWGw2SmsyQVU0WVBycGFJT3djUDk3UjdHdw?oc=5",
+   "who": [
+    "cyril"
+   ]
+  },
+  {
+   "id": "u14",
+   "d": "2026-11-27",
+   "scope": "International",
+   "src": "Bloomberg",
+   "logo": "bloomberg",
+   "h": "S. Africa Open to Talks to Reset Relations With a Hostile US",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNzBVX21OUHl1MVNrUFp5UXYtUERrS3JzU040Vi1zZkhIaDhicnRoMjc1ZFp4WVZtcENKS053c1RjbXpiV25QRzJqV2hZNkV4b0hfQmNqQjZiekpLaElPRmh6U0pIRXhLcUNFQ2Frb1g4bnlzUWplT1VKUDVQZGwwSVNKeV9OQVNiVXNxQl9rdV9nTUpnem1ITGFQdEJnbFVGa0l1ZmJ1YnliYkpnU21MU2JNMnM?oc=5",
+   "who": []
+  },
+  {
+   "id": "u15",
+   "d": "2026-12-08",
+   "scope": "International",
+   "src": "Al Jazeera",
+   "logo": "aljazeera",
+   "h": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRWNLeTV5bDF4QUhSYmNQS0I1ZUFObWNIT25VeU9EYnhLS1k2U0Y4QzhoaVdJUEUxYjVUa0RSWDg2TWRhS2FEN1ZXX3kxYllzNFNIZEN3TVRKc2tkZWhCY0FYc2QwMWdOSUM5MWZabmJsUzJBdnppRDFOdlMtMzNiLVhST0pxRGFILUhFMnIyS1hJVE50QlU0c0diZUF4WUxx0gGmAUFVX3lxTE5wUVY4SERXdGxSVURrSWlKQ2d1OUxaY2RiZ29fVHlKNmcwdXBXUWR3WkVpS2RuSUNKdGt4bW1fdkFrSkwwZFdnbHRzNURYUGZYWnNrRldicmdvSElwbGpuajBna2RXTHl4WVpxdG1YRWdFYUdDanlTekpSb2E5WTNOSEJSTUZXbGxaTjZKUXNnbWRLQTNPUjd5UjFwaU9ZTTUxX2txZFE?oc=5",
+   "who": [
+    "trump"
+   ]
+  },
+  {
+   "id": "u16",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "Mail & Guardian",
+   "logo": "mailguardian",
+   "h": "Lamola calls for unhindered aid to Gaza and Sudan",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbUpaNnNVdHdneHRLM2hkbHFScnJIem1SR01YYUVlbHNYa29KcE5nOUtBSjJISml5UlM5TlFOMkpUaVFhRkdpelE1NjlIOHlhc0h0aDg2b1pIUmxsZkcxMktmMTFWVkRfdGRKZHN3X0h5V3B0SFc5d0tFSENfNHByajdDdDNLZDE4bE1IVm4wUGw?oc=5",
+   "who": [
+    "lamola"
+   ]
+  },
+  {
+   "id": "u17",
+   "d": "2026-10-21",
+   "scope": "International",
+   "src": "Semafor",
+   "logo": "semafor",
+   "h": "Washington won’t say what it wants on AGOA, says South Africa ambassador",
+   "url": "https://www.semafor.com/article/10/21/2026/washington-wont-say-what-it-wants-on-agoa-says-south-africa-ambassador",
+   "who": [
+    "meyer"
+   ]
+  },
+  {
+   "id": "u18",
+   "d": "2026-10-27",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "logo": "dailymaverick",
+   "h": "SA has moved on from Trump’s G20 summit snub, says Ambassador Roelf Meyer",
+   "url": "https://www.dailymaverick.co.za/article/2026-10-26-sa-has-moved-on-from-trumps-g20-summit-snub-says-ambassador-roelf-meyer",
+   "who": [
+    "meyer",
+    "trump"
+   ]
+  },
+  {
+   "id": "u19",
+   "d": "2026-10-27",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "It matters that we keep good relations with US, says Roelf Meyer",
+   "url": "https://iol.co.za/the-star/news/2026-10-27-it-matters-that-we-keep-good-relations-with-us-says-roelf-meyer/",
+   "who": [
+    "meyer"
+   ]
+  },
+  {
+   "id": "u20",
+   "d": "2026-11-18",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "US ambassador visits AfriForum safety hub amid rural crime debate",
+   "url": "https://www.citizen.co.za/news/us-ambassador-visits-afriforum-safety-hub-amid-rural-crime-debate/",
+   "who": [
+    "bozell"
+   ]
+  },
+  {
+   "id": "u21",
+   "d": "2026-10-04",
+   "scope": "International",
+   "src": "Fox News",
+   "logo": null,
+   "h": "Trump envoy blasts South Africa over hateful ‘kill’ chant, says country is drifting toward US foes",
+   "url": "https://www.foxnews.com/world/exclusive-trump-envoy-blasts-south-africa-over-hateful-kill-chant-says-country-drifting-toward-us-foes",
+   "who": [
+    "bozell",
+    "cyril",
+    "trump"
+   ]
+  },
+  {
+   "id": "u22",
+   "d": "2026-10-22",
+   "scope": "South Africa",
+   "src": "The Herald",
+   "logo": null,
+   "h": "Policy hurdles, non-alignment question cloud US-SA investment, Bozell warns",
+   "url": "https://theherald.co.za/politics/2026-10-22-policy-hurdles-non-alignment-question-cloud-us-sa-investment-bozell-warns/",
+   "who": [
+    "bozell"
+   ]
+  },
+  {
+   "id": "u24",
+   "d": "2025-05-30",
+   "scope": "International",
+   "src": "Council on Foreign Relations",
+   "logo": null,
+   "h": "The United States and South Africa, With Reuben Brigety",
+   "url": "https://www.cfr.org/podcasts/presidents-inbox/united-states-and-south-africa-reuben-brigety",
+   "who": [
+    "brigety",
+    "trump",
+    "cyril"
+   ]
+  },
+  {
+   "id": "u25",
+   "d": "2025-02-07",
+   "scope": "South Africa",
+   "src": "The Africa Report",
+   "logo": "theafricareport",
+   "h": "Reuben Brigety, ex-ambassador to South Africa, launches advisory firm: ‘The growth is in Africa’",
+   "url": "https://www.theafricareport.com/376075/reuben-brigety-ex-ambassador-to-south-africa-launches-advisory-firm-the-growth-is-in-africa/",
+   "who": [
+    "brigety"
+   ]
+  },
+  {
+   "id": "u26",
+   "d": "2026-04-08",
+   "scope": "South Africa",
+   "src": "Polity",
+   "logo": null,
+   "h": "South Africa accredits new US envoy amid tensions with Trump",
+   "url": "https://www.polity.org.za/article/south-africa-accredits-new-us-envoy-amid-tensions-with-trump-2026-04-08",
+   "who": [
+    "bozell",
+    "brigety",
+    "cyril"
+   ]
+  },
+  {
+   "id": "u27",
+   "d": "2026-10-29",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "Pretoria urges US talks as Agoa decision looms",
+   "url": "https://iol.co.za/pretoria-news/news/2026-10-29-pretoria-urges-us-talks-as-agoa-decision-looms/",
+   "who": [
+    "meyer",
+    "cyril"
+   ]
+  },
+  {
+   "id": "u28",
+   "d": "2026-12-03",
+   "scope": "South Africa",
+   "src": "SA Jewish Report",
+   "logo": null,
+   "h": "Odds against an improvement in SA-Israel relations",
+   "url": "https://www.sajr.co.za/odds-against-an-improvement-in-sa-israel-relations/",
+   "who": [
+    "bibi",
+    "lamola"
+   ]
+  },
+  {
+   "id": "u29",
+   "d": "2026-11-29",
+   "scope": "International",
+   "src": "JTA",
+   "logo": null,
+   "h": "Israel should be concerned by the ICJ’s genocide ruling on Myanmar, experts say",
+   "url": "https://www.jta.org/2026/11/29/global/israel-should-be-concerned-by-the-icjs-genocide-ruling-on-myanmar-experts-say",
+   "who": []
+  },
+  {
+   "id": "u30",
+   "d": "2026-10-28",
+   "scope": "International",
+   "src": "Middle East Eye",
+   "logo": null,
+   "h": "What happens to Netanyahu’s ICC warrant if he leaves office?",
+   "url": "https://www.middleeasteye.net/news/what-happens-netanyahus-icc-arrest-warrant-after-elections",
+   "who": [
+    "bibi"
+   ]
+  },
+  {
+   "id": "u31",
+   "d": "2026-10-20",
+   "scope": "South Africa",
+   "src": "Mail & Guardian",
+   "logo": "mailguardian",
+   "h": "Pillay demands genocide trial for Netanyahu",
+   "url": "https://mg.co.za/news/south-africa/2026-10-20-pillay-demands-genocide-trial-for-netanyahu/",
+   "who": [
+    "bibi"
+   ]
+  },
+  {
+   "id": "u32",
+   "d": "2026-10-12",
+   "scope": "South Africa",
+   "src": "Mail & Guardian",
+   "logo": "mailguardian",
+   "h": "SA condemns ICC sanctions as Trump and Israel attack Pillay",
+   "url": "https://mg.co.za/news/south-africa/2026-10-12-sa-condemns-icc-sanctions-as-trump-and-israel-attack-pillay/",
+   "who": [
+    "trump",
+    "bibi"
+   ]
+  },
+  {
+   "id": "u33",
+   "d": "2026-09-24",
+   "scope": "International",
+   "src": "TIME",
+   "logo": null,
+   "h": "Netanyahu Dismisses Gaza Genocide Allegations as Dozens of U.N. Delegates Walk Out",
+   "url": "https://time.com/article/2026/09/24/netanyahu-dismisses-gaza-genocide-allegations-as-dozens-of-u-n-delegates-walk-out/",
+   "who": [
+    "bibi"
+   ]
+  },
+  {
+   "id": "u34",
+   "d": "2026-03-17",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "US intervention escalates SA’s genocide case against Israel",
+   "url": "https://www.citizen.co.za/news/south-africa/politics/us-intervention-escalates-sas-genocide-case-against-israel/",
+   "who": []
+  },
+  {
+   "id": "u35",
+   "d": "2026-03-13",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "US intervenes in SA case against Israel, says Gaza war is not genocide",
+   "url": "https://www.news24.com/politics/us-intervenes-in-sa-case-against-israel-says-gaza-war-is-not-genocide-20260313-1186",
+   "who": []
+  },
+  {
+   "id": "u36",
+   "d": "2026-03-13",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "logo": "dailymaverick",
+   "h": "US intervenes to defend Israel in SA’s genocide case at the ICJ",
+   "url": "https://www.dailymaverick.co.za/article/2026-03-13-pressure-mounts-as-netherlands-iceland-intervene-in-sas-genocide-case-against-israel/",
+   "who": []
+  }
+ ],
+ "stories": [
+  {
+   "id": "g20",
+   "cat": "G20",
+   "h": "The US bars Ramaphosa from next week’s G20 summit in Miami",
+   "dek": "The Trump administration has barred President Cyril Ramaphosa and other South African officials from the G20 leaders’ summit in Florida on 14 and 15 December, AP reports, excluding the bloc’s only African member. Kenya and Nigeria are the only African countries invited, Quartz reports.",
+   "brief": [
+    "AP reports the decision stems from a falling-out since Donald Trump returned to office, including a baseless US claim that South Africa is allowing a genocide against white farmers",
+    "The Times of India reports the two countries have also clashed over South Africa’s case at the International Court of Justice accusing Israel of genocide in Gaza, which Israel denies",
+    "South Africa’s envoy Sooklal says the exclusion undermines the G20’s founding principles, ThePrint reports, and Briefly News that South Africa vows to attend the next summit",
+    "newsday.co.za reports Trump did not take a call from Ramaphosa and the two have not spoken since the White House visit",
+    "Al Jazeera lists who is not on Trump’s G20 invite list"
+   ],
+   "r": [
+    "u1",
+    "u2",
+    "u3",
+    "u15",
+    "u7",
+    "u8",
+    "u9"
+   ]
+  },
+  {
+   "id": "agoa",
+   "cat": "Trade",
+   "h": "The US sends South Africa a letter of demands with 24 days left on AGOA",
+   "dek": "South Africa has received a US letter on its eligibility for duty-free access under AGOA, which ends on 1 January, and is reviewing it, Trade Minister Parks Tau said, News24 and Moneyweb report. “We have made concessions,” he said.",
+   "brief": [
+    "News24 and Moneyweb report Pretoria has offered concessions on US access to its poultry and pork markets, and is consulting industry and labour",
+    "SAPeople reports South Africa has 24 days to respond before its AGOA benefits expire on 1 January 2027",
+    "In November, Ramaphosa said he was “not really holding any hope” of saving AGOA and that South Africa is turning to new markets, News24 reported"
+   ],
+   "r": [
+    "u4",
+    "u5",
+    "u6",
+    "u13"
+   ]
+  },
+  {
+   "id": "envoys",
+   "cat": "Diplomacy",
+   "h": "Bozell tours AfriForum’s safety hub and says more must be done on rural crime",
+   "dek": "US Ambassador L. Brent Bozell III visited AfriForum’s Bloemfontein command centre on 16 November, The Citizen reports. In October he told Fox News that Pretoria had summoned him for a third time, and said three of the five US “asks” had been ignored.",
+   "brief": [
+    "The Citizen reports he met Free State Agriculture and farmers and wrote that “more must be done to address rural crime”",
+    "The Herald reports he said the US remains open to trade and investment, but that policy hurdles and the non-alignment question cloud it",
+    "Polity reports Ramaphosa accepted his credentials in April; he replaced Reuben Brigety, who resigned after Trump’s election victory"
+   ],
+   "r": [
+    "u20",
+    "u21",
+    "u22",
+    "u26"
+   ]
+  },
+  {
+   "id": "meyer",
+   "cat": "Diplomacy",
+   "h": "Roelf Meyer: “I have a job to do” to restore the relationship",
+   "dek": "South Africa’s ambassador in Washington, Roelf Meyer, says relations are strained and he will be “the messenger” to repair them, IOL reports. He told Semafor the US rejects Pretoria’s offers without saying what it wants instead.",
+   "brief": [
+    "Semafor quotes him: “It would have been more helpful if we could hear, ‘what is not good enough?’”",
+    "Daily Maverick reports he said South Africa has moved on from the G20 snub and is already talking to next year’s host, the UK",
+    "IOL reports he called for “direct dialogue” with Washington to break the stalemate"
+   ],
+   "r": [
+    "u19",
+    "u17",
+    "u18",
+    "u27"
+   ]
+  },
+  {
+   "id": "icj",
+   "cat": "Israel and the ICJ",
+   "h": "South Africa keeps its genocide case against Israel going, with the US on Israel’s side",
+   "dek": "South Africa is appointing a law firm to run its genocide case against Israel at the International Court of Justice for another three years, the SA Jewish Report reports. Its reply is due on 22 November 2027 and Israel’s on 22 May 2029, so a final judgment is years away, Middle East Eye reports. In March the US filed a declaration backing Israel, calling the allegations false, Daily Maverick reports.",
+   "brief": [
+    "AP reports Trump has called the case evidence of South Africa taking “aggressive positions towards the United States and its allies”; Israel denies the genocide allegation",
+    "At the UN General Assembly in September, Prime Minister Benjamin Netanyahu called the allegations “the biggest lie of the century”, TIME reports",
+    "Nobel laureate Navi Pillay has called for Netanyahu to stand trial for genocide, the Mail & Guardian reports; Netanyahu had criticised her after she won the Peace Prize",
+    "Middle East Eye reports the case is against the state, not any individual, so a change of prime minister would not affect it; the SA Jewish Report notes Gadi Eisenkot had until 6 December to form a new Israeli government",
+    "JTA reports experts say the ICJ’s genocide ruling against Myanmar could make it easier for South Africa to prove its case"
+   ],
+   "r": [
+    "u28",
+    "u29",
+    "u30",
+    "u31",
+    "u32",
+    "u33",
+    "u36",
+    "u35",
+    "u34",
+    "u3"
+   ]
+  },
+  {
+   "id": "refugees",
+   "cat": "Refugees",
+   "h": "Texas leads the US in resettling white South African refugees",
+   "dek": "Texas has resettled more white South African refugees than any other state, Dallas News reports, and The New York Times reports some say they are being mistaken for white nationalists.",
+   "brief": [],
+   "r": [
+    "u12",
+    "u11"
+   ]
+  },
+  {
+   "id": "aid",
+   "cat": "Aid",
+   "h": "US aid cuts threaten HIV treatment and research in South Africa",
+   "dek": "US aid cuts threaten HIV treatment and research in South Africa, PBS reports.",
+   "brief": [],
+   "r": [
+    "u10"
+   ]
+  },
+  {
+   "id": "brigety",
+   "cat": "Background",
+   "h": "Brigety: the Trump–Ramaphosa meeting was “an epic clash of both ideologies and instincts”",
+   "dek": "Former US Ambassador Reuben Brigety told the Council on Foreign Relations that the goodwill behind the relationship since 1994 is “now gone completely” under Trump.",
+   "brief": [
+    "The Africa Report recalls he accused the government in May 2023 of supplying weapons to Russia from the Lady R ship, which Pretoria denied"
+   ],
+   "r": [
+    "u24",
+    "u25"
+   ]
+  }
+ ],
+ "voices": [],
+ "voices_note": ""
+}
