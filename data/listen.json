@@ -7,6 +7,13 @@
       "chars": 1232,
       "at": "2026-11-29T09:00:44Z"
     },
+    "anc-kzn-coalition-record": {
+      "file": "audio/anc-kzn-coalition-record.mp3",
+      "sec": 50,
+      "hash": "5a1d0f614805",
+      "chars": 656,
+      "at": "2026-12-08T15:17:42Z"
+    },
     "anc-metros": {
       "file": "audio/anc-metros.mp3",
       "sec": 85,
@@ -142,10 +149,10 @@
     },
     "kzn-councils": {
       "file": "audio/kzn-councils.mp3",
-      "sec": 155,
-      "hash": "afad88aacba3",
-      "chars": 2139,
-      "at": "2026-12-08T07:32:10Z"
+      "sec": 169,
+      "hash": "179ced0bca21",
+      "chars": 2344,
+      "at": "2026-12-08T15:17:42Z"
     },
     "kzn-gnu-intact": {
       "file": "audio/kzn-gnu-intact.mp3",
@@ -153,6 +160,13 @@
       "hash": "fcaf93e31054",
       "chars": 852,
       "at": "2026-12-08T00:07:55Z"
+    },
+    "malema-eff-councillors": {
+      "file": "audio/malema-eff-councillors.mp3",
+      "sec": 63,
+      "hash": "12a0f6853e25",
+      "chars": 861,
+      "at": "2026-12-08T15:17:42Z"
     },
     "malema-rerun": {
       "file": "audio/malema-rerun.mp3",
@@ -240,7 +254,7 @@
     }
   },
   "month": "2026-12",
-  "used": 302340,
+  "used": 306201,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
