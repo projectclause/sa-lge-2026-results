@@ -27,6 +27,7 @@
     .c-head > span:last-child { white-space: nowrap; }
     .c-head b a:hover { color: var(--red); }
     .c-head > span:last-child { margin-left: auto; font-size: 12.5px; color: var(--muted2); }
+    .c-head .when-t.fresh { color: #c8102e; font-weight: 600; }
     .live { width: 9px; height: 9px; border-radius: 50%; background: #1b8a3d; box-shadow: 0 0 0 4px #e5f3e8; flex: none; }
     .live.q { background: #b9b9b9; box-shadow: 0 0 0 4px #f0f0f0; }
     .clbl { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted2); margin: 0 0 8px; display: flex; }
@@ -184,7 +185,20 @@
     const ring = (p, max, cls = "", count) => `<span class="ring${p.former ? " former" : ""} ${cls}" style="--p:${Math.round(p.rs.length / max * 100)}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i>${ini(p.n)}</i>`}${count ? `<span class="n"${p.former ? ' style="background:#8a8a8a"' : ""}>${p.rs.length}</span>` : ""}</span>`;
     const creamImg = (u) => "assets/journalists-cream/" + String(u).split("/").pop().replace(/\.[a-z]+$/i, "") + ".jpg";
     const square = (v) => v.img ? `<span class="sqw"><img class="sq cream" src="${esc(creamImg(v.img))}" alt="" onerror="this.onerror=null;this.classList.remove('cream');this.src='${esc(v.img)}'"></span>` : `<i class="sq">${ini(v.n)}</i>`;
-    const head = (M) => `<div class="c-head"><b><a href="${esc(M.t.url)}">${M.t.k === "gnu" ? `<span class="tl">${esc(M.t.name)}</span><span class="ts">${esc(M.t.short)}</span>` : esc(M.t.name)}</a></b><span>${M.live ? "Active today" : "Quiet · " + ago(M.s.last, D.today)}</span></div>`;
+    // how long ago the lead story's newest report was published: "42m ago", "5h ago", "yesterday", "4 days ago"
+    const whenAgo = (st) => {
+      const rs = (st && st.rs) || [];
+      const ts = rs.map((r) => r.t).filter(Boolean).sort().pop();
+      if (ts) {
+        const m = Math.max(0, Math.round((Date.now() - new Date(ts)) / 6e4));
+        if (m < 60) return { txt: `${Math.max(1, m)}m ago`, fresh: true };
+        if (m < 1440) return { txt: `${Math.round(m / 60)}h ago`, fresh: true };
+      }
+      const d = (ts ? ts.slice(0, 10) : "") || (st && st.last) || "";
+      const n = HD.days(d, new Date().toLocaleDateString("en-CA"));
+      return n <= 0 ? { txt: "Today", fresh: true } : { txt: n === 1 ? "Yesterday" : `${n} days ago`, fresh: false };
+    };
+    const head = (M) => `<div class="c-head"><b><a href="${esc(M.t.url)}">${M.t.k === "gnu" ? `<span class="tl">${esc(M.t.name)}</span><span class="ts">${esc(M.t.short)}</span>` : esc(M.t.name)}</a></b><span class="when-t${whenAgo(M.s).fresh ? " fresh" : ""}">${whenAgo(M.s).txt}</span></div>`;
     const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
     const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${plog(p)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${(k ? fresh(p.rs, k) : p.rs).slice(0, 2).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : '<p class="empty">Their latest reports are in a story already on this page.</p>')}</div>`;
