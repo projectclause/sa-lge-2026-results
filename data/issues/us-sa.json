@@ -12,7 +12,8 @@
    "k": "trump",
    "n": "Donald Trump",
    "role": "President of the United States",
-   "short": "US President"
+   "short": "US President",
+   "img": "assets/issues/donald-trump.webp"
   },
   {
    "k": "cyril",
@@ -25,14 +26,16 @@
    "k": "meyer",
    "n": "Roelf Meyer",
    "role": "South Africa’s Ambassador to the US",
-   "short": "SA envoy to US"
+   "short": "SA envoy to US",
+   "img": "assets/issues/roelf-meyer.webp"
   },
   {
    "k": "bozell",
    "n": "L. Brent Bozell III",
    "role": "US Ambassador to South Africa",
    "short": "US envoy to SA",
-   "surname": "Bozell"
+   "surname": "Bozell",
+   "img": "assets/issues/brent-bozell.webp"
   },
   {
    "k": "brigety",
@@ -40,7 +43,8 @@
    "role": "Former US Ambassador to South Africa (2022–2025)",
    "short": "Former US envoy",
    "surname": "Brigety",
-   "img": "assets/issues/reuben-brigety.webp"
+   "img": "assets/issues/reuben-brigety.webp",
+   "former": true
   },
   {
    "k": "tau",
@@ -60,7 +64,26 @@
    "k": "bibi",
    "n": "Benjamin Netanyahu",
    "role": "Prime Minister of Israel",
-   "short": "Israel PM"
+   "short": "Israel PM",
+   "img": "assets/issues/benjamin-netanyahu.webp"
+  },
+  {
+   "k": "biden",
+   "n": "Joe Biden",
+   "role": "Former President of the United States (2021–2025)",
+   "short": "Former President",
+   "img": "assets/issues/joe-biden.webp",
+   "former": true,
+   "none": "previous administration"
+  },
+  {
+   "k": "harris",
+   "n": "Kamala Harris",
+   "role": "Former Vice President of the United States (2021–2025)",
+   "short": "Former VP",
+   "img": "assets/issues/kamala-harris.webp",
+   "former": true,
+   "none": "previous administration"
   }
  ],
  "reports": [
