@@ -54,8 +54,8 @@
     .voices { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 4px; }
     .voices::-webkit-scrollbar { display: none; }
     .vc { flex: none; width: 70px; text-align: center; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; color: inherit; }
-    /* people covering the story: a cream background behind the section; the photos themselves are untouched */
-    .pad.covering { background: #f7efd6; }
+    /* people covering the story: cream-background copies of their photos (assets/journalists-cream), already black and white */
+    .sq.cream { filter: none; background: #f7efd6; border-color: #e3dcc6; }
     .vc .sqw { display: block; width: max-content; margin: 0 auto; }
     .vc .sq { margin: 0 auto; }
     .vc[aria-pressed="true"] .sq { outline: 2px solid var(--text); outline-offset: 2px; }
@@ -177,7 +177,8 @@
     const PARTY = {}; D.trackers.forEach((t) => (t.people || []).forEach((x) => { if (x.party && !PARTY[x.n]) PARTY[x.n] = x.party; }));
     const plog = (p) => { const pt = p.party || PARTY[p.n]; return pt && PFILE[pt] ? `<img class="plogo" src="assets/logos-sm/${PFILE[pt]}.png" alt="${esc(pt)}" title="${esc(pt)}">` : ""; };
     const ring = (p, max, cls = "", count) => `<span class="ring${p.former ? " former" : ""} ${cls}" style="--p:${Math.round(p.rs.length / max * 100)}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i>${ini(p.n)}</i>`}${count ? `<span class="n"${p.former ? ' style="background:#8a8a8a"' : ""}>${p.rs.length}</span>` : ""}</span>`;
-    const square = (v) => v.img ? `<span class="sqw"><img class="sq" src="${esc(v.img)}" alt=""></span>` : `<i class="sq">${ini(v.n)}</i>`;
+    const creamImg = (u) => "assets/journalists-cream/" + String(u).split("/").pop().replace(/\.[a-z]+$/i, "") + ".jpg";
+    const square = (v) => v.img ? `<span class="sqw"><img class="sq cream" src="${esc(creamImg(v.img))}" alt="" onerror="this.onerror=null;this.classList.remove('cream');this.src='${esc(v.img)}'"></span>` : `<i class="sq">${ini(v.n)}</i>`;
     const head = (M) => `<div class="c-head"><span class="live${M.live ? "" : " q"}"></span><b><a href="${esc(M.t.url)}">${esc(M.t.name)}</a></b><span>${M.live ? "Active today" : "Quiet · " + ago(M.s.last, D.today)}</span></div>`;
     const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
@@ -190,7 +191,7 @@
       <div class="pad"><p class="clbl">Important people in this story</p><div class="players">${M.ppl.map((p, i) => `<button class="pl" data-p="${i}" aria-pressed="${i === 0}">${ring(p, M.max, "", true)}<b>${esc(sur(p))}${plog(p)}</b><small>${esc(p.short || (p.role || "").split(" of ")[0])}</small></button>`).join("")}</div>
         <div class="slot" style="margin-top:10px">${M.ppl[0] ? pickP(M.ppl[0], M.max) : ""}</div></div>
       <div class="pad hr">${storyBox(M)}${M.watch ? `<div style="margin-top:12px">${watchBox(M)}</div>` : ""}</div>
-      <div class="pad hr covering"><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b></button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
+      <div class="pad hr"><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b></button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
       <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span>Open tracker →</span></a></article>`;
 
     // B: story first, faces as a compact strip underneath, the latest voice quoted
