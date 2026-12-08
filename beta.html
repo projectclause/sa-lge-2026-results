@@ -36,6 +36,13 @@
       .mt-row em { font-style: normal; font-weight: 700; font-size: 15px; text-align: right; font-variant-numeric: tabular-nums; }
       .mt-cap { position: absolute; right: 10px; bottom: 3px; font-size: 9.5px; color: var(--muted2); }
       .mt-tot { grid-column: 2; grid-row: 1 / span 2; display: grid; justify-items: center; border: 1.5px solid #c0272d; border-radius: 10px; padding: 4px 10px; font-size: 11px; color: var(--muted2); }
+      .mt.mt-sq { width: 112px; height: 112px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 8px; border-radius: 12px; }
+      .sq-pics { display: flex; gap: 6px; }
+      .mt-sq .mt-logo, .mt-sq .mt-face { width: 34px; height: 34px; }
+      .sq-code { font-size: 13px; line-height: 1.1; margin-top: 2px; }
+      .sq-sur { font-size: 11px; color: var(--muted2); line-height: 1.1; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .sq-n { font-size: 10.5px; color: var(--muted2); }
+      .sq-n b { font-size: 15px; color: #c0272d; font-variant-numeric: tabular-nums; }
       .mt-tot b { font-size: 18px; color: #c0272d; font-variant-numeric: tabular-nums; }
     }
     /* LIVE line, as on the home page and trackers */
@@ -325,7 +332,7 @@
     (async () => {
       const ORDER = [["jhb", "JHB", ["Johannesburg", "Joburg", "Jozi"]], ["cpt", "CPT", ["Cape Town"]], ["eth", "ETH", ["eThekwini", "Durban"]], ["tsh", "TSH", ["Tshwane", "Pretoria"]], ["eku", "EKU", ["Ekurhuleni"]], ["nma", "NMB", ["Nelson Mandela Bay", "Gqeberha", "Port Elizabeth"]], ["buf", "BUF", ["Buffalo City", "East London"]], ["man", "MAN", ["Mangaung", "Bloemfontein"]]];
       const LOGO = { jhb: 1, cpt: 1, eth: 1, tsh: 1, eku: 1, buf: 1, man: 1 };
-      const mode = new URLSearchParams(location.search).get("strip") === "b" ? "b" : "a";
+      const mode = new URLSearchParams(location.search).get("strip") || "c";
       const mt = D.trackers.find((t) => t.k === "mayors"); if (!mt) return;
       const [mayco, mtj] = await Promise.all(["data/mayco.json", "data/mayors-tracker.json"].map((f) => fetch(f + "?v=" + Date.now()).then((r) => r.json()).catch(() => ({}))));
       const team = ((mtj.team || {}).people) || [];
@@ -344,6 +351,7 @@
         const face = m.img ? `<img class="mt-face" src="${esc(m.img)}" alt="">` : `<i class="mt-face ini">${esc(m.n.split(" ").map((w) => w[0]).join(""))}</i>`;
         const sur = esc(String(m.n).split(" ").slice(-1)[0]);
         const href = esc(m.page || "mayors-tracker.html");
+        if (mode === "c") return `<a class="mt mt-sq" href="${href}" title="${esc(m.n)}"><span class="sq-pics">${logo}${face}</span><b class="sq-code">${code}</b><small class="sq-sur">${sur}</small><span class="sq-n"><b>${key.size}</b> reports</span></a>`;
         if (mode === "a") return `<a class="mt mt2" href="${href}" title="${esc(m.n)}"><span class="mt-row">${logo}<b>${code}</b><em>${cityN}</em></span><span class="mt-row">${face}<b>${sur}</b><em>${mayorRs.length}</em></span><small class="mt-cap">city · mayor</small></a>`;
         return `<a class="mt mt2" href="${href}" title="${esc(m.n)}"><span class="mt-row">${logo}<b>${code}</b></span><span class="mt-row">${face}<b>${sur}</b></span><span class="mt-tot"><b>${key.size}</b>reports</span></a>`;
       }).join("");
