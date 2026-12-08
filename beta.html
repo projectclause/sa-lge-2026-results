@@ -184,7 +184,7 @@
 
     // A: the card you sent, tidied: players → the picked person → story → watch → voices
     const A = (M) => `<article class="card A" data-v="A">${head(M)}
-      <div class="pad"><p class="clbl">Key players <small>ring = share of coverage</small></p><div class="players">${M.ppl.map((p, i) => `<button class="pl" data-p="${i}" aria-pressed="${i === 0}">${ring(p, M.max, "", true)}<b>${esc(sur(p))}${plog(p)}</b><small>${esc(p.short || (p.role || "").split(" of ")[0])}</small></button>`).join("")}</div>
+      <div class="pad"><p class="clbl">Important people in this story</p><div class="players">${M.ppl.map((p, i) => `<button class="pl" data-p="${i}" aria-pressed="${i === 0}">${ring(p, M.max, "", true)}<b>${esc(sur(p))}${plog(p)}</b><small>${esc(p.short || (p.role || "").split(" of ")[0])}</small></button>`).join("")}</div>
         <div class="slot" style="margin-top:10px">${M.ppl[0] ? pickP(M.ppl[0], M.max) : ""}</div></div>
       <div class="pad hr">${storyBox(M)}${M.watch ? `<div style="margin-top:12px">${watchBox(M)}</div>` : ""}</div>
       <div class="pad hr"><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b>${OL(v.o, v.logo) ? `<img class="ologo" src="assets/logos-sm/${esc(OL(v.o, v.logo))}.png" alt="${esc(v.o)}" title="${esc(v.o)}">` : `<small>${esc(v.o || "")}</small>`}</button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
@@ -194,7 +194,7 @@
     const B = (M) => { const v = M.vs[0]; const a = v && (v.latest || (v.arts || [])[0]); return `<article class="card B" data-v="B">${head(M)}
       <div class="pad">${storyBox(M)}</div>
       ${M.watch ? `<div style="padding:0 18px 14px">${watchBox(M)}</div>` : ""}
-      <div class="strip hr"><div><p class="clbl">Key players</p><div class="mini">${M.ppl.slice(0, 8).map((p, i) => `<button data-p="${i}" title="${esc(p.n)}">${ring(p, M.max)}</button>`).join("")}</div></div>
+      <div class="strip hr"><div><p class="clbl">Important people in this story</p><div class="mini">${M.ppl.slice(0, 8).map((p, i) => `<button data-p="${i}" title="${esc(p.n)}">${ring(p, M.max)}</button>`).join("")}</div></div>
         <div><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="mini">${M.vs.slice(0, 8).map((x, i) => `<button data-v2="${i}" title="${esc(x.n)}">${square(x)}</button>`).join("")}</div>` : noVoices}</div></div>
       <div class="slot2"></div>
       ${a ? `<div class="quote vq"><b>${esc(v.n)} · ${esc(v.o || "")}</b>${esc(a.h)}</div>` : ""}
@@ -206,7 +206,7 @@
         <div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>
         <div class="spark">${HD.sparkSvg(HD.spark(M.t.reports, D.today), 110, 22)}<span>${M.t.reports.filter((r) => HD.days(r.d, D.today) < 7).length} reports this week</span></div></div>
       ${M.watch ? `<div style="padding:14px 18px 0">${watchBox(M)}</div>` : ""}
-      <div class="lists"><div><p class="clbl">Key players</p>${M.ppl.slice(0, 5).map((p, i) => `<button class="row" data-p="${i}">${ring(p, M.max)}<span><b>${esc(p.n)}</b><small>${p.former ? "Previous administration" : p.rs.length + (p.rs.length === 1 ? " report" : " reports")}</small></span></button>`).join("")}</div>
+      <div class="lists"><div><p class="clbl">Important people in this story</p>${M.ppl.slice(0, 5).map((p, i) => `<button class="row" data-p="${i}">${ring(p, M.max)}<span><b>${esc(p.n)}</b><small>${p.former ? "Previous administration" : p.rs.length + (p.rs.length === 1 ? " report" : " reports")}</small></span></button>`).join("")}</div>
         <div><p class="clbl">People covering this story</p>${M.vs.length ? M.vs.slice(0, 5).map((v, i) => `<button class="row" data-v2="${i}">${square(v)}<span><b>${esc(v.n)}</b><small>${esc(v.o || "")}</small></span></button>`).join("") : noVoices}</div></div>
       <div class="slot3" style="padding:0 18px"></div>
       <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span>Open tracker →</span></a></article>`;
@@ -217,7 +217,7 @@
     const list = D.trackers.filter((t) => t.k !== "coalitions").map(model).sort((a, b) => b.s.last.localeCompare(a.s.last) || b.t.reports.filter((r) => r.d === D.today).length - a.t.reports.filter((r) => r.d === D.today).length);
     list.forEach((m) => (Ms[m.t.k] = m));
     document.getElementById("intro").innerHTML = `<div class="when"><b>${day(D.today, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</b> · ${D.stories.length} stories from ${new Set(D.reports.map((r) => r.src)).size} outlets</div>
-      <div class="legend2"><span><i style="background:conic-gradient(#c8102e 60%,#e4e4e4 0)"></i>Key player · ring = share of coverage</span><span><i style="border:2px dotted #8a8a8a"></i>Previous administration</span><span><i style="border-radius:4px;background:#e9ecef;border:1px solid #d6d6d6"></i>People covering this story</span></div>`;
+      <div class="legend2"><span><i style="background:conic-gradient(#c8102e 60%,#e4e4e4 0)"></i>Important people · ring = share of coverage</span><span><i style="border:2px dotted #8a8a8a"></i>Previous administration</span><span><i style="border-radius:4px;background:#e9ecef;border:1px solid #d6d6d6"></i>People covering this story</span></div>`;
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
     const pc = Object.fromEntries(D.results.parties.map((p) => [p[0], p[2]])); const max0 = D.results.parties[0][1];
     document.getElementById("below").innerHTML = `<div class="bx"><h2>Coming up <small>From the trackers</small></h2>${D.dates.filter((e) => e.d >= D.today).slice(0, 4).map((e) => { const x = new Date(e.d + "T12:00:00"); return `<div class="cu"><div class="dt">${e.month ? `<b style="font-size:14px;padding:3px 0">Dec</b><small>2027</small>` : `<b>${x.getDate()}</b><small>${x.toLocaleDateString("en-GB", { month: "short" })}</small>`}</div><div><h4><a href="${esc(e.page)}">${esc(e.h)}</a></h4><p>${esc(e.note)}</p></div></div>`; }).join("")}</div>
