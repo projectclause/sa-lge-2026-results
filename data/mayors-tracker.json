@@ -2039,7 +2039,8 @@
       "h": "Mashaba’s tough balancing act",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wblFmX294dUVOcEJ4bUxCc3JMd25SUXNvLVE5MkJHV2lmZjBMVTVTTVctM1RkMGZCZDM2b3ZqajlEdUNObTg1R0xnYjFZMnBYX2lPM1ZGQklGbXRDUm1hLTNNZWtvLWUycWdVY0pBeWNPM3ZqQlE?oc=5",
       "who": [
-        "jhb"
+        "jhb",
+        "matthew-george"
       ]
     },
     {
@@ -2743,6 +2744,34 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUFBKSHVBS0pTVmFUWTVmSkxhUjc1anh5SjB6R2F4OWZLN3BINnhoTlpDOVpuR2pkXzQwdTRRbzdMSTdYREU0MHVhNURGQV93RkVlUDU4VDV0ZmZVMjNfXzNsQjFtSkZGY3ozSllOZHVyWHVENVpUNE0wUUdtQmxrbFdQbEltQ3QycUpoM3dmVHlvdlM0WTZqRTdPY0Z3NlhIUEFhQW5aQmpDVHlZaHdCeUt0QzBXVkR0elRlNjBZWmtLYTh3bXEtSnR4YURNbU5m?oc=5",
       "who": [
         "michael-beaumont"
+      ]
+    },
+    {
+      "id": "m-george-2",
+      "d": "2026-11-17",
+      "t": null,
+      "scope": "South Africa",
+      "src": "Business Day",
+      "logo": "businessday",
+      "h": "ANC offers ActionSA mayorship deal to bypass DA",
+      "url": "https://www.businessday.co.za/politics/2026-11-17-anc-offers-actionsa-mayorship-deal-to-bypass-da/",
+      "who": [
+        "jhb",
+        "matthew-george"
+      ]
+    },
+    {
+      "id": "m-george-3",
+      "d": "2026-11-11",
+      "t": null,
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Mashaba offers to drop Johannesburg mayoral bid if Zille also steps aside",
+      "url": "https://iol.co.za/lge2026/2026-11-11-mashaba-offers-to-drop-johannesburg-mayoral-bid-if-zille-also-steps-aside/",
+      "who": [
+        "jhb",
+        "matthew-george"
       ]
     }
   ],
@@ -4230,6 +4259,42 @@
         ],
         "short": "Chief of Staff",
         "after": "jhb"
+      },
+      {
+        "k": "matthew-george",
+        "n": "Matthew George",
+        "role": "ActionSA National Spokesperson",
+        "short": "Spokesperson",
+        "party": "ActionSA",
+        "img": "assets/mayors-tracker/matthew-george.webp",
+        "key": true,
+        "after": "jhb",
+        "arts": [
+          {
+            "h": "Mashaba’s tough balancing act",
+            "src": "Mail & Guardian",
+            "t": "2026-12-04",
+            "d": "2026-12-04",
+            "url": "https://mg.co.za/politics/2026-12-03-mashaba-s-tough-balancing-act/",
+            "logo": "mailguardian"
+          },
+          {
+            "h": "ANC offers ActionSA mayorship deal to bypass DA",
+            "src": "Business Day",
+            "t": "2026-11-17",
+            "d": "2026-11-17",
+            "url": "https://www.businessday.co.za/politics/2026-11-17-anc-offers-actionsa-mayorship-deal-to-bypass-da/",
+            "logo": "businessday"
+          },
+          {
+            "h": "Mashaba offers to drop Johannesburg mayoral bid if Zille also steps aside",
+            "src": "IOL",
+            "t": "2026-11-11",
+            "d": "2026-11-11",
+            "url": "https://iol.co.za/lge2026/2026-11-11-mashaba-offers-to-drop-johannesburg-mayoral-bid-if-zille-also-steps-aside/",
+            "logo": "iol"
+          }
+        ]
       },
       {
         "k": "marcel-coutriers",

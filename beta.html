@@ -175,7 +175,7 @@
       const ppl = (t.people || []).map((p) => ({ ...p, rs: t.reports.filter((r) => (r.who || []).includes(p.k)).sort((a, b) => String(b.d).localeCompare(String(a.d))) })).filter((p) => p.rs.length || p.former);
       ppl.sort((a, b) => (a.former ? 1 : 0) - (b.former ? 1 : 0) || String(b.rs[0] ? b.rs[0].d : "").localeCompare(String(a.rs[0] ? a.rs[0].d : "")) || b.rs.length - a.rs.length);
       // a key aide (e.g. Mashaba's chief of staff) sits right after the person they work for
-      ppl.filter((p) => p.after).forEach((p) => { const i = ppl.indexOf(p), j = ppl.findIndex((x) => x.k === p.after); if (j >= 0) { ppl.splice(i, 1); ppl.splice(ppl.findIndex((x) => x.k === p.after) + 1, 0, p); } });
+      ppl.filter((p) => p.after).reverse().forEach((p) => { const i = ppl.indexOf(p), j = ppl.findIndex((x) => x.k === p.after); if (j >= 0) { ppl.splice(i, 1); ppl.splice(ppl.findIndex((x) => x.k === p.after) + 1, 0, p); } });
       const max = Math.max(1, ...ppl.map((p) => p.rs.length));
       const vs = (t.voices || []).slice().sort((a, b) => String(b.last).localeCompare(String(a.last)));
       const watch = D.dates.find((e) => e.page === t.url && e.d >= D.today);

@@ -47,6 +47,8 @@ const OLOGO_MC = {"702": "702", "BD": "businessday", "Business Day": "businessda
     const when = (r) => (r.t ? agoT(r.t) : ago(r.d));
     const players = window.PRail([
       { ...mayor, k: K, role: `Mayor${C.mayor_port ? ` · ${C.mayor_port}` : ""} · ${mayor.party}`, short: "Mayor", meta: plogo(mayor.party), rs: about },
+      // the mayor's key aides (e.g. chief of staff, party spokesperson), with their own sourced reports
+      ...(C.aides || []).map((x) => ({ ...x, role: `${x.role} · ${x.party}`, short: x.short || x.role, meta: plogo(x.party), rs: (x.arts || []).map((a) => ({ ...a, d: a.d || String(a.t).slice(0, 10) })) })),
       ...C.members.map((m) => ({ ...m, role: [m.role, m.port === m.role ? "" : m.port].filter(Boolean).join(" · ") + ` · ${m.party}`, short: m.port || m.role, meta: plogo(m.party), ini: m.n === "To be named" ? "?" : "", rs: reps.filter((r) => (r.who || []).includes(m.k)) })),
       ...(C.vacant || []).map((v, i) => ({ ...v, k: "vac" + i, ini: "?", role: [v.port, v.party].filter(Boolean).join(" · "), short: v.port || v.party, meta: plogo(v.party), none: v.sworn ? `sworn in ${day(v.sworn)}, name to be added` : "seat not yet filled", rs: [] })),
     ], { list: cov, when, sel: K, label: "Key players" });
