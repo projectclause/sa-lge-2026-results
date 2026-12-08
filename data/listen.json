@@ -149,10 +149,10 @@
     },
     "kzn-gnu-intact": {
       "file": "audio/kzn-gnu-intact.mp3",
-      "sec": 57,
-      "hash": "5f2dc819d269",
-      "chars": 803,
-      "at": "2026-12-07T15:19:56Z"
+      "sec": 60,
+      "hash": "fcaf93e31054",
+      "chars": 852,
+      "at": "2026-12-08T00:07:55Z"
     },
     "malema-rerun": {
       "file": "audio/malema-rerun.mp3",
@@ -240,7 +240,7 @@
     }
   },
   "month": "2026-12",
-  "used": 271276,
+  "used": 272128,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
