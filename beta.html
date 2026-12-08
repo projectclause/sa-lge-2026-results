@@ -201,7 +201,7 @@
     const head = (M) => `<div class="c-head"><b><a href="${esc(M.t.url)}">${M.t.k === "gnu" ? `<span class="tl">${esc(M.t.name)}</span><span class="ts">${esc(M.t.short)}</span>` : esc(M.t.name)}</a></b><span class="when-t${whenAgo(M.s).fresh ? " fresh" : ""}">${whenAgo(M.s).txt}</span></div>`;
     const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
-    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${plog(p)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${(k ? fresh(p.rs, k) : p.rs).slice(0, 2).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : '<p class="empty">Their latest reports are in a story already on this page.</p>')}</div>`;
+    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${plog(p)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : '<p class="empty">Their latest reports are in a story already on this page.</p>')}</div>`;
     const pickV = (v) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}</div>`; };
     const noVoices = '<p class="empty">No one covering this story yet.</p>';
 
@@ -271,8 +271,15 @@
       }
       return out;
     };
+    // the two latest reports: first from a South African outlet, second from an international one (outside South Africa);
+    // with no international report, the two latest local ones (and with no local one, the two latest international)
+    const two = (rs) => {
+      const loc = rs.filter((r) => r.scope !== "International"), intl = rs.filter((r) => r.scope === "International");
+      if (loc.length && intl.length) return [loc[0], intl[0]];
+      return (loc.length ? loc : intl).slice(0, 2);
+    };
     // each card opens on the first person with something not already on the page
-    list.forEach((m) => { m.sel = Math.max(0, m.ppl.findIndex((p) => fresh(p.rs, m.t.k).length)); const p = m.ppl[m.sel]; if (p) fresh(p.rs, m.t.k).slice(0, 2).forEach((r) => { if (!OWNER[rkey(r)]) OWNER[rkey(r)] = m.t.k; }); });
+    list.forEach((m) => { m.sel = Math.max(0, m.ppl.findIndex((p) => fresh(p.rs, m.t.k).length)); const p = m.ppl[m.sel]; if (p) two(fresh(p.rs, m.t.k)).forEach((r) => { if (!OWNER[rkey(r)]) OWNER[rkey(r)] = m.t.k; }); });
     document.getElementById("intro").innerHTML = `<div class="when"><b>${day(D.today, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</b> · ${D.stories.length} stories from ${new Set(D.reports.map((r) => r.src)).size} outlets</div>
       <div class="legend2"><span><i style="background:conic-gradient(#c8102e 60%,#e4e4e4 0)"></i>Important people · ring = share of coverage</span><span><i style="border:2px dotted #8a8a8a"></i>Previous administration</span><span><i style="border-radius:4px;background:#e9ecef;border:1px solid #d6d6d6"></i>People covering this story</span></div>`;
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
