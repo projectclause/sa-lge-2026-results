@@ -25,24 +25,24 @@
     /* metros strip (phones only): city logo, short name, and the number of Mayors Tracker reports on each mayor */
     .secs { display: none; }
     @media (max-width: 700px) {
-      .secs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; padding: 10px 12px 8px; background: #fff; }
+      .secs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; padding: 10px 8px 8px; background: #fff; }
       .secs::-webkit-scrollbar { display: none; }
-      .sc { flex: none; display: grid; justify-items: center; align-content: start; gap: 5px; color: inherit; text-decoration: none; width: 48px; }
-      .sc-c { width: 44px; height: 44px; border-radius: 50%; background: #efefef; display: grid; place-items: center; overflow: hidden; position: relative; }
+      .sc { display: grid; justify-items: center; align-content: start; gap: 5px; color: inherit; text-decoration: none; min-width: 0; }
+      .sc-c { width: min(44px, 11.5vw); height: min(44px, 11.5vw); border-radius: 50%; background: #efefef; display: grid; place-items: center; overflow: hidden; position: relative; }
       .sc-c img { width: 24px; height: 24px; object-fit: contain; }
       .sc-wh .sc-c { background: #1b3466; }
       .sc-out .sc-c { background: rgb(200,66,0); }
-      .sc-out .sc-c img { width: 40px; height: 28px; }
+      .sc-out .sc-c img { width: 90%; height: 64%; }
       .sc-face .sc-c { box-shadow: 0 0 0 1px #e4e4e4; }
       .sc-face .sc-c img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); }
-      .sc-wh .sc-c img { width: 41px; height: 41px; }
+      .sc-wh .sc-c img { width: 93%; height: 93%; }
       .sc-half { position: absolute; inset: 0; background-size: cover; background-position: center; clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%); }
       .sc-half.r { clip-path: polygon(50% 0, 100% 0, 100% 100%, 50% 100%); }
       .secs-prev { padding: 0 16px 14px; background: #fff; }
       .secs-prev .vprev { position: relative; }
       .secs-prev .pick { margin: 0; }
       .sc[aria-pressed="true"] .sc-c { box-shadow: 0 0 0 2px #fff, 0 0 0 4px #c0272d; }
-      .sc-l { font-size: 9.5px; line-height: 1.15; text-align: center; letter-spacing: -.01em; width: 54px; overflow-wrap: anywhere; }
+      .sc-l { font-size: min(10px, 2.5vw); line-height: 1.15; text-align: center; letter-spacing: -.01em; width: 100%; overflow-wrap: anywhere; }
     }
     .metros { display: none; }
     /* Live bar on Beta: 7pt, all on one line (phone and desktop) */
