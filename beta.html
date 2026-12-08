@@ -125,7 +125,6 @@
     .intro .legend2 { margin-left: auto; display: flex; gap: 14px; font-size: 12.5px; color: var(--muted); align-items: center; flex-wrap: wrap; }
     .intro .legend2 i { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: -3px; margin-right: 5px; }
     .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
-    .below { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; margin-top: 10px; }
     .bx { background: #fff; border-radius: 22px; border: 1px solid var(--rule); padding: 18px 20px; }
     .bx h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 10px; display: flex; }
     .bx h2 small { margin-left: auto; letter-spacing: 0; text-transform: none; font-weight: 500; color: var(--muted2); }
@@ -136,7 +135,7 @@
     .bars div { display: grid; grid-template-columns: 70px minmax(0, 1fr) 48px; gap: 10px; align-items: center; font-size: 13px; margin: 6px 0; }
     .bars i { display: block; height: 10px; border-radius: 3px; } .bars em { font-style: normal; text-align: right; font-weight: 700; }
     @media (max-width: 1060px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } .below { grid-template-columns: 1fr; } .intro .legend2 { margin-left: 0; } }
+    @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } .intro .legend2 { margin-left: 0; } }
     @media (max-width: 1000px) { .cols { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; } .col > p { min-height: 0; } }
   </style>
 </head>
@@ -150,7 +149,6 @@
   <main class="wrap">
     <div class="intro" id="intro"></div>
     <div class="grid" id="cols"><p class="meta">Loading…</p></div>
-    <section class="below" id="below"></section>
   </main>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
   <script src="js/people-rail.js?v=20261208pa"></script>
@@ -226,9 +224,6 @@
     document.getElementById("intro").innerHTML = `<div class="when"><b>${day(D.today, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</b> · ${D.stories.length} stories from ${new Set(D.reports.map((r) => r.src)).size} outlets</div>
       <div class="legend2"><span><i style="background:conic-gradient(#c8102e 60%,#e4e4e4 0)"></i>Important people · ring = share of coverage</span><span><i style="border:2px dotted #8a8a8a"></i>Previous administration</span><span><i style="border-radius:4px;background:#e9ecef;border:1px solid #d6d6d6"></i>People covering this story</span></div>`;
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
-    const pc = Object.fromEntries(D.results.parties.map((p) => [p[0], p[2]])); const max0 = D.results.parties[0][1];
-    document.getElementById("below").innerHTML = `<div class="bx"><h2>Coming up <small>From the trackers</small></h2>${D.dates.filter((e) => e.d >= D.today).slice(0, 4).map((e) => { const x = new Date(e.d + "T12:00:00"); return `<div class="cu"><div class="dt">${e.month ? `<b style="font-size:14px;padding:3px 0">Dec</b><small>2027</small>` : `<b>${x.getDate()}</b><small>${x.toLocaleDateString("en-GB", { month: "short" })}</small>`}</div><div><h4><a href="${esc(e.page)}">${esc(e.h)}</a></h4><p>${esc(e.note)}</p></div></div>`; }).join("")}</div>
-      <div class="bx"><h2>2026 local elections <small><a href="map.html">Full results ›</a></small></h2><p class="meta" style="margin:0 0 8px">Settled · IEC final · turnout ${D.results.turnout}%</p><div class="bars">${D.results.parties.map((p) => `<div><span>${p[0]}</span><i style="width:${p[1] / max0 * 100}%;background:${p[2]}"></i><em>${p[1].toFixed(1)}%</em></div>`).join("")}</div></div>`;
     cols.addEventListener("click", (e) => {
       const card = e.target.closest(".card"); if (!card) return; M = Ms[card.dataset.k];
       const pb = e.target.closest("[data-p]"), vb = e.target.closest("[data-v2]");
