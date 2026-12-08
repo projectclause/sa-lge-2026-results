@@ -38,10 +38,16 @@
     .ring .n { position: absolute; bottom: -6px; left: 50%; transform: translateX(-50%); background: var(--text); color: #fff; font-size: 11px; font-weight: 800; border-radius: 9px; padding: 0 6px; border: 2px solid #fff; line-height: 16px; }
     .players { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding: 4px 2px 6px; }
     .players::-webkit-scrollbar { display: none; }
-    .pl { flex: none; width: 74px; text-align: center; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; color: inherit; }
+    .pl { flex: none; min-width: 74px; max-width: 120px; text-align: center; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; color: inherit; }
     .pl .ring { margin: 0 auto; }
     .pl[aria-pressed="true"] .ring { outline: 2px solid var(--text); outline-offset: 3px; }
-    .pl b { display: block; font-size: 12.5px; margin-top: 10px; }
+    .pl b { display: flex; justify-content: center; align-items: center; white-space: nowrap; font-size: 12.5px; margin-top: 10px; }
+    .pl b .plogo { flex: none; }
+    .pl small { display: block; max-width: 86px; margin: 0 auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    /* party and outlet logos: same height as the text beside them, never inside a pill */
+    .plogo { height: 1em; width: auto; vertical-align: -0.12em; margin-left: 4px; }
+    .ologo { height: 15px; width: auto; max-width: 96px; object-fit: contain; vertical-align: -3px; margin-right: 5px; }
+    .vc .ologo { display: block; margin: 3px auto 0; height: 13px; max-width: 72px; }
     .pl small { display: block; font-size: 11px; color: var(--muted2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     /* voices: rounded squares */
     .sq { --s: 56px; display: inline-grid; width: var(--s); height: var(--s); border-radius: 14px; object-fit: cover; object-position: center top; background: #e9ecef; border: 1px solid #d6d6d6; display: grid; place-items: center; font-style: normal; font-weight: 700; color: #555; font-size: 15px; filter: grayscale(1); flex: none; }
@@ -141,6 +147,7 @@
     <section class="below" id="below"></section>
   </main>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
+  <script src="js/people-rail.js?v=20261208pa"></script>
   <script src="js/beta-data.js?v=20261208b"></script>
   <script src="js/beta-search.js?v=20261208b"></script>
   <script>
@@ -160,21 +167,27 @@
       const live = s && HD.days(s.last, D.today) <= 1;
       return { t, s, ppl: ppl.slice(0, 10), max, vs: vs.slice(0, 10), watch, live };
     };
+    // logos: outlets from the site-wide map, parties from each person's party (or the same person's party on another tracker)
+    const OL = (src, logo) => logo || (window.PRAIL_LOGOS || {})[src] || "";
+    const olog = (src, logo) => OL(src, logo) ? `<img class="ologo" src="assets/logos-sm/${esc(OL(src, logo))}.png" alt="${esc(src)}" title="${esc(src)}">` : esc(src);
+    const PFILE = { ANC: "anc", DA: "da", IFP: "ifp", ActionSA: "asa", MK: "mk", EFF: "eff", "FF Plus": "ffp", PAC: "pac", PA: "pa", GOOD: "good", UDM: "udm", ATM: "atm", AIC: "aic", ACDP: "acdp", "Rise Mzansi": "rise", BOSA: "bosa", UAT: "uat", NCC: "ncc", "Al Jama-ah": "aj", SACP: "sacp", APC: "apc" };
+    const PARTY = {}; D.trackers.forEach((t) => (t.people || []).forEach((x) => { if (x.party && !PARTY[x.n]) PARTY[x.n] = x.party; }));
+    const plog = (p) => { const pt = p.party || PARTY[p.n]; return pt && PFILE[pt] ? `<img class="plogo" src="assets/logos-sm/${PFILE[pt]}.png" alt="${esc(pt)}" title="${esc(pt)}">` : ""; };
     const ring = (p, max, cls = "", count) => `<span class="ring${p.former ? " former" : ""} ${cls}" style="--p:${Math.round(p.rs.length / max * 100)}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i>${ini(p.n)}</i>`}${count ? `<span class="n"${p.former ? ' style="background:#8a8a8a"' : ""}>${p.rs.length}</span>` : ""}</span>`;
     const square = (v) => v.img ? `<img class="sq" src="${esc(v.img)}" alt="">` : `<i class="sq">${ini(v.n)}</i>`;
     const head = (M) => `<div class="c-head"><span class="live${M.live ? "" : " q"}"></span><b><a href="${esc(M.t.url)}">${esc(M.t.name)}</a></b><span>${M.live ? "Active today" : "Quiet · " + ago(M.s.last, D.today)}</span></div>`;
     const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
-    const pickP = (p, max) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${p.rs.slice(0, 2).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${esc(r.src)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || '<p class="empty">From the previous administration; no reports in this tracker yet.</p>'}</div>`;
-    const pickV = (v) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${esc(a.src || v.o)} · ${day(String(a.t || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}</div>`; };
+    const pickP = (p, max) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${plog(p)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${p.rs.slice(0, 2).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || '<p class="empty">From the previous administration; no reports in this tracker yet.</p>'}</div>`;
+    const pickV = (v) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}</div>`; };
     const noVoices = '<p class="empty">No voices on this tracker yet.</p>';
 
     // A: the card you sent, tidied: players → the picked person → story → watch → voices
     const A = (M) => `<article class="card A" data-v="A">${head(M)}
-      <div class="pad"><p class="clbl">Key players <small>ring = share of coverage</small></p><div class="players">${M.ppl.map((p, i) => `<button class="pl" data-p="${i}" aria-pressed="${i === 0}">${ring(p, M.max, "", true)}<b>${esc(sur(p))}</b><small>${esc(p.short || (p.role || "").split(" of ")[0])}</small></button>`).join("")}</div>
+      <div class="pad"><p class="clbl">Key players <small>ring = share of coverage</small></p><div class="players">${M.ppl.map((p, i) => `<button class="pl" data-p="${i}" aria-pressed="${i === 0}">${ring(p, M.max, "", true)}<b>${esc(sur(p))}${plog(p)}</b><small>${esc(p.short || (p.role || "").split(" of ")[0])}</small></button>`).join("")}</div>
         <div class="slot" style="margin-top:10px">${M.ppl[0] ? pickP(M.ppl[0], M.max) : ""}</div></div>
       <div class="pad hr">${storyBox(M)}${M.watch ? `<div style="margin-top:12px">${watchBox(M)}</div>` : ""}</div>
-      <div class="pad hr"><p class="clbl">Voices <small>journalists on this story</small></p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b><small>${esc(v.o || "")}</small></button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
+      <div class="pad hr"><p class="clbl">Voices <small>journalists on this story</small></p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b>${OL(v.o, v.logo) ? `<img class="ologo" src="assets/logos-sm/${esc(OL(v.o, v.logo))}.png" alt="${esc(v.o)}" title="${esc(v.o)}">` : `<small>${esc(v.o || "")}</small>`}</button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
       <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span>Open tracker →</span></a></article>`;
 
     // B: story first, faces as a compact strip underneath, the latest voice quoted
