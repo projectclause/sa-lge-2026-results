@@ -205,7 +205,7 @@
     const head = (M) => `<div class="c-head"><b><a href="${esc(M.t.url)}">${esc(M.t.k === "wef" ? "South Africa at World Economic Forum" : M.t.name)}</a></b><span class="when-t${whenAgo(M.s).fresh ? " fresh" : ""}">${whenAgo(M.s).txt}</span></div>`;
     const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
-    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${plog(p)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : '<p class="empty">Their latest reports are in a story already on this page.</p>')}</div>`;
+    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${plog(p)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}</div>`;
     const pickV = (v) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || v.last || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}</div>`; };
     const noVoices = '<p class="empty">No one covering this story yet.</p>';
 
@@ -260,6 +260,13 @@
       if (m.s) { shownStories.push(m.s); (m.s.rs || []).forEach((r) => { if (!OWNER[rkey(r)]) OWNER[rkey(r)] = m.t.k; }); }
     });
     // every report belongs to one story cluster (the tracker's own story groups); a cluster is previewed once
+    // the story a person's latest reports belong to: shown in place of reports already on the page
+    const SOBJ = {}; list.forEach((m) => (m.ss || []).forEach((x) => (SOBJ[m.t.k + ":" + x.id] = x)));
+    const storyOf = (p) => {
+      const st = p.rs.map((r) => SOBJ[SID[rkey(r)]]).find(Boolean);
+      if (!st) return two(p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("");
+      return `<a class="r st" href="${esc(st.url)}"><span>Story · ${st.n} reports · updated ${ago(st.last, D.today)}</span>${esc(st.h)}</a>`;
+    };
     const SID = {}; list.forEach((m) => (m.ss || []).forEach((x) => (x.rs || []).forEach((r) => { if (!SID[rkey(r)]) SID[rkey(r)] = m.t.k + ":" + x.id; })));
     const LEAD = new Set(); list.forEach((m) => m.s && (m.s.rs || []).forEach((r) => LEAD.add(rkey(r))));
     const LEADS = new Set(list.map((m) => m.s && m.t.k + ":" + m.s.id));
