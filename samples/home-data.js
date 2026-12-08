@@ -58,7 +58,7 @@
         return { id: s.id, cat: s.cat, h: s.h, dek: s.dek, brief: s.brief, n: rs.length, last, url: t.url, tracker: t, rs };
       });
       stories.push(...ss);
-      trackers.push({ ...t, updated: d.updated, stories: ss, reports: (d.reports || []).map((r) => ({ ...r, tracker: t })) });
+      trackers.push({ ...t, updated: d.updated, voices: d.voices || [], people: ppl, stories: ss, reports: (d.reports || []).map((r) => ({ ...r, tracker: t })) });
     }
     stories.sort((a, b) => b.last.localeCompare(a.last) || b.n - a.n);
     // the same event covered by two trackers (e.g. Mashaba's 100-day plan on Mayors and Coalitions): keep the better-sourced one in the shared feed
