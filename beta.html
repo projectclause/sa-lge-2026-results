@@ -23,7 +23,7 @@
     .col > p { font-size: 13.5px; color: var(--muted); margin: 0 0 12px; min-height: 40px; }
     .card { background: #fff; border-radius: 22px; border: 1px solid var(--rule); overflow: hidden; }
     /* LIVE line, as on the home page and trackers */
-    .live { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 18px 0 0; font-size: 17px; color: #c0272d; }
+    .live { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 18px 0 16px; font-size: 17px; color: #c0272d; }
     .live-b { background: #c0272d; color: #fff; font-weight: 800; font-size: 15px; letter-spacing: .06em; padding: 4px 9px; border-radius: 3px; }
     .live-c { color: var(--muted2); font-size: 15px; }
     .live-dot { font-style: normal; }
@@ -160,7 +160,6 @@
   </div></header>
   <main class="wrap">
     <p class="live" data-files="data/presidency.json,data/gnu.json,data/issues/us-sa.json,data/mayors-tracker.json,data/sa-wef.json"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p>
-    <div class="intro" id="intro"></div>
     <div class="grid" id="cols"><p class="meta">Loading…</p></div>
   </main>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
@@ -302,8 +301,6 @@
     };
     // each card opens on the first person with something not already on the page
     list.forEach((m) => { m.sel = Math.max(0, m.ppl.findIndex((p) => fresh(p.rs, m.t.k).length)); const p = m.ppl[m.sel]; if (p) two(fresh(p.rs, m.t.k)).forEach((r) => { if (!OWNER[rkey(r)]) OWNER[rkey(r)] = m.t.k; }); });
-    document.getElementById("intro").innerHTML = `<div class="when"><b>${new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Africa/Johannesburg" })}</b> · ${D.stories.length} stories from ${new Set(D.reports.map((r) => r.src)).size} outlets</div>
-      <div class="legend2"><span><i style="background:conic-gradient(#c8102e 60%,#e4e4e4 0)"></i>Important people · ring = share of coverage</span><span><i style="border:2px dotted #8a8a8a"></i>Previous administration</span><span><i style="border-radius:4px;background:#e9ecef;border:1px solid #d6d6d6"></i>People covering this story</span></div>`;
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
     cols.addEventListener("click", (e) => {
       const card = e.target.closest(".card"); if (!card) return; M = Ms[card.dataset.k];
