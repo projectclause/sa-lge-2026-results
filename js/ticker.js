@@ -93,7 +93,7 @@
       { key: "m-NMA", html: mayor("NMA", "Retief Odendaal", "assets/faces/circ/retief-odendaal.png", "DA", () => "DA · multiparty coalition", "Elected Mayor of Nelson Mandela Bay") },
       { key: "m-NMA-dep", html: mayor("NMA", "Lance Grootboom", "assets/faces/grootboom-acdp.png", "ACDP", () => "ACDP · DA-led coalition", "Expected deputy mayor") },
       { key: "m-MAN", html: mayor("MAN", "Vumile Nikelo", "assets/faces/circ/vumile-nikelo.png", "ANC", () => "ANC · first coalition government", "Elected Mayor of Mangaung") },
-      { key: "m-EKU", html: mayor("EKU", "Mziyanda Mketsu", "assets/faces/circ/mziyanda-mketsu.png", "ANC", () => "ANC · EFF pulls out of his mayoral committee", "Elected Mayor of Ekurhuleni") },
+      { key: "m-EKU", html: mayor("EKU", "Mziyanda Mketsu", "assets/faces/circ/mziyanda-mketsu.png", "ANC", () => "ANC · EFF’s MMC stays on his committee", "Elected Mayor of Ekurhuleni") },
       { key: "w-nat", html: winner({ kind: "nat", title: "South Africa" }) }
     ].concat(PROVS.map(([c, n]) => ({ key: "w-" + c, html: winner({ kind: "prov", code: c, title: n }) })))
      .concat(Object.keys(MNAME).map((c) => ({ key: "w-" + c, html: winner({ kind: "metro", code: c, title: MNAME[c] }) })));

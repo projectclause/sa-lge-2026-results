@@ -62,8 +62,8 @@ window.INITIALS = (id) => String(id).split(/\s+/).filter((w) => !/^(of|the|for|a
   });
   window.SHARE.panel = natShare;
   // breaking news: when set, this headline leads the home page whichever council is showing
-  // 7 December: Ekurhuleni’s mayoral committee; earlier (1 December) the metro mayors named their committees (reports listed in the Mayors Tracker and the Coalitions Tracker)
-  const COMMITTEES = ["EFF pulls out of Ekurhuleni’s committee", "hours after Mketsu names his MMCs", "Ekurhuleni mayor Mziyanda Mketsu named four ANC and three ActionSA MMCs on Sunday, eNCA reports, and the EFF withdrew its appointee, Dineo Matsi, hours later, saying the line-up was the opposite of what the partners had agreed, Sowetan and EWN report. MK, which got no post, says it has not left the coalition and will meet its partners on Monday, The Citizen and IOL report. In Tshwane, the EFF has already left Nasiphi Moya’s coalition, Daily Maverick reports."];
+  // 8 December: the EFF reverses its Ekurhuleni walkout; Mashaba’s 100-day plan
+  const COMMITTEES = ["EFF’s MMC stays in Ekurhuleni", "a day after the party pulled her out", "The EFF has reversed its decision and confirmed Dineo Matsi will stay on as an Ekurhuleni MMC, EWN reports, and says coalition talks with its partners continue. In Johannesburg, Herman Mashaba has cut 71 political posts, KAYA 959 reports, as Businessfront reports the city has only eight days of cash."];
   let BREAKING = COMMITTEES;
   // when Mashaba is confirmed elected (js/elected.js), "Mashaba Makes History" leads the home page
   let JHB_NOW = null;
@@ -110,7 +110,7 @@ const HEADLINES = {
   JHB: ["Herman Mashaba", "expected to be elected Mayor of Johannesburg", "ActionSA\u2019s Herman Mashaba is expected to be elected by the new council under a coalition deal."],
       TSH: ["Nasiphi Moya", "re\u2011elected Mayor of Tshwane", "ActionSA’s Nasiphi Moya was re-elected Mayor of Tshwane (Pretoria) by the new council on 26 November, under a deal with the ANC, the EFF and MK."],
   MAN: ["Vumile Nikelo", "elected Mayor of Mangaung", "The ANC’s Vumile Nikelo was elected Executive Mayor of Mangaung by the new council, Central News reported on 29 November, as the metro enters its first coalition government."],
-  EKU: ["Mziyanda Mketsu", "names his mayoral committee, and the EFF pulls out", "Ekurhuleni’s ANC mayor named four ANC and three ActionSA MMCs on Sunday, 6 December, eNCA reports. The EFF withdrew its appointee hours later, Sowetan reports, and MK, which got no post, says it has not left the coalition, The Citizen reports."]
+  EKU: ["Mziyanda Mketsu", "names his mayoral committee, and the EFF’s MMC stays", "Ekurhuleni’s ANC mayor named his mayoral committee on Sunday, 6 December, the Sowetan and eNCA report. The EFF pulled its MMC, Dineo Matsi, hours later, but has since reversed that decision and says she will stay on, EWN and The Citizen report."],
 };
 const hl = document.querySelector(".rs-headline"), H = BREAKING || (code === "JHB" && JHB_NOW) || HEADLINES[code];
 hl.hidden = !H;
