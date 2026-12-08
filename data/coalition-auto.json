@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-08",
-    "time": "18:16"
+    "time": "19:23"
   },
   "items": [
     {
@@ -4575,6 +4575,18 @@
       "s": "The Citizen reports Malema warned EFF councillors over the party's image, telling them 'that's why you'll never govern'.",
       "src": "The Citizen",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTF9kaDFPWXVHdTZqNVV3akdIOTYyaXEwS25mQVQ2dnFvSC0tU3Mza2tsNXZtODg1alpVUUdQRmFSNU1Zb2M2OG9UQVFVWm1HMk5nTkVXOWFvXzRteXpmWUwyZUp4Z3ZhMXRyQUxiby1YbjFSNkszUFhOOHVRcEJRRGh6WjFTSWswWmx0a3ZZRUMydDVGajVZYw?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-b703ca6a05",
+      "j": "herman",
+      "d": "2026-12-07",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "Mashaba unveils 100-day plan to tackle Johannesburg’s financial crisis",
+      "s": "The Sunday Independent reports Mashaba has unveiled a 100-day plan to tackle Johannesburg's financial crisis.",
+      "src": "Sunday Independent",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WMFA3S3dzVkpQaWRvZ3dWbTdRLWJyV1A4SEFpSDJxQk52NWFkZjJDeXpCLVJQZ0lDbGlsck9RR3c5QmZyb2VjdjhxTkFIcm5yNXd1SXJqUHRSVl9HWE9LMFpzUE5hYVJhTlI4RG1rMWxZTzRCR2FGUzVMZXI?oc=5",
       "auto": true
     }
   ],
@@ -12422,7 +12434,8 @@
         "a-9bb8e2ee9f",
         "a-d6e6033b5f",
         "a-6c76418b55",
-        "a-2aa1fb4051"
+        "a-2aa1fb4051",
+        "a-b703ca6a05"
       ],
       "coverage": [
         {
@@ -14109,12 +14122,12 @@
       "cat": "Tshwane",
       "place": "Tshwane",
       "h": "The EFF withdraws from the Tshwane coalition after Moya names her mayoral committee",
-      "dek": "eNCA, SABC News, IOL, Daily Maverick, EWN, Jacaranda FM, Pretoria News, News24, BusinessTech, Briefly News, Scrolla.Africa and others report the EFF has pulled out of the ActionSA-ANC coalition in Tshwane within a week of the agreement, after Nasiphi Moya named her mayoral committee; The Common Sense reports the ANC says the EFF is bluffing, and The National reports the EFF is urging parties back to the negotiating table. IOL, EWN, YFM, Moneyweb, TimesLIVE and Fullview report Tshwane's CFO Gareth Mnisi has quit, The Citizen reports his exit has been welcomed, and Jacaranda FM and YFM report the DA is questioning whether his resignation shields him from accountability.",
+      "dek": "eNCA, SABC News, IOL, Daily Maverick, EWN, Jacaranda FM, Pretoria News, News24, BusinessTech, Briefly News, Scrolla.Africa and others report the EFF has pulled out of the ActionSA-ANC coalition in Tshwane within a week of the agreement, after Nasiphi Moya named her mayoral committee; The Common Sense reports the ANC says the EFF is bluffing, and The National and Jacaranda FM report the EFF is urging parties back to the negotiating table. IOL, EWN, YFM, Moneyweb, TimesLIVE and Fullview report Tshwane's CFO Gareth Mnisi has quit, The Citizen reports his exit has been welcomed, and Jacaranda FM and YFM report the DA is questioning whether his resignation shields him from accountability.",
       "brief": [
         "eNCA, BusinessTech, News24 and newsday.co.za report the EFF has withdrawn from the Tshwane coalition about a week after it was signed, SABC News reports the withdrawal highlights fragile politics, EWN and Pretoria News report it exited after Moya unveiled her mayoral committee, and Briefly News reports the withdrawal leaves ActionSA and the ANC 16 seats short.",
         "Daily Maverick reports the EFF blames the ANC's attempt to 'control the city', IOL reports it accuses the ANC of a power grab, Joburg ETC reports it quit over ANC 'conditions', and IOL and Pretoria News report the ANC and EFF clashed over the finance portfolio.",
         "Inside Politic and Central News South Africa report the EFF keeps the deputy mayor post held by Omphile Maotwe, Jacaranda FM reports Moya has defended her working relationship with the deputy mayor, Newsnote reports the EFF vows to operate as an independent party, Wisevoter reports the EFF has clarified its coalition stance in Tshwane and Ekurhuleni, and Pretoria News reports the EFF is to address coalition tensions in both metros.",
-        "News24 reports the fraying coalition is eyeing the FF Plus and that Corné Mulder says no way, The Citizen reports the ANC hopes the EFF will 'come back to their senses', The Common Sense reports the ANC says the EFF is bluffing over its exit, The National reports the EFF urges parties back to the negotiating table over the power-sharing deal, and the DA's Cilliers Brink says, in a statement carried by Politicsweb, that residents deserve stability, not coalition chaos.",
+        "News24 reports the fraying coalition is eyeing the FF Plus and that Corné Mulder says no way, The Citizen reports the ANC hopes the EFF will 'come back to their senses', The Common Sense reports the ANC says the EFF is bluffing over its exit, The National and Jacaranda FM report the EFF says partners must return to the negotiating table, and the DA's Cilliers Brink says, in a statement carried by Politicsweb, that residents deserve stability, not coalition chaos.",
         "IOL reports CFO Gareth Mnisi has resigned months after his reinstatement, as do EWN, Moneyweb and TimesLIVE; Fullview reports he quit amid tender investigations, Daily Maverick reports his exit comes with a full pension payout, The Citizen reports his exit has been welcomed, and Jacaranda FM and YFM report the DA questions whether his resignation shields him from accountability."
       ],
       "auto": true,
@@ -14441,6 +14454,12 @@
           "h": "EFF urges parties back to negotiating table over Tshwane power-sharing deal",
           "d": "2026-12-08",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUFnWFl5WWJnVlVoZjhQWWczOFRlWFhoR1hYMHJ0OXpBX0dZWXVrLU9XVG9pSTNRbFl4WFo5a1IyU1YzckdZbFVzRkZjYzd5ZDhqUm9uTmJ6bjN1dmp3aklzR3FSZWNPekVyUTQ4X3p3NnFGRS1COTRfSXc1QktNU3hfOUZBQ0VSbExaRUppaklqbUhNNkcya2R0cWw1WGN3YnFsSWt4YlNQSTZHOEtzcDhZMG5VR2V2MlE?oc=5"
+        },
+        {
+          "src": "Jacaranda FM",
+          "h": "EFF says Tshwane coalition partners must return to negotiating table",
+          "d": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2w3eXAtUXhZM2hWRzJEbmRlRDJVdVhFLUV6SXg5VzRCTzMtM05tNHVQUUZlQlFiQkgxdEE0d3JaODEtV3piSWdMVkRUZVFWR1F3Z2tScUVEX1hkbUpYX25ORmtEbV93VGZDODg3NDJSN1kzeWRXRmJndG5XU1doSmRPUk82SmtaUzMyV2JHazF1UVRNc2ZVcA?oc=5"
         }
       ],
       "sec": [
@@ -17113,6 +17132,10 @@
     "3f711cefcf30",
     "725db1b26bb3",
     "63762a665449",
-    "437e09425aa9"
+    "437e09425aa9",
+    "7085b77ef9a3",
+    "f2a6dc97e3aa",
+    "ea7416773a90",
+    "b703ca6a05ff"
   ]
 }
