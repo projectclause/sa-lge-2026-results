@@ -7,6 +7,13 @@
       "chars": 1232,
       "at": "2026-11-29T09:00:44Z"
     },
+    "anc-kzn-coalition-record": {
+      "file": "audio/anc-kzn-coalition-record.mp3",
+      "sec": 50,
+      "hash": "5a1d0f614805",
+      "chars": 656,
+      "at": "2026-12-08T15:17:42Z"
+    },
     "anc-metros": {
       "file": "audio/anc-metros.mp3",
       "sec": 85,
@@ -51,17 +58,17 @@
     },
     "eastern-cape-metros": {
       "file": "audio/eastern-cape-metros.mp3",
-      "sec": 129,
-      "hash": "d42e74a093eb",
-      "chars": 1810,
-      "at": "2026-12-06T17:56:40Z"
+      "sec": 143,
+      "hash": "a1e95499ab5f",
+      "chars": 2035,
+      "at": "2026-12-08T19:13:01Z"
     },
     "eff-quits-tshwane": {
       "file": "audio/eff-quits-tshwane.mp3",
-      "sec": 173,
-      "hash": "1fbc3b0de763",
-      "chars": 2513,
-      "at": "2026-12-08T11:09:57Z"
+      "sec": 193,
+      "hash": "2123ac97e9fc",
+      "chars": 2750,
+      "at": "2026-12-08T19:13:01Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
@@ -142,10 +149,10 @@
     },
     "kzn-councils": {
       "file": "audio/kzn-councils.mp3",
-      "sec": 155,
-      "hash": "afad88aacba3",
-      "chars": 2139,
-      "at": "2026-12-08T07:32:10Z"
+      "sec": 169,
+      "hash": "179ced0bca21",
+      "chars": 2344,
+      "at": "2026-12-08T15:17:42Z"
     },
     "kzn-gnu-intact": {
       "file": "audio/kzn-gnu-intact.mp3",
@@ -153,6 +160,13 @@
       "hash": "fcaf93e31054",
       "chars": 852,
       "at": "2026-12-08T00:07:55Z"
+    },
+    "malema-eff-councillors": {
+      "file": "audio/malema-eff-councillors.mp3",
+      "sec": 73,
+      "hash": "7fc24b735fee",
+      "chars": 1041,
+      "at": "2026-12-08T17:27:07Z"
     },
     "malema-rerun": {
       "file": "audio/malema-rerun.mp3",
@@ -170,10 +184,10 @@
     },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
-      "sec": 230,
-      "hash": "a37fe188c93f",
-      "chars": 3147,
-      "at": "2026-12-08T11:09:57Z"
+      "sec": 259,
+      "hash": "104c6ab27ef6",
+      "chars": 3592,
+      "at": "2026-12-08T13:31:31Z"
     },
     "mk": {
       "file": "audio/mk.mp3",
@@ -240,7 +254,7 @@
     }
   },
   "month": "2026-12",
-  "used": 296239,
+  "used": 316661,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
