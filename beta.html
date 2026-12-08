@@ -24,6 +24,12 @@
     .card { background: #fff; border-radius: 22px; border: 1px solid var(--rule); overflow: hidden; }
     /* metros strip (phones only): city logo, short name, and the number of Mayors Tracker reports on each mayor */
     .metros { display: none; }
+    /* Live bar on Beta: 7pt, all on one line (phone and desktop) */
+    main.wrap > .live, main.wrap > .live .live-b, main.wrap > .live .live-c { font-size: 7pt; }
+    main.wrap > .live { flex-wrap: nowrap; gap: 6px; white-space: nowrap; }
+    main.wrap > .live .live-b { padding: 2px 5px; letter-spacing: .05em; }
+    main.wrap > .live .live-c { flex-basis: auto; }
+    main.wrap > .live .live-c .live-dot { display: inline; }
     @media (max-width: 700px) {
       .metros { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 10px 16px; background: #ececec; border-bottom: 1px solid var(--rule); scroll-snap-type: x proximity; }
       .metros::-webkit-scrollbar { display: none; }
