@@ -36,6 +36,18 @@
       .mt-row em { font-style: normal; font-weight: 700; font-size: 15px; text-align: right; font-variant-numeric: tabular-nums; }
       .mt-cap { position: absolute; right: 10px; bottom: 3px; font-size: 9.5px; color: var(--muted2); }
       .mt-tot { grid-column: 2; grid-row: 1 / span 2; display: grid; justify-items: center; border: 1.5px solid #c0272d; border-radius: 10px; padding: 4px 10px; font-size: 11px; color: var(--muted2); }
+      .metros:has(.mt-bx) { gap: 6px; padding: 8px 0; }
+      .mt.mt-bx { display: flex; align-items: center; gap: 14px; border-radius: 0; padding: 12px 16px; }
+      .bx-rows { display: grid; row-gap: 8px; }
+      .mt-bx .mt-row { grid-template-columns: 28px auto 1.8em; gap: 10px; }
+      .mt-bx .mt-logo, .mt-bx .mt-face { width: 28px; height: 28px; }
+      .mt-bx .mt-face { border-radius: 6px; }
+      .mt-bx .mt-row b { font-weight: 500; font-size: 15px; }
+      .mt-bx .mt-row em { font-weight: 500; text-align: left; }
+      .bx-when { display: grid; justify-items: end; font-size: 13px; color: var(--muted2); row-gap: 8px; white-space: nowrap; }
+      .bx-when small { font-size: 12px; }
+      .bx-n { display: flex; align-items: baseline; gap: 4px; border: 2px solid #c0272d; border-radius: 999px; padding: 5px 12px; font-size: 11px; color: var(--muted2); white-space: nowrap; }
+      .bx-n b { font-size: 16px; font-weight: 600; color: #222; font-variant-numeric: tabular-nums; }
       .mt.mt-sq { width: 112px; height: 112px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 8px; border-radius: 12px; }
       .sq-pics { display: flex; gap: 6px; }
       .mt-sq .mt-logo, .mt-sq .mt-face { width: 34px; height: 34px; }
@@ -332,7 +344,7 @@
     (async () => {
       const ORDER = [["jhb", "JHB", ["Johannesburg", "Joburg", "Jozi"]], ["cpt", "CPT", ["Cape Town"]], ["eth", "ETH", ["eThekwini", "Durban"]], ["tsh", "TSH", ["Tshwane", "Pretoria"]], ["eku", "EKU", ["Ekurhuleni"]], ["nma", "NMB", ["Nelson Mandela Bay", "Gqeberha", "Port Elizabeth"]], ["buf", "BUF", ["Buffalo City", "East London"]], ["man", "MAN", ["Mangaung", "Bloemfontein"]]];
       const LOGO = { jhb: 1, cpt: 1, eth: 1, tsh: 1, eku: 1, buf: 1, man: 1 };
-      const mode = new URLSearchParams(location.search).get("strip") || "c";
+      const mode = new URLSearchParams(location.search).get("strip") || "d";
       const mt = D.trackers.find((t) => t.k === "mayors"); if (!mt) return;
       const [mayco, mtj] = await Promise.all(["data/mayco.json", "data/mayors-tracker.json"].map((f) => fetch(f + "?v=" + Date.now()).then((r) => r.json()).catch(() => ({}))));
       const team = ((mtj.team || {}).people) || [];
@@ -351,6 +363,11 @@
         const face = m.img ? `<img class="mt-face" src="${esc(m.img)}" alt="">` : `<i class="mt-face ini">${esc(m.n.split(" ").map((w) => w[0]).join(""))}</i>`;
         const sur = esc(String(m.n).split(" ").slice(-1)[0]);
         const href = esc(m.page || "mayors-tracker.html");
+        if (mode === "d") {
+          const last = mayorRs.map((r) => r.d).filter(Boolean).sort().pop();
+          const day = last ? new Date(last + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "";
+          return `<a class="mt mt-bx" href="${href}" title="${esc(m.n)}"><span class="bx-rows"><span class="mt-row">${logo}<b>${code}</b><em>${cityN}</em></span><span class="mt-row">${face}<b>${sur}</b><em>${mayorRs.length}</em></span></span><span class="bx-when">${day}<small>latest</small></span><span class="bx-n"><b>${key.size}</b>reports</span></a>`;
+        }
         if (mode === "c") return `<a class="mt mt-sq" href="${href}" title="${esc(m.n)}"><span class="sq-pics">${logo}${face}</span><b class="sq-code">${code}</b><small class="sq-sur">${sur}</small><span class="sq-n"><b>${key.size}</b> reports</span></a>`;
         if (mode === "a") return `<a class="mt mt2" href="${href}" title="${esc(m.n)}"><span class="mt-row">${logo}<b>${code}</b><em>${cityN}</em></span><span class="mt-row">${face}<b>${sur}</b><em>${mayorRs.length}</em></span><small class="mt-cap">city · mayor</small></a>`;
         return `<a class="mt mt2" href="${href}" title="${esc(m.n)}"><span class="mt-row">${logo}<b>${code}</b></span><span class="mt-row">${face}<b>${sur}</b></span><span class="mt-tot"><b>${key.size}</b>reports</span></a>`;
