@@ -58,10 +58,10 @@
     },
     "eff-quits-tshwane": {
       "file": "audio/eff-quits-tshwane.mp3",
-      "sec": 203,
-      "hash": "2c7fb48c9f17",
-      "chars": 3015,
-      "at": "2026-12-08T03:09:37Z"
+      "sec": 168,
+      "hash": "3ecbf44515f4",
+      "chars": 2430,
+      "at": "2026-12-08T07:32:10Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
@@ -142,10 +142,10 @@
     },
     "kzn-councils": {
       "file": "audio/kzn-councils.mp3",
-      "sec": 156,
-      "hash": "3db04e054ab1",
-      "chars": 2163,
-      "at": "2026-12-07T16:25:50Z"
+      "sec": 155,
+      "hash": "afad88aacba3",
+      "chars": 2139,
+      "at": "2026-12-08T07:32:10Z"
     },
     "kzn-gnu-intact": {
       "file": "audio/kzn-gnu-intact.mp3",
@@ -170,10 +170,10 @@
     },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
-      "sec": 232,
-      "hash": "0d56d9d0d279",
-      "chars": 3315,
-      "at": "2026-12-08T03:09:37Z"
+      "sec": 188,
+      "hash": "c03c630b4b3e",
+      "chars": 2654,
+      "at": "2026-12-08T07:32:10Z"
     },
     "mk": {
       "file": "audio/mk.mp3",
@@ -240,7 +240,7 @@
     }
   },
   "month": "2026-12",
-  "used": 283356,
+  "used": 290579,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
