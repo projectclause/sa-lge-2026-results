@@ -1602,3 +1602,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
 /* home grey band: seven links fit on one line on desktop, so World Economic Forum reads "SA at WEF" here */
 .hm-links a[href="sa-wef.html"] .tab-l { display: none; } .hm-links a[href="sa-wef.html"] .tab-s { display: inline; }
 @media (min-width: 721px) { .hm-links-row { column-gap: 30px; } }
+/* room for the BETA link at the end of the home links row */
+@media (min-width: 721px) { .hm-links-row { column-gap: 22px; } .hm-links a { font-size: 16px; gap: 9px; } }
+.hm-links a[href="gnu.html"] .tab-l { display: none; } .hm-links a[href="gnu.html"] .tab-s { display: inline; }
