@@ -58,17 +58,17 @@
     },
     "eastern-cape-metros": {
       "file": "audio/eastern-cape-metros.mp3",
-      "sec": 138,
-      "hash": "d5050d49ca5c",
-      "chars": 1945,
-      "at": "2026-12-08T16:20:27Z"
+      "sec": 143,
+      "hash": "a1e95499ab5f",
+      "chars": 2035,
+      "at": "2026-12-08T19:13:01Z"
     },
     "eff-quits-tshwane": {
       "file": "audio/eff-quits-tshwane.mp3",
-      "sec": 184,
-      "hash": "16a8df769f28",
-      "chars": 2689,
-      "at": "2026-12-08T16:20:27Z"
+      "sec": 193,
+      "hash": "2123ac97e9fc",
+      "chars": 2750,
+      "at": "2026-12-08T19:13:01Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
@@ -254,7 +254,7 @@
     }
   },
   "month": "2026-12",
-  "used": 311876,
+  "used": 316661,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
