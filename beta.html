@@ -101,6 +101,7 @@
     .pl small { display: block; max-width: 86px; margin: 0 auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     /* party and outlet logos: same height as the text beside them, never inside a pill */
     .plogo { height: 1em; width: auto; vertical-align: -0.12em; margin-left: 4px; }
+    .plogo.flag { height: .72em; vertical-align: .05em; margin-left: 6px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
     .ologo { height: 15px; width: auto; max-width: 96px; object-fit: contain; vertical-align: -3px; margin-right: 5px; }
     .vc .ologo { display: block; margin: 3px auto 0; height: 13px; max-width: 72px; }
     .pl small { display: block; font-size: 11px; color: var(--muted2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -243,6 +244,10 @@
     const PARTY = {}; D.trackers.forEach((t) => (t.people || []).forEach((x) => { if (x.party && !PARTY[x.n]) PARTY[x.n] = x.party; }));
     // the President and Deputy President carry no party field in the tracker files; both are ANC
     PARTY["Cyril Ramaphosa"] = PARTY["Cyril Ramaphosa"] || "ANC"; PARTY["Paul Mashatile"] = PARTY["Paul Mashatile"] || "ANC";
+    // US–SA Relations is a story between countries, so its people carry their country's flag instead of a party logo
+    const CTRY = { "Donald Trump": "us", "Joe Biden": "us", "Kamala Harris": "us", "L. Brent Bozell III": "us", "Reuben E. Brigety II": "us", "Cyril Ramaphosa": "za", "Roelf Meyer": "za", "Parks Tau": "za", "Ronald Lamola": "za", "Benjamin Netanyahu": "il", "Gadi Eisenkot": "il" };
+    const CNAME = { us: "United States", za: "South Africa", il: "Israel" };
+    const mark = (p, k) => { if (k !== "us-sa") return plog(p); const c = CTRY[p.n]; return c ? `<img class="plogo flag" src="assets/flags/${c}.png" alt="${CNAME[c]}" title="${CNAME[c]}">` : ""; };
     const plog = (p) => { const pt = p.party || PARTY[p.n]; return pt && PFILE[pt] ? `<img class="plogo" src="assets/logos-sm/${PFILE[pt]}.png" alt="${esc(pt)}" title="${esc(pt)}">` : ""; };
     const ring = (p, max, cls = "", count) => `<span class="ring${p.former ? " former" : ""} ${cls}" style="--p:${Math.round(p.rs.length / max * 100)}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i>${ini(p.n)}</i>`}${count ? `<span class="n"${p.former ? ' style="background:#8a8a8a"' : ""}>${p.rs.length}</span>` : ""}</span>`;
     const creamImg = (u) => "assets/journalists-cream/" + String(u).split("/").pop().replace(/\.[a-z]+$/i, "") + ".jpg";
@@ -263,13 +268,13 @@
     const head = (M) => `<div class="c-head"><b><a href="${esc(M.t.url)}">${esc(M.t.k === "wef" ? "South Africa at World Economic Forum" : M.t.name)}</a></b><span class="when-t${whenAgo(M.s).fresh ? " fresh" : ""}">${whenAgo(M.s).txt}</span></div>`;
     const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
-    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${plog(p)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}</div>`;
+    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${mark(p, k)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}</div>`;
     const pickV = (v) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || v.last || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}</div>`; };
     const noVoices = '<p class="empty">No one covering this story yet.</p>';
 
     // A: the card you sent, tidied: players → the picked person → story → watch → voices
     const A = (M) => `<article class="card A" data-v="A">${head(M)}
-      <div class="pad"><p class="clbl">Important people in this story</p><div class="players">${M.ppl.map((p, i) => `<button class="pl" data-p="${i}" aria-pressed="${i === (M.sel || 0)}">${ring(p, M.max, "", true)}<b>${esc(sur(p))}${plog(p)}</b><small>${esc(p.short || (p.role || "").split(" of ")[0])}</small></button>`).join("")}</div>
+      <div class="pad"><p class="clbl">Important people in this story</p><div class="players">${M.ppl.map((p, i) => `<button class="pl" data-p="${i}" aria-pressed="${i === (M.sel || 0)}">${ring(p, M.max, "", true)}<b>${esc(sur(p))}${mark(p, M.t.k)}</b><small>${esc(p.short || (p.role || "").split(" of ")[0])}</small></button>`).join("")}</div>
         <div class="slot" style="margin-top:10px">${M.ppl[M.sel || 0] ? pickP(M.ppl[M.sel || 0], M.max, M.t.k) : ""}</div></div>
       <div class="pad hr">${storyBox(M)}${M.watch ? `<div style="margin-top:12px">${watchBox(M)}</div>` : ""}</div>
       <div class="pad hr"><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b></button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
