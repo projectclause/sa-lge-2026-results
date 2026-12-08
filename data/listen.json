@@ -163,10 +163,10 @@
     },
     "malema-eff-councillors": {
       "file": "audio/malema-eff-councillors.mp3",
-      "sec": 85,
-      "hash": "827ac11ad89b",
-      "chars": 1265,
-      "at": "2026-12-08T20:17:33Z"
+      "sec": 91,
+      "hash": "629ae7672634",
+      "chars": 1344,
+      "at": "2026-12-08T23:11:12Z"
     },
     "malema-rerun": {
       "file": "audio/malema-rerun.mp3",
@@ -254,7 +254,7 @@
     }
   },
   "month": "2026-12",
-  "used": 317926,
+  "used": 319270,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
