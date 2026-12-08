@@ -284,8 +284,12 @@
     };
     // the two latest reports: first from a South African outlet, second from an international one (outside South Africa);
     // with no international report, the two latest local ones (and with no local one, the two latest international)
+    // notable outlets first: the ones the site carries a logo for (News24, Daily Maverick, eNCA, Reuters, Bloomberg ...);
+    // within each group the newest comes first
+    const notable = (r) => !!OL(r.src, r.logo);
+    const byNote = (rs) => rs.filter(notable).concat(rs.filter((r) => !notable(r)));
     const two = (rs) => {
-      const loc = rs.filter((r) => r.scope !== "International"), intl = rs.filter((r) => r.scope === "International");
+      const loc = byNote(rs.filter((r) => r.scope !== "International")), intl = byNote(rs.filter((r) => r.scope === "International"));
       if (loc.length && intl.length) return [loc[0], intl[0]];
       return (loc.length ? loc : intl).slice(0, 2);
     };
