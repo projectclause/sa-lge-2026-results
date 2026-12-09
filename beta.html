@@ -169,6 +169,8 @@
     .pick .who small { font-size: 12.5px; color: var(--muted2); }
     .pick a.r { display: block; padding: 8px 0 0; font-size: 14px; line-height: 1.38; font-weight: 500; }
     .pick a.r:hover { text-decoration: underline; }
+    .pick .open-t { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--rule); font-size: 14px; font-weight: 700; color: inherit; text-decoration: none; }
+    .pick .open-t:hover { text-decoration: underline; }
     .pick a.r span { display: block; font-size: 11.5px; font-weight: 700; color: var(--muted); }
     .pad { padding: 14px 18px; }
     .hr { border-top: 1px solid var(--rule); }
@@ -301,8 +303,12 @@
     const head = (M) => `<div class="c-head"><b><a href="${esc(M.t.url)}">${esc(M.t.k === "wef" ? "South Africa at World Economic Forum" : M.t.name)}</a></b><span class="when-t${whenAgo(M.s).fresh ? " fresh" : ""}">${whenAgo(M.s).txt}</span></div>`;
     const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
-    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${mark(p, k)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}</div>`;
-    const pickV = (v) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || v.last || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}</div>`; };
+    // the tracker a person preview links to: the card's own, or for a circle preview the first tracker that names them
+    const trkOf = (p, k) => { const t = k ? D.trackers.find((x) => x.k === k) : D.trackers.find((x) => p.trackers && p.trackers.has && p.trackers.has(x.name)); return t || null; };
+    const openU = (u) => (u ? `<a class="open-t" href="${esc(u)}">Open tracker <span aria-hidden="true">→</span></a>` : "");
+    const openT = (p, k) => { const t = trkOf(p, k); return t ? openU(t.url) : ""; };
+    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${mark(p, k)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}${openT(p, k)}</div>`;
+    const pickV = (v, t) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || v.last || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}${t ? openU(t.url) : ""}</div>`; };
     const noVoices = '<p class="empty">No one covering this story yet.</p>';
 
     // A: the card you sent, tidied: players → the picked person → story → watch → voices
@@ -431,18 +437,18 @@
 
     // phone circles: open the person, outlet or card right here on the page instead of leaving it
     const SP = document.getElementById("secsPrev");
-    const findP = (n) => { for (const M of list) { const p = M.ppl.find((x) => x.n === n); if (p) return pickP(p, M.max, M.t.k); } for (const M of list) { const v = M.vs.find((x) => x.n === n); if (v) return pickV(v); }
+    const findP = (n) => { for (const M of list) { const p = M.ppl.find((x) => x.n === n); if (p) return pickP(p, M.max, M.t.k); } for (const M of list) { const v = M.vs.find((x) => x.n === n); if (v) return pickV(v, M.t); }
       const P = D.people.find((x) => x.n === n && x.rs.length); if (P) return pickP(P, P.rs.length, null);
-      for (const t of D.trackers) { const v = (t.voices || []).find((x) => x.n === n); if (v) return pickV(v); }
+      for (const t of D.trackers) { const v = (t.voices || []).find((x) => x.n === n); if (v) return pickV(v, t); }
       // otherwise: the newest reports whose headline names them
       const sn = n.split(" ").slice(-1)[0], re = new RegExp("\\b" + sn.replace(/[-]/g, "\\-") + "\\b", "i"), seen = new Set();
       const rs = []; D.reports.filter((r) => re.test(r.h || "")).sort((a, b) => String(b.t || b.d).localeCompare(String(a.t || a.d))).forEach((r) => { if (rs.length < 3 && !rs.some((x) => sameStory(x, r) || near(x, r, sn))) rs.push(r); });
       if (!rs.length) return "";
       const img = (document.querySelector(`.sc[data-who="${n}"] img`) || {}).getAttribute ? document.querySelector(`.sc[data-who="${n}"] img`).getAttribute("src") : "";
-      return `<div class="pick"><div class="who"><span class="ring"><img src="${esc(img)}" alt="" style="filter:grayscale(1)"></span><div><b>${esc(n)}</b><small>In the news on Preamble</small></div></div>${rs.map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><b>${esc(r.h)}</b><span class="m">${olog(r.src, r.logo)} · ${day(r.d)}</span></a>`).join("")}</div>`; };
+      return `<div class="pick"><div class="who"><span class="ring"><img src="${esc(img)}" alt="" style="filter:grayscale(1)"></span><div><b>${esc(n)}</b><small>In the news on Preamble</small></div></div>${rs.map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><b>${esc(r.h)}</b><span class="m">${olog(r.src, r.logo)} · ${day(r.d)}</span></a>`).join("")}${openU((document.querySelector(`.sc[data-who="${n}"]`) || { getAttribute: () => "" }).getAttribute("href"))}</div>`; };
     // two reports on the same person within two days that share another key word are one story (e.g. "Ramaphosa hits back at Mbeki" and "Ramaphosa responds to Mbeki")
     const near = (a, b, sn) => { if (Math.abs(HD.days(a.d, b.d)) > 2) return false; const s2 = sn.toLowerCase(), wa = words(a.h), wb = words(b.h); return [...wa].some((w) => w !== s2 && wb.has(w)); };
-    const outlet = (src) => { const rs = []; D.reports.filter((r) => r.src === src).sort((a, b) => String(b.t || b.d).localeCompare(String(a.t || a.d))).forEach((r) => { if (rs.length < 3 && !rs.some((x) => sameStory(x, r))) rs.push(r); }); return rs.length ? `<div class="pick"><div class="who"><span class="sc-c" style="width:44px;height:44px;border-radius:50%;background:rgb(200,66,0);display:grid;place-items:center"><img src="assets/sections/common-sense.png" alt="" style="width:36px"></span><div><b>${esc(src)}</b><small>Latest reports on Preamble</small></div></div>${rs.map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><b>${esc(r.h)}</b><span class="m">${esc(r.tracker ? r.tracker.name : "")} · ${day(r.d)}</span></a>`).join("")}</div>` : ""; };
+    const outlet = (src) => { const rs = []; D.reports.filter((r) => r.src === src).sort((a, b) => String(b.t || b.d).localeCompare(String(a.t || a.d))).forEach((r) => { if (rs.length < 3 && !rs.some((x) => sameStory(x, r))) rs.push(r); }); return rs.length ? `<div class="pick"><div class="who"><span class="sc-c" style="width:44px;height:44px;border-radius:50%;background:rgb(200,66,0);display:grid;place-items:center"><img src="assets/sections/common-sense.png" alt="" style="width:36px"></span><div><b>${esc(src)}</b><small>Latest reports on Preamble</small></div></div>${rs.map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><b>${esc(r.h)}</b><span class="m">${esc(r.tracker ? r.tracker.name : "")} · ${day(r.d)}</span></a>`).join("")}${openU(rs[0].tracker && rs[0].tracker.url)}</div>` : ""; };
     const secs = document.querySelector(".secs");
     if (secs) secs.addEventListener("click", (e) => {
       const a = e.target.closest(".sc"); if (!a) return;
@@ -464,7 +470,7 @@
       const pb = e.target.closest("[data-p]"), vb = e.target.closest("[data-v2]");
       if (!pb && !vb) return;
       card.querySelectorAll("[data-p],[data-v2]").forEach((x) => x.setAttribute("aria-pressed", String(x === (pb || vb))));
-      const html = pb ? pickP(M.ppl[+pb.dataset.p], M.max, M.t.k) : pickV(M.vs[+vb.dataset.v2]);
+      const html = pb ? pickP(M.ppl[+pb.dataset.p], M.max, M.t.k) : pickV(M.vs[+vb.dataset.v2], M.t);
       const v = card.dataset.v;
       if (v === "A") { if (pb) card.querySelector(".slot").innerHTML = html; else card.querySelector(".vslot").innerHTML = `<div class="vprev" style="margin-top:10px"><button class="vx" type="button" aria-label="Close preview" title="Close">×</button>${html}</div>`; }
       if (v === "B") card.querySelector(".slot2").innerHTML = `<div style="padding:0 18px 14px">${html}</div>`;
