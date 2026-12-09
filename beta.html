@@ -55,6 +55,51 @@
       .sc-l { font-size: min(10px, 2.5vw); line-height: 1.15; text-align: center; letter-spacing: -.01em; width: 100%; overflow-wrap: anywhere; }
     }
     .metros { display: none; }
+    /* phones: the ask bar with the rotating Coalitions Tracker card, as on the home page */
+    .ask { position: fixed; left: 50%; transform: translateX(-50%); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 60; width: min(680px, calc(100vw - 32px)); display: flex; flex-direction: column; gap: 8px; }
+    body.has-ask { padding-bottom: 96px; }
+    .ask-bar { display: flex; align-items: center; gap: 8px; background: #fff; border: 1px solid #d6dae1; border-radius: 28px; padding: 6px 6px 6px 20px; box-shadow: 0 8px 28px rgba(18, 18, 18, .16); }
+    .ask-in { flex: 1; min-width: 0; border: 0; outline: none; background: none; font-size: 16px; padding: 10px 0; }
+    .ask-go { width: 42px; height: 42px; border-radius: 50%; border: 0; background: #121212; color: #fff; display: grid; place-items: center; cursor: pointer; flex: none; }
+    .ask-go:hover { background: #1f5fc2; }
+    .ask-go svg { width: 20px; height: 20px; }
+    .ask-sug { list-style: none; margin: 0; padding: 6px 0; background: #fff; border: 1px solid #e3e7ee; border-radius: 16px; box-shadow: 0 8px 24px rgba(18, 18, 18, .12); }
+    .ask-sug[hidden], .ask-thread[hidden] { display: none; }
+    .ask-sug li { padding: 8px 18px; cursor: pointer; display: flex; flex-direction: column; }
+    .ask-sug li:hover { background: var(--soft); }
+    .ask-sug b { font-size: 15px; } .ask-sug span { font-size: 12.5px; color: var(--muted2); }
+    .ask-thread { background: #fff; border: 1px solid #e3e7ee; border-radius: 18px; box-shadow: 0 10px 30px rgba(18, 18, 18, .16); overflow: hidden; }
+    .ask-head { display: flex; justify-content: space-between; align-items: center; padding: 8px 14px; border-bottom: 1px solid var(--rule); font-size: 13px; font-weight: 700; color: var(--muted2); }
+    .ask-x { border: 0; background: none; font-size: 22px; line-height: 1; color: var(--muted2); cursor: pointer; }
+    .ask-msgs { max-height: min(46vh, 420px); overflow-y: auto; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+    .ask-msg { max-width: 85%; padding: 10px 14px; border-radius: 16px; font-size: 15px; line-height: 1.45; }
+    .ask-msg p { margin: 0; }
+    .ask-msg.me { align-self: flex-end; background: #121212; color: #fff; border-bottom-right-radius: 4px; }
+    .ask-msg.bot { align-self: flex-start; background: #f2f4f7; color: var(--text); border-bottom-left-radius: 4px; }
+    .ask-act { margin-top: 8px; border: 0; background: none; padding: 0; color: #1f5fc2; font-weight: 700; font-size: 14px; cursor: pointer; }
+    .nt { position: relative; height: 96px; }
+    .ask:has(.ask-thread:not([hidden])) .nt, .ask:has(.ask-sug:not([hidden])) .nt { display: none; }
+    .nt-in { position: absolute; inset: 0; opacity: 0; transform: translateY(14px) scale(.98); transition: opacity .4s ease, transform .4s cubic-bezier(.2,.8,.2,1); }
+    .nt-in.on { opacity: 1; transform: none; }
+    .nt-in.out { opacity: 0; transform: translateY(-14px) scale(.98); }
+    .nt-card { display: flex; align-items: center; gap: 12px; height: 100%; box-sizing: border-box; padding: 12px 40px 12px 12px; border-radius: 22px; background: rgba(255,255,255,.98); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4); border: 1px solid #e3e6eb; box-shadow: 0 10px 30px rgba(18,18,18,.16); color: var(--text); text-decoration: none; }
+    .nt-ph { width: 52px; height: 52px; flex: none; border-radius: 50%; object-fit: cover; object-position: top; background: var(--soft); }
+    .nt-t { min-width: 0; flex: 1; display: grid; gap: 1px; }
+    .nt-top { display: flex; align-items: baseline; gap: 6px; min-width: 0; font-size: 12px; color: var(--muted); }
+    .nt-top b { font-size: 13.5px; color: var(--text); white-space: nowrap; }
+    .nt-top span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+    .nt-top time { margin-left: auto; flex: none; }
+    .nt-h { font-size: 14.5px; font-weight: 700; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .nt-s { font-size: 13px; line-height: 1.3; color: var(--ink2); display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+    .nt-app { position: absolute; top: -9px; left: 18px; padding: 1px 8px; border-radius: 8px; background: var(--text); color: #fff; font-size: 10.5px; font-weight: 700; letter-spacing: .03em; }
+    .nt-x { position: absolute; top: 8px; right: 10px; width: 24px; height: 24px; border: 0; border-radius: 50%; background: var(--soft); color: var(--muted2); font-size: 16px; line-height: 24px; cursor: pointer; }
+    .nt-wide { flex: none; color: #e0a800; font-style: normal; font-size: 13px; line-height: 1; }
+    @media (max-width: 520px) { .nt { height: 88px; } .nt-ph { width: 44px; height: 44px; } .nt-top span { display: none; } }
+    @media (prefers-reduced-motion: reduce) { .nt-in, .nt-in.out { transform: none; transition: opacity .2s; } }
+    .nt-ph.nt-ph-ic { object-fit: contain; padding: 10px; background: var(--soft); } /* a story with no photographed voice */
+    .ask { --ink2: #363636; }
+    @media (max-width: 720px) { .nt { transition: height .25s ease, opacity .2s ease, margin .25s ease; } .nt.nt-hide { height: 0; opacity: 0; margin-bottom: -8px; pointer-events: none; overflow: hidden; } }
+    @media (min-width: 721px) { .ask { display: none !important; } body.has-ask { padding-bottom: 0; } }
     @media (max-width: 1180px) { .mh-nav { gap: 14px; font-size: 13.5px; } }
     /* Live bar on Beta: 7pt, all on one line (phone and desktop) */
     main.wrap > .live, main.wrap > .live .live-b, main.wrap > .live .live-c { font-size: 7pt; }
@@ -255,6 +300,10 @@
   <script src="js/beta-data.js?v=20261209nd"></script>
   <script src="js/beta-search.js?v=20261208b"></script>
   <script src="js/live.js?v=20261209b"></script>
+  <script src="js/elected.js?v=20261127hl"></script>
+  <script src="js/feed.js?v=20261205sp"></script>
+  <script src="js/search.js?v=mg11291642"></script>
+  <script src="js/notify.js?v=20261205sp"></script>
   <script>
   (async () => {
     const D = await HomeData(); const { esc, day, ago } = HD;
