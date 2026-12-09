@@ -58,17 +58,24 @@
     },
     "eastern-cape-metros": {
       "file": "audio/eastern-cape-metros.mp3",
-      "sec": 143,
-      "hash": "a1e95499ab5f",
-      "chars": 2035,
-      "at": "2026-12-08T19:13:01Z"
+      "sec": 150,
+      "hash": "0efdff460bfa",
+      "chars": 2139,
+      "at": "2026-12-09T10:04:51Z"
+    },
+    "eff-gnu-offer": {
+      "file": "audio/eff-gnu-offer.mp3",
+      "sec": 38,
+      "hash": "d7d5e593f03f",
+      "chars": 526,
+      "at": "2026-12-09T10:04:51Z"
     },
     "eff-quits-tshwane": {
       "file": "audio/eff-quits-tshwane.mp3",
-      "sec": 193,
-      "hash": "2123ac97e9fc",
-      "chars": 2750,
-      "at": "2026-12-08T19:13:01Z"
+      "sec": 207,
+      "hash": "2bbbd244d5f8",
+      "chars": 2975,
+      "at": "2026-12-09T10:04:51Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
@@ -86,10 +93,10 @@
     },
     "ethekwini": {
       "file": "audio/ethekwini.mp3",
-      "sec": 190,
-      "hash": "986609976a0a",
-      "chars": 2816,
-      "at": "2026-12-07T15:19:56Z"
+      "sec": 196,
+      "hash": "cd9ab39865fe",
+      "chars": 2907,
+      "at": "2026-12-09T10:04:51Z"
     },
     "gnu": {
       "file": "audio/gnu.mp3",
@@ -149,10 +156,10 @@
     },
     "kzn-councils": {
       "file": "audio/kzn-councils.mp3",
-      "sec": 169,
-      "hash": "179ced0bca21",
-      "chars": 2344,
-      "at": "2026-12-08T15:17:42Z"
+      "sec": 172,
+      "hash": "086f7ac4150b",
+      "chars": 2404,
+      "at": "2026-12-09T05:50:02Z"
     },
     "kzn-gnu-intact": {
       "file": "audio/kzn-gnu-intact.mp3",
@@ -163,10 +170,10 @@
     },
     "malema-eff-councillors": {
       "file": "audio/malema-eff-councillors.mp3",
-      "sec": 91,
-      "hash": "629ae7672634",
-      "chars": 1344,
-      "at": "2026-12-08T23:11:12Z"
+      "sec": 99,
+      "hash": "b84b00945602",
+      "chars": 1464,
+      "at": "2026-12-09T05:50:02Z"
     },
     "malema-rerun": {
       "file": "audio/malema-rerun.mp3",
@@ -184,10 +191,10 @@
     },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
-      "sec": 259,
-      "hash": "104c6ab27ef6",
-      "chars": 3592,
-      "at": "2026-12-08T13:31:31Z"
+      "sec": 280,
+      "hash": "65a5dd4b2781",
+      "chars": 3883,
+      "at": "2026-12-09T10:04:51Z"
     },
     "mk": {
       "file": "audio/mk.mp3",
@@ -212,10 +219,10 @@
     },
     "north-west-councils": {
       "file": "audio/north-west-councils.mp3",
-      "sec": 59,
-      "hash": "b0a28a10f33c",
-      "chars": 855,
-      "at": "2026-12-03T14:24:15Z"
+      "sec": 69,
+      "hash": "ced1aed94941",
+      "chars": 1000,
+      "at": "2026-12-09T08:02:25Z"
     },
     "pr-seats": {
       "file": "audio/pr-seats.mp3",
@@ -240,10 +247,10 @@
     },
     "tshwane-mayoral-committee": {
       "file": "audio/tshwane-mayoral-committee.mp3",
-      "sec": 177,
-      "hash": "7e2269c741c1",
-      "chars": 2554,
-      "at": "2026-12-05T13:14:28Z"
+      "sec": 182,
+      "hash": "d29f9ba8dce4",
+      "chars": 2631,
+      "at": "2026-12-09T10:04:51Z"
     },
     "western-cape": {
       "file": "audio/western-cape.mp3",
@@ -254,7 +261,7 @@
     }
   },
   "month": "2026-12",
-  "used": 319270,
+  "used": 342947,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
