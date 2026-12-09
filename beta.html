@@ -338,7 +338,9 @@
     html[data-btn="d"] .sar { background: #ebebeb; color: #2b2b2b; padding: 9px 16px; border-radius: 6px; font-size: 13px; }
     html[data-btn="d"] .foot:hover .sar, html[data-btn="d"] .open-t:hover .sar { background: #e0e0e0; }
     html[data-btn] .foot { padding-top: 10px; padding-bottom: 10px; }
-    html[data-btn] .pick .open-t { border-top: 0; padding-top: 4px; }
+    /* inside a card the footer button is the only See all the reporting; the preview has none */
+    .card .pick .open-t { display: none; }
+    .secs-prev .open-t { border-top: 0; padding-top: 4px; }
     html[data-btn] .foot:hover, html[data-btn] .open-t:hover { text-decoration: none; color: inherit; }
   </style>
 </head>
