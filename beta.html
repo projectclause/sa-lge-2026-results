@@ -222,6 +222,8 @@
     .vc .sq { margin: 0 auto; }
     .vc[aria-pressed="true"] .sq { outline: 2px solid var(--text); outline-offset: 2px; }
     .vc b { display: block; font-size: 12px; margin-top: 6px; line-height: 1.2; }
+    .vc .vlogo { display: block; margin: 5px auto 0; height: 12px; max-width: 64px; object-fit: contain; filter: grayscale(1) contrast(1.1); opacity: .45; mix-blend-mode: multiply; }
+    .vc .vlogo-t { margin-top: 4px; color: #a3a3a3 !important; font-size: 10px !important; font-weight: 600; }
     .vc small { display: block; font-size: 10.5px; color: var(--muted2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .story h3 { font-size: 21px; line-height: 1.22; letter-spacing: -.01em; margin: 0 0 8px; }
     /* titles in Cooper Hewitt Semibold, the site headline face */
@@ -402,6 +404,8 @@
     // logos: outlets from the site-wide map, parties from each person's party (or the same person's party on another tracker)
     const OL = (src, logo) => logo || (window.PRAIL_LOGOS || {})[src] || "";
     const olog = (src, logo) => OL(src, logo) ? `<img class="ologo" src="assets/logos-sm/${esc(OL(src, logo))}.png" alt="${esc(src)}" title="${esc(src)}">` : esc(src);
+    // light grey outlet logo under each journalist's name (outlet name if there's no logo)
+    const vlog = (v) => { const src = v.o && v.o !== v.n ? v.o : ""; const f = OL(src, v.logo); return f ? `<img class="vlogo" src="assets/logos-sm/${esc(f)}.png" alt="${esc(src)}" title="${esc(src)}" loading="lazy">` : (src ? `<small class="vlogo-t">${esc(src)}</small>` : ""); };
     const PFILE = { ANC: "anc", DA: "da", IFP: "ifp", ActionSA: "asa", MK: "mk", EFF: "eff", "FF Plus": "ffp", PAC: "pac", PA: "pa", GOOD: "good", UDM: "udm", ATM: "atm", AIC: "aic", ACDP: "acdp", "Rise Mzansi": "rise", BOSA: "bosa", UAT: "uat", NCC: "ncc", "Al Jama-ah": "aj", SACP: "sacp", APC: "apc" };
     const PARTY = {}; D.trackers.forEach((t) => (t.people || []).forEach((x) => { if (x.party && !PARTY[x.n]) PARTY[x.n] = x.party; }));
     // the President and Deputy President carry no party field in the tracker files; both are ANC
@@ -447,7 +451,7 @@
       <div class="pad"><p class="clbl">Important people in this story</p><div class="players">${M.ppl.map((p, i) => `<button class="pl" data-p="${i}" aria-pressed="${i === (M.sel || 0)}">${ring(p, M.max, "", true)}<b>${esc(sur(p))}${mark(p, M.t.k)}</b><small>${esc(p.short || (p.role || "").split(" of ")[0])}</small></button>`).join("")}</div>
         <div class="slot" style="margin-top:10px">${M.ppl[M.sel || 0] ? pickP(M.ppl[M.sel || 0], M.max, M.t.k) : ""}</div></div>
       <div class="pad hr">${storyBox(M)}${M.watch ? `<div style="margin-top:12px">${watchBox(M)}</div>` : ""}</div>
-      <div class="pad hr"><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b></button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
+      <div class="pad hr"><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b>${vlog(v)}</button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
       <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span>See all the reporting →</span></a></article>`;
 
     // B: story first, faces as a compact strip underneath, the latest voice quoted
