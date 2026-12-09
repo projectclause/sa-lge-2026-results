@@ -247,7 +247,7 @@
     <div class="grid" id="cols"><p class="meta">Loading…</p></div>
   </main>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
-  <script src="js/people-rail.js?v=20261209k"></script>
+  <script src="js/people-rail.js?v=20261209pm"></script>
   <script src="js/beta-data.js?v=20261209b"></script>
   <script src="js/beta-search.js?v=20261208b"></script>
   <script src="js/live.js?v=20261209b"></script>
@@ -384,11 +384,11 @@
     // within each group the newest comes first
     const notable = (r) => !!OL(r.src, r.logo);
     const byNote = (rs) => rs.filter(notable).concat(rs.filter((r) => !notable(r)));
-    const two = (rs) => {
+    const two = (rs) => (window.PRAIL_PICK ? window.PRAIL_PICK(rs, 2) : (() => {
       const loc = byNote(rs.filter((r) => r.scope !== "International")), intl = byNote(rs.filter((r) => r.scope === "International"));
       if (loc.length && intl.length) return [loc[0], intl[0]];
       return (loc.length ? loc : intl).slice(0, 2);
-    };
+    })());
     // each card opens on the first person with something not already on the page
     list.forEach((m) => { m.sel = Math.max(0, m.ppl.findIndex((p) => fresh(p.rs, m.t.k).length)); const p = m.ppl[m.sel]; if (p) two(fresh(p.rs, m.t.k)).forEach((r) => { if (!OWNER[rkey(r)]) OWNER[rkey(r)] = m.t.k; }); });
     // metros strip (phones): Joburg, Cape Town, eThekwini, Tshwane, then the rest.
