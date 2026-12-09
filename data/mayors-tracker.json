@@ -3228,6 +3228,19 @@
       "who": [
         "cpt"
       ]
+    },
+    {
+      "id": "m239",
+      "d": "2026-12-09",
+      "t": "2026-12-09T15:37:58Z",
+      "scope": "South Africa",
+      "src": "The Herald",
+      "logo": "theherald",
+      "h": "Odendaal slams brakes on domestic and international travel for councillors, officials",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORnRXOVZ2Rzk0ZzRyQnJzamtPakVSaGxjeFhxUXdsa1NGT2N2ODVpQ3dvSlNfenZHZDNvWExzU2lybEhaSXQ5ck9Cbl9ITTlxTjdpVEpaSy1idHNDS1VvX0wyUHV5T1kwdWYyV0Nzd1lsWWgzckNlWW44MWZHZHRzZjdEY0ZUUkJhNFprUjBKWXZUTE1kS01NTzV5bjdtWE5fOFI2VEpXWGdLbjBSTERqMVZCX1FxMVd2Q2IzUVE4TG9IbVE?oc=5",
+      "who": [
+        "nma"
+      ]
     }
   ],
   "stories": [
@@ -3524,7 +3537,7 @@
       "h": "Odendaal sets a February deadline to fill Nelson Mandela Bay’s top posts",
       "dek": "Nelson Mandela Bay mayor Retief Odendaal has set February 2027 as the deadline to fill key senior vacancies, EWN reports, and aims to cut ties with the suspended city manager, Daily Maverick reports.",
       "brief": [
-        "EWN and TimesLIVE report Odendaal has banned non-essential domestic and international travel by officials",
+        "EWN, TimesLIVE and The Herald report Odendaal has banned non-essential domestic and international travel by councillors and officials",
         "Daily Maverick reports the Nelson Mandela Bay coalition has put its promises to residents on paper, and HeraldLIVE argues the DA should be given time to restore the Bay",
         "EWN reports a February 2027 deadline to fill key senior vacancies, and Daily Maverick that he aims to cut ties with the suspended city manager",
         "HeraldLIVE reports the metro’s industrial bleed worsens as Orion threatens job losses",
@@ -3533,6 +3546,7 @@
         "HeraldLIVE reports the metro secured a R7.2bn investment amid severe job losses, and eNCA that a “jobs bloodbath” looms in Gqeberha"
       ],
       "r": [
+        "m239",
         "m235",
         "m236",
         "m217",
