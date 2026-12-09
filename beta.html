@@ -169,6 +169,8 @@
     .pick .who small { font-size: 12.5px; color: var(--muted2); }
     .pick a.r { display: block; padding: 8px 0 0; font-size: 14px; line-height: 1.38; font-weight: 500; }
     .pick a.r:hover { text-decoration: underline; }
+    .pick .open-t { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--rule); font-size: 14px; font-weight: 700; color: inherit; text-decoration: none; }
+    .pick .open-t:hover { text-decoration: underline; }
     .pick a.r span { display: block; font-size: 11.5px; font-weight: 700; color: var(--muted); }
     .pad { padding: 14px 18px; }
     .hr { border-top: 1px solid var(--rule); }
@@ -301,7 +303,10 @@
     const head = (M) => `<div class="c-head"><b><a href="${esc(M.t.url)}">${esc(M.t.k === "wef" ? "South Africa at World Economic Forum" : M.t.name)}</a></b><span class="when-t${whenAgo(M.s).fresh ? " fresh" : ""}">${whenAgo(M.s).txt}</span></div>`;
     const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
-    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${mark(p, k)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}</div>`;
+    // the tracker a person preview links to: the card's own, or for a circle preview the first tracker that names them
+    const trkOf = (p, k) => { const t = k ? D.trackers.find((x) => x.k === k) : D.trackers.find((x) => p.trackers && p.trackers.has && p.trackers.has(x.name)); return t || null; };
+    const openT = (p, k) => { const t = trkOf(p, k); return t ? `<a class="open-t" href="${esc(t.url)}">Open tracker <span aria-hidden="true">→</span></a>` : ""; };
+    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${mark(p, k)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}${openT(p, k)}</div>`;
     const pickV = (v) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || v.last || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}</div>`; };
     const noVoices = '<p class="empty">No one covering this story yet.</p>';
 
