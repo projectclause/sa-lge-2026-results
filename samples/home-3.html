@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Home sample 3: Your City | PREAMBLE</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="samples/home-base.css">
+  <link rel="stylesheet" href="css/people-rail.css">
+  <style>
+    .pl-sh { font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 10px; padding-bottom: 10px; border-bottom: 1px solid var(--rule2); }
+    .pr-cov { list-style: none; margin: 8px 0 0; padding: 0; }
+    .pr-cov li { border-bottom: 1px solid var(--rule); padding: 10px 0; }
+    .pr-cov a { display: block; } .pr-cov a:hover .pr-h { text-decoration: underline; }
+    .pr-cov .pr-meta { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; } .pr-cov time { font-weight: 400; color: var(--muted2); }
+    .pr-cov .pr-h { display: block; font-size: 15.5px; font-weight: 500; line-height: 1.38; margin-top: 3px; }
+    .pick { padding: 30px 0 8px; }
+    .pick h1 { font-size: clamp(26px, 3.4vw, 40px); letter-spacing: -.02em; margin: 0 0 4px; }
+    .pick p { margin: 0 0 18px; color: var(--muted); }
+    .cities { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
+    .cities::-webkit-scrollbar { display: none; }
+    .cities button { flex: none; font: inherit; font-weight: 700; font-size: 14px; height: 40px; padding: 0 16px; border-radius: 20px; border: 1px solid var(--rule2); background: #fff; cursor: pointer; }
+    .cities button[aria-pressed="true"] { background: var(--text); color: #fff; border-color: var(--text); }
+    .city { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 34px; margin: 22px 0 10px; padding: 26px; border-radius: 22px; background: linear-gradient(135deg, #f3f6f9, #fbfbfa); border: 1px solid var(--rule); }
+    .m-card { text-align: center; }
+    .m-card img { width: 210px; height: 210px; border-radius: 50%; object-fit: cover; object-position: center top; background: var(--blue); border: 6px solid #fff; box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+    .m-card h2 { margin: 14px 0 2px; font-size: 24px; }
+    .m-card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .pp { display: inline-block; font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 5px; color: #fff; margin-top: 8px; }
+    .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 18px; text-align: left; }
+    .facts div { background: #fff; border-radius: 12px; padding: 10px 12px; }
+    .facts b { display: block; font-size: 19px; }
+    .facts span { font-size: 12px; color: var(--muted2); }
+    .c-story .kick { font-size: 11.5px; }
+    .c-story h3 { font-size: clamp(23px, 2.6vw, 31px); line-height: 1.15; letter-spacing: -.015em; margin: 8px 0 10px; }
+    .c-story h3 a:hover { text-decoration: underline; }
+    .c-story .dek { font-size: 16.5px; line-height: 1.55; color: #2a2a2a; margin: 0 0 6px; }
+    .c-more { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .c-more a { font-size: 13px; font-weight: 700; border: 1px solid var(--rule2); background: #fff; border-radius: 16px; padding: 6px 12px; }
+    .c-more a:hover { border-color: var(--text); }
+    .also h4 { font-size: 12.5px; text-transform: uppercase; letter-spacing: .07em; margin: 20px 0 4px; color: var(--muted); }
+    .also a { display: block; padding: 8px 0; border-bottom: 1px solid var(--rule); font-weight: 600; font-size: 15px; line-height: 1.35; }
+    .also a:hover { text-decoration: underline; }
+    .also small { display: block; font-weight: 400; color: var(--muted2); font-size: 12.5px; }
+    .sec { padding: 34px 0 4px; }
+    .faces .pr-pan { background: #fff; }
+    .topics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .tp { border: 1px solid var(--rule); border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; }
+    .tp:hover { border-color: var(--text); }
+    .tp .stack { display: flex; }
+    .tp .stack img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; object-position: center top; border: 2px solid #fff; margin-left: -8px; background: var(--blue); }
+    .tp .stack img:first-child { margin-left: 0; }
+    .tp b { font-size: 16.5px; }
+    .tp p { margin: 0; font-size: 14px; line-height: 1.4; color: #333; }
+    .tp small { color: var(--muted2); font-size: 12.5px; margin-top: auto; }
+    @media (max-width: 860px) { .city { grid-template-columns: 1fr; padding: 18px; } .topics { grid-template-columns: 1fr; } .m-card img { width: 150px; height: 150px; } }
+  </style>
+</head>
+<body>
+  <div class="sample-tag"><b>Sample 3 of 4</b> · Your City: pick your metro once, and the home page leads with it every time</div>
+  <header class="mh"><div class="wrap mh-row">
+    <a class="mh-brand" href="index.html">PREAMBLE</a>
+    <nav class="mh-nav"><a href="presidency.html">Presidency</a><a href="coalitions.html">Coalitions</a><a href="mayors-tracker.html">Mayors</a><a href="us-sa-relations.html">US–SA</a><a href="madlanga.html">Madlanga</a><a href="saffa.html">SAFFA</a><a href="party-intelligence.html">Party Intelligence</a></nav>
+    <div class="mh-tools"><button class="ib" data-search><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span> <kbd>/</kbd></button></div>
+  </div></header>
+  <main class="wrap" id="app"><p class="meta" style="padding:40px 0">Loading…</p></main>
+  <footer class="ft"><div class="wrap">PREAMBLE · Your city is remembered on this device only.</div></footer>
+  <script src="samples/home-data.js"></script>
+  <script src="samples/home-search.js"></script>
+  <script src="js/people-rail.js"></script>
+  <script>
+  (async () => {
+    const [D, T] = await Promise.all([HomeData(), fetch("data/turnout-2026.json").then((r) => r.json())]);
+    const { esc, day, ago } = HD;
+    HomeSearch(D);
+    const PC = { ANC: "#00843d", DA: "#005ba6", MK: "#2b2b2b", EFF: "#c8102e", ActionSA: "#1b8a3d", IFP: "#e5a50a" };
+    const covL = (rs) => `<ul class="pr-cov">${rs.map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="pr-meta">${esc(r.src)}<time>${day(r.d)}</time></span><span class="pr-h">${esc(r.h)}</span></a></li>`).join("")}</ul>`;
+    let k = "jhb"; try { k = localStorage.getItem("pre-city") || "jhb"; } catch (e) {}
+    const coal = D.all.filter((s) => s.tracker.k === "coalitions");
+    const city = () => {
+      const m = D.mayors.find((x) => x.k === k) || D.mayors[0];
+      const place = (m.role || "").replace("Mayor of ", "");
+      const t = T.muni[k.toUpperCase()] || [];
+      const s = m.story || {};
+      const rel = [...coal, ...D.all.filter((x) => x.tracker.k !== "mayors" && x.tracker.k !== "coalitions")].filter((x) => (x.cat || "").toLowerCase().includes(place.toLowerCase().split(" ")[0]) || (x.h + " " + (x.dek || "")).includes(place)).filter((x) => !s.h || x.h.split(" ").slice(0, 2).join(" ") !== s.h.split(" ").slice(0, 2).join(" ")).sort((a, b) => b.last.localeCompare(a.last)).slice(0, 4);
+      return `<section class="city">
+        <div class="m-card"><img class="bw" src="${esc(m.img)}" alt="${esc(m.n)}"><h2>${esc(m.n)}</h2><p>${esc(m.role)}</p><span class="pp" style="background:${PC[m.party] || "#555"}">${esc(m.party)}</span>
+          <div class="facts"><div><b>${t[3] ? t[3] + "%" : "—"}</b><span>turnout, 1 Nov 2026</span></div><div><b>${t[2] ? (t[2] / 1e6).toFixed(2) + "m" : "—"}</b><span>people voted</span></div></div></div>
+        <div class="c-story"><span class="kick">${esc(place)} · latest</span><h3><a href="mayors-tracker.html">${esc(s.h || "")}</a></h3><p class="dek">${esc(s.dek || "")}</p>
+          <span class="meta">${s.n || 0} reports · updated ${s.last ? ago(s.last, D.today) : ""}</span>
+          ${s.rs ? covL(s.rs.slice().sort((a, b) => String(b.d).localeCompare(String(a.d))).slice(0, 3)) : ""}
+          <div class="also">${rel.length ? `<h4>Also in ${esc(place)}</h4>${rel.map((x) => `<a href="${esc(x.url)}">${esc(x.h)}<small>${esc(x.tracker.name)} · ${day(x.last)}</small></a>`).join("")}` : ""}</div>
+          <div class="c-more"><a href="${esc(m.page || "mayors-tracker.html")}">${esc(place)} results and mayors ›</a><a href="map.html">Ward map ›</a><a href="coalitions.html">Coalitions Tracker ›</a></div></div>
+      </section>`; };
+    // faces of the week across every tracker, in the site's key-people rail (ring = share of coverage)
+    const faces = D.people.map((p) => ({ ...p, rs: p.rs.filter((r) => HD.days(r.d, D.today) < 7).sort((a, b) => String(b.d).localeCompare(String(a.d))) })).filter((p) => p.rs.length >= 2).sort((a, b) => b.rs.length - a.rs.length).slice(0, 14).map((p) => ({ ...p, k: p.n.toLowerCase().replace(/\W+/g, "-"), short: (p.short || p.role || "").replace("Mayor of ", "").split(" · ")[0] }));
+    const app = document.getElementById("app");
+    const render = () => {
+      app.innerHTML = `<section class="pick"><h1>Your city, first.</h1><p>Pick a metro and Preamble will lead with it every time you visit.</p>
+        <div class="cities" role="group" aria-label="Choose your city">${D.mayors.map((m) => `<button data-k="${m.k}" aria-pressed="${m.k === k}">${esc((m.role || "").replace("Mayor of ", "").replace("Nelson Mandela Bay", "Nelson Mandela Bay"))}</button>`).join("")}</div></section>
+        <div id="city">${city()}</div>
+        <section class="sec faces">${PRail(faces, { title: "Faces of the week", label: "Faces of the week", list: covL, when: (r) => ago(r.d, D.today), sel: faces[0] && faces[0].k })}</section>
+        <section class="sec"><h2 class="sh">Follow a story <small>Every tracker</small></h2><div class="topics">${D.trackers.map((t) => { const ss = t.stories.slice().sort((a, b) => b.last.localeCompare(a.last)); const imgs = D.people.filter((p) => p.img && [...p.trackers].includes(t.name)).sort((a, b) => b.rs.length - a.rs.length).slice(0, 5); return `<a class="tp" href="${esc(t.url)}"><div class="stack">${imgs.map((p) => `<img class="bw" src="${esc(p.img)}" alt="">`).join("")}</div><b>${esc(t.name)}</b><p>${esc(ss[0] ? ss[0].h : "")}</p><small>${t.stories.length} stories · updated ${ss[0] ? ago(ss[0].last, D.today) : ""}</small></a>`; }).join("")}
+          <a class="tp" href="madlanga.html"><div class="stack"></div><b>Madlanga Commission</b><p>Who is testifying at the commission, and what trusted outlets report from its hearings.</p><small>Witnesses and hearings</small></a>
+          <a class="tp" href="party-intelligence.html"><div class="stack"></div><b>Party Intelligence</b><p>Every vote count from the ANC’s elective conferences since 1994, and the run-up to the 56th National Conference in December 2027.</p><small>The races for the Top 7</small></a>
+          <a class="tp" href="saffa.html"><div class="stack"></div><b>SAFFA</b><p>Where South Africans live abroad, and every embassy, high commission and consulate South Africa keeps around the world.</p><small>Interactive globe</small></a></div></section>`;
+    };
+    render();
+    app.addEventListener("click", (e) => { const b = e.target.closest(".cities button"); if (!b) return; k = b.dataset.k; try { localStorage.setItem("pre-city", k); } catch (er) {} app.querySelectorAll(".cities button").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); document.getElementById("city").innerHTML = city(); });
+  })();
+  </script>
+</body>
+</html>
