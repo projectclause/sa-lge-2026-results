@@ -4,6 +4,8 @@ const OLOGO_PR = {"702": "702", "newsday.co.za": "newsday", "Newsday": "newsday"
 // The bar under the menu filters by All / South Africa / International.
 (function () {
   "use strict";
+  // countries for the US–SA story's people: a small flag on each key-player circle
+  const FLAG_BY_NAME = { "Donald Trump": ["us", "United States"], "Joe Biden": ["us", "United States"], "Kamala Harris": ["us", "United States"], "L. Brent Bozell III": ["us", "United States"], "Reuben E. Brigety II": ["us", "United States"], "Cyril Ramaphosa": ["za", "South Africa"], "Roelf Meyer": ["za", "South Africa"], "Parks Tau": ["za", "South Africa"], "Ronald Lamola": ["za", "South Africa"], "Benjamin Netanyahu": ["il", "Israel"], "Gadi Eisenkot": ["il", "Israel"] };
   const root = document.querySelector(".pr-root"); if (!root) return;
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -66,7 +68,7 @@ const OLOGO_PR = {"702": "702", "newsday.co.za": "newsday", "Newsday": "newsday"
       const [lead, ...rest] = stories;
       // Key people and former presidents: the shared row of faces with a profile panel (js/people-rail.js)
       const when = (r) => { const t = r.t || r.d; return t.length > 10 ? agoT(t) : ago(t); };
-      const people = window.PRail((D.people || [P, D.deputy, D.minister, ...(D.team || [])]).filter(Boolean).map((x) => ({ ...x, rs: reps.filter((r) => (r.who || []).includes(x.k)) })), { title: (D.page && D.page.peopleTitle) || "Key people", label: (D.page && D.page.peopleTitle) || "Key people", list: covL, when });
+      const people = window.PRail((D.people || [P, D.deputy, D.minister, ...(D.team || [])]).filter(Boolean).map((x) => ({ ...x, flag: x.flag || (/us-sa-relations/.test(location.pathname) ? FLAG_BY_NAME[x.n] : null) || null, rs: reps.filter((r) => (r.who || []).includes(x.k)) })), { title: (D.page && D.page.peopleTitle) || "Key people", label: (D.page && D.page.peopleTitle) || "Key people", list: covL, when });
       const former = window.PRail((D.former || []).map((x) => ({ ...x, role: x.role + (x.note ? ` · ${x.note}` : ""), short: x.role.split(" of ")[0], rs: (x.arts || []).map((a) => ({ ...a, d: a.d || a.t.slice(0, 10) })) })), { title: "Former presidents", list: covL, when, unit: "article", label: "Former presidents" });
       root.innerHTML = `
         <header class="pl-ed pr-ed">
