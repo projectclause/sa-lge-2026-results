@@ -1649,7 +1649,12 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
   .secsheet li ul a[aria-current] { font-weight: 700; color: var(--text); }
 }
 /* While the phone Sections menu is open, nothing floats over it */
-body:has(.secmenu[open]) .ntp, body:has(.secmenu[open]) .nt, body:has(.secmenu[open]) .gnt-fab { display: none !important; }
+body:has(.secmenu[open]) .ask, body:has(.secmenu[open]) .ntp, body:has(.secmenu[open]) .nt, body:has(.secmenu[open]) .gnt-fab { display: none !important; }
 body:has(.secmenu[open]) { overflow: hidden; }
-body:has(.secmenu[open]) .ask { z-index: 80; }
-.secsheet { padding-bottom: 120px; }
+/* Phone header: search icon on the right, opens the ask bar */
+.sec-search { display: none; }
+@media (max-width: 980px) {
+  .sec-search { display: grid; place-items: center; width: 36px; height: 36px; margin-left: auto; margin-right: -8px; border-radius: 8px; color: var(--text); }
+  .sec-search svg { width: 21px; height: 21px; }
+  .sec-search:active { background: var(--soft); }
+}

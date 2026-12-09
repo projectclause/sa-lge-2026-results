@@ -22,6 +22,7 @@
   document.body.appendChild(wrap);
   document.body.classList.add("has-ask");
   const form = wrap.querySelector(".ask-bar"), input = wrap.querySelector(".ask-in"), sug = wrap.querySelector(".ask-sug"), thread = wrap.querySelector(".ask-thread"), msgs = wrap.querySelector(".ask-msgs");
+  if (location.hash === "#ask") setTimeout(() => { input.scrollIntoView({ block: "center" }); input.focus(); }, 60);
 
   let DATA = null;
   const load = () => DATA ? Promise.resolve(DATA) : Promise.all([
