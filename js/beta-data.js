@@ -10,10 +10,12 @@
     { k: "mayors", name: "Mayors Tracker", short: "Mayors", url: "mayors-tracker.html", src: "data/mayors-tracker.json" },
     { k: "coalitions", name: "Coalitions Tracker", short: "Coalitions", url: "coalitions.html", src: "data/coalition-auto.json" },
     { k: "wef", name: "SA at WEF", url: "sa-wef.html", src: "data/sa-wef.json" },
+    { k: "mbalula-ndz", name: "Mbalula v Dlamini-Zuma", short: "Mbalula v NDZ", url: "mbalula-v-dlamini-zuma.html", src: "data/issues/mbalula-ndz.json" },
   ];
   // Upcoming dates, each as the tracker reports it (page + outlet)
   const DATES = [
     { d: "2026-12-10", h: "Israel’s new government faces a Knesset confidence vote", note: "Gadi Eisenkot’s coalition, The Times of Israel reports", src: "The Times of Israel", page: "us-sa-relations.html", t: "US–SA Relations" },
+    { d: "2026-12-11", h: "Dlamini-Zuma’s papers due in Mbalula’s defamation case", note: "To admit her slain witness’s affidavits, EWN reports", src: "EWN", page: "mbalula-v-dlamini-zuma.html", t: "Mbalula v Dlamini-Zuma" },
     { d: "2026-12-14", end: "2026-12-15", h: "G20 leaders’ summit in Florida, without South Africa", note: "The US has barred Ramaphosa and SA officials, AP reports", src: "AP", page: "us-sa-relations.html", t: "US–SA Relations" },
     { d: "2027-01-01", h: "South Africa’s AGOA duty-free access ends", note: "Pretoria is reviewing a US letter of demands, News24 reports", src: "News24", page: "us-sa-relations.html", t: "US–SA Relations" },
     { d: "2027-12-01", month: true, h: "ANC 56th National Conference", note: "Scheduled for December 2027; some leaders want it moved to April, the Sunday Times reports", src: "The Citizen", page: "party-intelligence.html", t: "Party Intelligence" },
