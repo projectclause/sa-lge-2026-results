@@ -25,7 +25,8 @@
       const that = dates.filter((d) => d === upd).length;
       // the face on the card: whoever wrote the story's newest piece (with a photo)
       const lead = its.filter((i) => D.journalists[i.j] && D.journalists[i.j].img).sort((a, b) => b.d.localeCompare(a.d))[0];
-      return { k: e.id, e, upd, that, p: lead ? D.journalists[lead.j] : null, href: "coalitions.html#" + e.id };
+      const srcs = [...new Set(its.slice().sort((a, b) => (b.d || "").localeCompare(a.d || "")).map((i) => i.src).filter(Boolean))];
+      return { k: e.id, e, upd, that, srcs, p: lead ? D.journalists[lead.j] : null, href: "coalitions.html#" + e.id };
     }).filter(Boolean);
     cards.sort((a, b) => b.upd.localeCompare(a.upd) || b.that - a.that);
     return cards.slice(0, TOP);
@@ -45,9 +46,10 @@
           <span class="nt-top"><b>${esc(c.e.cat || "Coalitions")}</b><span>${esc(c.e.place || "")}</span><time>${day(c.upd)}</time></span>
           <span class="nt-h">${esc(c.e.h)}</span>
           <span class="nt-s">${esc(c.e.dek || "")}</span>
+          <span class="nt-more"><span class="nt-src">${esc((c.srcs || []).slice(0, 3).join(" · "))}</span><span class="nt-go">Open story →</span></span>
         </span>
       </a>
-      <span class="nt-app">Coalitions Tracker · latest stories</span>
+      <span class="nt-app">Coalitions Tracker · Latest Stories</span>
       <button type="button" class="nt-x" aria-label="Hide these updates">×</button>`;
     const show = () => {
       const old = box.querySelector(".nt-in");
@@ -59,6 +61,70 @@
       i = (i + 1) % cards.length;
     };
     show();
+    // design samples (?nt=a|b|c): the first tap reveals the whole headline in place; "Open story" then follows the link
+    const ND = (new URLSearchParams(location.search).get("nt") || window.NT_DESIGN || "a").toLowerCase();
+    if (/^[abc]$/.test(ND) && !onCo) {
+      box.classList.add("nt-d" + ND);
+      const st = document.createElement("style");
+      st.textContent = `
+        .nt .nt-more { display: none; }
+        .nt.nt-open { height: auto !important; }
+        .nt.nt-open .nt-in { position: relative !important; inset: auto !important; transform: none !important; opacity: 1 !important; }
+        .nt.nt-open .nt-in.out { display: none; }
+        .nt.nt-open .nt-card { height: auto; align-items: flex-start; }
+        .nt.nt-open .nt-h { white-space: normal; overflow: visible; font-size: 17px; line-height: 1.28; }
+        .nt.nt-open .nt-s { -webkit-line-clamp: 3; margin-top: 4px; }
+        .nt.nt-open .nt-more { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px; font-size: 11.5px; }
+        .nt-src { color: var(--muted, #666); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .nt-go { flex: none; font-weight: 800; padding: 6px 12px; border-radius: 999px; }
+        /* liquid neon: green to sky blue, slowly flowing */
+        @keyframes ntFlow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+        @keyframes ntBlob { 0% { transform: translate(0,0) scale(1); } 33% { transform: translate(18%,-12%) scale(1.15); } 66% { transform: translate(-12%,10%) scale(.9); } 100% { transform: translate(0,0) scale(1); } }
+        .nt-open .nt-card { position: relative; overflow: hidden; isolation: isolate; }
+        .nt-open .nt-card::before, .nt-open .nt-card::after { content: ""; position: absolute; z-index: -1; border-radius: 50%; filter: blur(28px); animation: ntBlob 9s ease-in-out infinite; pointer-events: none; }
+        /* A: full liquid background, dark text */
+        .nt-da.nt-open .nt-card { border: 0; color: #04140a; background: linear-gradient(120deg, #e3ffd6, #d9fff2, #e0faff, #e6f4ff, #d9fff2, #e3ffd6); background-size: 300% 300%; animation: ntFlow 8s ease-in-out infinite; box-shadow: none; }
+        .nt-da.nt-open .nt-card::before { width: 65%; height: 95%; left: -10%; top: -20%; background: rgba(255,255,255,.8); }
+        .nt-da.nt-open .nt-card::after { width: 55%; height: 80%; right: -10%; bottom: -25%; background: rgba(219,242,255,.85); animation-delay: -4s; }
+        .nt-da.nt-open .nt-top, .nt-da.nt-open .nt-top b, .nt-da.nt-open .nt-s, .nt-da.nt-open .nt-src { color: #06251a; }
+        .nt-da.nt-open .nt-h { color: #021008; }
+        .nt-da .nt-go { background: #000; color: #fff; }
+        .nt-da.nt-open .nt-app { background: #000; color: #fff; }
+        .nt-da.nt-open .nt-x { background: rgba(255,255,255,.55); color: #021008; }
+        /* B: dark glass over liquid neon */
+        .nt-db.nt-open .nt-card { border: 1px solid rgba(255,255,255,.18); color: #fff; background: radial-gradient(120% 90% at 0% 0%, rgba(57,255,20,.85), transparent 55%), radial-gradient(110% 90% at 100% 100%, rgba(56,189,248,.9), transparent 55%), #06121a; box-shadow: 0 0 30px rgba(57,255,20,.35), 0 0 30px rgba(56,189,248,.35); }
+        .nt-db.nt-open .nt-card::before { width: 70%; height: 100%; left: -15%; top: -30%; background: #39ff14; opacity: .55; }
+        .nt-db.nt-open .nt-card::after { width: 70%; height: 100%; right: -15%; bottom: -35%; background: #38bdf8; opacity: .6; animation-delay: -4.5s; }
+        .nt-db.nt-open .nt-t { background: rgba(4,14,20,.55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-radius: 14px; padding: 10px 12px; }
+        .nt-db.nt-open .nt-h { color: #fff; font-size: 18px; }
+        .nt-db.nt-open .nt-s, .nt-db.nt-open .nt-top, .nt-db.nt-open .nt-src { color: #d6e2ea; }
+        .nt-db.nt-open .nt-top b { color: #7CFF5B; }
+        .nt-db.nt-open .nt-top time { color: #7dd3fc; }
+        .nt-db .nt-go { background: linear-gradient(90deg, #39ff14, #38bdf8); color: #021008; }
+        .nt-db.nt-open .nt-app { background: linear-gradient(90deg, #39ff14, #38bdf8); color: #021008; }
+        .nt-db.nt-open .nt-x { background: rgba(255,255,255,.15); color: #fff; }
+        /* C: white card inside a flowing neon liquid frame */
+        .nt-dc.nt-open .nt-card { border: 3px solid transparent; background: linear-gradient(#fff, #fff) padding-box, linear-gradient(120deg, #39ff14, #00f5a0, #38bdf8, #00f5a0, #39ff14) border-box; background-size: 100% 100%, 300% 300%; animation: ntFlow 6s ease-in-out infinite; box-shadow: 0 0 22px rgba(57,255,20,.45), 0 0 34px rgba(56,189,248,.4); }
+        .nt-dc.nt-open .nt-top b { background: linear-gradient(90deg, #16a34a, #0284c7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .nt-dc.nt-open .nt-h { background: linear-gradient(90deg, #052e16, #0c4a6e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .nt-dc .nt-go { background: linear-gradient(120deg, #39ff14, #38bdf8); background-size: 200% 200%; animation: ntFlow 4s ease-in-out infinite; color: #021008; }
+        .nt-dc.nt-open .nt-app { background: linear-gradient(90deg, #39ff14, #38bdf8); color: #021008; }
+        @media (prefers-reduced-motion: reduce) { .nt-open .nt-card, .nt-open .nt-card::before, .nt-open .nt-card::after, .nt-go { animation: none !important; } }
+        .nt-dots { display: none; }
+        .nt-dc.nt-open .nt-dots { display: flex; gap: 5px; padding: 10px 0 0; }
+        .nt-dots i { width: 6px; height: 6px; border-radius: 50%; background: #cbd5e1; }
+        .nt-dots i.on { background: linear-gradient(90deg, #39ff14, #38bdf8); width: 16px; border-radius: 3px; }
+      `;
+      document.head.appendChild(st);
+      box.addEventListener("click", (e) => {
+        const card = e.target.closest(".nt-card"); if (!card) return;
+        if (e.target.closest(".nt-go") && box.classList.contains("nt-open")) return; // follow the link
+        if (!box.classList.contains("nt-open")) {
+          e.preventDefault(); box.classList.add("nt-open"); paused = true;
+          if (ND === "c") { const at = cards.findIndex((c) => c.k === card.dataset.k); const d = document.createElement("div"); d.className = "nt-dots"; d.innerHTML = cards.map((_, j) => `<i class="${j === at ? "on" : ""}"></i>`).join(""); card.querySelector(".nt-t").appendChild(d); }
+        } else if (!e.target.closest(".nt-go")) { e.preventDefault(); box.classList.remove("nt-open"); paused = false; box.querySelectorAll(".nt-dots").forEach((d) => d.remove()); }
+      }, true);
+    }
     // on the Coalitions page: a tap opens that story in place
     if (onCo) box.addEventListener("click", (e) => {
       const card = e.target.closest(".nt-card"); if (!card) return;
