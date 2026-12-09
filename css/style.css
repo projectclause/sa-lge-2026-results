@@ -1612,3 +1612,22 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
 /* President's Office row: on narrow phones the group name sits on two lines so all four tabs fit */
 @media (max-width: 520px) { .page-tabs a.sn-2 { display: inline-flex; align-items: center; } .page-tabs a.sn-2 .sn-2t { white-space: normal; display: inline-block; width: 4.6em; line-height: 1.1; } }
 @media (max-width: 380px) { .page-tabs a { padding-left: 6px; padding-right: 6px; } }
+/* Site header: PREAMBLE | sections (US–SA … 2026 LGE Results), and the section's own tabs as a second row */
+.masthead-row { gap: 18px; }
+.brand-sep { flex: none; width: 1px; height: 20px; background: var(--rule); }
+.secnav { display: flex; gap: 22px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.secnav::-webkit-scrollbar { display: none; }
+.secnav a { white-space: nowrap; color: var(--muted2); text-decoration: none; font-size: 14.5px; font-weight: 600; padding: 15px 0 14px; }
+.secnav a:hover { color: var(--text); }
+.secnav a[aria-current] { color: var(--text); box-shadow: inset 0 -2px 0 var(--text); }
+.subtabs { border-top: 1px solid var(--rule); background: #fff; }
+.subtabs .wrap { display: flex; align-items: center; min-height: 42px; }
+.subtabs .page-tabs { margin-left: -10px; }
+.subtabs .page-tabs .sn-home, .subtabs .page-tabs .sn-sep { display: none; }
+@media (max-width: 720px) {
+  .masthead-row { gap: 12px; }
+  .secnav { gap: 16px; -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
+  .secnav a { font-size: 13.5px; padding: 15px 0 14px; }
+  .subtabs .wrap { min-height: 38px; }
+  .subtabs .page-tabs { margin-left: -7px; }
+}
