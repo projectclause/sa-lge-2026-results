@@ -721,6 +721,256 @@
    ]
   }
  ],
- "voices": [],
- "voices_note": ""
+ "voices": [
+  {
+   "k": "xaba",
+   "n": "Ronnie Xaba",
+   "o": "IOL",
+   "role": "Journalist, IOL",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-09T08:08:18Z",
+   "arts": [
+    {
+     "h": "US faces questions over treatment of South Africa as G20 approaches",
+     "src": "IOL",
+     "t": "2026-12-09T08:08:18Z",
+     "url": "https://iol.co.za/business/economy/2026-12-09-us-faces-questions-over-treatment-of-south-africa-as-g20-approaches/"
+    }
+   ],
+   "latest": {
+    "h": "US faces questions over treatment of South Africa as G20 approaches",
+    "src": "IOL",
+    "t": "2026-12-09T08:08:18Z",
+    "url": "https://iol.co.za/business/economy/2026-12-09-us-faces-questions-over-treatment-of-south-africa-as-g20-approaches/"
+   },
+   "logo": "iol"
+  },
+  {
+   "k": "magee",
+   "n": "Caolán Magee",
+   "o": "Al Jazeera",
+   "role": "Journalist, Al Jazeera",
+   "scope": "International",
+   "n7": 1,
+   "last": "2026-12-08T11:13:54Z",
+   "arts": [
+    {
+     "h": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
+     "src": "Al Jazeera",
+     "t": "2026-12-08T11:13:54Z",
+     "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list"
+    }
+   ],
+   "latest": {
+    "h": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
+    "src": "Al Jazeera",
+    "t": "2026-12-08T11:13:54Z",
+    "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list"
+   },
+   "logo": "aljazeera"
+  },
+  {
+   "k": "imray",
+   "n": "Gerald Imray",
+   "o": "Associated Press",
+   "role": "Journalist, Associated Press",
+   "scope": "International",
+   "n7": 1,
+   "last": "2026-12-07T02:05:18Z",
+   "arts": [
+    {
+     "h": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
+     "src": "Associated Press",
+     "t": "2026-12-07T02:05:18Z",
+     "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43"
+    }
+   ],
+   "latest": {
+    "h": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
+    "src": "Associated Press",
+    "t": "2026-12-07T02:05:18Z",
+    "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43"
+   },
+   "logo": "ap",
+   "img": "assets/journalists/gerald-imray.jpg"
+  },
+  {
+   "k": "gerber",
+   "n": "Jan Gerber",
+   "o": "News24",
+   "role": "Parliamentary journalist, News24",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-24T17:29:27Z",
+   "arts": [
+    {
+     "h": "‘Not really holding any hope’ for saving AGOA: SA is turning to new markets, says Ramaphosa",
+     "src": "News24",
+     "t": "2026-11-24T17:29:27Z",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQejN4bV9FYUw4RDJWXzJTNE82QkktV3ZfVE9LVWxLTTJFQW9hMlJodFFseTFyLU9FZTVlODJTUDZHUUV6di1mY1k1T1ktZUhnVk5kX1JCdVV2Q2l1SlZVXzdzajNkaW90RHEwbnNMSk41SHQtZ2xxUXhzUU5CbDcybGl6TzR4bUhLcU5SOWtmWFQzeXVtNGxYNnZIY2NSYmh0aXJwTE5XXzBGMU5CUDJZMUlaSU1rWGw2SmsyQVU0WVBycGFJT3djUDk3UjdHdw?oc=5"
+    }
+   ],
+   "latest": {
+    "h": "‘Not really holding any hope’ for saving AGOA: SA is turning to new markets, says Ramaphosa",
+    "src": "News24",
+    "t": "2026-11-24T17:29:27Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQejN4bV9FYUw4RDJWXzJTNE82QkktV3ZfVE9LVWxLTTJFQW9hMlJodFFseTFyLU9FZTVlODJTUDZHUUV6di1mY1k1T1ktZUhnVk5kX1JCdVV2Q2l1SlZVXzdzajNkaW90RHEwbnNMSk41SHQtZ2xxUXhzUU5CbDcybGl6TzR4bUhLcU5SOWtmWFQzeXVtNGxYNnZIY2NSYmh0aXJwTE5XXzBGMU5CUDJZMUlaSU1rWGw2SmsyQVU0WVBycGFJT3djUDk3UjdHdw?oc=5"
+   },
+   "logo": "news24",
+   "img": "assets/journalists/jan-gerber.jpg"
+  },
+  {
+   "k": "dlamini",
+   "n": "Kuseni Dlamini",
+   "o": "TimesLIVE",
+   "role": "President of the American Chamber of Commerce in South Africa, writing in TimesLIVE",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-21T22:00:00Z",
+   "arts": [
+    {
+     "h": "KUSENI DLAMINI | Economics must trump politics in relations with US",
+     "src": "TimesLIVE",
+     "t": "2026-11-21T22:00:00Z",
+     "url": "https://www.timeslive.co.za/opinion/2026-11-21-kuseni-dlamini-economics-must-trump-politics-in-relations-with-us/"
+    }
+   ],
+   "latest": {
+    "h": "KUSENI DLAMINI | Economics must trump politics in relations with US",
+    "src": "TimesLIVE",
+    "t": "2026-11-21T22:00:00Z",
+    "url": "https://www.timeslive.co.za/opinion/2026-11-21-kuseni-dlamini-economics-must-trump-politics-in-relations-with-us/"
+   },
+   "logo": "timeslive"
+  },
+  {
+   "k": "fabricius",
+   "n": "Peter Fabricius",
+   "o": "Daily Maverick",
+   "role": "Journalist, Daily Maverick",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-06T22:00:00Z",
+   "arts": [
+    {
+     "h": "Blue landslide in US gives SA hope — but Trump still has sharp teeth",
+     "src": "Daily Maverick",
+     "t": "2026-11-06T22:00:00Z",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-06-blue-landslide-in-us-gives-sa-hope-but-trump-still-has-sharp-teeth/"
+    },
+    {
+     "h": "What now? — Experts weigh in after Trump boots SA from Agoa",
+     "src": "Daily Maverick",
+     "t": "2026-11-03T00:49:00Z",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-03-what-now-experts-weigh-in-after-trump-boots-sa-from-agoa"
+    }
+   ],
+   "latest": {
+    "h": "Blue landslide in US gives SA hope — but Trump still has sharp teeth",
+    "src": "Daily Maverick",
+    "t": "2026-11-06T22:00:00Z",
+    "url": "https://www.dailymaverick.co.za/article/2026-11-06-blue-landslide-in-us-gives-sa-hope-but-trump-still-has-sharp-teeth/"
+   },
+   "logo": "dailymaverick"
+  },
+  {
+   "k": "magubane",
+   "n": "Khulekani Magubane",
+   "o": "Sunday Times",
+   "role": "Journalist, Sunday Times",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-07T03:00:00Z",
+   "arts": [
+    {
+     "h": "SA faces higher US trade costs after Agoa exit",
+     "src": "Sunday Times",
+     "t": "2026-11-07T03:00:00Z",
+     "url": "https://www.sundaytimes.timeslive.co.za/business/2026-11-07-sa-faces-higher-us-trade-costs-after-agoa-exit/"
+    }
+   ],
+   "latest": {
+    "h": "SA faces higher US trade costs after Agoa exit",
+    "src": "Sunday Times",
+    "t": "2026-11-07T03:00:00Z",
+    "url": "https://www.sundaytimes.timeslive.co.za/business/2026-11-07-sa-faces-higher-us-trade-costs-after-agoa-exit/"
+   },
+   "logo": "sundaytimes"
+  },
+  {
+   "k": "sekhampu",
+   "n": "Joseph Sekhampu",
+   "o": "IOL",
+   "role": "Chief director, NWU Business School, writing in IOL",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-06T10:26:23Z",
+   "arts": [
+    {
+     "h": "Who pays for South Africa’s AGOA standoff?",
+     "src": "IOL",
+     "t": "2026-11-06T10:26:23Z",
+     "url": "https://iol.co.za/opinion/2026-11-06-who-pays-for-south-africas-agoa-standoff/"
+    }
+   ],
+   "latest": {
+    "h": "Who pays for South Africa’s AGOA standoff?",
+    "src": "IOL",
+    "t": "2026-11-06T10:26:23Z",
+    "url": "https://iol.co.za/opinion/2026-11-06-who-pays-for-south-africas-agoa-standoff/"
+   },
+   "logo": "iol"
+  },
+  {
+   "k": "sithole",
+   "n": "Khaya Sithole",
+   "o": "Business Day",
+   "role": "Columnist, Business Day",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-05T03:00:00Z",
+   "arts": [
+    {
+     "h": "KHAYA SITHOLE | Diplomatic rift with US deepens after Agoa withdrawal",
+     "src": "Business Day",
+     "t": "2026-11-05T03:00:00Z",
+     "url": "https://www.businessday.co.za/opinion/2026-11-05-khaya-sithole-diplomatic-rift-with-us-deepens-after-agoa-withdrawal/"
+    }
+   ],
+   "latest": {
+    "h": "KHAYA SITHOLE | Diplomatic rift with US deepens after Agoa withdrawal",
+    "src": "Business Day",
+    "t": "2026-11-05T03:00:00Z",
+    "url": "https://www.businessday.co.za/opinion/2026-11-05-khaya-sithole-diplomatic-rift-with-us-deepens-after-agoa-withdrawal/"
+   },
+   "logo": "businessday",
+   "img": "assets/journalists/khaya-sithole.jpg"
+  },
+  {
+   "k": "kathrada",
+   "n": "Hasina Kathrada",
+   "o": "Mail & Guardian",
+   "role": "Journalist, Mail & Guardian",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-03T05:09:27Z",
+   "arts": [
+    {
+     "h": "SA challenges Trump’s AGOA decision",
+     "src": "Mail & Guardian",
+     "t": "2026-11-03T05:09:27Z",
+     "url": "https://mg.co.za/news/south-africa/2026-11-03-sa-challenges-trump-s-agoa-decision/"
+    }
+   ],
+   "latest": {
+    "h": "SA challenges Trump’s AGOA decision",
+    "src": "Mail & Guardian",
+    "t": "2026-11-03T05:09:27Z",
+    "url": "https://mg.co.za/news/south-africa/2026-11-03-sa-challenges-trump-s-agoa-decision/"
+   },
+   "logo": "mailguardian"
+  }
+ ],
+ "voices_note": "Journalists and writers whose own articles on US–South Africa relations we found, newest first."
 }
