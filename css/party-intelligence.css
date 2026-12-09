@@ -189,5 +189,3 @@
 .pi-wrap .pi-sec > h2 { font-family: "Cooper Hewitt", "DM Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 600; letter-spacing: -.01em; }
 /* Every title on the page in Cooper Hewitt Semibold */
 .pi-wrap .pi-next h2, .pi-wrap .pi-next .pi-when, .pi-wrap .pi-races-viz .pi-rh h3 { font-family: "Cooper Hewitt", "DM Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 600; }
-/* Race tables a little narrower and centred */
-.pi-races-viz .pi-race { max-width: 760px; margin-left: auto; margin-right: auto; }
