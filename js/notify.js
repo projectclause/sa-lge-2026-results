@@ -77,29 +77,43 @@
         .nt.nt-open .nt-more { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px; font-size: 11.5px; }
         .nt-src { color: var(--muted, #666); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         .nt-go { flex: none; font-weight: 800; padding: 6px 12px; border-radius: 999px; }
-        /* A: expand in place, neon edge, sky-blue button */
-        .nt-da.nt-open .nt-card { border: 1px solid #39ff14; box-shadow: inset 4px 0 0 #39ff14, 0 10px 30px rgba(0,0,0,.12); }
-        .nt-da.nt-open .nt-top b { color: #0a8f00; }
-        .nt-da .nt-go { background: #38bdf8; color: #04263a; }
-        /* B: dark spotlight with neon glow */
-        .nt-db.nt-open .nt-card { background: #0b0f14; color: #fff; border: 1.5px solid #39ff14; box-shadow: 0 0 0 3px rgba(57,255,20,.18), 0 0 24px rgba(57,255,20,.45); }
-        .nt-db.nt-open .nt-h { color: #fff; font-size: 19px; }
-        .nt-db.nt-open .nt-s, .nt-db.nt-open .nt-top, .nt-db.nt-open .nt-src { color: #c9d3dd; }
-        .nt-db.nt-open .nt-top b { color: #39ff14; }
+        /* liquid neon: green to sky blue, slowly flowing */
+        @keyframes ntFlow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+        @keyframes ntBlob { 0% { transform: translate(0,0) scale(1); } 33% { transform: translate(18%,-12%) scale(1.15); } 66% { transform: translate(-12%,10%) scale(.9); } 100% { transform: translate(0,0) scale(1); } }
+        .nt-open .nt-card { position: relative; overflow: hidden; isolation: isolate; }
+        .nt-open .nt-card::before, .nt-open .nt-card::after { content: ""; position: absolute; z-index: -1; border-radius: 50%; filter: blur(28px); animation: ntBlob 9s ease-in-out infinite; pointer-events: none; }
+        /* A: full liquid background, dark text */
+        .nt-da.nt-open .nt-card { border: 0; color: #04140a; background: linear-gradient(120deg, #39ff14, #00f5a0, #22d3ee, #38bdf8, #00f5a0, #39ff14); background-size: 300% 300%; animation: ntFlow 8s ease-in-out infinite; box-shadow: 0 12px 34px rgba(56,189,248,.45), 0 0 26px rgba(57,255,20,.35); }
+        .nt-da.nt-open .nt-card::before { width: 60%; height: 90%; left: -10%; top: -20%; background: rgba(255,255,255,.45); }
+        .nt-da.nt-open .nt-card::after { width: 55%; height: 80%; right: -10%; bottom: -25%; background: rgba(14,165,233,.55); animation-delay: -4s; }
+        .nt-da.nt-open .nt-top, .nt-da.nt-open .nt-top b, .nt-da.nt-open .nt-s, .nt-da.nt-open .nt-src { color: #06251a; }
+        .nt-da.nt-open .nt-h { color: #021008; }
+        .nt-da .nt-go { background: #021008; color: #39ff14; }
+        .nt-da.nt-open .nt-app { background: #021008; color: #39ff14; }
+        .nt-da.nt-open .nt-x { background: rgba(255,255,255,.55); color: #021008; }
+        /* B: dark glass over liquid neon */
+        .nt-db.nt-open .nt-card { border: 1px solid rgba(255,255,255,.18); color: #fff; background: radial-gradient(120% 90% at 0% 0%, rgba(57,255,20,.85), transparent 55%), radial-gradient(110% 90% at 100% 100%, rgba(56,189,248,.9), transparent 55%), #06121a; box-shadow: 0 0 30px rgba(57,255,20,.35), 0 0 30px rgba(56,189,248,.35); }
+        .nt-db.nt-open .nt-card::before { width: 70%; height: 100%; left: -15%; top: -30%; background: #39ff14; opacity: .55; }
+        .nt-db.nt-open .nt-card::after { width: 70%; height: 100%; right: -15%; bottom: -35%; background: #38bdf8; opacity: .6; animation-delay: -4.5s; }
+        .nt-db.nt-open .nt-t { background: rgba(4,14,20,.55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-radius: 14px; padding: 10px 12px; }
+        .nt-db.nt-open .nt-h { color: #fff; font-size: 18px; }
+        .nt-db.nt-open .nt-s, .nt-db.nt-open .nt-top, .nt-db.nt-open .nt-src { color: #d6e2ea; }
+        .nt-db.nt-open .nt-top b { color: #7CFF5B; }
         .nt-db.nt-open .nt-top time { color: #7dd3fc; }
-        .nt-db .nt-go { background: transparent; color: #7dd3fc; box-shadow: inset 0 0 0 1.5px #38bdf8; }
-        .nt-db.nt-open .nt-app { background: #39ff14; color: #000; }
-        .nt-db.nt-open .nt-x { background: #1c242d; color: #fff; }
-        /* C: sky-blue header strip, neon time, story dots */
-        .nt-dc.nt-open .nt-card { padding-top: 34px; border: 1px solid #bae6fd; background: linear-gradient(#38bdf8 0 26px, #fff 26px); }
-        .nt-dc.nt-open .nt-app { top: 6px; left: 14px; background: transparent; color: #04263a; font-size: 11px; padding: 0; }
-        .nt-dc.nt-open .nt-x { top: 2px; background: rgba(255,255,255,.6); color: #04263a; }
-        .nt-dc.nt-open .nt-top time { background: #39ff14; color: #000; font-weight: 800; padding: 0 6px; border-radius: 6px; }
-        .nt-dc .nt-go { background: #0b0f14; color: #39ff14; }
+        .nt-db .nt-go { background: linear-gradient(90deg, #39ff14, #38bdf8); color: #021008; }
+        .nt-db.nt-open .nt-app { background: linear-gradient(90deg, #39ff14, #38bdf8); color: #021008; }
+        .nt-db.nt-open .nt-x { background: rgba(255,255,255,.15); color: #fff; }
+        /* C: white card inside a flowing neon liquid frame */
+        .nt-dc.nt-open .nt-card { border: 3px solid transparent; background: linear-gradient(#fff, #fff) padding-box, linear-gradient(120deg, #39ff14, #00f5a0, #38bdf8, #00f5a0, #39ff14) border-box; background-size: 100% 100%, 300% 300%; animation: ntFlow 6s ease-in-out infinite; box-shadow: 0 0 22px rgba(57,255,20,.45), 0 0 34px rgba(56,189,248,.4); }
+        .nt-dc.nt-open .nt-top b { background: linear-gradient(90deg, #16a34a, #0284c7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .nt-dc.nt-open .nt-h { background: linear-gradient(90deg, #052e16, #0c4a6e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .nt-dc .nt-go { background: linear-gradient(120deg, #39ff14, #38bdf8); background-size: 200% 200%; animation: ntFlow 4s ease-in-out infinite; color: #021008; }
+        .nt-dc.nt-open .nt-app { background: linear-gradient(90deg, #39ff14, #38bdf8); color: #021008; }
+        @media (prefers-reduced-motion: reduce) { .nt-open .nt-card, .nt-open .nt-card::before, .nt-open .nt-card::after, .nt-go { animation: none !important; } }
         .nt-dots { display: none; }
         .nt-dc.nt-open .nt-dots { display: flex; gap: 5px; padding: 10px 0 0; }
         .nt-dots i { width: 6px; height: 6px; border-radius: 50%; background: #cbd5e1; }
-        .nt-dots i.on { background: #38bdf8; width: 16px; border-radius: 3px; }
+        .nt-dots i.on { background: linear-gradient(90deg, #39ff14, #38bdf8); width: 16px; border-radius: 3px; }
       `;
       document.head.appendChild(st);
       box.addEventListener("click", (e) => {
