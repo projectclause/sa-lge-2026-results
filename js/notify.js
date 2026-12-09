@@ -15,8 +15,48 @@
   // one card per story: the six most recently updated Coalitions Tracker stories, newest first. A story's date is its
   // newest report or piece; on the same day, the story with more reports that day goes first. Rebuilt whenever the
   // data refreshes, so the cards always follow the latest stories.
-  const TOP = 6;
+  const TOP = 8;
+  // every tracker's stories (home page and Beta): the same card for each story, newest story first across all trackers
+  const TRK = [
+    ["Presidency", "presidency.html", "data/presidency.json"],
+    ["GNU", "gnu.html", "data/gnu.json"],
+    ["US–SA Relations", "us-sa-relations.html", "data/issues/us-sa.json"],
+    ["Mayors Tracker", "mayors-tracker.html", "data/mayors-tracker.json"],
+    ["Mbalula v Dlamini-Zuma", "mbalula-v-dlamini-zuma.html", "data/issues/mbalula-ndz.json"],
+    ["SA at WEF", "sa-wef.html", "data/sa-wef.json"],
+  ];
+  function buildTracker([tn, page], X) {
+    const P = {};
+    ["president", "deputy", "minister"].forEach((k) => { if (X[k] && X[k].k) P[X[k].k] = X[k]; });
+    ["people", "mayors", "team", "former"].forEach((k) => { if (Array.isArray(X[k])) X[k].forEach((p) => { if (p.k) P[p.k] = p; }); });
+    if (X.team && Array.isArray(X.team.people)) X.team.people.forEach((p) => { if (p.k) P[p.k] = p; });
+    const rep = {}; (X.reports || []).forEach((r) => { rep[r.id] = r; });
+    return (X.stories || []).map((st) => {
+      const rs = (st.r || []).map((id) => rep[id]).filter((r) => r && (r.d || r.t));
+      if (!rs.length || !st.h) return null;
+      const when = (r) => r.t || ((r.d || "") + "T12:00:00Z");
+      rs.sort((a, b) => when(b).localeCompare(when(a)));
+      const upd = (rs[0].d || rs[0].t).slice(0, 10);
+      const that = rs.filter((r) => (r.d || r.t).slice(0, 10) === upd).length;
+      // the face on the card: the person named most in the story's newest reports (with a photo)
+      const n = {}; rs.slice(0, 6).forEach((r) => (r.who || []).forEach((k) => { if (P[k] && P[k].img) n[k] = (n[k] || 0) + 1; }));
+      const top = Object.keys(n).sort((a, b) => n[b] - n[a])[0];
+      return { k: tn + ":" + st.id, tn, e: { cat: st.cat || tn, place: tn, h: st.h, dek: st.dek || "" }, upd, at: when(rs[0]), that, srcs: [...new Set(rs.map((r) => r.src).filter(Boolean))], p: top ? { img: P[top].img } : null, href: `${page}#${encodeURIComponent(st.id)}` };
+    }).filter(Boolean);
+  }
   function build(D) {
+    if (D && D.co) {
+      const all = buildCo(D.co, 99).concat(...D.tr.map(([t, X]) => buildTracker(t, X)));
+      const at = (c) => c.at || c.upd + "T12:00:00Z";
+      all.sort((a, b) => b.upd.localeCompare(a.upd) || at(b).localeCompare(at(a)) || b.that - a.that);
+      // every tracker's newest story first (newest tracker first), then each tracker's next story, until the cards are full
+      const seen = {}, first = [], rest = [];
+      all.forEach((c) => { (seen[c.tn] ? rest : first).push(c); seen[c.tn] = 1; });
+      return first.concat(rest).slice(0, TOP);
+    }
+    return buildCo(D, 6);
+  }
+  function buildCo(D, top) {
     const byId = new Map(D.items.map((i) => [i.id, i]));
     const cards = D.events.map((e) => {
       const its = (e.items || []).map((id) => byId.get(id)).filter(Boolean);
@@ -26,10 +66,10 @@
       // the face on the card: whoever wrote the story's newest piece (with a photo)
       const lead = its.filter((i) => D.journalists[i.j] && D.journalists[i.j].img).sort((a, b) => b.d.localeCompare(a.d))[0];
       const srcs = [...new Set(its.slice().sort((a, b) => (b.d || "").localeCompare(a.d || "")).map((i) => i.src).filter(Boolean))];
-      return { k: e.id, e, upd, that, srcs, p: lead ? D.journalists[lead.j] : null, href: "coalitions.html#" + e.id };
+      return { k: e.id, tn: "Coalitions Tracker", e, upd, that, srcs, p: lead ? D.journalists[lead.j] : null, href: "coalitions.html#" + e.id };
     }).filter(Boolean);
     cards.sort((a, b) => b.upd.localeCompare(a.upd) || b.that - a.that);
-    return cards.slice(0, TOP);
+    return cards.slice(0, top);
   }
 
   function start(ask, D) {
@@ -49,7 +89,7 @@
           <span class="nt-more"><span class="nt-src">${esc((c.srcs || []).slice(0, 3).join(" · "))}</span><span class="nt-go">Open story →</span></span>
         </span>
       </a>
-      <span class="nt-app">Coalitions Tracker · Latest Stories</span>
+      <span class="nt-app">${esc(c.tn || "Coalitions Tracker")} · Latest Stories</span>
       <button type="button" class="nt-x" aria-label="Hide these updates">×</button>`;
     const show = () => {
       const old = box.querySelector(".nt-in");
@@ -145,7 +185,10 @@
   }
 
   const wait = (n) => { const ask = document.querySelector(".ask"); if (ask) return Promise.resolve(ask); return n > 0 ? new Promise((r) => setTimeout(r, 100)).then(() => wait(n - 1)) : Promise.reject(); };
-  const load = () => window.PreambleFeed ? PreambleFeed.load() : fetch("data/coalition-feed.json", { cache: "no-cache" }).then((r) => r.json());
+  const loadCo = () => window.PreambleFeed ? PreambleFeed.load() : fetch("data/coalition-feed.json", { cache: "no-cache" }).then((r) => r.json());
+  const get = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json()).catch(() => null);
+  // home page and Beta: the coalitions feed plus every other tracker; the Coalitions page: its own stories only
+  const load = () => onCo ? loadCo() : Promise.all([loadCo(), ...TRK.map((t) => get(t[2]))]).then(([co, ...xs]) => ({ co, tr: TRK.map((t, i) => [t, xs[i]]).filter(([, x]) => x) }));
   // the tracker feed is large: fetch it only once the page itself has loaded and the browser is idle
   const idle = () => new Promise((r) => { const go = () => (window.requestIdleCallback ? requestIdleCallback(r, { timeout: 4000 }) : setTimeout(r, 1500)); document.readyState === "complete" ? go() : addEventListener("load", go, { once: true }); });
   idle().then(() => Promise.all([wait(50), load()])).then(([ask, D]) => start(ask, D)).catch(() => {});
