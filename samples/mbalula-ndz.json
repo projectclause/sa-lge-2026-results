@@ -1,0 +1,667 @@
+{
+ "note": "Mbalula v Dlamini-Zuma (preview): the defamation case over vote-buying claims at the ANC’s 2022 Nasrec conference. Headlines are each outlet’s own; summaries Preamble’s.",
+ "updated": "2026-12-09",
+ "page": {
+  "key": "mbalula-ndz",
+  "title": "Mbalula v Dlamini-Zuma",
+  "peopleTitle": "In the case",
+  "info": "Preamble’s case tracker gathers reporting on Fikile Mbalula’s defamation case against Nkosazana Dlamini-Zuma. It groups reports on the same event into one story, writes a short summary, and links back to every original article. The allegations have not been proven in court. None of these journalists write for Preamble."
+ },
+ "people": [
+  {
+   "k": "mbalula",
+   "n": "Fikile Mbalula",
+   "role": "ANC secretary-general; suing",
+   "short": "Suing",
+   "img": "assets/party-intelligence/fikile-mbalula.webp"
+  },
+  {
+   "k": "ndz",
+   "n": "Nkosazana Dlamini-Zuma",
+   "role": "ANC NEC member; defending",
+   "short": "Defending",
+   "img": "assets/party-intelligence/nkosazana-dlamini-zuma.webp"
+  },
+  {
+   "k": "sibiya",
+   "n": "Mandla Themba Sibiya",
+   "role": "Her witness; killed on 22 November",
+   "short": "Witness"
+  },
+  {
+   "k": "viljoen",
+   "n": "Henno Viljoen",
+   "role": "Acting judge, Johannesburg High Court",
+   "short": "Judge"
+  }
+ ],
+ "reports": [
+  {
+   "id": "c1",
+   "d": "2026-12-09",
+   "scope": "South Africa",
+   "src": "Business Day",
+   "logo": "businessday",
+   "h": "Bid to admit slain witness’s evidence delays Mbalula defamation hearing",
+   "url": "https://www.businessday.co.za/news/law/2026-12-09-bid-to-admit-slain-witnesss-evidence-delays-mbalula-defamation-hearing/",
+   "who": [
+    "mbalula",
+    "ndz",
+    "sibiya"
+   ]
+  },
+  {
+   "id": "c2",
+   "d": "2026-12-09",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "NDZ given Friday deadline to submit papers for court to admit evidence from deceased witness",
+   "url": "https://www.ewn.co.za/ndz-given-fri-deadline-to-submit-papers-for-court-to-admit-evidence-from-deceased-witness/",
+   "who": [
+    "ndz",
+    "viljoen"
+   ]
+  },
+  {
+   "id": "c3",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "Sunday World",
+   "logo": "sundayworld",
+   "h": "Court wants proof of Dlamini-Zuma’s witness’ death in battle with Mbalula",
+   "url": "https://sundayworld.co.za/politics/court-wants-proof-of-dlamini-zumas-witness-death-in-battle-with-mbalula/",
+   "who": [
+    "ndz",
+    "mbalula",
+    "sibiya",
+    "viljoen"
+   ]
+  },
+  {
+   "id": "c4",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "Mail & Guardian",
+   "logo": "mailguardian",
+   "h": "Mbalula’s lawyer accuses Dlamini Zuma of conspiracy theories over slain witness",
+   "url": "https://mg.co.za/politics/2026-12-08-mbalula-s-lawyer-accuses-dlamini-zuma-of-conspiracy-theories-over-slain-witness/",
+   "who": [
+    "mbalula",
+    "ndz",
+    "sibiya"
+   ]
+  },
+  {
+   "id": "c5",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "Fikile Mbalula’s lawyers move to exclude slain witness’s affidavits over conflicting signatures",
+   "url": "https://iol.co.za/news/crime-and-courts/2026-12-08-fikile-mbalulas-lawyers-move-to-exclude-slain-witnesss-affidavits-over-conflicting-signatures/",
+   "who": [
+    "mbalula",
+    "sibiya"
+   ]
+  },
+  {
+   "id": "c6",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "‘Hear Sibiya from his grave’ – Dlamini-Zuma pleads for dead witness’s evidence to be admitted",
+   "url": "https://iol.co.za/news/crime-and-courts/2026-12-08-hear-sibiya-from-his-grave-dlamini-zuma-pleads-for-dead-witnesss-evidence-to-be-admitted/",
+   "who": [
+    "ndz",
+    "sibiya"
+   ]
+  },
+  {
+   "id": "c7",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Dlamini-Zuma says remaining witnesses in Mbalula defamation case fear for their lives",
+   "url": "https://www.ewn.co.za/dlamini-zuma-says-remaining-witnesses-in-mbalula-defamation-case-fear-for-their-lives/",
+   "who": [
+    "ndz",
+    "sibiya"
+   ]
+  },
+  {
+   "id": "c8",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "Daily Sun",
+   "logo": "dailysun",
+   "h": "Slain witness ‘feared for his life’, court hears",
+   "url": "https://www.snl24.com/news/slain-witness-feared-for-his-life-court-hears-20261208/",
+   "who": [
+    "sibiya",
+    "ndz"
+   ]
+  },
+  {
+   "id": "c9",
+   "d": "2026-12-05",
+   "scope": "South Africa",
+   "src": "The National",
+   "logo": "thenational",
+   "h": "Mbalula v Dlamini-Zuma case: Family of slain witness questions release of suspect",
+   "url": "https://thenational.co.za/news/2026-12-05-mbalula-v-dlamini-zuma-case-family-of-slain-witness-questions-release-of-suspect/",
+   "who": [
+    "sibiya"
+   ]
+  },
+  {
+   "id": "c10",
+   "d": "2026-11-30",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "Key witness in Dlamini-Zuma defamation case shot dead in Hillbrow",
+   "url": "https://iol.co.za/news/politics/key-witness-in-dlamini-zuma-defamation-case-shot-dead-in-hillbrow/",
+   "who": [
+    "sibiya",
+    "ndz",
+    "mbalula"
+   ]
+  },
+  {
+   "id": "c11",
+   "d": "2026-11-29",
+   "scope": "South Africa",
+   "src": "Sunday Times",
+   "logo": "sundaytimes",
+   "h": "Star witness in Mbalula case gunned down",
+   "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-star-witness-in-mbalula-case-gunned-down/",
+   "who": [
+    "sibiya",
+    "mbalula",
+    "ndz"
+   ]
+  },
+  {
+   "id": "c12",
+   "d": "2026-10-05",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "Court orders Mbalula, Dlamini-Zuma to testify over vote buying claims",
+   "url": "https://www.news24.com/southafrica/crime-and-courts/court-orders-mbalula-dlamini-zuma-to-testify-over-vote-buying-claims-20261005-0928",
+   "who": [
+    "mbalula",
+    "ndz",
+    "viljoen"
+   ]
+  },
+  {
+   "id": "c13",
+   "d": "2026-10-05",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "Mbalula, Dlamini-Zuma ordered to testify over vote-buying claims in defamation case",
+   "url": "https://www.citizen.co.za/news/south-africa/courts/mbalula-dlamini-zuma-vote-buying-defamation-case/",
+   "who": [
+    "mbalula",
+    "ndz",
+    "viljoen"
+   ]
+  },
+  {
+   "id": "c14",
+   "d": "2026-10-05",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "Dlamini-Zuma welcomes oral evidence order in Mbalula defamation case",
+   "url": "https://iol.co.za/news/politics/2026-10-05-dlamini-zuma-welcomes-oral-evidence-order-in-mbalula-defamation-case/",
+   "who": [
+    "ndz"
+   ]
+  },
+  {
+   "id": "c15",
+   "d": "2026-10-05",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "Oral evidence order doesn’t mean allegations are true: Mbalula",
+   "url": "https://www.sabcnews.com/sabcnews/oral-evidence-order-doesnt-mean-allegations-are-true-mbalula/",
+   "who": [
+    "mbalula"
+   ]
+  },
+  {
+   "id": "c16",
+   "d": "2026-10-05",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Mbalula vs Dlamini-Zuma: Joburg High Court demands proof over ANC elective conference vote-buying claims",
+   "url": "https://www.ewn.co.za/2026/10/05/mbalula-vs-dlamini-zuma-joburg-high-court-demands-proof-over-anc-elective-conference-vote-buying-claims",
+   "who": [
+    "mbalula",
+    "ndz"
+   ]
+  },
+  {
+   "id": "c17",
+   "d": "2026-09-16",
+   "scope": "South Africa",
+   "src": "TJ Times",
+   "logo": null,
+   "h": "Judgment reserved in Mbalula-Dlamini Zuma defamation battle over ANC vote-buying claims",
+   "url": "https://tjtimes.co.za/judgment-reserved-mbalula-dlamini-zuma",
+   "who": [
+    "mbalula",
+    "ndz",
+    "sibiya"
+   ]
+  },
+  {
+   "id": "c18",
+   "d": "2026-08-27",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "Legal battle looms as Dlamini-Zuma refuses to retract Mbalula ANC conference bribery claims",
+   "url": "https://www.news24.com/politics/legal-battle-looms-as-dlamini-zuma-refuses-to-retract-mbalula-anc-conference-bribery-claims-20260827-0884/",
+   "who": [
+    "ndz",
+    "mbalula"
+   ]
+  },
+  {
+   "id": "c19",
+   "d": "2026-08-26",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "Dlamini-Zuma apologises to Lamola in ANC vote-buying allegations storm",
+   "url": "https://www.citizen.co.za/news/south-africa/politics/dlamini-zuma-apologises-to-lamola-in-anc-vote-buying-storm/",
+   "who": [
+    "ndz",
+    "mbalula"
+   ]
+  },
+  {
+   "id": "c20",
+   "d": "2026-08-06",
+   "scope": "South Africa",
+   "src": "TimesLIVE",
+   "logo": "timeslive",
+   "h": "Lamola demands that Dlamini-Zuma retract allegations of vote-buying",
+   "url": "https://www.timeslive.co.za/news/south-africa/2026-08-06-lamola-demands-that-dlamini-zuma-retract-allegations-of-vote-buying/",
+   "who": [
+    "ndz",
+    "mbalula"
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "postponed",
+   "cat": "In court",
+   "h": "The hearing is postponed while the court weighs the slain witness’s affidavits",
+   "dek": "The oral evidence set down for 8 to 11 December was postponed indefinitely after Dlamini-Zuma asked the court to admit two affidavits by her murdered witness, Mandla Themba Sibiya, Sunday World and Business Day report. She must file further papers by Friday 11 December, and Business Day reports the case is likely to be heard again next year.",
+   "brief": [
+    "Her advocate, Muzi Sikhakhane, said Sibiya’s statements are now hearsay but should be admitted, and that Sibiya had told her lawyers he feared for his safety, IOL and Daily Sun report",
+    "Mbalula’s advocate, Smanga Sethene, said the signatures on the 4 September and 20 November affidavits differ and that Sibiya appears as “Buthelezi” in a delegate register, IOL reports",
+    "Sethene accused her team of advancing “conspiracy theories” by linking Sibiya’s death to the case, the Mail & Guardian reports",
+    "The court wants a death certificate and affidavits from the commissioner of oaths and the interpreter; Mbalula then has 15 days to answer and she 10 days to reply, EWN and Sunday World report",
+    "Dlamini-Zuma says two remaining witnesses fear for their lives, EWN reports"
+   ],
+   "r": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "id": "witness",
+   "cat": "Witness",
+   "h": "Dlamini-Zuma’s key witness is shot dead in Hillbrow",
+   "dek": "Mandla Themba Sibiya, 44, was shot on 22 November about 48 hours after filing a supplementary affidavit alleging Mbalula paid him R5,000 at Nasrec, the Sunday Times and IOL report. A 25-year-old man was arrested and released after the case was not placed on the roll.",
+   "brief": [
+    "Police say the suspect claims Sibiya shot at him first; they have not linked the killing to the case, IOL reports",
+    "Mbalula has denied the allegations in Sibiya’s affidavits",
+    "Sibiya’s family questions why the suspect was released, The National reports"
+   ],
+   "r": [
+    "c11",
+    "c10",
+    "c9"
+   ]
+  },
+  {
+   "id": "oral",
+   "cat": "Ruling",
+   "h": "The court orders Mbalula and Dlamini-Zuma to give oral evidence",
+   "dek": "Acting Judge Henno Viljoen ruled on 2 October that the dispute over whether Mbalula paid delegates at Nasrec in December 2022 can’t be settled on paper, News24 and The Citizen report. Both must testify and face cross-examination.",
+   "brief": [
+    "The court refused Mbalula’s damages claim in this application but said he may sue separately; costs stand over, The Citizen reports",
+    "Dlamini-Zuma welcomed the ruling, saying the court made no order for her to retract, IOL reports",
+    "Mbalula said the order is no finding that the allegations are true and that he has “nothing to hide”, SABC News reports"
+   ],
+   "r": [
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16"
+   ]
+  },
+  {
+   "id": "sept",
+   "cat": "Hearing",
+   "h": "Judgment is reserved after the first hearing on 15 September",
+   "dek": "Dlamini-Zuma’s team relied on an affidavit by Sibiya saying he “saw everything”, while Mbalula’s team questioned why he had never reported it to police or the ANC, TJ Times reports.",
+   "brief": [
+    "The parties also disputed where at Nasrec the money was allegedly handed out; she had said a clinic, TJ Times reports"
+   ],
+   "r": [
+    "c17"
+   ]
+  },
+  {
+   "id": "claim",
+   "cat": "The claim",
+   "h": "Dlamini-Zuma’s podcast claim and Mbalula’s lawsuit",
+   "dek": "On the African Renaissance Podcast on 3 August, Dlamini-Zuma said Mbalula was “dishing out money” at the 2022 Nasrec conference to be elected and for Ramaphosa to be re-elected, TimesLIVE reports. Mbalula denies it and sued after she refused to retract.",
+   "brief": [
+    "She withdrew a separate claim about Ronald Lamola but stood by the one about Mbalula, The Citizen and News24 report"
+   ],
+   "r": [
+    "c18",
+    "c19",
+    "c20"
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "k": "sethibe",
+   "n": "Thulaganyo Sethibe",
+   "o": "IOL",
+   "role": "Journalist, IOL",
+   "scope": "South Africa",
+   "n7": 2,
+   "last": "2026-12-08T08:00:00Z",
+   "arts": [
+    {
+     "h": "Fikile Mbalula’s lawyers move to exclude slain witness’s affidavits over conflicting signatures",
+     "src": "IOL",
+     "t": "2026-12-08T08:00:00Z",
+     "url": "https://iol.co.za/news/crime-and-courts/2026-12-08-fikile-mbalulas-lawyers-move-to-exclude-slain-witnesss-affidavits-over-conflicting-signatures/"
+    },
+    {
+     "h": "‘Hear Sibiya from his grave’ – Dlamini-Zuma pleads for dead witness’s evidence to be admitted",
+     "src": "IOL",
+     "t": "2026-12-08T08:00:00Z",
+     "url": "https://iol.co.za/news/crime-and-courts/2026-12-08-hear-sibiya-from-his-grave-dlamini-zuma-pleads-for-dead-witnesss-evidence-to-be-admitted/"
+    }
+   ],
+   "latest": {
+    "h": "Fikile Mbalula’s lawyers move to exclude slain witness’s affidavits over conflicting signatures",
+    "src": "IOL",
+    "t": "2026-12-08T08:00:00Z",
+    "url": "https://iol.co.za/news/crime-and-courts/2026-12-08-fikile-mbalulas-lawyers-move-to-exclude-slain-witnesss-affidavits-over-conflicting-signatures/"
+   },
+   "logo": "iol"
+  },
+  {
+   "k": "mzangwe",
+   "n": "Lunga Mzangwe",
+   "o": "Mail & Guardian",
+   "role": "Journalist, Mail & Guardian",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-08T08:00:00Z",
+   "arts": [
+    {
+     "h": "Mbalula’s lawyer accuses Dlamini Zuma of conspiracy theories over slain witness",
+     "src": "Mail & Guardian",
+     "t": "2026-12-08T08:00:00Z",
+     "url": "https://mg.co.za/politics/2026-12-08-mbalula-s-lawyer-accuses-dlamini-zuma-of-conspiracy-theories-over-slain-witness/"
+    }
+   ],
+   "latest": {
+    "h": "Mbalula’s lawyer accuses Dlamini Zuma of conspiracy theories over slain witness",
+    "src": "Mail & Guardian",
+    "t": "2026-12-08T08:00:00Z",
+    "url": "https://mg.co.za/politics/2026-12-08-mbalula-s-lawyer-accuses-dlamini-zuma-of-conspiracy-theories-over-slain-witness/"
+   },
+   "logo": "mailguardian"
+  },
+  {
+   "k": "amashabalala",
+   "n": "Mawande AmaShabalala",
+   "o": "Sunday World",
+   "role": "Journalist, Sunday World",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-08T08:00:00Z",
+   "arts": [
+    {
+     "h": "Court wants proof of Dlamini-Zuma’s witness’ death in battle with Mbalula",
+     "src": "Sunday World",
+     "t": "2026-12-08T08:00:00Z",
+     "url": "https://sundayworld.co.za/politics/court-wants-proof-of-dlamini-zumas-witness-death-in-battle-with-mbalula/"
+    }
+   ],
+   "latest": {
+    "h": "Court wants proof of Dlamini-Zuma’s witness’ death in battle with Mbalula",
+    "src": "Sunday World",
+    "t": "2026-12-08T08:00:00Z",
+    "url": "https://sundayworld.co.za/politics/court-wants-proof-of-dlamini-zumas-witness-death-in-battle-with-mbalula/"
+   },
+   "logo": "sundayworld"
+  },
+  {
+   "k": "koko",
+   "n": "Mongezi Koko",
+   "o": "EWN",
+   "role": "Journalist, EWN",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-08T08:00:00Z",
+   "arts": [
+    {
+     "h": "Dlamini-Zuma says remaining witnesses in Mbalula defamation case fear for their lives",
+     "src": "EWN",
+     "t": "2026-12-08T08:00:00Z",
+     "url": "https://www.ewn.co.za/dlamini-zuma-says-remaining-witnesses-in-mbalula-defamation-case-fear-for-their-lives/"
+    }
+   ],
+   "latest": {
+    "h": "Dlamini-Zuma says remaining witnesses in Mbalula defamation case fear for their lives",
+    "src": "EWN",
+    "t": "2026-12-08T08:00:00Z",
+    "url": "https://www.ewn.co.za/dlamini-zuma-says-remaining-witnesses-in-mbalula-defamation-case-fear-for-their-lives/"
+   },
+   "logo": "ewn"
+  },
+  {
+   "k": "medupe",
+   "n": "Kgomotso Medupe",
+   "o": "Daily Sun",
+   "role": "Journalist, Daily Sun",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-08T08:00:00Z",
+   "arts": [
+    {
+     "h": "Slain witness ‘feared for his life’, court hears",
+     "src": "Daily Sun",
+     "t": "2026-12-08T08:00:00Z",
+     "url": "https://www.snl24.com/news/slain-witness-feared-for-his-life-court-hears-20261208/"
+    }
+   ],
+   "latest": {
+    "h": "Slain witness ‘feared for his life’, court hears",
+    "src": "Daily Sun",
+    "t": "2026-12-08T08:00:00Z",
+    "url": "https://www.snl24.com/news/slain-witness-feared-for-his-life-court-hears-20261208/"
+   },
+   "logo": "dailysun"
+  },
+  {
+   "k": "phungula",
+   "n": "Willem Phungula",
+   "o": "The National",
+   "role": "Journalist, The National",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-05T08:00:00Z",
+   "arts": [
+    {
+     "h": "Mbalula v Dlamini-Zuma case: Family of slain witness questions release of suspect",
+     "src": "The National",
+     "t": "2026-12-05T08:00:00Z",
+     "url": "https://thenational.co.za/news/2026-12-05-mbalula-v-dlamini-zuma-case-family-of-slain-witness-questions-release-of-suspect/"
+    }
+   ],
+   "latest": {
+    "h": "Mbalula v Dlamini-Zuma case: Family of slain witness questions release of suspect",
+    "src": "The National",
+    "t": "2026-12-05T08:00:00Z",
+    "url": "https://thenational.co.za/news/2026-12-05-mbalula-v-dlamini-zuma-case-family-of-slain-witness-questions-release-of-suspect/"
+   },
+   "logo": "thenational",
+   "img": "assets/journalists/willem-phungula.jpg"
+  },
+  {
+   "k": "majadibodu",
+   "n": "Simon Majadibodu",
+   "o": "IOL",
+   "role": "Journalist, IOL",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-11-30T08:00:00Z",
+   "arts": [
+    {
+     "h": "Key witness in Dlamini-Zuma defamation case shot dead in Hillbrow",
+     "src": "IOL",
+     "t": "2026-11-30T08:00:00Z",
+     "url": "https://iol.co.za/news/politics/key-witness-in-dlamini-zuma-defamation-case-shot-dead-in-hillbrow/"
+    }
+   ],
+   "latest": {
+    "h": "Key witness in Dlamini-Zuma defamation case shot dead in Hillbrow",
+    "src": "IOL",
+    "t": "2026-11-30T08:00:00Z",
+    "url": "https://iol.co.za/news/politics/key-witness-in-dlamini-zuma-defamation-case-shot-dead-in-hillbrow/"
+   },
+   "logo": "iol",
+   "img": "assets/journalists/simon-majadibodu.jpg"
+  },
+  {
+   "k": "wa-afrika",
+   "n": "Mzilikazi wa Afrika",
+   "o": "Sunday Times",
+   "role": "Journalist, Sunday Times",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-11-29T08:00:00Z",
+   "arts": [
+    {
+     "h": "Star witness in Mbalula case gunned down",
+     "src": "Sunday Times",
+     "t": "2026-11-29T08:00:00Z",
+     "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-star-witness-in-mbalula-case-gunned-down/"
+    }
+   ],
+   "latest": {
+    "h": "Star witness in Mbalula case gunned down",
+    "src": "Sunday Times",
+    "t": "2026-11-29T08:00:00Z",
+    "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-star-witness-in-mbalula-case-gunned-down/"
+   },
+   "logo": "sundaytimes",
+   "img": "assets/journalists/mzilikazi-wa-afrika.jpg"
+  },
+  {
+   "k": "zwane",
+   "n": "Keletso Zwane",
+   "o": "News24",
+   "role": "Journalist, News24",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-10-05T08:00:00Z",
+   "arts": [
+    {
+     "h": "Court orders Mbalula, Dlamini-Zuma to testify over vote buying claims",
+     "src": "News24",
+     "t": "2026-10-05T08:00:00Z",
+     "url": "https://www.news24.com/southafrica/crime-and-courts/court-orders-mbalula-dlamini-zuma-to-testify-over-vote-buying-claims-20261005-0928"
+    }
+   ],
+   "latest": {
+    "h": "Court orders Mbalula, Dlamini-Zuma to testify over vote buying claims",
+    "src": "News24",
+    "t": "2026-10-05T08:00:00Z",
+    "url": "https://www.news24.com/southafrica/crime-and-courts/court-orders-mbalula-dlamini-zuma-to-testify-over-vote-buying-claims-20261005-0928"
+   },
+   "logo": "news24"
+  },
+  {
+   "k": "seeletsa",
+   "n": "Molefe Seeletsa",
+   "o": "The Citizen",
+   "role": "Journalist, The Citizen",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-10-05T08:00:00Z",
+   "arts": [
+    {
+     "h": "Mbalula, Dlamini-Zuma ordered to testify over vote-buying claims in defamation case",
+     "src": "The Citizen",
+     "t": "2026-10-05T08:00:00Z",
+     "url": "https://www.citizen.co.za/news/south-africa/courts/mbalula-dlamini-zuma-vote-buying-defamation-case/"
+    }
+   ],
+   "latest": {
+    "h": "Mbalula, Dlamini-Zuma ordered to testify over vote-buying claims in defamation case",
+    "src": "The Citizen",
+    "t": "2026-10-05T08:00:00Z",
+    "url": "https://www.citizen.co.za/news/south-africa/courts/mbalula-dlamini-zuma-vote-buying-defamation-case/"
+   },
+   "logo": "citizen"
+  },
+  {
+   "k": "capa",
+   "n": "Siyamtanda Capa",
+   "o": "News24",
+   "role": "Journalist, News24",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-08-27T08:00:00Z",
+   "arts": [
+    {
+     "h": "Legal battle looms as Dlamini-Zuma refuses to retract Mbalula ANC conference bribery claims",
+     "src": "News24",
+     "t": "2026-08-27T08:00:00Z",
+     "url": "https://www.news24.com/politics/legal-battle-looms-as-dlamini-zuma-refuses-to-retract-mbalula-anc-conference-bribery-claims-20260827-0884/"
+    }
+   ],
+   "latest": {
+    "h": "Legal battle looms as Dlamini-Zuma refuses to retract Mbalula ANC conference bribery claims",
+    "src": "News24",
+    "t": "2026-08-27T08:00:00Z",
+    "url": "https://www.news24.com/politics/legal-battle-looms-as-dlamini-zuma-refuses-to-retract-mbalula-anc-conference-bribery-claims-20260827-0884/"
+   },
+   "logo": "news24"
+  }
+ ],
+ "voices_note": "Journalists whose own reports on the case we found, newest first."
+}
