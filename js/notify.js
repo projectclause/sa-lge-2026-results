@@ -83,9 +83,9 @@
         .nt-open .nt-card { position: relative; overflow: hidden; isolation: isolate; }
         .nt-open .nt-card::before, .nt-open .nt-card::after { content: ""; position: absolute; z-index: -1; border-radius: 50%; filter: blur(28px); animation: ntBlob 9s ease-in-out infinite; pointer-events: none; }
         /* A: full liquid background, dark text */
-        .nt-da.nt-open .nt-card { border: 0; color: #04140a; background: linear-gradient(120deg, #c6ffad, #b3ffe4, #c2f5ff, #cfeaff, #b3ffe4, #c6ffad); background-size: 300% 300%; animation: ntFlow 8s ease-in-out infinite; box-shadow: none; }
-        .nt-da.nt-open .nt-card::before { width: 65%; height: 95%; left: -10%; top: -20%; background: rgba(255,255,255,.7); }
-        .nt-da.nt-open .nt-card::after { width: 55%; height: 80%; right: -10%; bottom: -25%; background: rgba(186,230,253,.8); animation-delay: -4s; }
+        .nt-da.nt-open .nt-card { border: 0; color: #04140a; background: linear-gradient(120deg, #e3ffd6, #d9fff2, #e0faff, #e6f4ff, #d9fff2, #e3ffd6); background-size: 300% 300%; animation: ntFlow 8s ease-in-out infinite; box-shadow: none; }
+        .nt-da.nt-open .nt-card::before { width: 65%; height: 95%; left: -10%; top: -20%; background: rgba(255,255,255,.8); }
+        .nt-da.nt-open .nt-card::after { width: 55%; height: 80%; right: -10%; bottom: -25%; background: rgba(219,242,255,.85); animation-delay: -4s; }
         .nt-da.nt-open .nt-top, .nt-da.nt-open .nt-top b, .nt-da.nt-open .nt-s, .nt-da.nt-open .nt-src { color: #06251a; }
         .nt-da.nt-open .nt-h { color: #021008; }
         .nt-da .nt-go { background: #021008; color: #39ff14; }
