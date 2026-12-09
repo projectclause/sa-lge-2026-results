@@ -26,7 +26,8 @@
     .secs { display: none; }
     @media (max-width: 700px) {
       .secs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; padding: 10px 8px 8px; background: #fff; }
-      .secs { position: sticky; top: 0; z-index: 55; border-bottom: 1px solid #ececec; }
+      .secs { position: sticky; top: var(--mhh, 0px); z-index: 55; border-bottom: 1px solid #ececec; }
+      .mh { z-index: 56; }
       .secs::-webkit-scrollbar { display: none; }
       .sc { display: grid; justify-items: center; align-content: start; gap: 5px; color: inherit; text-decoration: none; min-width: 0; }
       .sc-c { width: min(44px, 11.5vw); height: min(44px, 11.5vw); border-radius: 50%; background: #efefef; display: grid; place-items: center; overflow: hidden; position: relative; }
@@ -327,6 +328,10 @@
     <a href="saffa.html"><img src="assets/saffa-globe.svg" alt="" width="26" height="26">SAFFA</a>
     <a href="party-intelligence.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h10M4 17.5h13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="butt"/></svg>Party Intelligence</a>
   </div></nav>
+  <script>
+    // phones: the PREAMBLE bar stays fixed at the top, and the circle row sticks right under it
+    (function () { const h = document.querySelector(".mh"); const set = () => document.documentElement.style.setProperty("--mhh", (h ? Math.round(h.getBoundingClientRect().height) : 0) + "px"); set(); addEventListener("resize", set); addEventListener("load", set); })();
+  </script>
   <main class="wrap">
     <p class="live" data-files="data/presidency.json,data/gnu.json,data/issues/us-sa.json,data/issues/mbalula-ndz.json,data/mayors-tracker.json,data/sa-wef.json"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p>
     <div class="grid" id="cols"><p class="meta">Loading…</p></div>
