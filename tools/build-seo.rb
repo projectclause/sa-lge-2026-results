@@ -303,6 +303,7 @@ pages = {
   "mayors-nelson-mandela-bay.html" => { "@type" => "WebPage", "name" => "Nelson Mandela Bay: Mayor Retief Odendaal and his mayoral committee", "description" => "Who sits on Nelson Mandela Bay Mayor Retief Odendaal’s mayoral committee after the 2026 local elections, and the reports that name each member." },
   "mayors-tshwane.html" => { "@type" => "WebPage", "name" => "Tshwane: Mayor Nasiphi Moya and her mayoral committee", "description" => "Who sits on Tshwane Mayor Nasiphi Moya's mayoral committee after the 2026 local elections, and the reports that name each member." },
   "us-sa-relations.html" => { "@type" => "WebPage", "name" => "US–SA Relations tracker", "description" => "What South African and international outlets report about relations between the United States and South Africa: the G20 exclusion, AGOA, the envoys and the ICJ case, with links to every original report." },
+  "mbalula-v-dlamini-zuma.html" => { "@type" => "WebPage", "name" => "Mbalula v Dlamini-Zuma case tracker", "description" => "What South African outlets report about Fikile Mbalula’s defamation case against Nkosazana Dlamini-Zuma over vote-buying claims at the ANC’s 2022 Nasrec conference, with links to every original report." },
   "gnu.html" => { "@type" => "WebPage", "name" => "GNU: Government of National Unity tracker", "description" => "What South African and international outlets report about South Africa’s Government of National Unity: the DA and ANC rift, the cabinet ministers who serve in it, and every original report." },
   "sa-wef.html" => { "@type" => "WebPage", "name" => "SA at WEF", "description" => "What South African and international outlets report about South Africa at the World Economic Forum: Team South Africa's pitch for Davos 2027, the people leading it, and every original report." },
   "party-intelligence.html" => { "@type" => "WebPage", "name" => "Party Intelligence: how the ANC votes for its leaders", "description" => "Every vote count for the ANC’s top officials at its elective national conferences since 1994: who stood, who won, and by how many votes each loser fell short." },
@@ -337,6 +338,7 @@ urls << ["#{SITE}/mayors-tshwane.html", "2026-12-04", "daily", "0.6"]
 urls << ["#{SITE}/mayors-nelson-mandela-bay.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/gnu.html", "2026-12-09", "daily", "0.6"]
 urls << ["#{SITE}/us-sa-relations.html", "2026-12-09", "daily", "0.6"]
+urls << ["#{SITE}/mbalula-v-dlamini-zuma.html", "2026-12-09", "daily", "0.6"]
 urls << ["#{SITE}/gnu-news-tracker.html", "2026-12-09", "daily", "0.5"]
 urls << ["#{SITE}/sa-wef.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/party-intelligence.html", "2026-12-06", "weekly", "0.6"]
