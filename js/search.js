@@ -134,7 +134,6 @@
       if (it.kind === "Province") return { text: provLine(it.code, it.label), act: ["Show " + it.label + " on the map", () => goProv(it.code)] };
       return { text: councilLine(it.P), act: ["Open " + it.P.name + " results", () => goCouncil(it.P.id)] };
     }
-    if (window.ASK_TOPIC) { const t = window.ASK_TOPIC(text); if (t) return t; } // a page can answer topics from its own trackers (Beta)
     return { text: `I couldn’t find “${text.trim()}”. Try a municipality, province, party or mayor, for example “Who won eThekwini?”.` };
   }
 
@@ -168,16 +167,15 @@
 (function () {
   "use strict";
   const input = document.querySelector(".ask-in"); if (!input) return;
-  const EX0 = [
+  const EX = [
     "Who won City of Johannesburg?", "Who is the mayor of Cape Town?", "Who won eThekwini?", "How did the ANC do?",
     "Who won Gauteng?", "Who won Polokwane?", "Who is Patricia de Lille?", "Who won Nelson Mandela Bay?",
     "Mayor of Tshwane", "How many seats did the DA win in Ekurhuleni?", "Who won KwaZulu-Natal?", "Who won Stellenbosch?",
     "What did Clement Manyathela say?", "What is Julius Malema saying about coalitions?", "Coalition talks in Johannesburg", "What did MacG say?"
   ];
-  const EX = window.ASK_EXAMPLES || EX0; // a page can set its own examples (Beta: topics only)
-  const BASE = window.ASK_BASE || "Ask about the 2026 results…";
+  const BASE = "Ask about the 2026 results…";
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduce) { input.placeholder = BASE + " e.g. " + EX[0]; return; }
+  if (reduce) { input.placeholder = "Ask about the 2026 results… e.g. " + EX[0]; return; }
   let i = 0, j = 0, dir = 1, wait = 0;
   const busy = () => document.activeElement === input || input.value;
   setInterval(() => {

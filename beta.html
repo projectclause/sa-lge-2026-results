@@ -302,13 +302,7 @@
   <script src="js/live.js?v=20261209b"></script>
   <script src="js/elected.js?v=20261127hl"></script>
   <script src="js/feed.js?v=20261205sp"></script>
-  <script>
-  // Beta's ask bar: topic examples only, answered from every tracker's stories
-  window.ASK_BASE = "Ask about a story…";
-  window.ASK_EXAMPLES = ["Joburg’s R78bn debt crackdown", "AGOA and the 1 January deadline", "South Africa and the G20 in Miami", "The EFF’s offer to join the GNU",
-    "Mbalula v Dlamini-Zuma case", "Ramaphosa’s 3.5% pay rise", "Coalition talks in Johannesburg", "Festive-season safety in eThekwini", "Nelson Mandela Bay travel ban"];
-  </script>
-  <script src="js/search.js?v=20261209tp"></script>
+  <script src="js/search.js?v=mg11291642"></script>
   <script src="js/notify.js?v=20261205sp"></script>
   <script>
   (async () => {
@@ -397,27 +391,6 @@
       <div class="slot3" style="padding:0 18px"></div>
       <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span>Open tracker →</span></a></article>`;
 
-    // ask bar topics: the story whose headline, summary and points best match the question's words
-    const STOPW = new Set("the a an and of in on to for with about what whats is are was did does how why who when where s it its and or at by from latest news story".split(" "));
-    const askW = (t) => String(t).toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9 ]+/g, " ").split(/\s+/).filter((w) => w.length > 1 && !STOPW.has(w));
-    window.ASK_TOPIC = (q) => {
-      const qw = askW(q); if (!qw.length) return null;
-      let best = null, bs = 0;
-      const docs = D.stories.map((st) => [st, new Set(askW(st.h + " " + (st.cat || "") + " " + st.tracker.name)), new Set(askW((st.dek || "") + " " + (st.brief || []).join(" ")))]);
-      const idf = (w) => Math.log(1 + docs.length / (1 + docs.filter(([, h, b]) => h.has(w) || b.has(w)).length)); // rarer words count for more
-      const tot = qw.reduce((a, w) => a + 2 * idf(w), 0) || 1;
-      docs.forEach(([st, hw, bw]) => {
-        const sc = qw.reduce((a, w) => a + idf(w) * (hw.has(w) ? 2 : bw.has(w) ? 1 : [...hw, ...bw].some((x) => x.startsWith(w) && w.length > 3) ? 0.5 : 0), 0) / tot;
-        if (sc > bs || (sc === bs && best && st.last > best.last)) { bs = sc; best = st; }
-      });
-      if (false) D.stories.forEach((st) => {
-        const hw = new Set(askW(st.h + " " + (st.cat || "") + " " + st.tracker.name)), bw = new Set(askW((st.dek || "") + " " + (st.brief || []).join(" ")));
-        const sc = qw.reduce((a, w) => a + (hw.has(w) ? 2 : bw.has(w) ? 1 : [...hw, ...bw].some((x) => x.startsWith(w) && w.length > 3) ? 0.5 : 0), 0) / qw.length;
-        if (sc > bs || (sc === bs && best && st.last > best.last)) { bs = sc; best = st; }
-      });
-      if (!best || bs < 0.25) return null;
-      return { text: `${best.h}. ${best.dek || ""} (${best.tracker.name} · ${best.n} reports · updated ${day(best.last)})`, act: ["Open " + best.tracker.name, () => { location.href = best.url; }] };
-    };
     HomeSearch(D);
     const cols = document.getElementById("cols");
     const Ms = {};
