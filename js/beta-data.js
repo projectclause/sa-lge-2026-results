@@ -12,6 +12,7 @@
     { k: "wef", name: "SA at WEF", url: "sa-wef.html", src: "data/sa-wef.json" },
     { k: "cpt", name: "Cape Town", url: "mayors-cape-town.html", city: true },
     { k: "mbalula-ndz", name: "Mbalula v Dlamini-Zuma", short: "Mbalula v NDZ", url: "mbalula-v-dlamini-zuma.html", src: "data/issues/mbalula-ndz.json" },
+    { k: "judge-motha", name: "Judge Motha", url: "judge-motha.html", src: "data/issues/judge-motha.json" },
   ];
   // Upcoming dates, each as the tracker reports it (page + outlet)
   const DATES = [

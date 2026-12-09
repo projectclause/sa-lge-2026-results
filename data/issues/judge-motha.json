@@ -1,0 +1,642 @@
+{
+ "note": "Judge Motha: the conduct ruling against Gauteng High Court Judge Mandlenkosi Motha and his resignation. Headlines are each outlet’s own; summaries Preamble’s.",
+ "updated": "2026-12-09",
+ "page": {
+  "key": "judge-motha",
+  "title": "Judge Motha",
+  "peopleTitle": "Key players",
+  "info": "Preamble’s tracker gathers reporting on Judge Mandlenkosi Motha: the Judicial Conduct Committee ruling against him, his resignation and the reaction to it. It groups reports on the same event into one story, writes a short summary, and links back to every original article. None of these journalists write for Preamble."
+ },
+ "people": [
+  {
+   "k": "motha",
+   "n": "Mandlenkosi Motha",
+   "role": "Gauteng High Court judge; leaving the bench on 15 January",
+   "short": "Judge",
+   "img": "assets/issues/mandlenkosi-motha.webp"
+  },
+  {
+   "k": "maya",
+   "n": "Mandisa Maya",
+   "role": "Chief Justice; chairs the Judicial Service Commission",
+   "short": "Chief Justice",
+   "img": "assets/issues/mandisa-maya.webp"
+  },
+  {
+   "k": "kubayi",
+   "n": "Mmamoloko Kubayi",
+   "role": "Minister of Justice and Constitutional Development",
+   "short": "Minister",
+   "img": "assets/issues/mmamoloko-kubayi.webp"
+  },
+  {
+   "k": "ledwaba",
+   "n": "Aubrey Ledwaba",
+   "role": "Gauteng Judge President; to reprimand Motha",
+   "short": "Judge President"
+  },
+  {
+   "k": "mabindla",
+   "n": "Nolwazi Mabindla-Boqwana",
+   "role": "Western Cape Judge President; wrote the conduct ruling",
+   "short": "Wrote ruling"
+  },
+  {
+   "k": "flemming",
+   "n": "Hermanus Flemming",
+   "role": "Retired judge; one of the two complainants",
+   "short": "Complainant"
+  }
+ ],
+ "reports": [
+  {
+   "id": "m1",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "Business Day",
+   "logo": "businessday",
+   "h": "Chief justice Maya seeks meeting with judge Motha over resignation",
+   "url": "https://www.businessday.co.za/news/law/2026-12-08-chief-justice-maya-seeks-meeting-with-motha-over-his-resignation/",
+   "who": [
+    "motha",
+    "maya",
+    "mabindla"
+   ]
+  },
+  {
+   "id": "m2",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "Sunday Times",
+   "logo": "sundaytimes",
+   "h": "‘Not a light matter’: chief justice Maya seeks meeting with Motha over resignation",
+   "url": "https://www.sundaytimes.timeslive.co.za/news/2026-12-08-not-a-light-matter-chief-justice-maya-seeks-meeting-with-motha-over-resignation/",
+   "who": [
+    "motha",
+    "maya"
+   ]
+  },
+  {
+   "id": "m3",
+   "d": "2026-12-07",
+   "scope": "South Africa",
+   "src": "Africa Daily",
+   "h": "Maya seeks meeting with Judge Motha after his resignation",
+   "url": "https://africadaily.co.za/maya-seeks-meeting-with-judge-motha-after-his-resignation/",
+   "who": [
+    "motha",
+    "maya"
+   ]
+  },
+  {
+   "id": "m4",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "Mail & Guardian",
+   "logo": "mailguardian",
+   "h": "EFF questions disciplinary process against Judge Motha",
+   "url": "https://mg.co.za/news/2026-12-08-eff-questions-disciplinary-process-against-judge-motha/",
+   "who": [
+    "motha",
+    "maya",
+    "flemming"
+   ]
+  },
+  {
+   "id": "m5",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "Judge Motha’s resignation sparks outrage as various organisations demand judicial transformation",
+   "url": "https://iol.co.za/news/south-africa/2026-12-08-judge-mothas-resignation-sparks-outrage-as-various-organisations-demand-judicial-transformation/",
+   "who": [
+    "motha",
+    "kubayi",
+    "flemming"
+   ]
+  },
+  {
+   "id": "m6",
+   "d": "2026-12-07",
+   "scope": "South Africa",
+   "src": "Africa Daily",
+   "h": "Black lawyers to march on Chief Justice over Judge Motha",
+   "url": "https://africadaily.co.za/black-lawyers-to-march-on-chief-justice-over-judge-motha/",
+   "who": [
+    "motha",
+    "kubayi"
+   ]
+  },
+  {
+   "id": "m7",
+   "d": "2026-12-07",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "‘Judges must be allowed to be independent’ Minister Kubayi responds to Judge Motha’s resignation",
+   "url": "https://iol.co.za/news/south-africa/2026-12-07-judges-must-be-allowed-to-be-independent-minister-kubayi-responds-to-judge-mothas-resignation/",
+   "who": [
+    "motha",
+    "kubayi"
+   ]
+  },
+  {
+   "id": "m8",
+   "d": "2026-12-06",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "Kubayi responds to Judge Mandlenkosi Motha’s resignation over ‘no African lawyers in BEE case’ row",
+   "url": "https://www.citizen.co.za/news/kubayi-responds-to-judge-mandlenkosi-mothas-resignation-over-no-african-lawyers-in-bee-case-row/",
+   "who": [
+    "motha",
+    "kubayi"
+   ]
+  },
+  {
+   "id": "m9",
+   "d": "2026-12-07",
+   "scope": "South Africa",
+   "src": "Mail & Guardian",
+   "logo": "mailguardian",
+   "h": "Judge Mandlenkosi Motha to leave Bench after misconduct ruling sparks transformation row",
+   "url": "https://mg.co.za/news/south-africa/2026-12-07-motha-s-departure-reignites-judicial-transformation-debate/",
+   "who": [
+    "motha",
+    "ledwaba",
+    "kubayi"
+   ]
+  },
+  {
+   "id": "m10",
+   "d": "2026-12-06",
+   "scope": "South Africa",
+   "src": "Sunday Times",
+   "logo": "sundaytimes",
+   "h": "Judge Motha resigns in row over transformation",
+   "url": "https://www.sundaytimes.timeslive.co.za/news/2026-12-05-judge-motha-resigns-in-row-over-transformation/",
+   "who": [
+    "motha",
+    "ledwaba",
+    "flemming"
+   ]
+  },
+  {
+   "id": "m11",
+   "d": "2026-12-07",
+   "scope": "South Africa",
+   "src": "Conviction",
+   "h": "Judge Motha questions Eurocentric language, dress code and thinking in judiciary",
+   "url": "https://www.conviction.co.za/judge-motha-judicial-transformation/",
+   "who": [
+    "motha",
+    "ledwaba"
+   ]
+  },
+  {
+   "id": "m12",
+   "d": "2026-12-07",
+   "scope": "South Africa",
+   "src": "eNCA",
+   "logo": "enca",
+   "h": "Judge’s resignation sparks transformation debate",
+   "url": "https://www.enca.com/news/judges-resignation-sparks-transformation-debate",
+   "who": [
+    "motha"
+   ]
+  },
+  {
+   "id": "m13",
+   "d": "2026-12-08",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Legal fundi Judge Mandlenkosi Motha bows out of fraternity",
+   "url": "https://www.ewn.co.za/2026/12/08/soweto-legal-fundi-judge-mandlenkosi-motha-bows-out-of-fraternity",
+   "who": [
+    "motha"
+   ]
+  },
+  {
+   "id": "m14",
+   "d": "2026-11-11",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "JCC orders Judge Motha to receive formal warning over race comments in B-BBEE matter",
+   "url": "https://www.news24.com/southafrica/crime-and-courts/jcc-orders-judge-motha-to-receive-formal-warning-over-race-comments-in-b-bbee-matter-20261111-0924",
+   "who": [
+    "motha",
+    "mabindla",
+    "ledwaba"
+   ]
+  },
+  {
+   "id": "m15",
+   "d": "2026-11-10",
+   "scope": "South Africa",
+   "src": "SAFLII",
+   "h": "Solidarity Legal Network v Motha J; Flemming J (Retired) v Motha J [2026] ZAJSC 63",
+   "url": "https://www3.saflii.org/za/cases/ZAJSC/2026/63.html",
+   "who": [
+    "motha",
+    "mabindla",
+    "flemming",
+    "ledwaba"
+   ]
+  },
+  {
+   "id": "m16",
+   "d": "2026-11-17",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Controversial judgment over detention of undocumented asylum seekers spotlighted",
+   "url": "https://www.ewn.co.za/2026/11/17/controversial-judgment-over-detention-of-undocumented-asylum-seekers-spotlighted",
+   "who": [
+    "motha",
+    "ledwaba"
+   ]
+  },
+  {
+   "id": "m17",
+   "d": "2026-11-03",
+   "scope": "South Africa",
+   "src": "Rainbow Report",
+   "h": "SA First Forum joins court fight over asylum detention and black voices",
+   "url": "https://rainbow-report.com/article/sa-first-forum-joins-court-fight-over-asylum-detention-and-black-voices",
+   "who": [
+    "ledwaba"
+   ]
+  },
+  {
+   "id": "m18",
+   "d": "2026-09-11",
+   "scope": "South Africa",
+   "src": "GroundUp",
+   "h": "Judges split on Concourt asylum ruling",
+   "url": "https://groundup.news/article/full-bench-to-determine-how-concourt-asylum-ruling-should-be-interpreted/",
+   "who": [
+    "motha",
+    "ledwaba"
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "reactions",
+   "cat": "Reaction",
+   "h": "Black lawyers plan a march as the EFF and Azapo back Motha and Solidarity defends the ruling",
+   "dek": "The Black Lawyers Association’s Gauteng executive rejects the conduct finding and plans a peaceful march to the Office of the Chief Justice, with no date yet, IOL and Africa Daily report. The EFF says “transformation is not misconduct”, and Azapo wants the Judicial Service Commission to reconsider the ruling.",
+   "brief": [
+    "The BLA wants a meeting with Justice Minister Mmamoloko Kubayi and says raising questions about racial representation should not in itself be misconduct, IOL reports",
+    "The EFF questions why Flemming’s complaint, first dismissed by then acting deputy chief justice Madlanga, was revived on appeal, the Mail & Guardian reports",
+    "Solidarity’s Émil Glas says the advocates’ race had no bearing on the merits of the dispute and the ruling was justified, Republic Times reports"
+   ],
+   "r": [
+    "m4",
+    "m5",
+    "m6"
+   ]
+  },
+  {
+   "id": "maya",
+   "cat": "Chief Justice",
+   "h": "Chief Justice Maya asks to meet Motha, saying a judge’s resignation “is not a light matter”",
+   "dek": "Chief Justice Mandisa Maya told Parliament’s justice committee on 7 December that she wrote to Motha asking to meet him and is still waiting for his reply, Business Day and the Sunday Times report. She would not discuss the merits but said he “is not the first one” to raise transformation concerns.",
+   "brief": [
+    "Maya was answering EFF MP Rebecca Mohlala while presenting the judiciary’s 2025/26 annual report, Africa Daily reports",
+    "Kubayi told Newzroom Afrika that judges “should be allowed to be independent” and that the resignation needs the President’s permission, IOL reports"
+   ],
+   "r": [
+    "m1",
+    "m2",
+    "m3",
+    "m7",
+    "m8"
+   ]
+  },
+  {
+   "id": "resigns",
+   "cat": "Resignation",
+   "h": "Motha will leave the bench on 15 January, saying he refuses to be “lynched in public”",
+   "dek": "In a letter dated 19 November to Gauteng Judge President Aubrey Ledwaba, Motha says he will vacate office on 15 January 2027 after the conduct ruling, the Sunday Times reports. Ledwaba has forwarded the letter to the Judicial Service Commission, and the formal process is still to be completed, the Mail & Guardian reports.",
+   "brief": [
+    "Motha’s letter questions Eurocentric language, dress code and thinking in the legal system, Conviction reports",
+    "The BLA says Motha, born and based in Soweto, was appointed to the Gauteng bench about three years ago, IOL reports"
+   ],
+   "r": [
+    "m10",
+    "m9",
+    "m11",
+    "m12",
+    "m13"
+   ]
+  },
+  {
+   "id": "jcc",
+   "cat": "Conduct ruling",
+   "h": "Conduct committee finds Motha acted in a way unbecoming of a judge over the B-BBEE case",
+   "dek": "Ruling on 10 November, the Judicial Conduct Committee found Motha went too far when he ordered counsel in a 2024 B-BBEE case to argue the absence of African advocates, an issue not before the court. It issued a warning and told Judge President Ledwaba to reprimand him within 15 days, the ruling and News24 report.",
+   "brief": [
+    "The complaints came from Solidarity Legal Network and retired judge Hermanus Flemming, not the parties in the case, the ruling shows",
+    "The ruling by Western Cape Judge President Nolwazi Mabindla-Boqwana found no gross incompetence, and accepted that briefing patterns remain a challenge"
+   ],
+   "r": [
+    "m15",
+    "m14"
+   ]
+  },
+  {
+   "id": "asylum",
+   "cat": "Asylum cases",
+   "h": "His ruling keeping asylum seekers detained at Lindela goes before a full bench",
+   "dek": "In August Motha declined to release 21 detained asylum seekers and ordered Home Affairs to process them at Lindela, while Judge Stuart Wilson ordered a release in a similar case, GroundUp reports. Judge President Ledwaba sent the conflicting approaches to a full bench, which heard argument from 16 to 18 November, EWN reports.",
+   "brief": [
+    "A lawyer for five detained foreign nationals argued Motha’s ruling revives an approach other courts had rejected, EWN reports"
+   ],
+   "r": [
+    "m16",
+    "m17",
+    "m18"
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "k": "banda",
+   "n": "Amahle Banda",
+   "o": "Mail & Guardian",
+   "role": "Journalist, Mail & Guardian",
+   "scope": "South Africa",
+   "n7": 2,
+   "last": "2026-12-08T09:40:00Z",
+   "arts": [
+    {
+     "h": "EFF questions disciplinary process against Judge Motha",
+     "src": "Mail & Guardian",
+     "t": "2026-12-08T09:40:00Z",
+     "url": "https://mg.co.za/news/2026-12-08-eff-questions-disciplinary-process-against-judge-motha/"
+    },
+    {
+     "h": "Judge Mandlenkosi Motha to leave Bench after misconduct ruling sparks transformation row",
+     "src": "Mail & Guardian",
+     "t": "2026-12-07T14:43:00Z",
+     "url": "https://mg.co.za/news/south-africa/2026-12-07-motha-s-departure-reignites-judicial-transformation-debate/"
+    }
+   ],
+   "latest": {
+    "h": "EFF questions disciplinary process against Judge Motha",
+    "src": "Mail & Guardian",
+    "t": "2026-12-08T09:40:00Z",
+    "url": "https://mg.co.za/news/2026-12-08-eff-questions-disciplinary-process-against-judge-motha/"
+   }
+  },
+  {
+   "k": "koko",
+   "n": "Mongezi Koko",
+   "o": "EWN",
+   "role": "Journalist, EWN",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-08T08:15:00Z",
+   "arts": [
+    {
+     "h": "Legal fundi Judge Mandlenkosi Motha bows out of fraternity",
+     "src": "EWN",
+     "t": "2026-12-08T08:15:00Z",
+     "url": "https://www.ewn.co.za/2026/12/08/soweto-legal-fundi-judge-mandlenkosi-motha-bows-out-of-fraternity"
+    }
+   ],
+   "latest": {
+    "h": "Legal fundi Judge Mandlenkosi Motha bows out of fraternity",
+    "src": "EWN",
+    "t": "2026-12-08T08:15:00Z",
+    "url": "https://www.ewn.co.za/2026/12/08/soweto-legal-fundi-judge-mandlenkosi-motha-bows-out-of-fraternity"
+   },
+   "img": "assets/journalists/mongezi-koko.jpg"
+  },
+  {
+   "k": "masilela",
+   "n": "Sinenhlanhla Masilela",
+   "o": "IOL",
+   "role": "Journalist, IOL",
+   "scope": "South Africa",
+   "n7": 2,
+   "last": "2026-12-08T03:50:00Z",
+   "arts": [
+    {
+     "h": "Judge Motha’s resignation sparks outrage as various organisations demand judicial transformation",
+     "src": "IOL",
+     "t": "2026-12-08T03:50:00Z",
+     "url": "https://iol.co.za/news/south-africa/2026-12-08-judge-mothas-resignation-sparks-outrage-as-various-organisations-demand-judicial-transformation/"
+    },
+    {
+     "h": "‘Judges must be allowed to be independent’ Minister Kubayi responds to Judge Motha’s resignation",
+     "src": "IOL",
+     "t": "2026-12-07T17:29:00Z",
+     "url": "https://iol.co.za/news/south-africa/2026-12-07-judges-must-be-allowed-to-be-independent-minister-kubayi-responds-to-judge-mothas-resignation/"
+    }
+   ],
+   "latest": {
+    "h": "Judge Motha’s resignation sparks outrage as various organisations demand judicial transformation",
+    "src": "IOL",
+    "t": "2026-12-08T03:50:00Z",
+    "url": "https://iol.co.za/news/south-africa/2026-12-08-judge-mothas-resignation-sparks-outrage-as-various-organisations-demand-judicial-transformation/"
+   }
+  },
+  {
+   "k": "schrieber",
+   "n": "Sinesipho Schrieber",
+   "o": "Business Day",
+   "role": "Journalist, Business Day",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-08T03:00:00Z",
+   "arts": [
+    {
+     "h": "Chief justice Maya seeks meeting with judge Motha over resignation",
+     "src": "Business Day",
+     "t": "2026-12-08T03:00:00Z",
+     "url": "https://www.businessday.co.za/news/law/2026-12-08-chief-justice-maya-seeks-meeting-with-motha-over-his-resignation/"
+    }
+   ],
+   "latest": {
+    "h": "Chief justice Maya seeks meeting with judge Motha over resignation",
+    "src": "Business Day",
+    "t": "2026-12-08T03:00:00Z",
+    "url": "https://www.businessday.co.za/news/law/2026-12-08-chief-justice-maya-seeks-meeting-with-motha-over-his-resignation/"
+   }
+  },
+  {
+   "k": "nteyi",
+   "n": "Zama Nteyi",
+   "o": "Africa Daily",
+   "role": "Journalist, Africa Daily",
+   "scope": "South Africa",
+   "n7": 2,
+   "last": "2026-12-07T13:26:00Z",
+   "arts": [
+    {
+     "h": "Black lawyers to march on Chief Justice over Judge Motha",
+     "src": "Africa Daily",
+     "t": "2026-12-07T13:26:00Z",
+     "url": "https://africadaily.co.za/black-lawyers-to-march-on-chief-justice-over-judge-motha/"
+    },
+    {
+     "h": "Maya seeks meeting with Judge Motha after his resignation",
+     "src": "Africa Daily",
+     "t": "2026-12-07T11:07:00Z",
+     "url": "https://africadaily.co.za/maya-seeks-meeting-with-judge-motha-after-his-resignation/"
+    }
+   ],
+   "latest": {
+    "h": "Black lawyers to march on Chief Justice over Judge Motha",
+    "src": "Africa Daily",
+    "t": "2026-12-07T13:26:00Z",
+    "url": "https://africadaily.co.za/black-lawyers-to-march-on-chief-justice-over-judge-motha/"
+   }
+  },
+  {
+   "k": "mudzuli",
+   "n": "Kennedy Mudzuli",
+   "o": "Conviction",
+   "role": "Journalist, Conviction",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-07T06:00:00Z",
+   "arts": [
+    {
+     "h": "Judge Motha questions Eurocentric language, dress code and thinking in judiciary",
+     "src": "Conviction",
+     "t": "2026-12-07T06:00:00Z",
+     "url": "https://www.conviction.co.za/judge-motha-judicial-transformation/"
+    }
+   ],
+   "latest": {
+    "h": "Judge Motha questions Eurocentric language, dress code and thinking in judiciary",
+    "src": "Conviction",
+    "t": "2026-12-07T06:00:00Z",
+    "url": "https://www.conviction.co.za/judge-motha-judicial-transformation/"
+   }
+  },
+  {
+   "k": "zeeman",
+   "n": "Kyle Zeeman",
+   "o": "The Citizen",
+   "role": "Journalist, The Citizen",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-06T04:48:00Z",
+   "arts": [
+    {
+     "h": "Kubayi responds to Judge Mandlenkosi Motha’s resignation over ‘no African lawyers in BEE case’ row",
+     "src": "The Citizen",
+     "t": "2026-12-06T04:48:00Z",
+     "url": "https://www.citizen.co.za/news/kubayi-responds-to-judge-mandlenkosi-mothas-resignation-over-no-african-lawyers-in-bee-case-row/"
+    }
+   ],
+   "latest": {
+    "h": "Kubayi responds to Judge Mandlenkosi Motha’s resignation over ‘no African lawyers in BEE case’ row",
+    "src": "The Citizen",
+    "t": "2026-12-06T04:48:00Z",
+    "url": "https://www.citizen.co.za/news/kubayi-responds-to-judge-mandlenkosi-mothas-resignation-over-no-african-lawyers-in-bee-case-row/"
+   }
+  },
+  {
+   "k": "wa-afrika",
+   "n": "Mzilikazi wa Afrika",
+   "o": "Sunday Times",
+   "role": "Journalist, Sunday Times",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-05T22:00:00Z",
+   "arts": [
+    {
+     "h": "Judge Motha resigns in row over transformation",
+     "src": "Sunday Times",
+     "t": "2026-12-05T22:00:00Z",
+     "url": "https://www.sundaytimes.timeslive.co.za/news/2026-12-05-judge-motha-resigns-in-row-over-transformation/"
+    }
+   ],
+   "latest": {
+    "h": "Judge Motha resigns in row over transformation",
+    "src": "Sunday Times",
+    "t": "2026-12-05T22:00:00Z",
+    "url": "https://www.sundaytimes.timeslive.co.za/news/2026-12-05-judge-motha-resigns-in-row-over-transformation/"
+   },
+   "img": "assets/journalists/mzilikazi-wa-afrika.jpg"
+  },
+  {
+   "k": "leshoro",
+   "n": "Dimakatso Leshoro",
+   "o": "EWN",
+   "role": "Journalist, EWN",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-17T04:44:00Z",
+   "arts": [
+    {
+     "h": "Controversial judgment over detention of undocumented asylum seekers spotlighted",
+     "src": "EWN",
+     "t": "2026-11-17T04:44:00Z",
+     "url": "https://www.ewn.co.za/2026/11/17/controversial-judgment-over-detention-of-undocumented-asylum-seekers-spotlighted"
+    }
+   ],
+   "latest": {
+    "h": "Controversial judgment over detention of undocumented asylum seekers spotlighted",
+    "src": "EWN",
+    "t": "2026-11-17T04:44:00Z",
+    "url": "https://www.ewn.co.za/2026/11/17/controversial-judgment-over-detention-of-undocumented-asylum-seekers-spotlighted"
+   }
+  },
+  {
+   "k": "nbaloyi",
+   "n": "Nthabiseng Baloyi",
+   "o": "News24",
+   "role": "Journalist, News24",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-11T00:00:00Z",
+   "arts": [
+    {
+     "h": "JCC orders Judge Motha to receive formal warning over race comments in B-BBEE matter",
+     "src": "News24",
+     "t": "2026-11-11T00:00:00Z",
+     "url": "https://www.news24.com/southafrica/crime-and-courts/jcc-orders-judge-motha-to-receive-formal-warning-over-race-comments-in-b-bbee-matter-20261111-0924"
+    }
+   ],
+   "latest": {
+    "h": "JCC orders Judge Motha to receive formal warning over race comments in B-BBEE matter",
+    "src": "News24",
+    "t": "2026-11-11T00:00:00Z",
+    "url": "https://www.news24.com/southafrica/crime-and-courts/jcc-orders-judge-motha-to-receive-formal-warning-over-race-comments-in-b-bbee-matter-20261111-0924"
+   }
+  },
+  {
+   "k": "broughton",
+   "n": "Tania Broughton",
+   "o": "GroundUp",
+   "role": "Journalist, GroundUp",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-09-11T09:03:00Z",
+   "arts": [
+    {
+     "h": "Judges split on Concourt asylum ruling",
+     "src": "GroundUp",
+     "t": "2026-09-11T09:03:00Z",
+     "url": "https://groundup.news/article/full-bench-to-determine-how-concourt-asylum-ruling-should-be-interpreted/"
+    }
+   ],
+   "latest": {
+    "h": "Judges split on Concourt asylum ruling",
+    "src": "GroundUp",
+    "t": "2026-09-11T09:03:00Z",
+    "url": "https://groundup.news/article/full-bench-to-determine-how-concourt-asylum-ruling-should-be-interpreted/"
+   }
+  }
+ ],
+ "voices_note": "Journalists whose own reports on Judge Motha we found, newest first."
+}
