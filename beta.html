@@ -360,7 +360,11 @@
       // a key aide (e.g. Mashaba's chief of staff) sits right after the person they work for
       ppl.filter((p) => p.after).reverse().forEach((p) => { const i = ppl.indexOf(p), j = ppl.findIndex((x) => x.k === p.after); if (j >= 0) { ppl.splice(i, 1); ppl.splice(ppl.findIndex((x) => x.k === p.after) + 1, 0, p); } });
       const max = Math.max(1, ...ppl.map((p) => p.rs.length));
-      const vs = (t.voices || []).slice().sort((a, b) => String(b.last).localeCompare(String(a.last)));
+      // journalists: newest piece first, but one per outlet before any outlet repeats (a second News24 writer waits for the next round)
+      const byNew = (t.voices || []).slice().sort((a, b) => String(b.last).localeCompare(String(a.last)));
+      const ok = (v) => String(v.o || v.n).toLowerCase().replace(/^the /, "").replace(/\bbd\b/, "business day").trim();
+      const vs = []; let rest = byNew;
+      while (rest.length) { const seenO = new Set(), later = []; rest.forEach((v) => { if (seenO.has(ok(v))) later.push(v); else { seenO.add(ok(v)); vs.push(v); } }); rest = later; }
       const watch = D.dates.find((e) => e.page === t.url && e.d >= D.today);
       const live = s && HD.days(s.last, D.today) <= 1;
       return { t, s, ss, ppl: ppl.slice(0, 10), max, vs: vs.slice(0, 10), watch, live };
