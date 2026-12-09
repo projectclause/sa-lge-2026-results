@@ -10,6 +10,7 @@
     { k: "mayors", name: "Mayors Tracker", short: "Mayors", url: "mayors-tracker.html", src: "data/mayors-tracker.json" },
     { k: "coalitions", name: "Coalitions Tracker", short: "Coalitions", url: "coalitions.html", src: "data/coalition-auto.json" },
     { k: "wef", name: "SA at WEF", url: "sa-wef.html", src: "data/sa-wef.json" },
+    { k: "cpt", name: "Cape Town", url: "mayors-cape-town.html", city: true },
     { k: "mbalula-ndz", name: "Mbalula v Dlamini-Zuma", short: "Mbalula v NDZ", url: "mbalula-v-dlamini-zuma.html", src: "data/issues/mbalula-ndz.json" },
   ];
   // Upcoming dates, each as the tracker reports it (page + outlet)
@@ -29,10 +30,11 @@
   };
 
   window.HomeData = async function () {
-    const [ds, ca] = await Promise.all([Promise.all(TRACKERS.filter((t) => t.k !== "coalitions").map((t) => get(t.src))), get("data/coalition-auto.json")]);
+    const [ds, ca, mc] = await Promise.all([Promise.all(TRACKERS.filter((t) => t.k !== "coalitions" && !t.city).map((t) => get(t.src))), get("data/coalition-auto.json"), get("data/mayco.json").catch(() => null)]);
     const stories = [], reports = [], people = {}, trackers = [];
     let di = 0;
     for (const t of TRACKERS) {
+      if (t.city) continue; // built below from the Mayors Tracker and the mayoral committee
       if (t.k === "coalitions") {
         const items = Object.fromEntries((ca.items || []).map((x) => [x.id, x]));
         const ss = (ca.events || []).map((e) => {
@@ -61,6 +63,32 @@
       });
       stories.push(...ss);
       trackers.push({ ...t, updated: d.updated, voices: d.voices || [], people: ppl, stories: ss, reports: (d.reports || []).map((r) => ({ ...r, tracker: t })) });
+    }
+    // A city card (Cape Town): the mayor's story, reports and voices from the Mayors Tracker, plus the mayoral committee
+    // and its reports from the committee page. Kept out of the shared feed so nothing is counted twice.
+    for (const t of TRACKERS.filter((x) => x.city)) {
+      const md = ds[TRACKERS.filter((x) => x.k !== "coalitions" && !x.city).findIndex((x) => x.k === "mayors")] || {};
+      const mayor = (md.mayors || []).find((m) => m.k === t.k); if (!mayor) continue;
+      const C = ((mc || {}).cities || {})[t.k] || { members: [], reports: [], names: [] };
+      const ppl = [{ ...mayor }, ...(C.members || []).map((m) => ({ ...m, role: [m.role, m.port].filter(Boolean).join(" · ") || "Mayoral committee" }))];
+      ppl.forEach((p) => { if (!people[p.n]) people[p.n] = { ...p, rs: [], trackers: new Set() }; people[p.n].trackers.add(t.name); if (!people[p.n].img && p.img) people[p.n].img = p.img; });
+      const mine = (md.reports || []).filter((r) => (r.who || []).includes(t.k)).map((r) => ({ ...r, tracker: t }));
+      const com = (C.reports || []).map((r, i) => ({ ...r, id: "mc-" + t.k + "-" + i, scope: r.scope || "South Africa", tracker: t }));
+      com.forEach((r) => (r.who || []).forEach((k) => { const p = ppl.find((x) => x.k === k); if (p && people[p.n]) people[p.n].rs.push(r); }));
+      const all = [...mine, ...com].sort((a, b) => String(b.t || b.d).localeCompare(String(a.t || a.d)));
+      const byId = Object.fromEntries(all.map((r) => [r.id, r]));
+      const ss = (md.stories || []).filter((x) => x.id === t.k).map((x) => {
+        const rs = (x.r || []).map((id) => byId[id]).filter(Boolean);
+        return { id: x.id, cat: x.cat, h: x.h, dek: x.dek, brief: x.brief, n: rs.length, last: rs.map((r) => r.d).sort().pop() || "", url: t.url, tracker: t, rs };
+      });
+      if (com.length && C.note) {
+        const rs = com.filter((r) => (r.who || []).length > 1);
+        ss.push({ id: t.k + "-mayco", cat: t.name, h: `${mayor.n.split(" ").slice(-1)[0]} names a ${C.seats || C.members.length}-member mayoral committee`, dek: C.note, n: rs.length, last: rs.map((r) => r.d).sort().pop() || "", url: t.url, tracker: t, rs });
+      }
+      // voices: journalists whose own headlines name the mayor or the city (as on the city page), latest such piece first
+      const NM = (C.names && C.names.length ? C.names : [mayor.n.split(" ").slice(-1)[0], t.name]).map((w) => w.toLowerCase());
+      const voices = (md.voices || []).map((v) => { const arts = (v.arts || []).filter((x) => NM.some((w) => String(x.h).toLowerCase().includes(w))).sort((a, b) => String(b.t).localeCompare(String(a.t))); return arts.length ? { ...v, arts, latest: arts[0], last: arts[0].t } : null; }).filter(Boolean);
+      trackers.push({ ...t, updated: md.updated, voices, people: ppl, stories: ss, reports: all });
     }
     stories.sort((a, b) => b.last.localeCompare(a.last) || b.n - a.n);
     // the same event covered by two trackers (e.g. Mashaba's 100-day plan on Mayors and Coalitions): keep the better-sourced one in the shared feed
