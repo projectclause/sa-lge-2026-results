@@ -3,6 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Phones go to the Beta home page for now; desktop keeps this page. ?full=1 (or a link from Beta) stays here.
+    (function () { try {
+      var q = location.search, ua = navigator.userAgent || "";
+      if (/[?&]full=1/.test(q)) { sessionStorage.setItem("home-full", "1"); return; }
+      if (sessionStorage.getItem("home-full") || /bot|crawl|spider|slurp|lighthouse/i.test(ua)) return;
+      if (window.matchMedia && (matchMedia("(max-width: 720px)").matches || (screen && Math.min(screen.width, screen.height) <= 720 && matchMedia("(pointer: coarse)").matches))) location.replace("beta.html" + location.hash);
+    } catch (e) {} })();
+  </script>
   <title>South Africa 2026 Local Election Results | PREAMBLE</title>
   <meta name="description" content="South Africa's 2026 local government election results: national vote, ward map and who won each metro.">
   <!-- how the link looks when the site is shared (WhatsApp, Facebook, X, LinkedIn, iMessage…) -->
