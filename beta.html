@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>document.documentElement.dataset.btn = (new URLSearchParams(location.search).get("btn") || "d").toLowerCase();</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Beta: the new Preamble home page | PREAMBLE</title>
@@ -330,6 +331,15 @@
       body:has(.secmenu[open]) { overflow: hidden; }
       body:has(.secmenu[open]) .ask, body:has(.secmenu[open]) .ntp, body:has(.secmenu[open]) .nt { display: none !important; }
     }
+    /* "See all the reporting" as a light grey button */
+    .sar { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .sar i { font-style: normal; transition: transform .15s; }
+    .foot:hover .sar i, .open-t:hover .sar i { transform: translateX(3px); }
+    html[data-btn="d"] .sar { background: #ebebeb; color: #2b2b2b; padding: 9px 16px; border-radius: 6px; font-size: 13px; }
+    html[data-btn="d"] .foot:hover .sar, html[data-btn="d"] .open-t:hover .sar { background: #e0e0e0; }
+    html[data-btn] .foot { padding-top: 10px; padding-bottom: 10px; }
+    html[data-btn] .pick .open-t { border-top: 0; padding-top: 4px; }
+    html[data-btn] .foot:hover, html[data-btn] .open-t:hover { text-decoration: none; color: inherit; }
   </style>
 </head>
 <body>
@@ -440,7 +450,7 @@
     const trkOf = (p, k) => { const t = k ? D.trackers.find((x) => x.k === k) : D.trackers.find((x) => p.trackers && p.trackers.has && p.trackers.has(x.name)); return t || null; };
     // SABC and BBC are public broadcasters: a small green pill beside their name
     const pbp = (t) => (/\b(SABC|BBC)\b/.test(String(t || "")) ? '<i class="pbp">Public Broadcaster</i>' : "");
-    const openU = (u) => (u ? `<a class="open-t" href="${esc(u)}">See all the reporting <span aria-hidden="true">→</span></a>` : "");
+    const openU = (u) => (u ? `<a class="open-t" href="${esc(u)}"><span class="sar">See all the reporting <i aria-hidden="true">→</i></span></a>` : "");
     const openT = (p, k) => { const t = trkOf(p, k); return t ? openU(t.url) : ""; };
     const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${mark(p, k)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}${pbp(r.src)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}${openT(p, k)}</div>`;
     const pickV = (v, t) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small>${pbp(`${v.o || ""} ${v.role || ""}`)}</div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || v.last || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}${t ? openU(t.url) : ""}</div>`; };
@@ -452,7 +462,7 @@
         <div class="slot" style="margin-top:10px">${M.ppl[M.sel || 0] ? pickP(M.ppl[M.sel || 0], M.max, M.t.k) : ""}</div></div>
       <div class="pad hr">${storyBox(M)}${M.watch ? `<div style="margin-top:12px">${watchBox(M)}</div>` : ""}</div>
       <div class="pad hr"><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b>${vlog(v)}</button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
-      <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span>See all the reporting →</span></a></article>`;
+      <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span class="sar">See all the reporting <i aria-hidden="true">→</i></span></a></article>`;
 
     // B: story first, faces as a compact strip underneath, the latest voice quoted
     const B = (M) => { const v = M.vs[0]; const a = v && (v.latest || (v.arts || [])[0]); return `<article class="card B" data-v="B">${head(M)}
@@ -473,7 +483,7 @@
       <div class="lists"><div><p class="clbl">Important people in this story</p>${M.ppl.slice(0, 5).map((p, i) => `<button class="row" data-p="${i}">${ring(p, M.max)}<span><b>${esc(p.n)}</b><small>${p.former ? "Previous administration" : p.rs.length + (p.rs.length === 1 ? " report" : " reports")}</small></span></button>`).join("")}</div>
         <div><p class="clbl">People covering this story</p>${M.vs.length ? M.vs.slice(0, 5).map((v, i) => `<button class="row" data-v2="${i}">${square(v)}<span><b>${esc(v.n)}</b><small>${esc(v.o || "")}</small></span></button>`).join("") : noVoices}</div></div>
       <div class="slot3" style="padding:0 18px"></div>
-      <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span>See all the reporting →</span></a></article>`;
+      <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span class="sar">See all the reporting <i aria-hidden="true">→</i></span></a></article>`;
 
     // ask bar topics: the story whose headline, summary and points best match the question's words
     const STOPW = new Set("the a an and of in on to for with about what whats is are was did does how why who when where s it its and or at by from latest news story".split(" "));
