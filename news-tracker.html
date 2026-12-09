@@ -491,6 +491,7 @@
     .bx-new { align-self: center; }
     .bx .pnt-legend { display: none; }
     @media (max-width: 720px) { .bx-h { font-size: 21px; } .bx-tlh { flex-basis: 100%; font-size: 13px; color: #6b6b6b; } }
+    .nt-back { margin: 0 0 10px; font-size: 13px; color: var(--muted, #666); } .nt-back a { color: inherit; }
   </style>
 </head>
 <body class="rs-page pnt-page">
@@ -577,6 +578,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
   <script>window.d3 || document.write('<script src="js/vendor/d3.min.js"><\/script>')</script>
   <script src="js/feed.js?v=20261205sp"></script>
+  <script src="js/nt-trackers.js?v=20261209a"></script>
   <script src="js/signup.js?v=20261124zg"></script>
   <script>
   (function () {
@@ -893,8 +895,10 @@
     function counts() {
       const kids = S.children.filter((c) => c.day <= S.cur);
       const st = S.stories.filter((s) => s.day <= S.cur).length;
-      const pc = new Set(kids.filter((c) => c.type === "piece").map((c) => c.item)).size;
-      const rp = new Set(kids.filter((c) => c.type === "report").map((c) => c.url)).size;
+      // on a tracker's own News Tracker, outlet reports that name a key player count as reports, not voice pieces
+      const rep = (c) => c.type === "report" || (NT.key !== "coalitions" && c.type === "piece" && c.kind === "Reported");
+      const pc = new Set(kids.filter((c) => c.type === "piece" && !rep(c)).map((c) => c.item)).size;
+      const rp = new Set(kids.filter(rep).map((c) => c.url)).size;
       const ou = S.outlets.filter((o) => o.day <= S.cur).length;
       const pl = (n, a, b) => `${n} ${n === 1 ? a : b}`;
       $(".pnt-counts").textContent = `${pl(st, "story", "stories")} · ${pl(pc, "voice piece", "voice pieces")} · ${pl(rp, "report", "reports")} · ${pl(ou, "outlet", "outlets")}`;
@@ -1002,7 +1006,7 @@
     function brief(d, kids) {
       const when = d === S.days.length - 1 ? "today" : `on ${shortDate(S.days[d])}`;
       const lede = $(".ed-lede");
-      if (!kids.length) { headline(`${GREET}. Here’s how the coalitions story has spread so far.`); lede.textContent = `No new pieces or reports were added ${when}.`; return; }
+      if (!kids.length) { headline(`${GREET}. Here’s how the ${NT.noun} has spread so far.`); lede.textContent = `No new pieces or reports were added ${when}.`; return; }
       const best = (key, arr = kids) => { const m = d3.rollup(arr, (v) => v.length, key); return d3.greatest([...m], (x) => x[1]); };
       const st = best((c) => c.story), ou = best((c) => c.outlet);
       const nStories = new Set(kids.map((c) => c.story)).size;
@@ -1045,14 +1049,14 @@
       P.querySelector(".pnt-pm").textContent = p.group === "player" ? `${pl2(items.length, "article", "articles")} about them on ${pl2(stories.size, "story", "stories")}` : `${pl2(items.length, "piece", "pieces")} on ${pl2(stories.size, "story", "stories")}`;
       P.querySelector(".pnt-pg").textContent = "";
       P.querySelector(".pnt-plist").innerHTML = items.slice(0, 5).map((c) => `<li><a href="${esc(c.url)}" target="_blank" rel="noopener"><span>${dayMon(c.d)} · ${esc(c.src)}</span>${esc(c.label)}</a></li>`).join("");
-      const a = P.querySelector(".pnt-pa"); a.href = "coalitions.html"; a.textContent = "See them on the Coalitions Tracker →";
+      const a = P.querySelector(".pnt-pa"); a.href = NT.page; a.textContent = `See them on the ${NT.name} →`;
       P.hidden = false;
     }
     document.addEventListener("click", (e) => {
       const b = e.target.closest(".pnt-go"); if (!b) return;
       e.stopPropagation();
       const locked = $(".bf-x").classList.contains("bf-lock");
-      if (b.dataset.s && locked) { const s = S.stories.find((x) => x.id === b.dataset.s); if (s) location.href = `coalitions.html#${encodeURIComponent(s.ev)}`; return; }
+      if (b.dataset.s && locked) { const s = S.stories.find((x) => x.id === b.dataset.s); if (s) location.href = NT.link(s.ev); return; }
       MAP_READY.then(() => unlock(() => {
         if (b.dataset.j) profile(b.dataset.j);
         else { const s = S.stories.find((x) => x.id === b.dataset.s); if (s) focus(s); }
@@ -1076,7 +1080,7 @@
         return { s, n: k.length, today: per.get(d) || 0, last: d3.max(k, (c) => c.day), series: d3.range(from, d + 1).map((x) => per.get(x) || 0), fv,
           first: d3.least(k, (c) => c.day), outs: new Set(k.map((c) => c.src)).size, glob: s.glob && s.glob.day <= d };
       }).sort((a, b) => b.today - a.today || b.last - a.last || b.n - a.n).slice(0, 6);
-      $(".bf-top").innerHTML = rows.map((r, i) => `<a class="bf-row" href="coalitions.html#${encodeURIComponent(r.s.ev)}">
+      $(".bf-top").innerHTML = rows.map((r, i) => `<a class="bf-row" href="${NT.link(r.s.ev)}">
         <span class="bf-rk">${i + 1}</span>
         <span class="bf-rt"><span class="bf-rc">${esc(r.s.cat || r.s.place || "")}${r.glob ? '<span class="bf-pill bf-pg">Went global</span>' : ""}</span><b>${esc(r.s.label)}</b>
           <span class="bf-rm">${pl2(r.n, "piece or report", "pieces and reports")} · ${pl2(r.outs, "outlet", "outlets")}${r.first ? ` · first by ${esc(r.first.src)}` : ""}</span></span>
@@ -1129,7 +1133,7 @@
         ${fv.length ? `<p class="bx-f bx-fv"><span class="bf-fc">${fv.map((p) => `<img src="${esc(p.img)}" alt="${esc(p.n)}" title="${esc(p.n)}">`).join("")}</span>Top voices</p>` : ""}
         <div class="bx-spk">${sparkSvg(d3.range(from, end + 1).map((x) => per.get(x) || 0))}</div>
         <ul class="bx-list">${latest.map((c) => `<li><a href="${esc(c.url)}" target="_blank" rel="noopener"><span>${esc(c.src)} · ${dayMon(c.d)}</span>${esc(c.label)}</a></li>`).join("")}</ul>
-        <a class="bx-more" href="coalitions.html#${encodeURIComponent(s.ev)}">Read the story on the Coalitions Tracker →</a>`;
+        <a class="bx-more" href="${NT.link(s.ev)}">Read the story on the ${NT.name} →</a>`;
     }
     function inspectVoice(j) {
       const box = $(".bx-insp"), p = S.J[j]; if (!box || !p) return;
@@ -1219,7 +1223,7 @@
       p.querySelector("h2").textContent = s.label;
       p.querySelector(".pnt-pg").textContent = s.glob && s.glob.day <= S.cur ? `Went global on ${dayMon(s.glob.d)}, first reported abroad by ${s.glob.src} · ${pl2(s.intlNow.size, "international outlet", "international outlets")} so far` : "Reported by South African outlets only so far";
       p.querySelector(".pnt-plist").innerHTML = "";
-      const a = p.querySelector(".pnt-pa"); a.href = `coalitions/${encodeURIComponent(s.ev)}.html`; a.textContent = "Read the story →";
+      const a = p.querySelector(".pnt-pa"); a.href = NT.storyPage(s.ev); a.textContent = "Read the story →";
       p.hidden = false;
     }
     $(".pnt-px").addEventListener("click", (e) => { e.stopPropagation(); focus(null); });
