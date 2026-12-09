@@ -59,7 +59,8 @@
       .secs-prev .vprev { position: relative; }
       .secs-prev .pick { margin: 0; }
       .sc[aria-pressed="true"] .sc-c { box-shadow: 0 0 0 2px #fff, 0 0 0 4px #c0272d; }
-      .sc-l { font-size: min(10px, 2.5vw); line-height: 1.15; text-align: center; letter-spacing: -.01em; width: 100%; overflow-wrap: anywhere; }
+      .sc-l { font-size: min(10px, 2.5vw); line-height: 1.15; text-align: center; letter-spacing: -.01em; width: 100%; overflow-wrap: normal; white-space: normal; }
+      .sc-l { display: flex; justify-content: center; } .sc { overflow: visible; }
     }
     .metros { display: none; }
     .sc-map .sc-c { background: #f8f6f1; box-shadow: 0 0 0 1px #e4e4e4; }
@@ -331,7 +332,7 @@
   </main>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
   <script src="js/people-rail.js?v=20261209lg"></script>
-  <script src="js/beta-data.js?v=20261209nd"></script>
+  <script src="js/beta-data.js?v=20261209cpt"></script>
   <script src="js/beta-search.js?v=20261208b"></script>
   <script src="js/live.js?v=20261209b"></script>
   <script src="js/elected.js?v=20261127hl"></script>
