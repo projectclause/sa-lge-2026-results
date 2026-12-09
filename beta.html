@@ -55,6 +55,19 @@
       .sc-l { font-size: min(10px, 2.5vw); line-height: 1.15; text-align: center; letter-spacing: -.01em; width: 100%; overflow-wrap: anywhere; }
     }
     .metros { display: none; }
+    /* phones: the page links strip from the home page, under the metros strip */
+    .hm-links { display: none; }
+    @media (max-width: 720px) {
+      .hm-links { display: block; position: relative; background: #efefed; }
+      .hm-links-row { display: flex; align-items: center; gap: 20px; overflow-x: auto; scrollbar-width: none; padding: 9px 48px 9px 16px; -webkit-overflow-scrolling: touch; }
+      .hm-links-row::-webkit-scrollbar { display: none; }
+      .hm-links a { display: inline-flex; align-items: center; gap: 6px; flex: none; color: #111; font: 400 13px/1.2 "DM Sans", system-ui, sans-serif; text-decoration: none; white-space: nowrap; }
+      .hm-links a svg, .hm-links a img { width: 17px; height: 17px; flex: none; }
+      .hm-links .tab-s { display: none; }
+      .hm-links a[href="gnu.html"] .tab-l, .hm-links a[href="sa-wef.html"] .tab-l { display: none; }
+      .hm-links a[href="gnu.html"] .tab-s, .hm-links a[href="sa-wef.html"] .tab-s { display: inline; }
+      .hm-links::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 44px; pointer-events: none; background: linear-gradient(to right, rgba(239,239,237,0), #efefed 85%); }
+    }
     /* phones: the ask bar with the rotating Coalitions Tracker card, as on the home page */
     .ask { position: fixed; left: 50%; transform: translateX(-50%); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 60; width: min(680px, calc(100vw - 32px)); display: flex; flex-direction: column; gap: 8px; }
     body.has-ask { padding-bottom: 96px; }
@@ -292,6 +305,15 @@
   <nav class="secs" aria-label="Sections"><a class="sc sc-face" href="us-sa-relations.html" data-who="Donald Trump"><span class="sc-c"><img src="assets/issues/donald-trump.webp" alt=""></span><span class="sc-l">Trump</span></a><a class="sc sc-wh" href="us-sa-relations.html" data-card="us-sa"><span class="sc-c"><img src="assets/sections/white-house.png" alt=""></span><span class="sc-l">US–SA</span></a><a class="sc sc-face" href="coalitions.html" data-who="Julius Malema"><span class="sc-c"><img src="assets/journalists/julius-malema.jpg" alt=""></span><span class="sc-l">Malema</span></a><a class="sc sc-face" href="presidency.html" data-who="Thabo Mbeki"><span class="sc-c"><img src="assets/presidency/thabo-mbeki.webp" alt=""></span><span class="sc-l">Mbeki</span></a><a class="sc sc-out" href="https://www.thecommonsense.co.za/" target="_blank" rel="noopener" data-src="The Common Sense"><span class="sc-c"><img src="assets/sections/common-sense.png" alt=""></span><span class="sc-l">Common Sense</span></a><a class="sc sc-face" href="gnu.html" data-who="Sizwe Mpofu-Walsh"><span class="sc-c"><img src="assets/journalists/sizwe-mpofu-walsh.jpg" alt=""></span><span class="sc-l">Mpofu-Walsh</span></a><a class="sc" href="news-tracker.html"><span class="sc-c"><img src="assets/news-tracker-icon.svg" alt=""></span><span class="sc-l">Tracker</span></a></nav>
   <div class="secs-prev" id="secsPrev" hidden></div>
   <nav class="metros" id="metros" aria-label="Metros: reports on each mayor"></nav>
+<nav class="hm-links" aria-label="More from Preamble"><div class="hm-links-row">
+    <a href="gnu.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="12" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="15" cy="12" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="tab-l">Government of National Unity</span><span class="tab-s">GNU</span></a>
+    <a href="sa-wef.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 12h17M12 3.5c2.6 2.6 2.6 14.4 0 17M12 3.5c-2.6 2.6-2.6 14.4 0 17" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="tab-l">South Africa at World Economic Forum</span><span class="tab-s">SA at WEF</span></a>
+    <a href="madlanga.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17M7 20h10M4 6.5h16M12 4.6a1.4 1.4 0 1 0 0-.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M6 6.5 3.2 12.6h5.6zM18 6.5l-2.8 6.1h5.6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M3.2 12.6a2.8 2.4 0 0 0 5.6 0M15.2 12.6a2.8 2.4 0 0 0 5.6 0" fill="currentColor"/></svg>Madlanga Commission</a>
+    <a href="presidency.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l1.1 2.2 2.4.3-1.8 1.6.5 2.4L12 8.1 9.8 9.3l.5-2.4-1.8-1.6 2.4-.3z" fill="currentColor"/><path d="M4 21h16M5 21v-8M9 21v-8M15 21v-8M19 21v-8M3.5 13h17M4.5 11.5h15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Presidency</a>
+    <a href="mayors-johannesburg.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5l7 9 7-9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="12" cy="16.5" r="4.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 14.2l.75 1.5 1.65.25-1.2 1.15.3 1.65-1.5-.8-1.5.8.3-1.65-1.2-1.15 1.65-.25z" fill="currentColor"/></svg>Mayors Tracker</a>
+    <a href="saffa.html"><img src="assets/saffa-globe.svg" alt="" width="26" height="26">SAFFA</a>
+    <a href="party-intelligence.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h10M4 17.5h13" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="butt"/></svg>Party Intelligence</a>
+  </div></nav>
   <main class="wrap">
     <p class="live" data-files="data/presidency.json,data/gnu.json,data/issues/us-sa.json,data/issues/mbalula-ndz.json,data/mayors-tracker.json,data/sa-wef.json"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p>
     <div class="grid" id="cols"><p class="meta">Loading…</p></div>
