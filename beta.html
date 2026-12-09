@@ -54,6 +54,7 @@
       .sc-face .sc-c img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); }
       .sc-ram .sc-c img { object-position: 50% 8%; }
       .sc-ndz .sc-c { background: #ff1a1a; box-shadow: none; }
+      .sc-motha .sc-c { background: #ff6a00; box-shadow: none; }
       .sc-sizwe .sc-c { background: linear-gradient(120deg, #f7f5f0 0%, #f7f5f0 25%, #9cc0ee 100%); box-shadow: 0 0 0 1px #e4e4e4; }
       .sc-wh .sc-c img { width: 93%; height: 93%; }
       .sc-half { position: absolute; inset: 0; background-size: cover; background-position: center; clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%); }
@@ -338,7 +339,9 @@
     html[data-btn="d"] .sar { background: #ebebeb; color: #2b2b2b; padding: 9px 16px; border-radius: 6px; font-size: 13px; }
     html[data-btn="d"] .foot:hover .sar, html[data-btn="d"] .open-t:hover .sar { background: #e0e0e0; }
     html[data-btn] .foot { padding-top: 10px; padding-bottom: 10px; }
-    html[data-btn] .pick .open-t { border-top: 0; padding-top: 4px; }
+    /* inside a card the footer button is the only See all the reporting; the preview has none */
+    .card .pick .open-t { display: none; }
+    .secs-prev .open-t { border-top: 0; padding-top: 4px; }
     html[data-btn] .foot:hover, html[data-btn] .open-t:hover { text-decoration: none; color: inherit; }
   </style>
 </head>
@@ -350,7 +353,7 @@
     <nav class="mh-nav"><a href="us-sa-relations.html">US–SA</a><a href="madlanga.html">Madlanga Commission</a><a href="mbalula-v-dlamini-zuma.html">NDZ vs Mbalula</a><a href="mayors.html">Metros</a><a href="presidency.html">President’s Office</a><a href="saffa.html">SAFFA</a><a href="index.html?full=1">2026 LGE Results</a></nav>
     <div class="mh-tools"><button class="ib" data-search><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span> <kbd>/</kbd></button></div>
   </div></header>
-  <nav class="secs" aria-label="Sections"><a class="sc sc-face sc-trump" href="us-sa-relations.html"><span class="sc-c"><img src="assets/issues/donald-trump.webp" alt=""></span><span class="sc-l">Trump</span></a><a class="sc sc-wh" href="us-sa-relations.html" data-card="us-sa"><span class="sc-c"><img src="assets/sections/white-house.png" alt=""></span><span class="sc-l">US–SA</span></a><a class="sc sc-face sc-ram" href="presidency.html"><span class="sc-c"><img src="assets/presidency/cyril-ramaphosa.webp" alt=""></span><span class="sc-l">Ramaphosa</span></a><a class="sc sc-face sc-ndz" href="mbalula-v-dlamini-zuma.html"><span class="sc-c"><img src="assets/sections/ndz-cut.png" alt=""></span><span class="sc-l">Dlamini-Zuma</span></a><a class="sc sc-map" href="index.html?full=1"><span class="sc-c"><img src="assets/sections/sa-map.png" alt=""></span><span class="sc-l">Map</span></a><a class="sc sc-face sc-motha" href="judge-motha.html"><span class="sc-c"><img src="assets/issues/mandlenkosi-motha.webp" alt=""></span><span class="sc-l">Motha</span></a><a class="sc" href="news-tracker.html"><span class="sc-c"><img src="assets/news-tracker-icon.svg" alt=""></span><span class="sc-l">Tracker</span></a></nav>
+  <nav class="secs" aria-label="Sections"><a class="sc sc-face sc-trump" href="us-sa-relations.html"><span class="sc-c"><img src="assets/issues/donald-trump.webp" alt=""></span><span class="sc-l">Trump</span></a><a class="sc sc-wh" href="us-sa-relations.html" data-card="us-sa"><span class="sc-c"><img src="assets/sections/white-house.png" alt=""></span><span class="sc-l">US–SA</span></a><a class="sc sc-face sc-ram" href="presidency.html"><span class="sc-c"><img src="assets/presidency/cyril-ramaphosa.webp" alt=""></span><span class="sc-l">Ramaphosa</span></a><a class="sc sc-face sc-ndz" href="mbalula-v-dlamini-zuma.html"><span class="sc-c"><img src="assets/sections/ndz-cut.png" alt=""></span><span class="sc-l">Dlamini-Zuma</span></a><a class="sc sc-map" href="index.html?full=1"><span class="sc-c"><img src="assets/sections/sa-map.png" alt=""></span><span class="sc-l">Map</span></a><a class="sc sc-face sc-motha" href="judge-motha.html"><span class="sc-c"><img src="assets/sections/motha-cut.png" alt=""></span><span class="sc-l">Motha</span></a><a class="sc" href="news-tracker.html"><span class="sc-c"><img src="assets/news-tracker-icon.svg" alt=""></span><span class="sc-l">Tracker</span></a></nav>
   <div class="secs-prev" id="secsPrev" hidden></div>
   <nav class="metros" id="metros" aria-label="Metros: reports on each mayor"></nav>
 <nav class="hm-links" aria-label="More from Preamble"><div class="hm-links-row">
