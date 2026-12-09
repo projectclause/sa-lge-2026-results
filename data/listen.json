@@ -212,10 +212,10 @@
     },
     "north-west-councils": {
       "file": "audio/north-west-councils.mp3",
-      "sec": 59,
-      "hash": "b0a28a10f33c",
-      "chars": 855,
-      "at": "2026-12-03T14:24:15Z"
+      "sec": 69,
+      "hash": "ced1aed94941",
+      "chars": 1000,
+      "at": "2026-12-09T08:02:25Z"
     },
     "pr-seats": {
       "file": "audio/pr-seats.mp3",
@@ -254,7 +254,7 @@
     }
   },
   "month": "2026-12",
-  "used": 326886,
+  "used": 327886,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
