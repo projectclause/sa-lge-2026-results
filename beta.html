@@ -83,6 +83,7 @@
       .mt-ra .mt-row b { font-size: 11.5px; font-weight: 600; max-width: 62px; overflow: hidden; text-overflow: ellipsis; }
       .mt-ra .mt-row em { font-size: 12px; }
       .mt-ra .mt-cap { display: none; }
+      .mt-ra .mt-top { grid-column: 1 / -1; font-size: 8px; line-height: 1; color: #555; white-space: nowrap; letter-spacing: .01em; }
       .mt.mt-bx { display: flex; align-items: center; gap: 14px; border-radius: 0; padding: 12px 16px; }
       .bx-rows { display: grid; row-gap: 8px; }
       .mt-bx .mt-row { grid-template-columns: 28px auto 1.8em; gap: 10px; }
@@ -430,7 +431,7 @@
           return `<a class="mt mt-bx" href="${href}" title="${esc(m.n)}"><span class="bx-rows"><span class="mt-row">${logo}<b>${code}</b><em>${cityN}</em></span><span class="mt-row">${face}<b>${sur}</b><em>${mayorRs.length}</em></span></span><span class="bx-when">${day}<small>latest</small></span><span class="bx-n"><b>${key.size}</b>reports</span></a>`;
         }
         if (mode === "c") return `<a class="mt mt-sq" href="${href}" title="${esc(m.n)}"><span class="sq-pics">${logo}${face}</span><b class="sq-code">${code}</b><small class="sq-sur">${sur}</small><span class="sq-n"><b>${key.size}</b> reports</span></a>`;
-        if (mode === "a") return `<a class="mt mt2 mt-ra" href="${href}" title="${esc(m.n)}: ${cityN} city reports, ${mayorRs.length} mayor reports"><span class="mt-row">${logo}<b>${code}</b><em>${cityN}</em></span><span class="mt-row">${face}<b>${sur}</b><em>${mayorRs.length}</em></span><small class="mt-cap">city · mayor</small></a>`;
+        if (mode === "a") return `<a class="mt mt2 mt-ra" href="${href}" title="${esc(m.n)}: ${cityN} city reports, ${mayorRs.length} mayor reports"><span class="mt-top">Office &amp; Mayor Reports</span><span class="mt-row">${logo}<b>${code}</b><em>${cityN}</em></span><span class="mt-row">${face}<b>${sur}</b><em>${mayorRs.length}</em></span><small class="mt-cap">city · mayor</small></a>`;
         return `<a class="mt mt2" href="${href}" title="${esc(m.n)}"><span class="mt-row">${logo}<b>${code}</b></span><span class="mt-row">${face}<b>${sur}</b></span><span class="mt-tot"><b>${key.size}</b>reports</span></a>`;
       }).join("");
     })();
