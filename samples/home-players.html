@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Home sample: Players first | PREAMBLE</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="samples/home-base.css">
+  <style>
+    body { background: #f4f4f2; }
+    .intro { padding: 28px 0 10px; }
+    .intro h1 { margin: 0 0 4px; font-size: 30px; letter-spacing: -.02em; }
+    .intro p { margin: 0; color: var(--muted); }
+    .tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 18px 0 20px; }
+    .tabs button { flex: none; font: inherit; font-weight: 700; font-size: 14px; height: 38px; padding: 0 15px; border-radius: 19px; border: 1px solid var(--rule2); background: #fff; cursor: pointer; }
+    .tabs button[aria-pressed="true"] { background: var(--text); color: #fff; border-color: var(--text); }
+    .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: start; }
+    .col > h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 4px; }
+    .col > p { font-size: 13.5px; color: var(--muted); margin: 0 0 12px; min-height: 40px; }
+    .card { background: #fff; border-radius: 22px; border: 1px solid var(--rule); overflow: hidden; }
+    .c-head { display: flex; align-items: center; gap: 9px; padding: 16px 18px 0; }
+    .c-head b { font-size: 16.5px; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .c-head > span:last-child { white-space: nowrap; }
+    .c-head b a:hover { color: var(--red); }
+    .c-head > span:last-child { margin-left: auto; font-size: 12.5px; color: var(--muted2); }
+    .live { width: 9px; height: 9px; border-radius: 50%; background: #1b8a3d; box-shadow: 0 0 0 4px #e5f3e8; flex: none; }
+    .live.q { background: #b9b9b9; box-shadow: 0 0 0 4px #f0f0f0; }
+    .clbl { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted2); margin: 0 0 8px; display: flex; }
+    .clbl small { margin-left: auto; letter-spacing: 0; text-transform: none; font-weight: 500; }
+    /* key players: circles with the coverage ring */
+    .ring { --s: 62px; display: inline-block; vertical-align: middle; position: relative; width: var(--s); height: var(--s); border-radius: 50%; padding: 3px; background: conic-gradient(var(--red) var(--p), #e4e4e4 0); flex: none; }
+    .ring img, .ring i { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid #fff; background: var(--blue); display: grid; place-items: center; font-style: normal; font-weight: 700; color: #445; font-size: 15px; filter: grayscale(1); }
+    .ring.former { background: none; padding: 0; border: 3px dotted #8a8a8a; }
+    .ring .n { position: absolute; bottom: -6px; left: 50%; transform: translateX(-50%); background: var(--text); color: #fff; font-size: 11px; font-weight: 800; border-radius: 9px; padding: 0 6px; border: 2px solid #fff; line-height: 16px; }
+    .players { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding: 4px 2px 6px; }
+    .players::-webkit-scrollbar { display: none; }
+    .pl { flex: none; width: 74px; text-align: center; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; color: inherit; }
+    .pl .ring { margin: 0 auto; }
+    .pl[aria-pressed="true"] .ring { outline: 2px solid var(--text); outline-offset: 3px; }
+    .pl b { display: block; font-size: 12.5px; margin-top: 10px; }
+    .pl small { display: block; font-size: 11px; color: var(--muted2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    /* voices: rounded squares */
+    .sq { --s: 56px; display: inline-grid; width: var(--s); height: var(--s); border-radius: 14px; object-fit: cover; object-position: center top; background: #e9ecef; border: 1px solid #d6d6d6; display: grid; place-items: center; font-style: normal; font-weight: 700; color: #555; font-size: 15px; filter: grayscale(1); flex: none; }
+    .voices { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 4px; }
+    .voices::-webkit-scrollbar { display: none; }
+    .vc { flex: none; width: 70px; text-align: center; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; color: inherit; }
+    .vc .sq { margin: 0 auto; }
+    .vc[aria-pressed="true"] .sq { outline: 2px solid var(--text); outline-offset: 2px; }
+    .vc b { display: block; font-size: 12px; margin-top: 6px; line-height: 1.2; }
+    .vc small { display: block; font-size: 10.5px; color: var(--muted2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .story h3 { font-size: 21px; line-height: 1.22; letter-spacing: -.01em; margin: 0 0 8px; }
+    .story h3 a:hover { text-decoration: underline; }
+    .story p { margin: 0; font-size: 14.5px; line-height: 1.5; color: #333; }
+    .story .m { font-size: 12.5px; color: var(--muted2); margin-top: 8px; display: block; }
+    .watch { background: var(--soft); border-radius: 12px; padding: 10px 12px; font-size: 13.5px; line-height: 1.4; }
+    .watch b { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--red); margin-bottom: 2px; }
+    .pick { border: 1px solid var(--rule); border-radius: 14px; padding: 12px 14px; }
+    .pick .who { display: flex; gap: 10px; align-items: center; margin-bottom: 6px; }
+    .pick .who b { font-size: 15px; display: block; }
+    .pick .who small { font-size: 12.5px; color: var(--muted2); }
+    .pick a.r { display: block; padding: 8px 0 0; font-size: 14px; line-height: 1.38; font-weight: 500; }
+    .pick a.r:hover { text-decoration: underline; }
+    .pick a.r span { display: block; font-size: 11.5px; font-weight: 700; color: var(--muted); }
+    .pad { padding: 14px 18px; }
+    .hr { border-top: 1px solid var(--rule); }
+    .foot { display: flex; justify-content: space-between; align-items: center; padding: 12px 18px; border-top: 1px solid var(--rule); font-size: 13px; font-weight: 700; }
+    .foot a:hover { color: var(--red); }
+    /* B: story first */
+    .B .story h3 { font-size: 24px; }
+    .B .kick { display: block; margin-bottom: 6px; }
+    .B .strip { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .B .strip > div { padding: 12px 14px 12px 18px; }
+    .B .strip > div + div { border-left: 1px solid var(--rule); padding-left: 14px; }
+    .mini { display: flex; flex-wrap: wrap; gap: 6px; }
+    .mini .ring { --s: 40px; padding: 2px; } .mini .ring img, .mini .ring i { border-width: 2px; font-size: 11px; }
+    .mini .ring.former { border-width: 2px; }
+    .mini .sq { --s: 40px; border-radius: 10px; font-size: 11px; }
+    .mini button { background: none; border: 0; padding: 0; cursor: pointer; }
+    .mini button[aria-pressed="true"] .ring, .mini button[aria-pressed="true"] .sq { outline: 2px solid var(--text); outline-offset: 2px; }
+    .quote { margin: 0 18px 16px; border-left: 3px solid var(--red); padding: 2px 0 2px 12px; font-size: 14px; line-height: 1.4; }
+    .quote b { display: block; font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+    /* C: cover */
+    .C .cover { background: #121212; color: #fff; padding: 16px 18px 18px; }
+    .C .cover .c-head { padding: 0; }
+    .C .cover .c-head > span:last-child { color: #a5a5a5; }
+    .C .stack { display: flex; margin: 16px 0 12px; }
+    .C .stack .ring { --s: 54px; margin-left: -12px; background: conic-gradient(var(--red) var(--p), #3a3a3a 0); }
+    .C .stack .ring:first-child { margin-left: 0; }
+    .C .stack .ring img, .C .stack .ring i { border-color: #121212; }
+    .C .stack .ring.former { border-color: #777; }
+    .C .cover h3 { color: #fff; font-size: 22px; }
+    .C .cover p { color: #cfcfcf; }
+    .C .cover .m { color: #9a9a9a; }
+    .C .spark { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 12.5px; color: #a5a5a5; }
+    .C .spark svg rect[fill="#1f1f1f"] { fill: #cfcfcf; }
+    .C .lists { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .C .lists > div { padding: 14px 14px 12px 18px; }
+    .C .lists > div + div { border-left: 1px solid var(--rule); padding-left: 14px; }
+    .row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 9px; align-items: center; padding: 5px 0; width: 100%; background: none; border: 0; font: inherit; text-align: left; cursor: pointer; color: inherit; }
+    .row .ring { --s: 36px; padding: 2px; } .row .ring img, .row .ring i { border-width: 2px; font-size: 11px; }
+    .row .ring.former { border-width: 2px; }
+    .row .sq { --s: 36px; border-radius: 9px; font-size: 11px; }
+    .row b { font-size: 13px; display: block; line-height: 1.2; }
+    .row small { font-size: 11.5px; color: var(--muted2); display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .empty { font-size: 13px; color: var(--muted2); margin: 0; }
+      .intro { display: flex; align-items: end; gap: 20px; flex-wrap: wrap; padding: 26px 0 18px; }
+    .intro .when { font-size: 13.5px; color: var(--muted); }
+    .intro .when b { color: var(--text); }
+    .intro .legend2 { margin-left: auto; display: flex; gap: 14px; font-size: 12.5px; color: var(--muted); align-items: center; flex-wrap: wrap; }
+    .intro .legend2 i { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: -3px; margin-right: 5px; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
+    .below { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; margin-top: 10px; }
+    .bx { background: #fff; border-radius: 22px; border: 1px solid var(--rule); padding: 18px 20px; }
+    .bx h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 10px; display: flex; }
+    .bx h2 small { margin-left: auto; letter-spacing: 0; text-transform: none; font-weight: 500; color: var(--muted2); }
+    .cu { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 12px; padding: 9px 0; border-top: 1px solid var(--rule); }
+    .cu .dt { text-align: center; border: 1px solid var(--rule2); border-radius: 10px; padding: 4px 0; line-height: 1.1; }
+    .cu .dt b { display: block; font-size: 19px; } .cu .dt small { font-size: 10.5px; text-transform: uppercase; color: var(--muted2); }
+    .cu h4 { margin: 2px 0 2px; font-size: 14.5px; line-height: 1.35; } .cu p { margin: 0; font-size: 12.5px; color: var(--muted2); }
+    .bars div { display: grid; grid-template-columns: 70px minmax(0, 1fr) 48px; gap: 10px; align-items: center; font-size: 13px; margin: 6px 0; }
+    .bars i { display: block; height: 10px; border-radius: 3px; } .bars em { font-style: normal; text-align: right; font-weight: 700; }
+    @media (max-width: 1060px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } .below { grid-template-columns: 1fr; } .intro .legend2 { margin-left: 0; } }
+    @media (max-width: 1000px) { .cols { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; } .col > p { min-height: 0; } }
+  </style>
+</head>
+<body>
+  <div class="sample-tag"><b>Sample</b> · Players first: the home page as one card per tracker</div>
+  <header class="mh"><div class="wrap mh-row">
+    <a class="mh-brand" href="index.html">PREAMBLE</a>
+    <nav class="mh-nav"><a href="presidency.html">Presidency</a><a href="coalitions.html">Coalitions</a><a href="mayors-tracker.html">Mayors</a><a href="us-sa-relations.html">US–SA</a><a href="madlanga.html">Madlanga</a><a href="saffa.html">SAFFA</a><a href="party-intelligence.html">Party Intelligence</a></nav>
+    <div class="mh-tools"><button class="ib" data-search><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span> <kbd>/</kbd></button></div>
+  </div></header>
+  <main class="wrap">
+    <div class="intro" id="intro"></div>
+    <div class="grid" id="cols"><p class="meta">Loading…</p></div>
+    <section class="below" id="below"></section>
+  </main>
+  <footer class="ft"><div class="wrap">PREAMBLE · Sample only, not linked from the site.</div></footer>
+  <script src="samples/home-data.js"></script>
+  <script src="samples/home-search.js"></script>
+  <script>
+  (async () => {
+    const D = await HomeData(); const { esc, day, ago } = HD;
+    const ini = (n) => String(n).split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+    const sur = (p) => p.surname || String(p.n).split(" ").slice(-1)[0];
+    let M;
+    const model = (t) => {
+      const ss = t.stories.slice().sort((a, b) => b.last.localeCompare(a.last) || b.n - a.n);
+      const s = ss[0];
+      const ppl = (t.people || []).map((p) => ({ ...p, rs: t.reports.filter((r) => (r.who || []).includes(p.k)).sort((a, b) => String(b.d).localeCompare(String(a.d))) })).filter((p) => p.rs.length || p.former);
+      ppl.sort((a, b) => (a.former ? 1 : 0) - (b.former ? 1 : 0) || String(b.rs[0] ? b.rs[0].d : "").localeCompare(String(a.rs[0] ? a.rs[0].d : "")) || b.rs.length - a.rs.length);
+      const max = Math.max(1, ...ppl.map((p) => p.rs.length));
+      const vs = (t.voices || []).slice().sort((a, b) => String(b.last).localeCompare(String(a.last)));
+      const watch = D.dates.find((e) => e.page === t.url && e.d >= D.today);
+      const live = s && HD.days(s.last, D.today) <= 1;
+      return { t, s, ppl: ppl.slice(0, 10), max, vs: vs.slice(0, 10), watch, live };
+    };
+    const ring = (p, max, cls = "", count) => `<span class="ring${p.former ? " former" : ""} ${cls}" style="--p:${Math.round(p.rs.length / max * 100)}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i>${ini(p.n)}</i>`}${count ? `<span class="n"${p.former ? ' style="background:#8a8a8a"' : ""}>${p.rs.length}</span>` : ""}</span>`;
+    const square = (v) => v.img ? `<img class="sq" src="${esc(v.img)}" alt="">` : `<i class="sq">${ini(v.n)}</i>`;
+    const head = (M) => `<div class="c-head"><span class="live${M.live ? "" : " q"}"></span><b><a href="${esc(M.t.url)}">${esc(M.t.name)}</a></b><span>${M.live ? "Active today" : "Quiet · " + ago(M.s.last, D.today)}</span></div>`;
+    const watchBox = (M) => M.watch ? `<div class="watch"><b>Watch for · ${M.watch.month ? "Dec 2027" : day(M.watch.d)}</b>${esc(M.watch.h)}</div>` : "";
+    const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
+    const pickP = (p, max) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${p.rs.slice(0, 2).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${esc(r.src)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || '<p class="empty">From the previous administration; no reports in this tracker yet.</p>'}</div>`;
+    const pickV = (v) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${esc(a.src || v.o)} · ${day(String(a.t || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}</div>`; };
+    const noVoices = '<p class="empty">No voices on this tracker yet.</p>';
+
+    // A: the card you sent, tidied: players → the picked person → story → watch → voices
+    const A = (M) => `<article class="card A" data-v="A">${head(M)}
+      <div class="pad"><p class="clbl">Key players <small>ring = share of coverage</small></p><div class="players">${M.ppl.map((p, i) => `<button class="pl" data-p="${i}" aria-pressed="${i === 0}">${ring(p, M.max, "", true)}<b>${esc(sur(p))}</b><small>${esc(p.short || (p.role || "").split(" of ")[0])}</small></button>`).join("")}</div>
+        <div class="slot" style="margin-top:10px">${M.ppl[0] ? pickP(M.ppl[0], M.max) : ""}</div></div>
+      <div class="pad hr">${storyBox(M)}${M.watch ? `<div style="margin-top:12px">${watchBox(M)}</div>` : ""}</div>
+      <div class="pad hr"><p class="clbl">Voices <small>journalists on this story</small></p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b><small>${esc(v.o || "")}</small></button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
+      <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span>Open tracker →</span></a></article>`;
+
+    // B: story first, faces as a compact strip underneath, the latest voice quoted
+    const B = (M) => { const v = M.vs[0]; const a = v && (v.latest || (v.arts || [])[0]); return `<article class="card B" data-v="B">${head(M)}
+      <div class="pad">${storyBox(M)}</div>
+      ${M.watch ? `<div style="padding:0 18px 14px">${watchBox(M)}</div>` : ""}
+      <div class="strip hr"><div><p class="clbl">Key players</p><div class="mini">${M.ppl.slice(0, 8).map((p, i) => `<button data-p="${i}" title="${esc(p.n)}">${ring(p, M.max)}</button>`).join("")}</div></div>
+        <div><p class="clbl">Voices</p>${M.vs.length ? `<div class="mini">${M.vs.slice(0, 8).map((x, i) => `<button data-v2="${i}" title="${esc(x.n)}">${square(x)}</button>`).join("")}</div>` : noVoices}</div></div>
+      <div class="slot2"></div>
+      ${a ? `<div class="quote vq"><b>${esc(v.n)} · ${esc(v.o || "")}</b>${esc(a.h)}</div>` : ""}
+      <a class="foot" href="${esc(M.t.url)}"><span>${M.s.n} reports · ${M.t.stories.length} stories</span><span>Open →</span></a></article>`; };
+
+    // C: dark cover with a stack of faces and the week's activity, then players and voices as two lists
+    const C = (M) => `<article class="card C" data-v="C"><div class="cover">${head(M)}
+        <div class="stack">${M.ppl.slice(0, 6).map((p) => ring(p, M.max)).join("")}</div>
+        <div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>
+        <div class="spark">${HD.sparkSvg(HD.spark(M.t.reports, D.today), 110, 22)}<span>${M.t.reports.filter((r) => HD.days(r.d, D.today) < 7).length} reports this week</span></div></div>
+      ${M.watch ? `<div style="padding:14px 18px 0">${watchBox(M)}</div>` : ""}
+      <div class="lists"><div><p class="clbl">Key players</p>${M.ppl.slice(0, 5).map((p, i) => `<button class="row" data-p="${i}">${ring(p, M.max)}<span><b>${esc(p.n)}</b><small>${p.former ? "Previous administration" : p.rs.length + (p.rs.length === 1 ? " report" : " reports")}</small></span></button>`).join("")}</div>
+        <div><p class="clbl">Voices</p>${M.vs.length ? M.vs.slice(0, 5).map((v, i) => `<button class="row" data-v2="${i}">${square(v)}<span><b>${esc(v.n)}</b><small>${esc(v.o || "")}</small></span></button>`).join("") : noVoices}</div></div>
+      <div class="slot3" style="padding:0 18px"></div>
+      <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span>Open tracker →</span></a></article>`;
+
+    HomeSearch(D);
+    const cols = document.getElementById("cols");
+    const Ms = {};
+    const list = D.trackers.filter((t) => t.k !== "coalitions").map(model).sort((a, b) => b.s.last.localeCompare(a.s.last) || b.t.reports.filter((r) => r.d === D.today).length - a.t.reports.filter((r) => r.d === D.today).length);
+    list.forEach((m) => (Ms[m.t.k] = m));
+    document.getElementById("intro").innerHTML = `<div class="when"><b>${day(D.today, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</b> · ${D.stories.length} stories from ${new Set(D.reports.map((r) => r.src)).size} outlets</div>
+      <div class="legend2"><span><i style="background:conic-gradient(#c8102e 60%,#e4e4e4 0)"></i>Key player · ring = share of coverage</span><span><i style="border:2px dotted #8a8a8a"></i>Previous administration</span><span><i style="border-radius:4px;background:#e9ecef;border:1px solid #d6d6d6"></i>Voice · journalist</span></div>`;
+    cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
+    const pc = Object.fromEntries(D.results.parties.map((p) => [p[0], p[2]])); const max0 = D.results.parties[0][1];
+    document.getElementById("below").innerHTML = `<div class="bx"><h2>Coming up <small>From the trackers</small></h2>${D.dates.filter((e) => e.d >= D.today).slice(0, 4).map((e) => { const x = new Date(e.d + "T12:00:00"); return `<div class="cu"><div class="dt">${e.month ? `<b style="font-size:14px;padding:3px 0">Dec</b><small>2027</small>` : `<b>${x.getDate()}</b><small>${x.toLocaleDateString("en-GB", { month: "short" })}</small>`}</div><div><h4><a href="${esc(e.page)}">${esc(e.h)}</a></h4><p>${esc(e.note)}</p></div></div>`; }).join("")}</div>
+      <div class="bx"><h2>2026 local elections <small><a href="map.html">Full results ›</a></small></h2><p class="meta" style="margin:0 0 8px">Settled · IEC final · turnout ${D.results.turnout}%</p><div class="bars">${D.results.parties.map((p) => `<div><span>${p[0]}</span><i style="width:${p[1] / max0 * 100}%;background:${p[2]}"></i><em>${p[1].toFixed(1)}%</em></div>`).join("")}</div></div>`;
+    cols.addEventListener("click", (e) => {
+      const card = e.target.closest(".card"); if (!card) return; M = Ms[card.dataset.k];
+      const pb = e.target.closest("[data-p]"), vb = e.target.closest("[data-v2]");
+      if (!pb && !vb) return;
+      card.querySelectorAll("[data-p],[data-v2]").forEach((x) => x.setAttribute("aria-pressed", String(x === (pb || vb))));
+      const html = pb ? pickP(M.ppl[+pb.dataset.p], M.max) : pickV(M.vs[+vb.dataset.v2]);
+      const v = card.dataset.v;
+      if (v === "A") { if (pb) card.querySelector(".slot").innerHTML = html; else card.querySelector(".vslot").innerHTML = `<div style="margin-top:10px">${html}</div>`; }
+      if (v === "B") card.querySelector(".slot2").innerHTML = `<div style="padding:0 18px 14px">${html}</div>`;
+      if (v === "C") card.querySelector(".slot3").innerHTML = `<div style="padding-bottom:14px">${html}</div>`;
+    });
+  })();
+  </script>
+</body>
+</html>
