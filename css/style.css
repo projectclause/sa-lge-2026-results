@@ -1609,3 +1609,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
 /* room for the BETA link at the end of the home links row */
 @media (min-width: 721px) { .hm-links-row { column-gap: 22px; } .hm-links a { font-size: 16px; gap: 9px; } }
 .hm-links a[href="gnu.html"] .tab-l { display: none; } .hm-links a[href="gnu.html"] .tab-s { display: inline; }
+/* President's Office row: on narrow phones the group name sits on two lines so all four tabs fit */
+@media (max-width: 520px) { .page-tabs a.sn-2 { display: inline-flex; align-items: center; } .page-tabs a.sn-2 .sn-2t { white-space: normal; display: inline-block; width: 4.6em; line-height: 1.1; } }
+@media (max-width: 380px) { .page-tabs a { padding-left: 6px; padding-right: 6px; } }
