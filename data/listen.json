@@ -163,10 +163,10 @@
     },
     "kzn-gnu-intact": {
       "file": "audio/kzn-gnu-intact.mp3",
-      "sec": 60,
-      "hash": "fcaf93e31054",
-      "chars": 852,
-      "at": "2026-12-08T00:07:55Z"
+      "sec": 62,
+      "hash": "da03ff5e9b93",
+      "chars": 874,
+      "at": "2026-12-09T17:43:23Z"
     },
     "malema-eff-councillors": {
       "file": "audio/malema-eff-councillors.mp3",
@@ -191,10 +191,10 @@
     },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
-      "sec": 287,
-      "hash": "0701aca4357f",
-      "chars": 4014,
-      "at": "2026-12-09T13:50:19Z"
+      "sec": 293,
+      "hash": "f43ebaf066a4",
+      "chars": 4096,
+      "at": "2026-12-09T17:43:23Z"
     },
     "mk": {
       "file": "audio/mk.mp3",
@@ -261,7 +261,7 @@
     }
   },
   "month": "2026-12",
-  "used": 355750,
+  "used": 360720,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
