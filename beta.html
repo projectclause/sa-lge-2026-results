@@ -237,6 +237,8 @@
     .pick .who { display: flex; gap: 10px; align-items: center; margin-bottom: 6px; }
     .pick .who b { font-size: 15px; display: block; }
     .pick .who small { font-size: 12.5px; color: var(--muted2); }
+    .pbp { display: inline-block; vertical-align: 1px; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: #e3f4e8; border: 1px solid #8fd0a4; color: #17683a; font: 700 10.5px/1.5 "DM Sans", system-ui, sans-serif; font-style: normal; letter-spacing: 0; text-transform: none; white-space: nowrap; }
+    .who .pbp { margin: 3px 0 0; display: table; }
     .pick a.r { display: block; padding: 8px 0 0; font-size: 14px; line-height: 1.38; font-weight: 500; }
     .pick a.r:hover { text-decoration: underline; }
     .pick .open-t { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--rule); font-size: 14px; font-weight: 700; color: inherit; text-decoration: none; }
@@ -341,7 +343,7 @@
     "Mbalula v Dlamini-Zuma case", "Ramaphosa’s 3.5% pay rise", "Coalition talks in Johannesburg", "Festive-season safety in eThekwini", "Nelson Mandela Bay travel ban"];
   </script>
   <script src="js/search.js?v=20261209tp"></script>
-  <script src="js/notify.js?v=20261209all"></script>
+  <script src="js/notify.js?v=20261209co"></script>
   <script>
   (async () => {
     const D = await HomeData(); const { esc, day, ago } = HD;
@@ -394,10 +396,12 @@
     const storyBox = (M, brief = true) => `<div class="story"><h3><a href="${esc(M.s.url)}">${esc(M.s.h)}</a></h3><p>${esc(brief && M.s.brief ? M.s.brief[0] : M.s.dek)}</p><span class="m">${M.s.n} reports · updated ${ago(M.s.last, D.today)}</span></div>`;
     // the tracker a person preview links to: the card's own, or for a circle preview the first tracker that names them
     const trkOf = (p, k) => { const t = k ? D.trackers.find((x) => x.k === k) : D.trackers.find((x) => p.trackers && p.trackers.has && p.trackers.has(x.name)); return t || null; };
+    // SABC and BBC are public broadcasters: a small green pill beside their name
+    const pbp = (t) => (/\b(SABC|BBC)\b/.test(String(t || "")) ? '<i class="pbp">Public Broadcaster</i>' : "");
     const openU = (u) => (u ? `<a class="open-t" href="${esc(u)}">Open tracker <span aria-hidden="true">→</span></a>` : "");
     const openT = (p, k) => { const t = trkOf(p, k); return t ? openU(t.url) : ""; };
-    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${mark(p, k)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}${openT(p, k)}</div>`;
-    const pickV = (v, t) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small></div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || v.last || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}${t ? openU(t.url) : ""}</div>`; };
+    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${mark(p, k)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}${pbp(r.src)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}${openT(p, k)}</div>`;
+    const pickV = (v, t) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small>${pbp(`${v.o || ""} ${v.role || ""}`)}</div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || v.last || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}${t ? openU(t.url) : ""}</div>`; };
     const noVoices = '<p class="empty">No one covering this story yet.</p>';
 
     // A: the card you sent, tidied: players → the picked person → story → watch → voices
@@ -476,7 +480,7 @@
     const SOBJ = {}; list.forEach((m) => (m.ss || []).forEach((x) => (SOBJ[m.t.k + ":" + x.id] = x)));
     const storyOf = (p) => {
       const st = p.rs.map((r) => SOBJ[SID[rkey(r)]]).find(Boolean);
-      if (!st) return two(p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}</span>${esc(r.h)}</a>`).join("");
+      if (!st) return two(p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}${pbp(r.src)}</span>${esc(r.h)}</a>`).join("");
       return `<a class="r st" href="${esc(st.url)}"><span>Story · ${st.n} reports · updated ${ago(st.last, D.today)}</span>${esc(st.h)}</a>`;
     };
     const SID = {}; list.forEach((m) => (m.ss || []).forEach((x) => (x.rs || []).forEach((r) => { if (!SID[rkey(r)]) SID[rkey(r)] = m.t.k + ":" + x.id; })));

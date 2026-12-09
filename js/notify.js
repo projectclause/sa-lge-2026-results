@@ -103,7 +103,7 @@
     show();
     // design samples (?nt=a|b|c): the first tap reveals the whole headline in place; "Open story" then follows the link
     const ND = (new URLSearchParams(location.search).get("nt") || window.NT_DESIGN || "a").toLowerCase();
-    if (/^[abc]$/.test(ND) && !onCo) {
+    if (/^[abc]$/.test(ND)) {
       box.classList.add("nt-d" + ND);
       const st = document.createElement("style");
       st.textContent = `
@@ -165,10 +165,10 @@
         } else if (!e.target.closest(".nt-go")) { e.preventDefault(); box.classList.remove("nt-open"); paused = false; box.querySelectorAll(".nt-dots").forEach((d) => d.remove()); }
       }, true);
     }
-    // on the Coalitions page: a tap opens that story in place
+    // on the Coalitions page: "Open story" opens that story in place
     if (onCo) box.addEventListener("click", (e) => {
-      const card = e.target.closest(".nt-card"); if (!card) return;
-      e.preventDefault(); location.hash = card.dataset.k; window.scrollTo({ top: 0 });
+      const card = e.target.closest(".nt-card"); if (!card || !e.target.closest(".nt-go") || !box.classList.contains("nt-open")) return;
+      e.preventDefault(); box.classList.remove("nt-open"); paused = false; location.hash = card.dataset.k; window.scrollTo({ top: 0 });
     });
     // phones: tuck the card away while scrolling down, bring it back on scroll up or near the top
     let lastY = window.scrollY;
