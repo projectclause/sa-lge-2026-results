@@ -12,6 +12,7 @@
     "us-sa": { name: "US–SA Relations", short: "US–SA", noun: "US–SA story", page: "us-sa-relations.html", src: "data/issues/us-sa.json" },
     mayors: { name: "Mayors Tracker", short: "Mayors", noun: "mayors story", page: "mayors-tracker.html", src: "data/mayors-tracker.json" },
     "mbalula-ndz": { name: "Mbalula v Dlamini-Zuma", short: "Mbalula v NDZ", noun: "Mbalula v Dlamini-Zuma story", page: "mbalula-v-dlamini-zuma.html", src: "data/issues/mbalula-ndz.json" },
+    "judge-motha": { name: "Judge Motha", short: "Motha", back: "the Judge Motha tracker", noun: "Judge Motha story", page: "judge-motha.html", src: "data/issues/judge-motha.json" },
     madlanga: { name: "Madlanga Commission", short: "Madlanga", noun: "Madlanga Commission story", page: "madlanga.html", src: "data/madlanga.json", auto: "data/madlanga-auto.json" },
   };
   const q = new URLSearchParams(location.search).get("t") || "coalitions";
@@ -126,7 +127,7 @@
     const k = document.querySelector(".ed-kicker"); if (k && k.firstChild && k.firstChild.nodeType === 3) k.firstChild.textContent = `Preamble News Tracker · ${C.short} `;
     const inp = document.querySelector(".ed-ask-in"); if (inp) inp.placeholder = `Search the ${C.name} tracker`;
     const back = document.createElement("p"); back.className = "nt-back";
-    back.innerHTML = `<a href="${C.page}">‹ Back to the ${C.name}</a> · <a href="news-tracker.html">Coalitions network</a>`;
+    back.innerHTML = `<a href="${C.page}">‹ Back to ${C.back || "the " + C.name}</a> · <a href="news-tracker.html">Coalitions network</a>`;
     const head = document.querySelector(".ed-head"); if (head) head.insertBefore(back, head.firstChild);
   };
   document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", words2) : words2();
