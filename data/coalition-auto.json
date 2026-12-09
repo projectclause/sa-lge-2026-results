@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-09",
-    "time": "19:39"
+    "time": "21:10"
   },
   "items": [
     {
@@ -4827,6 +4827,18 @@
       "s": "Briefly News reports Ramaphosa has rejected MK Party calls to resign, saying he has work to do.",
       "src": "Briefly News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeU1HLVFOREVmZnFwTE91MVF0MkJlVXo4dTdGWE9sQlB6SGV1Yk1haGdteEdTLU9yS2ZkeWtxSFF3TG5oZTcyelJnbElqYUIzbl9qd3Y3NFBOTHloVVBqdFVfU0ZpTWI3UFVlYWdhTzR1c2ZsdjlhRW9BYjNrSkdnclJKVXl0aFBaSmRsaDVsSQ?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-f5d477cfc1",
+      "j": "cyril",
+      "d": "2026-12-09",
+      "kind": "Reported",
+      "place": "National",
+      "h": "‘The answer to that question is no’: Ramaphosa says he will resign and president",
+      "s": "The Citizen reports Ramaphosa, answering a question on whether he will resign as president, said 'the answer to that question is no'.",
+      "src": "The Citizen",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMTRZNXJmbEh3aFpOVWJOUTVJZ3o0bDF3M2VuZkE0RDhLa0xkOWFSbUJsNzc5MEFxb3RkWWJMOWFsZ3FrdEhpZGJnWlNZaVlSdl9lX0NxeE42QlNCTDhrS2RDYlF5ZjRRRXkyZUVVODB0bC01QkY0ODNKMlRzVGE3RUZZUXVMb0FldmZRSEJTU0dOWGhjbnhFczdZSDZDUQ?oc=5",
       "auto": true
     }
   ],
@@ -11609,7 +11621,8 @@
         "a-d5b679653f",
         "a-3ed6040207",
         "a-feb55bdd7f",
-        "a-e0de208e82"
+        "a-e0de208e82",
+        "a-f5d477cfc1"
       ],
       "coverage": [
         {
@@ -14141,6 +14154,12 @@
           "h": "City of Joburg staff to lose December bonuses as Africa’s richest city hits cash crunch",
           "d": "2026-12-08",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQU5zZ2N3Z0dWMFozczZRc21ScjRDSC16aEhFemJuVDRmT0ZxbkpfV2hMOE5KUWFQeHNCMG5mS29QZ2RVWTBObHZ6aVBPZ2VMZE1YaGZzYVRHS2dQVm9oaElsenhkd2VrendLc3BZcl9uMjYtQ3N1NGZldEhTOVRaZDlZdzYxdnhzZDNlWUJZaFBzS1lsQjVHUDd5VjMtTm4tVzAyVFJidndUM29neFpvdlRlMjJ3dDdXWWhYaUtnTmw4MTBaRVpObDhMbmRLSmtHdXhDa0pxUkF4ZXhUbVE?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Joburg workers to miss December bonuses as City faces cash crisis",
+          "d": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbllxZXJ3Uko2eHZOdW4zQTdRTkcxMlNCck1VNno1S3R4V3R6cFdfMGVKS0RTbUZxRnFrN3d6UWlRaE9BUW5MQUJEdmxTQVRfUzdWekVQUVdZR3J5Y3pLNnRRbUJuSzdFYkVCZTI3Vld1THFoVGp2OFQ2SnBfd0UxUXlCU3ZVaF9SNFhrUWhtY2IxckZySkhxNkNqc2JSUXI4c214SkpyLWtDZTAtTEE?oc=5"
         }
       ],
       "sec": [
@@ -17809,6 +17828,8 @@
     "44af180b6395",
     "90c0f7374b2e",
     "d32a57292e5a",
-    "62b896353c76"
+    "62b896353c76",
+    "f5d477cfc145",
+    "55814889f073"
   ]
 }
