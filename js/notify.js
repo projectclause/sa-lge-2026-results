@@ -83,13 +83,13 @@
         .nt-open .nt-card { position: relative; overflow: hidden; isolation: isolate; }
         .nt-open .nt-card::before, .nt-open .nt-card::after { content: ""; position: absolute; z-index: -1; border-radius: 50%; filter: blur(28px); animation: ntBlob 9s ease-in-out infinite; pointer-events: none; }
         /* A: full liquid background, dark text */
-        .nt-da.nt-open .nt-card { border: 0; color: #04140a; background: linear-gradient(120deg, #39ff14, #00f5a0, #22d3ee, #38bdf8, #00f5a0, #39ff14); background-size: 300% 300%; animation: ntFlow 8s ease-in-out infinite; box-shadow: 0 12px 34px rgba(56,189,248,.45), 0 0 26px rgba(57,255,20,.35); }
-        .nt-da.nt-open .nt-card::before { width: 60%; height: 90%; left: -10%; top: -20%; background: rgba(255,255,255,.45); }
-        .nt-da.nt-open .nt-card::after { width: 55%; height: 80%; right: -10%; bottom: -25%; background: rgba(14,165,233,.55); animation-delay: -4s; }
+        .nt-da.nt-open .nt-card { border: 0; color: #04140a; background: linear-gradient(120deg, #c6ffad, #b3ffe4, #c2f5ff, #cfeaff, #b3ffe4, #c6ffad); background-size: 300% 300%; animation: ntFlow 8s ease-in-out infinite; box-shadow: none; }
+        .nt-da.nt-open .nt-card::before { width: 65%; height: 95%; left: -10%; top: -20%; background: rgba(255,255,255,.7); }
+        .nt-da.nt-open .nt-card::after { width: 55%; height: 80%; right: -10%; bottom: -25%; background: rgba(186,230,253,.8); animation-delay: -4s; }
         .nt-da.nt-open .nt-top, .nt-da.nt-open .nt-top b, .nt-da.nt-open .nt-s, .nt-da.nt-open .nt-src { color: #06251a; }
         .nt-da.nt-open .nt-h { color: #021008; }
         .nt-da .nt-go { background: #021008; color: #39ff14; }
-        .nt-da.nt-open .nt-app { background: #021008; color: #39ff14; }
+        .nt-da.nt-open .nt-app { background: #000; color: #fff; }
         .nt-da.nt-open .nt-x { background: rgba(255,255,255,.55); color: #021008; }
         /* B: dark glass over liquid neon */
         .nt-db.nt-open .nt-card { border: 1px solid rgba(255,255,255,.18); color: #fff; background: radial-gradient(120% 90% at 0% 0%, rgba(57,255,20,.85), transparent 55%), radial-gradient(110% 90% at 100% 100%, rgba(56,189,248,.9), transparent 55%), #06121a; box-shadow: 0 0 30px rgba(57,255,20,.35), 0 0 30px rgba(56,189,248,.35); }
