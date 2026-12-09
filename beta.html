@@ -215,6 +215,8 @@
     .vc { flex: none; width: 70px; text-align: center; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; color: inherit; }
     /* people covering the story: cream-background copies of their photos (assets/journalists-cream), already black and white */
     .sq.cream { filter: none; background: #f7efd6; border-color: #e3dcc6; }
+    .sqc { display: inline-block; border-radius: 14px; background: #f7efd6; isolation: isolate; line-height: 0; }
+    .sqc .sq { background: transparent; border-color: #e3dcc6; mix-blend-mode: multiply; filter: grayscale(1) contrast(1.04); }
     .vc .sqw { display: block; width: max-content; margin: 0 auto; }
     .vc .sq { margin: 0 auto; }
     .vc[aria-pressed="true"] .sq { outline: 2px solid var(--text); outline-offset: 2px; }
@@ -388,7 +390,9 @@
     const plog = (p) => { const pt = p.party || PARTY[p.n]; return pt && PFILE[pt] ? `<img class="plogo" src="assets/logos-sm/${PFILE[pt]}.png" alt="${esc(pt)}" title="${esc(pt)}">` : ""; };
     const ring = (p, max, cls = "", count) => `<span class="ring${p.former ? " former" : ""} ${cls}" style="--p:${Math.round(p.rs.length / max * 100)}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i>${ini(p.n)}</i>`}${count ? `<span class="n"${p.former ? ' style="background:#8a8a8a"' : ""}>${p.rs.length}</span>` : ""}</span>`;
     const creamImg = (u) => "assets/journalists-cream/" + String(u).split("/").pop().replace(/\.[a-z]+$/i, "") + ".jpg";
-    const square = (v) => v.img ? `<span class="sqw"><img class="sq cream" src="${esc(creamImg(v.img))}" alt="" onerror="this.onerror=null;this.classList.remove('cream');this.src='${esc(v.img)}'"></span>` : `<i class="sq">${ini(v.n)}</i>`;
+    // journalists on a cream tile: the black-and-white photo is multiplied onto the cream, so white backgrounds turn cream
+    // evenly and clothes keep their own tones (no cut-out guessing where the background ends)
+    const square = (v) => v.img ? `<span class="sqw sqc"><img class="sq" src="${esc(v.img)}" alt="" loading="lazy"></span>` : `<i class="sq">${ini(v.n)}</i>`;
     // how long ago the lead story's newest report was published: "42m ago", "5h ago", "yesterday", "4 days ago"
     const whenAgo = (st) => {
       const rs = (st && st.rs) || [];
