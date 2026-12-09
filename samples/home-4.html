@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Home sample 4: What’s Next | PREAMBLE</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="samples/home-base.css">
+  <style>
+    .hero { background: #121212; color: #fff; }
+    .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; padding: 44px 20px 40px; align-items: center; }
+    .hero .kick { color: #ff6b7d; }
+    .hero h1 { font-size: clamp(30px, 4vw, 48px); line-height: 1.08; letter-spacing: -.02em; margin: 10px 0 12px; }
+    .hero p { color: #c9c9c9; font-size: 16px; line-height: 1.55; margin: 0 0 20px; }
+    .hero .acts { display: flex; gap: 8px; flex-wrap: wrap; }
+    .hero .ib { background: transparent; color: #fff; border-color: #4a4a4a; }
+    .hero .ib:hover { background: #fff; color: #121212; }
+    .count { display: flex; gap: 10px; justify-content: flex-end; }
+    .count div { background: #1f1f1f; border: 1px solid #333; border-radius: 16px; padding: 16px 0 12px; width: 104px; text-align: center; }
+    .count b { display: block; font-size: 46px; font-weight: 700; letter-spacing: -.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+    .count span { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: #9a9a9a; }
+    .road { padding: 34px 0 10px; }
+    .track { position: relative; height: 150px; margin: 14px 8px 0; }
+    .track::before { content: ""; position: absolute; left: 0; right: 0; top: 64px; height: 2px; background: var(--text); }
+    .tick { position: absolute; top: 58px; width: 2px; height: 14px; background: var(--text); }
+    .tick span { position: absolute; top: 18px; left: -14px; font-size: 12px; font-weight: 700; color: var(--muted2); }
+    .ev { position: absolute; top: 56px; transform: translateX(-9px); }
+    .ev i { display: block; width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 3px solid var(--red); }
+    .ev.now i { background: var(--red); }
+    .ev .lab { position: absolute; bottom: 26px; left: -4px; width: 160px; font-size: 12.5px; line-height: 1.3; font-weight: 600; }
+    .ev.up .lab { bottom: auto; top: 46px; }
+    .ev .lab small { display: block; color: var(--red); font-weight: 800; }
+    .ev.right .lab { left: auto; right: -4px; text-align: right; }
+    .steps { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); position: relative; margin-top: 18px; }
+    .steps::before { content: ""; position: absolute; left: 0; right: 0; top: 29px; height: 2px; background: var(--text); }
+    .stp { position: relative; padding: 0 12px 0 0; display: block; }
+    .stp em { display: block; height: 18px; font-style: normal; font-size: 11.5px; font-weight: 700; color: var(--muted2); }
+    .stp i { display: block; width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 3px solid var(--red); position: relative; z-index: 1; margin-bottom: 10px; }
+    .stp.now i { background: var(--red); } .stp.now { padding-top: 18px; }
+    .stp small { display: block; font-size: 12px; font-weight: 800; color: var(--red); }
+    .stp b { display: block; font-size: 13.5px; line-height: 1.35; margin-top: 2px; }
+    a.stp:hover b { text-decoration: underline; }
+    .st p { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+    .stand { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .st { border: 1px solid var(--rule); border-radius: 18px; padding: 18px 20px 16px; display: flex; flex-direction: column; }
+    .st header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+    .st header b { font-size: 15px; }
+    .st header span { margin-left: auto; font-size: 12px; color: var(--muted2); }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #1b8a3d; box-shadow: 0 0 0 4px #e5f3e8; }
+    .dot.q { background: #b9b9b9; box-shadow: 0 0 0 4px #f0f0f0; }
+    .st h3 { font-size: 18px; line-height: 1.25; margin: 0 0 8px; }
+    .st h3 a:hover { text-decoration: underline; }
+    .st p { margin: 0 0 12px; font-size: 14px; line-height: 1.5; color: #333; }
+    .watch { margin-top: auto; background: var(--soft); border-radius: 12px; padding: 10px 12px; font-size: 13px; line-height: 1.4; }
+    .watch b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--red); margin-bottom: 2px; }
+    .sec { padding: 34px 0 4px; }
+    .digest { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+    .dg { border-radius: 18px; padding: 22px; background: var(--soft); }
+    .dg h3 { margin: 0 0 6px; font-size: 20px; }
+    .dg p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+    .dg ol { margin: 0 0 16px; padding-left: 18px; font-size: 14.5px; line-height: 1.45; }
+    .dg ol li { margin-bottom: 6px; }
+    .wa { background: #1fa855; color: #fff; border-color: #1fa855; }
+    .wa:hover { background: #178a45; }
+    .cal-all { background: var(--text); color: #fff; border-color: var(--text); }
+    .settled { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .sm { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 10px; align-items: center; border: 1px solid var(--rule); border-radius: 14px; padding: 10px; }
+    .sm img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; object-position: center top; background: var(--blue); }
+    .sm b { display: block; font-size: 13.5px; line-height: 1.2; }
+    .sm small { font-size: 12px; color: var(--muted2); }
+    @media (max-width: 900px) {
+      .hero .wrap, .digest { grid-template-columns: 1fr; gap: 24px; } .count { justify-content: flex-start; } .count div { width: 30%; } .count b { font-size: 36px; }
+      .stand { grid-template-columns: 1fr; } .settled { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .steps { display: none; } .road-list { display: block !important; }
+    }
+    .road-list { display: none; list-style: none; padding: 0; margin: 8px 0 0; }
+    .road-list li { padding: 10px 0; border-bottom: 1px solid var(--rule); font-size: 14.5px; }
+    .road-list li b { color: var(--red); display: block; font-size: 12.5px; }
+  </style>
+</head>
+<body>
+  <div class="sample-tag"><b>Sample 4 of 4</b> · What’s Next: the elections are settled, so lead with what happens next and where each story stands</div>
+  <header class="mh"><div class="wrap mh-row">
+    <a class="mh-brand" href="index.html">PREAMBLE</a>
+    <nav class="mh-nav"><a href="presidency.html">Presidency</a><a href="coalitions.html">Coalitions</a><a href="mayors-tracker.html">Mayors</a><a href="us-sa-relations.html">US–SA</a><a href="madlanga.html">Madlanga</a><a href="saffa.html">SAFFA</a><a href="party-intelligence.html">Party Intelligence</a></nav>
+    <div class="mh-tools"><button class="ib" data-search><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span> <kbd>/</kbd></button></div>
+  </div></header>
+  <div id="app"><p class="meta wrap" style="padding:40px 20px">Loading…</p></div>
+  <footer class="ft"><div class="wrap">PREAMBLE · Dates come from the trackers and the outlets they cite.</div></footer>
+  <script src="samples/home-data.js"></script>
+  <script src="samples/home-search.js"></script>
+  <script>
+  (async () => {
+    const D = await HomeData(); const { esc, day, ago } = HD;
+    HomeSearch(D);
+    const up = D.dates.filter((e) => e.d >= D.today);
+    const next = up[0];
+    const days = HD.days(D.today, next.d);
+    // the road ahead: today to the last date, laid out to scale (log-ish so near dates don't bunch up)
+    const span = HD.days(D.today, D.dates[D.dates.length - 1].d);
+    const pos = (d) => 2 + 94 * Math.sqrt(HD.days(D.today, d) / span);
+    const years = [2027, 2028, 2029].map((y) => `${y}-01-01`).filter((d) => HD.days(D.today, d) <= span);
+    const top3 = D.stories.slice(0, 3);
+    const digest = `Preamble · ${day(D.today, { day: "numeric", month: "long" })}\n\n${top3.map((s, i) => `${i + 1}. ${s.h}`).join("\n")}\n\nNext: ${next.h} (${day(next.d, { day: "numeric", month: "long" })})\n\nhttps://preamble.co.za/`;
+    const allIcs = "data:text/calendar;charset=utf-8," + encodeURIComponent(["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Preamble//EN", ...up.flatMap((e) => { const d = e.d.replace(/-/g, ""); const end = new Date((e.end || e.d) + "T12:00:00"); end.setDate(end.getDate() + 1); return ["BEGIN:VEVENT", `UID:${d}-${e.h.length}@preamble.co.za`, `DTSTAMP:${d}T000000Z`, `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${end.toISOString().slice(0, 10).replace(/-/g, "")}`, `SUMMARY:${e.h}`, `DESCRIPTION:${e.note}`, "END:VEVENT"]; }), "END:VCALENDAR"].join("\r\n"));
+    const watchFor = (t) => up.find((e) => e.page === t.url);
+    document.getElementById("app").innerHTML = `
+      <section class="hero"><div class="wrap">
+        <div><span class="kick">Next up · ${day(next.d, { weekday: "long", day: "numeric", month: "long" })}</span><h1>${esc(next.h)}</h1><p>${esc(next.note)}. Follow it on <a href="${esc(next.page)}" style="text-decoration:underline">${esc(next.t)}</a>.</p>
+          <div class="acts"><a class="ib" href="${HD.ics(next)}" download="preamble-${next.d}.ics">＋ Add to calendar</a><a class="ib" href="${esc(next.page)}">Read the story →</a></div></div>
+        <div class="count"><div><b>${days}</b><span>days</span></div><div><b>${up.length}</b><span>dates ahead</span></div><div><b>${D.stories.filter((s) => s.last === D.today).length}</b><span>updated today</span></div></div>
+      </div></section>
+      <main class="wrap">
+        <section class="road"><h2 class="sh">The road ahead <small>Today to ${day(D.dates[D.dates.length - 1].d, { month: "long", year: "numeric" })}</small></h2>
+          <div class="steps" style="--n:${up.length + 1}">
+            <div class="stp now"><i></i><small>Today</small><b>${day(D.today, { day: "numeric", month: "short" })}</b></div>
+            ${up.map((e, i) => { const prevD = i ? up[i - 1].d : D.today; const gap = HD.days(prevD, e.d); return `<a class="stp" href="${esc(e.page)}" title="${esc(e.note)}"><em>${e.month ? "" : gap > 60 ? "+" + Math.round(gap / 30.4) + " months" : "+" + gap + " days"}</em><i></i><small>${e.month ? "Dec 2027" : day(e.d, { day: "numeric", month: "short", year: "numeric" })}</small><b>${esc(e.h)}</b></a>`; }).join("")}
+          </div>
+          <ul class="road-list">${up.map((e) => `<li><b>${e.month ? "December 2027" : day(e.d, { day: "numeric", month: "long", year: "numeric" })}</b><a href="${esc(e.page)}">${esc(e.h)}</a></li>`).join("")}</ul>
+        </section>
+        <section class="sec"><h2 class="sh">Where things stand <small>One line per story, then what to watch</small></h2>
+          <div class="stand">${D.trackers.map((t) => { const s = t.stories.slice().sort((a, b) => b.last.localeCompare(a.last) || b.n - a.n)[0]; const w = watchFor(t); const live = s && HD.days(s.last, D.today) <= 1; return `<article class="st"><header><span class="dot${live ? "" : " q"}"></span><b><a href="${esc(t.url)}">${esc(t.name)}</a></b><span>${live ? "Active today" : "Quiet · " + ago(s.last, D.today)}</span></header>
+            <h3><a href="${esc(s.url)}">${esc(s.h)}</a></h3><p>${esc((s.brief && s.brief[0]) || s.dek || "")}</p>
+            ${w ? `<div class="watch"><b>Watch for · ${e2(w)}</b>${esc(w.h)}</div>` : `<div class="watch"><b>Latest</b>${s.n} reports, most recent ${day(s.last, { day: "numeric", month: "long" })}</div>`}</article>`; }).join("")}</div></section>
+        <section class="sec digest">
+          <div class="dg"><h3>Today’s digest, in three lines</h3><p>Send it to a WhatsApp group, or keep it for yourself.</p><ol>${top3.map((s) => `<li><a href="${esc(s.url)}">${esc(s.h)}</a></li>`).join("")}</ol>
+            <a class="ib wa" href="https://wa.me/?text=${encodeURIComponent(digest)}" target="_blank" rel="noopener">Share on WhatsApp</a></div>
+          <div class="dg"><h3>Every date, in your calendar</h3><p>${up.length} upcoming dates from the trackers, each with its source. One tap adds them all.</p>
+            <ol>${up.slice(0, 3).map((e) => `<li>${esc(e.h)} <span class="meta">· ${e.month ? "Dec 2027" : day(e.d, { day: "numeric", month: "short" })}</span></li>`).join("")}</ol>
+            <a class="ib cal-all" href="${allIcs}" download="preamble-dates.ics">＋ Add all ${up.length} to calendar</a></div>
+        </section>
+        <section class="sec"><h2 class="sh">Settled: who won the metros <small>2026 local elections · turnout ${D.results.turnout}% · <a href="map.html">full results ›</a></small></h2>
+          <div class="settled">${D.mayors.map((m) => `<a class="sm" href="${esc(m.page || "mayors-tracker.html")}"><img class="bw" src="${esc(m.img)}" alt=""><div><b>${esc(m.n)}</b><small>${esc((m.role || "").replace("Mayor of ", ""))} · ${esc(m.party)}</small></div></a>`).join("")}</div></section>
+      </main>`;
+    function e2(w) { return w.month ? "Dec 2027" : day(w.d, { day: "numeric", month: "short" }); }
+  })();
+  </script>
+</body>
+</html>
