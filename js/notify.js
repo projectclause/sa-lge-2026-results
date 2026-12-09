@@ -25,7 +25,8 @@
       const that = dates.filter((d) => d === upd).length;
       // the face on the card: whoever wrote the story's newest piece (with a photo)
       const lead = its.filter((i) => D.journalists[i.j] && D.journalists[i.j].img).sort((a, b) => b.d.localeCompare(a.d))[0];
-      return { k: e.id, e, upd, that, p: lead ? D.journalists[lead.j] : null, href: "coalitions.html#" + e.id };
+      const srcs = [...new Set(its.slice().sort((a, b) => (b.d || "").localeCompare(a.d || "")).map((i) => i.src).filter(Boolean))];
+      return { k: e.id, e, upd, that, srcs, p: lead ? D.journalists[lead.j] : null, href: "coalitions.html#" + e.id };
     }).filter(Boolean);
     cards.sort((a, b) => b.upd.localeCompare(a.upd) || b.that - a.that);
     return cards.slice(0, TOP);
@@ -45,9 +46,10 @@
           <span class="nt-top"><b>${esc(c.e.cat || "Coalitions")}</b><span>${esc(c.e.place || "")}</span><time>${day(c.upd)}</time></span>
           <span class="nt-h">${esc(c.e.h)}</span>
           <span class="nt-s">${esc(c.e.dek || "")}</span>
+          <span class="nt-more"><span class="nt-src">${esc((c.srcs || []).slice(0, 3).join(" · "))}</span><span class="nt-go">Open story →</span></span>
         </span>
       </a>
-      <span class="nt-app">Coalitions Tracker · latest stories</span>
+      <span class="nt-app">Coalitions Tracker · Latest Stories</span>
       <button type="button" class="nt-x" aria-label="Hide these updates">×</button>`;
     const show = () => {
       const old = box.querySelector(".nt-in");
@@ -59,6 +61,56 @@
       i = (i + 1) % cards.length;
     };
     show();
+    // design samples (?nt=a|b|c): the first tap reveals the whole headline in place; "Open story" then follows the link
+    const ND = (new URLSearchParams(location.search).get("nt") || window.NT_DESIGN || "").toLowerCase();
+    if (/^[abc]$/.test(ND) && !onCo) {
+      box.classList.add("nt-d" + ND);
+      const st = document.createElement("style");
+      st.textContent = `
+        .nt .nt-more { display: none; }
+        .nt.nt-open { height: auto !important; }
+        .nt.nt-open .nt-in { position: relative !important; inset: auto !important; transform: none !important; opacity: 1 !important; }
+        .nt.nt-open .nt-in.out { display: none; }
+        .nt.nt-open .nt-card { height: auto; align-items: flex-start; }
+        .nt.nt-open .nt-h { white-space: normal; overflow: visible; font-size: 17px; line-height: 1.28; }
+        .nt.nt-open .nt-s { -webkit-line-clamp: 3; margin-top: 4px; }
+        .nt.nt-open .nt-more { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px; font-size: 11.5px; }
+        .nt-src { color: var(--muted, #666); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .nt-go { flex: none; font-weight: 800; padding: 6px 12px; border-radius: 999px; }
+        /* A: expand in place, neon edge, sky-blue button */
+        .nt-da.nt-open .nt-card { border: 1px solid #39ff14; box-shadow: inset 4px 0 0 #39ff14, 0 10px 30px rgba(0,0,0,.12); }
+        .nt-da.nt-open .nt-top b { color: #0a8f00; }
+        .nt-da .nt-go { background: #38bdf8; color: #04263a; }
+        /* B: dark spotlight with neon glow */
+        .nt-db.nt-open .nt-card { background: #0b0f14; color: #fff; border: 1.5px solid #39ff14; box-shadow: 0 0 0 3px rgba(57,255,20,.18), 0 0 24px rgba(57,255,20,.45); }
+        .nt-db.nt-open .nt-h { color: #fff; font-size: 19px; }
+        .nt-db.nt-open .nt-s, .nt-db.nt-open .nt-top, .nt-db.nt-open .nt-src { color: #c9d3dd; }
+        .nt-db.nt-open .nt-top b { color: #39ff14; }
+        .nt-db.nt-open .nt-top time { color: #7dd3fc; }
+        .nt-db .nt-go { background: transparent; color: #7dd3fc; box-shadow: inset 0 0 0 1.5px #38bdf8; }
+        .nt-db.nt-open .nt-app { background: #39ff14; color: #000; }
+        .nt-db.nt-open .nt-x { background: #1c242d; color: #fff; }
+        /* C: sky-blue header strip, neon time, story dots */
+        .nt-dc.nt-open .nt-card { padding-top: 34px; border: 1px solid #bae6fd; background: linear-gradient(#38bdf8 0 26px, #fff 26px); }
+        .nt-dc.nt-open .nt-app { top: 6px; left: 14px; background: transparent; color: #04263a; font-size: 11px; padding: 0; }
+        .nt-dc.nt-open .nt-x { top: 2px; background: rgba(255,255,255,.6); color: #04263a; }
+        .nt-dc.nt-open .nt-top time { background: #39ff14; color: #000; font-weight: 800; padding: 0 6px; border-radius: 6px; }
+        .nt-dc .nt-go { background: #0b0f14; color: #39ff14; }
+        .nt-dots { display: none; }
+        .nt-dc.nt-open .nt-dots { display: flex; gap: 5px; padding: 10px 0 0; }
+        .nt-dots i { width: 6px; height: 6px; border-radius: 50%; background: #cbd5e1; }
+        .nt-dots i.on { background: #38bdf8; width: 16px; border-radius: 3px; }
+      `;
+      document.head.appendChild(st);
+      box.addEventListener("click", (e) => {
+        const card = e.target.closest(".nt-card"); if (!card) return;
+        if (e.target.closest(".nt-go") && box.classList.contains("nt-open")) return; // follow the link
+        if (!box.classList.contains("nt-open")) {
+          e.preventDefault(); box.classList.add("nt-open"); paused = true;
+          if (ND === "c") { const at = cards.findIndex((c) => c.k === card.dataset.k); const d = document.createElement("div"); d.className = "nt-dots"; d.innerHTML = cards.map((_, j) => `<i class="${j === at ? "on" : ""}"></i>`).join(""); card.querySelector(".nt-t").appendChild(d); }
+        } else if (!e.target.closest(".nt-go")) { e.preventDefault(); box.classList.remove("nt-open"); paused = false; box.querySelectorAll(".nt-dots").forEach((d) => d.remove()); }
+      }, true);
+    }
     // on the Coalitions page: a tap opens that story in place
     if (onCo) box.addEventListener("click", (e) => {
       const card = e.target.closest(".nt-card"); if (!card) return;
