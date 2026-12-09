@@ -62,8 +62,8 @@ window.INITIALS = (id) => String(id).split(/\s+/).filter((w) => !/^(of|the|for|a
   });
   window.SHARE.panel = natShare;
   // breaking news: when set, this headline leads the home page whichever council is showing
-  // 9 December: Mashaba’s 100-day plan meets a R220bn hole; the EFF digs in over Tshwane’s finances
-  const COMMITTEES = ["Mashaba’s 100-day plan meets a R220bn hole", "as the EFF digs in over Tshwane’s finances", "Daily Maverick reports Herman Mashaba’s 100-day plan faces a R220bn hole in Johannesburg, where he has cut 71 political posts to save R28.4m, IOL reports. In Tshwane, the EFF is digging in over control of the city’s R56-billion finances, EWN reports, and wants its coalition partners back at the negotiating table."];
+  // 9 December, afternoon: Ramaphosa tells MPs he won’t resign; Mashaba vows a crackdown on Joburg’s R78bn debt
+  const COMMITTEES = ["Ramaphosa tells MPs he won’t resign", "as Mashaba vows a crackdown on Joburg’s R78bn debt", "President Cyril Ramaphosa told the National Assembly on Tuesday that he won’t resign, News24 reports, and insisted the GNU remains intact, EWN reports. MPs approved his 3.5% pay rise, The Common Sense reports. In Johannesburg, Herman Mashaba vowed a crackdown on the city’s R78bn municipal debt, starting with electricity defaulters, The National reports."];
   let BREAKING = COMMITTEES;
   // when Mashaba is confirmed elected (js/elected.js), "Mashaba Makes History" leads the home page
   let JHB_NOW = null;

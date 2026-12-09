@@ -326,6 +326,36 @@
     "ndz",
     "mbalula"
    ]
+  },
+  {
+   "id": "c21",
+   "d": "2026-12-09",
+   "t": "2026-12-09T02:30:00Z",
+   "scope": "South Africa",
+   "src": "TimesLIVE",
+   "logo": "timeslive",
+   "h": "Court hears bid to admit slain witness’s evidence in Mbalula defamation case",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNTk1WmNJQ2I0S3NNemlidllIclJDSENXR3Q2SjM4N2VrRHY2Z3dicFk0UkhCN2NNZmdQVFowWDUwN1ZGY3Fsd3hHOXZVX0h5TWlrR1Jrcl85dG1BemZYSnpoTmEwdHhLcmdDLUZzRDJKWndITGwtUjBLbFBPNWd0OUxfMUVLcnVvem14eDlKTXZEUVhJTXluVmJkVnlIUFR3NUE5ZlppdFM4bUpXZGYwZzIxQ1J0a2dOQjlkR09maE1jYnZPWmp5amZSWlg?oc=5",
+   "who": [
+    "ndz",
+    "mbalula",
+    "sibiya"
+   ]
+  },
+  {
+   "id": "c22",
+   "d": "2026-12-09",
+   "t": "2026-12-08T22:48:14Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Court proposes separate hearing to test validity of deceased witness's affidavits in Mbalula-Dlamini-Zuma case",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXZ3STdJNlcyRENBSG9Td2J4RmcyeE9kd3MxNHFRUHl5SF9DbzdPVFR2VHNsNW9hcFJXYnloWlRvdFVJaDFtOUpmbzNuR0ExcjdZMzQ2ZkZkcWpkQ1IxRVcyaGFhUnpCejRpYXhHY1pyWU5WekViMzBtVE1ZUzRqMXBtVnhDQmZwbVRVRktzMExLU3hDQTFvRzVlSTVCLUVXRGVjQ3hYdnF5NFd6ZkNaMXM3TWhCdw?oc=5",
+   "who": [
+    "ndz",
+    "mbalula",
+    "sibiya"
+   ]
   }
  ],
  "stories": [
@@ -335,6 +365,7 @@
    "h": "The hearing is postponed while the court weighs the slain witness’s affidavits",
    "dek": "The oral evidence set down for 8 to 11 December was postponed indefinitely after Dlamini-Zuma asked the court to admit two affidavits by her murdered witness, Mandla Themba Sibiya, Sunday World and Business Day report. She must file further papers by Friday 11 December, and Business Day reports the case is likely to be heard again next year.",
    "brief": [
+    "EWN reports the court proposed a separate hearing to test the validity of the deceased witness’s affidavits",
     "Her advocate, Muzi Sikhakhane, said Sibiya’s statements are now hearsay but should be admitted, and that Sibiya had told her lawyers he feared for his safety, IOL and Daily Sun report",
     "Mbalula’s advocate, Smanga Sethene, said the signatures on the 4 September and 20 November affidavits differ and that Sibiya appears as “Buthelezi” in a delegate register, IOL reports",
     "Sethene accused her team of advancing “conspiracy theories” by linking Sibiya’s death to the case, the Mail & Guardian reports",
@@ -342,6 +373,8 @@
     "Dlamini-Zuma says two remaining witnesses fear for their lives, EWN reports"
    ],
    "r": [
+    "c21",
+    "c22",
     "c1",
     "c2",
     "c3",
@@ -517,7 +550,8 @@
     "t": "2026-12-08T08:00:00Z",
     "url": "https://www.ewn.co.za/dlamini-zuma-says-remaining-witnesses-in-mbalula-defamation-case-fear-for-their-lives/"
    },
-   "logo": "ewn"
+   "logo": "ewn",
+   "img": "assets/journalists/mongezi-koko.jpg"
   },
   {
    "k": "medupe",
