@@ -23,17 +23,17 @@
     },
     "anc-regions": {
       "file": "audio/anc-regions.mp3",
-      "sec": 168,
-      "hash": "9ea3f69770e7",
-      "chars": 2452,
-      "at": "2026-12-09T15:52:38Z"
+      "sec": 171,
+      "hash": "c2b4c5fb596e",
+      "chars": 2457,
+      "at": "2026-12-09T19:14:10Z"
     },
     "auto-cape-town": {
       "file": "audio/auto-cape-town.mp3",
-      "sec": 104,
-      "hash": "db3eb7c5898b",
-      "chars": 1583,
-      "at": "2026-12-09T15:52:38Z"
+      "sec": 106,
+      "hash": "f612cde2b0f6",
+      "chars": 1619,
+      "at": "2026-12-09T19:14:10Z"
     },
     "auto-ethekwini": {
       "file": "audio/auto-ethekwini.mp3",
@@ -156,10 +156,10 @@
     },
     "kzn-councils": {
       "file": "audio/kzn-councils.mp3",
-      "sec": 170,
-      "hash": "a858c77cb450",
-      "chars": 2354,
-      "at": "2026-12-09T15:52:38Z"
+      "sec": 172,
+      "hash": "c86f9d6e606a",
+      "chars": 2396,
+      "at": "2026-12-09T19:14:10Z"
     },
     "kzn-gnu-intact": {
       "file": "audio/kzn-gnu-intact.mp3",
@@ -261,7 +261,7 @@
     }
   },
   "month": "2026-12",
-  "used": 360720,
+  "used": 367192,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
