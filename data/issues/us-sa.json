@@ -557,6 +557,44 @@
     "trump",
     "cyril"
    ]
+  },
+  {
+   "id": "u9a",
+   "d": "2026-12-09",
+   "t": "2026-12-09T08:38:47Z",
+   "scope": "International",
+   "src": "Hindustan Times",
+   "h": "A G20 invitation withheld: The limits of US power over South Africa's membership",
+   "url": "https://www.hindustantimes.com/ht-explainers/g20-summit-in-miami-can-us-keep-south-africa-out-g20-meeting-rules-why-has-us-barred-south-africa-g20-meeting-explained-101796804999931.html",
+   "who": [
+    "trump",
+    "cyril"
+   ]
+  },
+  {
+   "id": "u9b",
+   "d": "2026-12-09",
+   "t": "2026-12-09T08:08:18Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "US faces questions over treatment of South Africa as G20 approaches",
+   "url": "https://iol.co.za/business/economy/2026-12-09-us-faces-questions-over-treatment-of-south-africa-as-g20-approaches/",
+   "who": [
+    "trump"
+   ]
+  },
+  {
+   "id": "u9c",
+   "d": "2026-12-09",
+   "t": "2026-12-09T06:34:00Z",
+   "scope": "South Africa",
+   "src": "Channel Africa",
+   "h": "SA President faces Parliament questions over resignation calls, AGOA",
+   "url": "https://www.channelafrica.co.za/channelafrica/news/sa-president-faces-parliament-questions-over-resignation-calls-agoa/",
+   "who": [
+    "cyril"
+   ]
   }
  ],
  "stories": [
@@ -566,6 +604,8 @@
    "h": "The US bars Ramaphosa from next week’s G20 summit in Miami",
    "dek": "The Trump administration has barred President Cyril Ramaphosa and other South African officials from the G20 leaders’ summit in Florida on 14 and 15 December, AP reports, excluding the bloc’s only African member. Kenya and Nigeria are the only African countries invited, Quartz reports.",
    "brief": [
+    "Hindustan Times explains the G20 has no written rule for removing a member, so the US as host can control invitations and accreditation but not South Africa’s membership",
+    "IOL reports the US faces questions over its treatment of South Africa as the Miami summit approaches",
     "Briefly News reports South Africa, the only G20 member excluded, vows to attend the next summit, and Al Jazeera lists who is not on Trump’s invite list",
     "Briefly News and newsday.co.za report Trump has not returned Ramaphosa’s call since the White House visit",
     "AP reports the decision stems from a falling-out since Donald Trump returned to office, including a baseless US claim that South Africa is allowing a genocide against white farmers",
@@ -575,6 +615,8 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u9a",
+    "u9b",
     "u40",
     "u1",
     "u2",
@@ -591,6 +633,7 @@
    "h": "The US sends South Africa a letter of demands with 24 days left on AGOA",
    "dek": "South Africa has received a US letter on its eligibility for duty-free access under AGOA, which ends on 1 January, and is reviewing it, Trade Minister Parks Tau said, News24 and Moneyweb report. “We have made concessions,” he said.",
    "brief": [
+    "Ramaphosa faces MPs’ questions in the National Assembly on Wednesday, including what is being done to cushion the economy after the AGOA exclusion, Channel Africa reports",
     "Briefly News reports the US has sent South Africa a formal letter and AGOA benefits hang in the balance, and The South African that it is a fresh warning",
     "Moneyweb reports South Africa is reviewing the new US demands as duty-free access nears its end on 1 January",
     "News24 and Moneyweb report Pretoria has offered concessions on US access to its poultry and pork markets, and is consulting industry and labour",
@@ -598,6 +641,7 @@
     "In November, Ramaphosa said he was “not really holding any hope” of saving AGOA and that South Africa is turning to new markets, News24 reported"
    ],
    "r": [
+    "u9c",
     "u37",
     "u38",
     "u39",
