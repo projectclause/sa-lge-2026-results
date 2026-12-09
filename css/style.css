@@ -1649,5 +1649,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
   .secsheet li ul a[aria-current] { font-weight: 700; color: var(--text); }
 }
 /* While the phone Sections menu is open, nothing floats over it */
-body:has(.secmenu[open]) .ask, body:has(.secmenu[open]) .ntp, body:has(.secmenu[open]) .nt, body:has(.secmenu[open]) .gnt-fab { display: none !important; }
+body:has(.secmenu[open]) .ntp, body:has(.secmenu[open]) .nt, body:has(.secmenu[open]) .gnt-fab { display: none !important; }
 body:has(.secmenu[open]) { overflow: hidden; }
+body:has(.secmenu[open]) .ask { z-index: 80; }
+.secsheet { padding-bottom: 120px; }
