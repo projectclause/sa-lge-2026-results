@@ -579,7 +579,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
   <script>window.d3 || document.write('<script src="js/vendor/d3.min.js"><\/script>')</script>
   <script src="js/feed.js?v=20261205sp"></script>
-  <script src="js/nt-trackers.js?v=20261209a"></script>
+  <script src="js/nt-trackers.js?v=20261209j2"></script>
   <script src="js/signup.js?v=20261124zg"></script>
   <script>
   (function () {
@@ -1017,7 +1017,8 @@
       headline(`${GREET}. ${lab}${/[.?!]$/.test(lab) ? "" : "."}`);
       const nm = (j) => `<button type="button" class="pnt-go" data-j="${esc(j)}">${esc(S.J[j]?.n || j)}</button>`;
       let h = `<button type="button" class="pnt-go" data-s="${esc(st[0].id)}">The story</button> drew <b>${pl2(st[1], "new piece or report", "new pieces and reports")}</b> ${when}${nStories > 1 ? ", more than any other story" : ""}.`;
-      if (ou) h += ` <b>${esc(ou[0].label)}</b> was the busiest outlet${vo ? `, and ${nm(vo[0])} the key player most written about` : rep ? `, and ${nm(rep[0])} the busiest voice` : ""}.`;
+      if (ou && ou[0].label === "Other outlets") h += vo ? ` ${nm(vo[0])} was the key player most written about.` : rep ? ` ${nm(rep[0])} was the busiest voice.` : "";
+      else if (ou) h += ` <b>${esc(ou[0].label)}</b> was the busiest outlet${vo ? `, and ${nm(vo[0])} the key player most written about` : rep ? `, and ${nm(rep[0])} the busiest voice` : ""}.`;
       lede.innerHTML = h;
     }
     // when each story was first reported by an international outlet (as of the day showing)
