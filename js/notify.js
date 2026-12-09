@@ -88,7 +88,7 @@
         .nt-da.nt-open .nt-card::after { width: 55%; height: 80%; right: -10%; bottom: -25%; background: rgba(219,242,255,.85); animation-delay: -4s; }
         .nt-da.nt-open .nt-top, .nt-da.nt-open .nt-top b, .nt-da.nt-open .nt-s, .nt-da.nt-open .nt-src { color: #06251a; }
         .nt-da.nt-open .nt-h { color: #021008; }
-        .nt-da .nt-go { background: #021008; color: #39ff14; }
+        .nt-da .nt-go { background: #000; color: #fff; }
         .nt-da.nt-open .nt-app { background: #000; color: #fff; }
         .nt-da.nt-open .nt-x { background: rgba(255,255,255,.55); color: #021008; }
         /* B: dark glass over liquid neon */
