@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-09",
-    "time": "15:45"
+    "time": "17:48"
   },
   "items": [
     {
@@ -4779,6 +4779,18 @@
       "s": "A video on Mike Sham's channel asks whether governing alongside the ANC could be part of a strategy to grow ActionSA in Johannesburg.",
       "src": "YouTube",
       "url": "https://www.youtube.com/watch?v=3Hf1H0UvxfU",
+      "auto": true
+    },
+    {
+      "id": "a-d5b679653f",
+      "j": "cyril",
+      "d": "2026-12-09",
+      "kind": "Article",
+      "place": "National",
+      "h": "President Ramaphosa says he still has mandate to lead the country",
+      "s": "SABC News reports President Ramaphosa says he still has a mandate to lead the country.",
+      "src": "SABC News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzhyNHdPWlg1MDZmeDg4b013WWxMeExTM012ekFWcjZJZ0tBdVlBdFBldkU5cDBCdzFTT2JaTi1yWDYxNU5kblYzSTZTM0RQak5BaENDenFfSmJKUDNkRmFnb2RqVTM2NmtEVFJfOTBmVmZNX3E2M0FjMl9MajlZQjlGR0owMW0yd25UTVRhdjJSWnF4NXB6eGRXME4tUXRSZk0xYg?oc=5",
       "auto": true
     }
   ],
@@ -11525,7 +11537,7 @@
         "Polity.org.za reports the ANC has unveiled a coalition co-operation accord to stabilise 139 hung councils, and News24 reports the public accord puts coalition partners on a 100-day clock; EWN quotes an analyst warning of a 'death spiral'.",
         "IOL reports the ANC says no party is excluded from coalition talks and that Mantashe says the party must be prepared to serve in opposition; The Citizen reports Mbalula said 'the ANC did not win this election' as the party sealed coalition agreements, and the Daily Sun reports the ANC has called back 9,000 candidates.",
         "IOL reports the ANC Youth League has declared the DA and right-wing parties a no-go area for coalition deals, that Mkhize warned against a DA coalition in a 2024 letter, and that the SACP drew a line over coalition support; The Common Sense reports the SACP called a Sol Plaatje deal with the DA a 'betrayal'.",
-        "TimesLIVE and Business Day report Ramaphosa says he is 'not resigning' after the election setback, SABC News reports he rejects calls for resignation amid the ANC's electoral decline, Briefly News reports him dismissing resignation rumours, IOL reports Mbalula says the claims are not true and that the MK Party is demanding to know whether Ramaphosa will step down, SABC News reports Ramaphosa urged members to raise concerns within party structures, Business Day reports Lamola has rejected calls for ANC leaders to resign, and IOL reports Ramaphosa says he will accept early removal before 2029 if recalled by the ANC."
+        "TimesLIVE and Business Day report Ramaphosa says he is 'not resigning' after the election setback, SABC News reports he rejects calls for resignation amid the ANC's electoral decline and says he still has a mandate to lead the country, Briefly News reports him dismissing resignation rumours, IOL reports Mbalula says the claims are not true and that the MK Party is demanding to know whether Ramaphosa will step down, SABC News reports Ramaphosa urged members to raise concerns within party structures, Business Day reports Lamola has rejected calls for ANC leaders to resign, and IOL reports Ramaphosa says he will accept early removal before 2029 if recalled by the ANC."
       ],
       "auto": true,
       "id": "anc-regions",
@@ -11557,7 +11569,8 @@
         "a-9f90f0b9d9",
         "a-533adddd41",
         "a-df91a672b8",
-        "a-74f9045ae2"
+        "a-74f9045ae2",
+        "a-d5b679653f"
       ],
       "coverage": [
         {
@@ -12119,13 +12132,13 @@
       "cat": "Cape Town",
       "place": "Cape Town",
       "h": "Geordin Hill-Lewis is re-elected Cape Town mayor and names his mayoral committee",
-      "dek": "IOL reports Geordin Hill-Lewis has been re-elected mayor of Cape Town, pledging jobs and stronger policing, and the Cape Argus reports the DA has named Limberg as deputy mayor while Purchase retains the speaker role. The City of Cape Town, EWN, SABC News, IOL, the Cape Times, the Cape Argus and others report on his new mayoral committee, and ActionSA says it will hold the new members accountable.",
+      "dek": "IOL reports Geordin Hill-Lewis has been re-elected mayor of Cape Town, pledging jobs and stronger policing, and the Cape Argus reports the DA has named Limberg as deputy mayor while Purchase retains the speaker role. The City of Cape Town, EWN, SABC News, IOL, the Cape Times, the Cape Argus and others report on his new mayoral committee, and IOL reports a subcouncil plan has sparked a racial-representation row over Khayelitsha wards.",
       "brief": [
         "IOL reports Geordin Hill-Lewis was re-elected Cape Town mayor and pledged jobs and stronger policing, and that the DA has declared victory in the Cape Town elections; Sunday World reports suburban voters secured the DA's win.",
         "The Cape Argus reports the DA has named Limberg for Cape Town deputy mayor and that Purchase retains the speaker role.",
         "The City of Cape Town, The Bulrushes, EWN, SABC News, Cape Town ETC, Central News South Africa and Nova News report Hill-Lewis has announced his new mayoral committee; SABC News and Central News South Africa say it has 11 members, IOL and the Cape Times report three of them are new, and the Cape Argus reports the committee has been reshuffled as the new term begins.",
         "ActionSA says it will hold Cape Town’s newly appointed mayoral committee members accountable for delivering on their mandates.",
-        "IOL reports Helen Zille defended the DA's privatisation plans, citing Cape Town as an example."
+        "IOL reports a Cape Town subcouncil plan has put Khayelitsha wards at the centre of a racial-representation row, and IOL reports Helen Zille defended the DA's privatisation plans, citing Cape Town as an example."
       ],
       "auto": true,
       "id": "auto-cape-town",
@@ -12261,6 +12274,12 @@
           "h": "Opposition parties challenge Cape Town’s proposed subcouncil changes",
           "d": "2026-12-09",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlT0Q1ckxQXzhKSTZZS1ZraVhDb0V2aVBnVDVpVUdkd0tHbGRxaGEteFZQNUdhZ2RfLXpGY2Zpd2lCWHFoWktXdXVaRmJaRUd3TDhTNVY2dlFuWGFUdmIw?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Cape Town subcouncil plan puts Khayelitsha wards at centre of racial-representation row",
+          "d": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZXE4NVlsQVpWYmNUc1ZQYUJCRmZzTDRSdGE0ZjlCVUlBQXVvWnQwWDh1VktHV0dmby1xZW1iT3RRVnM0eDhvT0QxcTVuMUhJbm5tRkVBZVJBVmJWaDFuQVRpTHJHNWYwUzc0OWZ3S09SYlZvckViUEg0Ujg1WGlFOXk1R3lVVjRuYll6ZGJ1RVpmRjBOdDBTTnVNbWFkamZld2JaYk9wR3d4RlVad1hxSkptNGMtN2tkWmF5NlZYOHN6NktqMk9NdUg5bkM?oc=5"
         }
       ],
       "sec": [
@@ -12350,13 +12369,13 @@
       "cat": "Beyond the metros",
       "place": "KwaZulu-Natal",
       "h": "MK and the ANC take uMhlathuze, Newcastle and Msunduzi as a DA-IFP pact blocks MK in six councils",
-      "dek": "IOL, News24 and SABC News report the MK Party and ANC have taken uMhlathuze, and The Witness and Central News South Africa report MK's Mervyn Dirks has taken the Msunduzi mayoralty with ANC backing. IOL and DailyNews report the DA says it offered the ANC mayoral posts to prevent MK control, IOL reports MK has hit back at the DA over the bid to keep it out, SABC News and The Witness report the DA predicts the MK-ANC alliance could collapse, and News24 reports the IFP is going to court over a lost speaker's seat.",
+      "dek": "IOL, News24 and SABC News report the MK Party and ANC have taken uMhlathuze, and The Witness and Central News South Africa report MK's Mervyn Dirks has taken the Msunduzi mayoralty with ANC backing. IOL and DailyNews report the DA says it offered the ANC mayoral posts to prevent MK control, Polity.org.za reports the IFP has secured leadership in 18 municipalities through coalitions, and News24 reports the IFP is going to court over a lost speaker's seat.",
       "brief": [
         "IOL, News24 and SABC News report the MK Party's Nomathamsanqa Mthembu was elected uMhlathuze mayor; News24 says the ANC-MK pact sidelined the IFP and DA, and SABC News reports the ANC's Pinky Cele was elected King Cetshwayo speaker.",
         "The Witness reports MK and the ANC formed a coalition in Msunduzi with Mervyn Dirks as mayor, Central News South Africa reports Dirks secured the seat with 53 votes, and The Witness reports ANC branches protesting over the deal.",
         "IOL reports a DA-IFP pact has blocked MK in six KwaZulu-Natal municipalities; IOL and DailyNews report the DA says it offered the ANC mayoral posts to prevent MK control, Wisevoter reports the DA says the ANC rejected its offer, EWN reports the DA keeps the door open for ANC talks, and SABC News and The Witness report the DA warns the MK-ANC coalition could collapse; IOL reports MK has hit back at the DA over its bid to keep MK out of KwaZulu-Natal municipalities, and The Citizen reports a last-minute deal saw the ANC, DA and IFP take KwaDukuza.",
-        "Tabloid Newspapers reports MK's Stuart Zwane was elected Newcastle mayor, The Citizen reports a deal in Endumeni delivered a surprise mayoral victory for the IFP, IOL reports the ANC's Cele-Luthuli was re-elected Umdoni mayor, The Witness reports, in a video, that an ANC-MK Party deal saw Mzi Zuma re-elected, and News24 reports the IFP is taking a KwaZulu-Natal municipality to court over an 'unlawful' ID demand it says cost it the speaker's seat.",
-        "News24 reports the ANC's Moses Mabhida region has turned on its task team over the MK coalition, IOL reports a Moses Mabhida protest has exposed divisions, Scrolla.Africa reports MK legislators have quit to take council seats, and The National reports coalition deals are exposing ANC divisions in the province."
+        "Polity.org.za reports the IFP has reaffirmed its KwaZulu-Natal stronghold and secured leadership in 18 municipalities through coalitions.",
+        "Tabloid Newspapers reports MK's Stuart Zwane was elected Newcastle mayor, The Citizen reports a deal in Endumeni delivered a surprise mayoral victory for the IFP, IOL reports the ANC's Cele-Luthuli was re-elected Umdoni mayor, The Witness reports, in a video, that an ANC-MK Party deal saw Mzi Zuma re-elected, and News24 reports the IFP is taking a KwaZulu-Natal municipality to court over an 'unlawful' ID demand it says cost it the speaker's seat; News24 reports the ANC's Moses Mabhida region has turned on its task team over the MK coalition, and The National reports coalition deals are exposing ANC divisions in the province."
       ],
       "auto": true,
       "id": "kzn-councils",
@@ -12651,6 +12670,12 @@
           "h": "MK Party hits back at DA over bid to keep it out of KZN municipalities",
           "d": "2026-12-08",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHI2QTVHVHhwWUpNWjVOYlhnX3QyOXdMckhuZm13RnM1SENnc0RvX1RCSG8yNC1GMHRRZHFPc2RGYmdfS0ZTbEdxUU5IbmpVYVdfcGpNSDZoVnpWbTBTRHpGWUFUbXJQaWVzYnRETjkza0ZfXzVpTzNOSm80OXhRaDZtNWtuZmNEMDNtNG9oY0I4aFl3TFJWeEIwZlpjZjN0X0F0ZWtuWEo1Wl9OcFM0MA?oc=5"
+        },
+        {
+          "src": "Polity.org.za",
+          "h": "IFP reaffirms KZN stronghold, secures leadership in 18 metros through coalitions",
+          "d": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSFNwdUVuc1RtOE5QOVRUUGl5bnZoNTAtd1BCZ1BNb0w3S2ZMWXBhVl9na3JoWnpReDBMM19QNGRIYmV6aFFqYkI1akc1MUdtcHZsUTZZaGNHVWZRTTY2Znp2bHpzcHVIWnlaRXJZcE5TS1FwMFZZaEhCTVJSWXUzWVEwQWt4QUNXbGF4V2VJLXV3ZWVvMy1peUpEZmYzRkVvR2dDUE16NnNoUkVsSWJuT0NoSV9jT1BScTlNc2tURTRQdw?oc=5"
         }
       ],
       "sec": [
@@ -14041,6 +14066,18 @@
           "h": "Mashaba’s Joburg job cuts are a start",
           "d": "2026-12-09",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNW9BU3dILXVDQ3FUdERYNHpQbnVjNlJCdURBR0FTN2g2Z1JyMDRUSklEeDNhR21rcmZaTDdSU3psQlZBcTd6a2RUa1NEampEWlNDUTQwYnZvei1IbExpam9COFFUVHhZU0g0UEFWUXdzb1MzQ0RpM01WLXdGN2tCeFh3?oc=5"
+        },
+        {
+          "src": "Inside Metros",
+          "h": "Mashaba echoes Morero on Joburg crisis. We probe Mashaba’s drastic plan for Joburg",
+          "d": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSG1va05wM1hJSWZvY0N1eVB3VmVRZFZJd29KQ2IwSjlZNEpqNUxLQzc2aDZqSHJNOHlJbDM3SGN4S0dNdG8ySUx4d0JOamhFNllBQ0c1RzlZbWx6bFItUnhOV2p6WWR3Q3BQRXBWODlhVXlYcVliWndLOUFvLXEzUEs4YmFuOC1DTjl5bU9Bd3V1emNBY01GblB5aWZJbzg0Nmh3N09pVk9zQXRaOEYzQWlXeGFtWXRQNXFR?oc=5"
+        },
+        {
+          "src": "Inside Politic",
+          "h": "Did Mashaba vindicate Morero? Or is he rewriting the Playbook for Johannesburg metro?",
+          "d": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTkE3U1EzTHBCUlBJQTd5QzBnX1Vjb0ozZGRWUjRIQ0FyeURlVnEwOEJmMFVCazB5dGNEbHlxN3ZoV1FRVTd4NDc2Mzl0ZnJRQl8ySnFnTXI4QzRITldsYzNFM2N3eXFoZk1XbUc0aVVfZmxkR2RhOEhLck53UGdHM2hxQUNTUGhoMUthYmk3VzFCYkZhdTJqMkNqWGlJcS1sYTZxaHIyNHlTRlhhYUlQZ1Fn?oc=5"
         }
       ],
       "sec": [
@@ -17686,6 +17723,12 @@
     "20c8f8b76647",
     "6faa747af95b",
     "9b4acf0a4190",
-    "afaa8500a0ea"
+    "afaa8500a0ea",
+    "d5b679653fcc",
+    "2ddff2458f76",
+    "b8abc462f592",
+    "1a8119f71eea",
+    "4539e0eb3057",
+    "d09710899f80"
   ]
 }
