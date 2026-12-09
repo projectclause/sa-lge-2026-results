@@ -26,6 +26,7 @@
     .secs { display: none; }
     @media (max-width: 700px) {
       .secs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; padding: 10px 8px 8px; background: #fff; }
+      .secs { position: sticky; top: 0; z-index: 55; border-bottom: 1px solid #ececec; }
       .secs::-webkit-scrollbar { display: none; }
       .sc { display: grid; justify-items: center; align-content: start; gap: 5px; color: inherit; text-decoration: none; min-width: 0; }
       .sc-c { width: min(44px, 11.5vw); height: min(44px, 11.5vw); border-radius: 50%; background: #efefef; display: grid; place-items: center; overflow: hidden; position: relative; }
