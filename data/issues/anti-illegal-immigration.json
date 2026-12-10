@@ -29,6 +29,13 @@
    "img": "assets/madlanga/firoz-cachalia.jpg"
   },
   {
+   "k": "ramaphosa",
+   "n": "Cyril Ramaphosa",
+   "role": "President of South Africa",
+   "short": "President",
+   "img": "assets/presidential-brief/cyril-ramaphosa.jpg"
+  },
+  {
    "k": "kubayi",
    "n": "Mmamoloko Kubayi",
    "role": "Chair of the Inter-Ministerial Committee on Migration",
@@ -54,6 +61,13 @@
    "role": "UDM deputy president",
    "short": "UDM",
    "img": "assets/faces/circ/kwankwa.png"
+  },
+  {
+   "k": "masemola",
+   "n": "Fannie Masemola",
+   "role": "National police commissioner",
+   "short": "Police chief",
+   "img": "assets/madlanga/fannie-masemola.jpg"
   }
  ],
  "voices": [
@@ -77,6 +91,23 @@
      "src": "Berea Mail",
      "t": "2026-12-10T10:38:34Z",
      "url": "https://www.citizen.co.za/berea-mail/news-headlines/local-news/2026/12/10/video-foreigners-arrested-in-mayville-cato-crest-crackdown/"
+    }
+   ]
+  },
+  {
+   "k": "oganga",
+   "n": "Ondiro Oganga",
+   "o": "BBC News",
+   "role": "Journalist, BBC News",
+   "scope": "International",
+   "n7": 1,
+   "last": "2026-12-10T07:52:24Z",
+   "arts": [
+    {
+     "h": "Nigeria demands justice after citizen is shot dead by South African police",
+     "src": "BBC News",
+     "t": "2026-12-10T07:52:24Z",
+     "url": "https://www.bbc.com/news/articles/c60evy415n7eo"
     }
    ]
   },
@@ -112,6 +143,23 @@
      "src": "The Witness",
      "t": "2026-12-03T09:00:00Z",
      "url": "https://witness.co.za/news/pietermaritzburg/2026/12/03/foreign-nationals-in-pmb-speak-out-after-march-and-march-visit/"
+    }
+   ]
+  },
+  {
+   "k": "dlamini-n",
+   "n": "Ntando Dlamini",
+   "o": "The Witness",
+   "role": "Journalist, The Witness",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-01T14:02:04Z",
+   "arts": [
+    {
+     "h": "Msunduzi mayor vows to tackle illegal trading by foreign nationals",
+     "src": "The Witness",
+     "t": "2026-12-01T14:02:04Z",
+     "url": "https://witness.co.za/news/2026/12/01/msunduzi-mayor-vows-to-tackle-illegal-trading-by-foreign-nationals/"
     }
    ]
   },
@@ -169,19 +217,72 @@
    ]
   },
   {
-   "k": "dlamini-n",
-   "n": "Ntando Dlamini",
-   "o": "The Witness",
-   "role": "Journalist, The Witness",
-   "scope": "South Africa",
-   "n7": 1,
-   "last": "2026-12-01T14:02:04Z",
+   "k": "magome",
+   "n": "Mogomotsi Magome",
+   "o": "AP",
+   "role": "Journalist, AP",
+   "scope": "International",
+   "n7": 0,
+   "last": "2026-10-30T14:50:52Z",
    "arts": [
     {
-     "h": "Msunduzi mayor vows to tackle illegal trading by foreign nationals",
-     "src": "The Witness",
-     "t": "2026-12-01T14:02:04Z",
-     "url": "https://witness.co.za/news/2026/12/01/msunduzi-mayor-vows-to-tackle-illegal-trading-by-foreign-nationals/"
+     "h": "South African court allows anti-illegal immigration marches under strict conditions",
+     "src": "AP",
+     "t": "2026-10-30T14:50:52Z",
+     "url": "https://apnews.com/article/south-africa-migration-protests-permission-interdict-776d6ad9889296fda7525fda940465b3"
+    },
+    {
+     "h": "South African police seek court ban on anti-immigration marches",
+     "src": "AP",
+     "t": "2026-10-29T11:21:48Z",
+     "url": "https://apnews.com/article/south-africa-migration-court-protests-fef70543bfaf002f4fc1f594e2112718"
+    },
+    {
+     "h": "Protesters against illegal immigration in South Africa call for more deportations",
+     "src": "AP",
+     "t": "2026-09-30T19:58:45Z",
+     "url": "https://apnews.com/article/south-africa-illegal-immigration-protest-tensions-c086e617b555643510541f9c9906ca4b"
+    },
+    {
+     "h": "South Africa groups demonstrate against illegal immigration",
+     "src": "AP",
+     "t": "2026-06-30T09:57:05Z",
+     "url": "https://apnews.com/article/south-africa-illegal-immigration-protests-deadline-0ba4b5c3e797e0ac018f9e3f06101c34"
+    }
+   ],
+   "img": "assets/journalists/mogomotsi-magome.jpg"
+  },
+  {
+   "k": "king-j",
+   "n": "Jordan King",
+   "o": "Newsweek",
+   "role": "Reporter, Newsweek",
+   "scope": "International",
+   "n7": 0,
+   "last": "2026-10-23T18:29:26Z",
+   "arts": [
+    {
+     "h": "Durban killing: why is South Africa’s anti-migrant anger growing?",
+     "src": "Newsweek",
+     "t": "2026-10-23T18:29:26Z",
+     "url": "https://www.newsweek.com/durban-killing-why-is-south-africas-anti-migrant-anger-growing-12612318"
+    }
+   ]
+  },
+  {
+   "k": "savage",
+   "n": "Rachel Savage",
+   "o": "The Guardian",
+   "role": "Journalist, The Guardian",
+   "scope": "International",
+   "n7": 0,
+   "last": "2026-07-26T04:00:01Z",
+   "arts": [
+    {
+     "h": "Beaten, robbed and driven out: violent demonstrations target immigrants in South Africa",
+     "src": "The Guardian",
+     "t": "2026-07-26T04:00:01Z",
+     "url": "https://www.theguardian.com/world/2026/jul/26/violent-demonstrations-target-immigrants-south-africa"
     }
    ]
   }
@@ -200,6 +301,21 @@
    "r": [
     "m1",
     "m2"
+   ]
+  },
+  {
+   "id": "nigeria",
+   "cat": "Nigeria",
+   "h": "Nigeria accuses South African police of killing one of its citizens and demands justice",
+   "dek": "Nigeria’s consul general says Peter Nonso Nnondu was shot dead by police while fleeing a drug-related arrest on 8 December, and calls it an extra-judicial killing, BBC News reports. Police had not yet responded to the BBC.",
+   "brief": [
+    "Nigeria says no fewer than 120 Nigerians have been killed in South Africa over four years, BBC News reports",
+    "Nigeria said two Nigerians died during the June protests and five in attacks in September, BBC News reports",
+    "Relations remain fragile after a row over the new Nigerian High Commissioner’s credentials ceremony, BBC News reports"
+   ],
+   "r": [
+    "i1",
+    "m7"
    ]
   },
   {
@@ -248,11 +364,16 @@
    "h": "March and March returns to Durban Home Affairs offices after a court-ordered pause; police face brutality claims",
    "dek": "An interim order by Judge Peter Olsen, sought by acting Police Minister Firoz Cachalia and KZN police commissioner Nhlanhla Mkhwanazi, paused protests until 6 November, IOL reports. Police and protesters clashed on Che Guevara Road on 10 November and give conflicting accounts; the case returns to court on 18 January 2027.",
    "brief": [
+    "Police asked the KwaZulu-Natal High Court to halt March and March’s Durban marches, alleging plans to burn down a refugee reception office, AP reports",
+    "The court then allowed marches on set routes between 9am and 3pm, with no sticks or face coverings, AP reports",
+    "Ngobese-Zuma accused the government and police of trying to suppress the demonstrations, AP reports",
     "The order limits marches to set routes and daylight hours and bans weapons and masks, IOL reports",
     "Police say they used minimum force after stones were thrown; March and March denies it organised a march that day, IOL reports"
    ],
    "r": [
-    "m9"
+    "m9",
+    "i3",
+    "i2"
    ]
   },
   {
@@ -268,15 +389,33 @@
    ]
   },
   {
-   "id": "pretoria",
-   "cat": "Pretoria",
-   "h": "March and March marches through Pretoria’s Sunnyside and calls for a ban on Nigerians",
-   "dek": "Led by Ngobese-Zuma, marchers in Sunnyside called for South Africa to leave the 1951 Refugee Convention, and the group’s legal representative called for a ban on Nigerians, Vanguard reports.",
+   "id": "asylum",
+   "cat": "Asylum ruling",
+   "h": "Protests over a Constitutional Court asylum ruling turn violent in Soweto and Durban",
+   "dek": "At least 24 cars were torched and foreign-run shops looted on 8 October in protests against a July Constitutional Court decision that eased access to asylum; the government blamed false information about the ruling, Al Jazeera reports, citing AFP, AP and Reuters. A foreign national was later beaten to death during a Durban demonstration, Newsweek reports.",
    "brief": [
-    "Vanguard quotes a video shared by Newzroom Afrika"
+    "The government said the ruling does not automatically grant refugee status or residence, Al Jazeera reports",
+    "Police said the motive for the Durban killing had not been established, Newsweek reports"
    ],
    "r": [
-    "m7"
+    "i5",
+    "i4"
+   ]
+  },
+  {
+   "id": "deadline",
+   "cat": "Background",
+   "h": "Background: the 30 June deadline that pushed tens of thousands of migrants to leave",
+   "dek": "Anti-immigration groups including March and March set 30 June as an unofficial deadline for undocumented foreign nationals to leave; police deployed nationwide and more than 900 people were arrested during the protests, AP and Al Jazeera report. Durban protesters vowed in September to intensify their actions, AP reports.",
+   "brief": [
+    "Ngobese-Zuma said on 30 June that the group would continue, The Guardian reports",
+    "Nigeria and Ghana repatriated citizens on government-sponsored flights, AP reports"
+   ],
+   "r": [
+    "i9",
+    "i8",
+    "i7",
+    "i6"
    ]
   }
  ],
@@ -402,6 +541,115 @@
     "cachalia",
     "mkhwanazi"
    ]
+  },
+  {
+   "id": "i1",
+   "d": "2026-12-10",
+   "t": "2026-12-10T07:52:24Z",
+   "scope": "International",
+   "src": "BBC News",
+   "logo": "bbc",
+   "h": "Nigeria demands justice after citizen is shot dead by South African police",
+   "url": "https://www.bbc.com/news/articles/c60evy415n7eo",
+   "who": []
+  },
+  {
+   "id": "i2",
+   "d": "2026-10-30",
+   "t": "2026-10-30T14:50:52Z",
+   "scope": "International",
+   "src": "AP",
+   "logo": "ap",
+   "h": "South African court allows anti-illegal immigration marches under strict conditions",
+   "url": "https://apnews.com/article/south-africa-migration-protests-permission-interdict-776d6ad9889296fda7525fda940465b3",
+   "who": [
+    "ngobese-zuma",
+    "masemola"
+   ]
+  },
+  {
+   "id": "i3",
+   "d": "2026-10-29",
+   "t": "2026-10-29T11:21:48Z",
+   "scope": "International",
+   "src": "AP",
+   "logo": "ap",
+   "h": "South African police seek court ban on anti-immigration marches",
+   "url": "https://apnews.com/article/south-africa-migration-court-protests-fef70543bfaf002f4fc1f594e2112718",
+   "who": [
+    "ngobese-zuma",
+    "ramaphosa"
+   ]
+  },
+  {
+   "id": "i4",
+   "d": "2026-10-23",
+   "t": "2026-10-23T18:29:26Z",
+   "scope": "International",
+   "src": "Newsweek",
+   "logo": "newsweek",
+   "h": "Durban killing: why is South Africa’s anti-migrant anger growing?",
+   "url": "https://www.newsweek.com/durban-killing-why-is-south-africas-anti-migrant-anger-growing-12612318",
+   "who": [
+    "ngobese-zuma",
+    "ramaphosa"
+   ]
+  },
+  {
+   "id": "i5",
+   "d": "2026-10-08",
+   "t": "2026-10-08T20:43:34Z",
+   "scope": "International",
+   "src": "Al Jazeera",
+   "logo": "aljazeera",
+   "h": "South Africa protests turn violent amid rage over asylum ruling",
+   "url": "https://www.aljazeera.com/news/2026/10/8/south-africa-protests-turn-violent-amid-rage-over-asylum-ruling",
+   "who": []
+  },
+  {
+   "id": "i6",
+   "d": "2026-09-30",
+   "t": "2026-09-30T19:58:45Z",
+   "scope": "International",
+   "src": "AP",
+   "logo": "ap",
+   "h": "Protesters against illegal immigration in South Africa call for more deportations",
+   "url": "https://apnews.com/article/south-africa-illegal-immigration-protest-tensions-c086e617b555643510541f9c9906ca4b",
+   "who": []
+  },
+  {
+   "id": "i7",
+   "d": "2026-07-26",
+   "t": "2026-07-26T04:00:01Z",
+   "scope": "International",
+   "src": "The Guardian",
+   "h": "Beaten, robbed and driven out: violent demonstrations target immigrants in South Africa",
+   "url": "https://www.theguardian.com/world/2026/jul/26/violent-demonstrations-target-immigrants-south-africa",
+   "who": [
+    "ngobese-zuma"
+   ]
+  },
+  {
+   "id": "i8",
+   "d": "2026-07-02",
+   "t": "2026-07-02T06:52:42Z",
+   "scope": "International",
+   "src": "Al Jazeera",
+   "logo": "aljazeera",
+   "h": "More than 900 arrested during South Africa’s antimigrant protests",
+   "url": "https://www.aljazeera.com/news/2026/7/2/more-than-900-arrested-during-south-africas-antimigrant-protests",
+   "who": []
+  },
+  {
+   "id": "i9",
+   "d": "2026-06-30",
+   "t": "2026-06-30T09:57:05Z",
+   "scope": "International",
+   "src": "AP",
+   "logo": "ap",
+   "h": "South Africa groups demonstrate against illegal immigration",
+   "url": "https://apnews.com/article/south-africa-illegal-immigration-protests-deadline-0ba4b5c3e797e0ac018f9e3f06101c34",
+   "who": []
   }
  ],
  "updated": "2026-12-10"
