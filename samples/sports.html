@@ -236,10 +236,66 @@
     .bk-champ { display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 10px; background: #fff7d1; font: 700 17px/1.2 var(--font); }
     .bk-champ small { display: block; font: 600 11px/1 var(--font); letter-spacing: .08em; text-transform: uppercase; color: #6b5400; margin-bottom: 4px; }
     @media (max-width: 760px) { .bk { grid-template-columns: 1fr; gap: 22px; padding: 6px 16px 10px; } }
+    /* ---------- news: real MTN 8 topics as tracker cards (like the beta) ---------- */
+    .nw-wrap { padding-top: 30px; }
+    .nw-head h2 { font: 800 28px/1.1 var(--serif); margin: 0 0 6px; }
+    .nw-head p { font: 400 15px/1.45 var(--font); color: var(--sp-ink2); margin: 0 0 20px; max-width: 760px; }
+    .nw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 22px; align-items: start; }
+    .nw { background: #fff; border: 1px solid #e5e5e5; border-radius: 24px; padding: 22px 22px 18px; min-width: 0; }
+    .nw-top { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+    .nw-rd { font: 800 13px/1.2 var(--font); letter-spacing: .08em; text-transform: uppercase; }
+    .nw-when { font: 500 13px/1.2 var(--font); color: var(--sp-loss); white-space: nowrap; }
+    .nw-h { font: 700 24px/1.2 var(--serif); margin: 12px 0 8px; }
+    .nw-dek { font: 400 16px/1.5 var(--font); color: #333; margin: 0 0 10px; }
+    .nw-brief { margin: 0 0 6px; padding-left: 18px; font: 400 14.5px/1.45 var(--font); color: #333; }
+    .nw-brief li { margin: 4px 0; }
+    .nw .clbl { font: 700 11.5px/1 var(--font); letter-spacing: .1em; text-transform: uppercase; color: var(--sp-ink3); margin: 18px 0 10px; }
+    .nw-ppl { display: flex; gap: 14px; overflow-x: auto; scrollbar-width: none; padding: 4px 2px 6px; }
+    .nw-ppl::-webkit-scrollbar { display: none; }
+    .nw-pl { flex: none; width: 84px; background: none; border: 0; padding: 0; cursor: pointer; text-align: center; color: inherit; font: inherit; }
+    .nw-pl b { display: flex; align-items: center; justify-content: center; gap: 4px; font: 700 14px/1.2 var(--font); margin-top: 10px; white-space: nowrap; }
+    .nw-pl small { display: block; font: 400 12.5px/1.3 var(--font); color: var(--sp-ink2); }
+    .nw-ring { --s: 64px; position: relative; display: inline-block; width: var(--s); height: var(--s); border-radius: 50%; padding: 3px; background: conic-gradient(var(--sp-loss) var(--p), #e4e4e4 0); flex: none; }
+    .nw-ring i { width: 100%; height: 100%; border-radius: 50%; border: 3px solid #fff; display: grid; place-items: center; font: 800 17px/1 var(--font); font-style: normal; box-sizing: border-box; }
+    .nw-ring .n { position: absolute; bottom: -6px; left: 50%; transform: translateX(-50%); background: var(--sp-ink); color: #fff; font: 800 11px/16px var(--font); border-radius: 9px; padding: 0 6px; border: 2px solid #fff; }
+    .nw-pl[aria-pressed="true"] .nw-ring { outline: 2px solid var(--sp-ink); outline-offset: 3px; }
+    .bdg.b16 { width: 16px; height: 16px; font-size: 7px; }
+    .nw-pc { border: 1px solid #e5e5e5; border-radius: 18px; padding: 14px; margin-top: 10px; }
+    .nw-pc-h { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+    .nw-pc-h .nw-ring { --s: 48px; }
+    .nw-pc-h b { display: flex; align-items: center; gap: 6px; font: 700 17px/1.2 var(--font); }
+    .nw-pc-h small { display: block; font: 400 13px/1.3 var(--font); color: var(--sp-ink2); margin-top: 2px; }
+    .nw-rep { display: block; padding: 10px 0; border-top: 1px solid #efefef; }
+    .nw-rep:hover b { text-decoration: underline; }
+    .nw-sc { display: block; font: 700 11px/1.2 var(--font); letter-spacing: .06em; text-transform: uppercase; color: #2e7d4f; margin-bottom: 4px; }
+    .nw-sc.intl { color: #1f5fa8; }
+    .nw-rep b { display: block; font: 600 15.5px/1.35 var(--font); }
+    .nw-rep small { display: block; font: 400 12.5px/1.3 var(--font); color: var(--sp-ink3); margin-top: 3px; }
+    .nw-outs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .nw-o { display: inline-flex; align-items: center; gap: 7px; font: 500 13px/1 var(--font); background: #f4f4f4; border-radius: 10px; padding: 5px 10px 5px 5px; max-width: 100%; }
+    .nw-o i { width: 24px; height: 24px; border-radius: 7px; background: #121212; color: #fff; display: grid; place-items: center; font: 800 9.5px/1 var(--font); font-style: normal; flex: none; }
+    .nw-all { margin-top: 12px; }
+    .nw-all summary { cursor: pointer; font: 600 14px/1.2 var(--font); padding: 8px 0; list-style-position: inside; }
+    .nw-more { margin-top: 34px; max-width: 820px; }
+    .nw-more h3 { font: 800 20px/1.2 var(--serif); margin: 0 0 6px; }
+    .nw-mrow { display: block; padding: 12px 0; border-top: 1px solid var(--sp-line); }
+    .nw-mrow b { display: block; font: 600 15.5px/1.35 var(--font); }
+    .nw-mrow small { display: block; font: 400 13px/1.3 var(--font); color: var(--sp-ink3); margin-top: 3px; }
+    .nw-empty { font: 400 15px/1.4 var(--font); color: var(--sp-ink2); padding: 20px 0; }
+    @media (max-width: 760px) {
+      .nw-wrap { padding: 18px 12px 0; background: #f4f4f4; }
+      .nw-head { padding: 0 6px; }
+      .nw-head h2 { font-size: 24px; }
+      .nw-head p { font-size: 14px; margin-bottom: 14px; }
+      .nw-grid { grid-template-columns: 1fr; gap: 14px; }
+      .nw { padding: 20px 18px 16px; }
+      .nw-h { font-size: 22px; }
+      .nw-more { padding: 0 6px 20px; margin-top: 26px; }
+    }
   </style>
 </head>
 <body class="sp">
-  <div class="sp-sample">Preview with sample data: the eight clubs are real, but every score, result, player and headline below is made up for layout only.</div>
+  <div class="sp-sample">Preview. <b>The news is real</b> and links to the original reports. Scores, results, players and the bracket are still <b>sample data</b> made up for layout.</div>
 
   <!-- desktop chrome -->
   <header class="sp-top"><div class="sp-top-in">
@@ -257,6 +313,7 @@
   <header class="sp-mhead" id="mhead"></header>
 
   <main class="sp-main" id="view"></main>
+  <script src="data/sports/mtn8-news.js"></script>
 
   <nav class="sp-tabbar" id="tabbar" aria-label="South African Sports Data">
     <a href="samples/sports.html#/" data-t="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11 12 4l8 7v9H4z"/></svg>Home</a>
@@ -316,13 +373,6 @@
         fc: Math.floor(r3() * 2 * gp), fa: Math.floor(r3() * 2 * gp), yc: Math.floor(r3() * 2), rc: 0 };
     }).map((x) => ({ ...x, sot: Math.floor(x.sh * 0.45) }));
   };
-  const STORIES = [
-    ["Sample headline: how the MTN 8 final was won and lost in the last ten minutes", "A placeholder summary that shows where the standfirst sits on the lead story.", "South African Sports Data desk", "#2a2a2a", "#0d0d0d"],
-    ["Sample headline: the semi-final second leg that turned on a penalty", null, "South African Sports Data desk", "#f7c600", "#3a3000"],
-    ["Sample headline: why the quarter-final draw favoured the Gauteng clubs", null, "South African Sports Data desk", "#8b1e3f", "#2a0912"],
-    ["Sample headline: the young players who stood out in this year’s MTN 8", null, "South African Sports Data desk", "#00a0e9", "#032a44"],
-    ["Sample headline: what the MTN 8 tells us about the league season ahead", null, "South African Sports Data desk", "#1e7d3a", "#08260f"],
-  ];
 
   // ---------------- helpers ----------------
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -361,12 +411,51 @@
   });
 
   // ---------------- views ----------------
-  const storiesH = () => {
-    const [lead, ...rest] = STORIES;
-    const ph = (s) => `<div class="ph" style="--c1:${s[3]};--c2:${s[4]}" data-cap="Photo"></div>`;
-    return `<div class="sp-stories"><article class="sp-lead">${ph(lead)}<span class="sp-tag">Sample</span><h3>${esc(lead[0])}</h3>${lead[1] ? `<p>${esc(lead[1])}</p>` : ""}<div class="sp-by">${esc(lead[2])}</div></article>
-      <div class="sp-list">${rest.map((s) => `<article class="sp-row">${ph(s)}<div><span class="sp-tag">Sample</span><h4>${esc(s[0])}</h4><div class="sp-by">${esc(s[2])}</div></div></article>`).join("")}</div></div>`;
+  // news: real MTN 8 topics from data/sports/mtn8-news.js (tools/sports-news.rb), built like the beta tracker cards
+  const NEWS = (window.MTN8_NEWS && window.MTN8_NEWS.topics) || [];
+  const fmtN = (iso) => new Date(iso).toLocaleDateString("en-ZA", { day: "numeric", month: "short", timeZone: "Africa/Johannesburg" });
+  const ini = (n) => String(n).split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+  const sur = (n) => String(n).split(" ").slice(-1)[0];
+  const oInit = (o) => String(o).replace(/^The /, "").replace(/\.(com|co\.za)$/i, "").split(/[\s.]+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+  const pring = (p, max) => { const t = T[p.club]; return `<span class="nw-ring" style="--p:${Math.max(8, Math.round(p.reports / max * 100))}%"><i style="background:${t.c1};color:${t.ink}">${esc(ini(p.n))}</i><span class="n">${p.reports}</span></span>`; };
+  const repA = (r) => `<a class="nw-rep" href="${esc(r.url)}" target="_blank" rel="noopener"><span class="nw-sc${r.scope === "International" ? " intl" : ""}">${r.scope === "International" ? "International" : "South Africa"} · ${esc(r.src)}</span><b>${esc(r.h)}</b><small>${esc(fmtN(r.d))}</small></a>`;
+  // the two latest reports: one South African and one international (as on the beta); without an international one, the two latest local ones
+  const latestTwo = (rs) => { const loc = rs.filter((r) => r.scope !== "International"), intl = rs.filter((r) => r.scope === "International"); return loc.length && intl.length ? [loc[0], intl[0]] : (loc.length ? loc : intl).slice(0, 2); };
+  const topicH = (t, i) => {
+    const max = Math.max(1, ...t.people.map((p) => p.reports));
+    const ppl = t.people.length ? `<p class="clbl">Important people in this story</p><div class="nw-ppl">${t.people.map((p, j) => `<button class="nw-pl" type="button" data-t="${i}" data-p="${j}" aria-pressed="false">${pring(p, max)}<b>${esc(sur(p.n))} ${bdg(p.club, "b16")}</b><small>${esc(p.role)}</small></button>`).join("")}</div><div class="nw-slot" data-slot="${i}"></div>` : "";
+    return `<article class="nw">
+      <div class="nw-top"><span class="nw-rd">MTN 8 · ${esc(t.round || "Coverage")}</span><span class="nw-when">${t.outlets.length} ${t.outlets.length === 1 ? "outlet" : "outlets"} · ${esc(fmtN(t.date))}</span></div>
+      <h3 class="nw-h">${esc(t.h)}</h3><p class="nw-dek">${esc(t.dek)}</p>
+      ${t.brief && t.brief.length ? `<ul class="nw-brief">${t.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}
+      ${ppl}
+      <p class="clbl">Latest reports</p>${latestTwo(t.reports).map(repA).join("")}
+      <p class="clbl">Outlets covering this story</p><div class="nw-outs">${t.outlets.map((o) => `<span class="nw-o" title="${esc(o)}"><i>${esc(oInit(o))}</i>${esc(o)}</span>`).join("")}</div>
+      ${t.reports.length > 2 ? `<details class="nw-all"><summary>All ${t.reports.length} reports</summary>${t.reports.map(repA).join("")}</details>` : ""}
+    </article>`;
   };
+  const newsH = (club) => {
+    const list = NEWS.filter((t) => !club || (t.clubs || []).includes(club));
+    if (!list.length) return `<p class="nw-empty">No MTN 8 news about this club yet.</p>`;
+    const main = list.filter((t) => t.written_by !== "rules"), more = list.filter((t) => t.written_by === "rules");
+    const n = list.reduce((a, t) => a + t.reports.length, 0), outs = new Set(list.flatMap((t) => t.outlets)).size;
+    return `<section class="nw-wrap" aria-label="MTN 8 news">
+      <div class="nw-head"><h2>MTN 8 news</h2><p>${main.length} ${main.length === 1 ? "story" : "stories"} from ${n} reports by ${outs} outlets. Each summary uses only what the linked reports say.</p></div>
+      <div class="nw-grid">${main.map((t) => topicH(t, NEWS.indexOf(t))).join("")}</div>
+      ${more.length ? `<div class="nw-more"><h3>More coverage</h3>${more.map((t) => `<a class="nw-mrow" href="${esc(t.reports[0].url)}" target="_blank" rel="noopener"><b>${esc(t.h)}</b><small>${esc(t.outlets.slice(0, 3).join(" · "))}${t.outlets.length > 3 ? ` +${t.outlets.length - 3}` : ""} · ${esc(fmtN(t.date))}</small></a>`).join("")}</div>` : ""}
+    </section>`;
+  };
+  // tap a person: their reports in this story, like the person card on the beta
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest(".nw-pl"); if (!b) return;
+    const t = NEWS[+b.dataset.t], p = t.people[+b.dataset.p], slot = document.querySelector(`[data-slot="${b.dataset.t}"]`);
+    const on = b.getAttribute("aria-pressed") !== "true";
+    b.parentElement.querySelectorAll(".nw-pl").forEach((x) => x.setAttribute("aria-pressed", "false"));
+    if (!on) { slot.innerHTML = ""; return; }
+    b.setAttribute("aria-pressed", "true");
+    const rs = t.reports.filter((r) => (r.who || []).includes(p.k));
+    slot.innerHTML = `<div class="nw-pc"><div class="nw-pc-h">${pring(p, p.reports)}<span><b>${esc(p.n)} ${bdg(p.club, "b16")}</b><small>${esc(p.role)}, ${esc(T[p.club].n)} · ${p.reports} ${p.reports === 1 ? "report" : "reports"}</small></span></div>${rs.map(repA).join("")}</div>`;
+  });
   // bracket: QF → SF (aggregate) → Final
   const tie = (a, b, sa, sb, wid, note, me) => `<div class="bk-tie">${[[a, sa], [b, sb]].map(([id, s]) => `<a class="bk-t${id === wid ? " win" : ""}${id === me ? " me" : ""}" href="samples/sports.html#/team/${id}">${bdg(id, "b28")}<span>${esc(T[id].s)}</span><b>${s}</b></a>`).join("")}${note ? `<small>${esc(note)}</small>` : ""}</div>`;
   const bracketH = (me) => {
@@ -439,7 +528,7 @@
     }
     // team home: its last two MTN 8 matches (phone) + stories
     const card = (m) => { const hw = winner2(m) === m.h; return `<a class="sp-gm" href="samples/sports.html#/team/${id}/results"><div class="t">${esc(rname(m))}, ${esc(fmtD(m.d))}</div><div class="r${m.round !== "sf" && !hw ? " lose" : ""}">${bdg(m.h)} ${m.h}<span class="s">${m.hs}</span></div><div class="r${m.round !== "sf" && hw ? " lose" : ""}">${bdg(m.a)} ${m.a}<span class="s">${m.as}</span></div></a>`; };
-    return `<div class="sp-mnext">${mine.slice(-2).map(card).join("")}</div>${storiesH()}`;
+    return `<div class="sp-mnext">${mine.slice(-2).map(card).join("")}</div>${newsH(id)}`;
   };
 
   // ---------------- router ----------------
@@ -449,7 +538,7 @@
     let html = "", mh = "", dn = "", cur = "home";
     const lnav = [["teams", "Clubs"], ["fixtures", "Results & Fixtures"], ["bracket", "Bracket"]];
     const top = (sel) => lnav.map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("");
-    const lgHead = (sel) => `<div class="sp-mh-row"><a class="sp-circ" href="beta.html" aria-label="Back">‹</a><span class="sp-mh-brand">South African Sports Data</span><button class="sp-circ" type="button" aria-label="More">•••</button></div><div class="sp-mh-mid">${LOGO}<b>MTN 8</b><small>2026 · Winners: ${esc(T[champ].n)}</small></div>
+    const lgHead = (sel) => `<div class="sp-mh-row"><a class="sp-circ" href="beta.html" aria-label="Back">‹</a><span class="sp-mh-brand">South African Sports Data</span><button class="sp-circ" type="button" aria-label="More">•••</button></div><div class="sp-mh-mid">${LOGO}<b>MTN 8</b><small>2026 · scores below are sample data</small></div>
       <nav class="sp-mtabs">${[["", "Home"], ["fixtures", "Results"], ["bracket", "Bracket"], ["teams", "Clubs"]].map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
     if (page === "team" && T[a]) {
       const t = T[a], tab = b || "";
@@ -464,7 +553,7 @@
       if (page === "bracket") { html = `<h1 class="sp-h1">MTN 8 bracket</h1>${bracketH(null)}${recordH(null)}`; cur = "bracket"; }
       else if (page === "fixtures") { html = fixturesV(a); cur = "fixtures"; }
       else if (page === "teams") { html = teamsV(); cur = "teams"; }
-      else { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${storiesH()}`; cur = "home"; }
+      else { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
       mh = lgHead(cur === "home" ? "" : cur); dn = top(cur);
     }
     view.innerHTML = html; mhead.innerHTML = mh; document.getElementById("dnav").innerHTML = dn;
