@@ -65,10 +65,10 @@
     },
     "eff-gnu-offer": {
       "file": "audio/eff-gnu-offer.mp3",
-      "sec": 96,
-      "hash": "8f131e589051",
-      "chars": 1400,
-      "at": "2026-12-10T10:16:04Z"
+      "sec": 104,
+      "hash": "38a18526f54a",
+      "chars": 1484,
+      "at": "2026-12-10T13:59:10Z"
     },
     "eff-quits-tshwane": {
       "file": "audio/eff-quits-tshwane.mp3",
@@ -261,7 +261,7 @@
     }
   },
   "month": "2026-12",
-  "used": 398022,
+  "used": 399506,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
