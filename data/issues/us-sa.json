@@ -68,13 +68,6 @@
    "img": "assets/issues/benjamin-netanyahu.webp"
   },
   {
-   "k": "eisenkot",
-   "n": "Gadi Eisenkot",
-   "role": "Leader of Israel’s Yashar party and a former Israeli military chief, forming a new government",
-   "short": "Yashar leader",
-   "img": "assets/issues/gadi-eisenkot.webp"
-  },
-  {
    "k": "biden",
    "n": "Joe Biden",
    "role": "Former President of the United States (2021–2025)",
@@ -94,17 +87,6 @@
   }
  ],
  "reports": [
-  {
-   "id": "u37",
-   "d": "2026-12-08",
-   "scope": "International",
-   "src": "The Times of Israel",
-   "h": "Eisenkot said to inform bloc new government will be sworn in Thursday afternoon",
-   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/",
-   "who": [
-    "eisenkot"
-   ]
-  },
   {
    "id": "u1",
    "d": "2026-12-07",
@@ -431,8 +413,7 @@
    "url": "https://www.sajr.co.za/odds-against-an-improvement-in-sa-israel-relations/",
    "who": [
     "bibi",
-    "lamola",
-    "eisenkot"
+    "lamola"
    ]
   },
   {
@@ -525,7 +506,7 @@
    "who": []
   },
   {
-   "id": "u38",
+   "id": "u37",
    "d": "2026-12-08",
    "t": "2026-12-08T12:41:41Z",
    "scope": "South Africa",
@@ -538,7 +519,7 @@
    ]
   },
   {
-   "id": "u39",
+   "id": "u38",
    "d": "2026-12-08",
    "t": "2026-12-08T16:28:46Z",
    "scope": "South Africa",
@@ -551,7 +532,7 @@
    ]
   },
   {
-   "id": "u40",
+   "id": "u39",
    "d": "2026-12-08",
    "t": "2026-12-08T14:59:59Z",
    "scope": "International",
@@ -564,7 +545,7 @@
    ]
   },
   {
-   "id": "u41",
+   "id": "u40",
    "d": "2026-12-08",
    "t": "2026-12-08T20:14:29Z",
    "scope": "South Africa",
@@ -616,7 +597,7 @@
    ]
   },
   {
-   "id": "u42",
+   "id": "u41",
    "d": "2026-12-09",
    "t": "2026-12-09T14:35:00Z",
    "scope": "South Africa",
@@ -629,7 +610,7 @@
    ]
   },
   {
-   "id": "u43",
+   "id": "u42",
    "d": "2026-12-09",
    "t": "2026-12-09T11:13:08Z",
    "scope": "International",
@@ -642,7 +623,7 @@
    ]
   },
   {
-   "id": "u44",
+   "id": "u43",
    "d": "2026-12-09",
    "t": "2026-12-09T05:40:00Z",
    "scope": "South Africa",
@@ -655,7 +636,7 @@
    ]
   },
   {
-   "id": "u45",
+   "id": "u44",
    "d": "2026-12-09",
    "t": "2026-12-09T10:23:05Z",
    "scope": "International",
@@ -668,7 +649,7 @@
    ]
   },
   {
-   "id": "u46",
+   "id": "u45",
    "d": "2026-12-09",
    "t": "2026-12-08T22:10:00Z",
    "scope": "International",
@@ -681,7 +662,7 @@
    ]
   },
   {
-   "id": "u47",
+   "id": "u46",
    "d": "2026-12-09",
    "t": "2026-12-09T15:57:43Z",
    "scope": "International",
@@ -694,7 +675,7 @@
    ]
   },
   {
-   "id": "u48",
+   "id": "u47",
    "d": "2026-12-09",
    "t": "2026-12-09T21:17:35Z",
    "scope": "South Africa",
@@ -707,7 +688,7 @@
    ]
   },
   {
-   "id": "u49",
+   "id": "u48",
    "d": "2026-12-09",
    "t": "2026-12-09T20:28:07Z",
    "scope": "South Africa",
@@ -720,7 +701,7 @@
    ]
   },
   {
-   "id": "u50",
+   "id": "u49",
    "d": "2026-12-09",
    "t": "2026-12-09T16:15:59Z",
    "scope": "International",
@@ -732,7 +713,7 @@
    ]
   },
   {
-   "id": "u51",
+   "id": "u50",
    "d": "2026-12-10",
    "t": "2026-12-09T22:04:35Z",
    "scope": "International",
@@ -744,7 +725,7 @@
    ]
   },
   {
-   "id": "u52",
+   "id": "u51",
    "d": "2026-12-09",
    "t": "2026-12-09T18:43:32Z",
    "scope": "International",
@@ -756,7 +737,7 @@
    ]
   },
   {
-   "id": "u53",
+   "id": "u52",
    "d": "2026-12-09",
    "t": "2026-12-09T18:41:32Z",
    "scope": "International",
@@ -779,10 +760,10 @@
     "Reuters reports the remarks on 9 December"
    ],
    "r": [
+    "u50",
     "u51",
     "u52",
-    "u53",
-    "u47"
+    "u46"
    ]
   },
   {
@@ -804,13 +785,13 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u48",
     "u49",
-    "u50",
+    "u44",
     "u45",
-    "u46",
     "u9a",
     "u9b",
-    "u41",
+    "u40",
     "u1",
     "u2",
     "u3",
@@ -836,14 +817,14 @@
     "In November, Ramaphosa said he was “not really holding any hope” of saving AGOA and that South Africa is turning to new markets, News24 reported"
    ],
    "r": [
-    "u48",
+    "u47",
+    "u41",
     "u42",
     "u43",
-    "u44",
     "u9c",
+    "u37",
     "u38",
     "u39",
-    "u40",
     "u4",
     "u5",
     "u6",
@@ -893,11 +874,10 @@
     "AP reports Trump has called the case evidence of South Africa taking “aggressive positions towards the United States and its allies”; Israel denies the genocide allegation",
     "At the UN General Assembly in September, Prime Minister Benjamin Netanyahu called the allegations “the biggest lie of the century”, TIME reports",
     "Nobel laureate Navi Pillay has called for Netanyahu to stand trial for genocide, the Mail & Guardian reports; Netanyahu had criticised her after she won the Peace Prize",
-    "Middle East Eye reports the case is against the state, not any individual, so a change of prime minister would not affect it; the SA Jewish Report notes Gadi Eisenkot had until 6 December to form a new Israeli government; The Times of Israel reports his new government is due to face a Knesset confidence vote on Thursday afternoon",
+    "Middle East Eye reports the case is against the state, not any individual, so a change of prime minister would not affect it; the SA Jewish Report notes Gadi Eisenkot had until 6 December to form a new Israeli government",
     "JTA reports experts say the ICJ’s genocide ruling against Myanmar could make it easier for South Africa to prove its case"
    ],
    "r": [
-    "u37",
     "u28",
     "u29",
     "u30",
