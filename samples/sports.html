@@ -121,6 +121,11 @@
     .pl .av svg { width: 34px; height: 34px; margin-top: 10px; fill: #f4f4f4; }
     .pl .nm span { color: var(--sp-ink2); margin-left: 6px; }
     .sq-pos { display: none; font-style: normal; }
+    .pl .av img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+    .sqr-pos { color: var(--sp-ink2); text-align: right; width: 1%; padding-right: 16px !important; }
+    .sqr-src { font: 400 14px/1.45 var(--font); color: var(--sp-ink2); margin: 18px 0 0; }
+    .sqr-src a { text-decoration: underline; }
+    @media (max-width: 760px) { .sqr-src { margin: 16px 16px 0; } .sqr .pl .nm { white-space: nowrap; } }
     @media (max-width: 760px) { .sq-pos { display: inline; } }
     .res { font-weight: 700; width: 18px; display: inline-block; } .res.W { color: var(--sp-win); } .res.L { color: var(--sp-loss); } .res.D { color: var(--sp-draw); }
     .sc b { font-weight: 500; } .sc .dim { color: var(--sp-ink3); }
@@ -318,7 +323,7 @@
   </style>
 </head>
 <body class="sp">
-  <div class="sp-sample">Preview. <b>The news, scores and bracket are real</b>, from the linked match reports. Player stats and squads are still <b>sample data</b> made up for layout.</div>
+  <div class="sp-sample">Preview. <b>The news, scores and bracket are real</b>, from the linked match reports. Player stats, and every squad except Orlando Pirates’, are still <b>sample data</b> made up for layout.</div>
 
   <!-- desktop chrome -->
   <header class="sp-top"><div class="sp-top-in">
@@ -361,6 +366,57 @@
     ["ARR", "Golden Arrows", "Arrows", "#1e7d3a", "#f5d90a", "#fff", "King Zwelithini Stadium"],
   ].map(([id, n, s, c1, c2, ink, ground]) => ({ id, n, s, c1, c2, ink, ground }));
   const T = Object.fromEntries(TEAMS.map((t) => [t.id, t]));
+  // real squads, club by club (the rest are still sample). Positions as the club's squad page groups them.
+  const REAL_SQUAD = {
+    ORL: { src: "https://www.orlandopiratesfc.com/team/", srcName: "orlandopiratesfc.com", numSrc: "https://www.orlandopiratesfc.com/news/a-new-number-a-new-chapter/", players: [
+      { n: "Sipho Chaine", no: 24, pos: "Goalkeeper" },
+      { n: "Siyabonga Dladla", no: 32, pos: "Goalkeeper" },
+      { n: "Zoëy Monyepao", no: 40, pos: "Goalkeeper" },
+      { n: "Dublin Boon", no: null, pos: "Goalkeeper" },
+      { n: "Nkosinathi Sibisi", no: 5, pos: "Defender" },
+      { n: "Tapelo Xoki", no: 27, pos: "Defender" },
+      { n: "Deon Hotto", no: 7, pos: "Defender" },
+      { n: "Nkosikhona Ndaba", no: 3, pos: "Defender", img: "assets/sports/players/ndaba.jpg" },
+      { n: "Lebone Seema", no: 6, pos: "Defender" },
+      { n: "Mpho Chabatsane", no: 43, pos: "Defender" },
+      { n: "Cristian Derbyshire", no: 44, pos: "Defender" },
+      { n: "Neo Rapoo", no: 19, pos: "Defender" },
+      { n: "Reece Braithwaite", no: 41, pos: "Defender" },
+      { n: "Sbangani Zulu", no: 37, pos: "Defender" },
+      { n: "Bulelani Sigomoshe", no: null, pos: "Defender" },
+      { n: "Makhehleni Makhaula", no: 8, pos: "Midfielder" },
+      { n: "Kabelo Dlamini", no: 18, pos: "Midfielder" },
+      { n: "Thalente Mbatha", no: 16, pos: "Midfielder" },
+      { n: "Simphiwe Selepe", no: 20, pos: "Midfielder" },
+      { n: "Cemran Dansin", no: 46, pos: "Midfielder" },
+      { n: "Kamogelo Sebelebele", no: 36, pos: "Midfielder" },
+      { n: "Masindi Nemtajela", no: 15, pos: "Midfielder" },
+      { n: "Sihle Nduli", no: 30, pos: "Midfielder" },
+      { n: "Kabelo Kgositsile", no: 49, pos: "Midfielder" },
+      { n: "Matome Mmolai", no: 26, pos: "Midfielder" },
+      { n: "Mpho Padime", no: 38, pos: "Midfielder" },
+      { n: "Mthetheleli Mthiyane", no: 29, pos: "Midfielder" },
+      { n: "Simphiwe Masilela", no: 48, pos: "Midfielder" },
+      { n: "Thapelo Mokobodi", no: 33, pos: "Midfielder" },
+      { n: "Mohau Nkota", no: null, pos: "Midfielder" },
+      { n: "Bheki Mabuza", no: null, pos: "Midfielder" },
+      { n: "Evidence Makgopa", no: 17, pos: "Forward" },
+      { n: "Boitumelo Radiopane", no: 25, pos: "Forward" },
+      { n: "Yanela Mbuthuma", no: 9, pos: "Forward" },
+      { n: "Tshepang Moremi", no: 11, pos: "Forward" },
+      { n: "Oswin Appollis", no: 12, pos: "Forward" },
+      { n: "Sifiso Luthuli", no: 39, pos: "Forward" },
+      { n: "Andre De Jong", no: 14, pos: "Forward" },
+      { n: "Bohlale Ngwato", no: 47, pos: "Forward" },
+      { n: "Gamphani Lungu", no: 23, pos: "Forward" },
+      { n: "Sebastian Pedersen", no: 31, pos: "Forward" }
+    ], gone: [
+      { n: "Abdoulaye Mariko", no: 4, pos: "Midfielder", img: "assets/sports/players/mariko.jpg" },
+      { n: "Patrick Maswanganyi", no: 28, pos: "—" },
+      { n: "Deano van Rooyen", no: 21, pos: "—" },
+      { n: "Daniel Msendami", no: 45, pos: "—" }
+    ] },
+  };
   // knockout: quarter-finals (one match), semi-finals (two legs), final. Real 2026 results, each from the linked match report.
   const ROUNDS = [["qf", "Quarter-finals"], ["sf", "Semi-finals"], ["f", "Final"]];
   const M = [ // aet = after extra time; away = went through on away goals
@@ -559,6 +615,17 @@
         <div class="sp-mlist">${mine.map(matchM).join("")}</div>`;
     }
     if (tab === "bracket") return `<h2 class="sp-h2">MTN 8 bracket</h2>${bracketH(id)}`;
+    if (tab === "squad" && REAL_SQUAD[id]) {
+      // a real squad: the club's own squad page, with shirt numbers from the club's 2026/27 numbers list
+      const R = REAL_SQUAD[id];
+      const face = (p) => p.img ? `<span class="av"><img src="${esc(p.img)}" alt=""></span>` : av;
+      const row = (p) => `<tr><td data-v="${esc(p.n)}"><span class="pl">${face(p)}<span class="nm">${esc(p.n)}<span>${p.no ? `#${p.no}` : "No number listed"}</span></span></span></td><td class="sqr-pos">${esc(p.pos)}</td></tr>`;
+      const grp = (pos, title) => { const ps = R.players.filter((p) => p.pos === pos); return ps.length ? `<h2 class="sp-h2">${title}</h2><div class="sp-tbl-w"><table class="sp-tbl sqr"><tbody>${ps.map(row).join("")}</tbody></table></div>` : ""; };
+      return `<p class="sqr-src">Real squad from <a href="${esc(R.src)}" target="_blank" rel="noopener">${esc(R.srcName)}</a>; shirt numbers from <a href="${esc(R.numSrc)}" target="_blank" rel="noopener">the club’s 2026/27 numbers list</a> (30 July 2026).</p>
+        ${grp("Goalkeeper", "Goalkeepers")}${grp("Defender", "Defenders")}${grp("Midfielder", "Midfielders")}${grp("Forward", "Forwards")}
+        <h2 class="sp-h2">On the July numbers list, not on the squad page now</h2><p class="sqr-src">These players had 2026/27 numbers on 30 July but the club’s squad page no longer lists them.</p>
+        <div class="sp-tbl-w"><table class="sp-tbl sqr"><tbody>${R.gone.map(row).join("")}</tbody></table></div>`;
+    }
     if (tab === "squad") {
       const cols = ["POS", "HT", "WT", "DOB", "AGE", "NAT"];
       const sqNm = (p) => `<td data-v="${esc(p.n)}"><span class="pl">${av}<span class="nm">${esc(p.n)}<span>#${p.no}<i class="sq-pos"> · ${p.p}</i></span></span></span></td>`;
