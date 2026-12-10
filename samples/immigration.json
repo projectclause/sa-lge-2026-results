@@ -1,0 +1,405 @@
+{
+ "page": {
+  "key": "anti-illegal-immigration",
+  "title": "Anti-illegal immigration",
+  "peopleTitle": "Key players",
+  "info": "Preamble’s tracker gathers reporting on South Africa’s anti-illegal immigration movement, including March and March, its protests, court orders and the government’s response. It groups reports on the same event into one story, writes a short summary, and links back to every original article. None of these journalists write for Preamble."
+ },
+ "people": [
+  {
+   "k": "ngobese-zuma",
+   "n": "Jacinta Ngobese-Zuma",
+   "role": "Leader of the March and March movement",
+   "short": "March and March",
+   "img": "assets/issues/jacinta-ngobese-zuma.webp",
+   "pin": true
+  },
+  {
+   "k": "phakathi",
+   "n": "Mxolisi Phakathi",
+   "role": "Mayor of eThekwini",
+   "short": "eThekwini mayor",
+   "img": "assets/journalists/mxolisi-phakathi.jpg"
+  },
+  {
+   "k": "cachalia",
+   "n": "Firoz Cachalia",
+   "role": "Acting Minister of Police",
+   "short": "Acting Police Minister",
+   "img": "assets/madlanga/firoz-cachalia.jpg"
+  },
+  {
+   "k": "kubayi",
+   "n": "Mmamoloko Kubayi",
+   "role": "Chair of the Inter-Ministerial Committee on Migration",
+   "short": "IMC on Migration",
+   "img": "assets/issues/mmamoloko-kubayi.webp"
+  },
+  {
+   "k": "dirks",
+   "n": "Mervyn Dirks",
+   "role": "Mayor of Msunduzi",
+   "short": "Msunduzi mayor"
+  },
+  {
+   "k": "mkhwanazi",
+   "n": "Nhlanhla Mkhwanazi",
+   "role": "KwaZulu-Natal police commissioner",
+   "short": "KZN police",
+   "img": "assets/madlanga/nhlanhla-mkhwanazi.jpg"
+  },
+  {
+   "k": "kwankwa",
+   "n": "Nqabayomzi Kwankwa",
+   "role": "UDM deputy president",
+   "short": "UDM",
+   "img": "assets/faces/circ/kwankwa.png"
+  }
+ ],
+ "voices": [
+  {
+   "k": "sithole-w",
+   "n": "Wendy Sithole",
+   "o": "Berea Mail",
+   "role": "Journalist, Berea Mail",
+   "scope": "South Africa",
+   "n7": 2,
+   "last": "2026-12-10T15:22:25Z",
+   "arts": [
+    {
+     "h": "March-and-March remains resolute against illegal immigration",
+     "src": "Berea Mail",
+     "t": "2026-12-10T15:22:25Z",
+     "url": "https://www.citizen.co.za/berea-mail/news-headlines/2026/12/10/march-and-march-remains-resolute-against-illegal-immigration/"
+    },
+    {
+     "h": "Foreigners arrested in Mayville, Cato Crest crackdown",
+     "src": "Berea Mail",
+     "t": "2026-12-10T10:38:34Z",
+     "url": "https://www.citizen.co.za/berea-mail/news-headlines/local-news/2026/12/10/video-foreigners-arrested-in-mayville-cato-crest-crackdown/"
+    }
+   ]
+  },
+  {
+   "k": "patel",
+   "n": "Faizel Patel",
+   "o": "The Citizen",
+   "role": "Senior journalist, The Citizen",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-07T06:36:00Z",
+   "img": "assets/journalists/faizel-patel.jpg",
+   "arts": [
+    {
+     "h": "Migration talks explode as Ngobese-Zuma demands answers on illegal immigrants",
+     "src": "The Citizen",
+     "t": "2026-12-07T06:36:00Z",
+     "url": "https://www.citizen.co.za/news/migration-talks-explode-ngobese-zuma-demands-answers-illegal-immigrants-mosques/"
+    }
+   ]
+  },
+  {
+   "k": "ndaliso",
+   "n": "Chris Ndaliso",
+   "o": "The Witness",
+   "role": "Journalist, The Witness",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-03T09:00:00Z",
+   "arts": [
+    {
+     "h": "Foreign nationals in PMB speak out after March and March visit",
+     "src": "The Witness",
+     "t": "2026-12-03T09:00:00Z",
+     "url": "https://witness.co.za/news/pietermaritzburg/2026/12/03/foreign-nationals-in-pmb-speak-out-after-march-and-march-visit/"
+    }
+   ]
+  },
+  {
+   "k": "bonani",
+   "n": "Andisa Bonani",
+   "o": "Daily Maverick",
+   "role": "Journalist, Daily Maverick",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-11-20T19:05:00Z",
+   "img": "assets/journalists/andisa-bonani.jpg",
+   "arts": [
+    {
+     "h": "Two arrested in Gqeberha protest as Jacinta Ngobese-Zuma vows to fight police",
+     "src": "Daily Maverick",
+     "t": "2026-11-20T19:05:00Z",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-20-two-arrested-in-gqeberha-protest-as-jacinta-ngobese-zuma-vows-to-fight-police"
+    }
+   ]
+  },
+  {
+   "k": "sefoloko",
+   "n": "Tsoanelo Sefoloko",
+   "o": "GroundUp",
+   "role": "Journalist, GroundUp",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-11-18T14:31:00Z",
+   "arts": [
+    {
+     "h": "March and March supporters demand IDs at Durban clinic",
+     "src": "GroundUp",
+     "t": "2026-11-18T14:31:00Z",
+     "url": "https://groundup.org.za/article/march-and-march-supporters-demand-ids-at-durban-clinic/"
+    }
+   ]
+  },
+  {
+   "k": "sethibe",
+   "n": "Thulaganyo Sethibe",
+   "o": "IOL",
+   "role": "Journalist, IOL",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-11-15T05:00:00Z",
+   "img": "assets/journalists/thulaganyo-sethibe.jpg",
+   "arts": [
+    {
+     "h": "March and March protests resume in Durban as police face brutality allegations",
+     "src": "IOL",
+     "t": "2026-11-15T05:00:00Z",
+     "url": "https://iol.co.za/news/south-africa/2026-11-15-march-and-march-protests-resume-in-durban-as-police-face-brutality-allegations/"
+    }
+   ]
+  },
+  {
+   "k": "dlamini-n",
+   "n": "Ntando Dlamini",
+   "o": "The Witness",
+   "role": "Journalist, The Witness",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-01T14:02:04Z",
+   "arts": [
+    {
+     "h": "Msunduzi mayor vows to tackle illegal trading by foreign nationals",
+     "src": "The Witness",
+     "t": "2026-12-01T14:02:04Z",
+     "url": "https://witness.co.za/news/2026/12/01/msunduzi-mayor-vows-to-tackle-illegal-trading-by-foreign-nationals/"
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "crackdown",
+   "cat": "Crackdown",
+   "h": "eThekwini Mayor Mxolisi Phakathi leads a Mayville blitz that ends in arrests of undocumented tuck-shop owners",
+   "dek": "Metro police, SAPS and Home Affairs joined the mayor in Mayville and Cato Crest on 10 December; some foreign nationals were arrested for being in the country illegally, the Berea Mail reports. March and March says it will keep pushing back against asylum applications in Durban.",
+   "brief": [
+    "Some operators ran away or locked themselves inside their shops, and Phakathi said some had been tipped off; he vowed to run the operations every day, the Berea Mail reports",
+    "Phakathi said undocumented foreigners must leave the country, the Berea Mail reports",
+    "March and March pushed back when government opened asylum applications in October, the Berea Mail reports"
+   ],
+   "r": [
+    "m1",
+    "m2"
+   ]
+  },
+  {
+   "id": "talks",
+   "cat": "Government",
+   "h": "Ngobese-Zuma clashes with ministers at the Inter-Ministerial Committee on Migration consultation",
+   "dek": "At a Johannesburg consultation on 6 December, chaired by Mmamoloko Kubayi with acting Police Minister Firoz Cachalia, March and March leader Jacinta Ngobese-Zuma questioned ministers about undocumented migrants and was interrupted, The Citizen reports.",
+   "brief": [
+    "The consultation was held ahead of the SADC Regional Migration Dialogue, The Citizen reports",
+    "Ngobese-Zuma asked why Cachalia engages with Muslim organisations on migration and not with other groups, The Citizen reports"
+   ],
+   "r": [
+    "m3"
+   ]
+  },
+  {
+   "id": "pmb",
+   "cat": "Pietermaritzburg",
+   "h": "Pietermaritzburg protests: amabutho and March and March target foreign-run businesses in the CBD",
+   "dek": "Amabutho protested on Pietermaritz Street on 1 December and Msunduzi Mayor Mervyn Dirks told them he would not allow a “city within a city”, The Witness reports. Ngobese-Zuma visited the area two days later; foreign nationals there urged people not to blame all immigrants for crime.",
+   "brief": [
+    "Protest leader Mxolisi Nxumalo called for undocumented foreign nationals to leave, The Witness reports",
+    "Most businesses closed shortly before Ngobese-Zuma arrived, The Witness reports"
+   ],
+   "r": [
+    "m4",
+    "m5"
+   ]
+  },
+  {
+   "id": "gqeberha",
+   "cat": "Gqeberha",
+   "h": "Police use stun grenades and a water cannon on an anti-illegal immigration march in Gqeberha; two arrested",
+   "dek": "About 350 March and March supporters marched on 20 November; police blocked them from Stanford Road near foreign-owned businesses on Durban Road and arrested two people, Daily Maverick reports. UDM leaders marched with them and condemned the use of force.",
+   "brief": [
+    "Police said a splinter group left the approved route, Daily Maverick reports",
+    "Ngobese-Zuma accused police of siding with undocumented migrants and vowed to keep mobilising, Daily Maverick reports"
+   ],
+   "r": [
+    "m6"
+   ]
+  },
+  {
+   "id": "durban",
+   "cat": "Durban court order",
+   "h": "March and March returns to Durban Home Affairs offices after a court-ordered pause; police face brutality claims",
+   "dek": "An interim order by Judge Peter Olsen, sought by acting Police Minister Firoz Cachalia and KZN police commissioner Nhlanhla Mkhwanazi, paused protests until 6 November, IOL reports. Police and protesters clashed on Che Guevara Road on 10 November and give conflicting accounts; the case returns to court on 18 January 2027.",
+   "brief": [
+    "The order limits marches to set routes and daylight hours and bans weapons and masks, IOL reports",
+    "Police say they used minimum force after stones were thrown; March and March denies it organised a march that day, IOL reports"
+   ],
+   "r": [
+    "m9"
+   ]
+  },
+  {
+   "id": "ids",
+   "cat": "Clinics",
+   "h": "March and March supporters demand IDs from people entering a Durban clinic",
+   "dek": "People wearing March and March T-shirts were asking for identity documents at the gate of Addington Gateway clinic, GroundUp reports. A 2025 Gauteng High Court ruling said only immigration and police officers may demand IDs.",
+   "brief": [
+    "The KZN health department said it would no longer comment on March and March, GroundUp reports"
+   ],
+   "r": [
+    "m8"
+   ]
+  },
+  {
+   "id": "pretoria",
+   "cat": "Pretoria",
+   "h": "March and March marches through Pretoria’s Sunnyside and calls for a ban on Nigerians",
+   "dek": "Led by Ngobese-Zuma, marchers in Sunnyside called for South Africa to leave the 1951 Refugee Convention, and the group’s legal representative called for a ban on Nigerians, Vanguard reports.",
+   "brief": [
+    "Vanguard quotes a video shared by Newzroom Afrika"
+   ],
+   "r": [
+    "m7"
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "id": "m1",
+   "d": "2026-12-10",
+   "t": "2026-12-10T10:38:34Z",
+   "scope": "South Africa",
+   "src": "Berea Mail",
+   "h": "Foreigners arrested in Mayville, Cato Crest crackdown",
+   "url": "https://www.citizen.co.za/berea-mail/news-headlines/local-news/2026/12/10/video-foreigners-arrested-in-mayville-cato-crest-crackdown/",
+   "who": [
+    "phakathi"
+   ]
+  },
+  {
+   "id": "m2",
+   "d": "2026-12-10",
+   "t": "2026-12-10T15:22:25Z",
+   "scope": "South Africa",
+   "src": "Berea Mail",
+   "h": "March-and-March remains resolute against illegal immigration",
+   "url": "https://www.citizen.co.za/berea-mail/news-headlines/2026/12/10/march-and-march-remains-resolute-against-illegal-immigration/",
+   "who": [
+    "ngobese-zuma"
+   ]
+  },
+  {
+   "id": "m3",
+   "d": "2026-12-07",
+   "t": "2026-12-07T06:36:00Z",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "Migration talks explode as Ngobese-Zuma demands answers on illegal immigrants",
+   "url": "https://www.citizen.co.za/news/migration-talks-explode-ngobese-zuma-demands-answers-illegal-immigrants-mosques/",
+   "who": [
+    "ngobese-zuma",
+    "kubayi",
+    "cachalia"
+   ]
+  },
+  {
+   "id": "m4",
+   "d": "2026-12-03",
+   "t": "2026-12-03T09:00:00Z",
+   "scope": "South Africa",
+   "src": "The Witness",
+   "logo": "witness",
+   "h": "Foreign nationals in PMB speak out after March and March visit",
+   "url": "https://witness.co.za/news/pietermaritzburg/2026/12/03/foreign-nationals-in-pmb-speak-out-after-march-and-march-visit/",
+   "who": [
+    "ngobese-zuma",
+    "dirks"
+   ]
+  },
+  {
+   "id": "m5",
+   "d": "2026-12-01",
+   "t": "2026-12-01T14:02:04Z",
+   "scope": "South Africa",
+   "src": "The Witness",
+   "logo": "witness",
+   "h": "Msunduzi mayor vows to tackle illegal trading by foreign nationals",
+   "url": "https://witness.co.za/news/2026/12/01/msunduzi-mayor-vows-to-tackle-illegal-trading-by-foreign-nationals/",
+   "who": [
+    "dirks"
+   ]
+  },
+  {
+   "id": "m6",
+   "d": "2026-11-20",
+   "t": "2026-11-20T19:05:00Z",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "logo": "dailymaverick",
+   "h": "Two arrested in Gqeberha protest as Jacinta Ngobese-Zuma vows to fight police",
+   "url": "https://www.dailymaverick.co.za/article/2026-11-20-two-arrested-in-gqeberha-protest-as-jacinta-ngobese-zuma-vows-to-fight-police",
+   "who": [
+    "ngobese-zuma",
+    "kwankwa"
+   ]
+  },
+  {
+   "id": "m7",
+   "d": "2026-11-19",
+   "t": "2026-11-19T12:41:23Z",
+   "scope": "International",
+   "src": "Vanguard",
+   "h": "Fresh protest hits South Africa as demonstrators demand ban on Nigerians",
+   "url": "https://www.vanguardngr.com/2026/11/video-fresh-protest-hits-south-africa-as-demonstrators-demand-ban-on-nigerians/",
+   "who": [
+    "ngobese-zuma"
+   ]
+  },
+  {
+   "id": "m8",
+   "d": "2026-11-18",
+   "t": "2026-11-18T14:31:00Z",
+   "scope": "South Africa",
+   "src": "GroundUp",
+   "h": "March and March supporters demand IDs at Durban clinic",
+   "url": "https://groundup.org.za/article/march-and-march-supporters-demand-ids-at-durban-clinic/",
+   "who": [
+    "ngobese-zuma"
+   ]
+  },
+  {
+   "id": "m9",
+   "d": "2026-11-15",
+   "t": "2026-11-15T05:00:00Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "March and March protests resume in Durban as police face brutality allegations",
+   "url": "https://iol.co.za/news/south-africa/2026-11-15-march-and-march-protests-resume-in-durban-as-police-face-brutality-allegations/",
+   "who": [
+    "ngobese-zuma",
+    "cachalia",
+    "mkhwanazi"
+   ]
+  }
+ ],
+ "updated": "2026-12-10"
+}
