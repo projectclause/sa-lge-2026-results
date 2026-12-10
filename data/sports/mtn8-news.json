@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:49:49Z",
+  "updated": "2026-12-10T11:25:56Z",
   "competition": "MTN 8",
   "season": 2026,
   "note": "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
@@ -513,6 +513,34 @@
           "result": false
         },
         {
+          "h": "IN or OUT? Golden Arrows scoreline confusion has them dancing",
+          "src": "SuperSport",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGN2bjd3aEw1UGtKekp1TzdvWjE5ZmtFNWhVOHdBa0QyeGd5cms1RGcwZGJtUXlXMTZQS182eklPMkNqQ0FWSmVWM2FZSE5UakJZYmlzSkI0cEVWS1RDTDhCSFRtdVExZzNNcDBNVFRmblU2d3BLWE5FUkxFc3Z1UkI0LVN1cXAtN1J4Y181cUFrTGxyYXNNM3p0dGZrSkVodXFpTWNjbTYzVjN0LTI3aGhTLUQwOEc4bWxBMXY1ZXlObHFiV29VY0NhUmlfS1E?oc=5",
+          "d": "2026-08-31T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ARR"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "'We did discuss permutations' - Dladla on away-goals confusion",
+          "src": "KickOff",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaXRMMzh3bmFrUkszdjVadERPLW9IaUhiSFdzZy1RQ2VxTDF3NUpTazBoalYxSUQxam9ORjBXSlhtYzZ0dGhyeWRycWdKazd3OTJxUGQ2SHdTYmJNWkhITGR2RVdNMi00bmpPd0s3Tm1jOEM5UUtHY2Rfd0x0VmQxVTFiZXlISHI3WjNpZjBzQVR4aHBSQmtMdTRtM2Etdw?oc=5",
+          "d": "2026-08-30T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
+          ],
+          "who": [
+            "dladla"
+          ],
+          "result": false
+        },
+        {
           "h": "Arrows Players Confused With MTN8 Permutations?",
           "src": "Soccer Laduma",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSE8zWTdmOXZIaUoxQnNVSnZGUmV2V2EwYkdLam5pbEhCVlRVRkJkTlp2QmRZMVhOUG1RN05VV2hDekpBUGRhenY5LWVVZGo5eVF0UVVNM0N4NzJtZVVsY0xoSGFBNjNWU2c5UElfbVRteTZyX0VwYUtnUTZBaEstR1g4VXlLbWF5Y0QycGZoS3ZIMDVpNDc2YUtNSXFrZ1JfLW9hQzRR?oc=5",
@@ -531,6 +559,8 @@
       "outlets": [
         "SABC Sport",
         "Goal.com",
+        "SuperSport",
+        "KickOff",
         "Soccer Laduma"
       ],
       "date": "2026-09-02T07:00:00Z",
@@ -545,7 +575,7 @@
           "n": "Pitso Dladla",
           "club": "ARR",
           "role": "Coach",
-          "reports": 2
+          "reports": 3
         }
       ]
     },
@@ -684,6 +714,21 @@
             "padime"
           ],
           "result": false
+        },
+        {
+          "h": "Orlando Pirates coach Abdeslam Ouaddou reveals his message to Mpho Padime during Bucs 3-0 victory - 'Enjoy your football'",
+          "src": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMzhvU3p0SEN4SWdVazNSYkpYMkwybjZVV2szQnYydU9EbC1ONUgxd2VsNGwtWmJKZzBxd2loYmxjNkVkZGxSelA3eHQ1Ymh1UFVVeERrNG9SU2Y5Q0IyUFhOREt4Mmp0eHFxUWVSVUd5WWhtbnZmLUQxbUFzRTJhWVdRTVhlZFFwcjZCd2dIVHVkd3l2cE9QSUhOUzY4eGVmdjlhdFlDRU1IOW9XYVFFcWxkd1N5Q2djQ0NiUUdDUU1IdndTVWs2RE1wcGFXa0paSm9qSHZETm1wVWIzSHFCY3RzX1dkUDhVUDdSRkJrVVJtUHhrQnVUUVp4WVpVNTA?oc=5",
+          "d": "2026-08-30T07:00:00Z",
+          "scope": "International",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+            "ouaddou",
+            "padime"
+          ],
+          "result": true
         },
         {
           "h": "News | Ouaddou praises Lungu impact after Orlando Pirates reach MTN8 final",
@@ -929,18 +974,18 @@
           "n": "Abdeslam Ouaddou",
           "club": "ORL",
           "role": "Coach",
-          "reports": 3
-        },
-        {
-          "k": "lungu",
-          "n": "Lungu",
-          "club": "ORL",
-          "role": "Player",
-          "reports": 1
+          "reports": 4
         },
         {
           "k": "padime",
           "n": "Mpho Padime",
+          "club": "ORL",
+          "role": "Player",
+          "reports": 2
+        },
+        {
+          "k": "lungu",
+          "n": "Lungu",
           "club": "ORL",
           "role": "Player",
           "reports": 1
@@ -1035,6 +1080,20 @@
           "result": true
         },
         {
+          "h": "Rasta: We want to compete with Pirates",
+          "src": "KickOff",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tbUZFYldlaXIyZmh5OFkweDNDTmpXMHlMbHlrbnV5dVVvc1YwZkp0dGlka01RcHFVMl9aekJFcDNmWmtUWjR4V0dIdlUxQ05LTVFVSU5mcTZfVmp6bFFZNmxaSlhHQldISE94aWFNc0tFNW5mUFZ5RA?oc=5",
+          "d": "2026-08-30T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
           "h": "Sundowns book MTN8 cup final spot against Bucs",
           "src": "Business Day",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeW9pc3dJdWV4SXNzdTk3M0JqODk2LU0zakp0cTVTaXBWVGNUbWxvWTJxSkpXLU5DNU9MaUIwSUd0TTNjT1Vsdk12LXk2d3NLREFWY2Q3WkZ5VzJQSElMTmlXQlRZcHBoSC1jM24zbkZOLTQtV3UzVUZPTDJ4M29GQ3NEYTdQZFpVdDVwU3lnaWx2aWlJWnlSbG1TeWFDYjRzM0xz?oc=5",
@@ -1064,6 +1123,20 @@
 
           ],
           "result": true
+        },
+        {
+          "h": "Cardoso: We Scored Four Goals",
+          "src": "Soccer Laduma",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVFJIZnRSdzdIUVlfempxaERuaWJNOVk0OTBJUXM3ejdJdndFWXFWYnJLaWtsYXJMd2RxYnBQOTVOcDhtamtRZGVFMHBwdFdFRUdmSHNzcjd0ajlob25FSnFHUWJsb2RhWGtqRUFGeWxYQzM5UHFHZkdSMnRQRjlwSFdZUDc3YkRfTGFUMHhBbzNNZksyODI2R2lzc2V3aUFKSzBRYUxVWVA1MVZxNzhlMWZhNXVscjJK?oc=5",
+          "d": "2026-08-30T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
+          ],
+          "who": [
+            "cardoso"
+          ],
+          "result": false
         },
         {
           "h": "Stunning goal helps Sundowns set up MTN8 final against Pirates with win at Arrows",
@@ -1227,8 +1300,8 @@
         "Daily Sun",
         "Business Day",
         "The Citizen",
-        "Flashscore.com",
         "Soccer Laduma",
+        "Flashscore.com",
         "FARPost ZA",
         "Vow FM",
         "News24",
@@ -1249,7 +1322,7 @@
           "n": "Miguel Cardoso",
           "club": "SUN",
           "role": "Coach",
-          "reports": 2
+          "reports": 3
         },
         {
           "k": "dladla",
@@ -1811,6 +1884,20 @@
           "result": false
         },
         {
+          "h": "Arrows coach: I believe we could've got another goal",
+          "src": "KickOff",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT3NpY3lDYkF6ZkxSaXZjOE9qQ0UzVUFzTW92ekxqYkNtSWxQRGhVM3VHX1ZNbHVFUHh1REVDY3dsQUpQLUp6SHdYdnNuR0RyS0xYeFFDblQ5RG9ZbWROTFNoWS1vZy1OVFFvSXB6alhBdW1ZRDJjYy0xVHFUcXFfNjdGSQ?oc=5",
+          "d": "2026-08-23T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ARR"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
           "h": "Stubborn Arrows edge Mamelodi Sundowns in first leg MTN8 semi-final",
           "src": "SABC Sport",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdEZFR1h3MFhLRjlhWUtVaFhkN1lsbG9fQXdHcDh6NGRGdFVGR1FYT050aDFJSWktUlJ6R2ZYQS04ZUx1bjJHaEJXcS1oQ3doYmtWTThpc1c5ajJXMFd0V0NmT1BwN2J3bEVaMEd1QW9hcjk5ZmNJbGh4LWdOTGxfVFVRQll6SXNveUZYOEY2allYLXNDaF9Nc1dhdjFTNTZMbTZHMGwyS2c?oc=5",
@@ -1967,10 +2054,10 @@
         "SABC Sport",
         "HeraldLIVE",
         "Mamelodi Sundowns",
+        "KickOff",
         "TimesLIVE",
         "IOL",
         "Soccer Laduma",
-        "KickOff",
         "SABC News",
         "SuperSport",
         "The Citizen",

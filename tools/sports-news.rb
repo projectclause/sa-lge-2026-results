@@ -82,6 +82,7 @@ end
 abort "No feeds could be read; keeping the old file." if feeds.empty?
 
 items = {}
+all_items = {} # every news headline in the season, even ones that do not say "MTN 8": a person's topic may claim them
 feeds.each do |xml|
   xml.scan(%r{<item>(.*?)</item>}m).each do |(it)|
     t = CGI.unescapeHTML(it[%r{<title>(.*?)</title>}m, 1].to_s)
@@ -92,11 +93,11 @@ feeds.each do |xml|
     d = (Time.parse(it[%r{<pubDate>(.*?)</pubDate>}m, 1]).utc rescue nil) or next
     next unless d.strftime("%F").between?(SEASON[:from], SEASON[:to])
     clubs = CLUBS.select { |_, re| h =~ re }.keys
-    next unless h =~ /\bMTN ?8\b/i || clubs.size >= 2 # league games between the same clubs are dropped further down
     key = h.downcase.gsub(/[^a-z0-9]+/, " ").strip
-    items[key] ||= { "h" => h, "src" => src, "url" => it[%r{<link>(.*?)</link>}m, 1].to_s.strip, "d" => d.iso8601,
+    x = all_items[key] ||= { "h" => h, "src" => src, "url" => it[%r{<link>(.*?)</link>}m, 1].to_s.strip, "d" => d.iso8601,
                      "scope" => src =~ INTERNATIONAL ? "International" : "South Africa", "clubs" => clubs,
                      "who" => PEOPLE.select { |p| h =~ p["re"] }.map { |p| p["k"] }, "result" => !!(h =~ RESULT) }
+    items[key] ||= x if h =~ /\bMTN ?8\b/i || clubs.size >= 2 # league games between the same clubs are dropped further down
   end
 end
 list = items.values.sort_by { |x| x["d"] }
@@ -106,7 +107,7 @@ people_by = PEOPLE.to_h { |p| [p["k"], p.reject { |k, _| k == "re" }] }
 edits = (JSON.parse(File.read(EDITS)) rescue {})
 claimed = {}
 editor_topics = (edits["topics"] || []).map do |e|
-  rs = list.select { |x| !claimed[x["h"]] && e["match"].any? { |m| x["h"].downcase.include?(m.downcase) } }
+  rs = all_items.values.select { |x| !claimed[x["h"]] && e["match"].any? { |m| x["h"].downcase.include?(m.downcase) } }
   rs.each { |x| claimed[x["h"]] = true }
   next if rs.empty?
   e.reject { |k, _| k == "match" }.merge("reports" => rs, "written_by" => "editor")
@@ -182,6 +183,12 @@ topics = (editor_topics + topics).map do |t|
           "dek" => t["dek"].to_s.empty? ? "Reported by #{outlets.first(4).join(", ")}#{outlets.size > 4 ? " and #{outlets.size - 4} more" : ""}." : t["dek"],
           "people" => counts.sort_by { |k, n| [-n, k] }.map { |k, n| people_by[k].merge("reports" => n) })
 end
+# Every outlet a summary names in brackets, e.g. "(IOL)", must be one of the topic's linked reports.
+topics.each do |t|
+  named = ([t["dek"]] + t["brief"].to_a).join(" ").scan(/\(([^)]+)\)/).flatten.flat_map { |g| g.split(/,\s*/) }.map(&:strip)
+  missing = named.reject { |o| t["outlets"].any? { |x| x.casecmp?(o) || x.sub(/ ZA\z/, "").casecmp?(o) } }
+  warn "  #{t["id"]}: summary names #{missing.join(", ")} but no linked report from #{missing.size == 1 ? "it" : "them"}" if missing.any?
+end
 # One outlet alone is not yet a topic, unless a person chose to show it (e.g. a result only one outlet has reached so far).
 topics.select! { |t| t["written_by"] == "editor" || t["outlets"].size >= 2 }
 topics.sort_by! { |t| [t["lead"] ? 1 : 0, t["date"]] }.reverse! # a topic marked "lead" by a person comes first, then newest
@@ -191,4 +198,5 @@ out = { "updated" => Time.now.utc.iso8601, "competition" => "MTN 8", "season" =>
         "topics" => topics }
 File.write(OUT, JSON.pretty_generate(out) + "\n")
 File.write(OUT.sub(/\.json\z/, ".js"), "// Made by tools/sports-news.rb from #{File.basename(OUT)}; loaded by samples/sports.html.\nwindow.MTN8_NEWS = #{JSON.generate(out)};\n")
-puts "#{topics.size} topics from #{list.size} headlines (#{topics.sum { |t| t["reports"].size }} grouped) -> #{OUT.sub(ROOT + "/", "")}"
+used = (list + editor_topics.flat_map { |t| t["reports"] }).uniq.size
+puts "#{topics.size} topics from #{used} headlines (#{topics.sum { |t| t["reports"].size }} grouped) -> #{OUT.sub(ROOT + "/", "")}"
