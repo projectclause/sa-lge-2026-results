@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:20:52Z",
+  "updated": "2026-12-10T17:09:49Z",
   "competition": "MTN 8",
   "season": 2026,
   "note": "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
@@ -56,7 +56,8 @@
             "sibisi",
             "seema",
             "hotto",
-            "moremi"
+            "moremi",
+            "makgopa"
           ],
           "result": false,
           "by": null
@@ -324,6 +325,14 @@
           "role": "Captain",
           "img": "assets/sports/players/sibisi.jpg",
           "reports": 2
+        },
+        {
+          "k": "makgopa",
+          "n": "Evidence Makgopa",
+          "club": "ORL",
+          "role": "Forward",
+          "img": "assets/sports/players/makgopa.jpg",
+          "reports": 1
         },
         {
           "k": "modiba",
