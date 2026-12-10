@@ -321,6 +321,7 @@
       .nw-rounds button span { padding: 3px 6px; font-size: 11px; }
     }
   </style>
+  <script src="js/fit-lines.js" defer></script>
 </head>
 <body class="sp">
   <div class="sp-sample">Preview. <b>The news, scores and bracket are real</b>, from the linked match reports. Player stats, and every squad except Orlando Pirates’, are still <b>sample data</b> made up for layout.</div>
@@ -519,7 +520,7 @@
     const ppl = t.people.length ? `<p class="clbl">Important people in this story</p><div class="nw-ppl">${t.people.map((p, j) => `<button class="nw-pl" type="button" data-t="${i}" data-p="${j}" aria-pressed="false">${pring(p, max)}<b>${esc(sur(p.n))} ${pbdg(p)}</b><small>${esc(p.role)}</small></button>`).join("")}</div><div class="nw-slot" data-slot="${i}"></div>` : "";
     return `<article class="nw">
       <div class="nw-top"><span class="nw-rd">MTN 8 · ${esc(t.round || "Coverage")}</span><span class="nw-when">${t.outlets.length} ${t.outlets.length === 1 ? "outlet" : "outlets"} · ${esc(fmtN(t.date))}</span></div>
-      <h3 class="nw-h">${esc(t.h)}</h3><p class="nw-dek">${esc(t.dek)}</p>
+      <h3 class="nw-h" data-fit-lines="3">${esc(t.h)}</h3><p class="nw-dek">${esc(t.dek)}</p>
       ${t.brief && t.brief.length ? `<ul class="nw-brief">${t.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}
       ${ppl}
       <p class="clbl">Latest reports</p>${latestTwo(t.reports).map(repA).join("")}

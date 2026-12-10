@@ -124,13 +124,14 @@
     const set = (sel, txt, attr) => document.querySelectorAll(sel).forEach((el) => { if (attr) el.setAttribute(attr, txt); else el.textContent = txt; });
     set("#greet", `Here’s how the ${C.noun} spread and went global today.`);
     set(".bx-h", `The ${C.name} story network`);
+    set("#info-pop", `Every report, column and video about the ${C.name} story that Preamble follows, traced from the outlet that published it to the story it belongs to. Press play to watch the coverage build, day by day.`); // not the coalitions text
     set(".pnt-svg", `Network map of ${C.name} stories, the outlets that covered them, and the people in them`, "aria-label");
     set(".ed-source", `Source: Preamble ${C.name}, compiled from South African and international news outlets. Each dot is one published piece or report.`);
-    const k = document.querySelector(".ed-kicker"); if (k && k.firstChild && k.firstChild.nodeType === 3) k.firstChild.textContent = `Preamble News Tracker · ${C.short} `;
+    const k = document.querySelector(".ed-kicker"); if (k && k.firstChild && k.firstChild.nodeType === 3) k.firstChild.textContent = `News Tracker · ${C.short} `; // PREAMBLE is in the bar above
     const inp = document.querySelector(".ed-ask-in"); if (inp) inp.placeholder = `Search the ${C.name} tracker`;
     const back = document.createElement("p"); back.className = "nt-back";
     back.innerHTML = `<a href="${C.page}">‹ Back to ${C.back || "the " + C.name}</a> · <a href="news-tracker.html">Coalitions network</a>`;
-    const head = document.querySelector(".ed-head"); if (head) head.insertBefore(back, head.firstChild);
+    const head = document.querySelector(".nt-band-in") || document.querySelector(".ed-head"); if (head) head.insertBefore(back, head.firstChild); // inside the dark band when the page has one
   };
   document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", words2) : words2();
 })();

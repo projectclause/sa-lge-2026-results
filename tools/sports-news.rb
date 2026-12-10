@@ -119,7 +119,10 @@ else
     get("https://news.google.com/rss/search?q=#{CGI.escape("#{q} after:#{SEASON[:from]} before:#{SEASON[:to]}")}&hl=en-ZA&gl=ZA&ceid=ZA:en")
   end.compact
 end
-abort "No feeds could be read; keeping the old file." if feeds.empty?
+if feeds.empty? # e.g. Google News refused this run: keep the old file, and do not fail the hourly job
+  warn "No feeds could be read; keeping the old file."
+  exit 0
+end
 
 items = {}
 all_items = {} # every news headline in the season, even ones that do not say "MTN 8": a person's topic may claim them
@@ -214,10 +217,15 @@ if ENV["ANTHROPIC_API_KEY"].to_s != ""
       - brief: 2 to 4 key details, each ending with the outlet that reported it in brackets, e.g. "(IOL)".
       Use only what the headlines say. Never add a score, scorer, date, venue or quote that is not in a headline.
       If outlets disagree, say so. Plain South African English, neutral, attribute opinions ("Cardoso says…").
+      You also get "existing_stories", written by an editor. Never make a new topic for something one of them already covers
+      (the same match, result, row or announcement): return a topic with that story's id and the numbers of the headlines
+      that belong to it, with h, dek and brief left empty. They are added to the editor's story.
+      Each key detail must be a fact from a headline; never write details about the coverage itself (e.g. "the same report ran elsewhere").
     SYS
     # Claude regroups everything the editor has not claimed: the rules' groups are only a starting suggestion.
     ctx = { headlines: rest.each_with_index.map { |r, i| "#{i}. #{r["h"]} (#{r["src"]}, #{r["d"][0, 10]})" },
-            suggested_groups: topics.map { |t| t["reports"].map { |r| rest.index(r) } } }
+            suggested_groups: topics.map { |t| t["reports"].map { |r| rest.index(r) } },
+            existing_stories: editor_topics.map { |t| { id: t["id"], round: t["round"], h: t["h"], dek: t["dek"] } } }
     msg = Anthropic::Client.new(max_retries: 3, timeout: 300).beta.messages.create(
       model: (ENV["AUTO_MODEL"] || "claude-opus-5-5").to_sym, max_tokens: 8000,
       betas: ["server-side-fallback-2026-07-01"], fallbacks: "default",
@@ -225,9 +233,12 @@ if ENV["ANTHROPIC_API_KEY"].to_s != ""
       system_: system, messages: [{ role: "user", content: JSON.generate(ctx) }]
     )
     raise "Claude declined (#{msg.stop_reason})" if %w[refusal max_tokens].include?(msg.stop_reason.to_s)
+    by_editor = editor_topics.to_h { |t| [t["id"], t] }
     topics = JSON.parse(msg.content.select { |b| b.type.to_s == "text" }.map(&:text).join)["topics"].filter_map do |w|
       rs = w["reports"].uniq.filter_map { |i| rest[i] }
-      rs.empty? ? nil : w.slice("id", "round", "h", "dek", "brief").merge("reports" => rs, "written_by" => "claude")
+      next if rs.empty?
+      if (e = by_editor[w["id"]]) then e["reports"] |= rs; next end # more reports for a story the editor wrote: no duplicate card
+      w.slice("id", "round", "h", "dek", "brief").merge("reports" => rs, "written_by" => "claude")
     end
   rescue LoadError, StandardError => e
     warn "Claude could not write the summaries (#{e.class}: #{e.message[0, 160]}); keeping the simple rules."
@@ -258,6 +269,12 @@ topics.sort_by! { |t| [t["lead"] ? 1 : 0, t["date"]] }.reverse! # a topic marked
 out = { "updated" => Time.now.utc.iso8601, "competition" => "MTN 8", "season" => 2026,
         "note" => "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
         "topics" => topics }
+# Save only when the stories changed, so the hourly job does not publish a new copy just for a new "updated" time.
+old = (JSON.parse(File.read(OUT)) rescue {})
+if old["topics"] == JSON.parse(JSON.generate(topics))
+  puts "No change in the MTN 8 stories; files left as they are."
+  exit 0
+end
 File.write(OUT, JSON.pretty_generate(out) + "\n")
 File.write(OUT.sub(/\.json\z/, ".js"), "// Made by tools/sports-news.rb from #{File.basename(OUT)}; loaded by samples/sports.html.\nwindow.MTN8_NEWS = #{JSON.generate(out)};\n")
 used = (list + editor_topics.flat_map { |t| t["reports"] }).uniq.size
