@@ -48,7 +48,7 @@ PEOPLE = [
   { "k" => "ndlovu", "n" => "Siyanda Ndlovu", "club" => "SUN", "role" => "Player", "re" => /\bSiyanda Ndlovu\b|\bNdlovu:/ },
   { "k" => "cardoso", "n" => "Miguel Cardoso", "club" => "SUN", "role" => "Coach", "re" => /\bCardoso\b/ },
   { "k" => "ouaddou", "n" => "Abdeslam Ouaddou", "club" => "ORL", "role" => "Coach", "re" => /\bOuaddou\b/ },
-  { "k" => "chaine", "n" => "Sipho Chaine", "club" => "ORL", "role" => "Goalkeeper", "re" => /\bChaine\b/ },
+  { "k" => "chaine", "n" => "Sipho Chaine", "club" => "ORL", "role" => "Goalkeeper", "img" => "assets/sports/players/chaine.jpg", "re" => /\bChaine\b/ },
   { "k" => "lungu", "n" => "Gamphani Lungu", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/lungu.jpg", "re" => /\bLungu\b/ },
   { "k" => "mbuthuma", "n" => "Yanela Mbuthuma", "club" => "ORL", "role" => "Striker", "img" => "assets/sports/players/mbuthuma.jpg", "re" => /\bMbuthuma\b/ },
   { "k" => "mokobodi", "n" => "Thapelo Mokobodi", "club" => "ORL", "role" => "Midfielder", "re" => /\bMokobodi\b/ },
