@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:19:07Z",
+  "updated": "2026-12-10T16:20:52Z",
   "competition": "MTN 8",
   "season": 2026,
   "note": "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
@@ -55,7 +55,8 @@
             "chaine",
             "sibisi",
             "seema",
-            "hotto"
+            "hotto",
+            "moremi"
           ],
           "result": false,
           "by": null
@@ -195,7 +196,8 @@
             "lungu",
             "sibisi",
             "seema",
-            "hotto"
+            "hotto",
+            "moremi"
           ],
           "result": true,
           "by": null
@@ -298,6 +300,14 @@
           "club": "ORL",
           "role": "Striker",
           "img": "assets/sports/players/mbuthuma.jpg",
+          "reports": 2
+        },
+        {
+          "k": "moremi",
+          "n": "Tshepang Moremi",
+          "club": "ORL",
+          "role": "Winger",
+          "img": "assets/sports/players/moremi.jpg",
           "reports": 2
         },
         {
@@ -1250,7 +1260,8 @@
             "sebelebele",
             "chaine",
             "ndaba",
-            "seema"
+            "seema",
+            "moremi"
           ],
           "result": true,
           "by": null
@@ -1270,7 +1281,8 @@
             "lungu",
             "sebelebele",
             "ouaddou",
-            "kaze"
+            "kaze",
+            "moremi"
           ],
           "result": false,
           "by": "Sazi Hadebe"
@@ -1291,7 +1303,8 @@
             "sebelebele",
             "ouaddou",
             "padime",
-            "seema"
+            "seema",
+            "moremi"
           ],
           "result": false,
           "by": null
@@ -1560,6 +1573,14 @@
           "n": "Cedric Kaze",
           "club": "SEK",
           "role": "Coach",
+          "reports": 3
+        },
+        {
+          "k": "moremi",
+          "n": "Tshepang Moremi",
+          "club": "ORL",
+          "role": "Winger",
+          "img": "assets/sports/players/moremi.jpg",
           "reports": 3
         },
         {
@@ -4029,7 +4050,8 @@
             "lwamba",
             "poggenpoel",
             "sibisi",
-            "mbuthuma"
+            "mbuthuma",
+            "moremi"
           ],
           "result": true,
           "by": null
@@ -4048,7 +4070,8 @@
             "lungu",
             "maswanganyi",
             "poggenpoel",
-            "benyoussef"
+            "benyoussef",
+            "moremi"
           ],
           "result": true,
           "by": "Siseko Gwegwe"
@@ -4103,7 +4126,8 @@
             "lwamba",
             "poggenpoel",
             "ouaddou",
-            "sibisi"
+            "sibisi",
+            "moremi"
           ],
           "result": true,
           "by": "Smiso Msomi"
@@ -4123,7 +4147,8 @@
             "poggenpoel",
             "ouaddou",
             "ndaba",
-            "hotto"
+            "hotto",
+            "moremi"
           ],
           "result": false,
           "by": "Neville Khoza"
@@ -4301,6 +4326,14 @@
           "club": "DUR",
           "role": "Midfielder",
           "reports": 5
+        },
+        {
+          "k": "moremi",
+          "n": "Tshepang Moremi",
+          "club": "ORL",
+          "role": "Winger",
+          "img": "assets/sports/players/moremi.jpg",
+          "reports": 4
         },
         {
           "k": "lwamba",
@@ -4618,7 +4651,7 @@
             "ORL"
           ],
           "who": [
-
+            "moremi"
           ],
           "result": false
         },
@@ -4721,6 +4754,14 @@
           "n": "Khalil Ben Youssef",
           "club": "DUR",
           "role": "Coach",
+          "reports": 1
+        },
+        {
+          "k": "moremi",
+          "n": "Tshepang Moremi",
+          "club": "ORL",
+          "role": "Winger",
+          "img": "assets/sports/players/moremi.jpg",
           "reports": 1
         }
       ],
