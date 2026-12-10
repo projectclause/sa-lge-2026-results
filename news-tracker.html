@@ -492,28 +492,31 @@
     .bx .pnt-legend { display: none; }
     @media (max-width: 720px) { .bx-h { font-size: 21px; } .bx-tlh { flex-basis: 100%; font-size: 13px; color: #6b6b6b; } }
     .nt-back { margin: 0 0 10px; font-size: 13px; color: var(--muted, #666); } .nt-back a { color: inherit; }
-    /* the tracker's own look: a dark top bar and a dark band with the headline, so readers know they are in a News Tracker */
-    :root{--nt-navy:#16203a;--nt-ink:#fff;--nt-soft:rgba(255,255,255,.82);--nt-dim:rgba(255,255,255,.62);--nt-rule:rgba(255,255,255,.18)}
+    /* the tracker's own look, after a news site's story header: a dark bar with a white wordmark and an inset rule, then a dark band with
+       a typewriter-style label, a big white headline and a serif standfirst, so readers know they are in a News Tracker */
+    :root{--nt-navy:#17203a;--nt-ink:#fff;--nt-soft:rgba(255,255,255,.88);--nt-dim:rgba(255,255,255,.62);--nt-rule:rgba(255,255,255,.22);
+      --nt-mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;--nt-serif:Georgia,"Times New Roman",Times,serif}
     .pnt-page{overflow-x:clip}
-    .pnt-page .masthead{background:var(--nt-navy);border-bottom:1px solid var(--nt-rule)}
+    .pnt-page .masthead{background:var(--nt-navy);border-bottom:0}
+    .pnt-page .masthead-row{height:64px;box-shadow:inset 0 -1px 0 var(--nt-rule)}
     .pnt-page .masthead .brand,.pnt-page .masthead .secmenu summary,.pnt-page .masthead .sec-search,.pnt-page .masthead .secnav>.sec>a{color:var(--nt-ink)}
-    .pnt-page .masthead .brand{font-weight:700;letter-spacing:.02em}
+    .pnt-page .masthead .brand{font:800 24px/1 "DM Sans",sans-serif;letter-spacing:-.01em}
     .pnt-page .masthead .brand-sep{background:var(--nt-rule)}
     .pnt-page .masthead .secmenu[open] summary,.pnt-page .masthead .secmenu summary:hover{background:rgba(255,255,255,.14);color:var(--nt-ink)}
     .pnt-page .masthead .secnav .sec>a[aria-current]{color:var(--nt-ink);box-shadow:inset 0 -2px 0 var(--nt-ink)}
-    .nt-band{background:var(--nt-navy);color:var(--nt-ink);margin:-34px calc(50% - 50vw) 22px;padding:26px calc(50vw - 50%) 24px}
-    .nt-band-in{max-width:760px;margin:0 auto}
-    .nt-band .nt-back{margin:0 0 18px;font:400 14px/1.4 "DM Sans",sans-serif;color:var(--nt-dim)}
-    .nt-band .nt-back a{color:var(--nt-soft);text-decoration:underline;text-decoration-color:var(--nt-rule);text-underline-offset:3px}
-    .nt-band .ed-kicker{color:var(--nt-ink);margin:0 0 14px}
-    .nt-band .ed-kicker .beta{color:var(--nt-soft);border-color:var(--nt-rule)}
+    .nt-band{background:var(--nt-navy);color:var(--nt-ink);margin:-34px calc(50% - 50vw) 22px;padding:56px calc(50vw - 50%) 34px}
+    .nt-band-in{max-width:760px;margin:0 auto;display:flex;flex-direction:column}
+    .nt-band .ed-kicker{order:1;color:var(--nt-ink);margin:0 0 22px;font:400 15px/1.2 var(--nt-mono);letter-spacing:.06em}
+    .nt-band .ed-kicker .beta{font-family:var(--nt-mono);color:var(--nt-soft);border-color:var(--nt-rule)}
     .nt-band .info{color:var(--nt-ink);border-color:var(--nt-ink);background:transparent}
-    .nt-band .ed-title{color:var(--nt-ink)}
-    .nt-band .ed-lede{color:var(--nt-soft);margin:0}
-    .nt-band .ed-lede b,.nt-band .ed-lede button.pnt-go{color:var(--nt-ink)}
+    .nt-band .ed-title{order:2;color:var(--nt-ink);font-weight:700;line-height:1.08;margin:0 0 18px}
+    .nt-band .ed-lede{order:3;color:var(--nt-soft);margin:0;font:400 24px/1.45 var(--nt-serif)}
+    .nt-band .ed-lede b,.nt-band .ed-lede button.pnt-go{color:var(--nt-soft);font-weight:400;font-family:inherit;font-size:inherit;line-height:inherit}
     .nt-band .ed-lede button.pnt-go{text-decoration-color:var(--nt-dim)}
+    .nt-band .nt-back{order:4;margin:26px 0 0;font:400 13px/1.4 var(--nt-mono);letter-spacing:.02em;color:var(--nt-dim)}
+    .nt-band .nt-back a{color:var(--nt-soft);text-decoration:underline;text-decoration-color:var(--nt-rule);text-underline-offset:3px}
     .ed-title.is-pending{visibility:hidden}
-    @media (max-width:620px){.nt-band{margin-top:-22px;padding-top:20px;padding-bottom:20px}}
+    @media (max-width:620px){.pnt-page .masthead-row{height:58px}.pnt-page .masthead .brand{font-size:21px}.nt-band{margin-top:-22px;padding-top:40px;padding-bottom:28px}.nt-band .ed-kicker{font-size:13.5px;margin-bottom:18px}.nt-band .ed-lede{font-size:20px}}
   </style>
 </head>
 <body class="rs-page pnt-page">
@@ -528,7 +531,7 @@
   <main class="pnt" id="top">
     <header class="ed-head bf-brief"><h1 hidden>Preamble News Tracker</h1>
 <div class="nt-band"><div class="nt-band-in">
-<p class="ed-kicker">Preamble News Tracker <span class="info-wrap"><button class="info" type="button" aria-expanded="false" aria-controls="info-pop" aria-label="About the News Tracker">i</button><span class="info-pop" id="info-pop" role="tooltip" hidden>Every report, column and video about South Africa’s 2026 coalition talks, traced from the outlet that published it to the story it belongs to. Press play to watch the coverage build, day by day.</span></span> <span class="beta">BETA</span></p>
+<p class="ed-kicker">News Tracker <span class="info-wrap"><button class="info" type="button" aria-expanded="false" aria-controls="info-pop" aria-label="About the News Tracker">i</button><span class="info-pop" id="info-pop" role="tooltip" hidden>Every report, column and video about South Africa’s 2026 coalition talks, traced from the outlet that published it to the story it belongs to. Press play to watch the coverage build, day by day.</span></span> <span class="beta">BETA</span></p>
 <h2 class="ed-title is-pending" id="greet">Here’s how the coalitions story spread and went global today.</h2>
 <p class="ed-lede" aria-live="polite"></p>
 </div></div>
