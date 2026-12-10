@@ -70,6 +70,7 @@ PEOPLE = [
   { "k" => "kdlamini", "n" => "Kabelo Dlamini", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/dlamini.jpg", "re" => /\bKabelo Dlamini\b/ },
   { "k" => "luthuli", "n" => "Sifiso Luthuli", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/luthuli.jpg", "re" => /\bLuthuli\b/ },
   { "k" => "radiopane", "n" => "Boitumelo Radiopane", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/radiopane.jpg", "re" => /\bRadiopane\b/ },
+  { "k" => "mmolai", "n" => "Matome Mmolai", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/mmolai.jpg", "re" => /\bMmolai\b/ },
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
