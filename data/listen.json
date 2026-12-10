@@ -65,17 +65,17 @@
     },
     "eff-gnu-offer": {
       "file": "audio/eff-gnu-offer.mp3",
-      "sec": 88,
-      "hash": "1fccc64a9e62",
-      "chars": 1278,
-      "at": "2026-12-10T08:06:20Z"
+      "sec": 96,
+      "hash": "8f131e589051",
+      "chars": 1400,
+      "at": "2026-12-10T10:16:04Z"
     },
     "eff-quits-tshwane": {
       "file": "audio/eff-quits-tshwane.mp3",
-      "sec": 207,
-      "hash": "2bbbd244d5f8",
-      "chars": 2975,
-      "at": "2026-12-09T10:04:51Z"
+      "sec": 217,
+      "hash": "7658663fe382",
+      "chars": 3112,
+      "at": "2026-12-10T10:16:04Z"
     },
     "ekurhuleni": {
       "file": "audio/ekurhuleni.mp3",
@@ -156,10 +156,10 @@
     },
     "kzn-councils": {
       "file": "audio/kzn-councils.mp3",
-      "sec": 185,
-      "hash": "14e213635e1c",
-      "chars": 2567,
-      "at": "2026-12-10T08:06:20Z"
+      "sec": 197,
+      "hash": "ed7d5baa9da1",
+      "chars": 2745,
+      "at": "2026-12-10T10:16:04Z"
     },
     "kzn-gnu-intact": {
       "file": "audio/kzn-gnu-intact.mp3",
@@ -261,7 +261,7 @@
     }
   },
   "month": "2026-12",
-  "used": 388229,
+  "used": 395486,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
