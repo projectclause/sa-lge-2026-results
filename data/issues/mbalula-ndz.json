@@ -1,6 +1,6 @@
 {
  "note": "Mbalula v Dlamini-Zuma (preview): the defamation case over vote-buying claims at the ANC’s 2022 Nasrec conference. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "page": {
   "key": "mbalula-ndz",
   "title": "Mbalula v Dlamini-Zuma",
@@ -356,6 +356,46 @@
     "mbalula",
     "sibiya"
    ]
+  },
+  {
+   "id": "c23",
+   "d": "2026-12-08",
+   "t": "2026-12-08T13:21:22Z",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "Dlamini-Zuma accused of conspiracy theories after witness death in Mbalula defamation",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeV9vMnNRcFJGUE14RlFZeEk2Y1BRYVlaU2tCOTJfTFkzaGFfeDhrQnBvMFRpYnJId1hHcWJBd1phenhQYUhucE5XSzBTa0cyRUJVMFI0VkdYYkV0ZFVLcXo1N0VsSENzdGw5cG1jLS1Nd1c5cV9uQjVHT0RkMjBFU1RLUGtfN0pTVWlr?oc=5",
+   "who": [
+    "mbalula",
+    "ndz"
+   ]
+  },
+  {
+   "id": "c24",
+   "d": "2026-12-08",
+   "t": "2026-12-08T15:10:49Z",
+   "scope": "South Africa",
+   "src": "yfm.co.za",
+   "h": "Dlamini-Zuma vs Mbalula | Court orders Dlamini-Zuma to correct application over deceased witness affidavits",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWjNnLTdTUEZacjVnNFppMVVhUE1xRHFuTWp5eWdZNm5GOW5EVWtwNklUNU1qNldsY0ZxVGJzd0lHSHZ2UmlTaWc0RjBMQU9LX3k5UUdfaWdGZ0k5a2ExZ1lhYWN1WHFsY0NhcmNuVExsckUtbC0xMy1OaFM4UXFlMUFvYXdlQl9IeXFaTDNaRWFBSnZQaGJVTUZ2LWlrczQ2N19ES2hHeTd1b3hYSzZZaXc2U21ZSDh2RGJkX3Y1bHlWUHk4enZCSzR6WVRMZU1TTi1Kd2t3?oc=5",
+   "who": [
+    "mbalula",
+    "ndz"
+   ]
+  },
+  {
+   "id": "c25",
+   "d": "2026-12-08",
+   "t": "2026-12-08T14:42:28Z",
+   "scope": "South Africa",
+   "src": "Inside Politic",
+   "h": "Court postpones application to admit murdered ANC delegate’s affidavits in Mbalula defamation case",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMG1HbG1NOGhpMTJRQ0R3c3hhVmVxTzdGZ04zVDYwTXl2UUtROGNGc1laR3VvOWhJcVAzQXNEVFRVUTkzM3RGWDd6d3RNVUJBY3l0di1vbVZUNndnZ0RNcDd6N211NDVrcXVmcmVPMWE3RW1XQ3UzdXJqTVRJbkRHem1oSVZFTzl4SmlTYXdIZjBWV3Y0R3JvbzMxZlJVVnpsdVlMRl9xNTdFWmZhTTBzVEZSaU9zbFN4N1lkWS11eElFbVBp?oc=5",
+   "who": [
+    "mbalula",
+    "ndz"
+   ]
   }
  ],
  "stories": [
@@ -393,9 +433,13 @@
    "brief": [
     "Police say the suspect claims Sibiya shot at him first; they have not linked the killing to the case, IOL reports",
     "Mbalula has denied the allegations in Sibiya’s affidavits",
-    "Sibiya’s family questions why the suspect was released, The National reports"
+    "Sibiya’s family questions why the suspect was released, The National reports",
+    "The Citizen reports Dlamini-Zuma was accused of conspiracy theories after the witness’s death; YFM reports the court ordered her to correct her application, and Inside Politic that the application was postponed"
    ],
    "r": [
+    "c23",
+    "c24",
+    "c25",
     "c11",
     "c10",
     "c9"

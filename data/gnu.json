@@ -1,6 +1,6 @@
 {
  "note": "GNU: reporting on South Africa’s Government of National Unity. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "page": {
   "key": "gnu",
   "title": "Government of National Unity",
@@ -831,6 +831,27 @@
    "who": [
     "mckenzie"
    ]
+  },
+  {
+   "id": "g51",
+   "d": "2026-12-10",
+   "t": "2026-12-10T06:05:36Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Ramaphosa downplays suggestions of GNU tensions between ANC, DA",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTjRTWHpLVUNtS3MwZWdJSVB3MFd3U1FXR2Q1NkRTQWZxNEFFTkE5Y3JKWEpkV0JxTGF5QlR3aTlQeFJKRmJ4Q2ZZa0hrWlJ3MDNjdXNWWnpOTWg3cmU4M2JXMGhrTS0zZHJUbklpcGxLbGFSbzhRMHYxMGVzcWc0Zjgxd00tTUNZeUs0SHd4alRDYzFBem0xeVdzdw?oc=5",
+   "who": []
+  },
+  {
+   "id": "g52",
+   "d": "2026-12-10",
+   "t": "2026-12-10T04:52:47Z",
+   "scope": "South Africa",
+   "src": "Cape Town ETC",
+   "h": "EFF opens door to joining GNU but wants DA out",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNemJQREtINnR3TEU4dmhQdHNPRHQ1OFdjOElicnA4azY5dWFMdERvVGUxRk9sWWczaE9LbzlUNGxtNEJiN2Y4ME51LXdHUXRkLU9rbUVaQ3FfMjN6X3BVdXE1bFZQby1NcUVNajZtV29uQ3l4dzdwQzBXU2VYY2x4MzIzemFMelE?oc=5",
+   "who": []
   }
  ],
  "stories": [
@@ -840,6 +861,7 @@
    "h": "Ramaphosa: the ball is in the DA’s court",
    "dek": "President Cyril Ramaphosa said on Thursday, 3 December, that the DA is entitled to decide its own future in the Government of National Unity, but that the ANC will not “sit there like lame ducks”, outlets including SABC News, eNCA, IOL and News24 report.",
    "brief": [
+    "EWN reports Ramaphosa downplayed suggestions of GNU tensions between the ANC and the DA and insists the GNU remains intact",
     "EWN reports Ramaphosa insisted in Parliament that the GNU remains intact, and newsday.co.za that Gayton McKenzie warned the DA about leaving",
     "SABC News, eNCA and IOL report he said “the ball is firmly in their court” and that the DA “must expect that we will respond”",
     "In an SABC interview reported on 5 December, he said the DA may have “a bit of an identity crisis”, acting as both a governing partner and the opposition, and that he is not worried about the GNU’s stability",
@@ -847,6 +869,7 @@
     "BusinessTech reports the DA has given no indication that it intends to withdraw"
    ],
    "r": [
+    "g51",
     "g49",
     "g50",
     "g30",
@@ -867,6 +890,7 @@
    "h": "The SACP tells the ANC to end its GNU partnership with the DA",
    "dek": "The SACP has called on the ANC to end its partnership with the DA in the Government of National Unity, The Common Sense reports, as Financial Mail writes that Ramaphosa is putting the ANC’s survival ahead of the GNU.",
    "brief": [
+    "BusinessTech reports the EFF has offered to replace the DA in the GNU, and Cape Town ETC that it opens the door to joining but wants the DA out",
     "IOL reports the EFF says it is ready to join the GNU but will not work with the DA and the FF Plus, and BusinessTech that it has offered to replace the DA",
     "Politicsweb carries the SACP’s statement that the ANC must end its GNU partnership with the DA, and Briefly News reports the EFF’s Marshall Dlamini says “the EFF is ready” and challenges the ANC to open GNU talks",
     "The Common Sense reports the SACP called on the ANC to end its partnership with the DA in the GNU, and HeraldLIVE asks whether its stance is about principle or race",
@@ -878,6 +902,7 @@
     "Briefly News reports McKenzie predicted the DA would be shut out of the Gauteng metros but was unlikely to leave the GNU"
    ],
    "r": [
+    "g52",
     "g46",
     "g47",
     "g48",
