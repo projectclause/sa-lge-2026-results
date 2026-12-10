@@ -518,6 +518,7 @@
     .ed-title.is-pending{visibility:hidden}
     @media (max-width:620px){.pnt-page .masthead-row{height:58px}.pnt-page .masthead .brand{font-size:21px}.nt-band{margin-top:-22px;padding-top:40px;padding-bottom:28px}.nt-band .ed-kicker{font-size:13.5px;margin-bottom:18px}.nt-band .ed-lede{font-size:20px}}
   </style>
+  <script src="js/fit-lines.js" defer></script>
 </head>
 <body class="rs-page pnt-page">
   <header class="masthead">
@@ -532,7 +533,7 @@
     <header class="ed-head bf-brief"><h1 hidden>Preamble News Tracker</h1>
 <div class="nt-band"><div class="nt-band-in">
 <p class="ed-kicker">News Tracker <span class="info-wrap"><button class="info" type="button" aria-expanded="false" aria-controls="info-pop" aria-label="About the News Tracker">i</button><span class="info-pop" id="info-pop" role="tooltip" hidden>Every report, column and video about South Africa’s 2026 coalition talks, traced from the outlet that published it to the story it belongs to. Press play to watch the coverage build, day by day.</span></span> <span class="beta">BETA</span></p>
-<h2 class="ed-title is-pending" id="greet">Here’s how the coalitions story spread and went global today.</h2>
+<h2 class="ed-title is-pending" id="greet" data-fit-lines="3">Here’s how the coalitions story spread and went global today.</h2>
 <p class="ed-lede" aria-live="polite"></p>
 </div></div>
 <ul class="ed-brief"><li><span>Went global</span><div class="ed-b-gl"></div></li><li><span>Key players</span><div class="ed-b-tv" data-g="player"></div></li><li><span>Busiest voices</span><div class="ed-b-tv" data-g="voice"></div></li><li><span>Tracked so far</span><div class="ed-b-ct"></div></li></ul>
@@ -633,13 +634,11 @@
     };
     const sleep = (ms, tok) => new Promise((res) => setTimeout(() => res(tok === S.tok), ms));
 
-    /* ---------- greeting: Africa/Johannesburg time, types itself once ---------- */
-    const GREET = (() => { const h = +new Intl.DateTimeFormat("en-ZA", { timeZone: "Africa/Johannesburg", hour: "numeric", hourCycle: "h23" }).format(new Date()); return h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening"; })();
-    // the headline: the greeting plus the day's fastest-growing story
+    /* ---------- headline ---------- */
+    // the headline: the day's fastest-growing story
     // the placeholder stays invisible until the real headline is written, so a slow phone never shows the swap
     function headline(full) { const el = $("#greet"); if (el.textContent !== full) el.textContent = full; el.classList.remove("is-pending"); }
     setTimeout(() => $("#greet").classList.remove("is-pending"), 5000); // if the data never arrives, show the placeholder
-    $("#greet").textContent = `${GREET}.`;
 
     let MAP_READY = new Promise(() => {});
     const S = { tok: 0, playing: false, cur: 0, days: [], nodes: [], links: [], focus: null, hidden: new Set(), prevRank: [] };
@@ -1036,14 +1035,14 @@
     function brief(d, kids) {
       const when = d === S.days.length - 1 ? "today" : `on ${shortDate(S.days[d])}`;
       const lede = $(".ed-lede");
-      if (!kids.length) { headline(`${GREET}. Here’s how the ${NT.noun} has spread so far.`); lede.textContent = `No new pieces or reports were added ${when}.`; return; }
+      if (!kids.length) { headline(`Here’s how the ${NT.noun} has spread so far`); lede.textContent = `No new pieces or reports were added ${when}.`; return; }
       const best = (key, arr = kids) => { const m = d3.rollup(arr, (v) => v.length, key); return d3.greatest([...m], (x) => x[1]); };
       const st = best((c) => c.story), ou = best((c) => c.outlet);
       const nStories = new Set(kids.map((c) => c.story)).size;
       const top = (keep) => { const m = d3.rollup(kids.filter((c) => c.type === "piece" && c.j && keep(S.J[c.j] || {})), (v) => new Set(v.map((c) => c.item)).size, (c) => c.j); return d3.greatest([...m], (x) => x[1]); };
       const vo = top((p) => p.group === "player"), rep = top((p) => p.group !== "player");
       const lab = String(st[0].label).trim();
-      headline(`${GREET}. ${lab}${/[.?!]$/.test(lab) ? "" : "."}`);
+      headline(lab.replace(/\.$/, ""));
       const nm = (j) => `<button type="button" class="pnt-go" data-j="${esc(j)}">${esc(S.J[j]?.n || j)}</button>`;
       let h = `<button type="button" class="pnt-go" data-s="${esc(st[0].id)}">The story</button> drew <b>${pl2(st[1], "new piece or report", "new pieces and reports")}</b> ${when}${nStories > 1 ? ", more than any other story" : ""}.`;
       if (ou && ou[0].label === "Other outlets") h += vo ? ` ${nm(vo[0])} was the key player most written about.` : rep ? ` ${nm(rep[0])} was the busiest voice.` : "";
