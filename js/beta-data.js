@@ -13,6 +13,7 @@
     { k: "cpt", name: "Cape Town", url: "mayors-cape-town.html", city: true },
     { k: "mbalula-ndz", name: "Mbalula v Dlamini-Zuma", short: "Mbalula v NDZ", url: "mbalula-v-dlamini-zuma.html", src: "data/issues/mbalula-ndz.json" },
     { k: "judge-motha", name: "Judge Motha", url: "judge-motha.html", src: "data/issues/judge-motha.json" },
+    { k: "tsh", name: "Tshwane", url: "mayors-tshwane.html", city: true, end: true },
   ];
   // Upcoming dates, each as the tracker reports it (page + outlet)
   const DATES = [
@@ -84,7 +85,7 @@
       });
       if (com.length && C.note) {
         const rs = com.filter((r) => (r.who || []).length > 1);
-        ss.push({ id: t.k + "-mayco", cat: t.name, h: `${mayor.n.split(" ").slice(-1)[0]} names a ${C.seats || C.members.length}-member mayoral committee`, dek: C.note, n: rs.length, last: rs.map((r) => r.d).sort().pop() || "", url: t.url, tracker: t, rs });
+        ss.push({ id: t.k + "-mayco", cat: t.name, h: C.headline || (() => { const n = C.seats || C.members.length; return `${mayor.n.split(" ").slice(-1)[0]} names ${/^(8|11|18)$/.test(String(n)) ? "an" : "a"} ${n}-member mayoral committee`; })(), dek: C.note, n: rs.length, last: rs.map((r) => r.d).sort().pop() || "", url: t.url, tracker: t, rs });
       }
       // voices: journalists whose own headlines name the mayor or the city (as on the city page), latest such piece first
       const NM = (C.names && C.names.length ? C.names : [mayor.n.split(" ").slice(-1)[0], t.name]).map((w) => w.toLowerCase());
