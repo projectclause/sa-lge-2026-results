@@ -16,7 +16,7 @@
   let cur = Math.max(0, S.findIndex((s) => s.href && s.href.split("?")[0] === here));
   const st = document.createElement("style");
   st.textContent = `
-    .et { position: fixed; right: 0; top: 50%; transform: translateY(-50%); z-index: 60; font-family: "DM Sans", system-ui, sans-serif; }
+    .et { position: fixed; right: 0; top: 50%; --ty: -50%; transform: translate(var(--tx, 0px), var(--ty)); z-index: 60; font-family: "DM Sans", system-ui, sans-serif; transition: transform .35s cubic-bezier(.3,.9,.3,1), opacity .3s; }
     .et .et-ic { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; }
     .et button, .et a { -webkit-tap-highlight-color: transparent; }
     .et button:focus-visible, .et a:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
@@ -64,6 +64,25 @@
     .et-sw.g5 .et-knob { background: radial-gradient(70% 60% at 35% 25%, rgba(255,255,255,.5), rgba(255,255,255,0) 60%), linear-gradient(150deg, var(--c, #111), color-mix(in srgb, var(--c, #111) 60%, #38bdf8)); }
     .et-tip { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #111; color: #fff; font: 600 13px/1 "DM Sans", system-ui, sans-serif; padding: 9px 13px; border-radius: 999px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 80; }
     .et-tip.on { opacity: 1; }
+    /* positions: ?pos=right (default) | left | br (bottom right, above search) | header */
+    .et-sw.pos-left { right: auto; left: 8px; }
+    .et-sw.pos-left .et-name { right: auto; left: 58px; }
+    .et-sw.pos-br { top: auto; bottom: 104px; --ty: 0px; }
+    .et-sw.hz { position: relative; top: auto; right: auto; bottom: auto; --ty: 0px; width: 132px; height: 40px; grid-template-rows: none; grid-template-columns: repeat(3, 1fr); margin-right: 6px; flex: none; }
+    .et-sw.hz .et-knob { width: 34px; height: 34px; left: 3px; top: 3px; }
+    .et-sw.hz .et-ic { width: 17px; height: 17px; }
+    .et-sw.hz .et-name { right: auto; left: 50%; top: 46px !important; transform: translateX(-50%); }
+    .mh-tools.et-in { display: flex; align-items: center; }
+    @media (max-width: 720px) { .mh-tools.et-in [data-search] { width: 40px; height: 40px; padding: 0; justify-content: center; border-radius: 50%; } .mh-tools.et-in [data-search] .lbl, .mh-tools.et-in [data-search] kbd { display: none; } }
+    /* reading: ?read=stay | hide | sliver | fade | top | dock */
+    .et-sw.gone { --tx: calc(100% + 16px); opacity: 0; pointer-events: none; }
+    .et-sw.pos-left.gone { --tx: calc(-100% - 16px); }
+    .et-sw.pos-br.gone { --tx: 0px; --ty: calc(100% + 120px); }
+    .et-sw.sliver { --tx: 46px; }
+    .et-sw.pos-left.sliver { --tx: -46px; }
+    .et-sw.sliver a { pointer-events: none; }
+    .et-sw.faded { opacity: .22; }
+    .et-sw.busy-hide:not(.hz) { opacity: 0; pointer-events: none; }
     @media print { .et { display: none; } }
     @media (prefers-reduced-motion: reduce) { .et * { transition: none !important; } }`;
   document.head.appendChild(st);
@@ -92,12 +111,32 @@
     document.body.appendChild(box);
     const knob = box.querySelector(".et-knob"), name = box.querySelector(".et-name"), links = [...box.querySelectorAll("a")];
     const show = (i, say) => {
-      box.style.setProperty("--c", S[i].col); knob.style.transform = `translateY(${i * 46.5}px)`;
+      box.style.setProperty("--c", S[i].col); knob.style.transform = box.classList.contains("hz") ? `translateX(${i * 42.7}px)` : `translateY(${i * 46.5}px)`;
       links.forEach((a, j) => j === i ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
       name.textContent = S[i].label; name.style.top = (4 + i * 46 + 21 - 12) + "px";
       if (say) { box.classList.add("say"); clearTimeout(show.t); show.t = setTimeout(() => box.classList.remove("say"), 1300); }
     };
     show(cur, false);
+    const q = new URLSearchParams(location.search);
+    const pos = q.get("pos") || ds.pos || "right", read = q.get("read") || ds.read || "stay";
+    const tools = document.querySelector(".mh-tools");
+    const toHeader = (on) => { if (!tools) return; if (on) { box.classList.add("hz"); tools.classList.add("et-in"); tools.insertBefore(box, tools.firstChild); } else { box.classList.remove("hz"); tools.classList.remove("et-in"); document.body.appendChild(box); } show(cur, false); };
+    if (pos === "header") toHeader(true); else box.classList.add("pos-" + pos);
+    // stay out of the way of the search chat and an opened story card
+    const busy = () => !!document.querySelector(".ask-thread:not([hidden]), .nt.nt-open");
+    let lastY = scrollY, idle = 0;
+    const onScroll = () => {
+      const y = scrollY, down = y > lastY + 4, up = y < lastY - 4; lastY = y;
+      if (read === "hide") { if (down && y > 80) box.classList.add("gone"); else if (up) box.classList.remove("gone"); }
+      if (read === "sliver" && (down || up) && y > 80) { box.classList.add("sliver"); clearTimeout(idle); idle = setTimeout(() => box.classList.remove("sliver"), 900); }
+      if (read === "fade" && (down || up)) { box.classList.add("faded"); clearTimeout(idle); idle = setTimeout(() => box.classList.remove("faded"), 700); }
+      if (read === "top") box.classList.toggle("gone", y > 220);
+      if (read === "dock" && pos !== "header") { const want = y > 220; if (want !== box.classList.contains("hz")) toHeader(want); }
+      box.classList.toggle("busy-hide", busy());
+    };
+    if (read !== "stay" || true) addEventListener("scroll", onScroll, { passive: true });
+    box.addEventListener("click", (e) => { if (box.classList.contains("sliver")) { e.preventDefault(); e.stopPropagation(); box.classList.remove("sliver"); } }, true);
+    new MutationObserver(() => box.classList.toggle("busy-hide", busy())).observe(document.body, { subtree: true, attributes: true, attributeFilter: ["hidden", "class"] });
     links.forEach((a, i) => a.addEventListener("click", (e) => {
       e.preventDefault(); if (i === cur) { show(i, true); return; }
       const back = cur; show(i, true);
