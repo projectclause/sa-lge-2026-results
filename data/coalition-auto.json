@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-10",
-    "time": "19:53"
+    "time": "23:26"
   },
   "items": [
     {
@@ -5043,6 +5043,18 @@
       "s": "In a Daily Maverick video, Johannesburg mayor Herman Mashaba says Gauteng's metros need 25 years to fix.",
       "src": "Daily Maverick",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2hnemo0ZTVxRnJDbTNoQkVlUi0xUWdabUxBQnNZMXByRUpjV0dCRTJTTVNrR1YwNFpkZkJESmZwR1ljNnpZVUs5Tk9pdmNWZjR2a0NyMzlGN1pUdmFBSkwtdnhrYWcwdFhybmVvd0xydzBDNWdTSVpfMk8wWUtUUHk3LWNaYXNkLUNpdnRlUEk2THFPNUhMWm5zYlZERzJxR3k2ZDJIalY?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-7d36350b2f",
+      "j": "geordin",
+      "d": "2026-12-10",
+      "kind": "Statement",
+      "place": "Cape Town",
+      "h": "Mayor Hill-Lewis delivers year-end Council speech",
+      "s": "The City of Cape Town reports Mayor Geordin Hill-Lewis delivered his year-end council speech.",
+      "src": "City of Cape Town",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeEdLdUN5dlVBLTNRTWhWQmFISUpHZE11VG1PTkV0dFJHa2lLNWVxYmZhOVdtanRsYmVjSDVsbzAzbVc1Q1FCbGVodTVKTklkVnhIalZUQ0tvUTVPN0JPclotelpmSnNmRTZGVVZVcEVPdFA5VldhNTBfMGk5aEhKZ1pNQnhFOGxDOVV6Ykt0TkZoRTVvWnU3LQ?oc=5",
       "auto": true
     }
   ],
@@ -12485,7 +12497,8 @@
         "a-ac4f73464d",
         "a-664049db17",
         "a-d8d9fbd3dc",
-        "a-59684f1c08"
+        "a-59684f1c08",
+        "a-7d36350b2f"
       ],
       "coverage": [
         {
@@ -14558,6 +14571,12 @@
           "h": "Herman Mashaba disconnects water and electricity at Joburg properties as he targets millions in unpaid bills",
           "d": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUTJ4dVlTdnNXT3JPN2FKeHZjdGNKVWI2d01ncUdFTGhySjNleXhpeUhiUG9CTjBPb0ZGYVM2Vy1jZm95TUFrX1pLYnp1NzVlWDItLTEwR0V6VG5LdVhLcUlZbF9pUmt5TXY2bjZfY1FHbjZCWVhhcDhqRXJ1cmxueU9ETUtNNzB6ZDZOUVFWTk9iOGJER2ZDOHV6MmpkSzVGZklvcFBNSzF4bUUtZG53enJFRkRPY0ZRdmNnaVJ5SnhIMVVwN1V2c2pjMXhaWHREeHdvRlVmem9pWFJSM1RiTS05NGEzeVg2MDR3Yk1uNUtuZw?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Nizamiye Mosque disputes R20.5 million debt after Joburg water disconnection",
+          "d": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVW9aT1BqUDg1aWVVb0c5OFVnbk9BTWR2TnVsaFlZUURjejloLS1kekR5LTE1NXhCTmpNVFIzTlZpaWJULTNnamhhcVA3T0Z4b1F0bDFnYVNQeTJnRzk3R0RtRXdnRjh5bm45Ykl3T2djZUZMSUtSSUktWmdseWNWRjNRVmt0dm52dE5nRnVjRWJ6YjFZUDFjLXM0UlExY3lIcTFuWHBxNDRVRGZRZHR4M0FkNU1RTFlaUFhKWnFjMUw?oc=5"
         }
       ],
       "sec": [
@@ -18411,6 +18430,11 @@
     "53c2a6fa6304",
     "fd487665ae5e",
     "7802339b62b6",
-    "9625e9acba6e"
+    "9625e9acba6e",
+    "7d36350b2f01",
+    "0a444311ee82",
+    "dfc7505f6482",
+    "bbc26e6537b9",
+    "c72cb9998ba7"
   ]
 }
