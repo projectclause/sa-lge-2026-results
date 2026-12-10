@@ -124,7 +124,7 @@ feeds.each do |xml|
     t = CGI.unescapeHTML(it[%r{<title>(.*?)</title>}m, 1].to_s)
     src = CGI.unescapeHTML(it[%r{<source[^>]*>(.*?)</source>}m, 1].to_s).strip
     src = src.sub(/\s*\|.*\z/, "") # "Vodacom Soccer | News" -> "Vodacom Soccer"
-    h = t.sub(/ - [^-]+\z/, "").strip
+    h = t.sub(/ - [^-]+\z/, "").sub(/\ANews \| /, "").strip # Vodacom Soccer titles start "News | "
     next if h.empty? || src =~ SKIP_SRC || h =~ SKIP_HEAD
     d = (Time.parse(it[%r{<pubDate>(.*?)</pubDate>}m, 1]).utc rescue nil) or next
     next unless d.strftime("%F").between?(SEASON[:from], SEASON[:to])
