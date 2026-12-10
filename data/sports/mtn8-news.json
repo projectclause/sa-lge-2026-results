@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:41:17Z",
+  "updated": "2026-12-10T15:52:21Z",
   "competition": "MTN 8",
   "season": 2026,
   "note": "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
@@ -52,7 +52,8 @@
             "williams",
             "lungu",
             "mbuthuma",
-            "chaine"
+            "chaine",
+            "sibisi"
           ],
           "result": false,
           "by": null
@@ -187,7 +188,8 @@
             "williams",
             "cardoso",
             "ouaddou",
-            "lungu"
+            "lungu",
+            "sibisi"
           ],
           "result": true,
           "by": null
@@ -280,6 +282,14 @@
           "n": "Abdeslam Ouaddou",
           "club": "ORL",
           "role": "Coach",
+          "reports": 2
+        },
+        {
+          "k": "sibisi",
+          "n": "Nkosinathi Sibisi",
+          "club": "ORL",
+          "role": "Captain",
+          "img": "assets/sports/players/sibisi.jpg",
           "reports": 2
         },
         {
@@ -1442,7 +1452,8 @@
           ],
           "who": [
             "hotto",
-            "lungu"
+            "lungu",
+            "sibisi"
           ],
           "result": false,
           "by": null
@@ -1544,6 +1555,14 @@
           "club": "ORL",
           "role": "Player",
           "img": "assets/sports/players/ndaba.jpg",
+          "reports": 1
+        },
+        {
+          "k": "sibisi",
+          "n": "Nkosinathi Sibisi",
+          "club": "ORL",
+          "role": "Captain",
+          "img": "assets/sports/players/sibisi.jpg",
           "reports": 1
         }
       ],
@@ -3972,7 +3991,8 @@
             "maswanganyi",
             "lungu",
             "lwamba",
-            "poggenpoel"
+            "poggenpoel",
+            "sibisi"
           ],
           "result": true,
           "by": null
@@ -4045,7 +4065,8 @@
             "maswanganyi",
             "lwamba",
             "poggenpoel",
-            "ouaddou"
+            "ouaddou",
+            "sibisi"
           ],
           "result": true,
           "by": "Smiso Msomi"
@@ -4258,6 +4279,14 @@
           "reports": 2
         },
         {
+          "k": "sibisi",
+          "n": "Nkosinathi Sibisi",
+          "club": "ORL",
+          "role": "Captain",
+          "img": "assets/sports/players/sibisi.jpg",
+          "reports": 2
+        },
+        {
           "k": "benyoussef",
           "n": "Khalil Ben Youssef",
           "club": "DUR",
@@ -4448,7 +4477,7 @@
             "DUR"
           ],
           "who": [
-
+            "sibisi"
           ],
           "result": false
         },
@@ -4578,7 +4607,7 @@
             "ORL"
           ],
           "who": [
-
+            "sibisi"
           ],
           "result": false
         },
@@ -4625,6 +4654,14 @@
       ],
       "dek": "Reported by Vodacom Soccer, Cape Argus, EWN, Soccer Laduma and 5 more.",
       "people": [
+        {
+          "k": "sibisi",
+          "n": "Nkosinathi Sibisi",
+          "club": "ORL",
+          "role": "Captain",
+          "img": "assets/sports/players/sibisi.jpg",
+          "reports": 2
+        },
         {
           "k": "benyoussef",
           "n": "Khalil Ben Youssef",
@@ -5255,7 +5292,7 @@
             "DUR"
           ],
           "who": [
-
+            "sibisi"
           ],
           "result": false
         },
@@ -5325,7 +5362,14 @@
       ],
       "dek": "Reported by weekendargus.co.za, Vodacom Soccer, Durban City FC, eNCA.",
       "people": [
-
+        {
+          "k": "sibisi",
+          "n": "Nkosinathi Sibisi",
+          "club": "ORL",
+          "role": "Captain",
+          "img": "assets/sports/players/sibisi.jpg",
+          "reports": 1
+        }
       ],
       "voices": [
 
