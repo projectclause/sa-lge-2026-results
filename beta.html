@@ -405,7 +405,7 @@
       const ss = t.stories.slice().sort((a, b) => b.last.localeCompare(a.last) || b.n - a.n);
       const s = ss[0];
       const ppl = (t.people || []).map((p) => ({ ...p, rs: t.reports.filter((r) => (r.who || []).includes(p.k)).sort((a, b) => String(b.d).localeCompare(String(a.d))) })).filter((p) => p.rs.length || p.former);
-      ppl.sort((a, b) => (a.former ? 1 : 0) - (b.former ? 1 : 0) || String(b.rs[0] ? b.rs[0].d : "").localeCompare(String(a.rs[0] ? a.rs[0].d : "")) || b.rs.length - a.rs.length);
+      ppl.sort((a, b) => (b.pin ? 1 : 0) - (a.pin ? 1 : 0) || (a.former ? 1 : 0) - (b.former ? 1 : 0) || String(b.rs[0] ? b.rs[0].d : "").localeCompare(String(a.rs[0] ? a.rs[0].d : "")) || b.rs.length - a.rs.length);
       // a key aide (e.g. Mashaba's chief of staff) sits right after the person they work for
       ppl.filter((p) => p.after).reverse().forEach((p) => { const i = ppl.indexOf(p), j = ppl.findIndex((x) => x.k === p.after); if (j >= 0) { ppl.splice(i, 1); ppl.splice(ppl.findIndex((x) => x.k === p.after) + 1, 0, p); } });
       const max = Math.max(1, ...ppl.map((p) => p.rs.length));
@@ -468,7 +468,7 @@
       <div class="pad"><p class="clbl">Important people in this story</p><div class="players">${M.ppl.map((p, i) => `<button class="pl" data-p="${i}" aria-pressed="${i === (M.sel || 0)}">${ring(p, M.max, "", true)}<b>${esc(sur(p))}${mark(p, M.t.k)}</b><small>${esc(p.short || (p.role || "").split(" of ")[0])}</small></button>`).join("")}</div>
         <div class="slot" style="margin-top:10px">${M.ppl[M.sel || 0] ? pickP(M.ppl[M.sel || 0], M.max, M.t.k) : ""}</div></div>
       <div class="pad hr">${storyBox(M)}${M.watch ? `<div style="margin-top:12px">${watchBox(M)}</div>` : ""}</div>
-      <div class="pad hr"><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b>${vlog(v)}</button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>
+      ${M.t.k === "coalitions" && !M.vs.length ? "" : `<div class="pad hr"><p class="clbl">People covering this story</p>${M.vs.length ? `<div class="voices">${M.vs.map((v, i) => `<button class="vc" data-v2="${i}">${square(v)}<b>${esc(v.n.split(" ").slice(-1)[0])}</b>${vlog(v)}</button>`).join("")}</div><div class="vslot"></div>` : noVoices}</div>`}
       <a class="foot" href="${esc(M.t.url)}"><span>All ${M.t.stories.length} stories</span><span class="sar">See all the reporting <i aria-hidden="true">→</i></span></a></article>`;
 
     // B: story first, faces as a compact strip underneath, the latest voice quoted
@@ -521,7 +521,9 @@
       if (t.k !== "coalitions") return t;
       const ms = (D.mayors || []).filter((m) => m && m.n);
       const rx = Object.fromEntries(ms.map((m) => [m.k, new RegExp("\\b" + String(m.n).split(" ").slice(-1)[0].replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i")]));
-      return { ...t, people: ms.map((m) => ({ ...m, role: m.role || "Mayor" })), reports: t.reports.map((r) => ({ ...r, who: ms.filter((m) => rx[m.k].test(r.h || "")).map((m) => m.k) })) };
+      const zille = { k: "zille", n: "Helen Zille", party: "DA", role: "Joburg candidate", img: "assets/mayors/cape-town/helen-zille.jpg", pin: true }; // the user asked for Zille first on this card
+      rx.zille = /\bZille\b/i;
+      return { ...t, people: [zille, ...ms.map((m) => ({ ...m, role: m.role || "Mayor" }))], reports: t.reports.map((r) => ({ ...r, who: [zille, ...ms].filter((m) => rx[m.k].test(r.h || "")).map((m) => m.k) })) };
     };
     const list = D.trackers.map(coalT).map(model).sort((a, b) => b.s.last.localeCompare(a.s.last) || b.t.reports.filter((r) => r.d === D.today).length - a.t.reports.filter((r) => r.d === D.today).length)
       .sort((a, b) => ((a.t.end ? 1 : 0) + (a.t.k === "coalitions" ? 2 : 0)) - ((b.t.end ? 1 : 0) + (b.t.k === "coalitions" ? 2 : 0))); // Tshwane, then Coalitions Tracker, sit last
