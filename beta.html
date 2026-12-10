@@ -382,7 +382,7 @@
   </main>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
   <script src="js/people-rail.js?v=20261210fl"></script>
-  <script src="js/beta-data.js?v=20261210ut"></script>
+  <script src="js/beta-data.js?v=20261210uc"></script>
   <script src="js/beta-search.js?v=20261208b"></script>
   <script src="js/live.js?v=20261209b"></script>
   <script src="js/elected.js?v=20261127hl"></script>
@@ -527,7 +527,7 @@
     };
     const list = D.trackers.map(coalT).map(model).sort((a, b) => b.s.last.localeCompare(a.s.last) || b.t.reports.filter((r) => r.d === D.today).length - a.t.reports.filter((r) => r.d === D.today).length)
       .sort((a, b) => ((a.t.end ? 1 : 0) + (a.t.k === "coalitions" ? 2 : 0)) - ((b.t.end ? 1 : 0) + (b.t.k === "coalitions" ? 2 : 0))) // Tshwane, then Coalitions Tracker, sit last
-      .sort((a, b) => (b.t.top ? 1 : 0) - (a.t.top ? 1 : 0)); // a tracker marked top: true leads
+      .sort((a, b) => (+b.t.top || 0) - (+a.t.top || 0)); // pinned trackers lead, highest top first (UCT 2, ConCourt 1)
     list.forEach((m) => (Ms[m.t.k] = m));
     // One story, one preview: like a news aggregator that clusters coverage, the same story or report never appears on two cards.
     // A card whose newest story repeats one already shown on an earlier card leads with its next story instead,
