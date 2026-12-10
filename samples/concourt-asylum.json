@@ -1,0 +1,277 @@
+{
+ "page": {
+  "key": "concourt-asylum",
+  "title": "ConCourt asylum costs",
+  "peopleTitle": "Key players",
+  "info": "Preamble’s tracker gathers reporting on the Constitutional Court’s ruling in Lembore v Minister of Home Affairs, which set aside a personal costs order against two lawyers who represented six asylum seekers. It groups reports on the same event into one story, writes a short summary, and links back to every original article. None of these journalists write for Preamble."
+ },
+ "people": [
+  {
+   "k": "schreiber",
+   "n": "Leon Schreiber",
+   "role": "Home Affairs Minister; ordered to pay the lawyers’ appeal costs",
+   "short": "Minister",
+   "img": "assets/gnu/schreiber.webp",
+   "pin": true
+  },
+  {
+   "k": "mothibi",
+   "n": "Andy Mothibi",
+   "role": "National Director of Public Prosecutions; ordered to pay the lawyers’ appeal costs",
+   "short": "NDPP",
+   "img": "assets/faces/mothibi.png"
+  },
+  {
+   "k": "ngcukaitobi",
+   "n": "Tembeka Ngcukaitobi",
+   "role": "Acting Constitutional Court justice; wrote the unanimous judgment",
+   "short": "Acting Justice"
+  },
+  {
+   "k": "budlender",
+   "n": "Steven Budlender",
+   "role": "Acting Constitutional Court justice; read the judgment",
+   "short": "Acting Justice"
+  },
+  {
+   "k": "manamela",
+   "n": "Moribolla Andrew Manamela",
+   "role": "Attorney for the six asylum seekers",
+   "short": "Attorney"
+  },
+  {
+   "k": "vobi",
+   "n": "Sinethemba Isaac Vobi",
+   "role": "Advocate for the six asylum seekers",
+   "short": "Advocate"
+  },
+  {
+   "k": "maya",
+   "n": "Mandisa Maya",
+   "role": "Chief Justice; on the 10-judge bench",
+   "short": "Chief Justice",
+   "img": "assets/issues/mandisa-maya.webp"
+  }
+ ],
+ "voices": [
+  {
+   "k": "mogakane",
+   "n": "Tshwarelo eseng Mogakane",
+   "o": "Sunday World",
+   "role": "Journalist, Sunday World",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-09T17:45:00Z",
+   "arts": [
+    {
+     "h": "Concourt orders home affairs minister, NPA, to pay asylum seekers’ lawyers",
+     "src": "Sunday World",
+     "t": "2026-12-09T17:45:00Z",
+     "url": "https://sundayworld.co.za/news/concourt-orders-home-affairs-minister-npa-to-pay-asylum-seekers-lawyers/"
+    }
+   ]
+  },
+  {
+   "k": "mitchley",
+   "n": "Alex Mitchley",
+   "o": "News24",
+   "role": "Journalist, News24",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-09T14:00:00Z",
+   "arts": [
+    {
+     "h": "ConCourt overturns personal costs order against lawyers accused of using recycled affidavits",
+     "src": "News24",
+     "t": "2026-12-09T14:00:00Z",
+     "url": "https://www.news24.com/southafrica/crime-and-courts/concourt-overturns-personal-costs-order-against-lawyers-accused-of-using-recycled-affidavits-20261209/"
+    }
+   ]
+  },
+  {
+   "k": "mudzuli",
+   "n": "Kennedy Mudzuli",
+   "o": "Conviction",
+   "role": "Journalist, Conviction",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-09T13:22:00Z",
+   "img": "assets/journalists/kennedy-mudzuli.jpg",
+   "arts": [
+    {
+     "h": "Constitutional Court sets aside personal costs order against asylum lawyers",
+     "src": "Conviction",
+     "t": "2026-12-09T13:22:00Z",
+     "url": "https://www.conviction.co.za/personal-costs-order-against-lawyers/"
+    }
+   ]
+  },
+  {
+   "k": "mashishi",
+   "n": "Naledi Mashishi",
+   "o": "Daily Maverick",
+   "role": "Journalist, Daily Maverick",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-07-07T20:54:00Z",
+   "img": "assets/journalists/naledi-mashishi.jpg",
+   "arts": [
+    {
+     "h": "ConCourt affirms asylum seekers’ rights, declares parts of Refugees Act unconstitutional",
+     "src": "Daily Maverick",
+     "t": "2026-07-07T20:54:00Z",
+     "url": "https://www.dailymaverick.co.za/article/2026-07-07-concourt-affirms-asylum-seekers-rights-declares-parts-of-refugees-act-unconstitutional/"
+    }
+   ]
+  },
+  {
+   "k": "selane",
+   "n": "Enkosi Selane",
+   "o": "The Citizen",
+   "role": "Journalist, The Citizen",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-07-07T13:23:00Z",
+   "arts": [
+    {
+     "h": "ConCourt confirms asylum law unconstitutional over failure to consider merits of claims",
+     "src": "The Citizen",
+     "t": "2026-07-07T13:23:00Z",
+     "url": "https://www.citizen.co.za/news/concourt-confirms-asylum-law-unconstitutional-over-failure-to-consider-merits-of-claims/"
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "ruling",
+   "cat": "Ruling",
+   "h": "ConCourt sets aside a personal costs order against two asylum seekers’ lawyers and orders Schreiber and the NDPP to pay their appeal costs",
+   "dek": "A unanimous Constitutional Court found the lawyers’ right to a fair hearing was infringed because the Johannesburg High Court decided costs while their appeal was still pending, Sunday World and News24 report. The question of whether they should pay personally goes back to a different High Court panel.",
+   "brief": [
+    "Acting Justice Tembeka Ngcukaitobi wrote the judgment for all 10 judges and Acting Justice Steven Budlender read it, Sunday World reports",
+    "The Home Affairs Minister, the department’s director-general and the National Director of Public Prosecutions must pay the lawyers’ costs in the High Court, the Supreme Court of Appeal and the Constitutional Court, according to the court’s order",
+    "The court says its ruling deals only with procedure and does not clear attorney Moribolla Andrew Manamela and Advocate Sinethemba Isaac Vobi of the alleged misconduct, Sunday World reports",
+    "Sunday World says it is unclear how much the ruling will cost taxpayers"
+   ],
+   "r": [
+    "c1",
+    "c2",
+    "c8",
+    "c3"
+   ]
+  },
+  {
+   "id": "background",
+   "cat": "Background",
+   "h": "How six near-identical urgent applications in one week led to a “cottage industry” finding",
+   "dek": "The six asylum seekers’ applications were dismissed by the Johannesburg High Court on 8 February 2024. On 29 July 2024 it ordered their lawyers to pay costs from their own pockets and referred the judgment to the Legal Practice Council, the Justice Minister and the NDPP, the Constitutional Court’s judgment records.",
+   "brief": [
+    "The High Court found the affidavits were almost identical, down to the same grammatical errors, the judgment records",
+    "It said Manamela was involved in a “cottage industry” practice and that Vobi “couldn’t consciously go on as if nothing was amiss”, the judgment records",
+    "Sunday World notes the government faces a backlog of 161,000 asylum appeals"
+   ],
+   "r": [
+    "c3",
+    "c1"
+   ]
+  },
+  {
+   "id": "scalabrini",
+   "cat": "Earlier ruling",
+   "h": "In July the ConCourt struck down Refugees Act barriers and ordered Home Affairs to pay costs",
+   "dek": "In Scalabrini Centre v Minister of Home Affairs, the court confirmed that sections of the Refugees Act were unconstitutional and ordered the respondents to pay costs, Daily Maverick and The Citizen reported on 7 July.",
+   "brief": [
+    "Daily Maverick reports the court described the department’s litigation as “exceptionally poor”"
+   ],
+   "r": [
+    "c4",
+    "c5"
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "id": "c1",
+   "d": "2026-12-09",
+   "scope": "South Africa",
+   "src": "Sunday World",
+   "logo": "sundayworld",
+   "h": "Concourt orders home affairs minister, NPA, to pay asylum seekers’ lawyers",
+   "url": "https://sundayworld.co.za/news/concourt-orders-home-affairs-minister-npa-to-pay-asylum-seekers-lawyers/",
+   "who": [
+    "schreiber",
+    "mothibi",
+    "ngcukaitobi",
+    "budlender",
+    "manamela",
+    "vobi"
+   ],
+   "t": "2026-12-09T17:45:00Z"
+  },
+  {
+   "id": "c8",
+   "d": "2026-12-09",
+   "t": "2026-12-09T13:22:00Z",
+   "scope": "South Africa",
+   "src": "Conviction",
+   "h": "Constitutional Court sets aside personal costs order against asylum lawyers",
+   "url": "https://www.conviction.co.za/personal-costs-order-against-lawyers/",
+   "who": [
+    "ngcukaitobi",
+    "manamela",
+    "vobi"
+   ]
+  },
+  {
+   "id": "c2",
+   "d": "2026-12-09",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "ConCourt overturns personal costs order against lawyers accused of using recycled affidavits",
+   "url": "https://www.news24.com/southafrica/crime-and-courts/concourt-overturns-personal-costs-order-against-lawyers-accused-of-using-recycled-affidavits-20261209/",
+   "who": [],
+   "t": "2026-12-09T14:00:00Z"
+  },
+  {
+   "id": "c3",
+   "d": "2026-12-09",
+   "scope": "South Africa",
+   "src": "SAFLII",
+   "h": "Lembore and Others v Minister of Home Affairs and Others [2026] ZACC 45 (judgment)",
+   "url": "https://www3.saflii.org/za/cases/ZACC/2026/45.html",
+   "who": [
+    "schreiber",
+    "mothibi",
+    "ngcukaitobi",
+    "budlender",
+    "maya",
+    "manamela",
+    "vobi"
+   ],
+   "t": "2026-12-09T08:00:00Z"
+  },
+  {
+   "id": "c4",
+   "d": "2026-07-07",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "logo": "dailymaverick",
+   "h": "ConCourt affirms asylum seekers’ rights, declares parts of Refugees Act unconstitutional",
+   "url": "https://www.dailymaverick.co.za/article/2026-07-07-concourt-affirms-asylum-seekers-rights-declares-parts-of-refugees-act-unconstitutional/",
+   "who": []
+  },
+  {
+   "id": "c5",
+   "d": "2026-07-07",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "ConCourt confirms asylum law unconstitutional over failure to consider merits of claims",
+   "url": "https://www.citizen.co.za/news/concourt-confirms-asylum-law-unconstitutional-over-failure-to-consider-merits-of-claims/",
+   "who": []
+  }
+ ],
+ "updated": "2026-12-10"
+}

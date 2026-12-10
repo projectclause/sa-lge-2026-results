@@ -1,0 +1,130 @@
+{
+  "_about": "Topics written by a person (for the preview: written in the build session from the headlines below only). Each topic claims the headlines that contain one of its 'match' phrases. The hourly job never changes these; delete a topic here to let Claude or the rules handle it.",
+  "topics": [
+    {
+      "id": "final-sundowns-beat-pirates",
+      "lead": true,
+      "round": "Final",
+      "h": "Sundowns beat Pirates to win the MTN8",
+      "dek": "Mamelodi Sundowns ended their domestic cup drought by beating Orlando Pirates in the final in Durban, TimesLIVE reports, ending Pirates’ bid for a fifth MTN8 title in a row.",
+      "brief": [
+        "Sundowns won the final against Orlando Pirates (TimesLIVE)",
+        "Both line-ups were announced before kick-off in Durban (Magic 828)"
+      ],
+      "match": ["Sundowns end cup drought with MTN8 triumph", "line-ups announced for MTN8 final in Durban"]
+    },
+    {
+      "id": "final-durban-security",
+      "round": "Final",
+      "h": "Durban tightens security after threats to disrupt the final",
+      "dek": "Protesters threatened to disrupt the final at Moses Mabhida, and police say any criminality around the match will not be accepted. IOL reports a man was arrested over a threat.",
+      "brief": [
+        "Protesters threatened to disrupt Pirates vs Sundowns (Goal.com)",
+        "A man was arrested over a threat to disrupt the final (IOL)",
+        "Durban stepped up security amid protest concerns (IOL)",
+        "Provincial police structures warned against criminality around the cup (The Witness)"
+      ],
+      "match": ["Protesters threaten to disrupt Pirates vs Sundowns", "Man arrested over threat to disrupt MTN8", "Durban steps up security for MTN8 final", "Any criminality that compromises the MTN8 Cup"]
+    },
+    {
+      "id": "final-build-up",
+      "round": "Final",
+      "h": "Pirates chase a fifth straight MTN8 title against Sundowns",
+      "dek": "Before the final, Pirates were going for a fifth MTN8 title in a row and Sundowns for their first domestic cup in a while. Tickets sold out within hours.",
+      "brief": [
+        "Pirates were chasing a record fifth straight MTN8 title (SABC News)",
+        "Ouaddou gave an injury boost on Sihle Nduli (Goal.com)",
+        "Sundowns were expected to step up despite injuries (Goal.com)",
+        "Final tickets sold out in hours (Soccer Laduma)"
+      ],
+      "match": ["chasing record increasing fifth MTN8 title", "chairman sets sights on silverware ahead of MTN8", "expected to step up in MTN8 final", "Ouaddou on preparations for MTN8 final", "injury boost on Sihle Nduli", "Pirates, Sundowns eye MTN8 Cup glory", "MTN8 Final Preview & Prediction", "Wafa-Wafa showdown", "Five interesting facts to know about the MTN8 final", "MTN8 Cup Final: Opposition Analysis", "MTN8 final kick-off time, team news", "Three Pirates players to watch", "Three Sundowns players who could decide", "MTN8 Final Tickets Sold Out", "What motivates Downs in MTN8 final"]
+    },
+    {
+      "id": "final-venue",
+      "round": "Final",
+      "h": "Moses Mabhida to host a record 10th MTN8 final",
+      "dek": "The Pirates vs Sundowns final was set for Moses Mabhida Stadium in Durban, its 10th MTN8 final.",
+      "brief": [
+        "Moses Mabhida was confirmed as the venue (Soccer Laduma)",
+        "It is the stadium’s 10th MTN8 final (IOL)"
+      ],
+      "match": ["Venue Confirmed For Pirates v Sundowns MTN8 Final", "Venue for MTN8 final between Orlando Pirates", "Moses Mabhida Stadium set for 10th MTN8 final", "Moses Mabhida Stadium to host record 10th MTN8 final", "MTN8 Final venues"]
+    },
+    {
+      "id": "arrows-away-goals-confusion",
+      "round": "Semi-finals",
+      "h": "Arrows players celebrated, unaware they were out",
+      "dek": "After losing the second leg 3–2, some Golden Arrows players did not realise Sundowns had gone through on away goals. Coach Pitso Dladla says the permutations were discussed.",
+      "brief": [
+        "Arrows players were seen dancing amid the scoreline confusion (SuperSport)",
+        "Dladla admitted a player did not know the real score (Goal.com)",
+        "Dladla says the team did discuss the permutations (KickOff)",
+        "Dladla is confident the exit won’t derail Arrows (SABC Sport)"
+      ],
+      "match": ["Arrows Players Confused With MTN8 Permutations", "We did discuss permutations", "scoreline confusion has them dancing", "admits player confusion over Mamelodi Sundowns result", "Dladla confident MTN8 exit"]
+    },
+    {
+      "id": "sf-sundowns-beat-arrows",
+      "round": "Semi-finals",
+      "h": "Sundowns beat Arrows 3–2 and reach the final on away goals",
+      "dek": "Sundowns won the second leg 3–2 away at Golden Arrows, levelling the tie at 3–3 and going through on away goals to meet Orlando Pirates in the final.",
+      "brief": [
+        "Sundowns won 3–2 to book a final against Pirates (SABC News, IOL)",
+        "They went through on away goals (PSL.co.za)",
+        "Arrows’ defence was finally breached (FARPost)",
+        "Cardoso reacted after the win (Goal.com)"
+      ],
+      "match": ["Sundowns Survive Arrows Thriller", "beat Golden Arrows 3-2 to book MTN8 final", "beat Arrows 3-2 to set MTN8 final date", "Sundowns survive Arrows scare", "SUNDOWNS SURVIVE GOLDEN ARROWS", "Arrows’ defence finally breached", "Sundowns reach MTN8 final after dramatic fightback", "Official: Sundowns To Face Pirates In MTN8 Final", "Sundowns set up MTN8 final date with Pirates", "Stunning goal helps Sundowns set up MTN8 final", "Sundowns book MTN8 cup final spot", "Sundowns set up MTN8 final rematch", "Cardoso reacts after defeating Golden Arrows", "reach MTN8 final after thrilling Golden Arrows comeback", "Golden Arrows 2-3 Mamelodi Sundowns", "Cardoso: We Scored Four Goals", "Rasta: We want to compete with Pirates", "Dladla suffers MTN8 pain"]
+    },
+    {
+      "id": "sf-pirates-beat-sekhukhune",
+      "round": "Semi-finals",
+      "h": "Pirates beat Sekhukhune to reach a fifth straight MTN8 final",
+      "dek": "Orlando Pirates won the second leg 3–0 against Sekhukhune United to reach the final for a fifth season in a row. Yanela Mbuthuma was the standout.",
+      "brief": [
+        "Pirates won 3–0 against Sekhukhune (Goal.com)",
+        "It is their fifth successive MTN8 final (News24, SABC Sport)",
+        "Ouaddou singled out Yanela Mbuthuma (IOL, Goal.com)",
+        "Ouaddou praised Lungu’s impact and explained Mpho Padime’s late introduction (Vodacom Soccer)"
+      ],
+      "match": ["ease into fifth successive MTN8 final", "Mbuthuma masterclass", "Pirates cruise past Sekhukhune", "Seven takeaways as Pirates reach", "History makers Pirates rout Sekhukhune", "Pirates storm into MTN8 final", "Ouaddou hails Yanela Mbuthuma", "Bucs Through to MTN8 Final", "blow away Sekhukhune United", "Pirates reach another MTN 8 final", "march into fifth consecutive MTN8 final", "Orlando Pirates 3-0 Sekhukhune United", "singles out Yanela Mbuthuma", "message to Mpho Padime", "Ouaddou praises Lungu impact", "Mpho Padime's late introduction"]
+    },
+    {
+      "id": "sf-arrows-stun-sundowns",
+      "round": "Semi-finals",
+      "h": "Arrows stun Sundowns 1–0 in the first leg",
+      "dek": "Golden Arrows won the semi-final first leg 1–0 away at Mamelodi Sundowns in Tshwane to put one foot in the final. IOL credits Junior Dion.",
+      "brief": [
+        "Arrows beat Sundowns 1–0 in the first leg (SABC News)",
+        "Junior Dion stunned Sundowns (IOL)",
+        "Cardoso’s changes backfired, Soccer Laduma says",
+        "Dladla believes Arrows could have scored another (KickOff)"
+      ],
+      "match": ["Golden Arrows stun Mamelodi Sundowns to put one foot", "Sharp-shooting Arrows stun Sundowns", "Golden Arrows stun Sundowns to take MTN8", "Arrows upset Sundowns in Tshwane", "Golden Arrows beat Sundowns 1-0", "Toothless Sundowns fall to Arrows", "Cardoso's Changes Backfire", "Junior Dion stuns Mamelodi Sundowns", "Arrows stun Sundowns - Daily Sun", "Arrows stun Sundowns to put one foot in MTN8 final", "Stubborn Arrows edge Mamelodi Sundowns", "I believe we could've got another goal", "Downs Handed Defeat by Arrows", "Mamelodi Sundowns 0-1 Golden Arrows", "Arrows stun Downs to put one foot", "Sundowns left chasing MTN8 comeback", "on his side's MTN8 semi final victory"]
+    },
+    {
+      "id": "cardoso-after-first-leg",
+      "round": "Semi-finals",
+      "h": "Cardoso hits back after the first-leg defeat",
+      "dek": "Sundowns coach Miguel Cardoso blamed defensive lapses and a goalkeeper delay for the loss to Arrows, then defended his side against critics before the second leg.",
+      "brief": [
+        "Cardoso was irked by a goalkeeper delay and old defensive habits (News24)",
+        "He says it is time to learn from defensive lapses (Goal.com)",
+        "He hit back at critics ahead of the second leg (The Citizen)"
+      ],
+      "match": ["Cardoso irked by goalkeeper delay", "Cardoso rues defensive lapses", "Cardoso hits back at critics", "Cardoso defends MTN8 semi-final first-leg loss"]
+    },
+    {
+      "id": "qf-chiefs-shock-exit",
+      "round": "Quarter-finals",
+      "h": "Chiefs out of the MTN8 after a shock exit",
+      "dek": "Kaizer Chiefs went out of the MTN8 in the quarter-finals. KickOff reports dressing-room talks and fans blaming Mtasingwa and Ngcobo; Goal.com analysed a costly error against Golden Arrows.",
+      "brief": [
+        "Chiefs held dressing-room talks after the shock exit (KickOff)",
+        "Fans pointed fingers at Mtasingwa and Ngcobo (KickOff)",
+        "Goal.com analysed Chiefs’ costly error against Golden Arrows"
+      ],
+      "match": ["Dressing room talks at Chiefs after shock MTN8 exit", "Chiefs Fans Point Fingers at Mtasingwa and Ngcobo", "Kaizer Chiefs’ costly error against Golden Arrows analysed"]
+    }
+  ]
+}
