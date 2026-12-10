@@ -1,0 +1,310 @@
+{
+ "page": {
+  "key": "uct-gaza",
+  "title": "UCT Gaza ruling",
+  "peopleTitle": "Key players",
+  "info": "Preamble’s tracker gathers reporting on Mendelsohn v Council of the University of Cape Town, Professor Adam Mendelsohn’s court challenge to UCT Council’s 2024 Gaza resolutions. It groups reports on the same event into one story, writes a short summary, and links back to every original article. None of these journalists write for Preamble."
+ },
+ "people": [
+  {
+   "k": "mendelsohn",
+   "n": "Adam Mendelsohn",
+   "role": "UCT professor, director of the Kaplan Centre for Jewish Studies; brought the challenge",
+   "short": "Applicant",
+   "img": "assets/issues/adam-mendelsohn.webp",
+   "pin": true
+  },
+  {
+   "k": "arendse",
+   "n": "Norman Arendse",
+   "role": "Chair of UCT Council",
+   "short": "Council chair"
+  },
+  {
+   "k": "henney",
+   "n": "Robert Henney",
+   "role": "Western Cape High Court judge; wrote the majority judgment",
+   "short": "Judge"
+  },
+  {
+   "k": "sher",
+   "n": "Mark Sher",
+   "role": "Western Cape High Court judge; concurred with the majority",
+   "short": "Judge"
+  },
+  {
+   "k": "ndita",
+   "n": "Tandazwa Ndita",
+   "role": "Western Cape High Court judge; dissented",
+   "short": "Judge"
+  },
+  {
+   "k": "moshabela",
+   "n": "Mosa Moshabela",
+   "role": "UCT Vice-Chancellor",
+   "short": "Vice-Chancellor"
+  },
+  {
+   "k": "ngcukaitobi",
+   "n": "Tembeka Ngcukaitobi",
+   "role": "Counsel for UCT at the 2025 hearing",
+   "short": "UCT counsel"
+  },
+  {
+   "k": "fagan",
+   "n": "Eduard Fagan",
+   "role": "Counsel for Mendelsohn at the 2025 hearing",
+   "short": "Counsel"
+  }
+ ],
+ "voices": [
+  {
+   "k": "charles",
+   "n": "Marvin Charles",
+   "o": "News24",
+   "role": "Journalist, News24",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-10T08:53:00Z",
+   "arts": [
+    {
+     "h": "UCT wins court battle over Gaza resolutions as High Court dismisses professor’s challenge",
+     "src": "News24",
+     "t": "2026-12-10T08:53:00Z",
+     "url": "https://www.news24.com/southafrica/news/uct-wins-court-battle-over-gaza-resolutions-as-high-court-dismisses-professors-challenge-20261210/"
+    },
+    {
+     "h": "UCT ‘had no idea of potential loss’ when adopting Israel-Gaza resolutions, court told",
+     "src": "News24",
+     "t": "2025-10-23T08:00:00Z",
+     "url": "https://www.news24.com/southafrica/education/uct-had-no-idea-of-potential-loss-when-adopting-israel-gaza-resolutions-court-told-20251023-0831"
+    }
+   ]
+  },
+  {
+   "k": "jacobs",
+   "n": "Yasmine Jacobs",
+   "o": "IOL",
+   "role": "Journalist, IOL",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-10T11:29:00Z",
+   "arts": [
+    {
+     "h": "UCT wins court battle over Gaza resolutions after professor’s challenge dismissed",
+     "src": "IOL",
+     "t": "2026-12-10T11:29:00Z",
+     "url": "https://iol.co.za/news/south-africa/2026-12-10-uct-wins-court-battle-over-gaza-resolutions-after-professors-challenge-dismissed/"
+    }
+   ]
+  },
+  {
+   "k": "sboros",
+   "n": "Marika Sboros",
+   "o": "Daily Friend",
+   "role": "Writer, Daily Friend",
+   "scope": "South Africa",
+   "n7": 2,
+   "last": "2026-12-04T12:17:00Z",
+   "arts": [
+    {
+     "h": "Anticipated ruling next week on “Mendelsohn matter” a key moment for UCT",
+     "src": "Biznews",
+     "t": "2026-12-04T12:17:00Z",
+     "url": "https://www.biznews.com/rational-perspective/marika-sboros-anticipated-ruling-next-week-on-mendelsohn-matter-a-key-moment-for-uct"
+    },
+    {
+     "h": "Anticipated ruling next week on “Mendelsohn matter” a key moment for UCT",
+     "src": "Daily Friend",
+     "t": "2026-12-03T02:16:00Z",
+     "url": "https://dailyfriend.co.za/2026/12/03/anticipated-ruling-next-week-on-mendelsohn-matter-a-key-moment-for-uct/"
+    }
+   ]
+  },
+  {
+   "k": "dawjee",
+   "n": "Faizal Dawjee",
+   "o": "Mail & Guardian",
+   "role": "Opinion writer, Mail & Guardian",
+   "scope": "South Africa",
+   "n7": 0,
+   "last": "2026-11-24T12:03:00Z",
+   "arts": [
+    {
+     "h": "Why Judge Navsa Report cleared UCT council members over R200m donor fallout",
+     "src": "Mail & Guardian",
+     "t": "2026-11-24T12:03:00Z",
+     "url": "https://mg.co.za/thought-leader/2026-11-24-why-judge-navsa-report-cleared-uct-council-members-over-r200m-donor-fallout/"
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "ruling",
+   "cat": "Ruling",
+   "h": "Western Cape High Court dismisses Mendelsohn’s challenge to UCT’s Gaza resolutions in a 2-1 ruling",
+   "dek": "The court found the resolutions, including a ban on academic collaborations linked to the Israeli military, were lawful policy decisions and a justified limitation on academic freedom, News24 and IOL report. Each party pays its own costs.",
+   "brief": [
+    "Judge Robert Henney wrote the majority judgment and Judge Mark Sher concurred, UCT Council chair Norman Arendse says in a statement",
+    "The majority found Council’s decision was a policy decision, open to challenge only on legality, and that the applicant had not shown Council’s executive withheld donor information or misled it, according to UCT",
+    "UCT says it did not ask for costs against Mendelsohn and the court commended its conciliatory stance; UCT will make no further comment while it studies the judgment",
+    "Anadolu Agency reports the ruling internationally"
+   ],
+   "r": [
+    "u1",
+    "u2",
+    "u3",
+    "u4"
+   ]
+  },
+  {
+   "id": "dissent",
+   "cat": "Dissent",
+   "h": "Judge Ndita would have set aside both resolutions, finding councillors were not properly informed of the risk to donor funding",
+   "dek": "Dissenting, Judge Tandazwa Ndita found that councillors were not properly informed of the risk to donor funding, News24 reports. UCT says it respects the dissent and will study both judgments.",
+   "brief": [
+    "The matter was heard by Judges Henney, Ndita and Sher in October 2025, and judgment came more than a year later, News24 reports"
+   ],
+   "r": [
+    "u1",
+    "u3"
+   ]
+  },
+  {
+   "id": "background",
+   "cat": "Background",
+   "h": "The two Gaza resolutions: rejecting the IHRA antisemitism definition and barring ties with Israeli military-affiliated research groups",
+   "dek": "Mendelsohn lodged his review application on 22 August 2024, arguing Council failed to weigh financial and reputational risks before adopting the resolutions in June 2024, the Daily Friend reports. Opinion in the Mail & Guardian says a separate inquiry by retired Judge Mahomed Navsa cleared Council members of misconduct over the donor fallout.",
+   "brief": [
+    "One resolution rejects the International Holocaust Remembrance Alliance (IHRA) definition of antisemitism; the other bars UCT academics from ties with research groups affiliated with the Israeli military, the Daily Friend reports",
+    "In June 2026 Vice-Chancellor Mosa Moshabela told Parliament’s Higher Education Committee that immediate donor losses linked to the resolutions were about R250 million, the Daily Friend reports",
+    "At the 2025 hearing, Adv Tembeka Ngcukaitobi SC argued for UCT and Adv Eduard Fagan SC for Mendelsohn, the Daily Friend reports"
+   ],
+   "r": [
+    "u5",
+    "u6",
+    "u7",
+    "u8"
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "id": "u1",
+   "d": "2026-12-10",
+   "t": "2026-12-10T08:53:00Z",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "UCT wins court battle over Gaza resolutions as High Court dismisses professor’s challenge",
+   "url": "https://www.news24.com/southafrica/news/uct-wins-court-battle-over-gaza-resolutions-as-high-court-dismisses-professors-challenge-20261210/",
+   "who": [
+    "mendelsohn",
+    "henney",
+    "ndita",
+    "sher"
+   ]
+  },
+  {
+   "id": "u2",
+   "d": "2026-12-10",
+   "t": "2026-12-10T11:29:00Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "UCT wins court battle over Gaza resolutions after professor’s challenge dismissed",
+   "url": "https://iol.co.za/news/south-africa/2026-12-10-uct-wins-court-battle-over-gaza-resolutions-after-professors-challenge-dismissed/",
+   "who": [
+    "mendelsohn"
+   ]
+  },
+  {
+   "id": "u3",
+   "d": "2026-12-10",
+   "t": "2026-12-10T11:23:00Z",
+   "scope": "South Africa",
+   "src": "UCT News",
+   "h": "UCT notes court ruling on Gaza resolutions (statement by Council chair Norman Arendse)",
+   "url": "https://www.news.uct.ac.za/article/-2026-12-10-uct-notes-court-ruling-on-gaza-resolutions",
+   "who": [
+    "arendse",
+    "mendelsohn",
+    "henney",
+    "sher",
+    "ndita"
+   ]
+  },
+  {
+   "id": "u4",
+   "d": "2026-12-10",
+   "t": "2026-12-10T09:59:00Z",
+   "scope": "International",
+   "src": "Anadolu Agency",
+   "h": "South African court upholds UCT’s Israeli military-linked boycott (in Turkish, via Haberler)",
+   "url": "https://www.haberler.com/guncel/guney-afrika-mahkemesi-uct-nin-israil-ordusuyla-20511616-haberi/",
+   "who": [
+    "mendelsohn"
+   ]
+  },
+  {
+   "id": "u5",
+   "d": "2026-12-04",
+   "t": "2026-12-04T12:17:00Z",
+   "scope": "South Africa",
+   "src": "Biznews",
+   "logo": "biznews",
+   "h": "Anticipated ruling next week on “Mendelsohn matter” a key moment for UCT",
+   "url": "https://www.biznews.com/rational-perspective/marika-sboros-anticipated-ruling-next-week-on-mendelsohn-matter-a-key-moment-for-uct",
+   "who": [
+    "mendelsohn",
+    "arendse",
+    "moshabela"
+   ]
+  },
+  {
+   "id": "u6",
+   "d": "2026-12-03",
+   "t": "2026-12-03T02:16:00Z",
+   "scope": "South Africa",
+   "src": "Daily Friend",
+   "h": "Anticipated ruling next week on “Mendelsohn matter” a key moment for UCT",
+   "url": "https://dailyfriend.co.za/2026/12/03/anticipated-ruling-next-week-on-mendelsohn-matter-a-key-moment-for-uct/",
+   "who": [
+    "mendelsohn",
+    "arendse",
+    "moshabela",
+    "ngcukaitobi",
+    "fagan"
+   ]
+  },
+  {
+   "id": "u7",
+   "d": "2026-11-24",
+   "t": "2026-11-24T12:03:00Z",
+   "scope": "South Africa",
+   "src": "Mail & Guardian",
+   "logo": "mailguardian",
+   "h": "Why Judge Navsa Report cleared UCT council members over R200m donor fallout (opinion)",
+   "url": "https://mg.co.za/thought-leader/2026-11-24-why-judge-navsa-report-cleared-uct-council-members-over-r200m-donor-fallout/",
+   "who": [
+    "arendse",
+    "mendelsohn"
+   ]
+  },
+  {
+   "id": "u8",
+   "d": "2025-10-23",
+   "t": "2025-10-23T08:00:00Z",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "UCT ‘had no idea of potential loss’ when adopting Israel-Gaza resolutions, court told",
+   "url": "https://www.news24.com/southafrica/education/uct-had-no-idea-of-potential-loss-when-adopting-israel-gaza-resolutions-court-told-20251023-0831",
+   "who": [
+    "mendelsohn"
+   ]
+  }
+ ],
+ "updated": "2026-12-10"
+}
