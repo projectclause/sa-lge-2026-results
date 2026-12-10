@@ -516,8 +516,15 @@
     HomeSearch(D);
     const cols = document.getElementById("cols");
     const Ms = {};
-    const list = D.trackers.filter((t) => t.k !== "coalitions").map(model).sort((a, b) => b.s.last.localeCompare(a.s.last) || b.t.reports.filter((r) => r.d === D.today).length - a.t.reports.filter((r) => r.d === D.today).length)
-      .sort((a, b) => (a.t.end ? 1 : 0) - (b.t.end ? 1 : 0)); // cards marked end (Tshwane) sit last
+    // Coalitions card: its key players are the metro mayors, each linked to the coalition reports that name them
+    const coalT = (t) => {
+      if (t.k !== "coalitions") return t;
+      const ms = (D.mayors || []).filter((m) => m && m.n);
+      const rx = Object.fromEntries(ms.map((m) => [m.k, new RegExp("\\b" + String(m.n).split(" ").slice(-1)[0].replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i")]));
+      return { ...t, people: ms.map((m) => ({ ...m, role: m.role || "Mayor" })), reports: t.reports.map((r) => ({ ...r, who: ms.filter((m) => rx[m.k].test(r.h || "")).map((m) => m.k) })) };
+    };
+    const list = D.trackers.map(coalT).map(model).sort((a, b) => b.s.last.localeCompare(a.s.last) || b.t.reports.filter((r) => r.d === D.today).length - a.t.reports.filter((r) => r.d === D.today).length)
+      .sort((a, b) => ((a.t.end ? 1 : 0) + (a.t.k === "coalitions" ? 2 : 0)) - ((b.t.end ? 1 : 0) + (b.t.k === "coalitions" ? 2 : 0))); // Tshwane, then Coalitions Tracker, sit last
     list.forEach((m) => (Ms[m.t.k] = m));
     // One story, one preview: like a news aggregator that clusters coverage, the same story or report never appears on two cards.
     // A card whose newest story repeats one already shown on an earlier card leads with its next story instead,
