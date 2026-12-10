@@ -1,6 +1,6 @@
 {
   "note": "Mayors Tracker (preview): reports on the eight metro mayors. Headlines are each outlet’s own; summaries Preamble’s.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "mayors": [
     {
       "k": "jhb",
@@ -3241,6 +3241,57 @@
       "who": [
         "nma"
       ]
+    },
+    {
+      "id": "m240",
+      "d": "2026-12-10",
+      "t": "2026-12-10T03:07:40Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Mashaba appoints three ANC councillors to Johannesburg mayoral committee",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRzNJUXZmZWVPNGVXaURDUnRkck5YUWFwZTc3VlNPSG92bDlFSkEtVVBSRjJlMzFYMkFGbl9zSHktMU1pUXNSMFJPaDZjSmw2NkdNYmpyb3FuNVRWNkpUdG9JMEJ2TVo2UWVzajVyV1RmY3pBbXdhaVNDb2FXUmd0ekc5S2pGa0JwQlp0dXEyREtUMmlJc3dOa0pCZDNnTGE0NUJfYU9aYW5rb2ZOdHJGcVRBa0puT1FpdlMzU1Jta05CX1E?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m241",
+      "d": "2026-12-10",
+      "t": "2026-12-10T04:36:46Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Joburg workers to miss December bonuses as City faces cash crisis",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbllxZXJ3Uko2eHZOdW4zQTdRTkcxMlNCck1VNno1S3R4V3R6cFdfMGVKS0RTbUZxRnFrN3d6UWlRaE9BUW5MQUJEdmxTQVRfUzdWekVQUVdZR3J5Y3pLNnRRbUJuSzdFYkVCZTI3Vld1THFoVGp2OFQ2SnBfd0UxUXlCU3ZVaF9SNFhrUWhtY2IxckZySkhxNkNqc2JSUXI4c214SkpyLWtDZTAtTEE?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m242",
+      "d": "2026-12-09",
+      "t": "2026-12-09T21:17:34Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Operation Buya Mthetho: Mashaba says Joburg targeting R200 million in outstanding debt",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbldjVldfV3lxZVZBWEFfUDJTSERBWUJtdHJJU1RGQjJLYWpMMXhPQ0RHeWk4N0JNWS1LOS1NeWh5a29IQV9fNFhTVDFuY2VLWmNSVDhTODJCVkg4RGtoSzdHMENtSmZ6YUFfVzR2Ny13a2dXaGFpazd4bUM5Ty1FS19XYzZORDQ3dF9SZmViX0dtRnVRejZYNFNBNEp0bTNLYmZFTllqXzZyTUVX?oc=5",
+      "who": [
+        "jhb"
+      ]
+    },
+    {
+      "id": "m243",
+      "d": "2026-12-10",
+      "t": "2026-12-10T06:02:04Z",
+      "scope": "South Africa",
+      "src": "Inside Politic",
+      "h": "Joburg needs political will to deliver existing plans, civic group says",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk81UEtid3JEaldVTEczQ1ptVG9IUkxFRG5NSHRBcnJDZkQ4ZDRHOFF6Q0hlUTlKd21wOVpDQUxPU2ctM0RXR2c5aUpPVTNZV3Q0emRZT2pCelRZN0NCUUpVQngwMVFKdTBuS0s5cWV1eExlUWpJX0lWVU4yUk02QWtZMTBscm1XTEVlVU1pRHR0Yy1ta1QxSjcxN0R6c1Rx?oc=5",
+      "who": [
+        "jhb"
+      ]
     }
   ],
   "stories": [
@@ -3250,6 +3301,7 @@
       "h": "Mashaba unveils a 100-day plan, cuts 71 political posts and says Joburg has eight days of cash",
       "dek": "Johannesburg mayor Herman Mashaba has cut 71 political posts in his and his MMCs’ offices, KAYA 959 and News24 report, and wants residents to pay R100 million a week, MyBroadband reports, as Businessfront reports the city has only eight days of cash.",
       "brief": [
+        "IOL reports he has appointed three ANC councillors to his mayoral committee and that city workers will miss December bonuses as Joburg faces a cash crisis; EWN reports Operation Buya Mthetho targets R200 million in outstanding debt",
         "The National and Inside Politics report Mashaba vowed a crackdown on Joburg’s R78bn municipal debt, starting with electricity defaulters",
         "IOL reports he moved to scrap free water for residents who can afford to pay",
         "EWN reports the EFF says he will be judged on delivery, not promises, and The National that unions raised red flags over the job cuts",
@@ -3265,6 +3317,10 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m240",
+        "m241",
+        "m242",
+        "m243",
         "m221",
         "m222",
         "m223",
