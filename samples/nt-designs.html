@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="../">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>News Tracker designs</title>
+  <link rel="stylesheet" href="css/style.css?v=20261209ny">
+  <style>
+    :root { --ink: #111; --mute: #6b6b6b; --line: #e6e4df; --paper: #fbfaf7; --red: #c0272d; --hl: 'Cooper Hewitt', var(--font); }
+    body { background: #fff; color: var(--ink); margin: 0; }
+    .dz-pick { display: flex; gap: 6px; justify-content: center; padding: 10px 16px; background: #111; position: sticky; top: 0; z-index: 9; }
+    .dz-pick a { color: #fff; font: 600 13px/1 var(--font); padding: 8px 12px; border-radius: 999px; text-decoration: none; border: 1px solid #444; }
+    .dz-pick a[aria-current] { background: #fff; color: #111; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px 60px; }
+    img { display: block; }
+    .face { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; background: #eee; border: 2px solid #fff; }
+    .logo { height: 16px; width: auto; max-width: 90px; object-fit: contain; }
+    .logo-t { font: 700 11px/1 var(--font); letter-spacing: .04em; text-transform: uppercase; color: var(--ink); }
+    a { color: inherit; }
+    .ago { color: var(--mute); font-size: 12px; }
+
+    /* ===== A: Front page ===== */
+    .A .kick { display: flex; align-items: center; gap: 8px; font: 700 11px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; padding: 22px 0 14px; border-bottom: 1px solid var(--ink); }
+    .A .kick .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--red); animation: pulse 1.6s infinite; }
+    @keyframes pulse { 50% { opacity: .25; } }
+    .A .kick .upd { margin-left: auto; color: var(--mute); letter-spacing: .04em; font-weight: 600; }
+    .A .lead { display: grid; gap: 28px; padding: 26px 0 30px; border-bottom: 1px solid var(--line); }
+    @media (min-width: 900px) { .A .lead { grid-template-columns: 1.5fr 1fr; } }
+    .A .cat { color: var(--red); font: 700 12px/1 var(--font); letter-spacing: .08em; text-transform: uppercase; }
+    .A h1 { font: 600 clamp(28px, 6.4vw, 48px)/1.06 var(--hl); margin: 10px 0 14px; letter-spacing: -.01em; }
+    .A .dek { font-size: 17px; line-height: 1.5; color: #333; margin: 0 0 16px; }
+    .A .faces { display: flex; align-items: center; }
+    .A .faces img { margin-right: -10px; }
+    .A .faces span { margin-left: 18px; font-size: 13px; color: var(--mute); }
+    .A .brief { list-style: none; margin: 0; padding: 0; }
+    .A .brief li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.45; }
+    .A .brief li:first-child { border-top: 0; padding-top: 0; }
+    .A .brief b { font: 700 11px/1 var(--font); letter-spacing: .1em; text-transform: uppercase; display: block; margin-bottom: 8px; color: var(--mute); }
+    .A .nums { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--line); }
+    .A .nums div { padding: 18px 0; text-align: center; border-left: 1px solid var(--line); }
+    .A .nums div:first-child { border-left: 0; }
+    .A .nums b { display: block; font: 600 30px/1 var(--hl); }
+    .A .nums span { font-size: 11px; color: var(--mute); text-transform: uppercase; letter-spacing: .08em; }
+    .A h2 { font: 700 12px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; margin: 34px 0 6px; padding-bottom: 10px; border-bottom: 2px solid var(--ink); }
+    .A .cols { display: grid; gap: 0 40px; }
+    @media (min-width: 900px) { .A .cols { grid-template-columns: 1.5fr 1fr; } }
+    .A .story { display: grid; grid-template-columns: 34px 1fr; padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .A .story .n { font: 600 22px/1 var(--hl); color: #c9c6be; }
+    .A .story h3 { font: 600 20px/1.2 var(--hl); margin: 6px 0 6px; }
+    .A .story p { margin: 0; font-size: 14px; color: #444; line-height: 1.45; }
+    .A .row { display: flex; gap: 12px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--line); }
+    .A .row .lg { width: 76px; flex: none; }
+    .A .row p { margin: 0; font-size: 14px; line-height: 1.35; flex: 1; }
+    .A .vrow { display: flex; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); }
+    .A .vrow img.face { filter: grayscale(1); }
+    .A .vrow div { flex: 1; font-size: 14px; }
+    .A .vrow small { display: block; color: var(--mute); font-size: 12px; }
+
+    /* ===== B: Timeline ===== */
+    .B { background: var(--paper); }
+    .B .hd { padding: 26px 0 8px; }
+    .B .hd small { font: 700 11px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
+    .B .hd h1 { font: 600 clamp(30px, 7vw, 52px)/1 var(--hl); margin: 10px 0 10px; }
+    .B .hd p { margin: 0; color: #444; font-size: 15px; max-width: 640px; }
+    .B .bars { display: flex; align-items: flex-end; gap: 6px; height: 74px; margin: 22px 0 4px; padding-bottom: 2px; border-bottom: 1px solid #cfccc4; }
+    .B .bars i { flex: 1; background: #d9d6ce; border-radius: 4px 4px 0 0; min-height: 3px; position: relative; }
+    .B .bars i.on { background: var(--ink); }
+    .B .bars-l { display: flex; justify-content: space-between; font-size: 11px; color: var(--mute); }
+    .B .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 18px 0 6px; }
+    .B .chips button { flex: none; border: 1px solid #cfccc4; background: #fff; border-radius: 999px; padding: 8px 14px; font: 600 13px/1 var(--font); cursor: pointer; display: flex; gap: 7px; align-items: center; }
+    .B .chips button i { width: 8px; height: 8px; border-radius: 50%; }
+    .B .chips button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .B .grid { display: grid; gap: 28px; }
+    @media (min-width: 900px) { .B .grid { grid-template-columns: 1.6fr 1fr; } }
+    .B .day { font: 700 12px/1 var(--font); letter-spacing: .1em; text-transform: uppercase; margin: 26px 0 8px; }
+    .B .tl { position: relative; padding-left: 26px; }
+    .B .tl::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: #dcd9d1; }
+    .B .ev { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 14px 12px; margin-bottom: 12px; }
+    .B .ev::before { content: ""; position: absolute; left: -24px; top: 18px; width: 12px; height: 12px; border-radius: 50%; background: var(--c, #111); border: 3px solid var(--paper); }
+    .B .ev .top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+    .B .ev .tm { font: 700 13px/1 var(--font); }
+    .B .ev .tag { margin-left: auto; font: 700 10px/1 var(--font); letter-spacing: .08em; text-transform: uppercase; color: var(--c); }
+    .B .ev h3 { font: 600 17px/1.25 var(--hl); margin: 0 0 10px; }
+    .B .ev .who { display: flex; }
+    .B .ev .who img { width: 28px; height: 28px; margin-right: -7px; }
+    .B .side h2 { font: 700 12px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; margin: 26px 0 12px; }
+    .B .sc { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin-bottom: 10px; border-left: 4px solid var(--c); }
+    .B .sc b { font: 700 10px/1 var(--font); letter-spacing: .08em; text-transform: uppercase; color: var(--c); }
+    .B .sc p { font: 600 15px/1.3 var(--hl); margin: 6px 0 4px; }
+    .B .sc small { color: var(--mute); font-size: 12px; }
+    .B .people { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .B .people div { text-align: center; font-size: 11px; line-height: 1.2; }
+    .B .people img { width: 56px; height: 56px; margin: 0 auto 6px; border-radius: 50%; object-fit: cover; }
+
+    /* ===== C: Dashboard ===== */
+    .C { background: linear-gradient(160deg, #eef8ff 0%, #f4fbf2 45%, #f6f5ff 100%); min-height: 100vh; }
+    .C .glass { background: rgba(255,255,255,.62); backdrop-filter: blur(18px) saturate(1.6); -webkit-backdrop-filter: blur(18px) saturate(1.6); border: 1px solid rgba(255,255,255,.9); box-shadow: 0 1px 0 rgba(255,255,255,.8) inset, 0 8px 28px rgba(20,40,80,.08); border-radius: 22px; }
+    .C .hero { margin-top: 18px; padding: 20px; }
+    .C .hero small { display: inline-flex; gap: 6px; align-items: center; font: 700 11px/1 var(--font); letter-spacing: .1em; text-transform: uppercase; background: #111; color: #fff; padding: 6px 10px; border-radius: 999px; }
+    .C .hero small i { width: 7px; height: 7px; border-radius: 50%; background: #39ff14; animation: pulse 1.6s infinite; }
+    .C .hero h1 { font: 600 clamp(26px, 6vw, 42px)/1.05 var(--hl); margin: 14px 0 8px; }
+    .C .hero p { margin: 0; color: #3c4450; font-size: 15px; line-height: 1.5; }
+    .C .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 12px; }
+    @media (min-width: 900px) { .C .tiles { grid-template-columns: repeat(4, 1fr); } }
+    .C .tile { padding: 16px; }
+    .C .tile span { font-size: 12px; color: #55606e; font-weight: 600; }
+    .C .tile b { display: block; font: 600 36px/1.05 var(--hl); margin: 6px 0 2px; }
+    .C .tile small { font-size: 12px; color: #55606e; }
+    .C h2 { font: 700 13px/1 var(--font); letter-spacing: .02em; margin: 26px 4px 10px; display: flex; justify-content: space-between; }
+    .C h2 a { font-weight: 600; color: #1b6fd1; text-decoration: none; }
+    .C .car { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
+    .C .pc { flex: none; width: 128px; padding: 14px 10px; text-align: center; }
+    .C .pc img { width: 68px; height: 68px; border-radius: 50%; object-fit: cover; margin: 0 auto 8px; border: 3px solid #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+    .C .pc b { font-size: 13px; display: block; line-height: 1.2; }
+    .C .pc small { font-size: 11px; color: #55606e; }
+    .C .two { display: grid; gap: 12px; }
+    @media (min-width: 900px) { .C .two { grid-template-columns: 1.5fr 1fr; } }
+    .C .sto { padding: 16px; margin-bottom: 10px; }
+    .C .sto .cat { font: 700 11px/1 var(--font); color: #1b6fd1; letter-spacing: .04em; }
+    .C .sto h3 { font: 600 18px/1.22 var(--hl); margin: 8px 0 12px; }
+    .C .sto .meter { height: 6px; border-radius: 99px; background: rgba(0,0,0,.06); overflow: hidden; margin-bottom: 10px; }
+    .C .sto .meter i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #39ff14, #38bdf8); }
+    .C .sto .ft { display: flex; align-items: center; gap: 10px; font-size: 12px; color: #55606e; }
+    .C .sto .ft .lg { display: flex; gap: 8px; align-items: center; margin-left: auto; }
+    .C .sto .ft .logo { height: 13px; }
+    .C .vc { display: flex; gap: 12px; align-items: center; padding: 12px 14px; margin-bottom: 8px; }
+    .C .vc img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; filter: grayscale(1); }
+    .C .vc div { flex: 1; font-size: 13px; line-height: 1.3; }
+    .C .vc small { color: #55606e; display: block; }
+    .C .vc img.logo { width: auto; height: 14px; border-radius: 0; filter: none; margin-bottom: 6px; }
+    main a { text-decoration: none; }
+    .C .spark { width: 100%; height: 60px; }
+  </style>
+</head>
+<body>
+  <nav class="dz-pick"><a href="samples/nt-designs.html?d=a">A · Front page</a><a href="samples/nt-designs.html?d=b">B · Timeline</a><a href="samples/nt-designs.html?d=c">C · Dashboard</a></nav>
+  <main id="app"></main>
+<script>
+(async () => {
+  const d0 = (new URLSearchParams(location.search).get("d") || "a").toLowerCase();
+  document.querySelectorAll(".dz-pick a").forEach(a => { if (a.href.endsWith("d=" + d0)) a.setAttribute("aria-current", "page"); });
+  const D = await (await fetch("data/issues/uct-gaza.json")).json();
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const R = Object.fromEntries(D.reports.map(r => [r.id, r]));
+  const P = Object.fromEntries(D.people.map(p => [p.k, p]));
+  const reps = D.reports.slice().sort((a, b) => b.t.localeCompare(a.t));
+  const outlets = [...new Set(D.reports.map(r => r.src))];
+  const intl = D.reports.filter(r => r.scope !== "South Africa").length;
+  const tm = t => new Date(t).toLocaleTimeString("en-ZA", { hour: "2-digit", minute: "2-digit", timeZone: "Africa/Johannesburg" });
+  const dy = t => new Date(t).toLocaleDateString("en-ZA", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Africa/Johannesburg" });
+  const ago = t => { const m = Math.round((Date.now() - new Date(t)) / 6e4); return m < 60 ? m + "m ago" : m < 1440 ? Math.round(m / 60) + "h ago" : Math.round(m / 1440) + "d ago"; };
+  const logo = r => r.logo ? `<img class="logo" src="assets/logos-sm/${r.logo}.png" alt="${esc(r.src)}">` : `<span class="logo-t">${esc(r.src)}</span>`;
+  const face = (k, cls = "face") => { const p = P[k]; return p && p.img ? `<img class="${cls}" src="${p.img}" alt="${esc(p.n)}" title="${esc(p.n)}">` : ""; };
+  const whoOf = s => [...new Set(s.r.flatMap(id => (R[id] || {}).who || []))];
+  const last = reps[0].t;
+  const CAT = { Ruling: "#111111", Dissent: "#c0272d", Background: "#8a8579" };
+  const lead = D.stories[0];
+  const app = document.getElementById("app");
+
+  if (d0 === "a") {
+    app.className = "A";
+    app.innerHTML = `<div class="wrap">
+      <div class="kick"><i class="dot"></i>Tracker · ${esc(D.page.title)}<span class="upd">Updated ${tm(last)}</span></div>
+      <section class="lead"><div>
+        <span class="cat">${esc(lead.cat)} · ${lead.r.length} reports</span>
+        <h1>${esc(lead.h)}</h1><p class="dek">${esc(lead.dek)}</p>
+        <div class="faces">${whoOf(lead).map(k => face(k)).join("")}<span>${whoOf(lead).length} people in this story</span></div>
+      </div><ul class="brief"><li><b>What we know</b>${esc(lead.brief[0])}</li>${lead.brief.slice(1, 4).map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>
+      <div class="nums"><div><b>${D.reports.length}</b><span>Reports</span></div><div><b>${outlets.length}</b><span>Outlets</span></div><div><b>${intl}</b><span>Abroad</span></div><div><b>${D.voices.length}</b><span>Journalists</span></div></div>
+      <div class="cols"><div><h2>The stories</h2>${D.stories.map((s, i) => `<article class="story"><span class="n">${i + 1}</span><div><span class="cat" style="color:${CAT[s.cat]}">${esc(s.cat)}</span><h3>${esc(s.h)}</h3><p>${esc(s.dek)}</p></div></article>`).join("")}</div>
+      <div><h2>Latest coverage</h2>${reps.map(r => `<a class="row" href="${r.url}" target="_blank" rel="noopener"><span class="lg">${logo(r)}</span><p>${esc(r.h)}</p><span class="ago">${ago(r.t)}</span></a>`).join("")}
+      <h2>Who’s reporting</h2>${D.voices.map(v => `<div class="vrow"><img class="face" src="${v.img}" alt=""><div>${esc(v.n)}<small>${esc(v.o)}</small></div><span class="ago">${ago(v.last)}</span></div>`).join("")}</div></div>
+    </div>`;
+  }
+
+  if (d0 === "b") {
+    app.className = "B";
+    const days = [...new Set(reps.map(r => r.t.slice(0, 10)))];
+    const sOf = id => D.stories.find(s => s.r.includes(id)) || {};
+    // last 14 days bar chart
+    const end = new Date(last); const bars = [];
+    for (let i = 13; i >= 0; i--) { const k = new Date(end - i * 864e5).toISOString().slice(0, 10); bars.push([k, D.reports.filter(r => r.t.startsWith(k)).length]); }
+    const mx = Math.max(...bars.map(b => b[1]));
+    app.innerHTML = `<div class="wrap">
+      <header class="hd"><small>News tracker · updated ${tm(last)}</small><h1>${esc(D.page.title)}</h1><p>${esc(lead.dek)}</p>
+      <div class="bars" role="img" aria-label="Reports per day, last 14 days">${bars.map(([k, n]) => `<i class="${n ? "on" : ""}" style="height:${n ? Math.max(8, n / mx * 100) : 4}%" title="${k}: ${n} reports"></i>`).join("")}</div>
+      <div class="bars-l"><span>14 days ago</span><span>Today · ${D.reports.filter(r => r.t.startsWith(last.slice(0, 10))).length} reports</span></div></header>
+      <div class="chips"><button aria-pressed="true" data-c="">All · ${D.reports.length}</button>${D.stories.map(s => `<button aria-pressed="false" data-c="${s.id}"><i style="background:${CAT[s.cat]}"></i>${esc(s.cat)} · ${s.r.length}</button>`).join("")}</div>
+      <div class="grid"><div id="tl">${days.map(k => `<div class="dgrp"><div class="day">${dy(k + "T12:00:00Z")}</div><div class="tl">${reps.filter(r => r.t.startsWith(k)).map(r => { const s = sOf(r.id); return `<article class="ev" data-s="${s.id}" style="--c:${CAT[s.cat]}"><div class="top"><span class="tm">${tm(r.t)}</span>${logo(r)}<span class="tag">${esc(s.cat)}</span></div><h3><a href="${r.url}" target="_blank" rel="noopener">${esc(r.h)}</a></h3><div class="who">${(r.who || []).map(k => face(k)).join("")}</div></article>`; }).join("")}</div></div>`).join("")}</div>
+      <aside class="side"><h2>The stories</h2>${D.stories.map(s => `<div class="sc" style="--c:${CAT[s.cat]}"><b>${esc(s.cat)}</b><p>${esc(s.h)}</p><small>${s.r.length} reports</small></div>`).join("")}
+      <h2>Key players</h2><div class="people">${D.people.map(p => `<div>${face(p.k)}${esc(p.n)}</div>`).join("")}</div></aside></div>
+    </div>`;
+    app.querySelectorAll(".chips button").forEach(b => b.onclick = () => {
+      app.querySelectorAll(".chips button").forEach(x => x.setAttribute("aria-pressed", x === b));
+      app.querySelectorAll(".ev").forEach(e => e.hidden = b.dataset.c && e.dataset.s !== b.dataset.c);
+      app.querySelectorAll(".dgrp").forEach(g => g.hidden = !g.querySelector(".ev:not([hidden])"));
+    });
+  }
+
+  if (d0 === "c") {
+    app.className = "C";
+    const mxr = Math.max(...D.stories.map(s => s.r.length));
+    app.innerHTML = `<div class="wrap">
+      <section class="glass hero"><small><i></i>Live · ${ago(last)}</small><h1>${esc(D.page.title)}</h1><p>${esc(lead.h)}</p></section>
+      <div class="tiles"><div class="glass tile"><span>Reports</span><b>${D.reports.length}</b><small>${D.reports.filter(r => r.t.startsWith(last.slice(0, 10))).length} today</small></div><div class="glass tile"><span>Outlets</span><b>${outlets.length}</b><small>${outlets.slice(0, 2).join(", ")}…</small></div><div class="glass tile"><span>International</span><b>${intl}</b><small>${D.reports.filter(r => r.scope !== "South Africa").map(r => r.src).join(", ") || "—"}</small></div><div class="glass tile"><span>Journalists</span><b>${D.voices.length}</b><small>covering it</small></div></div>
+      <h2>Key players <a href="#">See all</a></h2>
+      <div class="car">${D.people.map(p => `<div class="glass pc">${face(p.k)}<b>${esc(p.n)}</b><small>${esc(p.short || "")}</small></div>`).join("")}</div>
+      <div class="two"><div><h2>Top stories</h2>${D.stories.map(s => `<article class="glass sto"><span class="cat">${esc(s.cat.toUpperCase())}</span><h3>${esc(s.h)}</h3><div class="meter"><i style="width:${s.r.length / mxr * 100}%"></i></div><div class="ft">${s.r.length} reports<span class="lg">${[...new Map(s.r.map(id => R[id]).map(r => [r.src, r])).values()].slice(0, 3).map(logo).join("")}</span></div></article>`).join("")}</div>
+      <div><h2>Journalists</h2>${D.voices.map(v => `<div class="glass vc"><img src="${v.img}" alt=""><div><b>${esc(v.n)}</b><small>${esc(v.o)} · ${ago(v.last)}</small></div></div>`).join("")}
+      <h2>Latest</h2>${reps.slice(0, 4).map(r => `<a class="glass vc" href="${r.url}" target="_blank" rel="noopener"><div><small>${logo(r)}</small>${esc(r.h)}</div></a>`).join("")}</div></div>
+    </div>`;
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Section switch samples · PREAMBLE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #111; --mute: #6b6b6b; --line: #e6e6e6; --bg: #f4f4f2; --card: #fff; --news: #111; --sport: #0a7d3b; --data: #1d5fd1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: "DM Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 560px; margin: 0 auto; padding: 18px 16px 60px; }
+    h1 { font-size: 22px; letter-spacing: .04em; margin: 6px 0 4px; font-weight: 500; }
+    .lede { color: var(--mute); font-size: 14px; margin: 0 0 22px; line-height: 1.45; }
+    .opt { background: var(--card); border-radius: 22px; padding: 18px 16px 20px; margin: 0 0 22px; box-shadow: 0 1px 0 rgba(0,0,0,.04); }
+    .opt h2 { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); margin: 0 0 4px; font-weight: 700; }
+    .opt p.d { font-size: 14px; color: var(--mute); margin: 0 0 16px; line-height: 1.45; }
+    .shown { margin-top: 14px; font-size: 13px; color: var(--mute); text-align: center; min-height: 18px; }
+    .shown b { color: var(--ink); }
+    svg.goo-defs { position: absolute; width: 0; height: 0; }
+
+    /* ---------- A: gooey pill toggle ---------- */
+    .ga { position: relative; height: 52px; border-radius: 999px; background: #ececea; user-select: none; }
+    .ga > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+    .ga .tabs { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
+    .ga button { all: unset; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 7px; font-weight: 600; font-size: 15px; color: #444; transition: color .35s; -webkit-tap-highlight-color: transparent; }
+    .ga button[aria-selected="true"] { color: #fff; }
+    .ga button:focus-visible { outline: 2px solid var(--data); outline-offset: -4px; border-radius: 999px; }
+    .ga .ic { width: 16px; height: 16px; }
+
+    /* ---------- B: gooey cards ---------- */
+    .gb { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .gb > svg { position: absolute; inset: -14px; width: calc(100% + 28px); height: calc(100% + 28px); overflow: visible; pointer-events: none; }
+    .gb button { all: unset; position: relative; z-index: 1; background: transparent; cursor: pointer; aspect-ratio: 1 / 1.15; border-radius: 18px; display: flex; flex-direction: column; justify-content: space-between; padding: 12px; color: #fff; -webkit-tap-highlight-color: transparent; }
+    .gb button .k { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; opacity: .8; font-weight: 700; }
+    .gb button .t { font-size: 17px; font-weight: 700; line-height: 1.1; }
+    .gb button .ic { width: 22px; height: 22px; }
+    .gb button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+    /* ---------- C: mitosis button ---------- */
+    .gc { position: relative; height: 210px; }
+    .gc > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+    .gc button { all: unset; position: absolute; z-index: 1; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-direction: column; color: #fff; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; cursor: pointer; transition: opacity .3s, transform .6s cubic-bezier(.5,1.6,.4,1); -webkit-tap-highlight-color: transparent; }
+    .gc button .ic { width: 20px; height: 20px; margin-bottom: 2px; }
+    .gc .sat { opacity: 0; pointer-events: none; }
+    .gc.open .sat { opacity: 1; pointer-events: auto; }
+    .gc .main { font-size: 0; }
+    .gc .main .ic { width: 24px; height: 24px; transition: transform .5s; }
+    .gc.open .main .ic { transform: rotate(45deg); }
+    .gc button:focus-visible { outline: 2px solid var(--data); outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { .ga button, .gc button, .gc .main .ic { transition: none; } }
+  </style>
+</head>
+<body>
+  <!-- The goo: blur the blobs, then sharpen the alpha so overlapping blurs fuse into one liquid shape.
+       It is applied to SVG shapes (not HTML boxes), so it also works on iPhone Safari. -->
+  <svg class="goo-defs" aria-hidden="true">
+    <defs>
+      <filter id="goo" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="9" result="b"/>
+        <feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9" result="g"/>
+        <feComposite in="SourceGraphic" in2="g" operator="atop"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <div class="wrap">
+    <h1>PREAMBLE</h1>
+    <p class="lede">Three ideas for switching from News to Sports and Datasets, with a liquid “gooey” movement. Tap each one.</p>
+
+    <section class="opt">
+      <h2>Option A · Liquid pill</h2>
+      <p class="d">A switch under the PREAMBLE logo. The black blob stretches like liquid toward the section you tap, then snaps into place.</p>
+      <div class="ga" role="tablist" aria-label="Section">
+        <svg aria-hidden="true"><g filter="url(#goo)"><rect class="ga-a" rx="22" ry="22"/></g></svg>
+        <div class="tabs">
+          <button role="tab" aria-selected="true" data-i="0"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v14H4z M8 9h8 M8 13h8 M8 17h5"/></svg>News</button>
+          <button role="tab" aria-selected="false" data-i="1"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg>Sports</button>
+          <button role="tab" aria-selected="false" data-i="2"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 20V10 M12 20V4 M19 20v-7"/></svg>Data</button>
+        </div>
+      </div>
+      <p class="shown" id="sa"></p>
+    </section>
+
+    <section class="opt">
+      <h2>Option B · Gooey cards</h2>
+      <p class="d">Three cards at the top of the home page. Tapping one makes a drop of colour flow out of it toward the others before the new section opens.</p>
+      <div class="gb">
+        <svg aria-hidden="true"><g filter="url(#goo)" class="gb-g"></g></svg>
+        <button data-i="0"><span class="k">Section</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v14H4z M8 9h8 M8 13h8 M8 17h5"/></svg><span class="t">News</span></button>
+        <button data-i="1"><span class="k">Section</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg><span class="t">Sports</span></button>
+        <button data-i="2"><span class="k">Section</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 20V10 M12 20V4 M19 20v-7"/></svg><span class="t">Datasets</span></button>
+      </div>
+      <p class="shown" id="sb"></p>
+    </section>
+
+    <section class="opt">
+      <h2>Option C · Mitosis button</h2>
+      <p class="d">One round button that splits like a cell into News, Sports and Data, based on the Cuberto “Mitosis” shot the reference uses. Tap again to merge them back.</p>
+      <div class="gc">
+        <svg aria-hidden="true"><g filter="url(#goo)" class="gc-g"></g></svg>
+        <button class="sat" data-i="0"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v14H4z M8 9h8 M8 13h8 M8 17h5"/></svg>News</button>
+        <button class="sat" data-i="1"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg>Sports</button>
+        <button class="sat" data-i="2"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 20V10 M12 20V4 M19 20v-7"/></svg>Data</button>
+        <button class="main" aria-expanded="false" aria-label="Switch section"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14 M5 12h14"/></svg></button>
+      </div>
+      <p class="shown" id="sc"></p>
+    </section>
+  </div>
+
+  <script>
+  (() => {
+    "use strict";
+    const NS = "http://www.w3.org/2000/svg";
+    const NAMES = ["News", "Sports", "Datasets"];
+    const COL = ["#111", "#0a7d3b", "#1d5fd1"];
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const ease = (t) => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    const tween = (ms, fn, done) => { if (reduce) { fn(1); done && done(); return; } const t0 = performance.now(); const f = (n) => { const t = Math.min(1, (n - t0) / ms); fn(t); t < 1 ? requestAnimationFrame(f) : done && done(); }; requestAnimationFrame(f); };
+    const say = (id, i) => { document.getElementById(id).innerHTML = `Would open <b>${NAMES[i]}</b>`; };
+
+    /* A: two rounded rects; the front one leads, the back one lags, so the goo stretches between them */
+    const ga = document.querySelector(".ga"), ra = ga.querySelector(".ga-a");
+    let ai = 0;
+    const slot = (i) => { const w = ga.clientWidth / 3; return { x: i * w + 4, w: w - 8, h: ga.clientHeight - 8 }; };
+    const setR = (r, x, s) => { r.setAttribute("x", x); r.setAttribute("y", 4); r.setAttribute("width", s.w); r.setAttribute("height", s.h); r.setAttribute("fill", "#111"); };
+    const placeA = () => { const s = slot(ai); setR(ra, s.x, s); };
+    placeA(); addEventListener("resize", placeA);
+    ga.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+      const to = +b.dataset.i; if (to === ai) return;
+      const a = slot(ai), z = slot(to);
+      ga.querySelectorAll("button").forEach((x) => x.setAttribute("aria-selected", x === b));
+      const fwd = z.x > a.x;
+      tween(680, (t) => { const lead = a.x + (z.x - a.x) * ease(Math.min(1, t * 1.5)), tail = a.x + (z.x - a.x) * ease(Math.max(0, t * 1.5 - .5));
+        const x0 = Math.min(lead, tail), x1 = Math.max(lead, tail) + a.w, mid = Math.sin(Math.PI * t), sq = 7 * mid; // stretch long and a little thin
+        ra.setAttribute("x", x0); ra.setAttribute("width", x1 - x0); ra.setAttribute("y", 4 + sq); ra.setAttribute("height", a.h - 2 * sq); });
+      ai = to; say("sa", to);
+    }));
+
+    /* B: a drop leaves the tapped card, travels across the others and lands back as the cards pulse */
+    const gb = document.querySelector(".gb"), gg = gb.querySelector(".gb-g");
+    const cardsB = [...gb.querySelectorAll("button")];
+    const drawB = () => {
+      gg.innerHTML = ""; const o = gb.getBoundingClientRect();
+      cardsB.forEach((c, i) => { const r = c.getBoundingClientRect(); const e = document.createElementNS(NS, "rect");
+        e.setAttribute("x", r.left - o.left + 14); e.setAttribute("y", r.top - o.top + 14); e.setAttribute("width", r.width); e.setAttribute("height", r.height); e.setAttribute("rx", 18); e.setAttribute("fill", COL[i]); e.dataset.i = i; gg.appendChild(e); });
+    };
+    drawB(); addEventListener("resize", drawB);
+    cardsB.forEach((c, i) => c.addEventListener("click", () => {
+      drawB(); const o = gb.getBoundingClientRect(), r = c.getBoundingClientRect();
+      const cx = r.left - o.left + 14 + r.width / 2, cy = r.top - o.top + 14 + r.height / 2;
+      const drops = [0, 1, 2].filter((j) => j !== i).map((j) => { const rr = cardsB[j].getBoundingClientRect(); const d = document.createElementNS(NS, "circle"); d.setAttribute("fill", COL[i]); gg.appendChild(d); return { d, tx: rr.left - o.left + 14 + rr.width / 2, ty: rr.top - o.top + 14 + rr.height / 2 }; });
+      const home = gg.querySelector(`rect[data-i="${i}"]`);
+      tween(900, (t) => {
+        const k = ease(t), sw = Math.sin(Math.PI * t);
+        drops.forEach(({ d, tx, ty }) => { d.setAttribute("cx", cx + (tx - cx) * k); d.setAttribute("cy", cy + (ty - cy) * k + 22 * sw); d.setAttribute("r", 30 * (1 - .45 * k)); });
+        home.setAttribute("transform", `translate(${cx} ${cy}) scale(${1 + .06 * sw}) translate(${-cx} ${-cy})`);
+      }, () => { gg.querySelectorAll("rect").forEach((e) => { if (e !== home) e.setAttribute("fill", COL[i]); }); setTimeout(drawB, 420); });
+      say("sb", i);
+    }));
+
+    /* C: one cell splits into three (mitosis); tapping again pulls them back in */
+    const gc = document.querySelector(".gc"), gcg = gc.querySelector(".gc-g"), main = gc.querySelector(".main");
+    const sats = [...gc.querySelectorAll(".sat")];
+    const cells = [main, ...sats].map((btn, i) => { const c = document.createElementNS(NS, "circle"); c.setAttribute("r", 32); c.setAttribute("fill", i ? COL[i - 1] : "#111"); gcg.appendChild(c); return c; });
+    let open = false, k0 = 0;
+    const targets = () => { const w = gc.clientWidth, h = gc.clientHeight; const c = { x: w / 2, y: h - 46 }; return { c, t: [{ x: w / 2 - Math.min(110, w * .3), y: 60 }, { x: w / 2, y: 38 }, { x: w / 2 + Math.min(110, w * .3), y: 60 }] }; };
+    const placeC = (k) => { const { c, t } = targets();
+      cells[0].setAttribute("cx", c.x); cells[0].setAttribute("cy", c.y); main.style.left = c.x + "px"; main.style.top = c.y + "px";
+      t.forEach((p, i) => { const e = ease(Math.max(0, Math.min(1, k * 1.25 - i * .12))); const x = c.x + (p.x - c.x) * e, y = c.y + (p.y - c.y) * e;
+        cells[i + 1].setAttribute("cx", x); cells[i + 1].setAttribute("cy", y); cells[i + 1].setAttribute("r", e < .02 ? 0 : 20 + 12 * e); sats[i].style.left = x + "px"; sats[i].style.top = y + "px"; }); };
+    gcg.appendChild(cells[0]); // the main cell sits on top
+    placeC(0); addEventListener("resize", () => placeC(open ? 1 : 0));
+    main.addEventListener("click", () => { open = !open; gc.classList.toggle("open", open); main.setAttribute("aria-expanded", open); const from = k0, to = open ? 1 : 0; tween(760, (t) => { k0 = from + (to - from) * t; placeC(k0); }); });
+    sats.forEach((s, i) => s.addEventListener("click", () => say("sc", i)));
+  })();
+  </script>
+</body>
+</html>
