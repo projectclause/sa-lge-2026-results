@@ -320,6 +320,7 @@
       .nw-rounds button { flex: 1 0 auto; justify-content: center; gap: 5px; font-size: 14px; padding: 10px 8px; }
       .nw-rounds button span { padding: 3px 6px; font-size: 11px; }
     }
+    .sqr-cap { color: inherit; font-weight: 700; }
   </style>
   <script src="js/fit-lines.js" defer></script>
 </head>
@@ -370,49 +371,52 @@
   // real squads, club by club (the rest are still sample). Positions as the club's squad page groups them.
   const REAL_SQUAD = {
     ORL: { src: "https://www.orlandopiratesfc.com/team/", srcName: "orlandopiratesfc.com", numSrc: "https://www.orlandopiratesfc.com/news/a-new-number-a-new-chapter/", players: [
-      { n: "Sipho Chaine", no: 24, pos: "Goalkeeper", img: "assets/sports/players/chaine.jpg" },
+      { n: "Sipho Chaine", no: 24, pos: "Goalkeeper", nat: "South Africa", img: "assets/sports/players/chaine.jpg" },
       { n: "Siyabonga Dladla", no: 32, pos: "Goalkeeper" },
       { n: "Zoëy Monyepao", no: 40, pos: "Goalkeeper" },
       { n: "Dublin Boon", no: null, pos: "Goalkeeper" },
-      { n: "Nkosinathi Sibisi", no: 5, pos: "Defender", img: "assets/sports/players/sibisi.jpg" },
-      { n: "Tapelo Xoki", no: 27, pos: "Defender", img: "assets/sports/players/xoki.jpg" },
-      { n: "Deon Hotto", no: 7, pos: "Defender", img: "assets/sports/players/hotto.jpg" },
-      { n: "Nkosikhona Ndaba", no: 3, pos: "Defender", img: "assets/sports/players/ndaba.jpg" },
-      { n: "Lebone Seema", no: 6, pos: "Defender", img: "assets/sports/players/seema.jpg" },
+      { n: "Nkosinathi Sibisi", no: 5, pos: "Defender", nat: "South Africa", cap: "C", img: "assets/sports/players/sibisi.jpg" },
+      { n: "Tapelo Xoki", no: 27, pos: "Defender", nat: "South Africa", cap: "VC", img: "assets/sports/players/xoki.jpg" },
+      { n: "Deon Hotto", no: 7, pos: "Defender", nat: "Namibia", img: "assets/sports/players/hotto.jpg" },
+      { n: "Nkosikhona Ndaba", no: 3, pos: "Defender", nat: "South Africa", img: "assets/sports/players/ndaba.jpg" },
+      { n: "Lebone Seema", no: 6, pos: "Defender", nat: "South Africa", img: "assets/sports/players/seema.jpg" },
       { n: "Mpho Chabatsane", no: 43, pos: "Defender" },
       { n: "Cristian Derbyshire", no: 44, pos: "Defender" },
-      { n: "Neo Rapoo", no: 19, pos: "Defender", img: "assets/sports/players/rapoo.jpg" },
+      { n: "Neo Rapoo", no: 19, pos: "Defender", nat: "South Africa", img: "assets/sports/players/rapoo.jpg" },
       { n: "Reece Braithwaite", no: 41, pos: "Defender" },
       { n: "Sbangani Zulu", no: 37, pos: "Defender" },
       { n: "Bulelani Sigomoshe", no: null, pos: "Defender" },
-      { n: "Makhehleni Makhaula", no: 8, pos: "Midfielder", img: "assets/sports/players/makhaula.jpg" },
-      { n: "Kabelo Dlamini", no: 18, pos: "Midfielder", img: "assets/sports/players/dlamini.jpg" },
-      { n: "Thalente Mbatha", no: 16, pos: "Midfielder", img: "assets/sports/players/mbatha.jpg" },
-      { n: "Simphiwe Selepe", no: 20, pos: "Midfielder", img: "assets/sports/players/selepe.jpg" },
+      { n: "Abdoulaye Fousseyni Mariko", no: 4, pos: "Midfielder", nat: "Mali", img: "assets/sports/players/mariko.jpg" },
+      { n: "Makhehleni Makhaula", no: 8, pos: "Midfielder", nat: "South Africa", img: "assets/sports/players/makhaula.jpg" },
+      { n: "Kabelo Dlamini", no: 18, pos: "Forward", nat: "South Africa", img: "assets/sports/players/dlamini.jpg" },
+      { n: "Thalente Mbatha", no: 16, pos: "Midfielder", nat: "South Africa", img: "assets/sports/players/mbatha.jpg" },
+      { n: "Simphiwe Selepe", no: 20, pos: "Midfielder", nat: "South Africa", img: "assets/sports/players/selepe.jpg" },
       { n: "Cemran Dansin", no: 46, pos: "Midfielder" },
       { n: "Kamogelo Sebelebele", no: 36, pos: "Midfielder" },
-      { n: "Masindi Nemtajela", no: 15, pos: "Midfielder", img: "assets/sports/players/nemtajela.jpg" },
+      { n: "Masindi Nemtajela", no: 15, pos: "Midfielder", nat: "South Africa", img: "assets/sports/players/nemtajela.jpg" },
       { n: "Sihle Nduli", no: 30, pos: "Midfielder" },
       { n: "Kabelo Kgositsile", no: 49, pos: "Midfielder" },
-      { n: "Matome Mmolai", no: 26, pos: "Midfielder", img: "assets/sports/players/mmolai.jpg" },
+      { n: "Matome Mmolai", no: 26, pos: "Midfielder", nat: "South Africa", img: "assets/sports/players/mmolai.jpg" },
       { n: "Mpho Padime", no: 38, pos: "Midfielder" },
       { n: "Mthetheleli Mthiyane", no: 29, pos: "Midfielder" },
       { n: "Simphiwe Masilela", no: 48, pos: "Midfielder" },
       { n: "Thapelo Mokobodi", no: 33, pos: "Midfielder" },
       { n: "Mohau Nkota", no: null, pos: "Midfielder" },
       { n: "Bheki Mabuza", no: null, pos: "Midfielder" },
-      { n: "Evidence Makgopa", no: 17, pos: "Forward", img: "assets/sports/players/makgopa.jpg" },
-      { n: "Boitumelo Radiopane", no: 25, pos: "Forward", img: "assets/sports/players/radiopane.jpg" },
-      { n: "Yanela Mbuthuma", no: 9, pos: "Forward", img: "assets/sports/players/mbuthuma.jpg" },
-      { n: "Tshepang Moremi", no: 11, pos: "Forward", img: "assets/sports/players/moremi.jpg" },
-      { n: "Oswin Appollis", no: 12, pos: "Forward" },
-      { n: "Sifiso Luthuli", no: 39, pos: "Forward", img: "assets/sports/players/luthuli.jpg" },
-      { n: "Andre de Jong", no: 14, pos: "Forward", img: "assets/sports/players/dejong.jpg" },
+      { n: "Evidence Makgopa", no: 17, pos: "Forward", nat: "South Africa", img: "assets/sports/players/makgopa.jpg" },
+      { n: "Boitumelo Radiopane", no: 25, pos: "Forward", nat: "South Africa", img: "assets/sports/players/radiopane.jpg" },
+      { n: "Yanela Mbuthuma", no: 9, pos: "Forward", nat: "South Africa", img: "assets/sports/players/mbuthuma.jpg" },
+      { n: "Tshepang Moremi", no: 11, pos: "Forward", nat: "South Africa", img: "assets/sports/players/moremi.jpg" },
+      { n: "Oswin Appollis", no: 12, pos: "Midfielder", nat: "South Africa" },
+      { n: "Andre de Jong", no: 14, pos: "Forward", nat: "New Zealand", img: "assets/sports/players/dejong.jpg" },
       { n: "Bohlale Ngwato", no: 47, pos: "Forward" },
-      { n: "Gamphani Lungu", no: 23, pos: "Forward", img: "assets/sports/players/lungu.jpg" },
+      { n: "Gamphani Lungu", no: 23, pos: "Forward", nat: "Zambia", img: "assets/sports/players/lungu.jpg" },
       { n: "Sebastian Pedersen", no: 31, pos: "Forward" }
+    ], loan: [
+      { n: "Tshepo Mashiloane", no: null, pos: "Forward", nat: "South Africa", to: "Sekhukhune United F.C." },
+      { n: "Sifiso Luthuli", no: null, pos: "Forward", nat: "South Africa", to: "Magesi F.C.", img: "assets/sports/players/luthuli.jpg" },
+      { n: "Siyabonga Ndlozi", no: null, pos: "Defender", nat: "South Africa", to: "Magesi F.C." }
     ], gone: [
-      { n: "Abdoulaye Mariko", no: 4, pos: "Midfielder", img: "assets/sports/players/mariko.jpg" },
       { n: "Patrick Maswanganyi", no: 28, pos: "—" },
       { n: "Deano van Rooyen", no: 21, pos: "—" },
       { n: "Daniel Msendami", no: 45, pos: "—" }
@@ -620,10 +624,11 @@
       // a real squad: the club's own squad page, with shirt numbers from the club's 2026/27 numbers list
       const R = REAL_SQUAD[id];
       const face = (p) => p.img ? `<span class="av"><img src="${esc(p.img)}" alt=""></span>` : av;
-      const row = (p) => `<tr><td data-v="${esc(p.n)}"><span class="pl">${face(p)}<span class="nm">${esc(p.n)}<span>${p.no ? `#${p.no}` : "No number listed"}</span></span></span></td><td class="sqr-pos">${esc(p.pos)}</td></tr>`;
+      const row = (p) => `<tr><td data-v="${esc(p.n)}"><span class="pl">${face(p)}<span class="nm">${esc(p.n)}<span>${p.no ? `#${p.no}` : "No number listed"}${p.nat ? ` · ${esc(p.nat)}` : ""}${p.cap ? ` · <b class="sqr-cap">${p.cap === "C" ? "Captain" : "Vice-captain"}</b>` : ""}</span></span></span></td><td class="sqr-pos">${esc(p.pos)}</td></tr>`;
       const grp = (pos, title) => { const ps = R.players.filter((p) => p.pos === pos); return ps.length ? `<h2 class="sp-h2">${title}</h2><div class="sp-tbl-w"><table class="sp-tbl sqr"><tbody>${ps.map(row).join("")}</tbody></table></div>` : ""; };
       return `<p class="sqr-src">Real squad from <a href="${esc(R.src)}" target="_blank" rel="noopener">${esc(R.srcName)}</a>; shirt numbers from <a href="${esc(R.numSrc)}" target="_blank" rel="noopener">the club’s 2026/27 numbers list</a> (30 July 2026).</p>
         ${grp("Goalkeeper", "Goalkeepers")}${grp("Defender", "Defenders")}${grp("Midfielder", "Midfielders")}${grp("Forward", "Forwards")}
+        ${R.loan && R.loan.length ? `<h2 class="sp-h2">Out on loan</h2><div class="sp-tbl-w"><table class="sp-tbl sqr"><tbody>${R.loan.map((p) => row(p).replace(`>${esc(p.pos)}</td>`, `>${esc(p.pos)} · on loan at ${esc(p.to)}</td>`)).join("")}</tbody></table></div>` : ""}
         <h2 class="sp-h2">On the July numbers list, not on the squad page now</h2><p class="sqr-src">These players had 2026/27 numbers on 30 July but the club’s squad page no longer lists them.</p>
         <div class="sp-tbl-w"><table class="sp-tbl sqr"><tbody>${R.gone.map(row).join("")}</tbody></table></div>`;
     }
