@@ -517,6 +517,7 @@
     .nt-band .nt-back{order:4;margin:26px 0 0;font:400 13px/1.4 var(--nt-mono);letter-spacing:.02em;color:var(--nt-dim)}
     .nt-band .nt-back a{color:var(--nt-soft);text-decoration:underline;text-decoration-color:var(--nt-rule);text-underline-offset:3px}
     .ed-title.is-pending{visibility:hidden}
+    .ed-gl-meta{display:block;margin-top:4px}.ed-gl-meta .nowrap{white-space:nowrap} /* its own line, so a separator never starts a line */
     @media (max-width:620px){.pnt-page .masthead-row{height:58px}.pnt-page .masthead .brand{font-size:21px}.nt-band{margin-top:-22px;padding-top:40px;padding-bottom:28px}.nt-band .ed-kicker{font-size:13.5px;margin-bottom:18px}.nt-band .ed-lede{font-size:20px}}
   </style>
   <script src="js/fit-lines.js" defer></script>
@@ -1061,7 +1062,7 @@
       $(".pnt-gl").innerHTML = top.length ? top.map((s, i) => `<li><i>${i + 1}</i><div><button type="button" class="pnt-go" data-s="${esc(s.id)}">${esc(s.label)}</button><span>${pl2(s.intlNow.size, "international outlet", "international outlets")} · first ${esc(s.glob.src)}, ${dayMon(s.glob.d)}</span></div></li>`).join("")
         : "<li><span>No story has reached international outlets yet.</span></li>";
       const g = top[0];
-      $(".ed-b-gl").innerHTML = g ? `<button type="button" class="pnt-go" data-s="${esc(g.id)}">${esc(g.label)}</button> <span class="ed-mu">· ${pl2(g.intlNow.size, "international outlet", "international outlets")}, first ${esc(g.glob.src)}</span>` : '<span class="ed-mu">No story has reached international outlets yet.</span>';
+      $(".ed-b-gl").innerHTML = g ? `<button type="button" class="pnt-go" data-s="${esc(g.id)}">${esc(g.label)}</button> <span class="ed-mu ed-gl-meta"><span class="nowrap">${pl2(g.intlNow.size, "international outlet", "international outlets")} so far,</span> first ${esc(g.glob.src)}</span>` : '<span class="ed-mu">No story has reached international outlets yet.</span>';
     }
     // a voice's profile in the panel: their pieces up to the day showing, the stories they covered
     function profile(j) {
