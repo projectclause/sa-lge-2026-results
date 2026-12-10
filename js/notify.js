@@ -130,11 +130,13 @@
         .nt-da.nt-open .nt-top, .nt-da.nt-open .nt-top b, .nt-da.nt-open .nt-s, .nt-da.nt-open .nt-src { color: #06251a; }
         .nt-da.nt-open .nt-h { color: #021008; }
         .nt-da .nt-go { background: #000; color: #fff; }
-        /* G: Apple-style glass: frosted, see-through, light edge */
-        .nt-dg.nt-open .nt-card { background: rgba(255,255,255,.42); animation: none; -webkit-backdrop-filter: blur(22px) saturate(180%); backdrop-filter: blur(22px) saturate(180%); border: 1px solid rgba(255,255,255,.7); box-shadow: inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.25), 0 10px 30px rgba(0,0,0,.12); }
-        .nt-dg.nt-open .nt-card::before { width: 120%; height: 60%; left: -10%; top: -30%; background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,0)); filter: none; border-radius: 0; animation: none; }
-        .nt-dg.nt-open .nt-card::after { display: none; }
-        .nt-dg.nt-open .nt-x { background: rgba(255,255,255,.5); border: 1px solid rgba(255,255,255,.7); }
+        /* G: Apple Liquid Glass: clear lens, bright specular rim, soft depth */
+        .nt-dg.nt-open .nt-card { border: 0; border-radius: 28px; animation: none; background: linear-gradient(135deg, rgba(255,255,255,.5) 0%, rgba(255,255,255,.18) 45%, rgba(255,255,255,.32) 100%); -webkit-backdrop-filter: blur(14px) saturate(220%) brightness(1.06); backdrop-filter: blur(14px) saturate(220%) brightness(1.06); box-shadow: inset 0 1.5px 1px rgba(255,255,255,.95), inset 0 -1px 1px rgba(255,255,255,.5), inset 1px 0 1px rgba(255,255,255,.45), inset 0 -14px 28px rgba(255,255,255,.22), inset 0 18px 30px -18px rgba(255,255,255,.7), inset 0 0 0 .5px rgba(255,255,255,.6), inset 0 0 18px rgba(120,140,170,.10), 0 0 0 .5px rgba(0,0,0,.10), 0 18px 44px rgba(0,0,0,.16), 0 3px 8px rgba(0,0,0,.08); }
+        .nt-dg.nt-open .nt-card::before { inset: 0; width: auto; height: auto; left: 0; top: 0; z-index: 0; border-radius: inherit; padding: 2px; filter: none; animation: none; background: linear-gradient(140deg, rgba(255,255,255,1) 0%, rgba(200,215,235,.5) 22%, rgba(150,165,190,.25) 50%, rgba(200,215,235,.45) 78%, rgba(255,255,255,1) 100%); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
+        .nt-dg.nt-open .nt-card::after { display: block; inset: 0; width: auto; height: auto; right: auto; bottom: auto; z-index: -1; border-radius: inherit; filter: none; animation: none; background: radial-gradient(120% 60% at 20% -10%, rgba(255,255,255,.6), rgba(255,255,255,0) 60%), radial-gradient(80% 50% at 100% 110%, rgba(180,220,255,.25), rgba(255,255,255,0) 70%); }
+        .nt-dg.nt-open .nt-card > * { position: relative; z-index: 1; }
+        .nt-dg.nt-open .nt-x { background: rgba(255,255,255,.35); -webkit-backdrop-filter: blur(10px) saturate(200%); backdrop-filter: blur(10px) saturate(200%); box-shadow: inset 0 1px 1px rgba(255,255,255,.95), inset 0 -1px 1px rgba(255,255,255,.4), 0 2px 8px rgba(0,0,0,.1); }
+        .nt-dg.nt-open .nt-go { box-shadow: inset 0 1px 0 rgba(255,255,255,.28), 0 4px 12px rgba(0,0,0,.22); }
         .nt-da.nt-open .nt-app { background: #000; color: #fff; }
         .nt-da.nt-open .nt-x { background: rgba(255,255,255,.55); color: #021008; }
         /* B: dark glass over liquid neon */
