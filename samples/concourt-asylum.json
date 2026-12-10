@@ -89,6 +89,24 @@
    ]
   },
   {
+   "k": "mudzuli",
+   "n": "Kennedy Mudzuli",
+   "o": "Conviction",
+   "role": "Journalist, Conviction",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-09T13:22:00Z",
+   "img": "assets/journalists/kennedy-mudzuli.jpg",
+   "arts": [
+    {
+     "h": "Constitutional Court sets aside personal costs order against asylum lawyers",
+     "src": "Conviction",
+     "t": "2026-12-09T13:22:00Z",
+     "url": "https://www.conviction.co.za/personal-costs-order-against-lawyers/"
+    }
+   ]
+  },
+  {
    "k": "mashishi",
    "n": "Naledi Mashishi",
    "o": "Daily Maverick",
@@ -139,6 +157,7 @@
    "r": [
     "c1",
     "c2",
+    "c8",
     "c3"
    ]
   },
@@ -187,6 +206,21 @@
     "budlender",
     "manamela",
     "vobi"
+   ],
+   "t": "2026-12-09T17:45:00Z"
+  },
+  {
+   "id": "c8",
+   "d": "2026-12-09",
+   "t": "2026-12-09T13:22:00Z",
+   "scope": "South Africa",
+   "src": "Conviction",
+   "h": "Constitutional Court sets aside personal costs order against asylum lawyers",
+   "url": "https://www.conviction.co.za/personal-costs-order-against-lawyers/",
+   "who": [
+    "ngcukaitobi",
+    "manamela",
+    "vobi"
    ]
   },
   {
@@ -197,7 +231,8 @@
    "logo": "news24",
    "h": "ConCourt overturns personal costs order against lawyers accused of using recycled affidavits",
    "url": "https://www.news24.com/southafrica/crime-and-courts/concourt-overturns-personal-costs-order-against-lawyers-accused-of-using-recycled-affidavits-20261209/",
-   "who": []
+   "who": [],
+   "t": "2026-12-09T14:00:00Z"
   },
   {
    "id": "c3",
@@ -214,7 +249,8 @@
     "maya",
     "manamela",
     "vobi"
-   ]
+   ],
+   "t": "2026-12-09T08:00:00Z"
   },
   {
    "id": "c4",
