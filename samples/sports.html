@@ -121,6 +121,11 @@
     .pl .av svg { width: 34px; height: 34px; margin-top: 10px; fill: #f4f4f4; }
     .pl .nm span { color: var(--sp-ink2); margin-left: 6px; }
     .sq-pos { display: none; font-style: normal; }
+    .pl .av img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+    .sqr-pos { color: var(--sp-ink2); text-align: right; width: 1%; padding-right: 16px !important; }
+    .sqr-src { font: 400 14px/1.45 var(--font); color: var(--sp-ink2); margin: 18px 0 0; }
+    .sqr-src a { text-decoration: underline; }
+    @media (max-width: 760px) { .sqr-src { margin: 16px 16px 0; } .sqr .pl .nm { white-space: nowrap; } }
     @media (max-width: 760px) { .sq-pos { display: inline; } }
     .res { font-weight: 700; width: 18px; display: inline-block; } .res.W { color: var(--sp-win); } .res.L { color: var(--sp-loss); } .res.D { color: var(--sp-draw); }
     .sc b { font-weight: 500; } .sc .dim { color: var(--sp-ink3); }
@@ -259,11 +264,12 @@
     .nw .clbl { font: 700 11.5px/1 var(--font); letter-spacing: .1em; text-transform: uppercase; color: var(--sp-ink3); margin: 18px 0 10px; }
     .nw-ppl { display: flex; gap: 14px; overflow-x: auto; scrollbar-width: none; padding: 4px 2px 6px; }
     .nw-ppl::-webkit-scrollbar { display: none; }
-    .nw-pl { flex: none; width: 84px; background: none; border: 0; padding: 0; cursor: pointer; text-align: center; color: inherit; font: inherit; }
+    .nw-pl { flex: none; width: auto; min-width: 84px; background: none; border: 0; padding: 0; cursor: pointer; text-align: center; color: inherit; font: inherit; }
     .nw-pl b { display: flex; align-items: center; justify-content: center; gap: 4px; font: 700 14px/1.2 var(--font); margin-top: 10px; white-space: nowrap; }
     .nw-pl small { display: block; font: 400 12.5px/1.3 var(--font); color: var(--sp-ink2); }
     .nw-ring { --s: 64px; position: relative; display: inline-block; width: var(--s); height: var(--s); border-radius: 50%; padding: 3px; background: conic-gradient(var(--sp-loss) var(--p), #e4e4e4 0); flex: none; }
     .nw-ring i { width: 100%; height: 100%; border-radius: 50%; border: 3px solid #fff; display: grid; place-items: center; font: 800 17px/1 var(--font); font-style: normal; box-sizing: border-box; }
+    .nw-ring img { width: 100%; height: 100%; border-radius: 50%; border: 3px solid #fff; object-fit: cover; object-position: center top; display: block; box-sizing: border-box; background: #fff; }
     .nw-ring .n { position: absolute; bottom: -6px; left: 50%; transform: translateX(-50%); background: var(--sp-ink); color: #fff; font: 800 11px/16px var(--font); border-radius: 9px; padding: 0 6px; border: 2px solid #fff; }
     .nw-pl[aria-pressed="true"] .nw-ring { outline: 2px solid var(--sp-ink); outline-offset: 3px; }
     .bdg.b16 { width: 16px; height: 16px; font-size: 7px; }
@@ -317,7 +323,7 @@
   </style>
 </head>
 <body class="sp">
-  <div class="sp-sample">Preview. <b>The news, scores and bracket are real</b>, from the linked match reports. Player stats and squads are still <b>sample data</b> made up for layout.</div>
+  <div class="sp-sample">Preview. <b>The news, scores and bracket are real</b>, from the linked match reports. Player stats, and every squad except Orlando Pirates’, are still <b>sample data</b> made up for layout.</div>
 
   <!-- desktop chrome -->
   <header class="sp-top"><div class="sp-top-in">
@@ -360,6 +366,57 @@
     ["ARR", "Golden Arrows", "Arrows", "#1e7d3a", "#f5d90a", "#fff", "King Zwelithini Stadium"],
   ].map(([id, n, s, c1, c2, ink, ground]) => ({ id, n, s, c1, c2, ink, ground }));
   const T = Object.fromEntries(TEAMS.map((t) => [t.id, t]));
+  // real squads, club by club (the rest are still sample). Positions as the club's squad page groups them.
+  const REAL_SQUAD = {
+    ORL: { src: "https://www.orlandopiratesfc.com/team/", srcName: "orlandopiratesfc.com", numSrc: "https://www.orlandopiratesfc.com/news/a-new-number-a-new-chapter/", players: [
+      { n: "Sipho Chaine", no: 24, pos: "Goalkeeper" },
+      { n: "Siyabonga Dladla", no: 32, pos: "Goalkeeper" },
+      { n: "Zoëy Monyepao", no: 40, pos: "Goalkeeper" },
+      { n: "Dublin Boon", no: null, pos: "Goalkeeper" },
+      { n: "Nkosinathi Sibisi", no: 5, pos: "Defender", img: "assets/sports/players/sibisi.jpg" },
+      { n: "Tapelo Xoki", no: 27, pos: "Defender" },
+      { n: "Deon Hotto", no: 7, pos: "Defender", img: "assets/sports/players/hotto.jpg" },
+      { n: "Nkosikhona Ndaba", no: 3, pos: "Defender", img: "assets/sports/players/ndaba.jpg" },
+      { n: "Lebone Seema", no: 6, pos: "Defender", img: "assets/sports/players/seema.jpg" },
+      { n: "Mpho Chabatsane", no: 43, pos: "Defender" },
+      { n: "Cristian Derbyshire", no: 44, pos: "Defender" },
+      { n: "Neo Rapoo", no: 19, pos: "Defender" },
+      { n: "Reece Braithwaite", no: 41, pos: "Defender" },
+      { n: "Sbangani Zulu", no: 37, pos: "Defender" },
+      { n: "Bulelani Sigomoshe", no: null, pos: "Defender" },
+      { n: "Makhehleni Makhaula", no: 8, pos: "Midfielder", img: "assets/sports/players/makhaula.jpg" },
+      { n: "Kabelo Dlamini", no: 18, pos: "Midfielder" },
+      { n: "Thalente Mbatha", no: 16, pos: "Midfielder" },
+      { n: "Simphiwe Selepe", no: 20, pos: "Midfielder" },
+      { n: "Cemran Dansin", no: 46, pos: "Midfielder" },
+      { n: "Kamogelo Sebelebele", no: 36, pos: "Midfielder" },
+      { n: "Masindi Nemtajela", no: 15, pos: "Midfielder", img: "assets/sports/players/nemtajela.jpg" },
+      { n: "Sihle Nduli", no: 30, pos: "Midfielder" },
+      { n: "Kabelo Kgositsile", no: 49, pos: "Midfielder" },
+      { n: "Matome Mmolai", no: 26, pos: "Midfielder" },
+      { n: "Mpho Padime", no: 38, pos: "Midfielder" },
+      { n: "Mthetheleli Mthiyane", no: 29, pos: "Midfielder" },
+      { n: "Simphiwe Masilela", no: 48, pos: "Midfielder" },
+      { n: "Thapelo Mokobodi", no: 33, pos: "Midfielder" },
+      { n: "Mohau Nkota", no: null, pos: "Midfielder" },
+      { n: "Bheki Mabuza", no: null, pos: "Midfielder" },
+      { n: "Evidence Makgopa", no: 17, pos: "Forward" },
+      { n: "Boitumelo Radiopane", no: 25, pos: "Forward" },
+      { n: "Yanela Mbuthuma", no: 9, pos: "Forward", img: "assets/sports/players/mbuthuma.jpg" },
+      { n: "Tshepang Moremi", no: 11, pos: "Forward", img: "assets/sports/players/moremi.jpg" },
+      { n: "Oswin Appollis", no: 12, pos: "Forward" },
+      { n: "Sifiso Luthuli", no: 39, pos: "Forward" },
+      { n: "Andre de Jong", no: 14, pos: "Forward", img: "assets/sports/players/dejong.jpg" },
+      { n: "Bohlale Ngwato", no: 47, pos: "Forward" },
+      { n: "Gamphani Lungu", no: 23, pos: "Forward" },
+      { n: "Sebastian Pedersen", no: 31, pos: "Forward" }
+    ], gone: [
+      { n: "Abdoulaye Mariko", no: 4, pos: "Midfielder", img: "assets/sports/players/mariko.jpg" },
+      { n: "Patrick Maswanganyi", no: 28, pos: "—" },
+      { n: "Deano van Rooyen", no: 21, pos: "—" },
+      { n: "Daniel Msendami", no: 45, pos: "—" }
+    ] },
+  };
   // knockout: quarter-finals (one match), semi-finals (two legs), final. Real 2026 results, each from the linked match report.
   const ROUNDS = [["qf", "Quarter-finals"], ["sf", "Semi-finals"], ["f", "Final"]];
   const M = [ // aet = after extra time; away = went through on away goals
@@ -442,10 +499,10 @@
   const NEWS = (window.MTN8_NEWS && window.MTN8_NEWS.topics) || [];
   const fmtN = (iso) => new Date(iso).toLocaleDateString("en-ZA", { day: "numeric", month: "short", timeZone: "Africa/Johannesburg" });
   const ini = (n) => String(n).split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
-  const sur = (n) => String(n).split(" ").slice(-1)[0];
+  const sur = (n) => { const w = String(n).split(" "); return w.length > 2 ? w.slice(1).join(" ") : w[w.length - 1]; }; // "Da Cruz", "van Wyk"
   const oInit = (o) => String(o).replace(/^The /, "").replace(/\.(com|co\.za)$/i, "").split(/[\s.]+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
   const pbdg = (p) => p.club ? bdg(p.club, "b16") : ""; // police and other officials have no club badge
-  const pring = (p, max) => { const t = T[p.club] || { c1: "#5a6573", ink: "#fff" }; return `<span class="nw-ring" style="--p:${Math.max(8, Math.round(p.reports / max * 100))}%"><i style="background:${t.c1};color:${t.ink}">${esc(ini(p.n))}</i><span class="n">${p.reports}</span></span>`; };
+  const pring = (p, max) => { const t = T[p.club] || { c1: "#5a6573", ink: "#fff" }; return `<span class="nw-ring" style="--p:${Math.max(8, Math.round(p.reports / max * 100))}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i style="background:${t.c1};color:${t.ink}">${esc(ini(p.n))}</i>`}<span class="n">${p.reports}</span></span>`; };
   const repA = (r) => `<a class="nw-rep" href="${esc(r.url)}" target="_blank" rel="noopener"><span class="nw-sc${r.scope === "International" ? " intl" : ""}">${r.scope === "International" ? "International" : "South Africa"} · ${esc(r.src)}</span><b>${esc(r.h)}</b><small>${esc(fmtN(r.d))}</small></a>`;
   // the two latest reports: one South African and one international (as on the beta); without an international one, the two latest local ones
   // who covered it: reporters named on the reports (like the beta's voices), then outlets whose reports name no reporter
@@ -558,6 +615,17 @@
         <div class="sp-mlist">${mine.map(matchM).join("")}</div>`;
     }
     if (tab === "bracket") return `<h2 class="sp-h2">MTN 8 bracket</h2>${bracketH(id)}`;
+    if (tab === "squad" && REAL_SQUAD[id]) {
+      // a real squad: the club's own squad page, with shirt numbers from the club's 2026/27 numbers list
+      const R = REAL_SQUAD[id];
+      const face = (p) => p.img ? `<span class="av"><img src="${esc(p.img)}" alt=""></span>` : av;
+      const row = (p) => `<tr><td data-v="${esc(p.n)}"><span class="pl">${face(p)}<span class="nm">${esc(p.n)}<span>${p.no ? `#${p.no}` : "No number listed"}</span></span></span></td><td class="sqr-pos">${esc(p.pos)}</td></tr>`;
+      const grp = (pos, title) => { const ps = R.players.filter((p) => p.pos === pos); return ps.length ? `<h2 class="sp-h2">${title}</h2><div class="sp-tbl-w"><table class="sp-tbl sqr"><tbody>${ps.map(row).join("")}</tbody></table></div>` : ""; };
+      return `<p class="sqr-src">Real squad from <a href="${esc(R.src)}" target="_blank" rel="noopener">${esc(R.srcName)}</a>; shirt numbers from <a href="${esc(R.numSrc)}" target="_blank" rel="noopener">the club’s 2026/27 numbers list</a> (30 July 2026).</p>
+        ${grp("Goalkeeper", "Goalkeepers")}${grp("Defender", "Defenders")}${grp("Midfielder", "Midfielders")}${grp("Forward", "Forwards")}
+        <h2 class="sp-h2">On the July numbers list, not on the squad page now</h2><p class="sqr-src">These players had 2026/27 numbers on 30 July but the club’s squad page no longer lists them.</p>
+        <div class="sp-tbl-w"><table class="sp-tbl sqr"><tbody>${R.gone.map(row).join("")}</tbody></table></div>`;
+    }
     if (tab === "squad") {
       const cols = ["POS", "HT", "WT", "DOB", "AGE", "NAT"];
       const sqNm = (p) => `<td data-v="${esc(p.n)}"><span class="pl">${av}<span class="nm">${esc(p.n)}<span>#${p.no}<i class="sq-pos"> · ${p.p}</i></span></span></span></td>`;

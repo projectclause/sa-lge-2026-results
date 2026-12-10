@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:52:04Z",
+  "updated": "2026-12-10T16:20:52Z",
   "competition": "MTN 8",
   "season": 2026,
   "note": "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
@@ -52,7 +52,11 @@
             "williams",
             "lungu",
             "mbuthuma",
-            "chaine"
+            "chaine",
+            "sibisi",
+            "seema",
+            "hotto",
+            "moremi"
           ],
           "result": false,
           "by": null
@@ -89,7 +93,8 @@
             "williams",
             "lungu",
             "mbuthuma",
-            "chaine"
+            "chaine",
+            "hotto"
           ],
           "result": true,
           "by": "Thabang Lepule"
@@ -150,7 +155,8 @@
             "cardoso",
             "ouaddou",
             "matuludi",
-            "chaine"
+            "chaine",
+            "seema"
           ],
           "result": false,
           "by": null
@@ -187,7 +193,11 @@
             "williams",
             "cardoso",
             "ouaddou",
-            "lungu"
+            "lungu",
+            "sibisi",
+            "seema",
+            "hotto",
+            "moremi"
           ],
           "result": true,
           "by": null
@@ -255,6 +265,22 @@
           "reports": 3
         },
         {
+          "k": "hotto",
+          "n": "Deon Hotto",
+          "club": "ORL",
+          "role": "Defender",
+          "img": "assets/sports/players/hotto.jpg",
+          "reports": 3
+        },
+        {
+          "k": "seema",
+          "n": "Lebone Seema",
+          "club": "ORL",
+          "role": "Defender",
+          "img": "assets/sports/players/seema.jpg",
+          "reports": 3
+        },
+        {
           "k": "matthews",
           "n": "Tashreeq Matthews",
           "club": "SUN",
@@ -273,6 +299,15 @@
           "n": "Yanela Mbuthuma",
           "club": "ORL",
           "role": "Striker",
+          "img": "assets/sports/players/mbuthuma.jpg",
+          "reports": 2
+        },
+        {
+          "k": "moremi",
+          "n": "Tshepang Moremi",
+          "club": "ORL",
+          "role": "Winger",
+          "img": "assets/sports/players/moremi.jpg",
           "reports": 2
         },
         {
@@ -280,6 +315,14 @@
           "n": "Abdeslam Ouaddou",
           "club": "ORL",
           "role": "Coach",
+          "reports": 2
+        },
+        {
+          "k": "sibisi",
+          "n": "Nkosinathi Sibisi",
+          "club": "ORL",
+          "role": "Captain",
+          "img": "assets/sports/players/sibisi.jpg",
           "reports": 2
         },
         {
@@ -1043,7 +1086,7 @@
           "result": false
         },
         {
-          "h": "News | Miguel Cardoso realistic about Mamelodi Sundowns’ MTN8 final hopes",
+          "h": "Miguel Cardoso realistic about Mamelodi Sundowns’ MTN8 final hopes",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1ZiUU9BZWtCSklTdC1tcGlHSTgyOFN2dVZid2hES3NlSGZ3aFU2NnBRcnF5cEpoREZvbk4xQzNINkM2R3FRbUNHenQtU2RqbmdBcmVDeHBLSE1Vd2ttSk9JeHFGMW5YNllLczdJRDRzam5oaThXLXFWX3RrODY5T0pINEJXRUVhZnpwb01qSE9rTXVtMzhhQi1fRHZUQQ?oc=5",
           "d": "2026-08-29T07:00:00Z",
@@ -1121,7 +1164,7 @@
       ],
       "reports": [
         {
-          "h": "News | Orlando Pirates coach Abdeslam Ouaddou explains Mpho Padime's late introduction in MTN8 semi-final",
+          "h": "Orlando Pirates coach Abdeslam Ouaddou explains Mpho Padime's late introduction in MTN8 semi-final",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVy1rV1ByME9QWjBhMTk3OUVUaGYyVkhkN3RpWlNybmwzN2o4TW5ld01lUUdHZmd4X1k4UV9oeGs3SjYzMXBNN2RjTWhYVlRDamJtMVVfTXB6U0hwRnY2MUU2LVg2dkJXUERodDFPVEJET3Y5S29UYVRwLVJZdS03N1ZIWGZ3QV9GLXZ6V0psVmZYZUZhcGdJLUUtTGRzSWZBRzFlclZNUVk3a0M1LWUyQ2ZkcjVWYTNKWVprWDJudkFjNEFTT19wRA?oc=5",
           "d": "2026-08-31T07:00:00Z",
@@ -1151,7 +1194,7 @@
           "result": true
         },
         {
-          "h": "News | Ouaddou praises Lungu impact after Orlando Pirates reach MTN8 final",
+          "h": "Ouaddou praises Lungu impact after Orlando Pirates reach MTN8 final",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeUdHZXpWaFVzYjJHRExTRDJfa2QyWDdzNWRqbEVWS0w1SHpGM3NWMVhlQzdWcmhmYm9jbE1PY3NjNDVXWnl3VkZzRi1jbUZiRG5nUTFJUDFDYk5Da20zeU93TGx1WTFmRGxwdFg5ZVVBT1pTZ1lFTTNjLW9wTGF1aV9HTGVsZTRMd3BBVnlMMkRVank1c0ZZMjNYdDhhZDJV?oc=5",
           "d": "2026-08-30T07:00:00Z",
@@ -1201,6 +1244,29 @@
           "result": true
         },
         {
+          "h": "Pirates cruise past Sekhukhune to book MTN8 final berth",
+          "src": "PSL.co.za",
+          "url": "https://psl.co.za/news/article/5615814-pirates-cruise-past-sekhukhune-to-boo",
+          "d": "2026-08-29T18:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+            "mokobodi",
+            "lungu",
+            "mbuthuma",
+            "sebelebele",
+            "chaine",
+            "ndaba",
+            "seema",
+            "moremi"
+          ],
+          "result": true,
+          "by": null
+        },
+        {
           "h": "Mbuthuma leads Pirates to fifth straight MTN8 final",
           "src": "TimesLIVE",
           "url": "https://www.timeslive.co.za/sport/soccer/2026-08-29-mbuthuma-leads-pirates-to-fifth-straight-mtn8-final/",
@@ -1215,7 +1281,8 @@
             "lungu",
             "sebelebele",
             "ouaddou",
-            "kaze"
+            "kaze",
+            "moremi"
           ],
           "result": false,
           "by": "Sazi Hadebe"
@@ -1235,7 +1302,9 @@
             "lungu",
             "sebelebele",
             "ouaddou",
-            "padime"
+            "padime",
+            "seema",
+            "moremi"
           ],
           "result": false,
           "by": null
@@ -1421,7 +1490,9 @@
           ],
           "who": [
             "hotto",
-            "lungu"
+            "lungu",
+            "sibisi",
+            "seema"
           ],
           "result": false,
           "by": null
@@ -1431,6 +1502,7 @@
       "outlets": [
         "Vodacom Soccer",
         "Goal.com",
+        "PSL.co.za",
         "TimesLIVE",
         "Soccer Laduma",
         "SABC Sport",
@@ -1458,6 +1530,14 @@
           "n": "Yanela Mbuthuma",
           "club": "ORL",
           "role": "Striker",
+          "img": "assets/sports/players/mbuthuma.jpg",
+          "reports": 8
+        },
+        {
+          "k": "lungu",
+          "n": "Gamphani Lungu",
+          "club": "ORL",
+          "role": "Player",
           "reports": 7
         },
         {
@@ -1468,31 +1548,39 @@
           "reports": 7
         },
         {
-          "k": "lungu",
-          "n": "Gamphani Lungu",
-          "club": "ORL",
-          "role": "Player",
-          "reports": 6
-        },
-        {
           "k": "mokobodi",
           "n": "Thapelo Mokobodi",
           "club": "ORL",
           "role": "Midfielder",
-          "reports": 4
+          "reports": 5
         },
         {
           "k": "sebelebele",
           "n": "Kamogelo Sebelebele",
           "club": "ORL",
           "role": "Right-back",
-          "reports": 4
+          "reports": 5
+        },
+        {
+          "k": "chaine",
+          "n": "Sipho Chaine",
+          "club": "ORL",
+          "role": "Goalkeeper",
+          "reports": 3
         },
         {
           "k": "kaze",
           "n": "Cedric Kaze",
           "club": "SEK",
           "role": "Coach",
+          "reports": 3
+        },
+        {
+          "k": "moremi",
+          "n": "Tshepang Moremi",
+          "club": "ORL",
+          "role": "Winger",
+          "img": "assets/sports/players/moremi.jpg",
           "reports": 3
         },
         {
@@ -1503,17 +1591,35 @@
           "reports": 3
         },
         {
-          "k": "chaine",
-          "n": "Sipho Chaine",
+          "k": "seema",
+          "n": "Lebone Seema",
           "club": "ORL",
-          "role": "Goalkeeper",
-          "reports": 2
+          "role": "Defender",
+          "img": "assets/sports/players/seema.jpg",
+          "reports": 3
         },
         {
           "k": "hotto",
           "n": "Deon Hotto",
           "club": "ORL",
+          "role": "Defender",
+          "img": "assets/sports/players/hotto.jpg",
+          "reports": 1
+        },
+        {
+          "k": "ndaba",
+          "n": "Nkosikhona Ndaba",
+          "club": "ORL",
           "role": "Player",
+          "img": "assets/sports/players/ndaba.jpg",
+          "reports": 1
+        },
+        {
+          "k": "sibisi",
+          "n": "Nkosinathi Sibisi",
+          "club": "ORL",
+          "role": "Captain",
+          "img": "assets/sports/players/sibisi.jpg",
           "reports": 1
         }
       ],
@@ -2089,7 +2195,7 @@
           "result": false
         },
         {
-          "h": "News | Orlando Pirates wary of Sekhukhune threat ahead of MTN8 semi-final decider",
+          "h": "Orlando Pirates wary of Sekhukhune threat ahead of MTN8 semi-final decider",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDI0VUN1aTRzSHBtMWVIV1FFcVI4LW15NVlicm9DeGhIX2JNNWI1Y0pqaGk3UkZ0OHNnN3lZSEZ0c2c3NkxObU93bE5LQVN2dDlINGJUdm9ib0p6MDR3Z3RCb2ZOSVAzbTlhdnNWZVJoalhhX3NwVkYyUlF0MVA0dmRBN0xoX2pWVkhSODVpUi1rd2RoaWltQWRSRXRpNll5cjJscUMtWGFzRnll?oc=5",
           "d": "2026-08-28T07:00:00Z",
@@ -2244,7 +2350,7 @@
           "result": false
         },
         {
-          "h": "News | Golden Arrows chasing another MTN8 legacy",
+          "h": "Golden Arrows chasing another MTN8 legacy",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xUVlJR0VzYV9oNk5lSWtJckpqNUpxNC1WQjJyZUNVdXNoUzY1VTV3TUhCX3VLdk5SdVBnQlhIZU1GOVhmT3pKak9XZm4zY0Q3ZWZTeEQ5TEJGWFY4SFF2ZVEyUUxiSTRSSWZ3SDNzS2diLXBwMTU4clFlTUJLQQ?oc=5",
           "d": "2026-08-29T07:00:00Z",
@@ -2288,7 +2394,7 @@
           "result": false
         },
         {
-          "h": "News | MTN8 final spot up for grabs as Mamelodi Sundowns plan Golden Arrows downfall",
+          "h": "MTN8 final spot up for grabs as Mamelodi Sundowns plan Golden Arrows downfall",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSXdLREl4UjF3blpzWXVwanY3U05sNGpWZ2JYTWQzeUlCTTNWOGNESGE3cjBSSVVackNfZFZjR0tRVGU4cE9xOXRXblpQbXBpNzd2MVJORUwwR2RaSElMT01YWTVJUHM2N1RHczRnNFkxbFBXRmdvQWxjSnlGTHpoMElNRk1yMnlmdnotX0RxczF6dmM2WjJzNVVHdnNHcDlKYklIWS1fb1dyRFZPcFE?oc=5",
           "d": "2026-08-28T07:00:00Z",
@@ -3942,7 +4048,10 @@
             "maswanganyi",
             "lungu",
             "lwamba",
-            "poggenpoel"
+            "poggenpoel",
+            "sibisi",
+            "mbuthuma",
+            "moremi"
           ],
           "result": true,
           "by": null
@@ -3961,7 +4070,8 @@
             "lungu",
             "maswanganyi",
             "poggenpoel",
-            "benyoussef"
+            "benyoussef",
+            "moremi"
           ],
           "result": true,
           "by": "Siseko Gwegwe"
@@ -4015,7 +4125,9 @@
             "maswanganyi",
             "lwamba",
             "poggenpoel",
-            "ouaddou"
+            "ouaddou",
+            "sibisi",
+            "moremi"
           ],
           "result": true,
           "by": "Smiso Msomi"
@@ -4033,7 +4145,10 @@
             "lungu",
             "maswanganyi",
             "poggenpoel",
-            "ouaddou"
+            "ouaddou",
+            "ndaba",
+            "hotto",
+            "moremi"
           ],
           "result": false,
           "by": "Neville Khoza"
@@ -4213,6 +4328,14 @@
           "reports": 5
         },
         {
+          "k": "moremi",
+          "n": "Tshepang Moremi",
+          "club": "ORL",
+          "role": "Winger",
+          "img": "assets/sports/players/moremi.jpg",
+          "reports": 4
+        },
+        {
           "k": "lwamba",
           "n": "Jean Lwamba",
           "club": "DUR",
@@ -4227,10 +4350,42 @@
           "reports": 2
         },
         {
+          "k": "sibisi",
+          "n": "Nkosinathi Sibisi",
+          "club": "ORL",
+          "role": "Captain",
+          "img": "assets/sports/players/sibisi.jpg",
+          "reports": 2
+        },
+        {
           "k": "benyoussef",
           "n": "Khalil Ben Youssef",
           "club": "DUR",
           "role": "Coach",
+          "reports": 1
+        },
+        {
+          "k": "hotto",
+          "n": "Deon Hotto",
+          "club": "ORL",
+          "role": "Defender",
+          "img": "assets/sports/players/hotto.jpg",
+          "reports": 1
+        },
+        {
+          "k": "mbuthuma",
+          "n": "Yanela Mbuthuma",
+          "club": "ORL",
+          "role": "Striker",
+          "img": "assets/sports/players/mbuthuma.jpg",
+          "reports": 1
+        },
+        {
+          "k": "ndaba",
+          "n": "Nkosikhona Ndaba",
+          "club": "ORL",
+          "role": "Player",
+          "img": "assets/sports/players/ndaba.jpg",
           "reports": 1
         }
       ],
@@ -4303,7 +4458,7 @@
           "result": false
         },
         {
-          "h": "News | Golden Arrows test await as Kaizer Chiefs return to MTN8 after two-year absence",
+          "h": "Golden Arrows test await as Kaizer Chiefs return to MTN8 after two-year absence",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWXBUTlppYmlOZlExYTlacHJSMUF4TktVTE1LejNlNG1IcHQtc3BfbklMZW80RmNGR09PbmxMbGppZG1YNFp5cllRWmJHdzNYZUF3WDAyQnJNdi13cXlyTklNRUpVVGRvZllXZ0RVTHRZYkFOMFJPcWZGRG95QmdUU3BOSWVYNjBKY0JLN0J4VnNxbjJNeGVxdzNCOEFCdHZ2NmQwVTZfam1DclZSSkhJbg?oc=5",
           "d": "2026-08-07T07:00:00Z",
@@ -4400,7 +4555,7 @@
     {
       "reports": [
         {
-          "h": "News | Nkosinathi Sibisi praises Kabelo Kgositsile ahead of MTN8 clash with Durban City",
+          "h": "Nkosinathi Sibisi praises Kabelo Kgositsile ahead of MTN8 clash with Durban City",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYlU0WHRtR3dVUGZ1RWk3WW9XYWhnLVdwYm1mZjJhNVdkTXBtV21ITTdUWlFFQzZMckJJeGFvbVpMdWkxUmI2ZktwZmw4WVVNWjE5bnphWHlXQVNCb3hQeVdUMW9TR2RZNXhzc0plY3psMlNTMTRsVU5CX1ZxcmZOUXNleVE0MU5KZ1RzTVJBRVJaLVZoTEltZ1pyS0ZSOE16T1hNQTlvUjZtMmFBUGZPc3BEeVo?oc=5",
           "d": "2026-08-08T07:00:00Z",
@@ -4409,7 +4564,7 @@
             "DUR"
           ],
           "who": [
-
+            "sibisi"
           ],
           "result": false
         },
@@ -4472,7 +4627,7 @@
           "result": false
         },
         {
-          "h": "News | Orlando Pirates begin MTN8 title defence against Durban City",
+          "h": "Orlando Pirates begin MTN8 title defence against Durban City",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYkQydlVCcFFySk8tQXdDOEtrWnljbGUyc2sxVVk2ZlVOUmZXcWRRZkU0UlF4OGdnbWJBalZjdmxGc1dUQk1NMlpReGlrYkZzRHZoZ3lnSDRVclFraThWNjM3SUpfRDRyc2JSVmt6WkhUM1VFWlJqendFNnJsV1p6NXdFWGpYR2FFR1lvcjVIR3ZOMVpUSzRV?oc=5",
           "d": "2026-08-07T07:00:00Z",
@@ -4496,7 +4651,7 @@
             "ORL"
           ],
           "who": [
-
+            "moremi"
           ],
           "result": false
         },
@@ -4539,7 +4694,7 @@
             "ORL"
           ],
           "who": [
-
+            "sibisi"
           ],
           "result": false
         },
@@ -4587,10 +4742,26 @@
       "dek": "Reported by Vodacom Soccer, Cape Argus, EWN, Soccer Laduma and 5 more.",
       "people": [
         {
+          "k": "sibisi",
+          "n": "Nkosinathi Sibisi",
+          "club": "ORL",
+          "role": "Captain",
+          "img": "assets/sports/players/sibisi.jpg",
+          "reports": 2
+        },
+        {
           "k": "benyoussef",
           "n": "Khalil Ben Youssef",
           "club": "DUR",
           "role": "Coach",
+          "reports": 1
+        },
+        {
+          "k": "moremi",
+          "n": "Tshepang Moremi",
+          "club": "ORL",
+          "role": "Winger",
+          "img": "assets/sports/players/moremi.jpg",
           "reports": 1
         }
       ],
@@ -4601,7 +4772,7 @@
     {
       "reports": [
         {
-          "h": "News | Polokwane City captain Puleng Marema sets sights on MTN8 glory",
+          "h": "Polokwane City captain Puleng Marema sets sights on MTN8 glory",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWVxaktFTjJYUXV2TFdaTXdWRkpfT3lvUFlmcXlKZE1wWTV1R1RVUGN1NkhTWmx6QkZVS1Y4NnVncFFITzFYX3Rtd2dKY00zVUVRekY5anpJNG1aaXVyX2h0Tk9uZDZPaVJzVU5LVlpqZlRLcUVyR1JCMi1VQmVPQWJaaVJaMzJmVnp0ekRSWlpSUVEtZ3lnbzVR?oc=5",
           "d": "2026-08-08T07:00:00Z",
@@ -4615,7 +4786,7 @@
           "result": false
         },
         {
-          "h": "News | Aubrey Modiba highlights Mamelodi Sundowns' MTN8 advantage over Polokwane City",
+          "h": "Aubrey Modiba highlights Mamelodi Sundowns' MTN8 advantage over Polokwane City",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLTJOLXprdnp5NWZjaUVUakMyUEVQcEVfZG9vN2ZueXV6VG9mdEM0V3pCT3FJSE1RRUdYOEZ2N0FGVXlXdFllNWRsLTBPOGl1Q21pWnBrR2JOdmNvMDlpRFpraDhLZzA2dWZtR0kyTjRDV040bE5WZ3VHck1lT1hVMDZmeHo3M0RhUk8yU3FsNUJVdTFZTHYzVHJlOEREd1ltV0p1M3VlVFQ3b0M3Y3c?oc=5",
           "d": "2026-08-08T07:00:00Z",
@@ -5216,12 +5387,12 @@
             "DUR"
           ],
           "who": [
-
+            "sibisi"
           ],
           "result": false
         },
         {
-          "h": "News | MTN8 gets underway with defending champions Orlando Pirates against Nedbank Cup winners Durban City",
+          "h": "MTN8 gets underway with defending champions Orlando Pirates against Nedbank Cup winners Durban City",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN1d3elhUZk5UbzJYc0IwblpNY3J6X1FPcnNCSy1KZi1NakRyREwxTDhxQ1RWZ09nLVJlVHdVVndObUhfbHB5QzMyUWtVUW50WEUtWjBtaURXSW1KaEYzYUdIRjhtSUFhZDdGUmYwOGl1UkpiNTZUa2RUb21qZDBvcS1wTTVzaElmQzBLWlZuNmhWWV81a0tfUGY5bC1HcmZieG1QSk93dHQzWktHZ0tqMmJnaWFkQlJsTFQwdlhCYzVTTHVqbEpNcEwxUQ?oc=5",
           "d": "2026-08-05T07:00:00Z",
@@ -5286,7 +5457,14 @@
       ],
       "dek": "Reported by weekendargus.co.za, Vodacom Soccer, Durban City FC, eNCA.",
       "people": [
-
+        {
+          "k": "sibisi",
+          "n": "Nkosinathi Sibisi",
+          "club": "ORL",
+          "role": "Captain",
+          "img": "assets/sports/players/sibisi.jpg",
+          "reports": 1
+        }
       ],
       "voices": [
 

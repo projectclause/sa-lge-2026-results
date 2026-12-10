@@ -33,7 +33,7 @@ CLUBS = {
   "ARR" => /\b(Golden Arrows|Arrows|Abafana Bes.?thende)\b/i
 }.freeze
 
-# People are added only with the club and role a report states (a person's tags in data/sports/mtn8-found-reports.json
+# People are added only with the club and role a report states; "img" is a photo Preamble supplied (a person's tags in data/sports/mtn8-found-reports.json
 # come from reading the article); nobody is added from memory. club nil = not a club (e.g. police).
 PEOPLE = [
   { "k" => "mokoena", "n" => "Teboho Mokoena", "club" => "SUN", "role" => "Midfielder", "re" => /\bTeboho Mokoena\b|\bT\. Mokoena\b/ },
@@ -50,13 +50,21 @@ PEOPLE = [
   { "k" => "ouaddou", "n" => "Abdeslam Ouaddou", "club" => "ORL", "role" => "Coach", "re" => /\bOuaddou\b/ },
   { "k" => "chaine", "n" => "Sipho Chaine", "club" => "ORL", "role" => "Goalkeeper", "re" => /\bChaine\b/ },
   { "k" => "lungu", "n" => "Gamphani Lungu", "club" => "ORL", "role" => "Player", "re" => /\bLungu\b/ },
-  { "k" => "mbuthuma", "n" => "Yanela Mbuthuma", "club" => "ORL", "role" => "Striker", "re" => /\bMbuthuma\b/ },
+  { "k" => "mbuthuma", "n" => "Yanela Mbuthuma", "club" => "ORL", "role" => "Striker", "img" => "assets/sports/players/mbuthuma.jpg", "re" => /\bMbuthuma\b/ },
   { "k" => "mokobodi", "n" => "Thapelo Mokobodi", "club" => "ORL", "role" => "Midfielder", "re" => /\bMokobodi\b/ },
   { "k" => "sebelebele", "n" => "Kamogelo Sebelebele", "club" => "ORL", "role" => "Right-back", "re" => /\bSebelebele\b/ },
-  { "k" => "hotto", "n" => "Deon Hotto", "club" => "ORL", "role" => "Player", "re" => /\bHotto\b/ },
+  { "k" => "hotto", "n" => "Deon Hotto", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/hotto.jpg", "re" => /\bHotto\b/ },
   { "k" => "maswanganyi", "n" => "Patrick Maswanganyi", "club" => "ORL", "role" => "Player", "re" => /\bMaswanganyi\b/ },
   { "k" => "padime", "n" => "Mpho Padime", "club" => "ORL", "role" => "Player", "re" => /\bPadime\b/ },
   { "k" => "nduli", "n" => "Sihle Nduli", "club" => "ORL", "role" => "Player", "re" => /\bNduli\b/ },
+  { "k" => "mariko", "n" => "Abdoulaye Mariko", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/mariko.jpg", "re" => /\bMariko\b/ }, # Soccer Laduma, 18 Aug 2026; no MTN 8 report names him yet
+  { "k" => "sibisi", "n" => "Nkosinathi Sibisi", "club" => "ORL", "role" => "Captain", "img" => "assets/sports/players/sibisi.jpg", "re" => /\bSibisi\b/ },
+  { "k" => "seema", "n" => "Lebone Seema", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/seema.jpg", "re" => /\bSeema\b/ },
+  { "k" => "makhaula", "n" => "Makhehleni Makhaula", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/makhaula.jpg", "re" => /\bMakhaula\b/ }, # on the squad page; no MTN 8 report names him yet
+  { "k" => "moremi", "n" => "Tshepang Moremi", "club" => "ORL", "role" => "Winger", "img" => "assets/sports/players/moremi.jpg", "re" => /\bMoremi\b/ },
+  { "k" => "dejong", "n" => "Andre de Jong", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/dejong.jpg", "re" => /\b[Dd]e Jong\b/ }, # on the squad page; no MTN 8 report names him yet
+  { "k" => "nemtajela", "n" => "Masindi Nemtajela", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/nemtajela.jpg", "re" => /\bNemtajela\b/ }, # on the squad page; no MTN 8 report names him yet
+  { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
   { "k" => "shezi", "n" => "Khulekani Shezi", "club" => "ARR", "role" => "Right-back", "re" => /\bShezi\b/ },
@@ -119,7 +127,7 @@ feeds.each do |xml|
     t = CGI.unescapeHTML(it[%r{<title>(.*?)</title>}m, 1].to_s)
     src = CGI.unescapeHTML(it[%r{<source[^>]*>(.*?)</source>}m, 1].to_s).strip
     src = src.sub(/\s*\|.*\z/, "") # "Vodacom Soccer | News" -> "Vodacom Soccer"
-    h = t.sub(/ - [^-]+\z/, "").strip
+    h = t.sub(/ - [^-]+\z/, "").sub(/\ANews \| /, "").strip # Vodacom Soccer titles start "News | "
     next if h.empty? || src =~ SKIP_SRC || h =~ SKIP_HEAD
     d = (Time.parse(it[%r{<pubDate>(.*?)</pubDate>}m, 1]).utc rescue nil) or next
     next unless d.strftime("%F").between?(SEASON[:from], SEASON[:to])
