@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:04:23Z",
+  "updated": "2026-12-10T16:18:27Z",
   "competition": "MTN 8",
   "season": 2026,
   "note": "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
@@ -297,6 +297,7 @@
           "n": "Yanela Mbuthuma",
           "club": "ORL",
           "role": "Striker",
+          "img": "assets/sports/players/mbuthuma.jpg",
           "reports": 2
         },
         {
@@ -1516,6 +1517,7 @@
           "n": "Yanela Mbuthuma",
           "club": "ORL",
           "role": "Striker",
+          "img": "assets/sports/players/mbuthuma.jpg",
           "reports": 8
         },
         {
@@ -4026,7 +4028,8 @@
             "lungu",
             "lwamba",
             "poggenpoel",
-            "sibisi"
+            "sibisi",
+            "mbuthuma"
           ],
           "result": true,
           "by": null
@@ -4334,6 +4337,14 @@
           "club": "ORL",
           "role": "Defender",
           "img": "assets/sports/players/hotto.jpg",
+          "reports": 1
+        },
+        {
+          "k": "mbuthuma",
+          "n": "Yanela Mbuthuma",
+          "club": "ORL",
+          "role": "Striker",
+          "img": "assets/sports/players/mbuthuma.jpg",
           "reports": 1
         },
         {
