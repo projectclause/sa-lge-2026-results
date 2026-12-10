@@ -189,6 +189,13 @@
       "chars": 1654,
       "at": "2026-12-01T06:30:13Z"
     },
+    "mangaung-mayoral-committee": {
+      "file": "audio/mangaung-mayoral-committee.mp3",
+      "sec": 30,
+      "hash": "4d404c99c684",
+      "chars": 428,
+      "at": "2026-12-10T15:57:51Z"
+    },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
       "sec": 300,
@@ -261,7 +268,7 @@
     }
   },
   "month": "2026-12",
-  "used": 399506,
+  "used": 399934,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
