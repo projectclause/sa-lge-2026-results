@@ -306,6 +306,7 @@ pages = {
   "mbalula-v-dlamini-zuma.html" => { "@type" => "WebPage", "name" => "Mbalula v Dlamini-Zuma case tracker", "description" => "What South African outlets report about Fikile Mbalula’s defamation case against Nkosazana Dlamini-Zuma over vote-buying claims at the ANC’s 2022 Nasrec conference, with links to every original report." },
   "judge-motha.html" => { "@type" => "WebPage", "name" => "Judge Motha tracker", "description" => "What South African outlets report about Judge Mandlenkosi Motha: the Judicial Conduct Committee ruling against him, his resignation and the reaction." },
   "concourt-asylum.html" => { "@type" => "WebPage", "name" => "ConCourt asylum costs tracker", "description" => "What South African outlets report about the Constitutional Court ruling that set aside a personal costs order against two asylum seekers’ lawyers and ordered Home Affairs and the NDPP to pay their appeal costs." },
+  "anti-illegal-immigration.html" => { "@type" => "WebPage", "name" => "Anti-illegal immigration tracker", "description" => "What South African and international outlets report about South Africa’s anti-illegal immigration movement, including March and March’s protests, court orders, and the government’s response." },
   "uct-gaza.html" => { "@type" => "WebPage", "name" => "UCT Gaza ruling tracker", "description" => "What South African and international outlets report about the Western Cape High Court ruling that dismissed Professor Adam Mendelsohn’s challenge to UCT Council’s 2024 Gaza resolutions." },
   "gnu.html" => { "@type" => "WebPage", "name" => "GNU: Government of National Unity tracker", "description" => "What South African and international outlets report about South Africa’s Government of National Unity: the DA and ANC rift, the cabinet ministers who serve in it, and every original report." },
   "sa-wef.html" => { "@type" => "WebPage", "name" => "SA at WEF", "description" => "What South African and international outlets report about South Africa at the World Economic Forum: Team South Africa's pitch for Davos 2027, the people leading it, and every original report." },
@@ -345,6 +346,7 @@ urls << ["#{SITE}/mbalula-v-dlamini-zuma.html", "2026-12-09", "daily", "0.6"]
 urls << ["#{SITE}/judge-motha.html", "2026-12-09", "daily", "0.6"]
 urls << ["#{SITE}/concourt-asylum.html", "2026-12-10", "daily", "0.6"]
 urls << ["#{SITE}/uct-gaza.html", "2026-12-10", "daily", "0.6"]
+urls << ["#{SITE}/anti-illegal-immigration.html", "2026-12-10", "daily", "0.6"]
 urls << ["#{SITE}/gnu-news-tracker.html", "2026-12-09", "daily", "0.5"]
 urls << ["#{SITE}/sa-wef.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/party-intelligence.html", "2026-12-06", "weekly", "0.6"]
