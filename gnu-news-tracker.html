@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="theme-color" content="#17203a"> <!-- phone browser bar in the tracker navy -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GNU News Tracker (beta): how the GNU stories spread | PREAMBLE</title>
   <meta name="description" content="An animated map of how stories about South Africa’s Government of National Unity spread across news outlets and voices, day by day: play the timeline, see the surges and who is trending.">
@@ -502,7 +503,33 @@
     .bx .pnt-legend { display: none; }
     @media (max-width: 720px) { .bx-h { font-size: 21px; } .bx-tlh { flex-basis: 100%; font-size: 13px; color: #6b6b6b; } }
       .ed-kicker .gnt-back { margin-right: 8px; color: inherit; text-decoration: none; font-weight: 700; }
-  </style>
+      /* the tracker's own look, after a news site's story header: a dark bar with a white wordmark and an inset rule, then a dark band with
+       a typewriter-style label, a big white headline and a serif standfirst, so readers know they are in a News Tracker */
+    :root{--nt-navy:#17203a;--nt-ink:#fff;--nt-soft:rgba(255,255,255,.88);--nt-dim:rgba(255,255,255,.62);--nt-rule:rgba(255,255,255,.22);
+      --nt-mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;--nt-serif:Georgia,"Times New Roman",Times,serif}
+    .pnt-page{overflow-x:clip}
+    .pnt-page .masthead{background:var(--nt-navy);border-bottom:0}
+    .pnt-page .masthead-row{height:64px;box-shadow:inset 0 -1px 0 var(--nt-rule)}
+    .pnt-page .masthead .brand,.pnt-page .masthead .secmenu summary,.pnt-page .masthead .sec-search,.pnt-page .masthead .secnav>.sec>a{color:var(--nt-ink)}
+    .pnt-page .masthead .brand{font:800 24px/1 "DM Sans",sans-serif;letter-spacing:-.01em}
+    .pnt-page .masthead .brand-sep{background:var(--nt-rule)}
+    .pnt-page .masthead .secmenu[open] summary,.pnt-page .masthead .secmenu summary:hover{background:rgba(255,255,255,.14);color:var(--nt-ink)}
+    .pnt-page .masthead .secnav .sec>a[aria-current]{color:var(--nt-ink);box-shadow:inset 0 -2px 0 var(--nt-ink)}
+    .nt-band{background:var(--nt-navy);color:var(--nt-ink);margin:-34px calc(50% - 50vw) 22px;padding:56px calc(50vw - 50%) 34px}
+    .nt-band-in{max-width:760px;margin:0 auto;display:flex;flex-direction:column}
+    .nt-band .ed-kicker{order:1;color:var(--nt-ink);margin:0 0 22px;font:400 15px/1.2 var(--nt-mono);letter-spacing:.06em}
+    .nt-band .ed-kicker .beta{font-family:var(--nt-mono);color:var(--nt-soft);border-color:var(--nt-rule)}
+    .nt-band .info{color:var(--nt-ink);border-color:var(--nt-ink);background:transparent}
+    .nt-band .ed-title{order:2;color:var(--nt-ink);font-weight:700;line-height:1.08;margin:0 0 18px}
+    .nt-band .ed-lede{order:3;color:var(--nt-soft);margin:0;font:400 24px/1.45 var(--nt-serif)}
+    .nt-band .ed-lede b,.nt-band .ed-lede button.pnt-go{color:var(--nt-soft);font-weight:400;font-family:inherit;font-size:inherit;line-height:inherit}
+    .nt-band .ed-lede button.pnt-go{text-decoration-color:var(--nt-dim)}
+    .nt-band .nt-back{order:4;margin:26px 0 0;font:400 13px/1.4 var(--nt-mono);letter-spacing:.02em;color:var(--nt-dim)}
+    .nt-band .nt-back a{color:var(--nt-soft);text-decoration:underline;text-decoration-color:var(--nt-rule);text-underline-offset:3px}
+    .ed-title.is-pending{visibility:hidden}
+    @media (max-width:620px){.pnt-page .masthead-row{height:58px}.pnt-page .masthead .brand{font-size:21px}.nt-band{margin-top:-22px;padding-top:40px;padding-bottom:28px}.nt-band .ed-kicker{font-size:13.5px;margin-bottom:18px}.nt-band .ed-lede{font-size:20px}}
+</style>
+  <script src="js/fit-lines.js" defer></script>
 </head>
 <body class="rs-page pnt-page">
   <header class="masthead">
@@ -515,9 +542,12 @@
 
   <main class="pnt" id="top">
     <header class="ed-head bf-brief"><h1 hidden>GNU News Tracker</h1>
-<p class="ed-kicker"><a class="gnt-back" href="gnu.html">‹ GNU</a> GNU News Tracker <span class="info-wrap"><button class="info" type="button" aria-expanded="false" aria-controls="info-pop" aria-label="About the News Tracker">i</button><span class="info-pop" id="info-pop" role="tooltip" hidden>Every report, column and video on South Africa’s Government of National Unity that Preamble’s GNU tracker follows, traced from the outlet that published it to the story it belongs to. Press play to watch the coverage build, day by day.</span></span> <span class="beta">BETA</span></p>
-<h2 class="ed-title" id="greet">Here’s how the GNU story spread and went global today.</h2>
+<div class="nt-band"><div class="nt-band-in">
+<p class="ed-kicker">News Tracker · GNU <span class="info-wrap"><button class="info" type="button" aria-expanded="false" aria-controls="info-pop" aria-label="About the News Tracker">i</button><span class="info-pop" id="info-pop" role="tooltip" hidden>Every report, column and video on South Africa’s Government of National Unity that Preamble’s GNU tracker follows, traced from the outlet that published it to the story it belongs to. Press play to watch the coverage build, day by day.</span></span> <span class="beta">BETA</span></p>
+<h2 class="ed-title is-pending" id="greet" data-fit-lines="3">Here’s how the GNU story spread and went global today.</h2>
 <p class="ed-lede" aria-live="polite"></p>
+<p class="nt-back"><a href="gnu.html">‹ Back to the GNU tracker</a></p>
+</div></div>
 <ul class="ed-brief"><li><span>Went global</span><div class="ed-b-gl"></div></li><li><span>Key players</span><div class="ed-b-tv" data-g="player"></div></li><li><span>Busiest voices</span><div class="ed-b-tv" data-g="voice"></div></li><li><span>Tracked so far</span><div class="ed-b-ct"></div></li></ul>
 <p class="ed-byline"><span id="ed-updated"></span></p>
 </header>
@@ -617,11 +647,11 @@
     };
     const sleep = (ms, tok) => new Promise((res) => setTimeout(() => res(tok === S.tok), ms));
 
-    /* ---------- greeting: Africa/Johannesburg time, types itself once ---------- */
-    const GREET = (() => { const h = +new Intl.DateTimeFormat("en-ZA", { timeZone: "Africa/Johannesburg", hour: "numeric", hourCycle: "h23" }).format(new Date()); return h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening"; })();
-    // the headline: the greeting plus the day's fastest-growing story
-    function headline(full) { const el = $("#greet"); if (el.textContent !== full) el.textContent = full; }
-    $("#greet").textContent = `${GREET}.`;
+    /* ---------- headline ---------- */
+    // the headline: the day's fastest-growing story
+    // the placeholder stays invisible until the real headline is written, so a slow phone never shows the swap
+    function headline(full) { const el = $("#greet"); if (el.textContent !== full) el.textContent = full; el.classList.remove("is-pending"); }
+    setTimeout(() => $("#greet").classList.remove("is-pending"), 5000); // if the data never arrives, show the placeholder
 
     let MAP_READY = new Promise(() => {});
     const S = { tok: 0, playing: false, cur: 0, days: [], nodes: [], links: [], focus: null, hidden: new Set(), prevRank: [] };
@@ -1016,14 +1046,14 @@
     function brief(d, kids) {
       const when = d === S.days.length - 1 ? "today" : `on ${shortDate(S.days[d])}`;
       const lede = $(".ed-lede");
-      if (!kids.length) { headline(`${GREET}. Here’s how the GNU story has spread so far.`); lede.textContent = `No new pieces or reports were added ${when}.`; return; }
+      if (!kids.length) { headline(`Here’s how the GNU story has spread so far`); lede.textContent = `No new pieces or reports were added ${when}.`; return; }
       const best = (key, arr = kids) => { const m = d3.rollup(arr, (v) => v.length, key); return d3.greatest([...m], (x) => x[1]); };
       const st = best((c) => c.story), ou = best((c) => c.outlet);
       const nStories = new Set(kids.map((c) => c.story)).size;
       const top = (keep) => { const m = d3.rollup(kids.filter((c) => c.type === "piece" && c.j && keep(S.J[c.j] || {})), (v) => new Set(v.map((c) => c.item)).size, (c) => c.j); return d3.greatest([...m], (x) => x[1]); };
       const vo = top((p) => p.group === "player"), rep = top((p) => p.group !== "player");
       const lab = String(st[0].label).trim();
-      headline(`${GREET}. ${lab}${/[.?!]$/.test(lab) ? "" : "."}`);
+      headline(lab.replace(/\.$/, ""));
       const nm = (j) => `<button type="button" class="pnt-go" data-j="${esc(j)}">${esc(S.J[j]?.n || j)}</button>`;
       let h = `<button type="button" class="pnt-go" data-s="${esc(st[0].id)}">The story</button> drew <b>${pl2(st[1], "new piece or report", "new pieces and reports")}</b> ${when}${nStories > 1 ? ", more than any other story" : ""}.`;
       if (ou) h += ` <b>${esc(ou[0].label)}</b> was the busiest outlet${vo ? `, and ${nm(vo[0])} the key player most written about` : rep ? `, and ${nm(rep[0])} the busiest voice` : ""}.`;
