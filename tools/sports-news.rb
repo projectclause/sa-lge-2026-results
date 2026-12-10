@@ -72,6 +72,7 @@ PEOPLE = [
   { "k" => "radiopane", "n" => "Boitumelo Radiopane", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/radiopane.jpg", "re" => /\bRadiopane\b/ },
   { "k" => "mmolai", "n" => "Matome Mmolai", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/mmolai.jpg", "re" => /\bMmolai\b/ },
   { "k" => "xoki", "n" => "Tapelo Xoki", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/xoki.jpg", "re" => /\bXoki\b/ },
+  { "k" => "pedersen", "n" => "Sebastian Pedersen", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/pedersen.jpg", "re" => /\bPedersen\b/ },
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
