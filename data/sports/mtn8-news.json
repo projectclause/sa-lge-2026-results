@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:52:04Z",
+  "updated": "2026-12-10T15:41:17Z",
   "competition": "MTN 8",
   "season": 2026,
   "note": "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
@@ -1201,6 +1201,27 @@
           "result": true
         },
         {
+          "h": "Pirates cruise past Sekhukhune to book MTN8 final berth",
+          "src": "PSL.co.za",
+          "url": "https://psl.co.za/news/article/5615814-pirates-cruise-past-sekhukhune-to-boo",
+          "d": "2026-08-29T18:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+            "mokobodi",
+            "lungu",
+            "mbuthuma",
+            "sebelebele",
+            "chaine",
+            "ndaba"
+          ],
+          "result": true,
+          "by": null
+        },
+        {
           "h": "Mbuthuma leads Pirates to fifth straight MTN8 final",
           "src": "TimesLIVE",
           "url": "https://www.timeslive.co.za/sport/soccer/2026-08-29-mbuthuma-leads-pirates-to-fifth-straight-mtn8-final/",
@@ -1431,6 +1452,7 @@
       "outlets": [
         "Vodacom Soccer",
         "Goal.com",
+        "PSL.co.za",
         "TimesLIVE",
         "Soccer Laduma",
         "SABC Sport",
@@ -1458,6 +1480,13 @@
           "n": "Yanela Mbuthuma",
           "club": "ORL",
           "role": "Striker",
+          "reports": 8
+        },
+        {
+          "k": "lungu",
+          "n": "Gamphani Lungu",
+          "club": "ORL",
+          "role": "Player",
           "reports": 7
         },
         {
@@ -1468,25 +1497,25 @@
           "reports": 7
         },
         {
-          "k": "lungu",
-          "n": "Gamphani Lungu",
-          "club": "ORL",
-          "role": "Player",
-          "reports": 6
-        },
-        {
           "k": "mokobodi",
           "n": "Thapelo Mokobodi",
           "club": "ORL",
           "role": "Midfielder",
-          "reports": 4
+          "reports": 5
         },
         {
           "k": "sebelebele",
           "n": "Kamogelo Sebelebele",
           "club": "ORL",
           "role": "Right-back",
-          "reports": 4
+          "reports": 5
+        },
+        {
+          "k": "chaine",
+          "n": "Sipho Chaine",
+          "club": "ORL",
+          "role": "Goalkeeper",
+          "reports": 3
         },
         {
           "k": "kaze",
@@ -1503,17 +1532,18 @@
           "reports": 3
         },
         {
-          "k": "chaine",
-          "n": "Sipho Chaine",
-          "club": "ORL",
-          "role": "Goalkeeper",
-          "reports": 2
-        },
-        {
           "k": "hotto",
           "n": "Deon Hotto",
           "club": "ORL",
           "role": "Player",
+          "reports": 1
+        },
+        {
+          "k": "ndaba",
+          "n": "Nkosikhona Ndaba",
+          "club": "ORL",
+          "role": "Player",
+          "img": "assets/sports/players/ndaba.jpg",
           "reports": 1
         }
       ],
@@ -4033,7 +4063,8 @@
             "lungu",
             "maswanganyi",
             "poggenpoel",
-            "ouaddou"
+            "ouaddou",
+            "ndaba"
           ],
           "result": false,
           "by": "Neville Khoza"
@@ -4231,6 +4262,14 @@
           "n": "Khalil Ben Youssef",
           "club": "DUR",
           "role": "Coach",
+          "reports": 1
+        },
+        {
+          "k": "ndaba",
+          "n": "Nkosikhona Ndaba",
+          "club": "ORL",
+          "role": "Player",
+          "img": "assets/sports/players/ndaba.jpg",
           "reports": 1
         }
       ],

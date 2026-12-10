@@ -33,7 +33,7 @@ CLUBS = {
   "ARR" => /\b(Golden Arrows|Arrows|Abafana Bes.?thende)\b/i
 }.freeze
 
-# People are added only with the club and role a report states (a person's tags in data/sports/mtn8-found-reports.json
+# People are added only with the club and role a report states; "img" is a photo Preamble supplied (a person's tags in data/sports/mtn8-found-reports.json
 # come from reading the article); nobody is added from memory. club nil = not a club (e.g. police).
 PEOPLE = [
   { "k" => "mokoena", "n" => "Teboho Mokoena", "club" => "SUN", "role" => "Midfielder", "re" => /\bTeboho Mokoena\b|\bT\. Mokoena\b/ },
@@ -57,6 +57,7 @@ PEOPLE = [
   { "k" => "maswanganyi", "n" => "Patrick Maswanganyi", "club" => "ORL", "role" => "Player", "re" => /\bMaswanganyi\b/ },
   { "k" => "padime", "n" => "Mpho Padime", "club" => "ORL", "role" => "Player", "re" => /\bPadime\b/ },
   { "k" => "nduli", "n" => "Sihle Nduli", "club" => "ORL", "role" => "Player", "re" => /\bNduli\b/ },
+  { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
   { "k" => "shezi", "n" => "Khulekani Shezi", "club" => "ARR", "role" => "Right-back", "re" => /\bShezi\b/ },
