@@ -16,7 +16,7 @@
   const wrap = document.createElement("div");
   wrap.className = "ask";
   wrap.innerHTML = `
-    <div class="ask-thread" hidden><div class="ask-head"><span>Ask the results</span><button type="button" class="ask-x" aria-label="Close conversation">×</button></div><div class="ask-msgs" aria-live="polite"></div></div>
+    <div class="ask-thread" hidden><div class="ask-head"><span>${window.ASK_HEAD || "Ask the results"}</span><button type="button" class="ask-x" aria-label="Close conversation">×</button></div><div class="ask-msgs" aria-live="polite"></div></div>
     <ul class="ask-sug" role="listbox" hidden></ul>
     <form class="ask-bar" autocomplete="off"><input class="ask-in" type="text" placeholder="Ask about the 2026 results… e.g. Who won Polokwane?" aria-label="Ask about the 2026 results"><button class="ask-go" type="submit" aria-label="Send">${SEND}</button></form>`;
   document.body.appendChild(wrap);

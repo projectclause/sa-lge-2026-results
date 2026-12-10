@@ -18,20 +18,21 @@
    "k": "mothibi",
    "n": "Andy Mothibi",
    "role": "National Director of Public Prosecutions; ordered to pay the lawyers’ appeal costs",
-   "short": "NDPP",
-   "img": "assets/faces/mothibi.png"
+   "short": "NDPP"
   },
   {
    "k": "ngcukaitobi",
    "n": "Tembeka Ngcukaitobi",
    "role": "Acting Constitutional Court justice; wrote the unanimous judgment",
-   "short": "Acting Justice"
+   "short": "Acting Justice",
+   "img": "assets/issues/tembeka-ngcukaitobi.webp"
   },
   {
    "k": "budlender",
    "n": "Steven Budlender",
    "role": "Acting Constitutional Court justice; read the judgment",
-   "short": "Acting Justice"
+   "short": "Acting Justice",
+   "img": "assets/issues/steven-budlender.webp"
   },
   {
    "k": "manamela",
@@ -43,7 +44,8 @@
    "k": "vobi",
    "n": "Sinethemba Isaac Vobi",
    "role": "Advocate for the six asylum seekers",
-   "short": "Advocate"
+   "short": "Advocate",
+   "img": "assets/issues/sinethemba-vobi.webp"
   },
   {
    "k": "maya",
@@ -69,7 +71,8 @@
      "t": "2026-12-09T17:45:00Z",
      "url": "https://sundayworld.co.za/news/concourt-orders-home-affairs-minister-npa-to-pay-asylum-seekers-lawyers/"
     }
-   ]
+   ],
+   "img": "assets/journalists/tshwarelo-eseng-mogakane.jpg"
   },
   {
    "k": "mitchley",
@@ -86,7 +89,8 @@
      "t": "2026-12-09T14:00:00Z",
      "url": "https://www.news24.com/southafrica/crime-and-courts/concourt-overturns-personal-costs-order-against-lawyers-accused-of-using-recycled-affidavits-20261209/"
     }
-   ]
+   ],
+   "img": "assets/journalists/alex-mitchley.jpg"
   },
   {
    "k": "mudzuli",
@@ -139,7 +143,8 @@
      "t": "2026-07-07T13:23:00Z",
      "url": "https://www.citizen.co.za/news/concourt-confirms-asylum-law-unconstitutional-over-failure-to-consider-merits-of-claims/"
     }
-   ]
+   ],
+   "img": "assets/journalists/enkosi-selane.jpg"
   }
  ],
  "stories": [
