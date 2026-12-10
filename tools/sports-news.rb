@@ -62,6 +62,7 @@ PEOPLE = [
   { "k" => "seema", "n" => "Lebone Seema", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/seema.jpg", "re" => /\bSeema\b/ },
   { "k" => "makhaula", "n" => "Makhehleni Makhaula", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/makhaula.jpg", "re" => /\bMakhaula\b/ }, # on the squad page; no MTN 8 report names him yet
   { "k" => "moremi", "n" => "Tshepang Moremi", "club" => "ORL", "role" => "Winger", "img" => "assets/sports/players/moremi.jpg", "re" => /\bMoremi\b/ },
+  { "k" => "dejong", "n" => "Andre de Jong", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/dejong.jpg", "re" => /\b[Dd]e Jong\b/ }, # on the squad page; no MTN 8 report names him yet
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
