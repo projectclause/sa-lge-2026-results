@@ -56,7 +56,7 @@ PEOPLE = [
   { "k" => "hotto", "n" => "Deon Hotto", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/hotto.jpg", "re" => /\bHotto\b/ },
   { "k" => "maswanganyi", "n" => "Patrick Maswanganyi", "club" => "ORL", "role" => "Player", "re" => /\bMaswanganyi\b/ },
   { "k" => "padime", "n" => "Mpho Padime", "club" => "ORL", "role" => "Player", "re" => /\bPadime\b/ },
-  { "k" => "nduli", "n" => "Sihle Nduli", "club" => "ORL", "role" => "Player", "re" => /\bNduli\b/ },
+  { "k" => "nduli", "n" => "Sihle Nduli", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/nduli.jpg", "re" => /\bNduli\b/ },
   { "k" => "mariko", "n" => "Abdoulaye Mariko", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/mariko.jpg", "re" => /\bMariko\b/ }, # Soccer Laduma, 18 Aug 2026; no MTN 8 report names him yet
   { "k" => "sibisi", "n" => "Nkosinathi Sibisi", "club" => "ORL", "role" => "Captain", "img" => "assets/sports/players/sibisi.jpg", "re" => /\bSibisi\b/ },
   { "k" => "seema", "n" => "Lebone Seema", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/seema.jpg", "re" => /\bSeema\b/ },
