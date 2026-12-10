@@ -102,7 +102,7 @@
     };
     show();
     // design samples (?nt=a|b|c): the first tap reveals the whole headline in place; "Open story" then follows the link
-    const ND = (new URLSearchParams(location.search).get("nt") || window.NT_DESIGN || "a").toLowerCase();
+    const ND = (new URLSearchParams(location.search).get("nt") || window.NT_DESIGN || "g").toLowerCase();
     if (/^[abcg]$/.test(ND)) {
       box.classList.add("nt-d" + ND);
       if (ND === "g") box.classList.add("nt-da");
