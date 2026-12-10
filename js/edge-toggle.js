@@ -5,7 +5,7 @@
   "use strict";
   const me = document.currentScript || {}, ds = me.dataset || {};
   const style = new URLSearchParams(location.search).get("toggle") || ds.style || "switch";
-  const IC = { news: '<path d="M4 5h16v14H4zM8 9h8M8 13h8M8 17h5"/>', sport: '<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/>', data: '<path d="M5 20V10M12 20V4M19 20v-7"/>' };
+  const IC = { news: '<path d="M4 5h16v14H4zM8 9h8M8 13h8M8 17h5"/>', sport: '<circle cx="12" cy="12" r="9.2"/><path d="M12 8.6l3.2 2.3-1.2 3.8h-4l-1.2-3.8z" fill="currentColor"/><path d="M12 8.6V2.9M15.2 10.9l5.2-1.7M14 14.7l3.3 4.5M10 14.7l-3.3 4.5M8.8 10.9 3.6 9.2"/>', data: '<path d="M5 20V10M12 20V4M19 20v-7"/>' };
   const S = [
     { k: "news", label: "News", sub: "Politics and trackers", col: "#111111", href: ds.news || "beta.html" },
     { k: "sport", label: "Sports", sub: "Scores and fixtures", col: "#0a7d3b", href: ds.sports || "" },
@@ -21,12 +21,22 @@
     .et button, .et a { -webkit-tap-highlight-color: transparent; }
     .et button:focus-visible, .et a:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
     /* light switch */
-    .et-sw { right: 8px; width: 50px; height: 140px; border-radius: 999px; background: rgba(240,240,238,.92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
-      box-shadow: inset 0 1px 3px rgba(0,0,0,.14), 0 4px 14px rgba(0,0,0,.10); display: grid; grid-template-rows: repeat(3, 1fr); }
-    .et-sw a { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; color: #777; transition: color .25s; }
+    /* light switch in Liquid Glass: a clear frosted capsule with a bright rim; the knob is a glossy bead tinted by the section colour */
+    .et-sw { right: 8px; width: 52px; height: 144px; border-radius: 999px; display: grid; grid-template-rows: repeat(3, 1fr);
+      background: linear-gradient(160deg, rgba(255,255,255,.55), rgba(255,255,255,.22) 45%, rgba(255,255,255,.38));
+      backdrop-filter: blur(14px) saturate(220%) brightness(1.06); -webkit-backdrop-filter: blur(14px) saturate(220%) brightness(1.06);
+      box-shadow: 0 0 0 .5px rgba(0,0,0,.12), inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.35), 0 10px 28px rgba(0,0,0,.14), 0 2px 6px rgba(0,0,0,.06); }
+    .et-sw::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; pointer-events: none;
+      background: linear-gradient(150deg, rgba(255,255,255,.95), rgba(255,255,255,.15) 35%, rgba(255,255,255,0) 55%, rgba(255,255,255,.7));
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+    .et-sw::after { content: ""; position: absolute; left: 8px; right: 8px; top: 5px; height: 38%; border-radius: 999px; pointer-events: none;
+      background: radial-gradient(120% 90% at 50% 0%, rgba(255,255,255,.55), rgba(255,255,255,0) 70%); }
+    .et-sw a { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; color: rgba(17,17,17,.6); transition: color .25s; }
     .et-sw a[aria-current="page"] { color: #fff; }
-    .et-sw .et-knob { position: absolute; left: 4px; top: 4px; width: 42px; height: 42px; border-radius: 50%; background: var(--c, #111); box-shadow: 0 4px 10px rgba(0,0,0,.28);
-      transition: transform .4s cubic-bezier(.5,1.5,.4,1), background .3s; }
+    .et-sw .et-knob { position: absolute; z-index: 1; left: 5px; top: 5px; width: 42px; height: 42px; border-radius: 50%;
+      background: radial-gradient(70% 60% at 35% 25%, rgba(255,255,255,.45), rgba(255,255,255,0) 60%), var(--c, #111);
+      box-shadow: inset 0 1px 1px rgba(255,255,255,.55), inset 0 -3px 6px rgba(0,0,0,.25), 0 6px 14px rgba(0,0,0,.28);
+      transition: transform .45s cubic-bezier(.5,1.5,.4,1), background-color .3s; }
     .et-sw .et-name { position: absolute; right: 58px; white-space: nowrap; font-size: 12px; font-weight: 700; color: #fff; background: var(--c, #111); padding: 5px 9px; border-radius: 999px;
       opacity: 0; transform: translateX(6px); transition: opacity .25s, transform .25s, top .4s cubic-bezier(.5,1.5,.4,1); pointer-events: none; }
     .et-sw.say .et-name { opacity: 1; transform: none; }
@@ -41,6 +51,17 @@
     .et-h .et-sq { width: 40px; height: 40px; border-radius: 12px; color: #fff; display: flex; align-items: center; justify-content: center; flex: none; }
     .et-h .et-sheet b { display: block; font-size: 15px; } .et-h .et-sheet small { display: block; color: #6b6b6b; font-size: 12px; margin-top: 1px; }
     .et-h .et-sheet .soon small::after { content: " · coming soon"; color: #b0b0b0; }
+    /* glass styles: ?glass=2 tinted, 3 smoked, 4 clear bead, 5 aurora */
+    .et-sw.g2 { background: linear-gradient(160deg, color-mix(in srgb, var(--c, #111) 22%, rgba(255,255,255,.55)), rgba(255,255,255,.25) 50%, color-mix(in srgb, var(--c, #111) 14%, rgba(255,255,255,.4))); transition: background .4s; }
+    .et-sw.g3 { background: linear-gradient(160deg, rgba(40,40,40,.62), rgba(10,10,10,.42) 50%, rgba(30,30,30,.58)); box-shadow: 0 0 0 .5px rgba(255,255,255,.18), inset 0 1px 0 rgba(255,255,255,.35), 0 10px 28px rgba(0,0,0,.25); }
+    .et-sw.g3 a { color: rgba(255,255,255,.75); }
+    .et-sw.g3 a[aria-current="page"] { color: var(--c, #111); }
+    .et-sw.g3 .et-knob { background: radial-gradient(70% 60% at 35% 25%, rgba(255,255,255,1), rgba(255,255,255,.82) 70%); box-shadow: inset 0 -2px 5px rgba(0,0,0,.12), 0 6px 14px rgba(0,0,0,.35); }
+    .et-sw.g4 .et-knob { background: radial-gradient(80% 70% at 35% 25%, rgba(255,255,255,.95), rgba(255,255,255,.35) 65%, rgba(255,255,255,.2));
+      backdrop-filter: blur(4px) saturate(250%); -webkit-backdrop-filter: blur(4px) saturate(250%); box-shadow: 0 0 0 1px rgba(255,255,255,.9), 0 0 0 1.5px rgba(0,0,0,.08), inset 0 -3px 8px rgba(0,0,0,.08), 0 6px 16px rgba(0,0,0,.18); }
+    .et-sw.g4 a[aria-current="page"] { color: var(--c, #111); }
+    .et-sw.g5 { background: linear-gradient(165deg, rgba(227,255,214,.75), rgba(217,255,244,.55) 35%, rgba(222,248,255,.55) 65%, rgba(229,242,255,.75)); }
+    .et-sw.g5 .et-knob { background: radial-gradient(70% 60% at 35% 25%, rgba(255,255,255,.5), rgba(255,255,255,0) 60%), linear-gradient(150deg, var(--c, #111), color-mix(in srgb, var(--c, #111) 60%, #38bdf8)); }
     .et-tip { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #111; color: #fff; font: 600 13px/1 "DM Sans", system-ui, sans-serif; padding: 9px 13px; border-radius: 999px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 80; }
     .et-tip.on { opacity: 1; }
     @media print { .et { display: none; } }
@@ -65,12 +86,13 @@
     document.addEventListener("click", (e) => { if (box.classList.contains("open") && !box.contains(e.target)) setOpen(false); });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") setOpen(false); });
   } else {
-    box.className = "et et-sw";
+    const glass = new URLSearchParams(location.search).get("glass") || ds.glass || "1";
+    box.className = "et et-sw g" + glass;
     box.innerHTML = `<span class="et-knob"></span><span class="et-name"></span>` + S.map((s, i) => `<a href="${s.href || "#"}" data-i="${i}" aria-label="${s.label}"${i === cur ? ' aria-current="page"' : ""}>${ic(s.k)}</a>`).join("");
     document.body.appendChild(box);
     const knob = box.querySelector(".et-knob"), name = box.querySelector(".et-name"), links = [...box.querySelectorAll("a")];
     const show = (i, say) => {
-      box.style.setProperty("--c", S[i].col); knob.style.transform = `translateY(${i * 46}px)`;
+      box.style.setProperty("--c", S[i].col); knob.style.transform = `translateY(${i * 46.5}px)`;
       links.forEach((a, j) => j === i ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
       name.textContent = S[i].label; name.style.top = (4 + i * 46 + 21 - 12) + "px";
       if (say) { box.classList.add("say"); clearTimeout(show.t); show.t = setTimeout(() => box.classList.remove("say"), 1300); }
@@ -80,7 +102,7 @@
       e.preventDefault(); if (i === cur) { show(i, true); return; }
       const back = cur; show(i, true);
       if (S[i].href) { cur = i; setTimeout(() => { location.href = S[i].href; }, 450); }
-      else { soon(S[i]); setTimeout(() => show(back, false), 1500); }
+      else { name.textContent = S[i].label + " · coming soon"; setTimeout(() => show(back, false), 1500); }
     }));
   }
 })();
