@@ -23,10 +23,10 @@
     },
     "anc-regions": {
       "file": "audio/anc-regions.mp3",
-      "sec": 171,
-      "hash": "c2b4c5fb596e",
-      "chars": 2457,
-      "at": "2026-12-09T19:14:10Z"
+      "sec": 178,
+      "hash": "2fd37a016fd1",
+      "chars": 2584,
+      "at": "2026-12-10T03:52:31Z"
     },
     "auto-cape-town": {
       "file": "audio/auto-cape-town.mp3",
@@ -191,10 +191,10 @@
     },
     "mashaba-first-days": {
       "file": "audio/mashaba-first-days.mp3",
-      "sec": 293,
-      "hash": "f43ebaf066a4",
-      "chars": 4096,
-      "at": "2026-12-09T17:43:23Z"
+      "sec": 300,
+      "hash": "b10e044579a1",
+      "chars": 4176,
+      "at": "2026-12-10T03:52:31Z"
     },
     "mk": {
       "file": "audio/mk.mp3",
@@ -261,7 +261,7 @@
     }
   },
   "month": "2026-12",
-  "used": 374090,
+  "used": 380850,
   "provider": "azure",
   "voice": "en-GB-RyanNeural"
 }
