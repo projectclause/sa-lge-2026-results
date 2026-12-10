@@ -59,6 +59,7 @@ PEOPLE = [
   { "k" => "nduli", "n" => "Sihle Nduli", "club" => "ORL", "role" => "Player", "re" => /\bNduli\b/ },
   { "k" => "mariko", "n" => "Abdoulaye Mariko", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/mariko.jpg", "re" => /\bMariko\b/ }, # Soccer Laduma, 18 Aug 2026; no MTN 8 report names him yet
   { "k" => "sibisi", "n" => "Nkosinathi Sibisi", "club" => "ORL", "role" => "Captain", "img" => "assets/sports/players/sibisi.jpg", "re" => /\bSibisi\b/ },
+  { "k" => "seema", "n" => "Lebone Seema", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/seema.jpg", "re" => /\bSeema\b/ },
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },

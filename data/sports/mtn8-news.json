@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:52:21Z",
+  "updated": "2026-12-10T15:59:52Z",
   "competition": "MTN 8",
   "season": 2026,
   "note": "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
@@ -53,7 +53,8 @@
             "lungu",
             "mbuthuma",
             "chaine",
-            "sibisi"
+            "sibisi",
+            "seema"
           ],
           "result": false,
           "by": null
@@ -151,7 +152,8 @@
             "cardoso",
             "ouaddou",
             "matuludi",
-            "chaine"
+            "chaine",
+            "seema"
           ],
           "result": false,
           "by": null
@@ -189,7 +191,8 @@
             "cardoso",
             "ouaddou",
             "lungu",
-            "sibisi"
+            "sibisi",
+            "seema"
           ],
           "result": true,
           "by": null
@@ -254,6 +257,14 @@
           "n": "Sipho Chaine",
           "club": "ORL",
           "role": "Goalkeeper",
+          "reports": 3
+        },
+        {
+          "k": "seema",
+          "n": "Lebone Seema",
+          "club": "ORL",
+          "role": "Defender",
+          "img": "assets/sports/players/seema.jpg",
           "reports": 3
         },
         {
@@ -1226,7 +1237,8 @@
             "mbuthuma",
             "sebelebele",
             "chaine",
-            "ndaba"
+            "ndaba",
+            "seema"
           ],
           "result": true,
           "by": null
@@ -1266,7 +1278,8 @@
             "lungu",
             "sebelebele",
             "ouaddou",
-            "padime"
+            "padime",
+            "seema"
           ],
           "result": false,
           "by": null
@@ -1453,7 +1466,8 @@
           "who": [
             "hotto",
             "lungu",
-            "sibisi"
+            "sibisi",
+            "seema"
           ],
           "result": false,
           "by": null
@@ -1540,6 +1554,14 @@
           "n": "Mpho Padime",
           "club": "ORL",
           "role": "Player",
+          "reports": 3
+        },
+        {
+          "k": "seema",
+          "n": "Lebone Seema",
+          "club": "ORL",
+          "role": "Defender",
+          "img": "assets/sports/players/seema.jpg",
           "reports": 3
         },
         {
