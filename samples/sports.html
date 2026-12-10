@@ -209,7 +209,9 @@
     .mtn8 b { background: #ffcb05; color: #111; font: 800 14px/44px var(--font); padding: 0 10px; }
     .mtn8 i { background: #1a1a1a; color: #ffcb05; font: 800 30px/44px var(--font); font-style: normal; padding: 0 10px; }
     .mtn8.sm { height: 26px; } .mtn8.sm b { font-size: 9px; line-height: 26px; padding: 0 5px; } .mtn8.sm i { font-size: 17px; line-height: 26px; padding: 0 6px; }
-    .sp-mh-mid .mtn8 { margin: 0 auto 10px; }
+    .mtn8-img { height: 44px; width: auto; border-radius: 3px; flex: none; display: block; }
+    .mtn8-img.sm { height: 24px; }
+    .sp-mh-mid .mtn8-img { margin: 0 auto 10px; height: 40px; box-shadow: 0 0 0 1px rgba(255,255,255,.25); }
     /* bracket */
     .bk { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; align-items: center; padding: 6px 0 10px; }
     .bk-col { display: flex; flex-direction: column; justify-content: space-around; gap: 18px; min-height: 100%; }
@@ -234,7 +236,7 @@
     <button class="sp-burger" type="button" aria-label="Sections"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
     <a class="sp-brand" href="samples/sports.html#/">PREAMBLE <small>Sports</small></a>
     <span class="sp-brand"><span class="sep"></span></span>
-    <a class="sp-lg" href="samples/sports.html#/"><span class="mtn8 sm" aria-hidden="true"><b>MTN</b><i>8</i></span>MTN 8</a>
+    <a class="sp-lg" href="samples/sports.html#/"><img class="mtn8-img sm" src="assets/sports/mtn8.png" alt="">MTN 8</a>
     <nav class="sp-nav" id="dnav"></nav>
     <a class="sp-search" href="beta.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a>
   </div></header>
@@ -320,7 +322,7 @@
   const rname = (m) => ({ qf: "Quarter-final", sf: `Semi-final, leg ${m.leg}`, f: "Final" })[m.round];
   const pensT = (m) => m.pens ? ` (${m.pens[0]}–${m.pens[1]} pens)` : "";
   const view = document.getElementById("view"), mhead = document.getElementById("mhead");
-  const LOGO = `<span class="mtn8" aria-label="MTN 8"><b>MTN</b><i>8</i></span>`;
+  const LOGO = `<img class="mtn8-img" src="assets/sports/mtn8.png" alt="MTN 8">`;
 
   // score strip (desktop): every MTN 8 match, newest last
   const strip = () => {
