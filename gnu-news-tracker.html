@@ -1056,7 +1056,9 @@
       headline(lab.replace(/\.$/, ""));
       const nm = (j) => `<button type="button" class="pnt-go" data-j="${esc(j)}">${esc(S.J[j]?.n || j)}</button>`;
       let h = `<button type="button" class="pnt-go" data-s="${esc(st[0].id)}">The story</button> drew <b>${pl2(st[1], "new piece or report", "new pieces and reports")}</b> ${when}${nStories > 1 ? ", more than any other story" : ""}.`;
-      if (ou) h += ` <b>${esc(ou[0].label)}</b> was the busiest outlet${vo ? `, and ${nm(vo[0])} the key player most written about` : rep ? `, and ${nm(rep[0])} the busiest voice` : ""}.`;
+      // "Other outlets" groups the small outlets together: it is not an outlet, so it is never named as the busiest one
+      if (ou && ou[0].label === "Other outlets") h += vo ? ` ${nm(vo[0])} was the key player most written about.` : rep ? ` ${nm(rep[0])} was the busiest voice.` : "";
+      else if (ou) h += ` <b>${esc(ou[0].label)}</b> was the busiest outlet${vo ? `, and ${nm(vo[0])} the key player most written about` : rep ? `, and ${nm(rep[0])} the busiest voice` : ""}.`;
       lede.innerHTML = h;
     }
     // when each story was first reported by an international outlet (as of the day showing)
