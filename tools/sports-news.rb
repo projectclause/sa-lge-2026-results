@@ -53,7 +53,7 @@ PEOPLE = [
   { "k" => "mbuthuma", "n" => "Yanela Mbuthuma", "club" => "ORL", "role" => "Striker", "re" => /\bMbuthuma\b/ },
   { "k" => "mokobodi", "n" => "Thapelo Mokobodi", "club" => "ORL", "role" => "Midfielder", "re" => /\bMokobodi\b/ },
   { "k" => "sebelebele", "n" => "Kamogelo Sebelebele", "club" => "ORL", "role" => "Right-back", "re" => /\bSebelebele\b/ },
-  { "k" => "hotto", "n" => "Deon Hotto", "club" => "ORL", "role" => "Player", "re" => /\bHotto\b/ },
+  { "k" => "hotto", "n" => "Deon Hotto", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/hotto.jpg", "re" => /\bHotto\b/ },
   { "k" => "maswanganyi", "n" => "Patrick Maswanganyi", "club" => "ORL", "role" => "Player", "re" => /\bMaswanganyi\b/ },
   { "k" => "padime", "n" => "Mpho Padime", "club" => "ORL", "role" => "Player", "re" => /\bPadime\b/ },
   { "k" => "nduli", "n" => "Sihle Nduli", "club" => "ORL", "role" => "Player", "re" => /\bNduli\b/ },

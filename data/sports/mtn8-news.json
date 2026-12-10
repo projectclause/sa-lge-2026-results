@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:59:52Z",
+  "updated": "2026-12-10T16:04:23Z",
   "competition": "MTN 8",
   "season": 2026,
   "note": "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
@@ -54,7 +54,8 @@
             "mbuthuma",
             "chaine",
             "sibisi",
-            "seema"
+            "seema",
+            "hotto"
           ],
           "result": false,
           "by": null
@@ -91,7 +92,8 @@
             "williams",
             "lungu",
             "mbuthuma",
-            "chaine"
+            "chaine",
+            "hotto"
           ],
           "result": true,
           "by": "Thabang Lepule"
@@ -192,7 +194,8 @@
             "ouaddou",
             "lungu",
             "sibisi",
-            "seema"
+            "seema",
+            "hotto"
           ],
           "result": true,
           "by": null
@@ -257,6 +260,14 @@
           "n": "Sipho Chaine",
           "club": "ORL",
           "role": "Goalkeeper",
+          "reports": 3
+        },
+        {
+          "k": "hotto",
+          "n": "Deon Hotto",
+          "club": "ORL",
+          "role": "Defender",
+          "img": "assets/sports/players/hotto.jpg",
           "reports": 3
         },
         {
@@ -1568,7 +1579,8 @@
           "k": "hotto",
           "n": "Deon Hotto",
           "club": "ORL",
-          "role": "Player",
+          "role": "Defender",
+          "img": "assets/sports/players/hotto.jpg",
           "reports": 1
         },
         {
@@ -4107,7 +4119,8 @@
             "maswanganyi",
             "poggenpoel",
             "ouaddou",
-            "ndaba"
+            "ndaba",
+            "hotto"
           ],
           "result": false,
           "by": "Neville Khoza"
@@ -4313,6 +4326,14 @@
           "n": "Khalil Ben Youssef",
           "club": "DUR",
           "role": "Coach",
+          "reports": 1
+        },
+        {
+          "k": "hotto",
+          "n": "Deon Hotto",
+          "club": "ORL",
+          "role": "Defender",
+          "img": "assets/sports/players/hotto.jpg",
           "reports": 1
         },
         {
