@@ -14,6 +14,7 @@
     "mbalula-ndz": { name: "Mbalula v Dlamini-Zuma", short: "Mbalula v NDZ", noun: "Mbalula v Dlamini-Zuma story", page: "mbalula-v-dlamini-zuma.html", src: "data/issues/mbalula-ndz.json" },
     "judge-motha": { name: "Judge Motha", short: "Motha", back: "the Judge Motha tracker", noun: "Judge Motha story", page: "judge-motha.html", src: "data/issues/judge-motha.json" },
     "concourt-asylum": { name: "ConCourt asylum costs", short: "ConCourt", back: "the ConCourt asylum costs tracker", noun: "ConCourt asylum costs story", page: "concourt-asylum.html", src: "data/issues/concourt-asylum.json" },
+    "anti-illegal-immigration": { name: "Anti-illegal immigration", short: "Immigration", back: "the anti-illegal immigration tracker", noun: "anti-illegal immigration story", page: "anti-illegal-immigration.html", src: "data/issues/anti-illegal-immigration.json" },
     "uct-gaza": { name: "UCT Gaza ruling", short: "UCT Gaza", back: "the UCT Gaza ruling tracker", noun: "UCT Gaza ruling story", page: "uct-gaza.html", src: "data/issues/uct-gaza.json" },
     madlanga: { name: "Madlanga Commission", short: "Madlanga", noun: "Madlanga Commission story", page: "madlanga.html", src: "data/madlanga.json", auto: "data/madlanga-auto.json" },
   };
