@@ -103,8 +103,9 @@
     show();
     // design samples (?nt=a|b|c): the first tap reveals the whole headline in place; "Open story" then follows the link
     const ND = (new URLSearchParams(location.search).get("nt") || window.NT_DESIGN || "a").toLowerCase();
-    if (/^[abc]$/.test(ND)) {
+    if (/^[abcg]$/.test(ND)) {
       box.classList.add("nt-d" + ND);
+      if (ND === "g") box.classList.add("nt-da");
       const st = document.createElement("style");
       st.textContent = `
         .nt .nt-more { display: none; }
@@ -129,6 +130,11 @@
         .nt-da.nt-open .nt-top, .nt-da.nt-open .nt-top b, .nt-da.nt-open .nt-s, .nt-da.nt-open .nt-src { color: #06251a; }
         .nt-da.nt-open .nt-h { color: #021008; }
         .nt-da .nt-go { background: #000; color: #fff; }
+        /* G: Apple-style glass: frosted, see-through, light edge */
+        .nt-dg.nt-open .nt-card { background: rgba(255,255,255,.42); animation: none; -webkit-backdrop-filter: blur(22px) saturate(180%); backdrop-filter: blur(22px) saturate(180%); border: 1px solid rgba(255,255,255,.7); box-shadow: inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.25), 0 10px 30px rgba(0,0,0,.12); }
+        .nt-dg.nt-open .nt-card::before { width: 120%; height: 60%; left: -10%; top: -30%; background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,0)); filter: none; border-radius: 0; animation: none; }
+        .nt-dg.nt-open .nt-card::after { display: none; }
+        .nt-dg.nt-open .nt-x { background: rgba(255,255,255,.5); border: 1px solid rgba(255,255,255,.7); }
         .nt-da.nt-open .nt-app { background: #000; color: #fff; }
         .nt-da.nt-open .nt-x { background: rgba(255,255,255,.55); color: #021008; }
         /* B: dark glass over liquid neon */
