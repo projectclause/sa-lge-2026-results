@@ -190,6 +190,11 @@
       .sp-dates button { flex: none; padding: 14px 18px; font-size: 16px; }
       .sp-mnext { display: flex; gap: 8px; background: #f1f1f1; padding: 8px 0 8px 8px; overflow-x: auto; scrollbar-width: none; }
       .sp-mnext .sp-gm { width: 210px; }
+      .sp-mstrip { gap: 2px; padding: 8px 0; scroll-padding: 0 8px; }
+      .sp-mstrip .sp-gm { width: 168px; border-radius: 4px; }
+      .sp-mstrip .sp-day { width: 64px; font-size: 12px; text-align: center; padding: 0 4px; border-radius: 4px; }
+      .sp-mstrip > :first-child { margin-left: 8px; }
+      .sp-mstrip > :last-child { margin-right: 8px; }
       .sp-match { display: grid; grid-template-columns: 1fr auto; margin: 0 16px; padding: 14px 0; border-bottom: 1px solid var(--sp-line); }
       .sp-match .lbl { grid-column: 1 / -1; font: 400 14px/1 var(--font); color: var(--sp-ink2); margin-bottom: 10px; }
       .sp-match .tm { display: flex; align-items: center; gap: 14px; font: 600 19px/1 var(--font); height: 36px; }
@@ -331,14 +336,16 @@
   const LOGO = `<img class="mtn8-img" src="assets/sports/mtn8.png" alt="MTN 8">`;
 
   // score strip (desktop): every MTN 8 match, newest last
+  let STRIP = "";
   const strip = () => {
     let last = "";
-    document.getElementById("strip").innerHTML = M.map((m) => {
+    STRIP = M.map((m) => {
       const day = m.round !== last ? `<div class="sp-day">${esc(ROUNDS.find((r) => r[0] === m.round)[1])}</div>` : ""; last = m.round;
       const hw = m.hs > m.as || (m.pens && m.pens[0] > m.pens[1]), aw = !hw;
       const side = (id, s, lose) => `<div class="r${lose ? " lose" : ""}">${bdg(id)} ${id}<span class="s">${s}</span></div>`;
       return `${day}<a class="sp-gm" href="samples/sports.html#/team/${m.h}"><div class="t">FT${m.pens ? ", pens" : ""}, ${esc(fmtD(m.d))}</div>${side(m.h, m.hs, aw)}${side(m.a, m.as, hw)}</a>`;
     }).join("");
+    document.getElementById("strip").innerHTML = STRIP;
   };
   document.querySelectorAll("[data-sc]").forEach((b) => b.addEventListener("click", () => { document.getElementById("strip").scrollLeft += +b.dataset.sc * 600; }));
 
@@ -457,10 +464,11 @@
       if (page === "bracket") { html = `<h1 class="sp-h1">MTN 8 bracket</h1>${bracketH(null)}${recordH(null)}`; cur = "bracket"; }
       else if (page === "fixtures") { html = fixturesV(a); cur = "fixtures"; }
       else if (page === "teams") { html = teamsV(); cur = "teams"; }
-      else { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div>${storiesH()}`; cur = "home"; }
+      else { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${storiesH()}`; cur = "home"; }
       mh = lgHead(cur === "home" ? "" : cur); dn = top(cur);
     }
     view.innerHTML = html; mhead.innerHTML = mh; document.getElementById("dnav").innerHTML = dn;
+    const ms = document.getElementById("mstrip"); if (ms) ms.scrollLeft = ms.scrollWidth; // open on the latest match, like the desktop strip
     document.querySelectorAll("#tabbar a").forEach((x) => x.toggleAttribute("aria-current", x.dataset.t === cur));
     sortable(view);
     view.querySelectorAll("[data-rd]").forEach((x) => x.addEventListener("click", () => { location.hash = "#/fixtures/" + x.dataset.rd; }));
