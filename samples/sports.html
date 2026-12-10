@@ -284,6 +284,12 @@
     .nw-all { margin-top: 12px; }
     .nw-all summary { cursor: pointer; font: 600 14px/1.2 var(--font); padding: 8px 0; list-style-position: inside; }
     .nw-more { margin-top: 34px; max-width: 820px; }
+    .nw-rounds { display: flex; gap: 8px; margin: 0 0 20px; overflow-x: auto; scrollbar-width: none; }
+    .nw-rounds::-webkit-scrollbar { display: none; }
+    .nw-rounds button { flex: none; display: inline-flex; align-items: center; gap: 8px; font: 600 15px/1 var(--font); padding: 11px 16px; border-radius: 999px; border: 1px solid #d6d6d6; background: #fff; color: var(--sp-ink); cursor: pointer; }
+    .nw-rounds button span { font: 700 12px/1 var(--font); background: #eee; color: var(--sp-ink2); border-radius: 999px; padding: 4px 7px; }
+    .nw-rounds button[aria-selected="true"] { background: var(--sp-ink); border-color: var(--sp-ink); color: #fff; }
+    .nw-rounds button[aria-selected="true"] span { background: rgba(255,255,255,.2); color: #fff; }
     .nw-more h3 { font: 800 20px/1.2 var(--serif); margin: 0 0 6px; }
     .nw-mrow { display: block; padding: 12px 0; border-top: 1px solid var(--sp-line); }
     .nw-mrow b { display: block; font: 600 15.5px/1.35 var(--font); }
@@ -298,6 +304,9 @@
       .nw { padding: 20px 18px 16px; }
       .nw-h { font-size: 22px; }
       .nw-more { padding: 0 6px 20px; margin-top: 26px; }
+      .nw-rounds { margin: 0 -12px 14px; padding: 0 18px; gap: 6px; }
+      .nw-rounds button { flex: 1 0 auto; justify-content: center; gap: 5px; font-size: 14px; padding: 10px 8px; }
+      .nw-rounds button span { padding: 3px 6px; font-size: 11px; }
     }
   </style>
 </head>
@@ -441,17 +450,38 @@
       ${t.reports.length > 2 ? `<details class="nw-all"><summary>All ${t.reports.length} reports</summary>${t.reports.map(repA).join("")}</details>` : ""}
     </article>`;
   };
+  // news by round: Final · Semi-finals · Quarter-finals buttons; opens on the latest round that has stories
+  const ROUND_ORDER = ["Final", "Semi-finals", "Quarter-finals"];
+  // a topic without a round (grouped by the simple rules) is placed by its date
+  const roundOf = (t) => t.round && ROUND_ORDER.includes(t.round) ? t.round : (t.date < "2026-08-16" ? "Quarter-finals" : t.date < "2026-09-15" ? "Semi-finals" : "Final");
+  let newsRound = null;
   const newsH = (club) => {
-    const list = NEWS.filter((t) => !club || (t.clubs || []).includes(club));
+    // a club's page shows a story only when at least a quarter of its reports name the club (not a passing mention)
+    const about = (t) => t.reports.filter((r) => (r.clubs || []).includes(club)).length >= Math.max(1, Math.ceil(t.reports.length / 4));
+    const list = NEWS.filter((t) => !club || about(t));
     if (!list.length) return `<p class="nw-empty">No MTN 8 news about this club yet.</p>`;
-    const main = list.filter((t) => t.written_by !== "rules"), more = list.filter((t) => t.written_by === "rules");
+    const by = Object.fromEntries(ROUND_ORDER.map((r) => [r, list.filter((t) => roundOf(t) === r)]));
+    const main = (r) => by[r].filter((t) => t.written_by !== "rules");
+    const rounds = ROUND_ORDER.filter((r) => by[r].length);
+    const cur = rounds.includes(newsRound) ? newsRound : rounds[0];
     const n = list.reduce((a, t) => a + t.reports.length, 0), outs = new Set(list.flatMap((t) => t.outlets)).size;
-    return `<section class="nw-wrap" aria-label="MTN 8 news">
-      <div class="nw-head"><h2>MTN 8 news</h2><p>${main.length} ${main.length === 1 ? "story" : "stories"} from ${n} reports by ${outs} outlets. Each summary uses only what the linked reports say.</p></div>
-      <div class="nw-grid">${main.map((t) => topicH(t, NEWS.indexOf(t))).join("")}</div>
-      ${more.length ? `<div class="nw-more"><h3>More coverage</h3>${more.map((t) => `<a class="nw-mrow" href="${esc(t.reports[0].url)}" target="_blank" rel="noopener"><b>${esc(t.h)}</b><small>${esc(t.outlets.slice(0, 3).join(" · "))}${t.outlets.length > 3 ? ` +${t.outlets.length - 3}` : ""} · ${esc(fmtN(t.date))}</small></a>`).join("")}</div>` : ""}
+    const more = by[cur].filter((t) => t.written_by === "rules");
+    return `<section class="nw-wrap" aria-label="MTN 8 news" data-club="${club || ""}">
+      <div class="nw-head"><h2>MTN 8 news</h2><p>${list.filter((t) => t.written_by !== "rules").length} stories from ${n} reports by ${outs} outlets. Each summary uses only what the linked reports say.</p></div>
+      <div class="nw-rounds" role="tablist" aria-label="Round">${rounds.map((r) => `<button type="button" role="tab" data-round="${r}" aria-selected="${r === cur}">${r}<span>${main(r).length || by[r].length}</span></button>`).join("")}</div>
+      <div class="nw-grid">${main(cur).map((t) => topicH(t, NEWS.indexOf(t))).join("")}</div>
+      ${more.length ? `<div class="nw-more"><h3>More ${cur.toLowerCase()} coverage</h3>${more.map((t) => `<a class="nw-mrow" href="${esc(t.reports[0].url)}" target="_blank" rel="noopener"><b>${esc(t.h)}</b><small>${esc(t.outlets.slice(0, 3).join(" · "))}${t.outlets.length > 3 ? ` +${t.outlets.length - 3}` : ""} · ${esc(fmtN(t.date))}</small></a>`).join("")}</div>` : ""}
     </section>`;
   };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest(".nw-rounds button"); if (!b) return;
+    newsRound = b.dataset.round;
+    const sec = b.closest(".nw-wrap"), top = sec.getBoundingClientRect().top;
+    sec.outerHTML = newsH(sec.dataset.club || undefined);
+    const now = document.querySelector(".nw-wrap");
+    if (top < 0) { const hh = (document.querySelector(".sp-mhead") || {}).offsetHeight || 0; window.scrollTo(0, now.getBoundingClientRect().top + scrollY - hh); }
+    now.querySelector(`[data-round="${newsRound}"]`).focus({ preventScroll: true });
+  });
   // tap a person: their reports in this story, like the person card on the beta
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".nw-pl"); if (!b) return;
@@ -542,6 +572,7 @@
   // ---------------- router ----------------
   const TTABS = [["", "Home"], ["results", "Results"], ["bracket", "Bracket"], ["stats", "Stats"], ["squad", "Squad"]];
   const render = () => {
+    newsRound = null; // each page opens on its latest round
     const [page, a, b] = (location.hash.replace(/^#\/?/, "") || "").split("/");
     let html = "", mh = "", dn = "", cur = "home";
     const lnav = [["teams", "Clubs"], ["fixtures", "Results & Fixtures"], ["bracket", "Bracket"]];
