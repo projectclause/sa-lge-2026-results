@@ -130,7 +130,7 @@
     const inp = document.querySelector(".ed-ask-in"); if (inp) inp.placeholder = `Search the ${C.name} tracker`;
     const back = document.createElement("p"); back.className = "nt-back";
     back.innerHTML = `<a href="${C.page}">‹ Back to ${C.back || "the " + C.name}</a> · <a href="news-tracker.html">Coalitions network</a>`;
-    const head = document.querySelector(".ed-head"); if (head) head.insertBefore(back, head.firstChild);
+    const head = document.querySelector(".nt-band-in") || document.querySelector(".ed-head"); if (head) head.insertBefore(back, head.firstChild); // inside the dark band when the page has one
   };
   document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", words2) : words2();
 })();
