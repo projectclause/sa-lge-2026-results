@@ -33,22 +33,53 @@ CLUBS = {
   "ARR" => /\b(Golden Arrows|Arrows|Abafana Bes.?thende)\b/i
 }.freeze
 
-# People are listed only when a headline itself says which club they belong to; nobody is added from memory.
+# People are added only with the club and role a report states (a person's tags in data/sports/mtn8-found-reports.json
+# come from reading the article); nobody is added from memory. club nil = not a club (e.g. police).
 PEOPLE = [
-  { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
-  { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Player", "re" => /\bJunior Dion\b/ },
-  { "k" => "cardoso", "n" => "Miguel Cardoso", "club" => "SUN", "role" => "Coach", "re" => /\bCardoso\b/ },
+  { "k" => "mokoena", "n" => "Teboho Mokoena", "club" => "SUN", "role" => "Midfielder", "re" => /\bTeboho Mokoena\b|\bT\. Mokoena\b/ },
+  { "k" => "rayners", "n" => "Iqraam Rayners", "club" => "SUN", "role" => "Player", "re" => /\bRayners\b/ },
+  { "k" => "williams", "n" => "Ronwen Williams", "club" => "SUN", "role" => "Goalkeeper", "re" => /\bRonwen Williams\b/ },
+  { "k" => "matthews", "n" => "Tashreeq Matthews", "club" => "SUN", "role" => "Winger", "re" => /\bTashreeq Matthews\b/ },
+  { "k" => "matuludi", "n" => "Thabang Matuludi", "club" => "SUN", "role" => "Defender", "re" => /\bMatuludi\b/ },
+  { "k" => "mailula", "n" => "Cassius Mailula", "club" => "SUN", "role" => "Player", "re" => /\bMailula\b/ },
+  { "k" => "vanwyk", "n" => "Antonio van Wyk", "club" => "SUN", "role" => "Player", "re" => /\b[Vv]an Wyk\b/ },
+  { "k" => "allende", "n" => "Marcelo Allende", "club" => "SUN", "role" => "Midfielder", "re" => /\bAllende\b/ },
+  { "k" => "modiba", "n" => "Aubrey Modiba", "club" => "SUN", "role" => "Defender", "re" => /\bModiba\b/ },
   { "k" => "ndlovu", "n" => "Siyanda Ndlovu", "club" => "SUN", "role" => "Player", "re" => /\bSiyanda Ndlovu\b|\bNdlovu:/ },
-  { "k" => "modiba", "n" => "Aubrey Modiba", "club" => "SUN", "role" => "Player", "re" => /\bModiba\b/ },
-  { "k" => "allende", "n" => "Allende", "club" => "SUN", "role" => "Player", "re" => /\bAllende\b/ },
-  { "k" => "matthews", "n" => "Tashreeq Matthews", "club" => "SUN", "role" => "Player", "re" => /\bTashreeq Matthews\b/ },
+  { "k" => "cardoso", "n" => "Miguel Cardoso", "club" => "SUN", "role" => "Coach", "re" => /\bCardoso\b/ },
   { "k" => "ouaddou", "n" => "Abdeslam Ouaddou", "club" => "ORL", "role" => "Coach", "re" => /\bOuaddou\b/ },
-  { "k" => "mbuthuma", "n" => "Yanela Mbuthuma", "club" => "ORL", "role" => "Player", "re" => /\bMbuthuma\b/ },
+  { "k" => "chaine", "n" => "Sipho Chaine", "club" => "ORL", "role" => "Goalkeeper", "re" => /\bChaine\b/ },
+  { "k" => "lungu", "n" => "Gamphani Lungu", "club" => "ORL", "role" => "Player", "re" => /\bLungu\b/ },
+  { "k" => "mbuthuma", "n" => "Yanela Mbuthuma", "club" => "ORL", "role" => "Striker", "re" => /\bMbuthuma\b/ },
+  { "k" => "mokobodi", "n" => "Thapelo Mokobodi", "club" => "ORL", "role" => "Midfielder", "re" => /\bMokobodi\b/ },
+  { "k" => "sebelebele", "n" => "Kamogelo Sebelebele", "club" => "ORL", "role" => "Right-back", "re" => /\bSebelebele\b/ },
+  { "k" => "hotto", "n" => "Deon Hotto", "club" => "ORL", "role" => "Player", "re" => /\bHotto\b/ },
+  { "k" => "maswanganyi", "n" => "Patrick Maswanganyi", "club" => "ORL", "role" => "Player", "re" => /\bMaswanganyi\b/ },
   { "k" => "padime", "n" => "Mpho Padime", "club" => "ORL", "role" => "Player", "re" => /\bPadime\b/ },
   { "k" => "nduli", "n" => "Sihle Nduli", "club" => "ORL", "role" => "Player", "re" => /\bNduli\b/ },
-  { "k" => "lungu", "n" => "Lungu", "club" => "ORL", "role" => "Player", "re" => /\bLungu\b/ },
-  { "k" => "mtasingwa", "n" => "Mtasingwa", "club" => "KAI", "role" => "Player", "re" => /\bMtasingwa\b/ },
-  { "k" => "ngcobo", "n" => "Ngcobo", "club" => "KAI", "role" => "Player", "re" => /\bNgcobo\b/ }
+  { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
+  { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
+  { "k" => "shezi", "n" => "Khulekani Shezi", "club" => "ARR", "role" => "Right-back", "re" => /\bShezi\b/ },
+  { "k" => "pkhumalo", "n" => "Philani Khumalo", "club" => "ARR", "role" => "Player", "re" => /\bPhilani Khumalo\b/ },
+  { "k" => "dacruz", "n" => "Fernando Da Cruz", "club" => "KAI", "role" => "Coach", "re" => /\bDa Cruz\b/ },
+  { "k" => "petersen", "n" => "Brandon Petersen", "club" => "KAI", "role" => "Goalkeeper", "re" => /\bBrandon Petersen\b/ },
+  { "k" => "mtasingwa", "n" => "Adolf Mtasingwa", "club" => "KAI", "role" => "Player", "re" => /\bMtasingwa\b/ },
+  { "k" => "ngcobo", "n" => "Nkosingiphile Ngcobo", "club" => "KAI", "role" => "Midfielder", "re" => /\bNgcobo\b/ },
+  { "k" => "kaze", "n" => "Cedric Kaze", "club" => "SEK", "role" => "Coach", "re" => /\bKaze\b/ },
+  { "k" => "letlapa", "n" => "Vuyo Letlapa", "club" => "SEK", "role" => "Player", "re" => /\bLetlapa\b/ },
+  { "k" => "khupe", "n" => "Givemore Khupe", "club" => "SEK", "role" => "Player", "re" => /\bKhupe\b/ },
+  { "k" => "rammala", "n" => "Ellis Rammala", "club" => "SEK", "role" => "Winger", "re" => /\bRammala\b/ },
+  { "k" => "mokoane", "n" => "Tshepo Mokoane", "club" => "SEK", "role" => "Player", "re" => /\bMokoane\b/ },
+  { "k" => "ngwenya", "n" => "Thandolwenkosi Ngwenya", "club" => "AMA", "role" => "Forward", "re" => /\bNgwenya\b/ },
+  { "k" => "fielies", "n" => "Taariq Fielies", "club" => "AMA", "role" => "Defender", "re" => /\bFielies\b/ },
+  { "k" => "lwamba", "n" => "Jean Lwamba", "club" => "DUR", "role" => "Player", "re" => /\bLwamba\b/ },
+  { "k" => "poggenpoel", "n" => "Brooklyn Poggenpoel", "club" => "DUR", "role" => "Midfielder", "re" => /\bPoggenpoel\b/ },
+  { "k" => "benyoussef", "n" => "Khalil Ben Youssef", "club" => "DUR", "role" => "Coach", "re" => /\bBen Youssef\b/ },
+  { "k" => "bdlamini", "n" => "Bonginkosi Dlamini", "club" => "POL", "role" => "Player", "re" => /\bBonginkosi Dlamini\b/ },
+  { "k" => "molokwane", "n" => "Tidimalo Molokwane", "club" => "POL", "role" => "Striker", "re" => /\bMolokwane\b/ },
+  { "k" => "moloto", "n" => "Willy Moloto", "club" => "POL", "role" => "Coach", "re" => /\bMoloto\b/ },
+  { "k" => "netshiunda", "n" => "Robert Netshiunda", "club" => nil, "role" => "KZN police spokesperson", "re" => /\bNetshiunda\b/ },
+  { "k" => "mosikili", "n" => "Tebello Mosikili", "club" => nil, "role" => "NATJOINTS co-chair", "re" => /\bMosikili\b/ }
 ].freeze
 
 # Outlets based outside South Africa. Everything else counts as South African.
@@ -93,13 +124,33 @@ feeds.each do |xml|
     d = (Time.parse(it[%r{<pubDate>(.*?)</pubDate>}m, 1]).utc rescue nil) or next
     next unless d.strftime("%F").between?(SEASON[:from], SEASON[:to])
     clubs = CLUBS.select { |_, re| h =~ re }.keys
-    key = h.downcase.gsub(/[^a-z0-9]+/, " ").strip
+    key = "#{src.downcase}|#{h.downcase.gsub(/[^a-z0-9]+/, " ").strip}" # same headline from two outlets = two reports
     x = all_items[key] ||= { "h" => h, "src" => src, "url" => it[%r{<link>(.*?)</link>}m, 1].to_s.strip, "d" => d.iso8601,
                      "scope" => src =~ INTERNATIONAL ? "International" : "South Africa", "clubs" => clubs,
                      "who" => PEOPLE.select { |p| h =~ p["re"] }.map { |p| p["k"] }, "result" => !!(h =~ RESULT) }
     items[key] ||= x if h =~ /\bMTN ?8\b/i || clubs.size >= 2 # league games between the same clubs are dropped further down
   end
 end
+# Reports found by searching the web for each match (data/sports/mtn8-found-reports.json): added, or merged into the
+# same headline from Google News, with the reporter and the people each article names.
+FOUND = File.join(ROOT, "data/sports/mtn8-found-reports.json")
+found = (JSON.parse(File.read(FOUND)) rescue {})
+keyof = ->(h, src) { "#{src.downcase}|#{h.downcase.gsub(/[^a-z0-9]+/, " ").strip}" }
+(found["reports"] || []).each do |r|
+  h = r["h"]; clubs = CLUBS.select { |_, re| h =~ re }.keys
+  x = all_items[keyof.(h, r["src"])] ||= { "h" => h, "src" => r["src"], "url" => r["url"], "d" => Time.parse(r["d"]).utc.iso8601,
+                                 "scope" => r["src"] =~ INTERNATIONAL ? "International" : "South Africa", "clubs" => clubs,
+                                 "who" => PEOPLE.select { |p| h =~ p["re"] }.map { |p| p["k"] }, "result" => !!(h =~ RESULT) }
+  x["by"] ||= r["by"]; x["who"] |= r["who"].to_a
+  items[keyof.(h, r["src"])] ||= x if h =~ /\bMTN ?8\b/i || clubs.size >= 2
+end
+(found["bylines"] || []).each do |r|
+  x = all_items[keyof.(r["h"], r["src"])] or (warn("  byline for a headline not in the feeds: #{r["h"][0, 70]}"); next)
+  x["by"] ||= r["by"]; x["who"] |= r["who"].to_a
+end
+known = PEOPLE.map { |p| p["k"] }
+all_items.each_value { |x| bad = x["who"] - known; warn("  unknown person key #{bad.join(", ")}") if bad.any? }
+
 list = items.values.sort_by { |x| x["d"] }
 people_by = PEOPLE.to_h { |p| [p["k"], p.reject { |k, _| k == "re" }] }
 
@@ -181,7 +232,9 @@ topics = (editor_topics + topics).map do |t|
   counts = Hash.new(0); rs.each { |r| r["who"].each { |k| counts[k] += 1 } }
   t.merge("reports" => rs, "outlets" => outlets, "date" => rs.first["d"], "first" => rs.last["d"], "clubs" => rs.flat_map { |r| r["clubs"] }.uniq,
           "dek" => t["dek"].to_s.empty? ? "Reported by #{outlets.first(4).join(", ")}#{outlets.size > 4 ? " and #{outlets.size - 4} more" : ""}." : t["dek"],
-          "people" => counts.sort_by { |k, n| [-n, k] }.map { |k, n| people_by[k].merge("reports" => n) })
+          "people" => counts.sort_by { |k, n| [-n, k] }.map { |k, n| people_by[k].merge("reports" => n) },
+          # reporters named on the reports (newest first); reports without a named reporter count under their outlet
+          "voices" => rs.select { |r| r["by"] }.group_by { |r| [r["by"], r["src"]] }.map { |(n, o), g| { "n" => n, "o" => o, "reports" => g.size } })
 end
 # Every outlet a summary names in brackets, e.g. "(IOL)", must be one of the topic's linked reports.
 topics.each do |t|
