@@ -65,6 +65,7 @@ PEOPLE = [
   { "k" => "dejong", "n" => "Andre de Jong", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/dejong.jpg", "re" => /\b[Dd]e Jong\b/ }, # on the squad page; no MTN 8 report names him yet
   { "k" => "nemtajela", "n" => "Masindi Nemtajela", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/nemtajela.jpg", "re" => /\bNemtajela\b/ }, # on the squad page; no MTN 8 report names him yet
   { "k" => "makgopa", "n" => "Evidence Makgopa", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/makgopa.jpg", "re" => /\bMakgopa\b/ },
+  { "k" => "rapoo", "n" => "Neo Rapoo", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/rapoo.jpg", "re" => /\bRapoo\b/ },
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
