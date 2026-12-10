@@ -124,6 +124,7 @@
     const set = (sel, txt, attr) => document.querySelectorAll(sel).forEach((el) => { if (attr) el.setAttribute(attr, txt); else el.textContent = txt; });
     set("#greet", `Here’s how the ${C.noun} spread and went global today.`);
     set(".bx-h", `The ${C.name} story network`);
+    set("#info-pop", `Every report, column and video about the ${C.name} story that Preamble follows, traced from the outlet that published it to the story it belongs to. Press play to watch the coverage build, day by day.`); // not the coalitions text
     set(".pnt-svg", `Network map of ${C.name} stories, the outlets that covered them, and the people in them`, "aria-label");
     set(".ed-source", `Source: Preamble ${C.name}, compiled from South African and international news outlets. Each dot is one published piece or report.`);
     const k = document.querySelector(".ed-kicker"); if (k && k.firstChild && k.firstChild.nodeType === 3) k.firstChild.textContent = `News Tracker · ${C.short} `; // PREAMBLE is in the bar above

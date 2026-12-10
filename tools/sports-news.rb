@@ -119,7 +119,10 @@ else
     get("https://news.google.com/rss/search?q=#{CGI.escape("#{q} after:#{SEASON[:from]} before:#{SEASON[:to]}")}&hl=en-ZA&gl=ZA&ceid=ZA:en")
   end.compact
 end
-abort "No feeds could be read; keeping the old file." if feeds.empty?
+if feeds.empty? # e.g. Google News refused this run: keep the old file, and do not fail the hourly job
+  warn "No feeds could be read; keeping the old file."
+  exit 0
+end
 
 items = {}
 all_items = {} # every news headline in the season, even ones that do not say "MTN 8": a person's topic may claim them
@@ -258,6 +261,12 @@ topics.sort_by! { |t| [t["lead"] ? 1 : 0, t["date"]] }.reverse! # a topic marked
 out = { "updated" => Time.now.utc.iso8601, "competition" => "MTN 8", "season" => 2026,
         "note" => "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
         "topics" => topics }
+# Save only when the stories changed, so the hourly job does not publish a new copy just for a new "updated" time.
+old = (JSON.parse(File.read(OUT)) rescue {})
+if old["topics"] == JSON.parse(JSON.generate(topics))
+  puts "No change in the MTN 8 stories; files left as they are."
+  exit 0
+end
 File.write(OUT, JSON.pretty_generate(out) + "\n")
 File.write(OUT.sub(/\.json\z/, ".js"), "// Made by tools/sports-news.rb from #{File.basename(OUT)}; loaded by samples/sports.html.\nwindow.MTN8_NEWS = #{JSON.generate(out)};\n")
 used = (list + editor_topics.flat_map { |t| t["reports"] }).uniq.size
