@@ -9,12 +9,12 @@
     if (document.querySelector(".ntp")) return;
     const st = document.createElement("style");
     st.textContent = `
-      .ntp { position: fixed; z-index: 61; display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px 9px 11px; border-radius: 999px; background: #000; color: #fff; font: 700 13.5px/1 "DM Sans", system-ui, sans-serif; text-decoration: none; box-shadow: 0 6px 18px rgba(0,0,0,.22); white-space: nowrap; }
+      .ntp { position: fixed; z-index: 61; display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px 9px 11px; border-radius: 999px; background: #17203a; color: #fff; font: 700 13.5px/1 "DM Sans", system-ui, sans-serif; text-decoration: none; box-shadow: 0 6px 18px rgba(0,0,0,.22); white-space: nowrap; }
       .ntp img { width: 18px; height: 18px; filter: invert(1); }
       .ntp i { width: 7px; height: 7px; border-radius: 50%; background: #39ff14; box-shadow: 0 0 0 0 rgba(57,255,20,.6); animation: ntpBeep 2.4s infinite; }
       @keyframes ntpBeep { 0% { box-shadow: 0 0 0 0 rgba(57,255,20,.6); } 70% { box-shadow: 0 0 0 7px rgba(57,255,20,0); } 100% { box-shadow: 0 0 0 0 rgba(57,255,20,0); } }
       @media (prefers-reduced-motion: reduce) { .ntp i { animation: none; } }
-      @media (hover: hover) { .ntp:hover { background: #1b1b1b; } }
+      @media (hover: hover) { .ntp:hover { background: #222d4d; } }
       @media (min-width: 721px) { .ntp { padding: 10px 17px 10px 13px; font-size: 14px; } }
       .ntp { right: 16px; bottom: 84px; }
       @media print { .ntp { display: none; } }`;
