@@ -518,6 +518,10 @@
     .nt-band{background:var(--nt-navy);color:var(--nt-ink);margin:-34px calc(50% - 50vw) 22px;padding:56px calc(50vw - 50%) 34px}
     .nt-band-in{max-width:760px;margin:0 auto;display:flex;flex-direction:column}
     .nt-band .ed-kicker{order:1;color:var(--nt-ink);margin:0 0 22px;font:400 15px/1.2 var(--nt-mono);letter-spacing:.06em}
+    /* today's date under the kicker, in South African time: weekday in sky blue, date in white */
+    .nt-band .ed-date{order:1;margin:-12px 0 16px;font:700 22px/1.15 "Cooper Hewitt","DM Sans",sans-serif;letter-spacing:-.005em;color:#fff}.nt-band .ed-date span{color:#8cc4e4}
+    .nt-band .ed-date:empty{display:none}.ed-byline:has(#ed-updated){display:none}
+    @media (max-width:620px){.nt-band .ed-date{font-size:19px;margin:-10px 0 14px}}
     .nt-band .ed-kicker .beta{font-family:var(--nt-mono);color:#8cc4e4;border-color:#8cc4e4}
     .nt-band .info{color:var(--nt-ink);border-color:var(--nt-ink);background:transparent}
     .nt-band .ed-title{order:2;color:var(--nt-ink);font-weight:700;line-height:1.08;margin:0 0 18px}
@@ -545,6 +549,7 @@
     <header class="ed-head bf-brief"><h1 hidden>Preamble News Tracker</h1>
 <div class="nt-band"><div class="nt-band-in">
 <p class="ed-kicker">News Tracker <span class="info-wrap"><button class="info" type="button" aria-expanded="false" aria-controls="info-pop" aria-label="About the News Tracker">i</button><span class="info-pop" id="info-pop" role="tooltip" hidden>Every report, column and video about South Africa’s 2026 coalition talks, traced from the outlet that published it to the story it belongs to. Press play to watch the coverage build, day by day.</span></span> <span class="beta">BETA</span></p>
+<p class="ed-date" id="ed-date"></p>
 <h2 class="ed-title is-pending" id="greet" data-fit-lines="3">Here’s how the coalitions story spread and went global today.</h2>
 <p class="ed-lede" aria-live="polite"></p>
 </div></div>
@@ -1505,5 +1510,18 @@
     });
   })();
   </script>
+<script>
+  /* the News Tracker's date: always today in South African time, written in full, rolling over at midnight SAST */
+  (function () {
+    const el = document.getElementById("ed-date"); if (!el) return;
+    const set = () => {
+      let w, d;
+      try { const o = { timeZone: "Africa/Johannesburg" }; w = new Intl.DateTimeFormat("en-GB", { ...o, weekday: "long" }).format(new Date()); d = new Intl.DateTimeFormat("en-GB", { ...o, day: "numeric", month: "long", year: "numeric" }).format(new Date()); }
+      catch (e) { const t = new Date(Date.now() + 2 * 36e5); w = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][t.getUTCDay()]; d = t.getUTCDate() + " " + ["January","February","March","April","May","June","July","August","September","October","November","December"][t.getUTCMonth()] + " " + t.getUTCFullYear(); }
+      const html = `<span>${w},</span> ${d}`; if (el.innerHTML !== html) el.innerHTML = html;
+    };
+    set(); setInterval(set, 60000);
+  })();
+</script>
 </body>
 </html>
