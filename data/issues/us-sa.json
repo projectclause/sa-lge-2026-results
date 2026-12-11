@@ -1,6 +1,6 @@
 {
  "note": "US–SA Relations (preview): reporting on relations between the United States and South Africa. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "page": {
   "key": "us-sa",
   "title": "US–SA Relations",
@@ -87,6 +87,36 @@
   }
  ],
  "reports": [
+  {
+   "id": "u54",
+   "d": "2026-12-11",
+   "scope": "South Africa",
+   "src": "Business Day",
+   "logo": "businessday",
+   "h": "SA offers US minerals deal, LNG buys to reset ties, FT reports",
+   "url": "https://www.businessday.co.za/news/2026-12-11-sa-offers-us-minerals-deal-lng-buys-to-reset-ties-ft-reports/",
+   "who": [
+    "meyer",
+    "cyril",
+    "lamola",
+    "trump"
+   ]
+  },
+  {
+   "id": "u53",
+   "d": "2026-12-11",
+   "scope": "International",
+   "src": "Wisevoter",
+   "logo": null,
+   "h": "South Africa’s Foreign Minister Says Ambassador Acted Without Mandate on US Trade Concessions",
+   "url": "https://wisevoter.com/world/za/2026/12/11/south-africa-disowns-envoy-us-trade-concessions",
+   "who": [
+    "lamola",
+    "meyer",
+    "cyril",
+    "trump"
+   ]
+  },
   {
    "id": "u1",
    "d": "2026-12-07",
@@ -750,6 +780,21 @@
   }
  ],
  "stories": [
+  {
+   "id": "doral",
+   "cat": "Trade",
+   "h": "Ambassador Meyer offers the US minerals and LNG deals; Lamola says he had no mandate",
+   "dek": "Ambassador Roelf Meyer proposed giving the US first rights to South African chrome, manganese, vanadium and platinum-group metals and buying up to $31bn of US LNG to win a G20 invitation, the Financial Times reports, but Foreign Minister Ronald Lamola says Meyer acted without a mandate.",
+   "brief": [
+    "Meyer’s letter proposes “Doral Accords” to be signed at the Miami summit, and asks Washington to delay the end of South Africa’s Agoa access by six months, Business Day reports, citing the FT",
+    "Three people told the FT the letter appeared to be sent without approval from Ramaphosa or Lamola, and officials in Pretoria called the terms legally impossible and politically toxic",
+    "Lamola says Meyer has committed to get a mandate from DIRCO from now on, and that South Africa does not expect to attend the Miami G20, Wisevoter reports"
+   ],
+   "r": [
+    "u54",
+    "u53"
+   ]
+  },
   {
    "id": "nobel",
    "cat": "Nobel",

@@ -440,13 +440,15 @@
     // how long ago the lead story's newest report was published: "42m ago", "5h ago", "yesterday", "4 days ago"
     const whenAgo = (st) => {
       const rs = (st && st.rs) || [];
-      const ts = rs.map((r) => r.t).filter(Boolean).sort().pop();
+      // the newest report by its time, or its date when it has no time (a dated report newer than every timed one wins)
+      const latest = rs.map((r) => String(r.t || r.d || "")).filter(Boolean).sort((a, b) => a.slice(0, 10).localeCompare(b.slice(0, 10)) || a.length - b.length || a.localeCompare(b)).pop() || "";
+      const ts = latest.length > 10 ? latest : "";
       if (ts) {
         const m = Math.max(0, Math.round((Date.now() - new Date(ts)) / 6e4));
         if (m < 60) return { txt: `${Math.max(1, m)}m ago`, fresh: true };
         if (m < 1440) return { txt: `${Math.round(m / 60)}h ago`, fresh: true };
       }
-      const d = (ts ? ts.slice(0, 10) : "") || (st && st.last) || "";
+      const d = latest.slice(0, 10) || (st && st.last) || "";
       const n = HD.days(d, new Date().toLocaleDateString("en-CA"));
       return n <= 0 ? { txt: "Today", fresh: true } : { txt: n === 1 ? "Yesterday" : `${n} days ago`, fresh: false };
     };
@@ -542,8 +544,8 @@
     const OWNER = {}, shownStories = [];
     list.forEach((m) => {
       // a card with other stories to show leaves another card's own top story to that card (Mayors leaves Moya to Tshwane)
-      // (a top story two cards share stays with the card that comes first)
-      const solo = list.filter((o) => o !== m && o.ss && o.ss[0] && !(m.ss && m.ss[0] && sameStory(o.ss[0], m.ss[0]))).map((o) => o.ss[0]);
+      // (a top story two cards share goes to the card with fewer stories to fall back on, e.g. Cape Town over Mayors)
+      const solo = list.filter((o) => o !== m && o.ss && o.ss[0] && (!(m.ss && m.ss[0] && sameStory(o.ss[0], m.ss[0])) || o.ss.length < m.ss.length)).map((o) => o.ss[0]);
       const ok = (x) => !shownStories.some((y) => sameStory(x, y));
       m.s = (m.ss || []).find((x) => ok(x) && !solo.some((y) => sameStory(x, y))) || (m.ss || []).find(ok) || m.s;
       if (m.s) { shownStories.push(m.s); (m.s.rs || []).forEach((r) => { if (!OWNER[rkey(r)]) OWNER[rkey(r)] = m.t.k; }); }

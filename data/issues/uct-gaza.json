@@ -152,6 +152,23 @@
  ],
  "stories": [
   {
+   "id": "reaction",
+   "cat": "Reaction",
+   "h": "The SA Jewish Board of Deputies weighs joining an appeal as UCT says there are no winners",
+   "dek": "The SA Jewish Board of Deputies says it is studying the majority judgment and Judge Ndita’s dissent and may join any appeal by Professor Adam Mendelsohn, EWN reports, while UCT’s council says it remains committed to academic freedom.",
+   "brief": [
+    "“We respect the court and its processes and are studying both the majority judgment and Judge Ndita’s dissent with our legal team,” SAJBD vice chairperson Mary Kluk tells EWN",
+    "The Palestinian Solidarity Campaign calls the ruling a victory for academic freedom, EWN reports",
+    "UCT says it agrees with the court that there are no winners in the dispute, SABC News reports",
+    "Daily Maverick reports the majority described Israel’s actions in Gaza as “brutal and genocidal”, and that the sharp dissent makes an appeal likely"
+   ],
+   "r": [
+    "u9",
+    "u10",
+    "u11"
+   ]
+  },
+  {
    "id": "ruling",
    "cat": "Ruling",
    "h": "Western Cape High Court dismisses Mendelsohn’s challenge to UCT’s Gaza resolutions in a 2-1 ruling",
@@ -201,6 +218,49 @@
   }
  ],
  "reports": [
+  {
+   "id": "u11",
+   "d": "2026-12-11",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "logo": "dailymaverick",
+   "h": "‘Brutal and genocidal’ — high court upholds UCT’s Gaza resolutions in split decision",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-11-brutal-and-genocidal-high-court-upholds-ucts-gaza-resolutions-in-split-decision/",
+   "who": [
+    "mendelsohn",
+    "henney",
+    "sher",
+    "ndita"
+   ]
+  },
+  {
+   "id": "u10",
+   "d": "2026-12-11",
+   "t": "2026-12-11T07:14:00Z",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "UCT reaffirms academic freedom after court ruling on Gaza resolutions",
+   "url": "https://www.sabcnews.com/sabcnews/uct-reaffirms-academic-freedom-after-court-ruling-on-gaza-resolutions/",
+   "who": [
+    "arendse",
+    "mendelsohn"
+   ]
+  },
+  {
+   "id": "u9",
+   "d": "2026-12-11",
+   "t": "2026-12-11T07:38:00Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "SA Jewish Board of Deputies weighing options after majority ruling in favour of UCT’s Council",
+   "url": "https://www.ewn.co.za/sa-jewish-board-of-deputies-weighing-options-after-majority-ruling-in-favour-of-uct-s-council",
+   "who": [
+    "mendelsohn",
+    "ndita"
+   ]
+  },
   {
    "id": "u1",
    "d": "2026-12-10",
@@ -317,5 +377,5 @@
    ]
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

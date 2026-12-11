@@ -1,6 +1,6 @@
 {
   "note": "Mayors Tracker (preview): reports on the eight metro mayors. Headlines are each outlet’s own; summaries Preamble’s.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "mayors": [
     {
       "k": "jhb",
@@ -65,6 +65,18 @@
     }
   ],
   "reports": [
+    {
+      "id": "m244",
+      "d": "2026-12-11",
+      "scope": "South Africa",
+      "src": "Cape Times",
+      "logo": "capetimes",
+      "h": "Hill-Lewis defends Aloe Ridge relocation as Simelane questions zinc structures",
+      "url": "https://iol.co.za/capetimes/news/2026-12-11-hill-lewis-defends-aloe-ridge-relocation-as-simelane-questions-zinc-structures/",
+      "who": [
+        "cpt"
+      ]
+    },
     {
       "id": "m1",
       "d": "2026-11-30",
@@ -3502,9 +3514,11 @@
     {
       "id": "cpt",
       "cat": "Cape Town",
-      "h": "Hill-Lewis signals presidential ambitions and sets conditions for the DA in the GNU",
-      "dek": "Cape Town mayor and DA leader Geordin Hill-Lewis has signalled presidential ambitions as the DA warns the ANC over the unity government, IOL and Jacaranda FM report.",
+      "h": "Hill-Lewis defends the Aloe Ridge relocation as Minister Simelane questions its zinc structures",
+      "dek": "Cape Town mayor Geordin Hill-Lewis told council the Aloe Ridge relocation in Blue Downs “greatly advances the dignity” of residents moved from the MyCiTi road reserve, as Human Settlements Minister Thembi Simelane and opposition councillors questioned its temporary zinc structures, the Cape Times reports.",
       "brief": [
+        "ANC opposition leader Lwazi Phakade asks who authorised the structures and how much each cost, and ATM councillor Sisa Pambaniso why public funds went to zinc shacks instead of brick houses",
+        "Hill-Lewis signals presidential ambitions and sets conditions for the DA in the GNU",
         "The Citizen weighs the “2029 trap” facing Hill-Lewis, and IOL reports opposition parties are challenging Cape Town’s proposed subcouncil changes",
         "IOL reports he signalled presidential ambitions, and Daily Sun that he eyes the Union Buildings in 2029",
         "Jacaranda FM reports he linked the DA’s future in the GNU to the ANC’s commitment to its founding principles, and African Insider that he warned the ANC over “racially divisive” politics",
@@ -3514,6 +3528,7 @@
         "Cape Business News reports Cape Town sets its sights on doubling job gains as James Vos returns to the economic growth portfolio"
       ],
       "r": [
+        "m244",
         "m237",
         "m238",
         "m203",

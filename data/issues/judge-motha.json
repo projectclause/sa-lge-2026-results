@@ -1,6 +1,6 @@
 {
  "note": "Judge Motha: the conduct ruling against Gauteng High Court Judge Mandlenkosi Motha and his resignation. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "page": {
   "key": "judge-motha",
   "title": "Judge Motha",
@@ -51,6 +51,21 @@
   }
  ],
  "reports": [
+  {
+   "id": "m25",
+   "d": "2026-12-10",
+   "scope": "South Africa",
+   "src": "Mail & Guardian",
+   "logo": "mailguardian",
+   "h": "Judge Motha resignation raises transformation questions",
+   "url": "https://mg.co.za/news/south-africa/2026-12-10-judge-motha-resignation-raises-transformation-questions/",
+   "who": [
+    "motha",
+    "ledwaba",
+    "flemming",
+    "kubayi"
+   ]
+  },
   {
    "id": "m1",
    "d": "2026-12-08",
@@ -357,6 +372,19 @@
   }
  ],
  "stories": [
+  {
+   "id": "transformation",
+   "cat": "Reaction",
+   "h": "Legal groups question whether Motha’s conduct finding met the legal threshold",
+   "dek": "The Black Lawyers Association, SAWLA, the Black Conveyancers Association and Advocates for Transformation question whether the conduct finding against Judge Motha met the Judicial Service Commission Act’s test of a wilful or grossly negligent breach, the Mail & Guardian reports.",
+   "brief": [
+    "The four groups have asked Ramaphosa not to accept Motha’s resignation and urged Justice Minister Kubayi to advise accordingly, the Mail & Guardian reports",
+    "“There is an undeclared expectation that black judges must submit to the culture and not be seen to be rocking the boat,” Azapo spokesperson Steve Rakwena says"
+   ],
+   "r": [
+    "m25"
+   ]
+  },
   {
    "id": "reactions",
    "cat": "Reaction",
