@@ -9,6 +9,7 @@
   if (ex0.length) window.ASK_EXAMPLES = ex0.slice();
   window.ASK_BASE = me.dataset.base || "Ask about this page…";
   window.ASK_HEAD = "Ask about this page";
+  document.documentElement.classList.add("ask-glass"); // liquid glass ask bar (css/style.css)
 
   const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const day = (d) => { if (!d) return ""; const [, m, dd] = String(d).slice(0, 10).split("-").map(Number); return m ? dd + " " + MON[m - 1] : ""; };
