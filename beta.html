@@ -224,7 +224,7 @@
     .pl small { display: block; font-size: 11px; color: var(--muted2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     /* voices: rounded squares */
     .sq { --s: 56px; display: inline-grid; width: var(--s); height: var(--s); border-radius: 14px; object-fit: cover; object-position: center top; background: #e9ecef; border: 1px solid #d6d6d6; display: grid; place-items: center; font-style: normal; font-weight: 700; color: #555; font-size: 15px; filter: grayscale(1); flex: none; }
-    .voices { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 4px; }
+    .voices { display: flex; align-items: flex-start; gap: 12px; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 4px; }
     .voices::-webkit-scrollbar { display: none; }
     .vc { flex: none; width: 70px; text-align: center; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; color: inherit; }
     /* people covering the story: cream-background copies of their photos (assets/journalists-cream), already black and white */
@@ -536,7 +536,8 @@
       ppl.filter((p) => p.after).reverse().forEach((p) => { const i = ppl.indexOf(p), j = ppl.findIndex((x) => x.k === p.after); if (j >= 0) { ppl.splice(i, 1); ppl.splice(ppl.findIndex((x) => x.k === p.after) + 1, 0, p); } });
       const max = Math.max(1, ...ppl.map((p) => p.rs.length));
       // journalists: newest piece first, but one per outlet before any outlet repeats (a second News24 writer waits for the next round)
-      const byNew = (t.voices || []).slice().sort((a, b) => String(b.last).localeCompare(String(a.last)));
+      // a voice marked "top" in the tracker data (an editor's pick) leads the row
+      const byNew = (t.voices || []).slice().sort((a, b) => (b.top ? 1 : 0) - (a.top ? 1 : 0) || String(b.last).localeCompare(String(a.last)));
       const ok = (v) => String(v.o || v.n).toLowerCase().replace(/^the /, "").replace(/\bbd\b/, "business day").trim();
       const vs = []; let rest = byNew;
       while (rest.length) { const seenO = new Set(), later = []; rest.forEach((v) => { if (seenO.has(ok(v))) later.push(v); else { seenO.add(ok(v)); vs.push(v); } }); rest = later; }
