@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m250",
+      "d": "2026-12-11",
+      "t": "2026-12-11T16:34:28Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Eddie Andrews takes over as Cape Town council chief whip",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUGJER2tqZ2U5SVRjN2pTbDFqN2Y3d1hJa2pwSm5RYl9pR0oxSDJBRGM1WkozWXlVT3U0ZW1BVGxtdVJCRFdIeVJFUTFZT09RV0tmY1RsbEwyT3lBT2p1SnFTdDYtbDBuZmEwYWdTRDFFbVgwSldLM1VOcXpFX0lsTFRsNHpoUm15TlFMNkxEN3o3ZGtQWFVDb1YwVG40ZGZUMHVJ?oc=5",
+      "who": [
+        "cpt"
+      ],
+      "auto": true
+    },
+    {
       "id": "m249",
       "d": "2026-12-11",
       "t": "2026-12-11T10:08:36Z",
@@ -3602,6 +3616,7 @@
         "Cape Business News reports Cape Town sets its sights on doubling job gains as James Vos returns to the economic growth portfolio"
       ],
       "r": [
+        "m250",
         "m244",
         "m237",
         "m238",

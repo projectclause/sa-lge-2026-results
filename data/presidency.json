@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p134",
+      "d": "2026-12-11",
+      "t": "2026-12-11T07:46:51Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "ANC raises concerns over parliamentary committee’s ‘parallel process’ in Ramaphosa inquiry",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVJTb0szRHNrYWpLZWN1eGJMMVpUN2RzTFVSYnRGRjZYVVlLblBUd1lIaGw3QUlkWHhtWTZuQ0YxZ0pINnY1dHJaYm1fZ3VZV3FJejlBcl8yWGFZdU1rY3A4ZGJyWnFac0ljYmRHamRYVHNBOXhsYV9nYUFEbkY0VjIxY3RGOVczVVdwWHo3d3ZvMjJvQzF0bTViX3dRSlVyTnEySEpfMjNSZ0lxa1hZaw?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p133",
       "d": "2026-12-11",
       "t": "2026-12-11T12:06:23Z",
@@ -1726,6 +1740,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "anc-inquiry-concerns",
+      "cat": "Parliament",
+      "h": "ANC raises concerns over a committee’s ‘parallel process’ in a Ramaphosa inquiry",
+      "dek": "The ANC has raised concerns over what it calls a parliamentary committee’s ‘parallel process’ in an inquiry relating to President Cyril Ramaphosa, EWN reports.",
+      "brief": [
+        "The ANC has raised concerns about a parliamentary committee’s handling of an inquiry relating to President Cyril Ramaphosa, EWN reports.",
+        "The party describes the committee’s work as a ‘parallel process’, according to EWN."
+      ],
+      "auto": true,
+      "r": [
+        "p134"
+      ]
+    },
     {
       "id": "latest",
       "cat": "Latest",
