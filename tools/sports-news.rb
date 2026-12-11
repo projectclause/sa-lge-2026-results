@@ -91,6 +91,7 @@ PEOPLE = [
   { "k" => "nkota", "n" => "Mohau Nkota", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/nkota.jpg", "re" => /\bNkota\b/ },
   { "k" => "mabuza", "n" => "Bheki Mabuza", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/mabuza.jpg", "re" => /\bBheki Mabuza\b/ },
   { "k" => "vanrooyen", "n" => "Deano van Rooyen", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/vanrooyen.jpg", "re" => /\bDeano van Rooyen\b/i },
+  { "k" => "mashiloane", "n" => "Tshepo Mashiloane", "club" => "ORL", "role" => "Right-back, on loan at Sekhukhune", "img" => "assets/sports/players/mashiloane.jpg", "re" => /\bMashiloane\b/ },
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
