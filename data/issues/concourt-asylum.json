@@ -59,9 +59,16 @@
   {
    "k": "mlambo",
    "n": "Dunstan Mlambo",
-   "role": "Deputy Chief Justice",
+   "role": "Deputy Chief Justice; as Gauteng Judge President in 2024 he wrote the personal costs ruling the ConCourt set aside",
    "short": "Deputy CJ",
    "img": "assets/issues/dunstan-mlambo.webp"
+  },
+  {
+   "k": "chabane",
+   "n": "Mosa Chabane",
+   "role": "Chairperson of Parliament’s portfolio committee on home affairs; warned that prolonged litigation delays genuine asylum applications",
+   "short": "Committee chair",
+   "img": "assets/issues/mosa-chabane.webp"
   }
  ],
  "voices": [
@@ -172,7 +179,8 @@
     "c1",
     "c2",
     "c8",
-    "c3"
+    "c3",
+    "c9"
    ]
   },
   {
@@ -187,7 +195,8 @@
    ],
    "r": [
     "c3",
-    "c1"
+    "c1",
+    "c10"
    ]
   },
   {
@@ -267,6 +276,23 @@
    "t": "2026-12-09T08:00:00Z"
   },
   {
+   "id": "c9",
+   "d": "2026-12-09",
+   "scope": "International",
+   "src": "Wisevoter",
+   "logo": null,
+   "h": "Court Overturns Personal Costs Order Against Two Lawyers in Asylum Case",
+   "url": "https://wisevoter.com/world/za/2026/12/09/court-overturns-personal-costs-order-lawyers",
+   "who": [
+    "ngcukaitobi",
+    "budlender",
+    "schreiber",
+    "mothibi",
+    "chabane"
+   ],
+   "t": "2026-12-09T17:59:00Z"
+  },
+  {
    "id": "c4",
    "d": "2026-07-07",
    "scope": "South Africa",
@@ -285,6 +311,20 @@
    "h": "ConCourt confirms asylum law unconstitutional over failure to consider merits of claims",
    "url": "https://www.citizen.co.za/news/concourt-confirms-asylum-law-unconstitutional-over-failure-to-consider-merits-of-claims/",
    "who": []
+  },
+  {
+   "id": "c10",
+   "d": "2024-08-19",
+   "scope": "South Africa",
+   "src": "GroundUp",
+   "logo": null,
+   "h": "Judge slams lawyers who preyed on refugees",
+   "url": "https://groundup.org.za/article/judge-slams-lawyers-who-preyed-on-refugees/",
+   "who": [
+    "mlambo",
+    "manamela",
+    "vobi"
+   ]
   }
  ],
  "updated": "2026-12-10"
