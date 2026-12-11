@@ -22,7 +22,7 @@
     const a = document.createElement("a");
     a.className = "ntp"; a.href = `news-tracker.html?t=${encodeURIComponent(key)}`;
     a.setAttribute("aria-label", "Open the News Tracker for this story");
-    a.innerHTML = `<img src="assets/news-tracker-icon.svg" alt="">News Tracker<i aria-hidden="true"></i>`;
+    a.innerHTML = `<img src="assets/news-tracker-icon.svg" alt="">Go To News Tracker<i aria-hidden="true"></i>`;
     document.body.appendChild(a);
     // phones and desktop: sit above the search bar, lined up with its right-hand end (and above the story card when one shows)
     const place = () => {
