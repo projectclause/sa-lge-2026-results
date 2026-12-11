@@ -77,6 +77,7 @@ PEOPLE = [
   { "k" => "mthiyane", "n" => "Mthetheleli Mthiyane", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/mthiyane.jpg", "re" => /\bMthiyane\b/ },
   { "k" => "boon", "n" => "Dublin Boon", "club" => "ORL", "role" => "Goalkeeper", "img" => "assets/sports/players/boon.jpg", "re" => /\bDublin Boon\b/ },
   { "k" => "szulu", "n" => "Sbangani Zulu", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/szulu.jpg", "re" => /\bSbangani Zulu\b/ },
+  { "k" => "padime", "n" => "Mpho Padime", "club" => "ORL", "role" => "Winger", "img" => "assets/sports/players/padime.jpg", "re" => /\bP h?adime\b/x },
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
