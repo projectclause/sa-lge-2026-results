@@ -775,7 +775,20 @@
     })();
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
     // today's date (South African time) sits above the column; the LIVE line always sits at the top of the first card
-    document.getElementById("todayD").textContent = new Intl.DateTimeFormat("en-ZA", { timeZone: "Africa/Johannesburg", weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date());
+    // Always South African time (SAST, UTC+2, no daylight saving), written out in full: "Friday, 11 December 2026".
+    // Checked every minute, so a page left open past midnight rolls over to the new day by itself.
+    const sastDate = () => {
+      const now = new Date();
+      try { return new Intl.DateTimeFormat("en-ZA", { timeZone: "Africa/Johannesburg", weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(now); }
+      catch (e) { // older browsers without time-zone support: shift to UTC+2 by hand
+        const d = new Date(now.getTime() + 2 * 3600e3);
+        const W = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], M = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+        return `${W[d.getUTCDay()]}, ${d.getUTCDate()} ${M[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+      }
+    };
+    const todayEl = document.getElementById("todayD");
+    const setToday = () => { const t = sastDate(); if (todayEl.textContent !== t) todayEl.textContent = t; };
+    setToday(); setInterval(setToday, 60e3);
     { const lv = document.querySelector("main.wrap > .live"), c1 = cols.querySelector(".card"); if (lv && c1) c1.prepend(lv); }
 
     // phone circles: open the person, outlet or card right here on the page instead of leaving it
