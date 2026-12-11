@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-11",
-    "time": "07:48"
+    "time": "09:55"
   },
   "items": [
     {
@@ -5068,6 +5068,30 @@
       "src": "The Citizen",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDBkRDZvUlpVZWJESVFSTDRFRV94TXVyQWtNVzRHWUxTOWZ1dHBrbnFBOWt0U0swbW05WnBNZ0c0RlplbzgzSlo1QzVIOFF4NmdKcWs2SU1GYzRrWWo2ejktSGp1S01IWUtRdDJTT1g1RjBHangzek54R3NwUjI2SlRaSEYwLXBDTGVnOG55bkwtazkxQ3M5Z1VManpVWWRwZ2FrSWhMTQ?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-b84229a1d1",
+      "j": "cyril",
+      "d": "2026-12-11",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa Insists Government of National Unity Remains Intact Despite Coalition Fallout",
+      "s": "Central News South Africa reports Ramaphosa insists the government of national unity remains intact despite the coalition fallout.",
+      "src": "Central News South Africa",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPejcyVWxsaTRGRVI5NTdnTnBSVmlCUDE3R3hvODF5eTVURlZoaVY4ZTRNckJndDhEM3JRS3B6b2ZEMkxtU0RRbUM5Zm00YVZSbnlXc1YzcEt3ZWZFdENiRmt4NXNSMWgwQlBtREJuLUZXTXc4TXNkX3U2NTRkVndlbGpKclZwMi0xMExVTDYwSG1udmFub2xzZ0tiQ2R6S1UwZG5kQmQ0Wkozck5VRmJZWlFRWlg?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-f5165b8ac5",
+      "j": "cyril",
+      "d": "2026-12-09",
+      "kind": "Video",
+      "place": "National",
+      "h": "WATCH | Will Cyril Ramaphosa resign? President faces tough questions as MK Party demands he steps down",
+      "s": "The Cape Argus carries a video of Ramaphosa facing tough questions about whether he will resign as the MK Party demands he step down.",
+      "src": "Cape Argus",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOc3ZJNEF3cW9FRVU3Y0F2QkpMYzIta3lRTGpHWUtwOUJhQjZMLXNvbHc0Y2dFLWR0bmItZzBjSkxhYjFxRGE5LVpDUnVOVnZVaU5tOG1SSUJzSlRrdWtxUDNVNk1kUE5wNXhRRnFMMXNBTnJ4UkxEcFVwdzhLWDMtYWloMWhXdnp6RnZNSlVzbXhhWXVQNS1vNkkwSm91b3hpcGNSM3RnLVNHS1k4ZVNRUlljXzJlRGlrOU5Lel9NcmczODZSejlLQXZRVzRMczU1cHJ2QlpzSXZhTVRaV09fYVo5X1pxbnVkaTdn?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -5258,7 +5282,8 @@
       "a-ebad72878b",
       "a-9c63c45deb",
       "a-b1a6a81ca6",
-      "a-f3cb885f26"
+      "a-f3cb885f26",
+      "a-b84229a1d1"
     ],
     "anc-metros": [
       "a-94bb8c0823",
@@ -9826,6 +9851,12 @@
           "h": "Durban coalition puts MK at center of South Africa political risk",
           "d": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0FBRjQ2UWEwR2g2cGFlZ05jTXVlbVZkbXFpbFhFNVRWcERqZHF4QzhyaDFLVjBnci1tZnJRSzNibGRSVTNvNnl3SDJwc3BUOTlQZzd5ZmV1QkI3VmNOMUo4Um1RMG92Ym5qUl9GS2JaelJVZEdGWkpHajBCbEZTTmVGSWRhWUt2WWdjaERleTlPRkM3TzhuZDV6dWtZMlBC?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Why eThekwini Municipality needs a R2 billion loan?",
+          "d": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMU1XTUUtX2lWT3dHRWpvcnoxQXFtdTBHdmpBdzFuM1kwWGkwNzUwVGZWNFZLUzZMTndqOUtuRGphVXJibU5zQmZIY3VYN211dUc1Vm1HMzZ1TGlXVEo0cTliOS1XbjUybmVDSXJXVFU1dEFUclE5RFJxaXBhQUFRRnhHeDdhV1JxTFFXbDBJTkkxNTBCMlF5WGkybm1tZlk?oc=5"
         }
       ],
       "sec": [
@@ -11944,7 +11975,8 @@
         "a-c7c8628cf5",
         "a-0493c36617",
         "a-d9bc853028",
-        "a-9a3517b378"
+        "a-9a3517b378",
+        "a-f5165b8ac5"
       ],
       "coverage": [
         {
@@ -13131,12 +13163,12 @@
       "cat": "Johannesburg",
       "place": "Johannesburg",
       "h": "Mashaba unveils Joburg's 100-day action plan, cuts 71 political posts and targets R100m a week from debtors as the city is reported to have eight days' cash",
-      "dek": "eNCA, EWN, News24, IOL, the Sunday Independent, The Common Sense and Inside Politic report Johannesburg mayor Herman Mashaba's mayoral committee is now complete, and News24, IOL, African Insider, Politicsweb, The Citizen and others report early cracks as the ANC accuses him of undermining partners. ActionSA says Mashaba has announced a 100-day plan called Operation Fix Joburg, IOL, The Star, YFM, Briefly News, Sunday World, eNCA, SABC News, News24, The National and others report he has cut political posts to save about R28m, MyBroadband, Bona Magazine, African Insider, EWN, News24, IOL and The Citizen report on his push to collect debts, including disconnections, and Reuters, TimesLIVE, News24, The Citizen, Moneyweb, SAPeople, Metaintro and others report on the city's debts, cash crunch and eight days of cash.",
+      "dek": "eNCA, EWN, News24, IOL, the Sunday Independent, The Common Sense and Inside Politic report Johannesburg mayor Herman Mashaba's mayoral committee is now complete, and News24, IOL, African Insider, Politicsweb, The Citizen and others report early cracks as the ANC accuses him of undermining partners. ActionSA says Mashaba has announced a 100-day plan called Operation Fix Joburg, IOL, The Star, YFM, Briefly News, Sunday World, eNCA, SABC News, News24, The National and others report he has cut political posts to save about R28m, MyBroadband, Bona Magazine, African Insider, EWN, News24, IOL, the Sowetan and The Citizen report on his push to collect debts and scrap free water for those who can pay, and Reuters, TimesLIVE, News24, The Citizen, Moneyweb, SAPeople, Metaintro and others report on the city's debts, cash crunch and eight days of cash.",
       "brief": [
         "TimesLIVE, eNCA, Business Day, IOL, the Sowetan, the Mail & Guardian and The Star report Mashaba announced his mayoral committee; eNCA and EWN report it is now complete, IOL and the Sunday Independent report he appointed three ANC councillors to the final MMC posts, Townpress Newspaper and The South African Star report he has made Michael Beaumont chief of staff, and the Sunday Independent reports he has pledged 2,500 more JMPD officers after a killing in Protea Glen.",
         "The ANC in Johannesburg says, in a statement carried by Politicsweb, that Mashaba undermined coalition partners in his MMC announcement; IOL reports the ANC accuses him of breaching coalition agreements, News24 and African Insider report the ANC's Johannesburg region has broken ranks, and The Citizen reports the alliance against the DA is described as 'doomed'; Daily Maverick reports he has handed Joburg's purse strings to the ANC, News24 reports MK's Bongani Baloyi says the city's water crisis is worse than he imagined, and on The Common Sense Marius Roodt asks how much room ActionSA's roughly 16% of the vote gives Mashaba when he depends on partners.",
-        "ActionSA says the 100-day plan, called Operation Fix Joburg, is meant to kickstart the city's turnaround, and the Daily Sun, Bloomberg, Moneyweb, Daily Maverick, Infrastructure News and 2oceansvibe News report on it; the Mail & Guardian reports water, electricity and infrastructure top it, SABC News reports revenue collection is at the top, and in a video on Sizwe Mpofu-Walsh's channel Mashaba discusses the plan and coalition negotiations with the ANC, EFF and MK; MyBroadband reports he wants residents to pay R100 million a week, Bona Magazine reports on his R100m-a-week plan to get the city back on track, African Insider reports his message to debtors is to pay up or face action, EWN reports he says the city is targeting R200 million in outstanding debt under Operation Buya Mthetho, News24 reports he led a city blitz to recoup R200m in unpaid utilities, IOL reports he has disconnected water and electricity at properties as he targets millions in unpaid bills, and IOL reports he is moving to scrap free water for residents who can afford to pay.",
-        "The Citizen reports large defaulters are being targeted but Mashaba has been warned against 'extracting' from struggling ratepayers, and IOL reports the Nizamiye Mosque's water has been disconnected amid a R20.5m billing dispute with the city.",
+        "ActionSA says the 100-day plan, called Operation Fix Joburg, is meant to kickstart the city's turnaround, and the Daily Sun, Bloomberg, Moneyweb, Daily Maverick, Infrastructure News and 2oceansvibe News report on it; the Mail & Guardian reports water, electricity and infrastructure top it, SABC News reports revenue collection is at the top, and in a video on Sizwe Mpofu-Walsh's channel Mashaba discusses the plan and coalition negotiations with the ANC, EFF and MK; MyBroadband reports he wants residents to pay R100 million a week, Bona Magazine reports on his R100m-a-week plan, African Insider reports his message to debtors is to pay up or face action, EWN reports the city is targeting R200 million in outstanding debt under Operation Buya Mthetho, News24 reports he led a city blitz to recoup R200m in unpaid utilities, IOL reports he has disconnected water and electricity at properties, IOL reports he is moving to scrap free water for residents who can afford to pay, and the Sowetan's AM Check-in reports the free water move has sparked working-class fury.",
+        "The Citizen reports large defaulters are being targeted but Mashaba has been warned against 'extracting' from struggling ratepayers, and IOL and thepost.co.za report the Nizamiye Mosque's water has been disconnected amid a R20.5m billing dispute with the city.",
         "IOL, The Star, Inside Politic, YFM and KAYA 959 report Mashaba has cut 71 political posts in the offices of the mayor and MMCs, IOL, YFM and Inside Politic saying it frees about R28.4m a year for water and electricity, and Briefly News reports he is redirecting R28.41m to technicians; Sunday World reports the cut saves Joburg R28m, News24 reports his first cut is his own staff, eNCA and Engineering News report the money is freed up for service delivery, The Citizen reports he will cut more than 50 positions and argues the job cuts are a start, and The National reports the job cuts could save R28m but unions have raised red flags.",
         "Reuters reports Mashaba says Johannesburg has cash for only eight days of spending, as do Billionaires.Africa, TimesLIVE, The Citizen, IOL, The National, Daily Maverick and Polity.org.za, Businessfront reports the city owes creditors $806 million, SAPeople reports city staff will lose December bonuses in the cash crunch, and Metaintro reports an estimated 35,000 municipal workers will get no December bonus; Moneyweb reports he says he would liquidate Joburg if it were a business, while The Citizen reports he says liquidation is not a Joburg option, News24 reports his first audit found R14bn owed and R78bn uncollected, Engineering News, The National and Polity.org.za report he laid bare a R220bn infrastructure crisis, and Inside Politic and Howl.Link report he will 'renegotiate' a R10bn wage deal, while The National reports SAMWU wants him to honour it."
       ],
@@ -14627,6 +14659,18 @@
           "h": "Large defaulters targeted but Mashaba warned against 'extracting' from struggling ratepayers",
           "d": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5S0FVVTA2SmFFQUJlUm9yZ0xxZ09DUEZObkNSZHpqc0lfWUM3TEFoaERfc05aalB6X1dDZDVKQTllNnNxTGdrN2p2S1RXSGVhamFUSUxLYV8zS1ZQQUY2YkdUUjhubzZadTlYdmFzYjl3RVVNd01LMVd3MkI?oc=5"
+        },
+        {
+          "src": "Sowetan",
+          "h": "The AM Check-in | Mashaba’s free water axe sparks working-class fury",
+          "d": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUdKN09QS3FqMU1xdTNOUE42MFZUdC1VV3F3ZG9qSXpVQ2JON3EwYkZoUkJ2WEtJdTNHb0s3Ul9MVFg4ZF9KNUhETWJITlFEVmhpQUktb09lcXAzRVg2UjlaN1JQdk9QR1RWdE5BNXJBajluTVlPRlVFUm1DUExRdjUtZ3duTXRBT29leEhqMDEtdGF5ekVNT3hQUTZubFVfRDZ3eXdDNFFLTFJH?oc=5"
+        },
+        {
+          "src": "thepost.co.za",
+          "h": "Nizamiye Mosque water disconnected amid R20.5m City of Johannesburg billing dispute",
+          "d": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOXNJYjhNbk0xMjllYlJjaEw3WmJrOGJaV2ZQakVDY0FYSGtBT21LUGR6Qk1zbzhwZGVLcW9tOGxCZTZseGp0R2EwcmhKRldJMnpDOFctc2EzQmtlOUxic0ZERGxjLVVFRzdJWGx4WlZCUlQ0czRrSFZ4dFRrQU1UM01reE1PMURpT2NkcHhSeklTVmRhRURaRzUxd1k0T0pvU0g0NUtpaG1zU0N3VGJlc0w3QnBEOWx0Nm5HaThtN3RQck5YUEdTNUxnZzlNaHdZMVlCZTlXV3NGRU5jbVh5UU04WVFVV2F0dGg3WHFlM0dJXzVpUER4bzNn?oc=5"
         }
       ],
       "sec": [
@@ -18496,6 +18540,13 @@
     "f50093963f4d",
     "b68b66deec13",
     "dc981ce5797f",
-    "7304b5d65199"
+    "7304b5d65199",
+    "b0763ea7b033",
+    "9d152a4d0ddc",
+    "b84229a1d188",
+    "925191039053",
+    "fd5a5b001aee",
+    "e54c2afdfa11",
+    "f5165b8ac587"
   ]
 }
