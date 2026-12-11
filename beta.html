@@ -381,6 +381,29 @@
     .hl-trending { background: #f2d4d4; color: #8f1d1d; } .hl-emerging { background: #d3e1ee; color: #2c5d88; }
     .hl-developing { background: #e4e4e4; color: #555; } .hl-cooling { background: #eeeae0; color: #7a6a45; }
     @media (max-width: 1239px) { .side-top { display: none; } }
+    /* "Coming up" timeline: left of the story column on wide screens only */
+    .upc { display: none; }
+    @media (min-width: 1360px) {
+      .upc { display: block; position: absolute; width: 236px; left: calc(50% - 340px - 60px - 16px - 236px); background: #fff; padding: 14px 16px 12px; font-family: "DM Sans", system-ui, sans-serif; color: #111; }
+      .upc:empty { display: none; }
+    }
+    .upc a { color: inherit; text-decoration: none; } .upc ul { list-style: none; margin: 0; padding: 0; }
+    .upc-hd { display: flex; justify-content: space-between; align-items: baseline; } .upc-hd h2 { margin: 0; font: 700 10.5px/1.25 "DM Sans", sans-serif; letter-spacing: .05em; text-transform: uppercase; } .upc-hd a { font-size: 11.5px; color: #555; }
+    .upc-key { margin: 8px 0 0; display: flex; gap: 10px; white-space: nowrap; font-size: 9.5px; color: #777; } .upc-key span::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 4px; }
+    .upc-key .k1::before { border: 2px solid #8cc4e4; width: 5px; height: 5px; } .upc-key .k2::before { background: #c9ced4; }
+    .upc-g { margin: 14px 0 8px; font: 700 10px/1 "DM Sans", sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #888; }
+    .upc-l { position: relative; } .upc-l::before { content: ""; position: absolute; left: 55px; top: 6px; bottom: 6px; width: 1.5px; background: #dfe5eb; }
+    .upc-l li { display: grid; grid-template-columns: 46px 20px minmax(0, 1fr); align-items: start; padding: 0 0 14px; position: relative; } .upc-l li:last-child { padding-bottom: 4px; }
+    .upc-l li::after { content: ""; position: absolute; left: 51px; top: 4px; width: 7px; height: 7px; border-radius: 50%; background: #fff; border: 2px solid #8cc4e4; }
+    .upc-l li.now::after { background: #c0272d; border-color: #c0272d; } .upc-l li.ext::after { background: #c9ced4; border-color: #c9ced4; }
+    .upc-d { grid-column: 1; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .upc-d b { display: block; font-size: 14px; line-height: 15px; font-weight: 700; color: #111; }
+    .upc-d i { display: block; font-style: normal; font-size: 9.5px; line-height: 13px; letter-spacing: .04em; text-transform: uppercase; color: #2c5d88; }
+    .upc-l li.now .upc-d i { color: #c0272d; }
+    .upc-x { grid-column: 3; min-width: 0; } .upc-x a { display: block; font: 600 12.5px/1.3 "DM Sans", system-ui, sans-serif; color: #111; }
+    .upc-x small { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 3px; font: 400 10.5px/1.2 "DM Sans", sans-serif; color: #888; }
+    .upc-x small em { font-style: normal; font-weight: 600; color: #555; }
+    .upc-l li.ext .upc-x a { font-weight: 500; color: #333; } .upc-l li.ext .upc-d b { color: #444; } .upc-l li.ext .upc-d i { color: #888; }
     @media (min-width: 1240px) {
       main.wrap { position: relative; }
       /* the story column moves 60px left to make room; the side section follows it, 16px from the column */
@@ -477,6 +500,7 @@
   <main class="wrap">
     <p class="today-d" id="todayD"></p>
     <p class="live" data-files="data/presidency.json,data/gnu.json,data/issues/us-sa.json,data/issues/mbalula-ndz.json,data/mayors-tracker.json,data/sa-wef.json"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p>
+    <aside class="upc" id="upc" aria-label="Coming up"></aside>
     <aside class="side" id="side"><div class="side-top" id="sideTop"></div><div class="vw" id="views"></div></aside>
     <div class="grid" id="cols"><p class="meta">Loading…</p></div>
   </main>
@@ -754,6 +778,23 @@
         return st ? { t, st, at: lead(st) } : null;
       }).filter(Boolean).sort((a, b) => b.at - a.at).filter((x, i, all) => all.findIndex((y) => y.st.h === x.st.h) === i).slice(0, 7);
       if (!items.length) return;
+      // "Coming up": the dates the trackers watch, plus dated events we don't track yet (data/calendar.json), as one timeline
+      (async () => {
+        const box = document.getElementById("upc"); if (!box) return;
+        let X = []; try { X = ((await (await fetch("data/calendar.json", { cache: "no-cache" })).json()).events || []).map((e) => ({ ...e, page: e.url, t: e.c, ext: true })); } catch (e) {}
+        const MS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+        const dd = (s) => new Date(s + "T12:00:00Z"), today = D.today, yr = dd(today).getUTCFullYear();
+        const days = (s) => Math.round((Date.parse(s + "T00:00:00Z") - Date.parse(today + "T00:00:00Z")) / 864e5);
+        const all = [...(D.dates || []), ...X].filter((e) => (e.end || e.d) >= today).sort((a, b) => a.d.localeCompare(b.d) || (a.ext ? 1 : -1)).slice(0, 9);
+        if (!all.length) return;
+        const G = [["This week", (n) => n <= 7], ["Next few weeks", (n) => n > 7 && n <= 31], ["Later", (n) => n > 31]];
+        box.innerHTML = `<div class="upc-hd"><h2>Coming up</h2><a href="news-tracker.html">All dates</a></div><p class="upc-key"><span class="k1">We track</span><span class="k2">Also coming up</span></p>` +
+          G.map(([g, f]) => { const it = all.filter((e) => f(days(e.d))); if (!it.length) return ""; return `<p class="upc-g">${g}</p><ul class="upc-l">` + it.map((e) => {
+            const a = dd(e.d), now = days(e.d) <= 0 && !e.month;
+            const big = e.month ? MS[a.getUTCMonth()] : (e.end ? a.getUTCDate() + "–" + dd(e.end).getUTCDate() : a.getUTCDate());
+            const small = e.month ? a.getUTCFullYear() : MS[a.getUTCMonth()] + (a.getUTCFullYear() !== yr ? " " + a.getUTCFullYear() : "");
+            return `<li class="${now ? "now" : ""}${e.ext ? " ext" : ""}"><span class="upc-d"><b>${big}</b><i>${small}</i></span><span class="upc-x"><a href="${esc(e.page)}"${e.ext ? ' target="_blank" rel="noopener"' : ""}>${esc(e.h)}</a><small>${e.ext ? `<em>${esc(e.c)}</em> · ${esc(e.src)}` : esc(e.t)}</small></span></li>`; }).join("") + `</ul>`; }).join("");
+      })();
       document.getElementById("sideTop").innerHTML =
         `<div class="hl"><div class="hl-hd"><h2>News Events We Are Following</h2><a href="news-tracker.html">See all</a></div>` +
         `<div class="hl-cols"><span>Story</span><span>Reports</span></div>` +
