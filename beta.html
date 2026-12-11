@@ -469,25 +469,6 @@
     .card .pick .open-t { display: none; }
     .secs-prev .open-t { border-top: 0; padding-top: 4px; }
     html[data-btn] .foot:hover, html[data-btn] .open-t:hover { text-decoration: none; color: inherit; }
-    /* welcome banner: radar on navy, opens the News Tracker explorer */
-    .wb { max-width: 1180px; margin: 22px auto 0; padding: 0 20px; }
-    .wb a { display: grid; grid-template-columns: 96px 1fr auto; align-items: center; gap: 30px; background: #17203a; color: #fff; border-radius: 10px; padding: 22px 36px 22px 28px; text-decoration: none; }
-    .wb-r { width: 96px; height: 96px; border-radius: 50%; position: relative; overflow: hidden; border: 1.5px solid rgba(140,196,228,.5);
-      background: radial-gradient(circle, rgba(140,196,228,.15) 0 20%, transparent 21% 40%, rgba(140,196,228,.12) 41% 41.5%, transparent 42% 70%, rgba(140,196,228,.12) 71% 71.5%, transparent 72%); }
-    .wb-r::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 20deg, rgba(140,196,228,.55), transparent 22%); animation: wbspin 4s linear infinite; }
-    .wb-r i { position: absolute; width: 7px; height: 7px; border-radius: 50%; background: #fff; box-shadow: 0 0 10px #8cc4e4; }
-    @keyframes wbspin { to { transform: rotate(360deg); } }
-    @media (prefers-reduced-motion: reduce) { .wb-r::before { animation: none; } }
-    .wb-k { font: 600 12px/1 "DM Sans", sans-serif; letter-spacing: .22em; color: #8cc4e4; margin: 0 0 8px; }
-    .wb-h { font: 700 24px/1.2 "DM Sans", sans-serif; letter-spacing: -.01em; margin: 0; }
-    .wb-s { font: 400 14.5px/1.45 "DM Sans", sans-serif; color: #c9d3e6; margin: 7px 0 0; max-width: 640px; }
-    .wb-b { font: 700 15px/1 "DM Sans", sans-serif; background: #8cc4e4; color: #17203a; padding: 14px 20px; border-radius: 999px; white-space: nowrap; }
-    .wb a:hover .wb-b { background: #a9d4ec; }
-    @media (max-width: 700px) {
-      .wb { margin-top: 14px; padding: 0 12px; }
-      .wb a { grid-template-columns: 1fr; gap: 12px; padding: 20px; }
-      .wb-r { display: none; } .wb-h { font-size: 20px; } .wb-b { justify-self: start; }
-    }
   </style>
 </head>
 <body>
@@ -518,11 +499,6 @@
       d.addEventListener("toggle", () => { if (d.open) document.documentElement.style.setProperty("--smt", Math.round(h.getBoundingClientRect().bottom) + "px"); }); })();
     (function () { const h = document.querySelector(".mh"); const set = () => document.documentElement.style.setProperty("--mhh", (h ? Math.round(h.getBoundingClientRect().height) : 0) + "px"); set(); addEventListener("resize", set); addEventListener("load", set); })();
   </script>
-  <section class="wb" aria-label="Welcome"><a href="news-tracker.html?view=faces#explore">
-    <span class="wb-r" aria-hidden="true"><i style="left:56px;top:24px"></i><i style="left:26px;top:60px;opacity:.7"></i><i style="left:70px;top:64px;opacity:.5"></i></span>
-    <span><p class="wb-k">PREAMBLE · EARLY WARNING</p><p class="wb-h">Know what South Africa is talking about, first.</p>
-      <p class="wb-s">Preamble is your early-warning radar. We track media velocity, sentiment, and source clustering to show you what the world is saying—and where the story is going next.</p></span>
-    <span class="wb-b">Go to the explorer →</span></a></section>
   <main class="wrap">
     <p class="today-d" id="todayD"></p>
     <p class="live" data-files="data/presidency.json,data/gnu.json,data/issues/us-sa.json,data/issues/mbalula-ndz.json,data/mayors-tracker.json,data/sa-wef.json"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p>
