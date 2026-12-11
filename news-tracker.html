@@ -773,7 +773,8 @@
         xy.forEach(([x, y], i) => { S.nodes[i].x = x; S.nodes[i].y = y; });
         S.links.forEach((l) => { l.source = byId.get(l.source); l.target = byId.get(l.target); });
       };
-      try { const c = JSON.parse(localStorage.getItem(CK) || "null"); if (c && c.k === key && c.xy.length === S.nodes.length) { place(c.xy); return Promise.resolve(); } } catch (err) {}
+      const good = (xy) => Array.isArray(xy) && xy.length === S.nodes.length && xy.every((p) => p && isFinite(p[0]) && isFinite(p[1])); // a bad layout (NaN) would draw an empty map
+      try { const c = JSON.parse(localStorage.getItem(CK) || "null"); if (c && c.k === key && good(c.xy)) { place(c.xy); return Promise.resolve(); } localStorage.removeItem(CK); } catch (err) {}
       return new Promise((done) => {
         let w = null;
         try {
@@ -785,10 +786,15 @@
             `.force("collide",d3.forceCollide((n)=>n.full+1.5).iterations(2)).stop();for(let i=0;i<400;i++)sim.tick();postMessage(nodes.map((n)=>[n.x,n.y]));};`;
           w = new Worker(URL.createObjectURL(new Blob([code], { type: "text/javascript" })));
         } catch (err) { w = null; }
-        const local = () => { if (w) w.terminate(); w = null; setTimeout(() => { layoutHere(); done(); }, 0); };
+        let over = false;
+        const local = () => { if (over) return; over = true; if (w) w.terminate(); w = null; setTimeout(() => { layoutHere(); done(); }, 0); };
         if (!w) return local();
+        setTimeout(local, 5000); // a worker that never answers (seen on some phones) must not leave the map empty
         w.onerror = local;
         w.onmessage = (e) => {
+          if (over) return;
+          if (!good(e.data)) return local();
+          over = true;
           place(e.data);
           try { localStorage.setItem(CK, JSON.stringify({ k: key, xy: e.data })); } catch (err) {}
           w.terminate(); done();
