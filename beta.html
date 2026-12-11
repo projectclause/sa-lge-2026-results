@@ -382,6 +382,15 @@
       .vw a { min-height: 160px; padding: 10px 10px 12px; gap: 12px; background: #fff; }
       .vw h3 { font-size: 14px; line-height: 1.12; }
       .hl { padding: 14px 16px 6px; }
+      /* compact rows: the headline takes the full width; faces, label and count share the line below it */
+      .hl-row { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 8px; padding: 9px 0; align-items: center; }
+      .hl-h { grid-column: 1 / -1; font-size: 13.5px; line-height: 1.22; }
+      .hl-meta { grid-column: 1; grid-row: 2; gap: 4px; flex-wrap: nowrap; }
+      .hl-sq { width: 24px; height: 24px; }
+      .hl-pill { font-size: 9.5px; padding: 2px 5px; margin-left: 2px; }
+      .hl-num { grid-column: 2; grid-row: 2; }
+      .hl-num b { font-size: 16px; } .hl-num small { font-size: 10.5px; }
+      .hl-num em { display: inline; margin: 0 0 0 4px; font-size: 10px; }
       .hl h2 { font-size: 10.5px; letter-spacing: .05em; white-space: nowrap; } .hl-hd { gap: 8px; } .hl-hd a { font-size: 12px; }
       .vw .vw-by { gap: 7px; }
       .vw .vw-ph { width: 64px; height: 64px; }
