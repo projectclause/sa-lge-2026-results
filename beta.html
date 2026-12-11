@@ -438,18 +438,19 @@
     // and only the backdrop is cream; if a copy is missing, the black-and-white photo is blended onto the cream instead
     const square = (v) => v.img ? `<span class="sqw sqc"><img class="sq cream" src="${esc(creamImg(v.img))}" alt="" loading="lazy" onerror="this.onerror=null;this.classList.remove('cream');this.src='${esc(v.img)}'"></span>` : `<i class="sq">${ini(v.n)}</i>`;
     // how long ago the lead story's newest report was published: "42m ago", "5h ago", "yesterday", "4 days ago"
+    // one clock for the "ago" labels and the card order: a report's time, or midday (SAST) on its date when it has no time
+    const WHEN = (v) => { v = String(v || ""); return v.length > 10 ? Date.parse(v) || 0 : v ? Date.parse(v + "T12:00:00+02:00") || 0 : 0; };
+    const sastDay = (ms) => new Date(ms + 2 * 3600e3).toISOString().slice(0, 10);
+    const newest = (st) => { const rs = ((st && st.rs) || []).filter((r) => r.t || r.d); return rs.length ? rs.reduce((x, r) => (WHEN(r.t || r.d) > WHEN(x.t || x.d) ? r : x)) : null; };
     const whenAgo = (st) => {
-      const rs = (st && st.rs) || [];
-      // the newest report by its time, or its date when it has no time (a dated report newer than every timed one wins)
-      const latest = rs.map((r) => String(r.t || r.d || "")).filter(Boolean).sort((a, b) => a.slice(0, 10).localeCompare(b.slice(0, 10)) || a.length - b.length || a.localeCompare(b)).pop() || "";
-      const ts = latest.length > 10 ? latest : "";
-      if (ts) {
-        const m = Math.max(0, Math.round((Date.now() - new Date(ts)) / 6e4));
+      const r = newest(st), v = r ? String(r.t || r.d) : String((st && st.last) || "");
+      if (v.length > 10) {
+        const m = Math.max(0, Math.round((Date.now() - Date.parse(v)) / 6e4));
         if (m < 60) return { txt: `${Math.max(1, m)}m ago`, fresh: true };
         if (m < 1440) return { txt: `${Math.round(m / 60)}h ago`, fresh: true };
       }
-      const d = latest.slice(0, 10) || (st && st.last) || "";
-      const n = HD.days(d, new Date().toLocaleDateString("en-CA"));
+      const d = v.length > 10 ? sastDay(Date.parse(v)) : v.slice(0, 10);
+      const n = HD.days(d, sastDay(Date.now()));
       return n <= 0 ? { txt: "Today", fresh: true } : { txt: n === 1 ? "Yesterday" : `${n} days ago`, fresh: false };
     };
     const head = (M) => `<div class="c-head"><b><a href="${esc(M.t.url)}">${esc(M.t.k === "wef" ? "South Africa at World Economic Forum" : M.t.name)}</a></b><span class="when-t${whenAgo(M.s).fresh ? " fresh" : ""}">${whenAgo(M.s).txt}</span></div>`;
@@ -551,8 +552,9 @@
       if (m.s) { shownStories.push(m.s); (m.s.rs || []).forEach((r) => { if (!OWNER[rkey(r)]) OWNER[rkey(r)] = m.t.k; }); }
     });
     // then order the cards by the story each one actually shows: the most recent lead story first
-    const leadT = (m) => ((m.s && m.s.rs) || []).map((r) => r.t || r.d || "").sort().pop() || (m.s && m.s.last) || "";
-    list.sort((a, b) => (+b.t.top || 0) - (+a.t.top || 0) || ((b.s && b.s.last) || "").localeCompare((a.s && a.s.last) || "") || leadT(b).localeCompare(leadT(a)));
+    // newest lead story first: the same clock as its "ago" label
+    const leadT = (m) => { const r = newest(m.s); return r ? WHEN(r.t || r.d) : WHEN(m.s && m.s.last); };
+    list.sort((a, b) => (+b.t.top || 0) - (+a.t.top || 0) || leadT(b) - leadT(a));
     // every report belongs to one story cluster (the tracker's own story groups); a cluster is previewed once
     // the story a person's latest reports belong to: shown in place of reports already on the page
     const SOBJ = {}; list.forEach((m) => (m.ss || []).forEach((x) => (SOBJ[m.t.k + ":" + x.id] = x)));
