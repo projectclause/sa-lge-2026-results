@@ -349,17 +349,36 @@
     .vw .vw-n small { display: block; color: #6b6b6b; font-size: 12.5px; margin-top: 2px; }
     @media (min-width: 701px) { .vw { max-width: 680px; margin: 0 auto 24px; } .vw h3 { font-size: 26px; } .vw a { min-height: 230px; padding: 16px 16px 0; } .vw .vw-ph { width: 76px; height: 76px; } }
     @media (max-width: 700px) { .vw { display: none; } } /* desktop only */
-    /* wide screens: the cards sit side by side in the empty space to the right of the story column, level with the first card */
+    /* wide screens: a right-hand side area beside the story column, level with the first card. Its top slot (#sideTop)
+       is kept empty for content still to come (its space is reserved); the two view cards sit side by side under it */
+    .side-top:empty { display: none; }
+    .vw-short { display: none; }
+    .hl { background: #fff; padding: 18px 20px 6px; }
+    .hl-hd { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 8px; }
+    .hl h2 { margin: 0; font: 700 13px/1.25 "DM Sans", system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+    .hl-hd a { flex: none; color: #555; font-size: 14px; text-decoration: none; } .hl-hd a:hover { text-decoration: underline; }
+    .hl ul { list-style: none; margin: 0; padding: 0; }
+    .hl li { position: relative; padding: 9px 0 9px 22px; font-size: 15px; line-height: 1.35; }
+    .hl li::before { content: ""; position: absolute; left: 2px; top: 16px; width: 6px; height: 6px; background: #111; }
+    .hl li a { color: inherit; text-decoration: none; } .hl li a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 1239px) { .side-top { display: none; } }
     @media (min-width: 1240px) {
       main.wrap { position: relative; }
-      .vw { position: absolute; left: calc(50% + 340px + 24px); width: min(420px, calc(50vw - 340px - 48px)); max-width: none; margin: 0; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
-      .vw a { min-height: 250px; padding: 12px 12px 0; gap: 14px; }
-      .vw h3 { font-size: 21px; line-height: 1.1; }
-      .vw .vw-by { flex-direction: column; align-items: flex-start; gap: 6px; }
-      .vw .vw-ph { width: 56px; height: 56px; order: -1; }
-      .vw .vw-n { font-size: 14px; padding-bottom: 10px; }
-      .vw .vw-n small { font-size: 12px; }
+      .side { position: absolute; left: calc(50% + 340px + 24px); width: min(440px, calc(50vw - 340px - 48px)); }
+      .side-top { display: block; margin-bottom: 16px; } .side-top:empty { min-height: 520px; }
+      .vw { max-width: none; margin: 0; gap: 8px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      .vw a { min-height: 230px; padding: 10px 10px 0; gap: 12px; }
+      .vw h3 { font-size: 15px; line-height: 1.12; }
+      .vw .vw-by { gap: 7px; }
+      .vw .vw-ph { width: 34px; height: 34px; }
+      .vw .vw-n { letter-spacing: -.01em; }
+      .vw .vw-n { font-size: 12.5px; padding-bottom: 6px; white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+      .vw .vw-n small { font-size: 11px; }
+      .vw .vw-by { align-items: flex-end; }
+      .vw-full { display: none; } .vw-short { display: inline; }
     }
+    @media (min-width: 1400px) { .vw h3 { font-size: 17px; } .vw .vw-ph { width: 46px; height: 46px; } .vw .vw-n { font-size: 13px; } }
+    @media (min-width: 1700px) { .vw-full { display: inline; } .vw-short { display: none; } .vw h3 { font-size: 20px; } .vw .vw-ph { width: 56px; height: 56px; } }
     /* desktop: one centred reading column, like a long-form article, one story card under the next */
     @media (min-width: 701px) {
       #cols { grid-template-columns: 1fr; max-width: 680px; margin: 0 auto; gap: 28px; }
@@ -427,7 +446,7 @@
   </script>
   <main class="wrap">
     <p class="live" data-files="data/presidency.json,data/gnu.json,data/issues/us-sa.json,data/issues/mbalula-ndz.json,data/mayors-tracker.json,data/sa-wef.json"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p>
-    <div class="vw" id="views"></div>
+    <aside class="side" id="side"><div class="side-top" id="sideTop"></div><div class="vw" id="views"></div></aside>
     <div class="grid" id="cols"><p class="meta">Loading…</p></div>
   </main>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
@@ -681,6 +700,20 @@
       document.getElementById("metros").insertAdjacentHTML("afterbegin", `<span class="mt-lbl">Metros</span>`);
     })();
 
+    // "News events we are following": the newest editor-written story from each tracker, newest first
+    (() => {
+      const lead = (st) => { const r = newest(st); return r ? WHEN(r.t || r.d) : 0; };
+      const items = D.trackers.map((t) => {
+        const pool = t.stories.filter((x) => x.cat !== "Latest");
+        const st = pool.slice().sort((a, b) => lead(b) - lead(a))[0];
+        return st ? { t, st, at: lead(st) } : null;
+      }).filter(Boolean).sort((a, b) => b.at - a.at).filter((x, i, all) => all.findIndex((y) => y.st.h === x.st.h) === i).slice(0, 8);
+      if (!items.length) return;
+      document.getElementById("sideTop").innerHTML =
+        `<div class="hl"><div class="hl-hd"><h2>News Events We Are Following</h2><a href="news-tracker.html">See all</a></div><ul>` +
+        items.map(({ t, st }) => `<li><a href="${esc(st.url || t.url)}">${esc(st.h)}</a></li>`).join("") + `</ul></div>`;
+    })();
+
     // the two view cards: each tracker's newest story (a pinned story first)
     (() => {
       const V = [["mbalula-ndz", "Dlamini-Zuma", "Nkosazana Dlamini-Zuma", "assets/sections/ndz-cut.png", "#ff1a1a"],
@@ -691,7 +724,7 @@
         const pool = t.stories.filter((x) => x.cat !== "Latest"); // an editor-written story, not the hourly job's raw-headline one
         const s = (pool.length ? pool : t.stories).slice().sort((a, b) => (+b.top || 0) - (+a.top || 0) || lead(b) - lead(a))[0];
         const when = whenAgo(s).txt;
-        return `<a href="${esc(t.url)}"><h3><span>${esc(pre)} /</span> ${esc(s.h)}</h3><span class="vw-by"><span class="vw-ph" style="background:${bg}"><img src="${img}" alt=""></span><span class="vw-n">${esc(n)}<small>${esc(t.name)}${when ? " · " + esc(when) : ""}</small></span></span></a>`;
+        return `<a href="${esc(t.url)}"><h3><span>${esc(pre)} /</span> ${esc(s.h)}</h3><span class="vw-by"><span class="vw-ph" style="background:${bg}"><img src="${img}" alt=""></span><span class="vw-n"><span class="vw-full">${esc(n)}</span><span class="vw-short">${esc(pre)}</span><small><span class="vw-full">${esc(t.name)}${when ? " · " : ""}</span>${esc(when)}</small></span></span></a>`;
       }).join("");
     })();
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
