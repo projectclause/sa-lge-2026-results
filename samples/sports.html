@@ -54,6 +54,7 @@
     .bdg.b36 { width: 36px; height: 36px; font-size: 12px; }
     img.bdg.crest { background: none !important; box-shadow: none !important; border-radius: 0; object-fit: contain; }
     .sp-mh-mid img.bdg.crest { background: #fff !important; border-radius: 50%; padding: 8px; box-sizing: border-box; width: 76px; height: 76px; }
+    .bdg.b40 { width: 40px; height: 40px; }
     .bdg.b64 { width: 64px; height: 64px; font-size: 20px; box-shadow: inset 0 0 0 3px rgba(255,255,255,.55); }
 
     /* ---------- page ---------- */
@@ -321,6 +322,35 @@
       .nw-rounds button span { padding: 3px 6px; font-size: 11px; }
     }
     .sqr-cap { color: inherit; font-weight: 700; }
+    /* squad: the club's own app layout - photo on a club-colour circle, POS / HT / WT / DOB / AGE */
+    .sqr .sqr-av { background: #f1f1f1; overflow: hidden; }
+    .sqr .sqr-av img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
+    .sqr .sqr-none { position: relative; }
+    .sqr .sqr-none::before { content: ""; position: absolute; left: 50%; top: 22%; width: 34%; height: 34%; transform: translateX(-50%); border-radius: 50%; background: #cfcfcf; }
+    .sqr .sqr-none::after { content: ""; position: absolute; left: 50%; bottom: -18%; width: 70%; height: 46%; transform: translateX(-50%); border-radius: 50% 50% 0 0; background: #cfcfcf; }
+    .sqr td:not(:first-child), .sqr th:not(:first-child) { text-align: center; white-space: nowrap; }
+    .sqr .sqr-na { color: #b5b5b5; }
+    @media (min-width: 761px) { .sqr { table-layout: fixed; } .sqr th:first-child { width: 40%; } }
+    .sqr .sqr-short { display: none; }
+    .sqr .sqr-full, .sqr .sqr-short { font-style: normal; }
+    .sp-mh-id { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+    .sp-mh-id b { font: 800 22px/1.1 var(--serif); }
+    .sp-mh-id small { font: 400 14px/1.2 var(--font); opacity: .85; }
+    @media (max-width: 760px) {
+      .sqr th, .sqr td { padding: 10px 3px !important; font-size: 12.5px; }
+      .sqr th { font-size: 11px !important; letter-spacing: .02em; }
+      .sqr th.sort::after { content: "" !important; }
+      .sqr th:first-child, .sqr td:first-child { padding-left: 12px !important; }
+      .sqr td:first-child { max-width: 132px; overflow: hidden; text-overflow: ellipsis; }
+      .sqr th:last-child, .sqr td:last-child { padding-right: 12px !important; }
+      .sqr th.sort::after { font-size: 9px; }
+      .sqr .pl { gap: 8px; }
+      .sqr .pl .av { width: 34px; height: 34px; flex: none; }
+      .sqr .pl .nm { white-space: nowrap; font-size: 13.5px; overflow: hidden; text-overflow: ellipsis; }
+      .sqr .pl .nm > span { font-size: 13px; }
+      .sqr .sqr-full { display: none; }
+      .sqr .sqr-short { display: inline; }
+    }
   </style>
   <script src="js/fit-lines.js" defer></script>
 </head>
@@ -368,6 +398,8 @@
     ["ARR", "Golden Arrows", "Arrows", "#1e7d3a", "#f5d90a", "#fff", "King Zwelithini Stadium"],
   ].map(([id, n, s, c1, c2, ink, ground]) => ({ id, n, s, c1, c2, ink, ground }));
   const T = Object.fromEntries(TEAMS.map((t) => [t.id, t]));
+  // height (cm), weight (kg), date of birth, nationality and squad number from each player's own page on orlandopiratesfc.com (read 11 Dec 2026); blank where the club gives none
+  const BIO = { ORL: {"Sipho Chaine": {"dob": "1996-12-14", "nat": "South Africa", "ht": 184, "wt": 80, "no": 24}, "Siyabonga Dladla": {"dob": "2001-05-20", "nat": "South Africa", "ht": 182, "wt": 76.2, "no": 32}, "Zoëy Monyepao": {"dob": "2003-12-26", "nat": "South Africa", "ht": 197, "wt": 91.3, "no": 40}, "Dublin Boon": {"dob": "2004-12-25", "nat": "New Zealand", "no": 35}, "Nkosinathi Sibisi": {"dob": "1995-09-22", "nat": "South Africa", "ht": 176, "wt": 80.6}, "Tapelo Xoki": {"dob": "1995-04-10", "nat": "South Africa", "ht": 185, "wt": 80.3, "no": 27}, "Deon Hotto": {"dob": "1990-10-29", "nat": "Namibia", "ht": 173, "wt": 70.5}, "Nkosikhona Ndaba": {"dob": "2002-08-12", "nat": "South Africa", "ht": 178, "wt": 62.8}, "Lebone Seema": {"dob": "2003-04-05", "nat": "South Africa", "ht": 180, "wt": 81.4}, "Mpho Chabatsane": {"dob": "2002-03-06", "nat": "South Africa", "ht": 182, "wt": 74.9}, "Cristian Derbyshire": {"dob": "2006-04-19", "nat": "South Africa", "ht": 189, "wt": 77.9, "no": 44, "role": "Centre-back"}, "Neo Rapoo": {"dob": "2006-08-12", "nat": "South Africa", "ht": 169, "wt": 68.4}, "Reece Braithwaite": {"no": null, "dob": "2005-01-07", "nat": "South Africa", "ht": 175, "wt": 61.6, "role": "Left-back"}, "Sbangani Zulu": {"nat": "South Africa", "ht": 182, "wt": 70.7, "no": 37}, "Bulelani Sigomoshe": {"dob": "2000-07-09", "nat": "South Africa", "role": "Right-back"}, "Makhehleni Makhaula": {"dob": "1989-11-17", "nat": "South Africa", "ht": 175, "wt": 75, "no": 8, "role": "Centre midfielder"}, "Kabelo Dlamini": {"dob": "1996-05-16", "nat": "South Africa", "ht": 175, "wt": 75.5, "no": 18, "role": "Attacking midfielder"}, "Thalente Mbatha": {"dob": "2000-03-06", "nat": "South Africa", "ht": 182, "wt": 71.7, "no": 16, "role": "Centre midfielder"}, "Simphiwe Selepe": {"dob": "2005-02-19", "nat": "South Africa", "ht": 182, "wt": 70.2, "no": 20, "role": "Centre midfielder"}, "Cemran Dansin": {"dob": "2005-03-30", "nat": "South Africa", "ht": 171, "wt": 60, "no": 46, "role": "Centre midfielder"}, "Kamogelo Sebelebele": {"dob": "2002-07-21", "nat": "South Africa", "ht": 168, "wt": 67, "no": 36, "role": "Wide attacker"}, "Masindi Nemtajela": {"dob": "2001-08-04", "nat": "South Africa", "ht": 167, "wt": 64.5, "no": 15, "role": "Centre midfielder"}, "Sihle Nduli": {"dob": "1995-10-10", "nat": "South Africa", "ht": 175, "wt": 65.8, "no": 30}, "Kabelo Kgositsile": {"dob": "2004-03-08", "nat": "South Africa", "ht": 162, "wt": 57.3, "no": 49, "role": "Wide attacker"}, "Matome Mmolai": {"dob": "2003-10-14", "nat": "South Africa", "ht": 175, "wt": 71.2, "no": 26, "role": "Centre midfielder"}, "Mpho Padime": {"dob": "2007-06-11", "nat": "South Africa", "ht": 181, "wt": 68.5, "no": 38, "role": "Wide attacker"}, "Mthetheleli Mthiyane": {"dob": "2001-01-21", "nat": "South Africa", "wt": 70.7, "no": 29}, "Simphiwe Masilela": {"dob": "2004-08-30", "nat": "South Africa", "ht": 174, "wt": 73.2, "no": 48, "role": "Wide attacker"}, "Thapelo Mokobodi": {"dob": "2002-11-11", "nat": "South Africa", "ht": 178, "wt": 74, "no": 33, "role": "Centre midfielder"}, "Mohau Nkota": {"dob": "2004-11-09", "nat": "South Africa", "no": 21, "role": "Centre midfielder"}, "Bheki Mabuza": {"dob": "2003-06-07", "nat": "South Africa", "no": 41, "role": "Centre midfielder"}, "Evidence Makgopa": {"dob": "2000-06-05", "nat": "South Africa", "ht": 187, "wt": 80.4, "no": 17, "role": "Striker"}, "Boitumelo Radiopane": {"dob": "2002-01-21", "nat": "South Africa", "ht": 179, "wt": 83, "no": 25, "role": "Striker"}, "Yanela Mbuthuma": {"dob": "2002-02-23", "nat": "South Africa", "ht": 175, "wt": 66.7, "no": 9, "role": "Striker"}, "Tshepang Moremi": {"dob": "2000-10-02", "nat": "South Africa", "ht": 171, "wt": 65.5, "no": 11, "role": "Wide attacker"}, "Oswin Appollis": {"dob": "2001-08-25", "nat": "South Africa", "ht": 170, "wt": 62.3, "role": "Wide attacker"}, "Sifiso Luthuli": {"dob": "2000-03-29", "nat": "South Africa", "ht": 187, "wt": 73.6, "no": 39, "role": "Striker"}, "Andre de Jong": {"dob": "1996-11-02", "nat": "New Zealand", "ht": 183, "wt": 81.6, "no": 14, "role": "Striker"}, "Bohlale Ngwato": {"dob": "2006-07-17", "nat": "South Africa", "ht": 159, "wt": 59, "no": 47, "role": "Wide attacker"}, "Gamphani Lungu": {"dob": "1998-09-19", "nat": "Zambia", "ht": 175, "wt": 69.5, "no": 23, "role": "Wide attacker"}, "Sebastian Pedersen": {"dob": "1999-06-08", "nat": "Norway", "ht": 177, "wt": 69, "no": 31, "role": "Striker"}} };
   // real squads, club by club (the rest are still sample). Positions as the club's squad page groups them.
   const REAL_SQUAD = {
     ORL: { src: "https://www.orlandopiratesfc.com/team/", srcName: "orlandopiratesfc.com", numSrc: "https://www.orlandopiratesfc.com/news/a-new-number-a-new-chapter/", players: [
@@ -623,14 +655,24 @@
     if (tab === "squad" && REAL_SQUAD[id]) {
       // a real squad: the club's own squad page, with shirt numbers from the club's 2026/27 numbers list
       const R = REAL_SQUAD[id];
-      const face = (p) => p.img ? `<span class="av"><img src="${esc(p.img)}" alt=""></span>` : av;
-      const row = (p) => `<tr><td data-v="${esc(p.n)}"><span class="pl">${face(p)}<span class="nm">${esc(p.n)}<span>${p.no ? `#${p.no}` : "No number listed"}${p.nat ? ` · ${esc(p.nat)}` : ""}${p.cap ? ` · <b class="sqr-cap">${p.cap === "C" ? "Captain" : "Vice-captain"}</b>` : ""}</span></span></span></td><td class="sqr-pos">${esc(p.pos)}</td></tr>`;
-      const grp = (pos, title) => { const ps = R.players.filter((p) => p.pos === pos); return ps.length ? `<h2 class="sp-h2">${title}</h2><div class="sp-tbl-w"><table class="sp-tbl sqr"><tbody>${ps.map(row).join("")}</tbody></table></div>` : ""; };
-      return `<p class="sqr-src">Real squad from <a href="${esc(R.src)}" target="_blank" rel="noopener">${esc(R.srcName)}</a>; shirt numbers from <a href="${esc(R.numSrc)}" target="_blank" rel="noopener">the club’s 2026/27 numbers list</a> (30 July 2026).</p>
+      const BI = BIO[id] || {};
+      const bio = (p) => Object.assign({}, p, BI[p.n] || BI[p.n.replace(" van ", " Van ")] || {});
+      // "Sipho Chaine" → "S. Chaine"; keeps "de Jong" / "van Rooyen", drops a middle name
+      const shortN = (n) => { const w = n.split(" "); const k = w.findIndex((x, i) => i > 0 && /^(de|van|da|du)$/i.test(x)); return w[0][0] + ". " + (k > 0 ? w.slice(k) : w.slice(-1)).join(" "); };
+      const AB = { Goalkeeper: "GK", Defender: "D", Midfielder: "M", Forward: "F" };
+      const ageOf = (dob) => { if (!dob) return null; const [y, m, d] = dob.split("-").map(Number), n = new Date(); let a = n.getFullYear() - y; if (n.getMonth() + 1 < m || (n.getMonth() + 1 === m && n.getDate() < d)) a--; return a; };
+      const dmy = (dob) => dob ? dob.split("-").reverse().join("-") : "";
+      const face = (p) => p.img ? `<span class="av sqr-av"><img src="${esc(p.img)}" alt=""></span>` : `<span class="av sqr-av sqr-none" aria-hidden="true"></span>`;
+      const cell = (v, txt) => v == null || v === "" ? `<td data-v="" class="sqr-na">–</td>` : `<td data-v="${v}">${txt}</td>`;
+      const row = (q) => { const p = bio(q), age = ageOf(p.dob); return `<tr><td data-v="${esc(p.n)}"><span class="pl">${face(p)}<span class="nm"><i class="sqr-full">${esc(p.n)}</i><i class="sqr-short">${esc(shortN(p.n))}</i><span>${p.no ? `#${p.no}` : "No number"}${p.cap ? ` · <b class="sqr-cap">${p.cap === "C" ? "Captain" : "Vice-captain"}</b>` : ""}${p.to ? ` · on loan at ${esc(p.to.replace(/ F\.C\.$/, ""))}` : ""}</span></span></span></td><td data-v="${esc(AB[p.pos] || "")}">${esc(AB[p.pos] || "–")}</td>${cell(p.ht, p.ht ? (p.ht / 100).toFixed(2) + " m" : "")}${cell(p.wt, p.wt ? p.wt + " kg" : "")}${cell(p.dob, dmy(p.dob))}${cell(age, age)}</tr>`; };
+      const sqTh = `<thead><tr><th class="sort">Name</th><th class="sort">Pos</th><th class="sort">Ht</th><th class="sort">Wt</th><th class="sort">DOB</th><th class="sort">Age</th></tr></thead>`;
+      const tbl = (ps) => `<div class="sp-tbl-w"><table class="sp-tbl sqr" style="--sqr:${esc(T[id].c2)}">${sqTh}<tbody>${ps.map(row).join("")}</tbody></table></div>`;
+      const grp = (pos, title) => { const ps = R.players.filter((p) => p.pos === pos); return ps.length ? `<h2 class="sp-h2">${title}</h2>${tbl(ps)}` : ""; };
+      return `<p class="sqr-src">Real squad from <a href="${esc(R.src)}" target="_blank" rel="noopener">${esc(R.srcName)}</a>; shirt numbers from <a href="${esc(R.numSrc)}" target="_blank" rel="noopener">the club’s 2026/27 numbers list</a> (30 July 2026); height, weight and date of birth from each player’s page on the club site. A dash means the club doesn’t give it.</p>
         ${grp("Goalkeeper", "Goalkeepers")}${grp("Defender", "Defenders")}${grp("Midfielder", "Midfielders")}${grp("Forward", "Forwards")}
-        ${R.loan && R.loan.length ? `<h2 class="sp-h2">Out on loan</h2><div class="sp-tbl-w"><table class="sp-tbl sqr"><tbody>${R.loan.map((p) => row(p).replace(`>${esc(p.pos)}</td>`, `>${esc(p.pos)} · on loan at ${esc(p.to)}</td>`)).join("")}</tbody></table></div>` : ""}
+        ${R.loan && R.loan.length ? `<h2 class="sp-h2">Out on loan</h2>${tbl(R.loan)}` : ""}
         <h2 class="sp-h2">On the July numbers list, not on the squad page now</h2><p class="sqr-src">These players had 2026/27 numbers on 30 July but the club’s squad page no longer lists them.</p>
-        <div class="sp-tbl-w"><table class="sp-tbl sqr"><tbody>${R.gone.map(row).join("")}</tbody></table></div>`;
+        ${tbl(R.gone)}`;
     }
     if (tab === "squad") {
       const cols = ["POS", "HT", "WT", "DOB", "AGE", "NAT"];
@@ -677,7 +719,7 @@
       const t = T[a], tab = b || "";
       document.documentElement.style.setProperty("--mh", t.ink === "#111" ? t.c2 : t.c1);
       const tabs = TTABS.map(([k, l]) => `<a href="samples/sports.html#/team/${a}${k ? "/" + k : ""}"${k === tab ? ' aria-current="page"' : ""}>${l}</a>`).join("");
-      mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/teams" aria-label="Back">‹</a>${tab ? `<span class="sp-mh-t">${esc(t.n)}</span>` : ""}<button class="sp-circ" type="button" aria-label="More">•••</button></div>
+      mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/teams" aria-label="Back">‹</a>${tab ? `<span class="sp-mh-id">${bdg(a, "b40")}<b>${esc(t.n)}</b><small>${STAGE_L[STAGE[a]]}</small></span>` : ""}<button class="sp-circ" type="button" aria-label="More">•••</button></div>
         ${tab ? "" : `<div class="sp-mh-mid">${bdg(a, "b64")}<b>${esc(t.n)}</b><small>${STAGE_L[STAGE[a]]}</small></div>`}<nav class="sp-mtabs">${tabs}</nav>`;
       html = `<div class="sp-thead"><div class="sp-tid">${bdg(a, "b64")}<div><b>${esc(t.n)}</b><small>${STAGE_L[STAGE[a]]}</small></div></div><nav class="sp-ttabs">${tabs}</nav><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow ${esc(t.s)}</button></div>${teamV(a, tab)}`;
       dn = top(""); cur = "teams";
