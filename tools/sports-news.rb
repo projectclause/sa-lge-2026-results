@@ -54,7 +54,7 @@ PEOPLE = [
   { "k" => "mokobodi", "n" => "Thapelo Mokobodi", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/mokobodi.jpg", "re" => /\bMokobodi\b/ },
   { "k" => "sebelebele", "n" => "Kamogelo Sebelebele", "club" => "ORL", "role" => "Right-back", "img" => "assets/sports/players/sebelebele.jpg", "re" => /\bSebelebele\b/ },
   { "k" => "hotto", "n" => "Deon Hotto", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/hotto.jpg", "re" => /\bHotto\b/ },
-  { "k" => "maswanganyi", "n" => "Patrick Maswanganyi", "club" => "ORL", "role" => "Player", "re" => /\bMaswanganyi\b/ },
+  { "k" => "maswanganyi", "n" => "Patrick Maswanganyi", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/maswanganyi.jpg", "re" => /\bMaswanganyi\b/ },
   { "k" => "padime", "n" => "Mpho Padime", "club" => "ORL", "role" => "Player", "re" => /\bPadime\b/ },
   { "k" => "nduli", "n" => "Sihle Nduli", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/nduli.jpg", "re" => /\bNduli\b/ },
   { "k" => "mariko", "n" => "Abdoulaye Mariko", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/mariko.jpg", "re" => /\bMariko\b/ }, # Soccer Laduma, 18 Aug 2026; no MTN 8 report names him yet
