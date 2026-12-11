@@ -1,6 +1,6 @@
 {
   "note": "Presidency Tracker (preview): reporting on President Cyril Ramaphosa from South African and international outlets, grouped into stories. Headlines are each outlet's own; summaries are Preamble's.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "president": {
     "n": "Cyril Ramaphosa",
     "role": "President of South Africa",
@@ -1583,6 +1583,19 @@
       "who": [
         "cyril"
       ]
+    },
+    {
+      "id": "p124",
+      "d": "2026-12-11",
+      "scope": "South Africa",
+      "src": "Johannesburg Sunday World",
+      "logo": null,
+      "h": "Vincent Magwenya steps down as presidential spokesperson",
+      "url": "https://sundayworld.co.za/politics/vincent-magwenya-steps-down-as-presidential-spokesperson/",
+      "who": [
+        "magwenya",
+        "cyril"
+      ]
     }
   ],
   "stories": [
@@ -1899,6 +1912,16 @@
       ],
       "r": [
         "p33"
+      ]
+    },
+    {
+      "id": "magwenya",
+      "cat": "Presidency",
+      "h": "Vincent Magwenya steps down as presidential spokesperson",
+      "dek": "Vincent Magwenya has stepped down as President Cyril Ramaphosa’s spokesperson, Sunday World reports.",
+      "brief": [],
+      "r": [
+        "p124"
       ]
     }
   ],
@@ -2586,6 +2609,13 @@
       "role": "Chief Director, Strategy and Delivery Support, Private Office of the President",
       "short": "Private Office",
       "img": "assets/presidency/saul-musker.webp"
+    },
+    {
+      "k": "magwenya",
+      "n": "Vincent Magwenya",
+      "role": "Outgoing presidential spokesperson",
+      "short": "Spokesperson",
+      "img": "assets/presidency/vincent-magwenya.webp"
     }
   ],
   "former": [
