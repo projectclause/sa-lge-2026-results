@@ -95,6 +95,20 @@
  ],
  "reports": [
   {
+   "id": "u66",
+   "d": "2026-12-11",
+   "t": "2026-12-11T20:35:01Z",
+   "scope": "South Africa",
+   "src": "Johannesburg Sunday World",
+   "logo": "sundayworld",
+   "h": "'Meyer offered trade concessions to US without permission'",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYU1EWjFKY3BJV04td3RvSnNyT05pWGNycUUyc1VMaVZMWHJ6a25yNWpTc3I1VGJMN2hQZG90RFRlOHVoaTBFYTB2SV9Jb2xEak9RNkdqUmhkemZwYTlvV2VMcEd2YUd3ZHVyUWZqYlA1Wk03TmxNNDlieUlXdzN1b3ZLVnpEZUcxNWMyQzVzVXV2UzZuTU5SVGF2dVdJamprYzZVazBBdElFMHc0UktnSzlUaVJTbjl3WC1PT0Fn?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
    "id": "u65",
    "d": "2026-12-11",
    "t": "2026-12-11T09:45:25Z",
@@ -945,6 +959,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u66",
     "u65",
     "u64",
     "u61",
