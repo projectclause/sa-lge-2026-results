@@ -1013,6 +1013,19 @@
     "lamola",
     "tau"
    ]
+  },
+  {
+   "id": "u72",
+   "d": "2026-12-11",
+   "t": "2026-12-11T09:01:03Z",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "Meyer offered US a R545bn gas deal to get SA into G20 summit, FT reports",
+   "url": "https://www.news24.com/business/economy/meyer-offered-us-a-r545bn-gas-deal-to-get-sa-into-g20-summit-ft-reports-20261211/",
+   "who": [
+    "meyer"
+   ]
   }
  ],
  "stories": [
@@ -1029,6 +1042,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u72",
     "u71",
     "u70",
     "u69",
@@ -1227,6 +1241,31 @@
   }
  ],
  "voices": [
+  {
+   "k": "wasserman",
+   "n": "Helena Wasserman",
+   "o": "News24",
+   "role": "Business editor, News24",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-11T09:01:03Z",
+   "arts": [
+    {
+     "h": "Meyer offered US a R545bn gas deal to get SA into G20 summit, FT reports",
+     "src": "News24",
+     "t": "2026-12-11T09:01:03Z",
+     "url": "https://www.news24.com/business/economy/meyer-offered-us-a-r545bn-gas-deal-to-get-sa-into-g20-summit-ft-reports-20261211/"
+    }
+   ],
+   "latest": {
+    "h": "Meyer offered US a R545bn gas deal to get SA into G20 summit, FT reports",
+    "src": "News24",
+    "t": "2026-12-11T09:01:03Z",
+    "url": "https://www.news24.com/business/economy/meyer-offered-us-a-r545bn-gas-deal-to-get-sa-into-g20-summit-ft-reports-20261211/"
+   },
+   "logo": "news24",
+   "img": "assets/journalists/helena-wasserman.jpg"
+  },
   {
    "k": "joubert",
    "n": "Kaylie Joubert",
