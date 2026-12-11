@@ -61,10 +61,17 @@
    "img": "assets/gnu/lamola.webp"
   },
   {
+   "k": "eisenkot",
+   "n": "Gadi Eisenkot",
+   "role": "Prime Minister of Israel, sworn in on 10 December 2026; former military chief and Yashar party leader",
+   "short": "Israel PM",
+   "img": "assets/issues/gadi-eisenkot.webp"
+  },
+  {
    "k": "bibi",
    "n": "Benjamin Netanyahu",
-   "role": "Prime Minister of Israel",
-   "short": "Israel PM",
+   "role": "Former Prime Minister of Israel, now in opposition after losing the Knesset vote on 10 December 2026",
+   "short": "Former Israel PM",
    "img": "assets/issues/benjamin-netanyahu.webp"
   },
   {
@@ -537,6 +544,20 @@
    ]
   },
   {
+   "id": "u63",
+   "d": "2026-12-10",
+   "scope": "International",
+   "src": "Al Jazeera",
+   "logo": "aljazeera",
+   "h": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+   "who": [
+    "eisenkot",
+    "bibi",
+    "trump"
+   ]
+  },
+  {
    "id": "u28",
    "d": "2026-12-03",
    "scope": "South Africa",
@@ -546,7 +567,8 @@
    "url": "https://www.sajr.co.za/odds-against-an-improvement-in-sa-israel-relations/",
    "who": [
     "bibi",
-    "lamola"
+    "lamola",
+    "eisenkot"
    ]
   },
   {
@@ -1033,10 +1055,11 @@
     "AP reports Trump has called the case evidence of South Africa taking “aggressive positions towards the United States and its allies”; Israel denies the genocide allegation",
     "At the UN General Assembly in September, Prime Minister Benjamin Netanyahu called the allegations “the biggest lie of the century”, TIME reports",
     "Nobel laureate Navi Pillay has called for Netanyahu to stand trial for genocide, the Mail & Guardian reports; Netanyahu had criticised her after she won the Peace Prize",
-    "Middle East Eye reports the case is against the state, not any individual, so a change of prime minister would not affect it; the SA Jewish Report notes Gadi Eisenkot had until 6 December to form a new Israeli government",
+    "Gadi Eisenkot was sworn in as Israel’s prime minister on 10 December after the Knesset approved his government 58–50, replacing Netanyahu, Al Jazeera reports; Middle East Eye notes the case is against the state, not any individual, so the change of prime minister does not affect it",
     "JTA reports experts say the ICJ’s genocide ruling against Myanmar could make it easier for South Africa to prove its case"
    ],
    "r": [
+    "u63",
     "u28",
     "u29",
     "u30",
