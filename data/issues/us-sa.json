@@ -984,6 +984,20 @@
     "meyer",
     "lamola"
    ]
+  },
+  {
+   "id": "u70",
+   "d": "2026-12-11",
+   "t": "2026-12-11T11:12:25Z",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "Roelf Meyer had no mandate to offer US a trade package, says Ronald Lamola",
+   "url": "https://www.news24.com/politics/roelf-meyer-had-no-mandate-to-offer-us-a-trade-package-says-ronald-lamola-20261211/",
+   "who": [
+    "meyer",
+    "lamola"
+   ]
   }
  ],
  "stories": [
@@ -1000,6 +1014,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u70",
     "u69",
     "u68",
     "u67",
@@ -1196,6 +1211,31 @@
   }
  ],
  "voices": [
+  {
+   "k": "macupe",
+   "n": "Bongekile Macupe",
+   "o": "News24",
+   "role": "Deputy politics editor, News24",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-11T11:12:25Z",
+   "arts": [
+    {
+     "h": "Roelf Meyer had no mandate to offer US a trade package, says Ronald Lamola",
+     "src": "News24",
+     "t": "2026-12-11T11:12:25Z",
+     "url": "https://www.news24.com/politics/roelf-meyer-had-no-mandate-to-offer-us-a-trade-package-says-ronald-lamola-20261211/"
+    }
+   ],
+   "latest": {
+    "h": "Roelf Meyer had no mandate to offer US a trade package, says Ronald Lamola",
+    "src": "News24",
+    "t": "2026-12-11T11:12:25Z",
+    "url": "https://www.news24.com/politics/roelf-meyer-had-no-mandate-to-offer-us-a-trade-package-says-ronald-lamola-20261211/"
+   },
+   "logo": "news24",
+   "img": "assets/journalists/bongekile-macupe.jpg"
+  },
   {
    "k": "jchen",
    "n": "Jackson Chen",
