@@ -335,6 +335,20 @@
       .mt-row em { font-style: normal; font-size: 13px; color: #444; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
       .mt-more { display: grid; place-items: center; flex: none; width: 40px; background: #fff; font-size: 26px; color: #333; text-decoration: none; }
     }
+    /* two "view" cards above the story cards: the Mbalula v Dlamini-Zuma and Judge Motha trackers' newest stories,
+       with the cut-out photos and colours of their circles on phones */
+    .vw { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; margin: 0 0 22px; }
+    .vw a { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; background: #ebe9e2; padding: 14px 14px 0; color: inherit; text-decoration: none; min-height: 200px; }
+    .vw a:hover h3 { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    .vw h3 { margin: 0; font-family: "Cooper Hewitt", "DM Sans", system-ui, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.12; letter-spacing: -.01em; }
+    .vw h3 span { color: #6b6b6b; }
+    .vw .vw-by { display: flex; align-items: flex-end; gap: 10px; }
+    .vw .vw-ph { flex: none; width: 64px; height: 64px; display: block; overflow: hidden; }
+    .vw .vw-ph img { width: 100%; height: 100%; object-fit: cover; object-position: center top; filter: grayscale(1); display: block; }
+    .vw .vw-n { font-size: 15px; line-height: 1.2; padding-bottom: 8px; }
+    .vw .vw-n small { display: block; color: #6b6b6b; font-size: 12.5px; margin-top: 2px; }
+    @media (min-width: 701px) { .vw { max-width: 680px; margin: 0 auto 24px; } .vw h3 { font-size: 26px; } .vw a { min-height: 230px; padding: 16px 16px 0; } .vw .vw-ph { width: 76px; height: 76px; } }
+    @media (max-width: 700px) { .vw a { padding: 12px 12px 0; gap: 14px; min-height: 0; } .vw h3 { font-size: 19px; } .vw .vw-by { flex-direction: column; align-items: flex-start; gap: 6px; } .vw .vw-n { order: -1; padding-bottom: 0; font-size: 14px; } .vw .vw-n small { font-size: 12px; } .vw .vw-ph { width: 58px; height: 58px; } }
     /* desktop: one centred reading column, like a long-form article, one story card under the next */
     @media (min-width: 701px) {
       #cols { grid-template-columns: 1fr; max-width: 680px; margin: 0 auto; gap: 28px; }
@@ -402,6 +416,7 @@
   </script>
   <main class="wrap">
     <p class="live" data-files="data/presidency.json,data/gnu.json,data/issues/us-sa.json,data/issues/mbalula-ndz.json,data/mayors-tracker.json,data/sa-wef.json"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p>
+    <div class="vw" id="views"></div>
     <div class="grid" id="cols"><p class="meta">Loading…</p></div>
   </main>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
@@ -653,6 +668,20 @@
         return `<a class="mt mt2" href="${href}" title="${esc(m.n)}"><span class="mt-row">${logo}<b>${code}</b></span><span class="mt-row">${face}<b>${sur}</b></span><span class="mt-tot"><b>${key.size}</b>reports</span></a>`;
       }).join("") + `<a class="mt-more" href="mayors-tracker.html" aria-label="All metros on the Mayors Tracker">›</a>`;
       document.getElementById("metros").insertAdjacentHTML("afterbegin", `<span class="mt-lbl">Metros</span>`);
+    })();
+
+    // the two view cards: each tracker's newest story (a pinned story first)
+    (() => {
+      const V = [["mbalula-ndz", "Dlamini-Zuma", "Nkosazana Dlamini-Zuma", "assets/sections/ndz-cut.png", "#ff1a1a"],
+                 ["judge-motha", "Motha", "Judge Mandlenkosi Motha", "assets/sections/motha-cut.png", "#ff6a00"]];
+      document.getElementById("views").innerHTML = V.map(([k, pre, n, img, bg]) => {
+        const t = D.trackers.find((x) => x.k === k); if (!t || !t.stories.length) return "";
+        const lead = (st) => { const r = newest(st); return r ? WHEN(r.t || r.d) : 0; };
+        const pool = t.stories.filter((x) => x.cat !== "Latest"); // an editor-written story, not the hourly job's raw-headline one
+        const s = (pool.length ? pool : t.stories).slice().sort((a, b) => (+b.top || 0) - (+a.top || 0) || lead(b) - lead(a))[0];
+        const when = whenAgo(s).txt;
+        return `<a href="${esc(t.url)}"><h3><span>${esc(pre)} /</span> ${esc(s.h)}</h3><span class="vw-by"><span class="vw-ph" style="background:${bg}"><img src="${img}" alt=""></span><span class="vw-n">${esc(n)}<small>${esc(t.name)}${when ? " · " + esc(when) : ""}</small></span></span></a>`;
+      }).join("");
     })();
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
 
