@@ -507,7 +507,7 @@
     <div class="grid" id="cols"><p class="meta">Loading…</p></div>
   </main>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
-  <script src="js/people-rail.js?v=20261212fl"></script>
+  <script src="js/people-rail.js?v=20261212rc"></script>
   <script src="js/beta-data.js?v=20261211dr"></script>
   <script src="js/beta-search.js?v=20261208b"></script>
   <script src="js/live.js?v=20261209b"></script>
@@ -589,7 +589,7 @@
     const pbp = (t) => (/\b(SABC|BBC)\b/.test(String(t || "")) ? '<i class="pbp">Public Broadcaster</i>' : "");
     const openU = (u) => (u ? `<a class="open-t" href="${esc(u)}"><span class="sar">See all the reporting <i aria-hidden="true">→</i></span></a>` : "");
     const openT = (p, k) => { const t = trkOf(p, k); return t ? openU(t.url) : ""; };
-    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${mark(p, k)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? fresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}${pbp(r.src)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}${openT(p, k)}</div>`;
+    const pickP = (p, max, k) => `<div class="pick"><div class="who">${ring(p, max, "")}<div><b>${esc(p.n)}${mark(p, k)}</b><small>${esc((p.role || "").split(" · ")[0])} · ${p.rs.length} report${p.rs.length === 1 ? "" : "s"}</small></div></div>${two(k ? recentFresh(p.rs, k) : p.rs).map((r) => `<a class="r" href="${esc(r.url)}" target="_blank" rel="noopener"><span>${olog(r.src, r.logo)} · ${day(r.d)}${pbp(r.src)}</span>${esc(r.h)}</a>`).join("") || (p.former ? '<p class="empty">From the previous administration; no reports in this tracker yet.</p>' : storyOf(p))}${openT(p, k)}</div>`;
     const pickV = (v, t) => { const a = v.latest || (v.arts || [])[0] || {}; return `<div class="pick"><div class="who">${square(v)}<div><b>${esc(v.n)}</b><small>${esc(v.role || v.o || "")}</small>${pbp(`${v.o || ""} ${v.role || ""}`)}</div></div>${a.h ? `<a class="r" href="${esc(a.url)}" target="_blank" rel="noopener"><span>${olog(a.src || v.o, a.src ? null : v.logo)} · ${day(String(a.t || v.last || "").slice(0, 10))}</span>${esc(a.h)}</a>` : ""}${t ? openU(t.url) : ""}</div>`; };
     const noVoices = '<p class="empty">No one covering this story yet.</p>';
 
@@ -703,6 +703,16 @@
         if (out.some((o) => (SID[kk] && SID[kk] === SID[rkey(o)]) || sameStory({ h: r.h }, { h: o.h }))) continue;
         out.push(r);
       }
+      return out;
+    };
+    // a person's panel shows their newest reporting: if skipping what's already on the page leaves only
+    // pieces more than a week older than their latest report, show the latest ones after all
+    const recentFresh = (rs, k) => {
+      const f = fresh(rs, k); if (!rs.length) return f;
+      const newest = String(rs[0].d || ""), nf = String((f[0] || {}).d || "");
+      if (f.length && (new Date(newest) - new Date(nf)) / 864e5 <= 7) return f;
+      const out = [];
+      for (const r of rs) { if (out.some((o) => sameStory({ h: r.h }, { h: o.h }) || (o.src === r.src && o.d === r.d))) continue; out.push(r); }
       return out;
     };
     // the two latest reports: first from a South African outlet, second from an international one (outside South Africa);

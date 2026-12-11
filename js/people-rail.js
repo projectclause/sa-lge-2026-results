@@ -34,8 +34,8 @@
     const best = (f) => pool.filter((r) => !out.includes(r) && !out.some((o) => okey(o) === okey(r)) && f(r)).sort((a, b) => score(b) - score(a))[0];
     const out = [];
     const add = (r) => { if (r) out.push(r); return r; };
-    // a slot that would go to a low-tier outlet takes a reputable one from the past three months instead, if there is one
-    const wide = all.filter((r) => top - when(r) <= 90 * 864e5);
+    // a slot that would go to a low-tier outlet takes a reputable one from the past two weeks instead, if there is one
+    const wide = all.filter((r) => top - when(r) <= 14 * 864e5);
     const better = (f) => { const r = best(f); if (!r || tier(r) > 1) return r; const alt = wide.filter((x) => tier(x) > 1 && f(x) && !out.some((o) => okey(o) === okey(x))).sort((a, b) => when(b) - when(a))[0]; return alt || r; };
     add(better((r) => !isIntl(r)) || better(() => true));
     if (out.length < n) add(better(isIntl) || better((r) => !isIntl(r)) || better(() => true));
