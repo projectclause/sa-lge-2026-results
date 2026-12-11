@@ -22,10 +22,10 @@
 .pr-ring { display: block; width: 76px; height: 76px; margin: 0 auto; border-radius: 50%; padding: 3px; background: conic-gradient(#c8102e var(--p), #e4e4e4 0); }
 .pr-ring img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid #fff; display: block; background: #bfe0f6; filter: grayscale(1); }
 .pr-ring { position: relative; }
-.pr-ring img.pr-flag { position: absolute; top: 2px; right: -4px; width: 24px; height: 16px; border-radius: 3px; border: 2px solid #fff; object-fit: cover; filter: none; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
+.pr-ra b img.pr-flag { display: inline-block; width: 18px; height: 12px; margin-left: 5px; vertical-align: 0; border-radius: 2px; object-fit: cover; box-shadow: 0 0 0 1px rgba(0,0,0,.12); filter: none; }
 .pr-ra[aria-selected="true"] .pr-ring { outline: 2px solid var(--text); outline-offset: 3px; }
 .pr-rc { position: absolute; top: 60px; left: 50%; transform: translateX(-50%); background: var(--text); color: #fff; font-size: 12px; font-weight: 800; border-radius: 10px; padding: 1px 7px; border: 2px solid #fff; }
-.pr-ra b { display: block; font-size: 13.5px; margin-top: 12px; line-height: 1.2; }
+.pr-ra b { display: block; white-space: nowrap; font-size: 13.5px; margin-top: 12px; line-height: 1.2; }
 .pr-ra small { display: block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 11.5px; color: var(--muted2); line-height: 1.25; }
 .pr-pan { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; border: 1px solid var(--rule2); border-radius: 14px; padding: 16px; margin: 6px 0 4px; }
 .pr-pan[hidden] { display: none; }
