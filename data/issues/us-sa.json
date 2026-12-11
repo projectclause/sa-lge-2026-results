@@ -999,6 +999,20 @@
     "meyer",
     "lamola"
    ]
+  },
+  {
+   "id": "u71",
+   "d": "2026-12-11",
+   "t": "2026-12-11T17:31:23Z",
+   "scope": "South Africa",
+   "src": "Die Papier",
+   "h": "Meyer se miljardeplan laat politieke storm losbars",
+   "url": "https://novanews.co.za/diepapier/meyer-se-miljardeplan-laat-politieke-storm-losbars-2/",
+   "who": [
+    "meyer",
+    "lamola",
+    "tau"
+   ]
   }
  ],
  "stories": [
@@ -1015,6 +1029,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u71",
     "u70",
     "u69",
     "u68",
@@ -1212,6 +1227,30 @@
   }
  ],
  "voices": [
+  {
+   "k": "joubert",
+   "n": "Kaylie Joubert",
+   "o": "Die Papier",
+   "role": "Journalist, Die Papier",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-11T17:31:23Z",
+   "arts": [
+    {
+     "h": "Meyer se miljardeplan laat politieke storm losbars",
+     "src": "Die Papier",
+     "t": "2026-12-11T17:31:23Z",
+     "url": "https://novanews.co.za/diepapier/meyer-se-miljardeplan-laat-politieke-storm-losbars-2/"
+    }
+   ],
+   "latest": {
+    "h": "Meyer se miljardeplan laat politieke storm losbars",
+    "src": "Die Papier",
+    "t": "2026-12-11T17:31:23Z",
+    "url": "https://novanews.co.za/diepapier/meyer-se-miljardeplan-laat-politieke-storm-losbars-2/"
+   },
+   "img": "assets/journalists/kaylie-joubert.jpg"
+  },
   {
    "k": "macupe",
    "n": "Bongekile Macupe",
