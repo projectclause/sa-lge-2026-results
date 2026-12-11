@@ -51,7 +51,7 @@ PEOPLE = [
   { "k" => "chaine", "n" => "Sipho Chaine", "club" => "ORL", "role" => "Goalkeeper", "img" => "assets/sports/players/chaine.jpg", "re" => /\bChaine\b/ },
   { "k" => "lungu", "n" => "Gamphani Lungu", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/lungu.jpg", "re" => /\bLungu\b/ },
   { "k" => "mbuthuma", "n" => "Yanela Mbuthuma", "club" => "ORL", "role" => "Striker", "img" => "assets/sports/players/mbuthuma.jpg", "re" => /\bMbuthuma\b/ },
-  { "k" => "mokobodi", "n" => "Thapelo Mokobodi", "club" => "ORL", "role" => "Midfielder", "re" => /\bMokobodi\b/ },
+  { "k" => "mokobodi", "n" => "Thapelo Mokobodi", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/mokobodi.jpg", "re" => /\bMokobodi\b/ },
   { "k" => "sebelebele", "n" => "Kamogelo Sebelebele", "club" => "ORL", "role" => "Right-back", "re" => /\bSebelebele\b/ },
   { "k" => "hotto", "n" => "Deon Hotto", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/hotto.jpg", "re" => /\bHotto\b/ },
   { "k" => "maswanganyi", "n" => "Patrick Maswanganyi", "club" => "ORL", "role" => "Player", "re" => /\bMaswanganyi\b/ },
