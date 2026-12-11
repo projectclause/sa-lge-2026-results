@@ -349,6 +349,17 @@
     .vw .vw-n small { display: block; color: #6b6b6b; font-size: 12.5px; margin-top: 2px; }
     @media (min-width: 701px) { .vw { max-width: 680px; margin: 0 auto 24px; } .vw h3 { font-size: 26px; } .vw a { min-height: 230px; padding: 16px 16px 0; } .vw .vw-ph { width: 76px; height: 76px; } }
     @media (max-width: 700px) { .vw { display: none; } } /* desktop only */
+    /* wide screens: the cards sit side by side in the empty space to the right of the story column, level with the first card */
+    @media (min-width: 1240px) {
+      main.wrap { position: relative; }
+      .vw { position: absolute; left: calc(50% + 340px + 24px); width: min(420px, calc(50vw - 340px - 48px)); max-width: none; margin: 0; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+      .vw a { min-height: 250px; padding: 12px 12px 0; gap: 14px; }
+      .vw h3 { font-size: 21px; line-height: 1.1; }
+      .vw .vw-by { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .vw .vw-ph { width: 56px; height: 56px; order: -1; }
+      .vw .vw-n { font-size: 14px; padding-bottom: 10px; }
+      .vw .vw-n small { font-size: 12px; }
+    }
     /* desktop: one centred reading column, like a long-form article, one story card under the next */
     @media (min-width: 701px) {
       #cols { grid-template-columns: 1fr; max-width: 680px; margin: 0 auto; gap: 28px; }
