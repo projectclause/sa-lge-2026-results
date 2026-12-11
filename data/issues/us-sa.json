@@ -1027,6 +1027,19 @@
    "who": [
     "meyer"
    ]
+  },
+  {
+   "id": "u73",
+   "d": "2026-12-11",
+   "t": "2026-12-11T20:27:06Z",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "logo": "briefly",
+   "h": "MK Party demands Ambassador Roelf Meyer be recalled over unauthorised US minerals deal",
+   "url": "https://briefly.co.za/south-africa/261714-mk-party-demands-ambassador-roelf-meyer-recalled-unauthorised-minerals-deal/",
+   "who": [
+    "meyer"
+   ]
   }
  ],
  "stories": [
@@ -1043,6 +1056,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u73",
     "u72",
     "u71",
     "u70",
@@ -1267,6 +1281,31 @@
    "logo": "sabcnews",
    "img": "assets/journalists/sherwin-bryce-pease.jpg",
    "top": true
+  },
+  {
+   "k": "pillay",
+   "n": "Byron Pillay",
+   "o": "Briefly News",
+   "role": "Journalist, Briefly News",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-11T20:27:06Z",
+   "arts": [
+    {
+     "h": "MK Party demands Ambassador Roelf Meyer be recalled over unauthorised US minerals deal",
+     "src": "Briefly News",
+     "t": "2026-12-11T20:27:06Z",
+     "url": "https://briefly.co.za/south-africa/261714-mk-party-demands-ambassador-roelf-meyer-recalled-unauthorised-minerals-deal/"
+    }
+   ],
+   "latest": {
+    "h": "MK Party demands Ambassador Roelf Meyer be recalled over unauthorised US minerals deal",
+    "src": "Briefly News",
+    "t": "2026-12-11T20:27:06Z",
+    "url": "https://briefly.co.za/south-africa/261714-mk-party-demands-ambassador-roelf-meyer-recalled-unauthorised-minerals-deal/"
+   },
+   "logo": "briefly",
+   "img": "assets/journalists/byron-pillay.jpg"
   },
   {
    "k": "nonyukela",
