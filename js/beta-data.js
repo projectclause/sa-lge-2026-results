@@ -13,9 +13,9 @@
     { k: "cpt", name: "Cape Town", url: "mayors-cape-town.html", city: true },
     { k: "mbalula-ndz", name: "Mbalula v Dlamini-Zuma", short: "Mbalula v NDZ", url: "mbalula-v-dlamini-zuma.html", src: "data/issues/mbalula-ndz.json" },
     { k: "judge-motha", name: "Judge Motha", url: "judge-motha.html", src: "data/issues/judge-motha.json" },
-    { k: "concourt-asylum", name: "ConCourt asylum costs", url: "concourt-asylum.html", src: "data/issues/concourt-asylum.json", top: 1 },
-    { k: "anti-illegal-immigration", name: "Anti-illegal immigration", url: "anti-illegal-immigration.html", src: "data/issues/anti-illegal-immigration.json", top: 0.5 },
-    { k: "uct-gaza", name: "UCT Gaza ruling", url: "uct-gaza.html", src: "data/issues/uct-gaza.json", top: 2 },
+    { k: "concourt-asylum", name: "ConCourt asylum costs", url: "concourt-asylum.html", src: "data/issues/concourt-asylum.json" },
+    { k: "anti-illegal-immigration", name: "Anti-illegal immigration", url: "anti-illegal-immigration.html", src: "data/issues/anti-illegal-immigration.json" },
+    { k: "uct-gaza", name: "UCT Gaza ruling", url: "uct-gaza.html", src: "data/issues/uct-gaza.json" },
     { k: "tsh", name: "Tshwane", url: "mayors-tshwane.html", city: true, end: true },
   ];
   // Upcoming dates, each as the tracker reports it (page + outlet)

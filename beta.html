@@ -382,7 +382,7 @@
   </main>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
   <script src="js/people-rail.js?v=20261210gd"></script>
-  <script src="js/beta-data.js?v=20261210ai"></script>
+  <script src="js/beta-data.js?v=20261211bo"></script>
   <script src="js/beta-search.js?v=20261208b"></script>
   <script src="js/live.js?v=20261209b"></script>
   <script src="js/elected.js?v=20261127hl"></script>
@@ -526,8 +526,7 @@
       return { ...t, people: [zille, ...ms.map((m) => ({ ...m, role: m.role || "Mayor" }))], reports: t.reports.map((r) => ({ ...r, who: [zille, ...ms].filter((m) => rx[m.k].test(r.h || "")).map((m) => m.k) })) };
     };
     const list = D.trackers.map(coalT).map(model).sort((a, b) => b.s.last.localeCompare(a.s.last) || b.t.reports.filter((r) => r.d === D.today).length - a.t.reports.filter((r) => r.d === D.today).length)
-      .sort((a, b) => ((a.t.end ? 1 : 0) + (a.t.k === "coalitions" ? 2 : 0)) - ((b.t.end ? 1 : 0) + (b.t.k === "coalitions" ? 2 : 0))) // Tshwane, then Coalitions Tracker, sit last
-      .sort((a, b) => (+b.t.top || 0) - (+a.t.top || 0)); // pinned trackers lead, highest top first (UCT 2, ConCourt 1)
+      .sort((a, b) => (+b.t.top || 0) - (+a.t.top || 0)); // newest first; a tracker given top: N in js/beta-data.js would lead
     list.forEach((m) => (Ms[m.t.k] = m));
     // One story, one preview: like a news aggregator that clusters coverage, the same story or report never appears on two cards.
     // A card whose newest story repeats one already shown on an earlier card leads with its next story instead,
@@ -542,9 +541,16 @@
     };
     const OWNER = {}, shownStories = [];
     list.forEach((m) => {
-      m.s = (m.ss || []).find((x) => !shownStories.some((y) => sameStory(x, y))) || m.s;
+      // a card with other stories to show leaves another card's own top story to that card (Mayors leaves Moya to Tshwane)
+      // (a top story two cards share stays with the card that comes first)
+      const solo = list.filter((o) => o !== m && o.ss && o.ss[0] && !(m.ss && m.ss[0] && sameStory(o.ss[0], m.ss[0]))).map((o) => o.ss[0]);
+      const ok = (x) => !shownStories.some((y) => sameStory(x, y));
+      m.s = (m.ss || []).find((x) => ok(x) && !solo.some((y) => sameStory(x, y))) || (m.ss || []).find(ok) || m.s;
       if (m.s) { shownStories.push(m.s); (m.s.rs || []).forEach((r) => { if (!OWNER[rkey(r)]) OWNER[rkey(r)] = m.t.k; }); }
     });
+    // then order the cards by the story each one actually shows: the most recent lead story first
+    const leadT = (m) => ((m.s && m.s.rs) || []).map((r) => r.t || r.d || "").sort().pop() || (m.s && m.s.last) || "";
+    list.sort((a, b) => (+b.t.top || 0) - (+a.t.top || 0) || ((b.s && b.s.last) || "").localeCompare((a.s && a.s.last) || "") || leadT(b).localeCompare(leadT(a)));
     // every report belongs to one story cluster (the tracker's own story groups); a cluster is previewed once
     // the story a person's latest reports belong to: shown in place of reports already on the page
     const SOBJ = {}; list.forEach((m) => (m.ss || []).forEach((x) => (SOBJ[m.t.k + ":" + x.id] = x)));
