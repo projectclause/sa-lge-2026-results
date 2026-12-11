@@ -364,7 +364,9 @@
     @media (max-width: 1239px) { .side-top { display: none; } }
     @media (min-width: 1240px) {
       main.wrap { position: relative; }
-      .side { position: absolute; left: calc(50% + 340px + 24px); width: min(300px, calc(50vw - 340px - 48px)); }
+      /* the story column moves 60px left to make room; the side section follows it, 16px from the column */
+      #cols, main.wrap > .live { position: relative; left: -60px; }
+      .side { position: absolute; left: calc(50% + 340px - 60px + 16px); width: min(300px, calc(50vw - 340px + 60px - 16px - 40px)); }
       .side-top { display: block; margin-bottom: 16px; } .side-top:empty { min-height: 520px; }
       .vw { max-width: none; margin: 0; gap: 8px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
       .vw a { min-height: 160px; padding: 10px 10px 12px; gap: 12px; background: #fff; }
