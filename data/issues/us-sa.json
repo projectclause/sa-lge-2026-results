@@ -95,6 +95,33 @@
  ],
  "reports": [
   {
+   "id": "u65",
+   "d": "2026-12-11",
+   "t": "2026-12-11T09:45:25Z",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "Lamola says Meyer had no mandate for US minerals and gas offer",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZE93cXJBWEZNa28tVS1USnpTRHJfcXp1dmhQQ2VDNGcyZ3VfRkhiYU5TU1QtOHlXM0x3RW9MVm5LZ1A4T2xpSWdMdmZsc1E4blRnUEpfNlBZdFpGS0paVWgxTzc2LUQ5VFhSczFicFEwNXNESkh6Y0JZekIyRU1xeGs0OFJxWnh0RGhDdHdLWUEycXRlYUdSZElXZG1ydw?oc=5",
+   "who": [
+    "lamola",
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u64",
+   "d": "2026-12-11",
+   "t": "2026-12-11T13:59:19Z",
+   "scope": "South Africa",
+   "src": "eNCA",
+   "logo": "enca",
+   "h": "South Africa says minerals offer to US yet to be approved",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeElDdjV1ZkI4X01ia212c05RdlN0c3lXRENhM2RYM1RJVmY3VHUyYVJiU293ODFEeVhaUF9Da0d0UkVzZzFtR0VjdXBYNGk1QmVsVjNKTW84RlpjWHFTQlplOGhEdmFSZEgtUE5PZEhvcXlYaEdkdlBsMks3N3VoSl9tcmlZMmI0MzBfUnEtRUlIdXdSOEhFT1FCWlhpazQ?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
    "id": "u60",
    "d": "2026-12-11",
    "t": "2026-12-11T11:40:41Z",
@@ -918,6 +945,8 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u65",
+    "u64",
     "u61",
     "u62",
     "u60",

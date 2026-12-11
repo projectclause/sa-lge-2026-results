@@ -9,6 +9,60 @@
   },
   "reports": [
     {
+      "id": "p138",
+      "d": "2026-12-10",
+      "t": "2026-12-10T06:27:31Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Presidency Confirms Progress Reports on Three of Four Directives to Tackle GBVF",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazE5TDlmcUo2a1VNZkQtekFLLVF2bWdhNHJGVE51RGpWZ1VsMzdRQjh5RHc3cWNJRXd5OE9BMWNpR0wyQTFsU3ZWNFJDc2hYREFNODdWR1NreHVTSnR0a042S0FPVWRfZ1l4TjJMbWxEV0I4a3pCMkZNMzlCdTRsLXgyOFg2SGdiX2w3U29BRm5aT1dvNTZfWW0xT3JBcU5YR3gzczBDNVo1QQ?oc=5",
+      "who": [],
+      "auto": true
+    },
+    {
+      "id": "p137",
+      "d": "2026-12-10",
+      "t": "2026-12-10T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Ramaphosa widens Home Affairs corruption probe to include asylum seeker and transit visas",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTkpyNW1ydVpxa3pWR21YbHBvUHY0dElBWmtPbUhSVEVEWE5lamhvNWcwZFN2XzgwSDBsZDhFWTZzWk5lM0l6eTZfdFhsb2ZLSGFGcDVzZXBmcmdhcFZpQTQtZWh2am1YbUpBdk1MNEczYlNMd0UtRHhaYUo4cnVHb2dFVF81bmkzbkRNSzFfdjBxd1d2em5NYU1vVXlWc0xMODgyT21vQ2RCNmkteWY1V2ZfTkF2QWRpXzd5RF9EbFEyMEVRWVlVWkxSQVQ0X1FPcFNBZWI0eHE?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p136",
+      "d": "2026-12-10",
+      "t": "2026-12-10T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Ramaphosa lights Flame of Democracy as South Africa marks Constitution’s 30th anniversary",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObDM5QUE1UmVKVk52b3doekpFN3o3cFp0Q21NbUJQZEFtbTREYURwWG54ejhxaGJMUDIwa1RYTWR0dlVoS3lZdm5XUkNsazRqam9TaHFBbzlVb1h0RVpvOEp1NzRLSWhsQmNIRmZqVUoycWlxM09DOFcta0JOcV9EY1VocHlHVWZzQWJiT09jY0xwUjRZOGlPVFN6bjN3UVFwZWxxaWpRanJGOHBLVTJSNE5KRS1aV0M4RVFDc21tZVllWFlfVnM2MG9Zd29vV2F0MTJHWmdrWHM?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p135",
+      "d": "2026-12-11",
+      "t": "2026-12-11T18:39:39Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Mashatile calls on coalition partners to stop fighting over positions",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSE05Z3FnNWxva3dnQ1ZzeFBheVRQNkxvS3JYdnl0ZmNiWTdZanVXdVVTbFV6VVlyOFYwbTI2ZTZ1bDEtSDEyWUhJc0hZamV5d1Ftd2hSN2NhNW83S1FwYm9qc1ljc2Y0R2lERjdxdFlQcU9VeTNqeDJYUmp0elNhRVdhVWxJeHJxdFB5Q1pCVVVpX1I4TTJ0R3drM3MxLU1nZEdMYU8zbw?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
       "id": "p134",
       "d": "2026-12-11",
       "t": "2026-12-11T07:46:51Z",
@@ -1741,6 +1795,33 @@
   ],
   "stories": [
     {
+      "id": "constitution-30",
+      "cat": "Government",
+      "h": "Ramaphosa lights the Flame of Democracy for the Constitution’s 30th anniversary",
+      "dek": "President Cyril Ramaphosa has lit the Flame of Democracy as South Africa marks the 30th anniversary of its Constitution, IOL reports.",
+      "brief": [
+        "President Cyril Ramaphosa lit the Flame of Democracy, IOL reports.",
+        "The event marks the 30th anniversary of South Africa’s Constitution."
+      ],
+      "auto": true,
+      "r": [
+        "p136"
+      ]
+    },
+    {
+      "id": "mashatile-coalition",
+      "cat": "Deputy President",
+      "h": "Mashatile calls on coalition partners to stop fighting over positions",
+      "dek": "Deputy President Paul Mashatile has called on coalition partners to stop fighting over positions, SABC News reports.",
+      "brief": [
+        "Deputy President Paul Mashatile has urged coalition partners to stop fighting over positions, SABC News reports."
+      ],
+      "auto": true,
+      "r": [
+        "p135"
+      ]
+    },
+    {
       "id": "anc-inquiry-concerns",
       "cat": "Parliament",
       "h": "ANC raises concerns over a committee’s ‘parallel process’ in a Ramaphosa inquiry",
@@ -1881,6 +1962,7 @@
         "IOL reports it extends to asylum and transit visas, and Daily Sun that the SIU has the green light to probe alleged corruption"
       ],
       "r": [
+        "p137",
         "p59",
         "p60",
         "p61",
@@ -2001,6 +2083,7 @@
         "IOL writes that Ramaphosa’s US diplomacy is testing South Africa’s historic ties with Russia"
       ],
       "r": [
+        "p138",
         "p120",
         "p121",
         "p122",
