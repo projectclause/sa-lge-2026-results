@@ -170,7 +170,7 @@
     const [nowImg, ...faces] = await Promise.all([loadImg(d.now && d.now.img)].concat(d.list.map((r) => loadImg(r.img))));
     const circle = (img, x, y, r, name, color) => {
       ctx.save(); ctx.beginPath(); ctx.arc(x + r, y + r, r, 0, Math.PI * 2); ctx.closePath(); ctx.fillStyle = img ? "#ebebe8" : (color || "#8a8a8a"); ctx.fill(); ctx.clip();
-      if (img) cover(ctx, img, x, y, r * 2, r * 2, 0.1);
+      if (img) { ctx.filter = "grayscale(1)"; cover(ctx, img, x, y, r * 2, r * 2, 0.1); ctx.filter = "none"; }
       else { ctx.fillStyle = "#fff"; font(ctx, 700, Math.round(r * 0.7)); ctx.textAlign = "center"; ctx.fillText(String(name).split(" ").map((w) => w[0]).slice(0, 2).join(""), x + r, y + r + r * 0.25); ctx.textAlign = "left"; }
       ctx.restore();
     };
