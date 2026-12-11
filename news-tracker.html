@@ -406,6 +406,8 @@
     .bf-x.bx-inline { margin: 24px auto 34px; max-width: 1440px; border: 1px solid #e4e4e2; border-radius: 12px; overflow: hidden; padding: 0; }
     .bx-inline .bx { min-height: 0; height: 760px; border-top: 0; }
     .bx-inline .bx-insp { overflow: auto; } .bx-inline .bx-back { display: none; }
+    @media (max-width: 1000px) { .bx-inline .bx { height: auto; } .bx-inline .bx-insp { max-height: 520px; } }
+    @media (max-width: 720px) { .bx-inline .bx-srch:empty { display: none; } .bf-x.bx-inline { margin: 18px 0 26px; border-radius: 0; border-left: 0; border-right: 0; } .bx-inline .pnt-map { height: 440px; } .bx-inline .bx-insp { box-shadow: none; margin-top: 0; border-radius: 0; } }
     body:not(.bx-on) .bx-inline ~ * .bf-teaser, body:not(.bx-on):has(.bx-inline) .bf-teaser { display: none; }
     .bx { display: grid; grid-template-columns: 240px minmax(0, 1fr) 340px; min-height: calc(100vh - 64px); border-top: 1px solid #e4e4e2; }
     .bx-rail { border-right: 1px solid #e4e4e2; padding: 16px; display: grid; align-content: start; gap: 18px; }
@@ -1192,7 +1194,7 @@
     }
     const leadStory = () => d3.greatest(S.stories, (s) => [s.kids.filter((c) => c.day === S.cur).length, s.total].join("").padStart(12, "0"));
     // switch the page to the Explorer, and back
-    function INLINE() { return matchMedia("(min-width: 1001px)").matches; }
+    function INLINE() { return true; } // desktop and phones
     function enter() {
       if (!FACES && !VIEWQ) { location.href = location.pathname + "?view=faces#explore"; return; }
       document.body.classList.add("bx-on");
