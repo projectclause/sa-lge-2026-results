@@ -66,6 +66,34 @@
   ],
   "reports": [
     {
+      "id": "m252",
+      "d": "2026-12-10",
+      "t": "2026-12-10T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Tshwane mayor Nasiphi Moya set to unveil her Mayco amid battles over finance portfolio",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdTNTcGFhbGg4M004S00tM3BMdHV5aEhfMzQ3RVFwV1Bsank5QmZDWEdtV3VER1IwdzJ4V2NvMXJ4OEJvSmxtQkE1bjEwZ0stNERHYjRiRVpDcWp2OFRpYVhKY2RJendfX29hc2xiZXkwbDM2Rktlc3NnVzRwQ1FVOWE2Q3V0Q1hhb0o5b2UxWVVZVHJmWTU2SkNzR09UUnJYTU5fck9CU3JWczliZVl3Z1prN0pvdks1UjBxSXdlbWhIdnZBUkV4alFn?oc=5",
+      "who": [
+        "tsh"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m251",
+      "d": "2026-12-11",
+      "t": "2026-12-11T18:02:08Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Joburg mosque disputes Mashaba's R20.5m debt claim after municipal water cut",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSThfd2ZTMWwxeDF0UDNKTGNoY1FkZzBwTGpUWGd4dkZuVi1kRkd3eE10X01uRVdjNDJnZlFoRGp0aF9GUE1EVWp5WFF3MGN0LWMxR2J4TWNVaHFvTE9tZ1hnT2FJZzNJdnQxaGRtU0JmWmNDMWliLXhEVVVIVzFDMjNoak1pcC1lMTNzekx2cHBsWVI0OHBFX0RkeXR3Zw?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
       "id": "m250",
       "d": "2026-12-11",
       "t": "2026-12-11T16:34:28Z",
@@ -3413,6 +3441,7 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m251",
         "m247",
         "m245",
         "m240",
@@ -3510,6 +3539,7 @@
         "EWN, SABC News, IOL and Jacaranda FM report the EFF has pulled out of the coalition after a week; Business Day reports it was over the ANC’s committee roles"
       ],
       "r": [
+        "m252",
         "m233",
         "m234",
         "m212",

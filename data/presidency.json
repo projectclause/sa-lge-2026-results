@@ -9,6 +9,21 @@
   },
   "reports": [
     {
+      "id": "p139",
+      "d": "2026-12-11",
+      "t": "2026-12-11T13:52:13Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "AU diplomat Matheko Letsie appointed as Ramaphosa’s new spokesperson",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkdwMWw3WXpqS3VUN1hLdnBkQzB6Nm5DX2R5bVYxeVYtYjlYRGJpSGFJR0gyZzdTbnF1QXRXQkVxY0hlbmYxLUlEUjJnQUpDdkpQNncydFV3YmlpZDRSQnVhOG5IelFxaEdfWkpUTlNodDJkeFp3VjBQUXVHbmtmRlE4bkQxMU9NWUVXcURhWWNxRGhOYkdESkItbXJLdmdIaWhXeDA5czdkc2Z6dEE?oc=5",
+      "who": [
+        "letsie",
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p138",
       "d": "2026-12-10",
       "t": "2026-12-10T06:27:31Z",
@@ -2184,6 +2199,7 @@
         "Sunday World first reported that Magwenya was stepping down"
       ],
       "r": [
+        "p139",
         "p131",
         "p130",
         "p125",
