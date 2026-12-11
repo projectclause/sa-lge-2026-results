@@ -72,7 +72,7 @@ window.INITIALS = (id) => String(id).split(/\s+/).filter((w) => !/^(of|the|for|a
     const t = window.ELECTED_TEXT.JHB(e.JHB); BREAKING = COMMITTEES; JHB_NOW = t.headline; putBreaking();
   });
   function putBreaking() {
-    const el = document.querySelector(".rs-headline"); el.hidden = !BREAKING;
+    const el = document.querySelector(".rs-headline"); if (!el) return; el.hidden = !BREAKING;
     if (BREAKING) el.innerHTML = `<span class="hl-1">${BREAKING[0]}</span>${BREAKING[1] ? `<span class="hl-2">${BREAKING[1]}</span>` : ""}<span class="hl-3">${BREAKING[2]}</span>`;
   }
   function showNational() {
@@ -113,8 +113,8 @@ const HEADLINES = {
   EKU: ["Mziyanda Mketsu", "names his mayoral committee, and the EFF’s MMC stays", "Ekurhuleni’s ANC mayor named his mayoral committee on Sunday, 6 December, the Sowetan and eNCA report. The EFF pulled its MMC, Dineo Matsi, hours later, but has since reversed that decision and says she will stay on, EWN and The Citizen report."],
 };
 const hl = document.querySelector(".rs-headline"), H = BREAKING || (code === "JHB" && JHB_NOW) || HEADLINES[code];
-hl.hidden = !H;
-if (H) hl.innerHTML = `<span class="hl-1">${H[0]}</span><span class="hl-2">${H[1]}</span><span class="hl-3">${H[2]}</span>`;
+if (hl) hl.hidden = !H;
+if (H && hl) hl.innerHTML = `<span class="hl-1">${H[0]}</span><span class="hl-2">${H[1]}</span><span class="hl-3">${H[2]}</span>`;
     if (!M) return;
     const P = M.find((p) => p.id === code); if (!P) return;
     shown = code;
