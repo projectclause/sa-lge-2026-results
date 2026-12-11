@@ -1585,6 +1585,47 @@
       ]
     },
     {
+      "id": "p125",
+      "d": "2026-12-11",
+      "scope": "South Africa",
+      "src": "The Presidency",
+      "logo": null,
+      "h": "Statement on Presidential Spokesperson change",
+      "url": "https://thepresidency.gov.za/statement-presidential-spokesperson-change",
+      "who": [
+        "letsie",
+        "magwenya",
+        "cyril"
+      ]
+    },
+    {
+      "id": "p126",
+      "d": "2026-12-11",
+      "scope": "South Africa",
+      "src": "Mail & Guardian",
+      "logo": null,
+      "h": "Matheko Letsie appointed as President Cyril Ramaphosa’s new spokesperson",
+      "url": "https://mg.co.za/news/south-africa/2026-12-11-matheko-letsie-appointed-ramaphosa-s-new-spokesperson/",
+      "who": [
+        "letsie",
+        "magwenya",
+        "cyril"
+      ]
+    },
+    {
+      "id": "p127",
+      "d": "2026-12-11",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Magwenya moves to special adviser role; Letsie named spokesperson",
+      "url": "https://www.sabcnews.com/sabcnews/magwenya-moves-to-special-adviser-role-letsie-named-spokesperson/",
+      "who": [
+        "letsie",
+        "magwenya"
+      ]
+    },
+    {
       "id": "p124",
       "d": "2026-12-11",
       "scope": "South Africa",
@@ -1917,10 +1958,19 @@
     {
       "id": "magwenya",
       "cat": "Presidency",
-      "h": "Vincent Magwenya steps down as presidential spokesperson",
-      "dek": "Vincent Magwenya has stepped down as President Cyril Ramaphosa’s spokesperson, Sunday World reports.",
-      "brief": [],
+      "h": "Diplomat Matheko Letsie will replace Vincent Magwenya as Ramaphosa’s spokesperson",
+      "dek": "The Presidency says Matheko Letsie, South Africa’s deputy permanent representative to the African Union, becomes President Cyril Ramaphosa’s spokesperson on 1 February 2027, as Vincent Magwenya moves to a role as special adviser to the President.",
+      "brief": [
+        "Magwenya, spokesperson since June 2022, stays in the role until 31 January 2027, the Presidency says",
+        "Letsie is also Minister Plenipotentiary at South Africa’s embassy in Addis Ababa and was DIRCO’s Director for West Africa, the Mail & Guardian reports",
+        "Ramaphosa welcomed Letsie, saying she has “already proven herself to be an effective diplomat and a dedicated public servant”",
+        "SABC News reports the two will work together over the coming months for a smooth handover",
+        "Sunday World first reported that Magwenya was stepping down"
+      ],
       "r": [
+        "p125",
+        "p126",
+        "p127",
         "p124"
       ],
       "top": 1
@@ -2614,14 +2664,14 @@
     {
       "k": "letsie",
       "n": "Matheko Letsie",
-      "role": "Presidential spokesperson",
+      "role": "Incoming presidential spokesperson, from 1 February 2027",
       "short": "Spokesperson",
       "img": "assets/presidency/matheko-letsie.webp"
     },
     {
       "k": "magwenya",
       "n": "Vincent Magwenya",
-      "role": "Outgoing presidential spokesperson",
+      "role": "Presidential spokesperson until 31 January 2027, then special adviser to the President",
       "short": "Spokesperson",
       "img": "assets/presidency/vincent-magwenya.webp"
     }
