@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-11",
-    "time": "15:46"
+    "time": "17:44"
   },
   "items": [
     {
@@ -5163,6 +5163,54 @@
       "s": "The South African reports, in a video, that Helen Zille has accused Johannesburg councillors of sexist bullying.",
       "src": "The South African",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGtSbjJUaVlrdFRIbE1wbnVlZnMybUNJckhiOEFyVE5ucFJBakRJMjV1M2prVkljNHMtaVhqU1lMNk82ZVR5X0NTRFBtbF9ES2lyMWc0OElhZ1d4MER1SmlRbHZWUlNmcWUzQmdEelNkS3ZrbHk3TVZBbkJueF9vdnI1RWlTbV95OGNJamItLUI3Z01MU05EUVVSUnpPcmFMRldV?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-e0e0085368",
+      "j": "herman",
+      "d": "2026-12-11",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "Mashaba revisits DA fallout: Says party opposed services for poor communities",
+      "s": "Briefly News reports Mashaba has revisited his fallout with the DA, saying the party opposed services for poor communities.",
+      "src": "Briefly News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQlRoUW4wT25YQk1zOURPU3VoYzIyZ2F4b00yZS03d3FZQjNjTzQ1VnJWRjNMbjJWcTVBN2pFdHBDNDlURER6MFBNQkxhRFZ5eHc2NUhiRWlQTEJTUEthU2NEMjhRUU9sRzRQVkp5MTliMzFDejQ5T09Oc082ZHd1eGF0bURGdXhPcUV6ZTgzTjFzOG1wc1ZKeW5pS2w2TGhaWjVyUm5UUmMzQQ?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-95e3423fa5",
+      "j": "zizipho",
+      "d": "2026-12-11",
+      "kind": "Video",
+      "place": "National",
+      "h": "EFF Big Victory after negotiations🚨🚨",
+      "s": "A YouTube video features Marshall Dlamini setting out the positions the EFF secured in municipalities after negotiations.",
+      "src": "YouTube",
+      "url": "https://www.youtube.com/watch?v=X7UVhyQneZA",
+      "auto": true
+    },
+    {
+      "id": "a-3afb60ef1d",
+      "j": "herman",
+      "d": "2026-12-11",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "\"That person must be smoking something\": Mashaba defends Joburg debt crackdown",
+      "s": "Briefly News reports Mashaba has defended Johannesburg's debt crackdown, saying a critic 'must be smoking something'.",
+      "src": "Briefly News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcTRyd01uWDV4M0NfbWNPV0djaEN6eUJla1UwZ3llQ1hpN3Z6VHhmTURGeFYyeGF4SzdwUkN1ZURVYWRiN0RPQXZQSkY4djl6SHVaY3UzeXlLMS15Nmh4eUpfYlY3RjJRdVN4M3Z2ZUdobExibldsWm4teTdRcVlKSndseXB6Y2lOUmxWY2V6VUxsbHduSlJpOXluNDJWVWxqU1VRMTkxUFA4QmxVTTE4MEhmRXVIdzctUExyVkRnS1Y3WERhb3Y1NHZ4Wko?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-7be86b2d94",
+      "j": "julius",
+      "d": "2026-12-09",
+      "kind": "Article",
+      "place": "National",
+      "h": "EFF Leader Malema Warns Councillors Against Corruption and Misuse of State Resources",
+      "s": "Wisevoter reports Malema has warned EFF councillors against corruption and the misuse of state resources.",
+      "src": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjBTN21CRzRqZ3ZTbnlhY0NxVmRObV9FNkh4alVXU1MtcU1kRi1ibHNKdFdZUVA1MWp6WTRReFVJQk5Xa0ktanFMU191dC1WSjVISVBDQlNXVnhiWE9vZTUtSEJDWnN1WFZHOWxIOUl1RW1sbTJjb09IanQtbXdZdWJRUGpLVWl2?oc=5",
       "auto": true
     }
   ],
@@ -13339,7 +13387,9 @@
         "a-8d7086e99e",
         "a-53c2a6fa63",
         "a-f50093963f",
-        "a-36a462e2a4"
+        "a-36a462e2a4",
+        "a-e0e0085368",
+        "a-3afb60ef1d"
       ],
       "coverage": [
         {
@@ -14811,6 +14861,12 @@
           "h": "Mashaba cuts water and electricity to properties owing City of Joburg millions",
           "d": "2026-12-11",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWTBvMjVSMmRGYnBkYllncnNycTROVXEwVlhzTUZscl81S19YTnp6enFKTGdtRGtCbUoxdjFnc3diQm1ITXp0XzFiaFg3RThiNmRNYjN0OEw3T2tET2hQMmNUcTRCTlN0TjlBeW5kOENUYkYycWkzaU9hbXFON2YwNC1uNnI3MHNpSTVuZV9lT1BpaUhIRGhTWDNIUlN1QzVBOHk0QnctRVdDTXhnc09PdGFGXzdPVzUtS1lZ?oc=5"
+        },
+        {
+          "src": "Inside Politic",
+          "h": "WATCH: Some Joburg defaulters wake up in the dark as Mashaba's debt crackdown intensifies",
+          "d": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeks3WDJfUUtIcFNFc0w4M0owQVlvdENqSlNRV0ZuZEszczNmbm5qdzdJalk4TlZ3YlRBRFVPemdnZGo4S0pmT3FKakVfSXZWckREWW1Md1VuaE81REFUY29PY3JJLVlwVkRDYko0UGJ5M3dLbXAxMEVjSVFXT1BTSFpBZFlhYjVvelVycEYxR0tQbF80YmFlalE3ZjI4bFBiVW5hMnRSRjVOZ3BLZGlLaWtGR3NZbjQ?oc=5"
         }
       ],
       "sec": [
@@ -15798,13 +15854,13 @@
     {
       "cat": "EFF",
       "place": "National",
-      "h": "Malema rebukes EFF councillors, warns against disruptions and tells them to use social media or lose their jobs",
-      "dek": "Jacaranda FM, Briefly News, Inside Metros and SABC News report EFF leader Julius Malema told EFF councillors they performed badly, Gagasi FM reports he sent newly elected councillors a stern warning, and eNCA reports he warned EFF leaders against corruption and councillors against disruptions during council sittings. IOL and Wisevoter report he told EFF councillors they must use social media, with IOL headlining the warning 'no social media, no job'.",
+      "h": "Malema rebukes EFF councillors, warns against corruption and disruptions and tells them to use social media or lose their jobs",
+      "dek": "Jacaranda FM, Briefly News, Inside Metros and SABC News report EFF leader Julius Malema told EFF councillors they performed badly, Gagasi FM reports he sent newly elected councillors a stern warning, and eNCA and Wisevoter report he warned against corruption, with eNCA adding he warned councillors against disruptions during council sittings. IOL and Wisevoter report he told EFF councillors they must use social media, with IOL headlining the warning 'no social media, no job'.",
       "brief": [
         "Jacaranda FM reports Malema told EFF councillors in senior positions 'you performed very badly', Briefly News reports he rebuked EFF councillors, saying they all performed badly, Inside Metros reports he told them they performed badly in the local government elections, and SABC News reports he took aim at 'underperforming' EFF councillors.",
         "African Insider carries a video of Malema telling EFF councillors 'you have won nothing', calling it a brutal reality check, and Gagasi FM reports he sent a stern warning to newly elected EFF councillors.",
         "The Citizen reports Malema warned EFF councillors over the party's image, telling them 'that's why you'll never govern'.",
-        "eNCA reports Malema warned EFF leaders against corruption, saying 'it will come to light', and that he warned councillors against disruptions during council sittings.",
+        "eNCA reports Malema warned EFF leaders against corruption, saying 'it will come to light', and that he warned councillors against disruptions during council sittings; Wisevoter reports he warned councillors against corruption and the misuse of state resources.",
         "IOL reports Malema warned EFF councillors 'no social media, no job', and Wisevoter reports he says EFF councillors must use social media."
       ],
       "auto": true,
@@ -15821,7 +15877,8 @@
         "a-07b77b9a08",
         "a-c664f167fc",
         "a-d509b5d529",
-        "a-c3c16b643c"
+        "a-c3c16b643c",
+        "a-7be86b2d94"
       ],
       "coverage": [
 
@@ -15952,13 +16009,14 @@
     {
       "cat": "Johannesburg",
       "place": "Johannesburg",
-      "h": "Zille accuses Joburg councillors of sexist bullying over her name and rejects a councillor pay rise",
-      "dek": "The Citizen, The South African, Briefly News and News24 report a clash in the Johannesburg council over DA councillor Helen Zille's use of her name, which she has called 'sexist bullying'. Sunday World reports she has rejected a pay increase for Johannesburg councillors as the city faces a R14bn debt crisis.",
+      "h": "Zille accuses Joburg councillors of sexist bullying over her name as councillors win a pay rise she rejected",
+      "dek": "The Citizen, The South African, Briefly News, News24 and the Daily Sun report a clash in the Johannesburg council over DA councillor Helen Zille's use of her name, which she has called 'sexist bullying'. Sunday World reports she has rejected a pay increase for Johannesburg councillors as the city faces a R14bn debt crisis, and Briefly News reports councillors have won a rise of up to 4% amid cash fears.",
       "brief": [
         "The Citizen reports Zille has defended her use of her maiden name and called the council's stance 'sexist bullying'.",
         "The South African reports, in a video, that Zille has accused Johannesburg councillors of sexist bullying.",
-        "Briefly News reports Zille has sparked a clash over name use in council, and News24 reports the council is arguing over whether she should use her married name despite a dire service backlog.",
-        "Sunday World reports Zille has rejected a Joburg councillor pay hike as the city faces a R14bn debt crisis."
+        "Briefly News reports Zille has sparked a clash over name use in council, News24 reports the council is arguing over whether she should use her married name despite a dire service backlog, and the Daily Sun reports her name has sparked a council showdown.",
+        "Sunday World reports Zille has rejected a Joburg councillor pay hike as the city faces a R14bn debt crisis.",
+        "Briefly News reports Johannesburg councillors have won a pay rise of up to 4% amid cash fears."
       ],
       "auto": true,
       "id": "zille-joburg-council",
@@ -15979,6 +16037,18 @@
           "h": "Name of the game: Dire service backlog but council argues if Zille should use married name",
           "d": "2026-12-11",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOFpLYmJqMTA1VjRIdFFZQXp5VWMwbVJ4QWh3Zjl3VENvdmhkM0lKajRvYjQ1UE56VlFSVDJTYkRYTmtqV0NmZTJpQnFubUFFM2doaGdrVHdFUHVFdEc2Q01Gei0yQjMyUVhTQjZGUzNmRFptVTRFZkhBbjAwNklJQmxHWXJuZUFjQXc2cWdqaFZUOEVEQ3dUSFBKci1IN3Z2R0d0TmJOZVF4NFhIVkRSOHlEVExHZUk0ZDF1RXlzRTNYTktxdzhTU1FwUEgybW1BNDRJTmh3?oc=5"
+        },
+        {
+          "src": "Daily Sun",
+          "h": "Zille’s name sparks council showdown",
+          "d": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKODBicDA1OHAxNmkxWExvN1JLM1pIODc2eTNtcHBqdDRKOGJ3d0ZrcEdiMlNSLVJUaDgtbzZDTVFBbWNyczN4a2dDb3NjLU5LT2lhT0xwdWtMdldTQ2cyUGpsRUtITS1WNlRLU3hZV2hnR01MWmxsSW12cEE?oc=5"
+        },
+        {
+          "src": "Briefly News",
+          "h": "Up to 4%: Johannesburg councillors win pay rise amid cash fears",
+          "d": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDF5VEtGVVhJTlBrQjMzRmpTZjRRaEktSHhBbVh2Y2k1NkJGMWhwZ1U2NGZuX1BZaEtoUUFTMGtDZ1dSajFKWkZNQXRUUEJlcDNITlRzb0d0T21SLWFOeFUzRkR4Rmc2UGVReG9iNGN2cF9XUWQtcUw0c3hockxBOElYaUhCUEVNb2dTNzBfWGdDZE1VS3BEMl85bjd4WUFFVHBJYQ?oc=5"
         }
       ],
       "sec": [
@@ -18775,6 +18845,18 @@
     "eecb5d6657f7",
     "cc3bd5bfbc95",
     "5a8418472d63",
-    "de3643241d47"
+    "de3643241d47",
+    "6ef5a4457f01",
+    "9a7844b47ea0",
+    "40842c35960d",
+    "207771e68714",
+    "c5e4d758201c",
+    "aa511e6a21d5",
+    "e0e00853689c",
+    "aa23e2a85035",
+    "95e3423fa54e",
+    "3afb60ef1d76",
+    "172474631364",
+    "7be86b2d9438"
   ]
 }
