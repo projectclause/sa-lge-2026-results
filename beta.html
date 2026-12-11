@@ -364,21 +364,21 @@
     @media (max-width: 1239px) { .side-top { display: none; } }
     @media (min-width: 1240px) {
       main.wrap { position: relative; }
-      .side { position: absolute; left: calc(50% + 340px + 24px); width: min(440px, calc(50vw - 340px - 48px)); }
+      .side { position: absolute; left: calc(50% + 340px + 24px); width: min(300px, calc(50vw - 340px - 48px)); }
       .side-top { display: block; margin-bottom: 16px; } .side-top:empty { min-height: 520px; }
       .vw { max-width: none; margin: 0; gap: 8px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-      .vw a { min-height: 230px; padding: 10px 10px 0; gap: 12px; }
-      .vw h3 { font-size: 15px; line-height: 1.12; }
+      .vw a { min-height: 160px; padding: 10px 10px 0; gap: 12px; }
+      .vw h3 { font-size: 14px; line-height: 1.12; }
+      .hl { padding: 14px 16px 4px; } .hl li { font-size: 14px; padding: 6px 0 6px 18px; } .hl li::before { top: 12px; width: 5px; height: 5px; }
+      .hl li a { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
       .vw .vw-by { gap: 7px; }
-      .vw .vw-ph { width: 34px; height: 34px; }
+      .vw .vw-ph { width: 30px; height: 30px; }
       .vw .vw-n { letter-spacing: -.01em; }
       .vw .vw-n { font-size: 12.5px; padding-bottom: 6px; white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
       .vw .vw-n small { font-size: 11px; }
       .vw .vw-by { align-items: flex-end; }
       .vw-full { display: none; } .vw-short { display: inline; }
     }
-    @media (min-width: 1400px) { .vw h3 { font-size: 17px; } .vw .vw-ph { width: 46px; height: 46px; } .vw .vw-n { font-size: 13px; } }
-    @media (min-width: 1700px) { .vw-full { display: inline; } .vw-short { display: none; } .vw h3 { font-size: 20px; } .vw .vw-ph { width: 56px; height: 56px; } }
     /* desktop: one centred reading column, like a long-form article, one story card under the next */
     @media (min-width: 701px) {
       #cols { grid-template-columns: 1fr; max-width: 680px; margin: 0 auto; gap: 28px; }
@@ -707,7 +707,7 @@
         const pool = t.stories.filter((x) => x.cat !== "Latest");
         const st = pool.slice().sort((a, b) => lead(b) - lead(a))[0];
         return st ? { t, st, at: lead(st) } : null;
-      }).filter(Boolean).sort((a, b) => b.at - a.at).filter((x, i, all) => all.findIndex((y) => y.st.h === x.st.h) === i).slice(0, 8);
+      }).filter(Boolean).sort((a, b) => b.at - a.at).filter((x, i, all) => all.findIndex((y) => y.st.h === x.st.h) === i).slice(0, 6);
       if (!items.length) return;
       document.getElementById("sideTop").innerHTML =
         `<div class="hl"><div class="hl-hd"><h2>News Events We Are Following</h2><a href="news-tracker.html">See all</a></div><ul>` +
