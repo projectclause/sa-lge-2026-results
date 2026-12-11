@@ -89,6 +89,7 @@ PEOPLE = [
   { "k" => "kgositsile", "n" => "Kabelo Kgositsile", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/kgositsile.jpg", "re" => /\bKgositsile\b/ },
   { "k" => "sigomoshe", "n" => "Bulelani Sigomoshe", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/sigomoshe.jpg", "re" => /\bSigomoshe\b/ },
   { "k" => "nkota", "n" => "Mohau Nkota", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/nkota.jpg", "re" => /\bNkota\b/ },
+  { "k" => "mabuza", "n" => "Bheki Mabuza", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/mabuza.jpg", "re" => /\bBheki Mabuza\b/ },
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
