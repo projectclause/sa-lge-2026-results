@@ -135,6 +135,12 @@
     .card > .live { margin: 0; padding: 14px 18px 0; }
     /* today's date where the live line used to sit, above the story column */
     .today-d { margin: 18px 0 14px; font: 600 13px/1.2 "DM Sans", system-ui, sans-serif; letter-spacing: .02em; color: #111; }
+    /* wide desktop: the date sits in the header, left of the search button, instead of above the stories (narrower windows keep it above the stories so the menu links are not squeezed) */
+    .mh-date { display: none; }
+    @media (min-width: 1240px) {
+      .mh-date { display: block; margin-right: 6px; font: 600 13px/1.2 "DM Sans", system-ui, sans-serif; letter-spacing: .01em; color: #111; white-space: nowrap; }
+      main.wrap > .today-d { display: none; }
+    }
     .card > .live, .card > .live .live-b, .card > .live .live-c { font-size: 7pt; }
     .card > .live { flex-wrap: nowrap; gap: 6px; white-space: nowrap; }
     .card > .live .live-b { padding: 2px 5px; letter-spacing: .05em; }
@@ -446,7 +452,7 @@
     <details class="secmenu"><summary aria-label="Sections"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><div class="secsheet"><p class="secsheet-h">Sections</p><ul><li><a class="sm-sec" href="us-sa-relations.html">US–SA</a></li><li><a class="sm-sec" href="madlanga.html">Madlanga Commission</a></li><li><a class="sm-sec" href="mbalula-v-dlamini-zuma.html">NDZ vs Mbalula</a></li><li><a class="sm-sec" href="mayors.html">Metros</a><ul><li><a href="coalitions.html">Coalitions Tracker</a></li><li><a href="mayors-johannesburg.html">Mayors</a></li></ul></li><li><a class="sm-sec" href="presidency.html">President’s Office</a><ul><li><a href="presidency.html">Presidency</a></li><li><a href="gnu.html">GNU</a></li><li><a href="sa-wef.html">SA at WEF</a></li></ul></li><li><a class="sm-sec" href="saffa.html">SAFFA</a></li><li><a class="sm-sec" href="index.html?full=1">2026 LGE Results</a><ul><li><a href="index.html?full=1">Results</a></li><li><a href="build-your-coalition.html">Build Your Coalition</a></li><li><a href="map.html">Detailed Map</a></li><li><a href="polling.html">Polling</a></li><li><a href="party-intelligence.html">Party Intelligence</a></li></ul></li></ul></div></details>
     <a class="mh-brand" href="index.html">PREAMBLE</a>
     <nav class="mh-nav"><a href="us-sa-relations.html">US–SA</a><a href="madlanga.html">Madlanga Commission</a><a href="mbalula-v-dlamini-zuma.html">NDZ vs Mbalula</a><a href="mayors.html">Metros</a><a href="presidency.html">President’s Office</a><a href="saffa.html">SAFFA</a><a href="index.html?full=1">2026 LGE Results</a></nav>
-    <div class="mh-tools"><button class="ib" data-search><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span> <kbd>/</kbd></button></div>
+    <div class="mh-tools"><span class="mh-date" id="todayM" aria-hidden="true"></span><button class="ib" data-search><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span> <kbd>/</kbd></button></div>
   </div></header>
   <nav class="secs" aria-label="Sections"><a class="sc sc-face sc-trump" href="us-sa-relations.html"><span class="sc-c"><img src="assets/issues/donald-trump.webp" alt=""></span><span class="sc-l">Trump</span></a><a class="sc sc-wh" href="us-sa-relations.html" data-card="us-sa"><span class="sc-c"><img src="assets/sections/white-house.png" alt=""></span><span class="sc-l">US–SA</span></a><a class="sc sc-face sc-ram" href="presidency.html"><span class="sc-c"><img src="assets/presidency/cyril-ramaphosa.webp" alt=""></span><span class="sc-l">Ramaphosa</span></a><a class="sc sc-face sc-ndz" href="mbalula-v-dlamini-zuma.html"><span class="sc-c"><img src="assets/sections/ndz-cut.png" alt=""></span><span class="sc-l">Dlamini-Zuma</span></a><a class="sc sc-map" href="index.html?full=1"><span class="sc-c"><img src="assets/sections/sa-map.png" alt=""></span><span class="sc-l">2026 Elections</span></a><a class="sc sc-face sc-motha" href="judge-motha.html"><span class="sc-c"><img src="assets/sections/motha-cut.png" alt=""></span><span class="sc-l">Motha</span></a><a class="sc" href="news-tracker.html"><span class="sc-c"><img src="assets/news-tracker-icon.svg" alt=""></span><span class="sc-l">Tracker</span></a></nav>
   <div class="secs-prev" id="secsPrev" hidden></div>
@@ -787,7 +793,9 @@
       }
     };
     const todayEl = document.getElementById("todayD");
-    const setToday = () => { const t = sastDate(); if (todayEl.textContent !== t) todayEl.textContent = t; };
+    const todayM = document.getElementById("todayM");
+    const setToday = () => { const t = sastDate(); if (todayEl.textContent === t) return; todayEl.textContent = t;
+      if (todayM) todayM.textContent = t; };
     setToday(); setInterval(setToday, 60e3);
     { const lv = document.querySelector("main.wrap > .live"), c1 = cols.querySelector(".card"); if (lv && c1) c1.prepend(lv); }
 
