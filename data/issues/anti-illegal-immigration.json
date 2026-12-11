@@ -294,6 +294,23 @@
  ],
  "stories": [
   {
+   "id": "latest",
+   "cat": "Latest",
+   "h": "WATCH: eThekwini fails to have judge removed from foreign nationals’ accommodation case",
+   "dek": "Latest coverage from IOL, SABC News, Channel Africa. Preamble’s editors have not yet summarised this story; the newest reports are listed below.",
+   "brief": [
+    "IOL: WATCH: eThekwini fails to have judge removed from foreign nationals’ accommodation case",
+    "SABC News: Overloaded vehicle carrying 15 foreign nationals impounded in Limpopo",
+    "Channel Africa: Overloaded vehicle carrying 15 foreign nationals impounded in SA’s Limpopo province"
+   ],
+   "r": [
+    "m12",
+    "m11",
+    "m10"
+   ],
+   "auto": true
+  },
+  {
    "id": "crackdown",
    "cat": "Crackdown",
    "h": "eThekwini Mayor Mxolisi Phakathi leads a Mayville blitz that ends in arrests of undocumented tuck-shop owners",
@@ -425,6 +442,42 @@
   }
  ],
  "reports": [
+  {
+   "id": "m12",
+   "d": "2026-12-11",
+   "t": "2026-12-11T07:19:58Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "WATCH: eThekwini fails to have judge removed from foreign nationals’ accommodation case",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmNiU2NwaE9JNXlxTkpJdHRLb3ptRE1oYTFvZUYwR2lQNVRodWJOMjhUM1VvbC1DV2hKV2xmeHhkTjJWa0p1SXJjSGdwNTZGbklHaXd4cEFhcTlNUFBRWHZjeVJlXzRlWlJDbXp2TVpOZGhpeVJFUUh6NTFXN0NiTzJULWVzcGcyRUo3SGwxZWNTNHpFdGNGWHRRSlBfeU5wY3NrTmJsaDY5LWZwMjZULXAybDR5QkdwZXE4bGJVa2xUcFVPV0Nn?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "m11",
+   "d": "2026-12-11",
+   "t": "2026-12-11T14:05:21Z",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "Overloaded vehicle carrying 15 foreign nationals impounded in Limpopo",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KSkNJbGlmTGM2eTJFTVRFSVc4czVXZTlZNmhOSDFBUWl3dTNtdlVCVU8xVHVxUTFqeUM0eGlGS1EzX0x5bFBNS21ObWhSeTV6NnpqMTN2SQ?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "m10",
+   "d": "2026-12-11",
+   "t": "2026-12-11T14:28:08Z",
+   "scope": "South Africa",
+   "src": "Channel Africa",
+   "logo": "channelafrica",
+   "h": "Overloaded vehicle carrying 15 foreign nationals impounded in SA’s Limpopo province",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWlpZeFFlT3dWd1pVaFBKMEl0a0dYSTg1RGE3WXFKdWpFM3FPSlV0ZV9XN1lyZ182dlczYVl0ODlpR0s5anlPNElOUEpuSXdaNUlHell6MERyNVE3OVYtcGU1WFRMa2dsOVhfWkFPRmViUTgzLWQyNmRTX1ZtMG1fUktvVGFFWXRBTHpOUFctNThjY0tyZ2RNVGhtRS1GTVpRM2FWVnhYZjNMOGhHdVJsOUN4YWVwRTh3MzdHSHNWemhLZlpja0xTVGR3LUd5Z2M?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "m1",
    "d": "2026-12-10",
@@ -659,5 +712,5 @@
    "who": []
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

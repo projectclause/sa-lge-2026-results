@@ -1,6 +1,6 @@
 {
  "note": "GNU: reporting on South Africa’s Government of National Unity. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "page": {
   "key": "gnu",
   "title": "Government of National Unity",
@@ -311,6 +311,66 @@
   }
  ],
  "reports": [
+  {
+   "id": "g57",
+   "d": "2026-12-09",
+   "t": "2026-12-09T14:59:11Z",
+   "scope": "South Africa",
+   "src": "South African Government News Agency",
+   "logo": null,
+   "h": "President Ramaphosa defends GNU record",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3RJZTQxa2hqRzdCNUJDQjBFLWJobFZVYTNJQklLckZEMmsxY3l2Mi03UTIxMGpkRFc5OHN1TzRlRmhoWGc2ZWVTTVhpTS1IZXFwcDN2aEVHOHY1ZHNFR1FweXAzXy1TajRpcGxLOUFlZ3lJUkJQb3JUOGExUGNSd2xhUQ?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "g56",
+   "d": "2026-12-09",
+   "t": "2026-12-09T18:21:03Z",
+   "scope": "South Africa",
+   "src": "Cape Argus",
+   "logo": null,
+   "h": "Mpofu calls for DA and FF Plus removal from GNU as left-wing parties unite",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQekNuYXNYcVFzUjFrTHVzWUxCd2gwWFNTUlRiYlZhbDI1MUFqMHRmX3RQcE4wWW9ETlctMnpJMmJPVlFKS0YxanpXeHcyb1pqWGl4a0ZUUTA1bVhqOHpjUWd0V2JPWXJyeVQ1WndRQkswNXI2M2toWUo2a2RtYXh0eXlUaXRVR2Y3bkVPYVEzVlJFaDRFWGtaWGhCOXdQdktXZzhUaXlFaEJuUGdXelBINnExNlh0SE1GSWc?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "g55",
+   "d": "2026-12-10",
+   "t": "2026-12-10T04:40:33Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Ramaphosa again defends GNU, says he has no reason to resign",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUE9RdFVpdFNFT1lkc0pGM0gyLWhxcVkxc0t5OTBDMklMWlBsTXRWYjlYR1YzLTY0dEdBOHJPbHY5aXJybnRSV0k1aWY5OUJCVXVHRUNvZHRtd2tqMUY3QVdhYTU5T0lCdXAtOWpJaU05TU5FdlFGMzhyUXFOeUhiazFWMllYemp0MURsN1FIcFdYZDBYYjZN?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "g54",
+   "d": "2026-12-10",
+   "t": "2026-12-10T09:09:37Z",
+   "scope": "South Africa",
+   "src": "Johannesburg Sunday World",
+   "logo": "sundayworld",
+   "h": "EFF now ready to join GNU if ANC dumps ‘racist’ DA and VF Plus",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzJ1ckk3aVZoYU40Njkzd0tOaHdjUEZqaWFSMTJNcVR0NVRBYWVYOV9Kc2oxZFRZNjYydm5MR0VUY0lKOENTQUJYWTBPVzlaWmVVR3JOTk5jTW9FOFgzU0d6amtJeFNuM0tBRjh1RHVkVU1GWVdpNHhvN2w1LXUwZzhEaXQxSWNxQXh1amNvUWRiR0x6VlFDeUVEajI?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "g53",
+   "d": "2026-12-10",
+   "t": "2026-12-10T18:03:49Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "ANC-DA tensions put South Africa's GNU and economic reforms at risk, analyst warns",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVDQtOFY2NDk5SW56UllnSWFvLVdldmJ0bm1YVFVmdXBjMnA2Tjg3NktHbVhaQkJicElPTEVrV3ZCRUZLVkdwUXNpbDNmcC05NzNHd1dKRGY0Q2U5ZXdtMnFVREZKbjRBbnduYURXY2JDcVpDOEQ5QUlLQWp1M2JXall2b24yM1dzMkVpc0hDUms5NG5vUmdxa05VejYxaWJadGJzOTJ3?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "g1",
    "d": "2026-12-05",
@@ -855,6 +915,27 @@
   }
  ],
  "stories": [
+  {
+   "id": "latest",
+   "cat": "Latest",
+   "h": "President Ramaphosa defends GNU record",
+   "dek": "Latest coverage from South African Government News Agency, Cape Argus, EWN and others. Preamble’s editors have not yet summarised this story; the newest reports are listed below.",
+   "brief": [
+    "South African Government News Agency: President Ramaphosa defends GNU record",
+    "Cape Argus: Mpofu calls for DA and FF Plus removal from GNU as left-wing parties unite",
+    "EWN: Ramaphosa again defends GNU, says he has no reason to resign",
+    "Johannesburg Sunday World: EFF now ready to join GNU if ANC dumps ‘racist’ DA and VF Plus",
+    "EWN: ANC-DA tensions put South Africa's GNU and economic reforms at risk, analyst warns"
+   ],
+   "r": [
+    "g57",
+    "g56",
+    "g55",
+    "g54",
+    "g53"
+   ],
+   "auto": true
+  },
   {
    "id": "ball",
    "cat": "DA and the GNU",

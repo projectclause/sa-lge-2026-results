@@ -1,0 +1,217 @@
+{
+  "note": "Hourly news for the trackers on the Beta page, read by tools/tracker-news.rb. For each tracker: its data file, the letter its report ids start with, the Google News searches (South Africa edition, last 3 days) and 'must': a headline has to match this pattern to count as being about the tracker. 'cities': true (Mayors Tracker) files each report under the metro whose mayor or city the headline names. The Coalitions Tracker has its own job (tools/auto-update.rb). Only reports from the outlets in 'outlets' are added. 'context' (optional): the headline or Google's snippet must also match it, e.g. to keep Libya's GNU or Canada at Davos out.",
+  "trackers": {
+    "presidency": {
+      "file": "data/presidency.json",
+      "prefix": "p",
+      "queries": [
+        "Ramaphosa",
+        "Presidency South Africa",
+        "Mashatile",
+        "presidential spokesperson Magwenya OR Letsie"
+      ],
+      "must": "Ramaphosa|Presidency|Presidential|Mashatile|Union Buildings|Letsie|Magwenya|Ntshavheni"
+    },
+    "gnu": {
+      "file": "data/gnu.json",
+      "prefix": "g",
+      "queries": [
+        "GNU government of national unity",
+        "DA GNU ANC",
+        "unity government South Africa cabinet"
+      ],
+      "must": "\\bGNU\\b|unity government|government of national unity|national coalition",
+      "context": "South Africa|South African|\\bSA\\b|SA’s|SA's|Pretoria|Ramaphosa|\\bANC\\b|\\bDA\\b|\\bEFF\\b|Mashatile|Lamola|Johannesburg|Cape Town|Durban|Gauteng|KwaZulu|Limpopo|Mpumalanga|eThekwini|Tshwane"
+    },
+    "us-sa": {
+      "file": "data/issues/us-sa.json",
+      "prefix": "u",
+      "queries": [
+        "South Africa United States Trump",
+        "AGOA South Africa",
+        "G20 Miami South Africa",
+        "Roelf Meyer ambassador",
+        "US South Africa relations"
+      ],
+      "must": "\\bUS\\b|U\\.S\\.|United States|Washington|Trump|AGOA|Agoa|G20|Rubio|Bozell|Meyer|America",
+      "context": "South Africa|South African|\\bSA\\b|SA’s|SA's|Pretoria|Ramaphosa|\\bANC\\b|\\bDA\\b|\\bEFF\\b|Mashatile|Lamola|Johannesburg|Cape Town|Durban|Gauteng|KwaZulu|Limpopo|Mpumalanga|eThekwini|Tshwane"
+    },
+    "mayors": {
+      "file": "data/mayors-tracker.json",
+      "prefix": "m",
+      "cities": true,
+      "queries": [
+        "Mashaba mayor Johannesburg",
+        "Hill-Lewis mayor Cape Town",
+        "Moya mayor Tshwane",
+        "Phakathi mayor eThekwini",
+        "Ekurhuleni mayor",
+        "Nelson Mandela Bay mayor",
+        "Buffalo City mayor",
+        "Mangaung mayor"
+      ],
+      "must": "mayor|Mayor|council|Council|municipal|metro|City of",
+      "city_names": {
+        "jhb": "Johannesburg|Joburg",
+        "cpt": "Cape Town",
+        "tsh": "Tshwane|Pretoria",
+        "nma": "Nelson Mandela Bay|Gqeberha",
+        "eth": "eThekwini|Durban",
+        "eku": "Ekurhuleni",
+        "buf": "Buffalo City|East London",
+        "man": "Mangaung|Bloemfontein"
+      }
+    },
+    "wef": {
+      "file": "data/sa-wef.json",
+      "prefix": "w",
+      "queries": [
+        "South Africa World Economic Forum Davos",
+        "Davos 2027 South Africa"
+      ],
+      "must": "Davos|World Economic Forum|\\bWEF\\b",
+      "context": "South Africa|South African|\\bSA\\b|Ramaphosa|Godongwana|Mashatile|Lamola|Kganyago"
+    },
+    "mbalula-ndz": {
+      "file": "data/issues/mbalula-ndz.json",
+      "prefix": "c",
+      "queries": [
+        "Mbalula Dlamini-Zuma defamation",
+        "Mbalula Dlamini-Zuma court"
+      ],
+      "must": "Mbalula|Dlamini-Zuma|Dlamini Zuma|NDZ"
+    },
+    "judge-motha": {
+      "file": "data/issues/judge-motha.json",
+      "prefix": "m",
+      "queries": [
+        "Judge Motha",
+        "Mandlenkosi Motha"
+      ],
+      "must": "Motha"
+    },
+    "concourt-asylum": {
+      "file": "data/issues/concourt-asylum.json",
+      "prefix": "c",
+      "queries": [
+        "Constitutional Court asylum seekers lawyers costs",
+        "Manamela Vobi",
+        "ConCourt asylum"
+      ],
+      "must": "asylum|Manamela|Vobi|refugee"
+    },
+    "anti-illegal-immigration": {
+      "file": "data/issues/anti-illegal-immigration.json",
+      "prefix": "m",
+      "queries": [
+        "illegal immigration South Africa",
+        "undocumented foreign nationals South Africa",
+        "Operation Dudula",
+        "March and March foreigners"
+      ],
+      "must": "illegal immigra|undocumented|foreign nationals|foreigners|Dudula|March and March|immigration|xenophob|deport",
+      "context": "South Africa|South African|\\bSA\\b|SA’s|SA's|Pretoria|Ramaphosa|\\bANC\\b|\\bDA\\b|\\bEFF\\b|Mashatile|Lamola|Johannesburg|Cape Town|Durban|Gauteng|KwaZulu|Limpopo|Mpumalanga|eThekwini|Tshwane"
+    },
+    "uct-gaza": {
+      "file": "data/issues/uct-gaza.json",
+      "prefix": "u",
+      "queries": [
+        "UCT Gaza resolutions",
+        "Mendelsohn UCT",
+        "University of Cape Town Israel"
+      ],
+      "must": "UCT|University of Cape Town|Mendelsohn"
+    }
+  },
+  "outlets": [
+    "News24",
+    "Daily Maverick",
+    "EWN",
+    "SABC News",
+    "eNCA",
+    "IOL",
+    "TimesLIVE",
+    "Sunday Times",
+    "Business Day",
+    "Financial Mail",
+    "Mail & Guardian",
+    "The Citizen",
+    "Sowetan",
+    "City Press",
+    "Sunday World",
+    "Johannesburg Sunday World",
+    "GroundUp",
+    "Moneyweb",
+    "BusinessTech",
+    "Politicsweb",
+    "Polity",
+    "Engineering News",
+    "Cape Times",
+    "Cape Argus",
+    "The Star",
+    "Pretoria News",
+    "The Mercury",
+    "Daily News",
+    "Sunday Independent",
+    "Sunday Tribune",
+    "The Witness",
+    "Daily Dispatch",
+    "The Herald",
+    "HeraldLIVE",
+    "Algoa FM",
+    "Daily Sun",
+    "Briefly News",
+    "The South African",
+    "SAPeople",
+    "Newzroom Afrika",
+    "Jacaranda FM",
+    "702",
+    "CapeTalk",
+    "Kaya 959",
+    "Smile 90.4FM",
+    "Voice of the Cape",
+    "OFM News",
+    "Scrolla.Africa",
+    "SAnews",
+    "South African Government News Agency",
+    "The Presidency",
+    "SAFLII",
+    "Conviction",
+    "SA Jewish Report",
+    "Rekord",
+    "Inside Politics",
+    "African Times",
+    "Newsday",
+    "Central News South Africa",
+    "Channel Africa",
+    "Wisevoter",
+    "Reuters",
+    "AP",
+    "Associated Press",
+    "AFP",
+    "Bloomberg",
+    "BBC",
+    "BBC News",
+    "Financial Times",
+    "Al Jazeera",
+    "The Guardian",
+    "The New York Times",
+    "Washington Post",
+    "The Washington Post",
+    "Los Angeles Times",
+    "Semafor",
+    "The Economist",
+    "Middle East Eye",
+    "Times of Israel",
+    "The Times of Israel",
+    "Politico",
+    "CNBC Africa",
+    "The Africa Report",
+    "Arab News",
+    "Anadolu Agency",
+    "Xinhua",
+    "allAfrica.com",
+    "OilPrice.com",
+    "Crude Oil Prices Today | OilPrice.com"
+  ]
+}

@@ -152,6 +152,25 @@
  ],
  "stories": [
   {
+   "id": "latest",
+   "cat": "Latest",
+   "h": "High court upholds UCT’s Gaza resolutions, warns against donor influence",
+   "dek": "Latest coverage from Mail & Guardian, IOL, Middle East Eye and others. Preamble’s editors have not yet summarised this story; the newest reports are listed below.",
+   "brief": [
+    "Mail & Guardian: High court upholds UCT’s Gaza resolutions, warns against donor influence",
+    "IOL: SAJBD considers joining appeal after UCT Gaza resolutions ruling",
+    "Middle East Eye: South African court upholds University of Cape Town's 'Gaza Resolutions' to cut ties with Israeli army",
+    "Politicsweb: UCT judgment: Adam Mendelsohn reaffirms importance of institutional accountability"
+   ],
+   "r": [
+    "u17",
+    "u16",
+    "u15",
+    "u12"
+   ],
+   "auto": true
+  },
+  {
    "id": "reaction",
    "cat": "Reaction",
    "h": "The SA Jewish Board of Deputies weighs joining an appeal as UCT says there are no winners",
@@ -163,6 +182,7 @@
     "Daily Maverick reports the majority described Israel’s actions in Gaza as “brutal and genocidal”, and that the sharp dissent makes an appeal likely"
    ],
    "r": [
+    "u14",
     "u9",
     "u10",
     "u11"
@@ -180,6 +200,7 @@
     "Anadolu Agency reports the ruling internationally"
    ],
    "r": [
+    "u13",
     "u1",
     "u2",
     "u3",
@@ -218,6 +239,80 @@
   }
  ],
  "reports": [
+  {
+   "id": "u17",
+   "d": "2026-12-10",
+   "t": "2026-12-10T14:03:57Z",
+   "scope": "South Africa",
+   "src": "Mail & Guardian",
+   "logo": "mailguardian",
+   "h": "High court upholds UCT’s Gaza resolutions, warns against donor influence",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVEdXOENQd1prU1hlMFVwQWxVTU5zaWFGeUFhODVlc2UxSU8tQXptWElHTExZRmZXTTc4RUpkdjZlTkpDaE92WWc0bnI0RE0xbGNXcW1hVlpRSnNPNzluR3J2eTgxbF9DY1BSMk1jVUhaQmxrdm53c1FjMjhIaFRIaFhxamQ4WE9zN0Ztb2pRZHhQdldwVGRUSXJ4dkxVa0h3WWlNc21JdGwzajctazlmX25tbw?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u16",
+   "d": "2026-12-10",
+   "t": "2026-12-10T15:43:24Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "SAJBD considers joining appeal after UCT Gaza resolutions ruling",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeW9HeXJ4d3p5dGc2MDFGU2tlSWlWVDRLcExFSFlaNTNEQUhmNVJ0c2w4cnJvSE5zM0JiaTBHYlA5UzhQNDdsYWZRSDlGY2h0VXBRamZVdHVCcWtYQ0hTdjZtZGExT0hjNjRTaFQyRlItNnR1bDY4VlF1T3VLVzZ1MDNqMnQwTjl4SXMtYzkteDRHZmxkNGVUaGw5TGRiMFFGd0VqU3k1U0ppYms4THc?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u15",
+   "d": "2026-12-10",
+   "t": "2026-12-10T19:11:00Z",
+   "scope": "International",
+   "src": "Middle East Eye",
+   "logo": null,
+   "h": "South African court upholds University of Cape Town's 'Gaza Resolutions' to cut ties with Israeli army",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaEZabzdhZHUtUnVQVVBzQnJDb0RRLTVHTHRCbUZ3N2tJTE1vMDZidzJCb0N3b25pc2tkaklNSGFLb1MydzV1S09LX1d3dkstc2JEeWJKc0ltMXRFQXIxUnV4dVhGTW5oU1JMMmZRSi1IYkhobFNjLW9Pems5aW1hNC1GejdhWGJLZTNuaFM4OVE5TzVGUHBadldZVE5SRTUxSDZGSXBQWldxQzlsYU5HUGpHUmdOM1NC?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u14",
+   "d": "2026-12-11",
+   "t": "2026-12-11T10:44:11Z",
+   "scope": "South Africa",
+   "src": "Central News South Africa",
+   "logo": null,
+   "h": "UCT Reaffirms Commitment to Academic Freedom and Combating Discrimination After Court Ruling",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjhUd0o0WkFKYmRSOWtDaERYV3pYWjFTT1duMGxFM2tLYVpYdEVZaGFQWEt1T3NzRnF5VFd0RlBkWVU1cDdoM29SNXhVUnhOUTZUdWdHRTRvSFQxQmZUQ0VEcW13WFlBX3puTWxrRDBoM0l1ZVJXcDlKNjJPWDM1ZmRYMzRJbHZ4QVBkdDk0b0hmcUN0OVpwY3NDTHN6ejl0cFVqTnlla1hzOG9LWTVUMTBKYkt2UXN1N3cw?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u13",
+   "d": "2026-12-11",
+   "t": "2026-12-11T13:33:34Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Western Cape High Court dismisses review bid against UCT's Gaza resolutions",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTk1Cc3NYNmFWTkg4VF9HWEpXQ1VfV2J3Q1lRWnpJTzc5ZGtDWndYNUNFc2tFMWExTVlhdzZITDdfV0lMME8zYkFRRnVrMlREUWZTVTZOM1kyVlRvZUt6emkydXloZlJEanBUcGFpUGlZcFNZLUVOd3R4YUVMS0tmbzRTMGZVOVBMdlk1NmhXeTBkZHZSeVZ6OHhqTEtVLVd3Y0RWRElNR280Mzg?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u12",
+   "d": "2026-12-11",
+   "t": "2026-12-11T15:00:00Z",
+   "scope": "South Africa",
+   "src": "Politicsweb",
+   "logo": null,
+   "h": "UCT judgment: Adam Mendelsohn reaffirms importance of institutional accountability",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTmFYTEZlT3lCRjMyVUFFcUN1VXloaUZoY1lPdXVkZjJJSXJweFZJVU5kalE3R29PQ1JWSVVlbW1SWGJWUDZSb2xDMFhWSE9OVzlXcXk5YzJEVmZ4V2VETnBORlJCaEtGUFkwR0cyZzBvQnN3RUVJRHJLd0NZMHlJTmJKZTJXdm96bkwtbEVfdWdrQnAyZ0F1eERfdmNpcE9QcjdQclROdjBGYTI3QjkyZVc1M0tJdTA?oc=5",
+   "who": [
+    "mendelsohn"
+   ],
+   "auto": true
+  },
   {
    "id": "u11",
    "d": "2026-12-11",

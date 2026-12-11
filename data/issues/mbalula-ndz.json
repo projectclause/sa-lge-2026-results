@@ -1,6 +1,6 @@
 {
  "note": "Mbalula v Dlamini-Zuma (preview): the defamation case over vote-buying claims at the ANC’s 2022 Nasrec conference. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "page": {
   "key": "mbalula-ndz",
   "title": "Mbalula v Dlamini-Zuma",
@@ -52,6 +52,32 @@
   }
  ],
  "reports": [
+  {
+   "id": "c27",
+   "d": "2026-12-09",
+   "t": "2026-12-09T05:59:05Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "NDZ given Fri deadline to submit papers for court to admit evidence from deceased witness",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdTNYeUJkWlNPbEpfd2hBalpSQ2F2Rkx0Ukhaa0JpSXZrT0lTZ1MyWEhydE5hVGdrTzlJWkZ6NHZacThiY0ZPODN2TEk4Vnp0TUNMRWVLWnNGUHl6MmNZRHVKZWJYN3JPMUxNUEIzRHV1MTVHbEg5OGI1Z1FBS0xRYmJLSnQxTFY0d0hyVl9va2hVMkF1SmIwT0FlUG91Qnk3czYzNkw0czdjVTQzaS1mNWJ1YTRhZEV6cWZ6THV6Zw?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "c26",
+   "d": "2026-12-09",
+   "t": "2026-12-09T06:24:15Z",
+   "scope": "South Africa",
+   "src": "Business Day",
+   "logo": "businessday",
+   "h": "Bid to admit slain witness’s evidence delays Mbalula hearing",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWN6WkZCd3FacndKVXFsNF9wczdtdk1lck5WMXVxSDdIb1VnaFM0dEdLSHBPUzhtVHFBRkZOYXAwVk9ZY3BFWlpYWnA0X0k3U2k4LWZCeEhabzhGSjU4YVdrTDJlYWRtS0JPTnRUek92S1pETU51cl91VllERGZKcEdaSHdrY2VGS21tS2dseW9panR0cHRTbi1Nd1VhelFNdmdrbThlVWdQZ0Ewd1RhU2xzQUdYMFk2MlJvYXhB?oc=5",
+   "who": [
+    "mbalula"
+   ],
+   "auto": true
+  },
   {
    "id": "c1",
    "d": "2026-12-09",
@@ -413,6 +439,8 @@
     "Dlamini-Zuma says two remaining witnesses fear for their lives, EWN reports"
    ],
    "r": [
+    "c27",
+    "c26",
     "c21",
     "c22",
     "c1",
