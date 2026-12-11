@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home exploration E · Tracker Board · PREAMBLE</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy: #17203a; --sky: #8cc4e4; --ink: #111827; --soft: #667085; --rule: #e4e7ec; --w: 1440px; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f6f9; color: var(--ink); font: 15px/1.45 "DM Sans", sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: var(--w); margin: 0 auto; padding: 0 30px; }
+    .band { background: var(--navy); color: #fff; padding-bottom: 30px; }
+    .bar { display: flex; align-items: center; gap: 24px; height: 62px; } .bar h1 { margin: 0; font: 800 26px "DM Sans"; } .bar h1 span { font-weight: 400; }
+    .bar nav { display: flex; gap: 20px; opacity: .85; font-weight: 500; } .bar .r { margin-left: auto; font: 600 12px "IBM Plex Mono"; color: var(--sky); border: 1px solid var(--sky); padding: 3px 8px; border-radius: 3px; }
+    .hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 36px; align-items: end; padding-top: 18px; }
+    .kick { font: 600 13px "IBM Plex Mono"; letter-spacing: .08em; text-transform: uppercase; color: var(--sky); }
+    .hero h2 { font: 800 44px/1.08 "DM Sans"; letter-spacing: -.02em; margin: 10px 0 12px; }
+    .hero p { font-size: 18px; opacity: .85; margin: 0; max-width: 720px; }
+    .faces { display: flex; gap: 14px; justify-content: flex-end; }
+    .faces figure { margin: 0; text-align: center; font-size: 13px; }
+    .faces img, .faces .ini { width: 150px; height: 150px; border-radius: 10px; object-fit: cover; object-position: center 18%; background: linear-gradient(#dfe9f1, var(--sky)); filter: grayscale(1) contrast(1.05); mix-blend-mode: normal; display: grid; place-items: center; font-weight: 800; font-size: 34px; color: var(--navy); }
+    .faces figcaption { margin-top: 6px; opacity: .85; }
+    .stats { display: flex; gap: 34px; margin-top: 26px; padding-top: 18px; border-top: 1px solid #2c3757; font: 500 13px "IBM Plex Mono"; color: #b9c3d8; }
+    .stats b { display: block; font: 800 26px "DM Sans"; color: #fff; }
+    .board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: -0px; padding-top: 26px; }
+    .card { background: #fff; border: 1px solid var(--rule); border-radius: 10px; padding: 18px; display: flex; flex-direction: column; gap: 10px; min-height: 230px; }
+    .card .top { display: flex; justify-content: space-between; align-items: center; }
+    .card .tn { font: 600 12px "IBM Plex Mono"; text-transform: uppercase; letter-spacing: .06em; color: var(--soft); }
+    .card .tm { font: 600 12px "IBM Plex Mono"; color: var(--soft); } .card .tm.fresh { color: #0b7a3e; } .card .tm.fresh::before { content: "● "; }
+    .card h3 { font: 700 18px/1.25 "DM Sans"; margin: 0; letter-spacing: -.01em; }
+    .card .ppl { display: flex; margin-top: auto; align-items: center; }
+    .card .ppl img, .card .ppl .ini { width: 34px; height: 34px; border-radius: 50%; border: 2px solid #fff; margin-right: -8px; object-fit: cover; filter: grayscale(1); background: #e8eef4; display: grid; place-items: center; font-size: 11px; font-weight: 700; }
+    .card .ppl span.n { margin-left: 16px; font-size: 12px; color: var(--soft); }
+    .lower { display: grid; grid-template-columns: 1fr 380px; gap: 24px; margin: 26px auto 60px; }
+    .panel { background: #fff; border: 1px solid var(--rule); border-radius: 10px; padding: 20px; }
+    .panel h4 { margin: 0 0 12px; font: 700 13px "IBM Plex Mono"; text-transform: uppercase; letter-spacing: .08em; color: var(--soft); }
+    .wire a { display: grid; grid-template-columns: 70px 1fr 110px; gap: 12px; padding: 9px 0; border-top: 1px solid var(--rule); align-items: baseline; }
+    .wire .tm { font: 600 12px "IBM Plex Mono"; color: var(--soft); } .wire .src { font-size: 12px; color: var(--soft); text-align: right; }
+    .next li { list-style: none; display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 10px 0; border-top: 1px solid var(--rule); }
+    .next ul { margin: 0; padding: 0; } .next .d { font: 700 13px "IBM Plex Mono"; color: var(--navy); background: #e6f1f9; border-radius: 6px; text-align: center; padding: 6px 0; }
+  </style>
+</head>
+<body>
+  <div class="band"><div class="wrap">
+    <div class="bar"><h1>PREAMBLE <span>Trackers</span></h1><nav><span>Coalitions</span><span>Presidency</span><span>Courts</span><span>Mayors</span><span>Results</span></nav><span class="r">EXPLORATION E</span></div>
+    <div class="hero" id="hero"></div>
+    <div class="stats" id="stats"></div>
+  </div></div>
+  <div class="wrap"><div class="board" id="board"></div>
+    <div class="lower"><div class="panel wire"><h4>The wire · every report, newest first</h4><div id="wire"></div></div><div class="panel next"><h4>Next up</h4><ul id="next"></ul></div></div>
+  </div>
+  <script src="js/people-rail.js?v=20261210gd"></script>
+  <script src="js/beta-data.js?v=20261211bo"></script>
+  <script src="js/home-explore.js?v=1"></script>
+  <script>
+  (async () => {
+    const X = await HX.load(); const { esc, face } = HX; const L = X.leads; const $ = (id) => document.getElementById(id);
+    const [hero, ...rest] = L;
+    $("hero").innerHTML = `<a href="${esc(hero.url)}"><div class="kick">${esc(hero.name)} · ${esc(hero.ago.txt)}</div><h2>${esc(hero.s.h)}</h2><p>${esc(hero.s.dek)}</p></a>
+      <div class="faces">${hero.people.slice(0, 2).map((p) => `<figure>${face(p)}<figcaption>${esc(p.n)}</figcaption></figure>`).join("")}</div>`;
+    const todayN = X.feed.filter((r) => (r.t || r.d || "").slice(0, 10) === X.today).length;
+    $("stats").innerHTML = `<span><b>${L.length}</b>trackers</span><span><b>${L.filter((l) => l.ago.fresh).length}</b>updated today</span><span><b>${todayN}</b>reports today</span><span><b>${X.feed.length}</b>reports tracked</span><span><b>${X.results.turnout}%</b>2026 turnout</span>`;
+    $("board").innerHTML = rest.slice(0, 8).map((l) => `<a class="card" href="${esc(l.url)}"><div class="top"><span class="tn">${esc(l.t.short || l.t.name)}</span><span class="tm ${l.ago.fresh ? "fresh" : ""}">${esc(l.ago.txt)}</span></div>
+      <h3>${esc(l.s.h)}</h3><div class="ppl">${l.people.slice(0, 4).map((p) => face(p)).join("")}<span class="n">${l.s.n} reports</span></div></a>`).join("");
+    $("wire").innerHTML = X.feed.slice(0, 9).map((r) => `<a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="tm">${esc(r.ago.short)}</span><span>${esc(r.h)}</span><span class="src">${esc(r.src)}</span></a>`).join("");
+    const fmt = (d) => new Date(d + "T12:00:00+02:00").toLocaleDateString("en-ZA", { day: "numeric", month: "short" });
+    $("next").innerHTML = X.dates.slice(0, 6).map((d) => `<li><span class="d">${esc(fmt(d.d))}</span><span>${esc(d.h)}</span></li>`).join("") || "<li>No dates scheduled</li>";
+  })();
+  </script>
+</body>
+</html>
