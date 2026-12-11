@@ -1040,6 +1040,20 @@
    "who": [
     "meyer"
    ]
+  },
+  {
+   "id": "u74",
+   "d": "2026-12-11",
+   "t": "2026-12-11T13:07:26Z",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "logo": "briefly",
+   "h": "SA ambassador in hot water after US trade deal proposal without Ramaphosa’s approval",
+   "url": "https://briefly.co.za/south-africa/261672-sa-ambassador-hot-water-trade-deal-proposal-ramaphosas-approval/",
+   "who": [
+    "meyer",
+    "lamola"
+   ]
   }
  ],
  "stories": [
@@ -1056,6 +1070,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u74",
     "u73",
     "u72",
     "u71",
@@ -1306,6 +1321,31 @@
    },
    "logo": "briefly",
    "img": "assets/journalists/byron-pillay.jpg"
+  },
+  {
+   "k": "butale",
+   "n": "Mbalenhle Butale",
+   "o": "Briefly News",
+   "role": "Current affairs reporter, Briefly News",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-11T13:07:26Z",
+   "arts": [
+    {
+     "h": "SA ambassador in hot water after US trade deal proposal without Ramaphosa’s approval",
+     "src": "Briefly News",
+     "t": "2026-12-11T13:07:26Z",
+     "url": "https://briefly.co.za/south-africa/261672-sa-ambassador-hot-water-trade-deal-proposal-ramaphosas-approval/"
+    }
+   ],
+   "latest": {
+    "h": "SA ambassador in hot water after US trade deal proposal without Ramaphosa’s approval",
+    "src": "Briefly News",
+    "t": "2026-12-11T13:07:26Z",
+    "url": "https://briefly.co.za/south-africa/261672-sa-ambassador-hot-water-trade-deal-proposal-ramaphosas-approval/"
+   },
+   "logo": "briefly",
+   "img": "assets/journalists/mbalenhle-butale.jpg"
   },
   {
    "k": "nonyukela",
