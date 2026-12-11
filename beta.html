@@ -387,7 +387,7 @@
   </main>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
   <script src="js/people-rail.js?v=20261210gd"></script>
-  <script src="js/beta-data.js?v=20261211us"></script>
+  <script src="js/beta-data.js?v=20261211dr"></script>
   <script src="js/beta-search.js?v=20261208b"></script>
   <script src="js/live.js?v=20261209b"></script>
   <script src="js/elected.js?v=20261127hl"></script>
@@ -407,7 +407,7 @@
     const sur = (p) => p.surname || String(p.n).split(" ").slice(-1)[0];
     let M;
     const model = (t) => {
-      const ss = t.stories.slice().sort((a, b) => b.last.localeCompare(a.last) || b.n - a.n);
+      const ss = t.stories.slice().sort((a, b) => (+b.top || 0) - (+a.top || 0) || b.last.localeCompare(a.last) || b.n - a.n);
       const s = ss[0];
       const ppl = (t.people || []).map((p) => ({ ...p, rs: t.reports.filter((r) => (r.who || []).includes(p.k)).sort((a, b) => String(b.d).localeCompare(String(a.d))) })).filter((p) => p.rs.length || p.former);
       ppl.sort((a, b) => (b.pin ? 1 : 0) - (a.pin ? 1 : 0) || (a.former ? 1 : 0) - (b.former ? 1 : 0) || String(b.rs[0] ? b.rs[0].d : "").localeCompare(String(a.rs[0] ? a.rs[0].d : "")) || b.rs.length - a.rs.length);

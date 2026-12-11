@@ -64,7 +64,7 @@
       const ss = (d.stories || []).map((s) => {
         const rs = (s.r || []).map((id) => byId[id]).filter(Boolean);
         const last = rs.map((r) => r.d).sort().pop() || "";
-        return { id: s.id, cat: s.cat, h: s.h, dek: s.dek, brief: s.brief, n: rs.length, last, url: t.url, tracker: t, rs };
+        return { id: s.id, cat: s.cat, h: s.h, dek: s.dek, brief: s.brief, top: s.top, n: rs.length, last, url: t.url, tracker: t, rs };
       });
       stories.push(...ss);
       trackers.push({ ...t, updated: d.updated, voices: d.voices || [], people: ppl, stories: ss, reports: (d.reports || []).map((r) => ({ ...r, tracker: t })) });

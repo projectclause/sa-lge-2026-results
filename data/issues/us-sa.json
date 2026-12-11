@@ -162,6 +162,35 @@
    "auto": true
   },
   {
+   "id": "u61",
+   "d": "2026-12-11",
+   "t": "2026-12-11T12:47:00Z",
+   "scope": "International",
+   "src": "Semafor",
+   "logo": "semafor",
+   "h": "South Africa courts US with mining concessions",
+   "url": "https://www.semafor.com/article/12/11/2026/south-africa-courts-us-with-mining-concessions",
+   "who": [
+    "meyer",
+    "trump"
+   ]
+  },
+  {
+   "id": "u62",
+   "d": "2026-12-11",
+   "scope": "International",
+   "src": "Reuters",
+   "logo": "reuters",
+   "h": "South Africa says ambassador lacked mandate for reported US trade offer",
+   "url": "https://www.mining.com/web/south-africa-says-ambassador-lacked-mandate-for-reported-us-trade-offer/",
+   "who": [
+    "lamola",
+    "meyer",
+    "cyril",
+    "trump"
+   ]
+  },
+  {
    "id": "u54",
    "d": "2026-12-11",
    "scope": "South Africa",
@@ -855,28 +884,6 @@
  ],
  "stories": [
   {
-   "id": "latest",
-   "cat": "Latest",
-   "h": "\"We will not compromise\": Lamola sets boundaries for SA-US engagement",
-   "dek": "Latest coverage from Briefly News, Business Day, Engineering News and others. Preamble’s editors have not yet summarised this story; the newest reports are listed below.",
-   "brief": [
-    "Briefly News: \"We will not compromise\": Lamola sets boundaries for SA-US engagement",
-    "Business Day: SA-China agricultural trade boom offsets looming US tariff hike as Agoa exit nears",
-    "Engineering News: South Africa says ambassador lacked mandate for reported US trade offer",
-    "Crude Oil Prices Today | OilPrice.com: South Africa Pitches LNG and Mineral Deals to Thaw U.S. Relations",
-    "Arab News: South Africa urges G20 nations to challenge its US summit exclusion"
-   ],
-   "r": [
-    "u60",
-    "u59",
-    "u58",
-    "u57",
-    "u56",
-    "u55"
-   ],
-   "auto": true
-  },
-  {
    "id": "doral",
    "cat": "Trade",
    "h": "Ambassador Meyer offers the US minerals and LNG deals; Lamola says he had no mandate",
@@ -884,12 +891,20 @@
    "brief": [
     "Meyer’s letter proposes “Doral Accords” to be signed at the Miami summit, and asks Washington to delay the end of South Africa’s Agoa access by six months, Business Day reports, citing the FT",
     "Three people told the FT the letter appeared to be sent without approval from Ramaphosa or Lamola, and officials in Pretoria called the terms legally impossible and politically toxic",
-    "Lamola says Meyer has committed to get a mandate from DIRCO from now on, and that South Africa does not expect to attend the Miami G20, Wisevoter reports"
+    "Lamola says Meyer has committed to get a mandate from DIRCO from now on, and that South Africa does not expect to attend the Miami G20, Wisevoter reports",
+    "Lamola says South Africa “will not pursue any such engagements in a manner that will compromise South Africa’s sovereignty” or mineral beneficiation at home, Reuters reports",
+    "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u61",
+    "u62",
+    "u60",
+    "u58",
+    "u57",
     "u54",
     "u53"
-   ]
+   ],
+   "top": 1
   },
   {
    "id": "nobel",
@@ -926,6 +941,8 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u55",
+    "u56",
     "u48",
     "u49",
     "u44",
@@ -958,6 +975,7 @@
     "In November, Ramaphosa said he was “not really holding any hope” of saving AGOA and that South Africa is turning to new markets, News24 reported"
    ],
    "r": [
+    "u59",
     "u47",
     "u41",
     "u42",
