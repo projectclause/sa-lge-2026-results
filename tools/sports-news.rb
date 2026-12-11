@@ -86,6 +86,7 @@ PEOPLE = [
   { "k" => "dansin", "n" => "Cemran Dansin", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/dansin.jpg", "re" => /\bDansin\b/ },
   { "k" => "ngwato", "n" => "Bohlale Ngwato", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/ngwato.jpg", "re" => /\bNgwato\b/ },
   { "k" => "masilela", "n" => "Simphiwe Masilela", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/masilela.jpg", "re" => /\bSimphiwe Masilela\b/ },
+  { "k" => "kgositsile", "n" => "Kabelo Kgositsile", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/kgositsile.jpg", "re" => /\bKgositsile\b/ },
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
