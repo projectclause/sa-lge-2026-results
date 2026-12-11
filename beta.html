@@ -316,6 +316,26 @@
     .bars i { display: block; height: 10px; border-radius: 3px; } .bars em { font-style: normal; text-align: right; font-weight: 700; }
     @media (max-width: 1060px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } .intro .legend2 { margin-left: 0; } }
+    /* desktop: the metros strip as a scoreboard row under the header: a grey label cell, then one white cell per metro
+       (latest mayor report on top, the city and its mayor below, each with their report count) */
+    .mt-when, .mt-lbl, .mt-more { display: none; }
+    @media (min-width: 701px) {
+      .metros { display: flex; justify-content: safe center; gap: 2px; background: #ececec; border-bottom: 1px solid var(--rule); overflow-x: auto; scrollbar-width: none; }
+      .metros::-webkit-scrollbar { display: none; }
+      .mt-lbl { display: grid; place-items: center; flex: none; width: 70px; font-size: 14px; color: #333; }
+      .mt { flex: none; display: grid; grid-template-columns: 1fr; row-gap: 7px; background: #fff; padding: 9px 14px 11px; width: 158px; color: inherit; text-decoration: none; }
+      .mt .mt-cap { display: none; }
+      .mt:hover { background: #fafafa; }
+      .mt .mt-top { display: none; }
+      .mt-when { display: block; font-size: 13.5px; color: #333; }
+      .mt-row { display: grid; grid-template-columns: 26px 1fr auto; align-items: center; gap: 9px; }
+      .mt-logo, .mt-face { width: 26px; height: 26px; object-fit: contain; }
+      .mt-face { object-fit: cover; border-radius: 6px; filter: grayscale(1); background: #e9ecef; }
+      .mt-logo.ini, .mt-face.ini { display: grid; place-items: center; background: #e9ecef; border-radius: 6px; font-weight: 800; font-size: 9px; color: #555; font-style: normal; }
+      .mt-row b { font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .mt-row em { font-style: normal; font-size: 14px; color: #444; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+      .mt-more { display: grid; place-items: center; flex: none; width: 40px; background: #fff; font-size: 26px; color: #333; text-decoration: none; }
+    }
     /* desktop: one centred reading column, like a long-form article, one story card under the next */
     @media (min-width: 701px) {
       #cols { grid-template-columns: 1fr; max-width: 680px; margin: 0 auto; gap: 28px; }
@@ -628,9 +648,12 @@
           return `<a class="mt mt-bx" href="${href}" title="${esc(m.n)}"><span class="bx-rows"><span class="mt-row">${logo}<b>${code}</b><em>${cityN}</em></span><span class="mt-row">${face}<b>${sur}</b><em>${mayorRs.length}</em></span></span><span class="bx-when">${day}<small>latest</small></span><span class="bx-n"><b>${key.size}</b>reports</span></a>`;
         }
         if (mode === "c") return `<a class="mt mt-sq" href="${href}" title="${esc(m.n)}"><span class="sq-pics">${logo}${face}</span><b class="sq-code">${code}</b><small class="sq-sur">${sur}</small><span class="sq-n"><b>${key.size}</b> reports</span></a>`;
-        if (mode === "a") return `<a class="mt mt2 mt-ra" href="${href}" title="${esc(m.n)}: ${cityN} city reports, ${mayorRs.length} mayor reports"><span class="mt-top">Office &amp; Mayor Reports</span><span class="mt-row">${logo}<b>${code}</b><em>${cityN}</em></span><span class="mt-row">${face}<b>${sur}</b><em>${mayorRs.length}</em></span><small class="mt-cap">city · mayor</small></a>`;
+        const lastD = mayorRs.map((r) => r.d).filter(Boolean).sort().pop();
+        const when = lastD ? "Latest " + new Date(lastD + "T12:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }) : "";
+        if (mode === "a") return `<a class="mt mt2 mt-ra" href="${href}" title="${esc(m.n)}: ${cityN} city reports, ${mayorRs.length} mayor reports"><span class="mt-top">Office &amp; Mayor Reports</span><span class="mt-when">${esc(when)}</span><span class="mt-row">${logo}<b>${code}</b><em>${cityN}</em></span><span class="mt-row">${face}<b>${sur}</b><em>${mayorRs.length}</em></span><small class="mt-cap">city · mayor</small></a>`;
         return `<a class="mt mt2" href="${href}" title="${esc(m.n)}"><span class="mt-row">${logo}<b>${code}</b></span><span class="mt-row">${face}<b>${sur}</b></span><span class="mt-tot"><b>${key.size}</b>reports</span></a>`;
-      }).join("");
+      }).join("") + `<a class="mt-more" href="mayors-tracker.html" aria-label="All metros on the Mayors Tracker">›</a>`;
+      document.getElementById("metros").insertAdjacentHTML("afterbegin", `<span class="mt-lbl">Metros</span>`);
     })();
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
 
