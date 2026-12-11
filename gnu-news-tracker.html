@@ -742,7 +742,7 @@
 
     // "Faces & logos" view (?view=faces): outlets drawn as their logos, voices' and key players' pieces as their photos
     const VIEWQ = new URLSearchParams(location.search).get("view");
-    const FACES = VIEWQ === "faces" || (VIEWQ !== "dots" && location.hash === "#explore");
+    const FACES = VIEWQ !== "dots"; // faces & logos by default, as on the News Tracker; Dots switches in place
     const LOGOS = new Set(["702", "acdp", "afp", "aic", "aj", "aljazeera", "amm", "anc", "ap", "apc", "asa", "atm", "bbc", "beeld", "biznews", "blackpen", "bloomberg", "bloombergopinion", "bosa", "brenthurst", "briefly", "businessday-black", "businessday", "businesstech", "capetalk", "capetimes", "citizen", "cliffcentral", "cnbcafrica", "da", "dailydispatch", "dailymaverick", "dailysun", "derspiegel", "dw", "eff", "elpais", "enca", "ewn", "faz", "ffp", "financialtimes", "france24", "frankdialogue", "good", "hustlerscorner", "ifp", "ilpost", "ilsole24ore", "infobae", "insidepolitics", "iol", "ipsos", "jacarandafm", "kingdavidstudio", "konradadenauerstiftung", "lesechos", "mailguardian", "markdata", "mercury", "mk", "morningshot", "ncc", "netwerk24", "news24", "newsnote", "newsweek", "newzroomafrika", "nfp", "nos", "pa", "pac", "palatablepolitics", "podcastandchill", "power987", "powerpod", "rapport", "reformatorischdagblad", "reuters", "rfi", "rise", "rivoniacircle", "rossiyskayagazeta", "sabcnews", "sabi", "sacp", "semafor", "smwx", "sowetan", "stateofthenation", "sundaytimes", "sundayworld", "theafricareport", "thecommonsense", "theeconomist", "thenational", "thenewyorktimes-wordmark", "thesouthafrican", "thewashingtonpost", "threebeanies", "timeslive", "uat", "udm", "witness", "youm7"]);
     const logoOf = (name) => { const k = String(name).toLowerCase().replace(/^the\s+/, "").replace(/\.(co\.za|com|org\.za|org)$/, "").replace(/[^a-z0-9]/g, ""); return LOGOS.has(k) ? k : LOGOS.has(k.replace(/news$/, "")) ? k.replace(/news$/, "") : null; };
     const size = FACES
@@ -836,8 +836,12 @@
           return `url(#${id})`;
         };
         defs.append("filter").attr("id", "pnt-grey").append("feColorMatrix").attr("type", "saturate").attr("values", 0);
-        nodeSel.filter((n) => n.type === "outlet" && n.logo).style("fill", (n) => pat("o" + n.logo, `assets/logos-sm/${n.logo}.png`, true));
-        nodeSel.filter((n) => n.type === "piece" && n.img).style("fill", (n) => pat("p" + n.img, n.img, false));
+        // faces & logos on or off in place: the Dots / Faces switch never leaves the page
+        S.applyFaces = (on) => {
+          nodeSel.filter((n) => n.type === "outlet" && n.logo).classed("pnt-pic", on).classed("pnt-logo", on).style("fill", (n) => on ? pat("o" + n.logo, `assets/logos-sm/${n.logo}.png`, true) : COL[n.type]);
+          nodeSel.filter((n) => n.type === "piece" && n.img).classed("pnt-pic", on).style("fill", (n) => on ? pat("p" + n.img, n.img, false) : COL[n.type]);
+        };
+        S.applyFaces(true);
       }
       annotate();
       fit(zg);
@@ -1477,6 +1481,15 @@
       { const ed = D.edition || {}; $(".bx-upd").textContent = ed.time ? `Updated ${ed.time} SAST` : ""; }
       if (location.hash === "#explore") setTimeout(() => unlock(), 300);
       document.querySelectorAll(".pnt-view a").forEach((a) => { if ((a.dataset.v === "faces") === FACES) a.setAttribute("aria-current", "true"); });
+      // Dots / Faces: switch on this page, keeping the tracker (?t=) and the reader's place
+      document.querySelectorAll(".pnt-view a").forEach((a) => a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const v = a.dataset.v, q = new URLSearchParams(location.search); q.set("view", v);
+        if (!S.applyFaces) { location.replace(location.pathname + "?" + q + location.hash); return; } // opened in dots: faces need a fresh draw
+        S.applyFaces(v === "faces");
+        document.querySelectorAll(".pnt-view a").forEach((x) => { if (x === a) x.setAttribute("aria-current", "true"); else x.removeAttribute("aria-current"); });
+        try { history.replaceState(null, "", location.pathname + "?" + q + location.hash); } catch (err) {}
+      }));
       if (FACES) {
         // open zoomed in on the story with the newest piece, so faces and logos can be read
         const newest = d3.greatest(S.stories, (st) => d3.max(st.kids, (c) => c.d + (c.type === "piece" ? "1" : "0")));

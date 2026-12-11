@@ -838,8 +838,12 @@
           return `url(#${id})`;
         };
         defs.append("filter").attr("id", "pnt-grey").append("feColorMatrix").attr("type", "saturate").attr("values", 0);
-        nodeSel.filter((n) => n.type === "outlet" && n.logo).style("fill", (n) => pat("o" + n.logo, `assets/logos-sm/${n.logo}.png`, true));
-        nodeSel.filter((n) => n.type === "piece" && n.img).style("fill", (n) => pat("p" + n.img, n.img, false));
+        // faces & logos on or off in place: the Dots / Faces switch never leaves the page
+        S.applyFaces = (on) => {
+          nodeSel.filter((n) => n.type === "outlet" && n.logo).classed("pnt-pic", on).classed("pnt-logo", on).style("fill", (n) => on ? pat("o" + n.logo, `assets/logos-sm/${n.logo}.png`, true) : COL[n.type]);
+          nodeSel.filter((n) => n.type === "piece" && n.img).classed("pnt-pic", on).style("fill", (n) => on ? pat("p" + n.img, n.img, false) : COL[n.type]);
+        };
+        S.applyFaces(true);
       }
       annotate();
       fit(zg);
@@ -1486,6 +1490,15 @@
         if (!S.focus) inspect(d3.greatest(S.stories, (s) => s.kids.filter((c) => c.day === S.cur).length * 1e4 + s.total));
       }
       document.querySelectorAll(".pnt-view a").forEach((a) => { if ((a.dataset.v === "faces") === FACES) a.setAttribute("aria-current", "true"); });
+      // Dots / Faces: switch on this page, keeping the tracker (?t=) and the reader's place
+      document.querySelectorAll(".pnt-view a").forEach((a) => a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const v = a.dataset.v, q = new URLSearchParams(location.search); q.set("view", v);
+        if (!S.applyFaces) { location.replace(location.pathname + "?" + q + location.hash); return; } // opened in dots: faces need a fresh draw
+        S.applyFaces(v === "faces");
+        document.querySelectorAll(".pnt-view a").forEach((x) => { if (x === a) x.setAttribute("aria-current", "true"); else x.removeAttribute("aria-current"); });
+        try { history.replaceState(null, "", location.pathname + "?" + q + location.hash); } catch (err) {}
+      }));
       if (FACES) {
         // open zoomed in on the story with the newest piece, so faces and logos can be read
         const newest = d3.greatest(S.stories, (st) => d3.max(st.kids, (c) => c.d + (c.type === "piece" ? "1" : "0")));
