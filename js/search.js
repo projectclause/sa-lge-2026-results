@@ -18,7 +18,7 @@
   wrap.innerHTML = `
     <div class="ask-thread" hidden><div class="ask-head"><span>${window.ASK_HEAD || "Ask the results"}</span><button type="button" class="ask-x" aria-label="Close conversation">×</button></div><div class="ask-msgs" aria-live="polite"></div></div>
     <ul class="ask-sug" role="listbox" hidden></ul>
-    <form class="ask-bar" autocomplete="off"><input class="ask-in" type="text" placeholder="Ask about the 2026 results… e.g. Who won Polokwane?" aria-label="Ask about the 2026 results"><button class="ask-go" type="submit" aria-label="Send">${SEND}</button></form>`;
+    <form class="ask-bar" autocomplete="off"><input class="ask-in" type="text" placeholder="${window.ASK_BASE || "Ask about the 2026 results… e.g. Who won Polokwane?"}" aria-label="${window.ASK_HEAD || "Ask about the 2026 results"}"><button class="ask-go" type="submit" aria-label="Send">${SEND}</button></form>`;
   document.body.appendChild(wrap);
   document.body.classList.add("has-ask");
   const form = wrap.querySelector(".ask-bar"), input = wrap.querySelector(".ask-in"), sug = wrap.querySelector(".ask-sug"), thread = wrap.querySelector(".ask-thread"), msgs = wrap.querySelector(".ask-msgs");
@@ -107,6 +107,7 @@
   // turn a question into an answer from the data
   function answer(text) {
     const raw = text.toLowerCase().trim();
+    if (window.ASK_PAGE) { const pa = window.ASK_PAGE(text); if (pa) return pa; } // tracker and story pages answer from their own data first (js/page-ask.js)
     const q = raw.replace(/[?.!,]/g, " ").replace(STOP, " ").replace(/\s+/g, " ").trim();
     const wantsMayor = /\bmayor/.test(raw);
     // a party on its own: national share
@@ -136,6 +137,7 @@
       return { text: councilLine(it.P), act: ["Open " + it.P.name + " results", () => goCouncil(it.P.id)] };
     }
     if (window.ASK_TOPIC) { const t = window.ASK_TOPIC(text); if (t) return t; } // a page can answer topics from its own trackers (Beta)
+    if (window.ASK_PAGE_MISS) { const m = window.ASK_PAGE_MISS(text); if (m) return m; }
     return { text: `I couldn’t find “${text.trim()}”. Try a municipality, province, party or mayor, for example “Who won eThekwini?”.` };
   }
 
@@ -144,7 +146,7 @@
     if (!text.trim()) return;
     thread.hidden = false; sug.hidden = true;
     bubble("me", esc(text));
-    load().then(() => {
+    Promise.all([load(), window.ASK_PAGE_LOAD ? window.ASK_PAGE_LOAD() : null]).then(() => {
       const a = answer(text);
       const d = bubble("bot", `<p>${esc(a.text)}</p>${a.act ? `<button type="button" class="ask-act">${esc(a.act[0])} ›</button>` : ""}`);
       if (a.act) d.querySelector(".ask-act").onclick = a.act[1];
@@ -155,11 +157,12 @@
   input.addEventListener("focus", load);
   input.addEventListener("input", () => {
     const q = input.value.toLowerCase().replace(/[?.!,]/g, " ").replace(STOP, " ").replace(/\s+/g, " ").trim();
-    if (!DATA || q.length < 2) { sug.hidden = true; return; }
-    const top = find(q).slice(0, 5).map(([, it]) => it);
+    const pg = window.ASK_SUGGEST ? window.ASK_SUGGEST(input.value.trim()) : [];
+    if ((!DATA && !pg.length) || q.length < 2 && !pg.length) { sug.hidden = true; return; }
+    const top = pg.concat(DATA && q.length >= 2 ? find(q).slice(0, Math.max(0, 5 - pg.length)).map(([, it]) => it) : []).slice(0, 6);
     sug.hidden = !top.length;
     sug.innerHTML = top.map((it, i) => `<li role="option" data-i="${i}"><b>${esc(it.label)}</b><span>${esc(it.kind)}${it.sub ? " · " + esc(it.sub) : ""}</span></li>`).join("");
-    sug.querySelectorAll("li").forEach((li) => li.onclick = () => { const it = top[+li.dataset.i]; send(it.kind === "Voice" || it.kind === "Key player" ? "What did " + it.label + " say?" : it.kind === "Mayor" ? it.label : (/mayor/i.test(input.value) ? "Mayor of " : "Who won ") + it.label.replace(/^City of /, "")); });
+    sug.querySelectorAll("li").forEach((li) => li.onclick = () => { const it = top[+li.dataset.i]; if (it.ask) { send(it.ask); return; } send(it.kind === "Voice" || it.kind === "Key player" ? "What did " + it.label + " say?" : it.kind === "Mayor" ? it.label : (/mayor/i.test(input.value) ? "Mayor of " : "Who won ") + it.label.replace(/^City of /, "")); });
   });
   wrap.querySelector(".ask-x").onclick = () => { thread.hidden = true; msgs.innerHTML = ""; };
   document.addEventListener("keydown", (e) => { if (e.key === "/" && document.activeElement !== input && !/input|textarea/i.test(document.activeElement.tagName)) { e.preventDefault(); input.focus(); } if (e.key === "Escape") sug.hidden = true; });
@@ -184,10 +187,11 @@
   setInterval(() => {
     if (busy()) { input.placeholder = BASE; return; }
     if (wait > 0) { wait--; return; }
-    const s = EX[i];
+    const L = window.ASK_EXAMPLES || EX; if (i >= L.length) i = 0;
+    const s = L[i];
     j += dir;
     input.placeholder = s.slice(0, j) + (j % 2 ? "▍" : "");
     if (dir === 1 && j >= s.length) { input.placeholder = s; dir = -1; wait = 28; }       // hold the full question ~2.2s
-    else if (dir === -1 && j <= 0) { dir = 1; i = (i + 1) % EX.length; wait = 6; }         // short pause, next example
+    else if (dir === -1 && j <= 0) { dir = 1; i = (i + 1) % (window.ASK_EXAMPLES || EX).length; wait = 6; }         // short pause, next example
   }, 75);
 })();
