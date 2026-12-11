@@ -218,11 +218,10 @@
     .ed-brief em{font-style:normal;color:#c8102e;font-weight:600}.ed-brief .ed-mu{color:#666}
     .ed-head .ed-byline{display:flex;align-items:center;gap:10px;margin:14px 0 18px}
     .ed-b-tv{display:flex;flex-wrap:wrap;gap:8px 22px}
-    .ed-tv{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
-    .ed-tv .ed-sq{display:block;width:32px;height:32px;flex:none;border-radius:7px;overflow:hidden;background:#eee;border:1px solid #dedede;box-sizing:border-box}
-    .ed-tv .ed-sq img{margin:-1px}
-    .ed-tv .ed-sq img{display:block;width:32px;height:32px;transform:scale(1.45);filter:grayscale(1)}
-    .ed-tv i{width:32px;height:32px;flex:none;border-radius:7px;object-fit:cover;object-position:top;filter:grayscale(1);background:#eee;display:inline-grid;place-items:center;font:700 11px "DM Sans",sans-serif;font-style:normal;color:#555}
+    .ed-tv{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+    .ed-tv .ed-sq{display:block;width:44px;height:44px;flex:none;border-radius:9px;overflow:hidden;background:#eee;border:1px solid #dedede;box-sizing:border-box}
+    .ed-tv .ed-sq img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:grayscale(1)}
+    .ed-tv i{width:44px;height:44px;flex:none;border-radius:9px;box-sizing:border-box;border:1px solid #dedede;background:#eee;display:inline-grid;place-items:center;font:700 13px "DM Sans",sans-serif;font-style:normal;color:#555}
     .bf-brief .pnt-counts,.bf-brief .pnt-today{display:none!important}
     @media (max-width:620px){.ed-head .ed-title{font-size:29px}.ed-lede{font-size:17px}.ed-brief li{grid-template-columns:1fr;gap:3px}}
     .greet{margin:0;padding:12px 0 0;border:0;border-top:1px solid var(--fg);font:italic 400 17px/1.4 "DM Sans",sans-serif;color:var(--fg);min-height:1.4em}
@@ -980,7 +979,7 @@
       const all = Object.entries(tally).map(([j, s]) => ({ j, n: s.size })).sort((a, b) => b.n - a.n || (S.J[a.j]?.n || "").localeCompare(S.J[b.j]?.n || ""));
       document.querySelectorAll(".ed-b-tv").forEach((box) => {
         const pl = box.dataset.g === "player", list = all.filter((t) => (S.J[t.j]?.group === "player") === pl).slice(0, 3);
-        box.innerHTML = list.length ? list.map((t) => { const p = S.J[t.j] || {}; return `<span class="ed-tv">${p.img ? `<b class="ed-sq"><img src="${esc(p.img)}" alt="" width="32" height="32" loading="lazy"></b>` : `<i>${esc(tini(p.n))}</i>`}<button type="button" class="pnt-go" data-j="${esc(t.j)}">${esc(p.n || t.j)}</button> <em title="${pl ? "articles about them" : "pieces"}">${t.n}</em></span>`; }).join("") : '<span class="ed-mu">None yet.</span>';
+        box.innerHTML = list.length ? list.map((t) => { const p = S.J[t.j] || {}; return `<span class="ed-tv">${p.img ? `<b class="ed-sq"><img src="${esc(p.img)}" alt="" width="44" height="44" loading="lazy"></b>` : `<i>${esc(tini(p.n))}</i>`}<button type="button" class="pnt-go" data-j="${esc(t.j)}">${esc(p.n || t.j)}</button> <em title="${pl ? "articles about them" : "pieces"}">${t.n}</em></span>`; }).join("") : '<span class="ed-mu">None yet.</span>';
         box.querySelectorAll("img").forEach((im) => { im.onerror = () => { const i = document.createElement("i"); const w = im.parentNode; i.textContent = tini(w.nextElementSibling.textContent); w.replaceWith(i); }; });
       });
     }
