@@ -356,11 +356,21 @@
     .hl { background: #fff; padding: 18px 20px 6px; }
     .hl-hd { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 8px; }
     .hl h2 { margin: 0; font: 700 13px/1.25 "DM Sans", system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
-    .hl-hd a { flex: none; color: #555; font-size: 14px; text-decoration: none; } .hl-hd a:hover { text-decoration: underline; }
-    .hl ul { list-style: none; margin: 0; padding: 0; }
-    .hl li { position: relative; padding: 9px 0 9px 22px; font-size: 15px; line-height: 1.35; }
-    .hl li::before { content: ""; position: absolute; left: 2px; top: 16px; width: 6px; height: 6px; background: #111; }
-    .hl li a { color: inherit; text-decoration: none; } .hl li a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .hl-hd a { flex: none; color: #555; font-size: 13px; text-decoration: none; } .hl-hd a:hover { text-decoration: underline; }
+    .hl-cols { display: flex; justify-content: space-between; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: #777; padding: 6px 0 5px; border-bottom: 1px solid #bbb; }
+    .hl-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; padding: 10px 0; border-bottom: 1px solid #d6d6d6; color: inherit; text-decoration: none; }
+    .hl-row:last-child { border-bottom: 1.5px solid #222; }
+    .hl-row:hover .hl-h { text-decoration: underline; text-underline-offset: 3px; }
+    .hl-h { font: 600 14px/1.25 "Cooper Hewitt", "DM Sans", sans-serif; max-height: 2.5em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .hl-meta { grid-column: 1; display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+    .hl-sq { width: 30px; height: 30px; display: block; overflow: hidden; }
+    .hl-sq img { width: 100%; height: 100%; object-fit: cover; object-position: center top; filter: grayscale(1); display: block; }
+    .hl-pill { font-size: 10px; letter-spacing: .06em; text-transform: uppercase; padding: 3px 6px; border-radius: 3px; margin-left: 3px; white-space: nowrap; }
+    .hl-num { grid-column: 2; grid-row: 1; text-align: right; white-space: nowrap; }
+    .hl-num b { font: 500 19px/1 "DM Sans", sans-serif; } .hl-num small { font-size: 11px; margin-left: 3px; }
+    .hl-num em { display: block; font-style: normal; font-size: 10.5px; color: #777; margin-top: 3px; }
+    .hl-trending { background: #f2d4d4; color: #8f1d1d; } .hl-emerging { background: #d3e1ee; color: #2c5d88; }
+    .hl-developing { background: #e4e4e4; color: #555; } .hl-cooling { background: #eeeae0; color: #7a6a45; }
     @media (max-width: 1239px) { .side-top { display: none; } }
     @media (min-width: 1240px) {
       main.wrap { position: relative; }
@@ -371,8 +381,7 @@
       .vw { max-width: none; margin: 0; gap: 8px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
       .vw a { min-height: 160px; padding: 10px 10px 12px; gap: 12px; background: #fff; }
       .vw h3 { font-size: 14px; line-height: 1.12; }
-      .hl { padding: 14px 16px 4px; } .hl li { font-size: 13px; line-height: 1.32; padding: 5px 0 5px 16px; } .hl li::before { top: 11px; width: 5px; height: 5px; }
-      .hl li a { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+      .hl { padding: 14px 16px 6px; }
       .vw .vw-by { gap: 7px; }
       .vw .vw-ph { width: 64px; height: 64px; }
       .vw .vw-by { flex-direction: column; align-items: flex-start; gap: 6px; }
@@ -702,18 +711,39 @@
       document.getElementById("metros").insertAdjacentHTML("afterbegin", `<span class="mt-lbl">Metros</span>`);
     })();
 
-    // "News events we are following": the newest editor-written story from each tracker, newest first
+    // "News events we are following": a ledger of the newest editor-written story from each tracker, newest first.
+    // Each row gets a status worked out from its reports: Trending (2+ today or 4+ in three days), Emerging (first
+    // report in the last two days), Cooling (nothing in three days), otherwise Developing.
     (() => {
-      const lead = (st) => { const r = newest(st); return r ? WHEN(r.t || r.d) : 0; };
+      const T = (r) => WHEN(r.t || r.d), H = 3600e3, NOW = Date.now();
+      const lead = (st) => { const r = newest(st); return r ? T(r) : 0; };
+      const STAT = { trending: "Trending", emerging: "Emerging", developing: "Developing", cooling: "Cooling" };
+      const status = (rs) => {
+        const ts = rs.map(T), last = Math.max(...ts), first = Math.min(...ts);
+        const n24 = ts.filter((x) => NOW - x < 24 * H).length, n72 = ts.filter((x) => NOW - x < 72 * H).length;
+        const k = NOW - last > 72 * H ? "cooling" : NOW - first < 48 * H ? "emerging" : n24 >= 2 || n72 >= 4 ? "trending" : "developing";
+        return { k, n24, n: rs.length };
+      };
+      const faces = (t, rs) => {
+        const c = {}; rs.forEach((r) => (r.who || []).forEach((w) => (c[w] = (c[w] || 0) + 1)));
+        return Object.entries(c).sort((a, b) => b[1] - a[1]).map(([k]) => (t.people || []).find((p) => p.k === k)).filter((p) => p && p.img).slice(0, 2);
+      };
       const items = D.trackers.map((t) => {
-        const pool = t.stories.filter((x) => x.cat !== "Latest");
+        const pool = t.stories.filter((x) => x.cat !== "Latest" && x.rs && x.rs.length);
         const st = pool.slice().sort((a, b) => lead(b) - lead(a))[0];
         return st ? { t, st, at: lead(st) } : null;
-      }).filter(Boolean).sort((a, b) => b.at - a.at).filter((x, i, all) => all.findIndex((y) => y.st.h === x.st.h) === i).slice(0, 10);
+      }).filter(Boolean).sort((a, b) => b.at - a.at).filter((x, i, all) => all.findIndex((y) => y.st.h === x.st.h) === i).slice(0, 7);
       if (!items.length) return;
       document.getElementById("sideTop").innerHTML =
-        `<div class="hl"><div class="hl-hd"><h2>News Events We Are Following</h2><a href="news-tracker.html">See all</a></div><ul>` +
-        items.map(({ t, st }) => `<li><a href="${esc(st.url || t.url)}">${esc(st.h)}</a></li>`).join("") + `</ul></div>`;
+        `<div class="hl"><div class="hl-hd"><h2>News Events We Are Following</h2><a href="news-tracker.html">See all</a></div>` +
+        `<div class="hl-cols"><span>Story</span><span>Reports</span></div>` +
+        items.map(({ t, st }) => {
+          const s = status(st.rs);
+          return `<a class="hl-row" href="${esc(st.url || t.url)}"><span class="hl-h">${esc(st.h)}</span>` +
+            `<span class="hl-num"><b>${s.n}</b><small>${s.n === 1 ? "report" : "reports"}</small>${s.n24 ? `<em>+${s.n24} today</em>` : ""}</span>` +
+            `<span class="hl-meta">${faces(t, st.rs).map((p) => `<span class="hl-sq hl-${s.k}"><img src="${esc(p.img)}" alt="" loading="lazy"></span>`).join("")}` +
+            `<span class="hl-pill hl-${s.k}">${STAT[s.k]}</span></span></a>`;
+        }).join("") + `</div>`;
     })();
 
     // the two view cards: each tracker's newest story (a pinned story first)
