@@ -402,6 +402,11 @@
     /* ---------- Explorer: takes the whole page (filters | map | inspector) ---------- */
     body.bx-on .bf-brief { display: none !important; }
     body.bx-on .bf-x { margin: 0; padding: 0; border: 0; }
+    /* inline network under the headline (desktop) */
+    .bf-x.bx-inline { margin: 24px auto 34px; max-width: 1440px; border: 1px solid #e4e4e2; border-radius: 12px; overflow: hidden; padding: 0; }
+    .bx-inline .bx { min-height: 0; height: 760px; border-top: 0; }
+    .bx-inline .bx-insp { overflow: auto; } .bx-inline .bx-back { display: none; }
+    body:not(.bx-on) .bx-inline ~ * .bf-teaser, body:not(.bx-on):has(.bx-inline) .bf-teaser { display: none; }
     .bx { display: grid; grid-template-columns: 240px minmax(0, 1fr) 340px; min-height: calc(100vh - 64px); border-top: 1px solid #e4e4e2; }
     .bx-rail { border-right: 1px solid #e4e4e2; padding: 16px; display: grid; align-content: start; gap: 18px; }
     .bx-back { all: unset; cursor: pointer; font-size: 13px; font-weight: 700; color: var(--muted, #6b6b6b); }
@@ -732,7 +737,7 @@
 
     // "Faces & logos" view (?view=faces): outlets drawn as their logos, voices' and key players' pieces as their photos
     const VIEWQ = new URLSearchParams(location.search).get("view");
-    const FACES = VIEWQ === "faces" || (VIEWQ !== "dots" && location.hash === "#explore");
+    const FACES = VIEWQ !== "dots"; // faces & logos by default: the network shows inline under the headline
     const LOGOS = new Set(["702", "acdp", "afp", "aic", "aj", "aljazeera", "amm", "anc", "ap", "apc", "asa", "atm", "bbc", "beeld", "biznews", "blackpen", "bloomberg", "bloombergopinion", "bosa", "brenthurst", "briefly", "businessday-black", "businessday", "businesstech", "capetalk", "capetimes", "citizen", "cliffcentral", "cnbcafrica", "da", "dailydispatch", "dailymaverick", "dailysun", "derspiegel", "dw", "eff", "elpais", "enca", "ewn", "faz", "ffp", "financialtimes", "france24", "frankdialogue", "good", "hustlerscorner", "ifp", "ilpost", "ilsole24ore", "infobae", "insidepolitics", "iol", "ipsos", "jacarandafm", "kingdavidstudio", "konradadenauerstiftung", "lesechos", "mailguardian", "markdata", "mercury", "mk", "morningshot", "ncc", "netwerk24", "news24", "newsnote", "newsweek", "newzroomafrika", "nfp", "nos", "pa", "pac", "palatablepolitics", "podcastandchill", "power987", "powerpod", "rapport", "reformatorischdagblad", "reuters", "rfi", "rise", "rivoniacircle", "rossiyskayagazeta", "sabcnews", "sabi", "sacp", "semafor", "smwx", "sowetan", "stateofthenation", "sundaytimes", "sundayworld", "theafricareport", "thecommonsense", "theeconomist", "thenational", "thenewyorktimes-wordmark", "thesouthafrican", "thewashingtonpost", "threebeanies", "timeslive", "uat", "udm", "witness", "youm7"]);
     const logoOf = (name) => { const k = String(name).toLowerCase().replace(/^the\s+/, "").replace(/\.(co\.za|com|org\.za|org)$/, "").replace(/[^a-z0-9]/g, ""); return LOGOS.has(k) ? k : LOGOS.has(k.replace(/news$/, "")) ? k.replace(/news$/, "") : null; };
     const size = FACES
@@ -1187,6 +1192,7 @@
     }
     const leadStory = () => d3.greatest(S.stories, (s) => [s.kids.filter((c) => c.day === S.cur).length, s.total].join("").padStart(12, "0"));
     // switch the page to the Explorer, and back
+    function INLINE() { return matchMedia("(min-width: 1001px)").matches; }
     function enter() {
       if (!FACES && !VIEWQ) { location.href = location.pathname + "?view=faces#explore"; return; }
       document.body.classList.add("bx-on");
@@ -1199,7 +1205,7 @@
     }
     function leave() {
       document.body.classList.remove("bx-on");
-      $(".bf-x").classList.add("bf-lock");
+      if (!INLINE()) $(".bf-x").classList.add("bf-lock");
       $(".bf-cols").before($("#ed-ask"));
       if ($("#ed-ask-in").dataset.ph) $("#ed-ask-in").placeholder = $("#ed-ask-in").dataset.ph;
       if (location.hash === "#explore") history.pushState(null, "", location.pathname + location.search);
@@ -1467,13 +1473,18 @@
       draw(); legend(); controls(); storyList();
       { const ed = D.edition || {}; $(".bx-upd").textContent = ed.time ? `Updated ${ed.time} SAST` : ""; }
       if (location.hash === "#explore") setTimeout(() => unlock(), 300);
+      else if (INLINE()) {
+        // the whole network, right under "Updated …": the Explorer shown in the page
+        const x = $(".bf-x"), hd = $("header.ed-head"); hd.after(x); x.classList.remove("bf-lock"); x.classList.add("bx-inline");
+        if (!S.focus) inspect(d3.greatest(S.stories, (s) => s.kids.filter((c) => c.day === S.cur).length * 1e4 + s.total));
+      }
       document.querySelectorAll(".pnt-view a").forEach((a) => { if ((a.dataset.v === "faces") === FACES) a.setAttribute("aria-current", "true"); });
       if (FACES) {
         // open zoomed in on the story with the newest piece, so faces and logos can be read
         const newest = d3.greatest(S.stories, (st) => d3.max(st.kids, (c) => c.d + (c.type === "piece" ? "1" : "0")));
         const vb = svg.attr("viewBox").split(" ").map(Number), k = PHONE.matches ? 2.6 : 2;
         const toStory = () => d3.zoomIdentity.translate(vb[0] + vb[2] / 2 - k * newest.x, vb[1] + vb[3] / 2 - k * newest.y).scale(k);
-        const whole0 = location.hash === "#explore"; // the Explorer opens on the whole map
+        const whole0 = location.hash === "#explore" || INLINE(); // the Explorer, and the network under the headline, open on the whole map
         if (!whole0) svg.call(zoom.transform, toStory());
         const btn = document.createElement("button"); btn.type = "button"; btn.className = "pnt-whole"; btn.textContent = "Show the whole map";
         if (whole0) { btn.dataset.on = "1"; btn.textContent = "Zoom in on the latest story"; }
