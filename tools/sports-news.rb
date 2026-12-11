@@ -84,6 +84,7 @@ PEOPLE = [
   { "k" => "derbyshire", "n" => "Cristian Derbyshire", "club" => "ORL", "role" => "Defender", "img" => "assets/sports/players/derbyshire.jpg", "re" => /\bDerbyshire\b/ },
   { "k" => "msendami", "n" => "Daniel Msendami", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/msendami.jpg", "re" => /\bMsendami\b/ },
   { "k" => "dansin", "n" => "Cemran Dansin", "club" => "ORL", "role" => "Midfielder", "img" => "assets/sports/players/dansin.jpg", "re" => /\bDansin\b/ },
+  { "k" => "ngwato", "n" => "Bohlale Ngwato", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/ngwato.jpg", "re" => /\bNgwato\b/ },
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },
