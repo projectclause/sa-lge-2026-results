@@ -131,12 +131,15 @@
     @media (max-width: 720px) { .nt { transition: height .25s ease, opacity .2s ease, margin .25s ease; } .nt.nt-hide { height: 0; opacity: 0; margin-bottom: -8px; pointer-events: none; overflow: hidden; } }
     @media (min-width: 721px) { .ask { display: none !important; } body.has-ask { padding-bottom: 0; } }
     @media (max-width: 1180px) { .mh-nav { gap: 14px; font-size: 13.5px; } }
-    /* Live bar on Beta: 7pt, all on one line (phone and desktop) */
-    main.wrap > .live, main.wrap > .live .live-b, main.wrap > .live .live-c { font-size: 7pt; }
-    main.wrap > .live { flex-wrap: nowrap; gap: 6px; white-space: nowrap; }
-    main.wrap > .live .live-b { padding: 2px 5px; letter-spacing: .05em; }
-    main.wrap > .live .live-c { flex-basis: auto; }
-    main.wrap > .live .live-c .live-dot { display: inline; }
+    /* Live bar on Beta: inside the first story card, 7pt, all on one line (phone and desktop) */
+    .card > .live { margin: 0; padding: 14px 18px 0; }
+    /* today's date where the live line used to sit, above the story column */
+    .today-d { margin: 18px 0 14px; font: 600 13px/1.2 "DM Sans", system-ui, sans-serif; letter-spacing: .02em; color: #111; }
+    .card > .live, .card > .live .live-b, .card > .live .live-c { font-size: 7pt; }
+    .card > .live { flex-wrap: nowrap; gap: 6px; white-space: nowrap; }
+    .card > .live .live-b { padding: 2px 5px; letter-spacing: .05em; }
+    .card > .live .live-c { flex-basis: auto; }
+    .card > .live .live-c .live-dot { display: inline; }
     @media (max-width: 700px) {
       .metros { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 10px 16px; background: #ececec; border-bottom: 1px solid var(--rule); scroll-snap-type: x proximity; }
       .metros::-webkit-scrollbar { display: none; }
@@ -375,7 +378,7 @@
     @media (min-width: 1240px) {
       main.wrap { position: relative; }
       /* the story column moves 60px left to make room; the side section follows it, 16px from the column */
-      #cols, main.wrap > .live { position: relative; left: -60px; }
+      #cols, main.wrap > .today-d { position: relative; left: -60px; }
       .side { position: absolute; left: calc(50% + 340px - 60px + 16px); width: min(300px, calc(50vw - 340px + 60px - 16px - 40px)); }
       .side-top { display: block; margin-bottom: 16px; } .side-top:empty { min-height: 520px; }
       .vw { max-width: none; margin: 0; gap: 8px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
@@ -403,7 +406,7 @@
     /* desktop: one centred reading column, like a long-form article, one story card under the next */
     @media (min-width: 701px) {
       #cols { grid-template-columns: 1fr; max-width: 680px; margin: 0 auto; gap: 28px; }
-      main.wrap > .live { max-width: 680px; margin-left: auto; margin-right: auto; }
+      main.wrap > .today-d { max-width: 680px; margin-left: auto; margin-right: auto; }
     }
     @media (max-width: 1000px) { .cols { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; } .col > p { min-height: 0; } }
     /* Phone: ☰ Sections menu, the same list as every other page */
@@ -466,6 +469,7 @@
     (function () { const h = document.querySelector(".mh"); const set = () => document.documentElement.style.setProperty("--mhh", (h ? Math.round(h.getBoundingClientRect().height) : 0) + "px"); set(); addEventListener("resize", set); addEventListener("load", set); })();
   </script>
   <main class="wrap">
+    <p class="today-d" id="todayD"></p>
     <p class="live" data-files="data/presidency.json,data/gnu.json,data/issues/us-sa.json,data/issues/mbalula-ndz.json,data/mayors-tracker.json,data/sa-wef.json"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p>
     <aside class="side" id="side"><div class="side-top" id="sideTop"></div><div class="vw" id="views"></div></aside>
     <div class="grid" id="cols"><p class="meta">Loading…</p></div>
@@ -770,6 +774,9 @@
       }).join("");
     })();
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
+    // today's date (South African time) sits above the column; the LIVE line always sits at the top of the first card
+    document.getElementById("todayD").textContent = new Intl.DateTimeFormat("en-ZA", { timeZone: "Africa/Johannesburg", weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date());
+    { const lv = document.querySelector("main.wrap > .live"), c1 = cols.querySelector(".card"); if (lv && c1) c1.prepend(lv); }
 
     // phone circles: open the person, outlet or card right here on the page instead of leaving it
     const SP = document.getElementById("secsPrev");
