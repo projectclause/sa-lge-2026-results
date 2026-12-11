@@ -381,6 +381,8 @@
     .hl-trending { background: #f2d4d4; color: #8f1d1d; } .hl-emerging { background: #d3e1ee; color: #2c5d88; }
     .hl-developing { background: #e4e4e4; color: #555; } .hl-cooling { background: #eeeae0; color: #7a6a45; }
     @media (max-width: 1239px) { .side-top { display: none; } }
+    /* desktop: 28px of space between the Metros strip and the columns below it */
+    @media (min-width: 701px) { main.wrap { padding-top: 28px; } }
     /* "Coming up" timeline: left of the story column on wide screens only */
     .upc { display: none; }
     @media (min-width: 1360px) {
