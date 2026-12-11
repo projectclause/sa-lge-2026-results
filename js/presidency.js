@@ -56,6 +56,19 @@ const OLOGO_PR = {"702": "702", "The Guardian": "guardian", "Guardian": "guardia
       }
       return (s !== "intl" ? vgroup("Voices · South Africa", sa) : "") + (s !== "sa" ? vgroup("Voices · International", intl) : "");
     };
+    // ?story=<id> (from Beta's News Events links): open that story once, scroll to it and flash it
+    let jumped = false;
+    function jumpToStory() {
+      const want = new URLSearchParams(location.search).get("story"); if (!want || jumped) return;
+      const el = [...document.querySelectorAll("[data-st]")].find((x) => x.dataset.st === want); if (!el) return;
+      jumped = true; if (el.tagName === "DETAILS") el.open = true;
+      const go = () => scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + scrollY - 90) });
+      [500, 1200, 2200].forEach((ms) => setTimeout(() => { if (Math.abs(el.getBoundingClientRect().top - 90) > 40 && !userMoved) go(); }, ms)); // photos above it load late and push it down
+      let userMoved = false; ["wheel", "touchstart", "keydown"].forEach((ev) => addEventListener(ev, () => (userMoved = true), { once: true, passive: true }));
+      requestAnimationFrame(() => { go();
+        el.style.transition = "box-shadow .4s, background-color .4s"; el.style.boxShadow = "0 0 0 3px #8cc4e4"; el.style.backgroundColor = "rgba(140,196,228,.12)";
+        setTimeout(() => { el.style.boxShadow = ""; el.style.backgroundColor = ""; }, 2200); });
+    }
     function render() {
       const s = scopeOf();
       document.querySelectorAll(".pr-scope a").forEach((a) => (a.dataset.s === s ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
@@ -76,7 +89,7 @@ const OLOGO_PR = {"702": "702", "The Guardian": "guardian", "Guardian": "guardia
           <h1 class="pl-date">${D.page ? esc(D.page.title) : "The Presidency"}<span class="pl-infow"><button type="button" class="pl-info" aria-expanded="false" aria-controls="pr-infopop" aria-label="About this tracker">i</button><span class="pl-infopop" id="pr-infopop" role="note" hidden>${D.page ? esc(D.page.info) : `Preamble’s Presidency Tracker gathers reporting on President Cyril Ramaphosa, Deputy President Paul Mashatile and the Minister in the Presidency, Khumbudzo Ntshavheni, from established news outlets in South Africa and around the world. It groups reports on the same event into one story, writes a short summary, and links back to every original article. Headlines are each outlet’s own. None of these journalists write for Preamble, and this is not an official Presidency page.`}</span></span></h1>
           <p class="pl-asof">Updated ${longDay(D.updated)} · ${reps.length} reports from ${outlets.length} outlets</p>
         </header>
-        ${lead ? `<article class="pr-lead">
+        ${lead ? `<article class="pr-lead" data-st="${esc(lead.id)}">
           <p class="pl-cat">${esc(lead.cat)} <span>updated ${day(updated(lead))}</span></p>
           <h2>${esc(lead.h)}</h2>
           <p class="pl-dek">${esc(lead.dek)}</p>
@@ -86,9 +99,10 @@ const OLOGO_PR = {"702": "702", "The Guardian": "guardian", "Guardian": "guardia
           <h3 class="pl-sh pr-sh">Coverage</h3>${cov(lead.rs, 3)}
         </article>` : `${people}${former}<p class="po-note">No reports in this view yet.</p>`}
         ${voices(s)}
-        ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs, 3)}</details>`).join("")}</section>` : ""}
+        ${rest.length ? `<section class="pl-sec"><h3 class="pl-sh">More stories</h3>${rest.map((st) => `<details class="pr-story" data-st="${esc(st.id)}"><summary><span class="pl-cat">${esc(st.cat)} <span>updated ${day(updated(st))} · ${st.rs.length} ${st.rs.length === 1 ? "report" : "reports"}</span></span><b>${esc(st.h)}</b><span class="pr-dek">${esc(st.dek)}</span></summary>${brief(st)}${cov(st.rs, 3)}</details>`).join("")}</section>` : ""}
         <section class="pl-sec"><h3 class="pl-sh">All reports <span class="pl-covn">${reps.length}, newest first</span></h3>${cov(reps, 3)}</section>`;
       lockYouTube();
+      jumpToStory();
     }
     // YouTube TV (GNU): from place page.ytLockFrom on, the cards are blurred behind a subscribe prompt, as on the Coalitions Tracker
     const subscribed = () => { try { return !!((window.PRE && PRE.me().email) || localStorage.getItem("pre-signed") === "1"); } catch (e) { return false; } };

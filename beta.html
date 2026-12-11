@@ -780,6 +780,15 @@
         return st ? { t, st, at: lead(st) } : null;
       }).filter(Boolean).sort((a, b) => b.at - a.at).filter((x, i, all) => all.findIndex((y) => y.st.h === x.st.h) === i).slice(0, 7);
       if (!items.length) return;
+      // each row opens its own story: a mayor's story lands on that mayor's city page, a coalitions story on its own page,
+      // any other story on its tracker with ?story=<id> so the page opens and scrolls to it
+      const CITY = { jhb: "mayors-johannesburg.html", cpt: "mayors-cape-town.html", tsh: "mayors-tshwane.html", eth: "mayors-ethekwini.html", nma: "mayors-nelson-mandela-bay.html" };
+      const storyHref = (t, st) => {
+        if (t.city) return t.url;
+        if (t.k === "mayors" && CITY[st.id]) return CITY[st.id];
+        if (st.url && st.url !== t.url) return st.url;
+        return st.id ? `${t.url}?story=${encodeURIComponent(st.id)}` : t.url;
+      };
       // "Coming up": the dates the trackers watch, plus dated events we don't track yet (data/calendar.json), as one timeline
       (async () => {
         const box = document.getElementById("upc"); if (!box) return;
@@ -802,7 +811,7 @@
         `<div class="hl-cols"><span>Story</span><span>Reports</span></div>` +
         items.map(({ t, st }) => {
           const s = status(st.rs);
-          return `<a class="hl-row" href="${esc(st.url || t.url)}"><span class="hl-h">${esc(st.h)}</span>` +
+          return `<a class="hl-row" href="${esc(storyHref(t, st))}"><span class="hl-h">${esc(st.h)}</span>` +
             `<span class="hl-num"><b>${s.n}</b><small>${s.n === 1 ? "report" : "reports"}</small>${s.n24 ? `<em>+${s.n24} today</em>` : ""}</span>` +
             `<span class="hl-meta">${faces(t, st.rs).map((p) => `<span class="hl-sq hl-${s.k}"><img src="${esc(p.img)}" alt="" loading="lazy"></span>`).join("")}` +
             `<span class="hl-pill hl-${s.k}">${STAT[s.k]}</span></span></a>`;

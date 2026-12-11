@@ -41,6 +41,19 @@ const OLOGO_MT = {"702": "702", "The Guardian": "guardian", "Guardian": "guardia
       const V = D.voices || [], sa = V.filter((v) => v.scope !== "International"), intl = V.filter((v) => v.scope === "International");
       return (s !== "intl" ? vgroup("Voices · South Africa", sa) : "") + (s !== "sa" ? vgroup("Voices · International", intl) : "");
     };
+    // ?story=<id> (from Beta's News Events links): open that story once, scroll to it and flash it
+    let jumped = false;
+    function jumpToStory() {
+      const want = new URLSearchParams(location.search).get("story"); if (!want || jumped) return;
+      const el = [...document.querySelectorAll("[data-st]")].find((x) => x.dataset.st === want); if (!el) return;
+      jumped = true; if (el.tagName === "DETAILS") el.open = true;
+      const go = () => scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + scrollY - 90) });
+      [500, 1200, 2200].forEach((ms) => setTimeout(() => { if (Math.abs(el.getBoundingClientRect().top - 90) > 40 && !userMoved) go(); }, ms)); // photos above it load late and push it down
+      let userMoved = false; ["wheel", "touchstart", "keydown"].forEach((ev) => addEventListener(ev, () => (userMoved = true), { once: true, passive: true }));
+      requestAnimationFrame(() => { go();
+        el.style.transition = "box-shadow .4s, background-color .4s"; el.style.boxShadow = "0 0 0 3px #8cc4e4"; el.style.backgroundColor = "rgba(140,196,228,.12)";
+        setTimeout(() => { el.style.boxShadow = ""; el.style.backgroundColor = ""; }, 2200); });
+    }
     function render() {
       const s = scopeOf();
       const reps = D.reports.filter((r) => keep(r, s)).sort((a, b) => b.d.localeCompare(a.d));
@@ -80,6 +93,7 @@ const OLOGO_MT = {"702": "702", "The Guardian": "guardian", "Guardian": "guardia
 
     }
     render();
+    jumpToStory();
     addEventListener("hashchange", render);
     // the strip under the menu: each metro mayor's face (square, as on the Madlanga page) and name; a tap opens the
     // city's page (its mayoral committee) where there is one, and otherwise jumps to that metro's story and opens it
