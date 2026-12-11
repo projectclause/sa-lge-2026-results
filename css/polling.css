@@ -1,5 +1,5 @@
 /* Polling page: centred reading column, dot strips of final polls against the result, and poll tables */
-.pl-page { max-width: 760px; margin-left: auto; margin-right: auto; }
+.pl-page { max-width: 720px; margin-left: auto; margin-right: auto; }
 .po-dek { margin: 6px 0 22px; font-size: 18px; line-height: 1.45; color: var(--ink2); }
 .po-sec { padding: 22px 0 26px; border-top: 1px solid var(--rule); }
 .po-sec h2 { margin: 0 0 6px; font-size: 24px; line-height: 1.2; }

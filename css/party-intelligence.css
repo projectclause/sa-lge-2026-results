@@ -78,7 +78,7 @@
 
 /* ---- Editorial design: a centred newspaper column (serif headlines and body, Franklin-style labels) ---- */
 .pi-wrap { --serif: "Source Serif 4", Georgia, "Times New Roman", serif; --sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
-  max-width: 920px; margin: 0 auto; padding: 28px 20px 140px; font-family: var(--serif); color: #121212; background: #fff; }
+  max-width: 720px; margin: 0 auto; padding: 28px 16px 140px; font-family: var(--serif); color: #121212; background: #fff; }
 .pi-root > * { margin-left: auto; margin-right: auto; }
 .pi-root > .pi-k, .pi-root > .pi-h1, .pi-root > .pi-dek, .pi-root > .pi-byline { max-width: 700px; text-align: center; }
 .pi-k { font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #121212; margin: 8px auto 14px; }
