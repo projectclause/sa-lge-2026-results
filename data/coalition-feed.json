@@ -1138,9 +1138,29 @@
       "img": "assets/mayors/ethekwini/thabani-nyawose.jpg",
       "group": "player",
       "org": "ANC"
+    },
+    "tbaloyi": {
+      "n": "Thabo Baloyi",
+      "o": "5FM",
+      "img": "assets/journalists/thabo-baloyi.jpg",
+      "role": "Host, Pap & Politics, 5FM",
+      "group": "voice",
+      "org": "5FM",
+      "beat": "analysis"
     }
   },
   "items": [
+    {
+      "j": "tbaloyi",
+      "d": "2026-11-26",
+      "kind": "Interview",
+      "place": "Johannesburg",
+      "h": "Coalition negotiations: what’s happening in Johannesburg, Tshwane and Ekurhuleni",
+      "s": "Three weeks after the elections, Baloyi and political analyst Tessa Dooms unpacked the shifting alliances in the three Gauteng metros and what unstable coalitions could mean for service delivery.",
+      "src": "5FM",
+      "url": "https://omny.fm/shows/5-breakfast/pap-and-politics-261126",
+      "id": "c-tbaloyi-1126"
+    },
     {
       "id": "mj-zunami",
       "j": "mighti",
@@ -5555,6 +5575,7 @@
         ]
       ],
       "items": [
+        "c-tbaloyi-1126",
         "s-idea",
         "a-gnu2",
         "s-shake",
@@ -5597,7 +5618,8 @@
         "macg": "Argues the coalition talks expose a basic crisis of trust in government.",
         "corder": "Discussed ANC talk of dropping the DA for ActionSA across the country.",
         "mashele": "On The Hustlers Corner SA, questioned the ANC’s coalition deals.",
-        "makin": "Discussed with Marius Roodt why a deal with MK and the EFF may suit the ANC."
+        "makin": "Discussed with Marius Roodt why a deal with MK and the EFF may suit the ANC.",
+        "tbaloyi": "On 5FM’s Pap & Politics, unpacked the Johannesburg, Tshwane and Ekurhuleni negotiations with analyst Tessa Dooms."
       },
       "coverage": [
         {
