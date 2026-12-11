@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261209n4">
+  <link rel="stylesheet" href="css/style.css?v=20261211bp">
   <style>
     /* Everything for the tracker is prefixed pnt- so it never clashes with the site's .wrap, header or .nt styles */
     .pnt-page {
@@ -220,7 +220,7 @@
     .ed-b-tv{display:flex;flex-wrap:wrap;gap:8px 22px}
     .ed-tv{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
     .ed-tv .ed-sq{display:block;width:44px;height:44px;flex:none;border-radius:9px;overflow:hidden;background:#eee;border:1px solid #dedede;box-sizing:border-box}
-    .ed-tv .ed-sq img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:grayscale(1)}
+    .ed-tv .ed-sq img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%;}
     .ed-tv i{width:44px;height:44px;flex:none;border-radius:9px;box-sizing:border-box;border:1px solid #dedede;background:#eee;display:inline-grid;place-items:center;font:700 13px "DM Sans",sans-serif;font-style:normal;color:#555}
     .bf-brief .pnt-counts,.bf-brief .pnt-today{display:none!important}
     @media (max-width:620px){.ed-head .ed-title{font-size:29px}.ed-lede{font-size:17px}.ed-brief li{grid-template-columns:1fr;gap:3px}}
@@ -263,7 +263,7 @@
     @keyframes fadein{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
     .pnt-trend{border-radius:0;border:0;border-top:1px solid var(--fg);box-shadow:none;background:var(--bg);padding:8px 10px 4px;width:260px}
     .pnt-trend h3{font:700 12px "DM Sans",sans-serif;color:var(--fg);letter-spacing:.08em}
-    .pnt-row{font:500 13px "DM Sans",sans-serif}.pnt-ph{filter:grayscale(1);border:0;background:var(--chip)}
+    .pnt-row{font:500 13px "DM Sans",sans-serif}.pnt-ph{border:0;background:var(--chip)}
     .pnt-bt{height:4px;background:var(--chip);border-radius:0}.pnt-bt i{background:var(--fg)!important;border-radius:0}
     .pnt-row.pnt-up .pnt-nm{color:var(--accent)}.pnt-row.pnt-up .pnt-ph{box-shadow:0 0 0 2px var(--accent)}
     .pnt-num{color:var(--fg);font-size:72px;font-weight:700}
@@ -355,7 +355,7 @@
     .pnt-plist { list-style: none; margin: 4px 0 8px; padding: 0; display: grid; gap: 6px; max-height: 220px; overflow: auto; }
     .pnt-plist a { font-weight: 400 !important; text-decoration: none; color: inherit; display: block; font-size: 13px; line-height: 1.35; }
     .pnt-plist a span { display: block; font-size: 11.5px; color: var(--muted, #6b6b6b); }
-    .pnt-pimg { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; filter: grayscale(1); vertical-align: middle; margin-right: 8px; }
+    .pnt-pimg { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; vertical-align: middle; margin-right: 8px }
     @media (max-width: 720px) { .pnt-tl li > span { flex-basis: 100%; } .pnt-glob { max-width: none; } }
     /* ---------- Briefing (top of the page) and Explorer (opens for subscribers) ---------- */
     .pnt-today { border-top: 0; padding-top: 4px; }
@@ -379,7 +379,7 @@
     .bf-pg { background: #e6eefb; color: #1f4fa0; border: 1px solid #9db8e8; }
     .bf-pn { background: #fdecee; color: #d0021b; border: 1px solid #f3b3bb; }
     .bf-fc { display: inline-flex; min-height: 22px; }
-    .bf-fc img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; object-position: top; border: 2px solid #fff; filter: grayscale(1); background: #eee; }
+    .bf-fc img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; object-position: top; border: 2px solid #fff; background: #eee }
     .bf-fc img + img { margin-left: -7px; }
     .bf-teaser { position: relative; margin: 26px 0 0; border: 1px solid #e4e4e2; border-radius: 12px; overflow: hidden; min-height: 280px; display: grid; }
     .bf-teaser img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55; }
@@ -450,7 +450,7 @@
     .bx-k { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
     .bx-ih { margin: 6px 0 8px; font-size: 21px; line-height: 1.22; }
     .bx-vh { display: flex; align-items: center; gap: 10px; }
-    .bx-vh img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; filter: grayscale(1); }
+    .bx-vh img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover }
     .bx-dek { margin: 0 0 14px; font-size: 14px; line-height: 1.5; color: #333; }
     .bx-kpi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 12px; }
     .bx-kpi div { background: #f6f5f2; border-radius: 8px; padding: 8px 10px; }

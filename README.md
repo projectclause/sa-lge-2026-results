@@ -17,6 +17,8 @@ Static site, no build step. Hosted on Netlify from this repository; every push t
   `coalition-feed.json`: to keep or correct something it added, copy it into the feed (same link or same story id) and
   the hand-written version wins. Extra searches and YouTube channels: `data/auto-sources.json`.
 - Results data: `data/`
+- Portraits: every person photo is black and white on a pale-to-sky-blue gradient. After adding photos, run
+  `python3 tools/blue-portraits.py assets/<folder>` (needs `pip install "rembg[cpu]" pillow scipy`); photos already done are skipped.
 - Sign-ups: `js/signup.js` (`SIGNUP_URL`) and `google-apps-script/signup.gs`
 
 ## Data
