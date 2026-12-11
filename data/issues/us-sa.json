@@ -971,6 +971,19 @@
     "meyer",
     "lamola"
    ]
+  },
+  {
+   "id": "u69",
+   "d": "2026-12-11",
+   "t": "2026-12-11T16:47:41Z",
+   "scope": "International",
+   "src": "Mining.com.au",
+   "h": "South Africa rejects US critical minerals deal mandate",
+   "url": "https://mining.com.au/south-africa-rejects-us-critical-minerals-deal-mandate/",
+   "who": [
+    "meyer",
+    "lamola"
+   ]
   }
  ],
  "stories": [
@@ -987,6 +1000,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u69",
     "u68",
     "u67",
     "u66",
@@ -1182,6 +1196,30 @@
   }
  ],
  "voices": [
+  {
+   "k": "jchen",
+   "n": "Jackson Chen",
+   "o": "Mining.com.au",
+   "role": "Mining writer, Mining.com.au",
+   "scope": "International",
+   "n7": 1,
+   "last": "2026-12-11T16:47:41Z",
+   "arts": [
+    {
+     "h": "South Africa rejects US critical minerals deal mandate",
+     "src": "Mining.com.au",
+     "t": "2026-12-11T16:47:41Z",
+     "url": "https://mining.com.au/south-africa-rejects-us-critical-minerals-deal-mandate/"
+    }
+   ],
+   "latest": {
+    "h": "South Africa rejects US critical minerals deal mandate",
+    "src": "Mining.com.au",
+    "t": "2026-12-11T16:47:41Z",
+    "url": "https://mining.com.au/south-africa-rejects-us-critical-minerals-deal-mandate/"
+   },
+   "img": "assets/journalists/jackson-chen.jpg"
+  },
   {
    "k": "parakozov",
    "n": "Sfundo Parakozov",
