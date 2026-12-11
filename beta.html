@@ -316,6 +316,11 @@
     .bars i { display: block; height: 10px; border-radius: 3px; } .bars em { font-style: normal; text-align: right; font-weight: 700; }
     @media (max-width: 1060px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } .intro .legend2 { margin-left: 0; } }
+    /* desktop: one centred reading column, like a long-form article, one story card under the next */
+    @media (min-width: 701px) {
+      #cols { grid-template-columns: 1fr; max-width: 680px; margin: 0 auto; gap: 28px; }
+      main.wrap > .live { max-width: 680px; margin-left: auto; margin-right: auto; }
+    }
     @media (max-width: 1000px) { .cols { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; } .col > p { min-height: 0; } }
     /* Phone: ☰ Sections menu, the same list as every other page */
     .secmenu { display: none; }
