@@ -943,6 +943,34 @@
    "who": [
     "trump"
    ]
+  },
+  {
+   "id": "u67",
+   "d": "2026-12-11",
+   "t": "2026-12-11T11:41:18Z",
+   "scope": "International",
+   "src": "Business Insider Africa",
+   "logo": "businessinsiderafrica",
+   "h": "South Africa disowns unauthorised $31 billion gas and minerals proposal to the US, says ambassador had no government mandate",
+   "url": "https://africa.businessinsider.com/local/markets/south-africa-disowns-unauthorised-dollar31-billion-gas-and-minerals-proposal-to-the/gqyntvp",
+   "who": [
+    "meyer",
+    "lamola"
+   ]
+  },
+  {
+   "id": "u68",
+   "d": "2026-12-11",
+   "t": "2026-12-11T11:23:31Z",
+   "scope": "South Africa",
+   "src": "Business Day",
+   "logo": "businessday",
+   "h": "Roelf Meyer’s minerals proposal to the US awaits Pretoria’s approval",
+   "url": "https://www.businessday.co.za/news/2026-12-11-roelf-meyers-minerals-proposal-to-the-us-awaits-pretorias-approval/",
+   "who": [
+    "meyer",
+    "lamola"
+   ]
   }
  ],
  "stories": [
@@ -959,6 +987,8 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u68",
+    "u67",
     "u66",
     "u65",
     "u64",
@@ -1152,6 +1182,106 @@
   }
  ],
  "voices": [
+  {
+   "k": "parakozov",
+   "n": "Sfundo Parakozov",
+   "o": "Reuters",
+   "role": "Journalist, Reuters",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-11T12:59:35Z",
+   "arts": [
+    {
+     "h": "South Africa says ambassador lacked mandate for reported US trade offer",
+     "src": "Reuters",
+     "t": "2026-12-11T12:59:35Z",
+     "url": "https://www.mining.com/web/south-africa-says-ambassador-lacked-mandate-for-reported-us-trade-offer/"
+    }
+   ],
+   "latest": {
+    "h": "South Africa says ambassador lacked mandate for reported US trade offer",
+    "src": "Reuters",
+    "t": "2026-12-11T12:59:35Z",
+    "url": "https://www.mining.com/web/south-africa-says-ambassador-lacked-mandate-for-reported-us-trade-offer/"
+   },
+   "logo": "reuters",
+   "img": "assets/journalists/sfundo-parakozov.jpg"
+  },
+  {
+   "k": "peyton",
+   "n": "Nellie Peyton",
+   "o": "Reuters",
+   "role": "Journalist, Reuters",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-11T12:59:35Z",
+   "arts": [
+    {
+     "h": "South Africa says ambassador lacked mandate for reported US trade offer",
+     "src": "Reuters",
+     "t": "2026-12-11T12:59:35Z",
+     "url": "https://www.mining.com/web/south-africa-says-ambassador-lacked-mandate-for-reported-us-trade-offer/"
+    }
+   ],
+   "latest": {
+    "h": "South Africa says ambassador lacked mandate for reported US trade offer",
+    "src": "Reuters",
+    "t": "2026-12-11T12:59:35Z",
+    "url": "https://www.mining.com/web/south-africa-says-ambassador-lacked-mandate-for-reported-us-trade-offer/"
+   },
+   "logo": "reuters",
+   "img": "assets/journalists/nellie-peyton.jpg"
+  },
+  {
+   "k": "maeko",
+   "n": "Thando Maeko",
+   "o": "Business Day",
+   "role": "Political correspondent, Business Day",
+   "scope": "South Africa",
+   "n7": 1,
+   "last": "2026-12-11T11:23:31Z",
+   "arts": [
+    {
+     "h": "Roelf Meyer’s minerals proposal to the US awaits Pretoria’s approval",
+     "src": "Business Day",
+     "t": "2026-12-11T11:23:31Z",
+     "url": "https://www.businessday.co.za/news/2026-12-11-roelf-meyers-minerals-proposal-to-the-us-awaits-pretorias-approval/"
+    }
+   ],
+   "latest": {
+    "h": "Roelf Meyer’s minerals proposal to the US awaits Pretoria’s approval",
+    "src": "Business Day",
+    "t": "2026-12-11T11:23:31Z",
+    "url": "https://www.businessday.co.za/news/2026-12-11-roelf-meyers-minerals-proposal-to-the-us-awaits-pretorias-approval/"
+   },
+   "logo": "businessday",
+   "img": "assets/journalists/thando-maeko.jpg"
+  },
+  {
+   "k": "ekanem",
+   "n": "Solomon Ekanem",
+   "o": "Business Insider Africa",
+   "role": "Journalist, Business Insider Africa",
+   "scope": "International",
+   "n7": 1,
+   "last": "2026-12-11T11:41:18Z",
+   "arts": [
+    {
+     "h": "South Africa disowns unauthorised $31 billion gas and minerals proposal to the US, says ambassador had no government mandate",
+     "src": "Business Insider Africa",
+     "t": "2026-12-11T11:41:18Z",
+     "url": "https://africa.businessinsider.com/local/markets/south-africa-disowns-unauthorised-dollar31-billion-gas-and-minerals-proposal-to-the/gqyntvp"
+    }
+   ],
+   "latest": {
+    "h": "South Africa disowns unauthorised $31 billion gas and minerals proposal to the US, says ambassador had no government mandate",
+    "src": "Business Insider Africa",
+    "t": "2026-12-11T11:41:18Z",
+    "url": "https://africa.businessinsider.com/local/markets/south-africa-disowns-unauthorised-dollar31-billion-gas-and-minerals-proposal-to-the/gqyntvp"
+   },
+   "logo": "businessinsiderafrica",
+   "img": "assets/journalists/solomon-ekanem.jpg"
+  },
   {
    "k": "xaba",
    "n": "Ronnie Xaba",
