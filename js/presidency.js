@@ -62,7 +62,7 @@ const OLOGO_PR = {"702": "702", "The Guardian": "guardian", "Guardian": "guardia
       const reps = D.reports.filter((r) => keep(r, s)).sort((a, b) => b.d.localeCompare(a.d));
       const outlets = [...new Set(reps.map((r) => r.src))];
       const stories = D.stories.map((st) => ({ ...st, rs: st.r.map((id) => R.get(id)).filter((r) => keep(r, s)) })).filter((st) => st.rs.length)
-        .sort((a, b) => b.rs.length - a.rs.length || updated(b).localeCompare(updated(a))); // the most-reported story leads, then the newest
+        .sort((a, b) => (+b.top || 0) - (+a.top || 0) || b.rs.length - a.rs.length || updated(b).localeCompare(updated(a))); // a story given top: N in the data leads; then the most-reported, then the newest
       const P = D.president;
       const brief = (st) => `<ul class="pr-brief">${st.brief.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`;
       const [lead, ...rest] = stories;
