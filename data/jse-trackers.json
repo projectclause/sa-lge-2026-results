@@ -557,25 +557,83 @@
    "company": "Anglo American",
    "source": "https://www.angloamerican.com/about-us/leadership-team",
    "source_checked": "2026-12-12",
-   "note": "Anglo American's chair, executive directors and the CEOs of its production businesses, as listed on angloamerican.com. Roles change when the Teck merger completes.",
+   "note": "Anglo American's chair, executive directors, Executive Leadership Team and the CEOs of its production businesses, as listed on angloamerican.com. Roles change when the Teck merger completes.",
    "people": [
     {
      "name": "Duncan Wanblad",
      "role": "Chief Executive Officer",
      "detail": "Executive director · CEO since 19 April 2022 · CEO designate of Anglo Teck",
-     "group": "exec"
+     "group": "exec",
+     "img": "assets/business-science/people/agl-duncan-wanblad.webp"
     },
     {
      "name": "John Heasley",
      "role": "Chief Financial Officer",
      "detail": "Executive director · CFO since 1 December 2023",
-     "group": "exec"
+     "group": "exec",
+     "img": "assets/business-science/people/agl-john-heasley.webp"
     },
     {
      "name": "Stuart Chambers",
      "role": "Chair",
      "detail": "Director since September 2017 · Chair since November 2017",
      "group": "exec"
+    },
+    {
+     "name": "Ruben Fernandes",
+     "role": "Chief Operating Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-ruben-fernandes.webp"
+    },
+    {
+     "name": "Richard Price",
+     "role": "Chief Legal & Corporate Affairs Officer",
+     "detail": "Executive Leadership Team · also Company Secretary",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-richard-price.webp"
+    },
+    {
+     "name": "Monique Carter",
+     "role": "Chief People & Organisation Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-monique-carter.webp"
+    },
+    {
+     "name": "Alison Atkinson",
+     "role": "Chief Projects & Development Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-alison-atkinson.webp"
+    },
+    {
+     "name": "Helena Nonka",
+     "role": "Chief Strategy & Sustainability Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-helena-nonka.webp"
+    },
+    {
+     "name": "Tom McCulley",
+     "role": "Chief Technical Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-tom-mcculley.webp"
+    },
+    {
+     "name": "Al Cook",
+     "role": "CEO, De Beers Group",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-al-cook.webp"
+    },
+    {
+     "name": "Matt Walker",
+     "role": "CEO, Marketing",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-matt-walker.webp"
     },
     {
      "name": "Mpumi Zikalala",
