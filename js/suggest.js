@@ -25,6 +25,21 @@
   .sg-ok{text-align:center;padding:8px 2px}.sg-ok i{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#e3f3e8;color:#14833b;font:700 20px "DM Sans";font-style:normal}
   .sg-ok b{display:block;font-size:16px;margin:8px 0 4px}.sg-ok span{font-size:13px;color:#5a6577;line-height:1.45}
   @media (max-width:620px){.sg-p{position:fixed;left:0;right:0;bottom:0;top:auto;transform:none;width:auto;max-width:none;max-height:86vh;overflow:auto;z-index:10000;border-radius:22px 22px 0 0;padding-bottom:max(18px,env(safe-area-inset-bottom));box-shadow:inset 0 1px 0 #fff,0 -8px 40px rgba(20,32,56,.25)}}
+  /* liquid glass, matching the ask bar and the (i) box */
+  .sg-btn{background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(236,244,250,.5));-webkit-backdrop-filter:blur(16px) saturate(180%);backdrop-filter:blur(16px) saturate(180%);border:1px solid rgba(255,255,255,.85);
+    box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 rgba(140,196,228,.4),inset 1px 0 0 rgba(255,200,230,.3),inset -1px 0 0 rgba(140,196,228,.35),0 4px 14px rgba(16,32,64,.1)}
+  .sg-btn:hover{background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(236,244,250,.65))}
+  .sg-p{background:linear-gradient(180deg,rgba(255,255,255,.62),rgba(236,244,250,.42));-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);border:1px solid rgba(255,255,255,.75);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(140,196,228,.35),inset 1px 0 0 rgba(255,200,230,.25),inset -1px 0 0 rgba(140,196,228,.3),0 14px 40px rgba(16,32,64,.18),0 2px 6px rgba(16,32,64,.06)}
+  .sg-p input,.sg-p textarea{background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1px 2px rgba(16,32,64,.08),0 1px 0 rgba(255,255,255,.8)}
+  .sg-p input:focus,.sg-p textarea:focus{outline:2px solid rgba(11,93,151,.45);outline-offset:1px;background:rgba(255,255,255,.8)}
+  .sg-p input::placeholder,.sg-p textarea::placeholder{color:#4c5a70}
+  .sg-sel button{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1px 0 #fff,0 1px 3px rgba(16,32,64,.06)}
+  .sg-sel button[aria-pressed="true"]{background:rgba(20,32,56,.86);border-color:rgba(20,32,56,.86);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+  .sg-go{background:rgba(20,32,56,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 4px 14px rgba(16,32,64,.2)}
+  .sg-ok i{background:rgba(227,243,232,.8);box-shadow:inset 0 1px 0 #fff}
+  .sg-ok .sg-copy{background:rgba(255,255,255,.6)!important;border-color:rgba(255,255,255,.9)!important}
+  @media (max-width:620px){.sg-p{background:linear-gradient(180deg,rgba(255,255,255,.72),rgba(236,244,250,.6));box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 1px 0 0 rgba(255,200,230,.25),inset -1px 0 0 rgba(140,196,228,.3),0 -10px 40px rgba(16,32,64,.22)}}
   .sg-ok .sg-copy{all:unset;cursor:pointer;display:inline-block;margin-top:10px;font:600 12.5px "DM Sans";padding:7px 12px;border-radius:999px;border:1px solid #d9d9de;background:#fff;color:#121212}`;
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const host = (u) => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) && x.hostname.includes(".") ? x.hostname.replace(/^www\./, "") : null; } catch (e) { return null; } };
