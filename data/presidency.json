@@ -9,6 +9,36 @@
   },
   "reports": [
     {
+      "id": "p157",
+      "d": "2026-12-12",
+      "t": "2026-12-12T15:03:39Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "BREAKING: Ramaphosa Moves Vincent Magwenya to Advisory Role, Appoints Matheko Letsie as New Presidential Spokesperson",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORWpWdm1hRFpOVzIzUk5kcTlZUVMtalROZUtXdF93S1EwdGd3TXNBbmZ4enFPWnRCUmgtc2o3bWpSSVBFWm9pRUFsb18xd2dobVJfZGp2U2hvbDVSRkxTSDNXb0dseE5HU3Q3eVRQNllieGh3c2ZnMFRrYTIxMk5FZFpva2pEbDh6ZV93bUdlRWJSbGJXcUxMb21adlJZVGlKZlVrMlNtVk1rRy0tcGVGV1VLcmRwYWlYOUpoMHRNTnZUdndveFVJQjBPc3ZKRXFqWldlN1pwVjlFQQ?oc=5",
+      "who": [
+        "cyril",
+        "magwenya",
+        "letsie"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p156",
+      "d": "2026-12-12",
+      "t": "2026-12-12T15:57:56Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "Ramaphosa meets OpenAI CEO Sam Altman as SA targets AI leadership",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEl1OGlraVJwQ1Z3TlYxQ2NONlFkd1U3cDlCZ3hDUkgxekRWRk13TFJseUxEVnVBeHM1Uk8wSU85bW5TRU5SLVhkejNPT0EwVXhvZ1Z5MXdmQkxLdDJnTFhBdEc4eG1IX1hIWU13S2FSZlJWWTBOaEFQaUpzdDB0ZEN0UzZvT0E3bGVRV0E0VXBnS0VrODNuTW1FNjZyWFRtUW92ZDFKV1RMa0VpYmtn?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p155",
       "d": "2026-12-10",
       "t": "2026-12-10T09:25:00Z",
@@ -2037,15 +2067,15 @@
       "id": "openai-talks",
       "cat": "Economy",
       "h": "Ramaphosa meets OpenAI’s Sam Altman on AI co-operation for South Africa",
-      "dek": "President Cyril Ramaphosa has met OpenAI chief executive Sam Altman to explore artificial intelligence co-operation in South Africa, The Presidency, IOL and EWN report. SABC News reports the meeting followed his Silicon Valley visit.",
+      "dek": "President Cyril Ramaphosa has met OpenAI chief executive Sam Altman to explore artificial intelligence co-operation in South Africa, The Presidency, IOL, EWN and The Citizen report. SABC News reports the meeting followed his Silicon Valley visit.",
       "brief": [
-        "The Presidency says President Ramaphosa met Sam Altman, chief executive of OpenAI.",
-        "IOL reports the two explored AI co-operation in South Africa.",
-        "EWN reports Ramaphosa championed South Africa in the talks.",
+        "Ramaphosa met OpenAI chief executive Sam Altman to explore AI co-operation, The Presidency, IOL and EWN report.",
+        "The Citizen reports the meeting comes as South Africa targets leadership in AI.",
         "SABC News reports the meeting followed the President’s Silicon Valley visit."
       ],
       "auto": true,
       "r": [
+        "p156",
         "p154",
         "p153",
         "p152",
@@ -2493,6 +2523,7 @@
         "Sunday World first reported that Magwenya was stepping down"
       ],
       "r": [
+        "p157",
         "p139",
         "p131",
         "p130",

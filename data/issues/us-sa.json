@@ -96,6 +96,21 @@
  ],
  "reports": [
   {
+   "id": "u77",
+   "d": "2026-12-12",
+   "t": "2026-12-12T15:52:56Z",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "Parliament demands answers from Lamola over Roelf Meyer’s letter to White House",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnc4dE9NUE1lUGFxdVo5VXpGQW9FbERDbzRvSEVNY3ZRZVJKcWlKWVpFa1FFeFpLX2FzSVNBTkszU19zX3ZrWTFFOTFQVmRubmdsd3BJTERqdHRUUkg2c0tXMzNWV19DU01wZ2FROXo3UEZxM0NPYVFadWczcWQwcmQ0VEk5S1o2aU15NVFoRjVKX3p2cXFGb0hqYTl3Z3ViSjBLY2FtOVQ1b1IxZHo2MWJldFI?oc=5",
+   "who": [
+    "lamola",
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
    "id": "u76",
    "d": "2026-12-12",
    "t": "2026-12-12T08:19:11Z",
@@ -1097,6 +1112,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u77",
     "u76",
     "u74",
     "u73",
