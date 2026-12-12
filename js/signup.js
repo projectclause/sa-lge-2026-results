@@ -109,7 +109,7 @@
       <div class="su-back"></div>
       <form class="su-box" role="dialog" aria-modal="true" aria-labelledby="su-h" novalidate>
         <button type="button" class="su-x" aria-label="Close">×</button>
-        <p class="su-brand">The Preamble Briefing</p>
+        <p class="su-brand">Early Access</p>
         <h2 id="su-h">${TAG}</h2>
         <p class="su-note">Business, politics and sport in South Africa, tracked hour by hour. Get what's rising before it's everywhere.</p>
         <label class="su-lab" for="su-email">Email address</label>
