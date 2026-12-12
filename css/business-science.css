@@ -150,3 +150,25 @@
 .bs-logo.own img { padding: 0; background: transparent; object-fit: cover; }
 .bs-logo.own { background: var(--lb, #fff); }
 .bs-st .bs-logo.own img { transform: scale(.8); } /* circles cut the corners: keep wordmarks inside */
+
+/* company page tabs and documents */
+.bs-tabs2 { display: flex; gap: 4px; margin: 18px 0 6px; padding: 4px; border-radius: 14px; background: #222327; overflow-x: auto; scrollbar-width: none; }
+.bs-tabs2 button { flex: 1; border: 0; background: none; color: #9b9ca3; font-weight: 600; font-size: 14.5px; padding: 9px 10px; border-radius: 10px; cursor: pointer; white-space: nowrap; }
+.bs-tabs2 button[aria-selected="true"] { background: #f4f4f5; color: #111; }
+.bs-tabs2 small { font-weight: 500; opacity: .7; }
+.bs-tabp { min-height: 200px; }
+.bs-per { margin-top: 16px; border-radius: 16px; background: #222327; padding: 6px 14px 8px; }
+.bs-per header { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid #2c2d31; }
+.bs-per header b { font-size: 17px; }
+.bs-per header span { color: #9b9ca3; font-size: 13.5px; text-align: right; }
+.bs-doc { display: flex; align-items: center; gap: 12px; padding: 11px 0; border-bottom: 1px solid #2c2d31; color: inherit; text-decoration: none; }
+.bs-doc:last-child { border-bottom: 0; }
+.bs-doc .di { flex: none; width: 38px; height: 38px; border-radius: 10px; background: #2c2d31; display: grid; place-items: center; font-size: 18px; }
+.bs-doc .dt { flex: 1; min-width: 0; }
+.bs-doc .dt b { display: block; font-size: 15px; font-weight: 600; }
+.bs-doc .dt small { display: block; color: #9b9ca3; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bs-doc .dx { color: #9b9ca3; }
+.bs-doc:hover .dt b { text-decoration: underline; }
+.bs-tabp > .bs-doc { padding: 12px 0; }
+.bs-more-l { color: #9b9ca3; font-size: 13.5px; margin: 14px 2px 0; }
+.bs-more-l a { color: #f4f4f5; text-decoration: underline; }
