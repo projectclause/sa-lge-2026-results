@@ -10,7 +10,9 @@
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Johannesburg" }).format(new Date()); // YYYY-MM-DD in SAST
   const dnum = (d) => Math.round((Date.parse(d + "T00:00:00Z") - Date.parse(today + "T00:00:00Z")) / 864e5);
   const dayName = (d) => { const n = dnum(d); return n === 0 ? "Today" : n === 1 ? "Tomorrow" : n === -1 ? "Yesterday" : MON[+d.slice(5, 7) - 1]; };
-  const whenTxt = (d) => { const n = dnum(d); return n === 0 ? "Today" : n === 1 ? "Tomorrow" : n > 1 && n < 7 ? `in ${n} days` : n < 0 && n > -7 ? `${-n} day${n === -1 ? "" : "s"} ago` : `${+d.slice(8)} ${MON[+d.slice(5, 7) - 1]}`; };
+  const DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  const longDay = (d) => `${DOW[new Date(d + "T12:00:00Z").getUTCDay()]} ${+d.slice(8)} ${MON[+d.slice(5, 7) - 1]}`;
+  const whenTxt = (d) => { const n = dnum(d); return n === 0 ? "Today" : n === 1 ? "Tomorrow" : n === -1 ? "Yesterday" : longDay(d); };
   const ago = (t) => { const m = Math.max(1, Math.round((Date.now() - Date.parse(t)) / 6e4)); return m < 60 ? `${m}m` : m < 1440 ? `${Math.round(m / 60)}h` : `${Math.round(m / 1440)}d`; };
 
   let follow = []; try { follow = JSON.parse(localStorage.getItem("bs-follow") || "[]"); } catch (e) { /* private mode */ }
@@ -20,7 +22,7 @@
   // a steady colour per company for its monogram
   const hue = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
   const mono = (c) => (c.mono || c.short.replace(/[^A-Za-z0-9 ]/g, "").split(/\s+/).map((w) => w[0]).join("").slice(0, 3) || c.ticker).toUpperCase();
-  const logo = (c) => `<span class="bs-logo" style="--lc:hsl(${hue(c.ticker)} 45% 32%)">${esc(mono(c))}${c.domain ? `<img alt="" loading="lazy" src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(c.domain)}&sz=128" onload="if(this.naturalWidth>=64)this.classList.add('ok')">` : ""}</span>`;
+  const logo = (c) => `<span class="bs-logo" style="--lc:hsl(${hue(c.ticker)} 55% 38%)">${esc(mono(c))}${c.domain ? `<img alt="" loading="lazy" src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(c.domain)}&sz=128" onload="if(this.naturalWidth>=64)this.classList.add('ok')">` : ""}</span>`;
   const ICON = { News: '<path d="M5 4h11a2 2 0 0 1 2 2v13H7a2 2 0 0 1-2-2zM18 9h1.5a1.5 1.5 0 0 1 1.5 1.5V17a2 2 0 0 1-2 2M8 8h7M8 12h7M8 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
     Results: '<path d="M5 20V10M12 20V4M19 20v-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
     Event: '<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' };
@@ -38,10 +40,11 @@
     const st = { scope: "all", kind: "All", all: false, day: null, q: "" };
 
     root.innerHTML = `
-      <div class="bs-pad bs-top"><div><p class="bs-kicker">Business Science</p><h1>JSE Top 40</h1>
-        <p class="bs-sub">Results dates, company news and investor-relations links for the 40 biggest companies on the JSE.</p></div>
+      <div class="bs-pad bs-top"><div><p class="bs-kicker">Business Science</p><h1>Companies</h1>
+        <p class="bs-sub">JSE Top 40 · results, calls and filings</p></div>
         <button class="bs-bell" type="button" aria-label="Followed companies reporting in the next 7 days"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>
       <h2 class="bs-h bs-pad" id="bs-now-h"></h2><p class="bs-hs bs-pad" id="bs-now-s"></p><div class="bs-row" id="bs-now"></div>
+      <div id="bs-listen"></div>
       <div class="bs-hrow bs-pad"><div><h2 class="bs-h" id="bs-cal-h">Calendar</h2><p class="bs-hs" id="bs-cal-s"></p></div></div>
       <div class="bs-chips" id="bs-scope"><button class="bs-chip" data-s="all">All Top 40</button><button class="bs-chip" data-s="follow">Following</button></div>
       <div class="bs-cal" id="bs-cal" style="margin-top:10px"></div><div class="bs-evlist" id="bs-evlist" hidden></div>
@@ -61,8 +64,9 @@
       const past = scoped(events).filter((e) => dnum(e.date) < 0 && dnum(e.date) > -15).reverse();
       const live = up.some((e) => dnum(e.date) === 0);
       const list = (up.length ? up : past).filter((e, i, a) => a.findIndex((x) => x.c.ticker === e.c.ticker) === i).slice(0, 14);
-      $("#bs-now-h").textContent = live ? "Reporting today" : up.length ? "Reporting next" : "Reported recently";
-      $("#bs-now-s").textContent = st.scope === "follow" ? "Followed companies" : "Results, updates and meetings across the Top 40";
+      const week = up.some((e) => dnum(e.date) < 7);
+      $("#bs-now-h").textContent = week ? "Reporting this week" : up.length ? "Reporting next" : "Reported recently";
+      $("#bs-now-s").textContent = st.scope === "follow" ? "Followed companies" : "";
       $("#bs-now").innerHTML = list.length ? list.map((e) => { const n = dnum(e.date);
         return `<button class="bs-st ${n === 0 ? "live" : n > 0 && n < 7 ? "soon" : ""}" data-t="${esc(e.c.ticker)}" title="${esc(e.c.name + ": " + e.type)}"><span class="ring"><span>${logo(e.c)}</span></span><b>${esc(e.c.short)}</b><small>${esc(whenTxt(e.date))}</small></button>`; }).join("")
         : `<p class="bs-empty bs-pad">${st.scope === "follow" ? "Follow companies below to see their dates here." : "No dates in the next few weeks."}</p>`;
@@ -71,7 +75,7 @@
     function drawCal() {
       const up = scoped(events).filter((e) => dnum(e.date) >= 0);
       const days = [...new Set([today, ...up.map((e) => e.date)])].slice(0, 30);
-      $("#bs-cal-s").textContent = st.scope === "follow" ? "Followed companies" : "All Top 40 companies";
+      $("#bs-cal-s").textContent = st.scope === "follow" ? "Followed companies" : "All JSE Top 40 companies · follow some to filter";
       $("#bs-cal").innerHTML = days.map((d) => { const ev = up.filter((e) => e.date === d); const cos = [...new Map(ev.map((e) => [e.c.ticker, e.c])).values()];
         return `<button class="bs-day${d === today ? " today" : ""}" data-d="${d}" aria-pressed="${st.day === d}"><span class="d"><b>${+d.slice(8)}</b><span>${esc(dayName(d))}</span></span>
           <span class="ev${cos.length ? "" : " none"}">${cos.length ? cos.slice(0, 3).map(logo).join("") + (cos.length === 1 ? `<em>${esc(cos[0].short)}</em>` : `<em>${cos.length > 3 ? "+" + (cos.length - 3) : ""}</em>`) : "No events"}</span></button>`; }).join("");
@@ -94,6 +98,15 @@
       $("#bs-all").hidden = list.length <= 10;
       $("#bs-all").textContent = st.all ? "Show less ‹" : "See all ›";
       root.querySelectorAll("#bs-kinds .bs-chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.k === st.kind));
+    }
+
+    function drawListen() {
+      let last = null; try { last = JSON.parse(localStorage.getItem("bs-listen") || "null"); } catch (e) { /* private mode */ }
+      const casts = events.filter((e) => e.webcast_url && dnum(e.date) <= 0).sort((a, b) => b.date.localeCompare(a.date));
+      const mine = last && casts.find((e) => e.c.ticker === last.t && e.date === last.d);
+      const list = mine ? [mine, ...casts.filter((e) => e !== mine)].slice(0, 3) : casts.slice(0, 3);
+      $("#bs-listen").innerHTML = list.length ? `<h2 class="bs-h bs-pad">${mine ? "Continue listening" : "Results webcasts"}</h2><p class="bs-hs bs-pad">${mine ? "Pick up where you left off" : "Recordings of the latest results presentations"}</p>
+        <div class="bs-list bs-casts">${list.map((e) => `<a class="bs-cast" href="${esc(e.webcast_url)}" target="_blank" rel="noopener" data-lt="${esc(e.c.ticker)}" data-ld="${esc(e.date)}">${logo(e.c)}<span class="tx"><b>${esc(e.c.short)}</b><small><i>T</i><i>▭</i><i>▮</i> ${esc(e.period || e.type)}</small></span><span class="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l9 5-9 5z" fill="currentColor"/></svg></span></a>`).join("")}</div>` : "";
     }
 
     function drawGrid() {
@@ -126,10 +139,12 @@
 
     function drawAll() {
       root.querySelectorAll("#bs-scope .bs-chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.s === st.scope));
-      drawNow(); drawCal(); drawAct(); drawGrid(); drawBell();
+      drawNow(); drawListen(); drawCal(); drawAct(); drawGrid(); drawBell();
     }
 
     root.addEventListener("click", (ev) => {
+      const cast = ev.target.closest(".bs-cast");
+      if (cast) { try { localStorage.setItem("bs-listen", JSON.stringify({ t: cast.dataset.lt, d: cast.dataset.ld })); } catch (e) { /* ignore */ } setTimeout(drawListen, 300); return; }
       const el = ev.target.closest("button, .bs-sheet");
       if (!el) return;
       if (el.id === "bs-sheet") { if (ev.target === el) closeCo(); return; }
