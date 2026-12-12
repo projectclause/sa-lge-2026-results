@@ -134,13 +134,13 @@
       const ev = (c.events || []).slice().sort((a, b) => a.date.localeCompare(b.date));
       const nw = ((news.companies || {})[t] || []).map((n) => ({ ...n, c }));
       if (tab === "results") {
-        const ps = (D.periods || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+        const ps = (D.periods || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
         return ps.length ? ps.map((p) => `<section class="bs-per"><header><b>${esc(p.period)}</b><span>${esc(p.type || "")}${p.date ? " · " + esc(fmtDay(p.date)) : ""}</span></header>${(p.docs || []).map(docRow).join("")}</section>`).join("")
           + (D.results_url ? `<p class="bs-more-l"><a href="${esc(D.results_url)}" target="_blank" rel="noopener">Every past result on ${esc(host(D.results_url))} ↗</a></p>` : "")
           : `<p class="bs-empty">No documents collected yet.${c.ir_url ? ` See <a href="${esc(c.ir_url)}" target="_blank" rel="noopener">the investor-relations page</a>.` : ""}</p>`;
       }
       if (tab === "filings") {
-        const ss = (D.sens || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+        const ss = (D.sens || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
         return ss.length ? `<div class="bs-list">${ss.map((x) => `<div class="bs-it"><span class="ic">${logo(c)}<i>${ic("News")}</i></span><a class="tx" href="${esc(x.url)}" target="_blank" rel="noopener"><b>SENS<small>${esc(fmtDay(x.date))}</small></b><p>${esc(x.title)} <span>(${esc(host(x.url))})</span></p></a></div>`).join("")}</div>
           <p class="bs-more-l">SENS is the JSE's company announcement service. Links open the copy on the company's site or a news service that republishes SENS.</p>` : '<p class="bs-empty">No announcements collected yet.</p>';
       }
@@ -148,7 +148,7 @@
         const rs = D.reports || [];
         return rs.length ? rs.map((r) => docRow({ kind: r.kind + (r.year ? " " + r.year : ""), title: r.title, url: r.url })).join("") : '<p class="bs-empty">No reports collected yet.</p>';
       }
-      return `<div class="bs-facts">${c.year_end ? `<div><small>Financial year ends</small><b>${esc(c.year_end)}</b></div>` : ""}${ev.find((e) => dnum(e.date) >= 0) ? `<div><small>Next date</small><b>${esc(whenTxt(ev.find((e) => dnum(e.date) >= 0).date))}</b></div>` : ""}${(D.periods || []).length ? `<div><small>Latest results</small><b>${esc(D.periods.slice().sort((a, b) => String(b.date).localeCompare(String(a.date)))[0].period)}</b></div>` : ""}</div>
+      return `<div class="bs-facts">${c.year_end ? `<div><small>Financial year ends</small><b>${esc(c.year_end)}</b></div>` : ""}${ev.find((e) => dnum(e.date) >= 0) ? `<div><small>Next date</small><b>${esc(whenTxt(ev.find((e) => dnum(e.date) >= 0).date))}</b></div>` : ""}${(D.periods || []).length ? `<div><small>Latest results</small><b>${esc(D.periods.slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")))[0].period)}</b></div>` : ""}</div>
         <h3>Results and events</h3><div class="bs-list">${ev.length ? ev.map((e) => evRow({ ...e, c }, true)).join("") : '<p class="bs-empty">No dates sourced yet. See the investor-relations page.</p>'}</div>
         <h3>Latest news</h3><div class="bs-list">${nw.length ? nw.map(newsRow).join("") : '<p class="bs-empty">Nothing in the last two weeks.</p>'}</div>`;
     }
