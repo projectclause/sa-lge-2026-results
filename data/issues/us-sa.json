@@ -96,6 +96,35 @@
  ],
  "reports": [
   {
+   "id": "u80",
+   "d": "2026-12-11",
+   "t": "2026-12-11T14:28:00Z",
+   "scope": "International",
+   "src": "Semafor",
+   "logo": "semafor",
+   "h": "South Africa envoy rebuked over US talks",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMFhRdHJtcjJLSlg5T0lSSzBxR3dfaDhyd0FMNTVlTkd6RGYtaXdGajNLNXNBaGJybm1OeFFPMXA4ZWRlbEd2dU1Gazk3V3VHMzgwTEtXdXFXSkpoT2pNUTVWWHRLVHI4OGRCSTJieU1nRHl0RE9NckNjVzNPcFRyOWlSUkNZa2J5N0puTWlDQ2FtS0k?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u79",
+   "d": "2026-12-12",
+   "t": "2026-12-12T16:40:08Z",
+   "scope": "South Africa",
+   "src": "Central News South Africa",
+   "logo": null,
+   "h": "Roelf Meyer Must Go, Says ANCYL After Lamola Confirms He Had No Formal Mandate",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWXk3RG4yOWMtcGFPTFhmR2lNM3YyTHZ1cVpObFNWamR3dm53bkoyMmpycGc4Q2Yxb1JCazdSVjFBel8tdWs5blZlMndJTWdrMTA2bmRuMDkyN08yMFVjR1pzZG03Q3RnMVpyR0hCR0tWdF84Q1pxWVVHWjBuTWk1NmNObzNua0V4MDFqZXZkZ3VyOTdyVzlDTFRjWm96cXQ0UV9rbFE1QQ?oc=5",
+   "who": [
+    "meyer",
+    "lamola"
+   ],
+   "auto": true
+  },
+  {
    "id": "u78",
    "d": "2026-12-12",
    "t": "2026-12-12T16:24:00Z",
@@ -1126,6 +1155,8 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u80",
+    "u79",
     "u78",
     "u77",
     "u76",
