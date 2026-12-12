@@ -93,7 +93,20 @@
     // Company tracker (Shoprite first): the company and each of its directors, like the Mayors Tracker. Tabs for the company and
     // every board member; each shows the stories of the last 30 days naming them with the company, refreshed hourly.
     const TRK = (trk && trk.trackers) || {};
-    const TRKN = (trkNews && trkNews.trackers) || {};
+    let TRKN = (trkNews && trkNews.trackers) || {};
+    // the LIVE line, as on the home page: "Last updated" is the last check, and every 60 seconds the tracker's news file is
+    // checked again; if it has changed, the new stories are loaded and the card redrawn in place (the picked person stays)
+    const live = { at: new Date(), n: 60, sig: null };
+    const sastT = (d) => d.toLocaleTimeString("en-ZA", { hour: "2-digit", minute: "2-digit", timeZone: "Africa/Johannesburg", hour12: false }) + " SAST";
+    const liveSig = () => fetch("data/jse-tracker-news.json", { method: "HEAD", cache: "no-store" }).then((r) => r.ok ? [r.headers.get("etag"), r.headers.get("last-modified"), r.headers.get("content-length")].join("~") : "").catch(() => "");
+    liveSig().then((x) => { live.sig = x; });
+    setInterval(async () => {
+      live.n -= 1; const nEl = document.querySelector("#bs-trk .live-n");
+      if (live.n > 0) { if (nEl) nEl.textContent = live.n; return; }
+      const x = await liveSig();
+      if (x && live.sig && x !== live.sig) { try { const d = await fetch("data/jse-tracker-news.json?v=" + Date.now()).then((r) => r.json()); TRKN = d.trackers || TRKN; } catch (e) {} }
+      if (x) live.sig = x; live.at = new Date(); live.n = 60; drawTrk();
+    }, 1000);
     const tst = { tk: Object.keys(TRK)[0], sel: 0, all: false };
     const ago = (t) => { const d = Math.round((Date.now() - Date.parse(t)) / 864e5); return d <= 0 ? "today" : d === 1 ? "yesterday" : fmtShort(t.slice(0, 10)); };
     // the company tracker, drawn like the home page's story card: "Important people at Shoprite" rings, then the picked one
@@ -116,7 +129,9 @@
       const list = its.length ? shown.map((x) => `<a class="trk-r" href="${esc(x.url)}" target="_blank" rel="noopener"><span>${esc(x.src)} · ${esc(ago(x.t))}</span>${esc(x.h)}</a>`).join("")
         : `<p class="trk-empty">No stories in the last 30 days name ${esc(p.co ? co : p.name)}${p.co ? "" : " with " + esc(co)}.</p>`;
       const more = its.length > 2 ? `<button class="trk-all" type="button"><span class="sar">${tst.all ? "Show fewer" : `See all ${its.length} reports`} <i aria-hidden="true">${tst.all ? "↑" : "→"}</i></span></button>` : "";
-      el.innerHTML = `<article class="trk-card">
+      const today = new Date().toLocaleDateString("en-ZA", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Africa/Johannesburg" });
+      el.innerHTML = `<p class="trk-date">${esc(today)}</p><article class="trk-card">
+        <p class="live trk-live"><span class="live-b">LIVE</span><span class="live-t">Last updated <time datetime="${live.at.toISOString()}">${esc(sastT(live.at))}</time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">${live.n}</b>s</span></p>
         <div class="trk-chead"><b>${esc(co)} tracker</b>${newest ? `<span class="${Date.now() - Date.parse(newest) < 864e5 ? "fresh" : ""}">${esc(sinceTxt(newest))}</span>` : ""}</div>
         <div class="trk-pad"><p class="trk-lbl">Important people at ${esc(co)}</p>
           <div class="trk-players">${ppl.map((q, k) => `<button class="trk-pl" type="button" data-p="${k}" aria-pressed="${k === i}">${ring(q, true)}<b>${esc(q.sur)}</b><small>${esc(q.co ? "JSE: " + c.ticker : q.short)}</small></button>`).join("")}</div>
