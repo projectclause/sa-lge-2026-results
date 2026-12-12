@@ -432,6 +432,17 @@
       .bx-ph .bx-rail { overflow-x: auto; scrollbar-width: none; } .bx-ph .bx-rail::-webkit-scrollbar { display: none; }
     }
     @media (max-width: 360px) { .bx-ph .bx-rail { gap: 2px; padding: 4px; } .bx-ph .bx-rail .bf-seg button, .bx-ph .bx-rail .pnt-view a { padding: 5px 5px; font-size: 11px; } }
+    /* Story lanes: a third view (Dots / Faces / Lanes) that swaps the map for one row per story */
+    .pnt-lanes { position: absolute; inset: 0; z-index: 5; display: none; overflow: auto; background: #fff; padding: 14px 16px 10px; }
+    .lanes-on .pnt-lanes { display: block; }
+    .lanes-on .pnt-zc, .lanes-on .pnt-whole, .lanes-on .pnt-fsb, .lanes-on .pnt-tip { display: none !important; }
+    .bx-ph.lanes-on .pnt-lanes { padding-top: 60px; }
+    .pnt-lanes .ln-lg { display: flex; flex-wrap: wrap; gap: 4px 14px; font: 500 12.5px "DM Sans", sans-serif; color: #333; margin: 0 0 6px; }
+    .pnt-lanes .ln-lg i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: -.5px; }
+    .pnt-lanes svg { display: block; overflow: visible; } .pnt-lanes text { font-family: "DM Sans", sans-serif; }
+    .pnt-lanes .ln-row { cursor: pointer; } .pnt-lanes .ln-row:hover .ln-name { text-decoration: underline; }
+    .pnt-lanes .ln-empty { color: #5a6577; font-size: 14px; margin: 24px 0; }
+    @media (max-width: 720px) { .bx-ph .bx-rail .bf-seg button, .bx-ph .bx-rail .pnt-view a { padding: 5px 6px; font-size: 11px; } .bx-ph .bx-rail { gap: 3px; padding: 4px; } }
     body:not(.bx-on) .bx-inline ~ * .bf-teaser, body:not(.bx-on):has(.bx-inline) .bf-teaser { display: none; }
     .bx { display: grid; grid-template-columns: 240px minmax(0, 1fr) 340px; min-height: calc(100vh - 64px); border-top: 1px solid #e4e4e2; }
     .bx-rail { border-right: 1px solid #e4e4e2; padding: 16px; display: grid; align-content: start; gap: 18px; }
@@ -606,7 +617,7 @@
           <div class="bx-srch"></div>
           <div class="bx-g"><h3>Time</h3><span class="bf-seg" data-f="from"><button type="button" data-v="0" aria-pressed="false">Today</button><button type="button" data-v="6" aria-pressed="false">7 days</button><button type="button" data-v="all" aria-pressed="true">All</button></span></div>
           <div class="bx-g"><h3>Coverage</h3><span class="bf-seg" data-f="scope"><button type="button" data-v="all" aria-pressed="true">All</button><button type="button" data-v="sa" aria-pressed="false">SA</button><button type="button" data-v="intl" aria-pressed="false">World</button></span></div>
-          <div class="bx-g"><h3>View</h3><span class="pnt-view" role="group" aria-label="View"><a href="?view=dots#explore" data-v="dots">Dots</a><a href="?view=faces#explore" data-v="faces">Faces</a></span></div>
+          <div class="bx-g"><h3>View</h3><span class="pnt-view" role="group" aria-label="View"><a href="?view=dots#explore" data-v="dots">Dots</a><a href="?view=faces#explore" data-v="faces">Faces</a><a href="?view=lanes#explore" data-v="lanes">Lanes</a></span></div>
           <div class="bx-g bx-stl"><h3>Stories</h3><div class="bx-stories"></div></div>
         </nav>
         <div class="bx-stage">
@@ -621,6 +632,7 @@
             <div class="pnt-tip" hidden></div>
             <button type="button" class="pnt-fsb" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pnt-fs-on" d="M6 2.5H2.5V6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path class="pnt-fs-off" d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Full screen</span></button>
             <div class="pnt-zc" role="group" aria-label="Map zoom"><button type="button" data-z="in" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" data-z="out" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" data-z="fit" aria-label="Show the whole map" title="Show the whole map"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v3M8 11.5v3M1.5 8h3M11.5 8h3M5 8a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" data-z="fs" aria-label="Full screen" aria-pressed="false" title="Full screen"><span class="pnt-fs-on"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2.5H2.5V6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="pnt-fs-off"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 6H6V2.5M13.5 6H10V2.5M10 13.5V10h3.5M6 13.5V10H2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></div>
+            <div class="pnt-lanes" aria-label="Story lanes: when each story was reported"></div>
             <div class="pnt-panel" hidden><button class="pnt-px" type="button" aria-label="Close">×</button><h2></h2><p class="pnt-pd"></p><p class="pnt-pm"></p><p class="pnt-pg"></p><ul class="pnt-plist"></ul><a class="pnt-pa" href="#"></a></div>
           </div>
           <p class="pnt-hint"></p>
@@ -955,6 +967,42 @@
       return n.grp ? n.grp.some(inWin) : inWin(n);
     }
     // set every node and link to the state of day S.cur; nodes that appear now pop in
+    // Story lanes: one row per story, a dot per piece or report over the eight weeks to the day showing (same filters as the map)
+    S.lanes = VIEWQ === "lanes";
+    function lanes() {
+      const box = $(".pnt-lanes"); if (!box || !S.lanes) return;
+      const P = matchMedia("(max-width: 720px)").matches, w = Math.max(260, box.clientWidth - 32), lab = P ? 0 : Math.min(240, w * 0.28), rowH = P ? 50 : 40;
+      const end = parse(S.days[S.cur]), t0 = new Date(end.getTime() - 55 * 864e5);
+      const rows = S.stories.map((s) => ({ s, k: s.kids.filter(inWin) })).filter((r) => r.k.length && !(S.off && S.off.has(r.s.id))).sort((a, b) => b.k.length - a.k.length);
+      const dup = d3.rollup(rows, (v) => v.length, (r) => r.s.cat);
+      const name = (s) => { const c = s.cat || s.place || "Story"; if ((dup.get(s.cat) || 0) < 2) return c; const t = String(s.label || "").split(/[;:,]/)[0].split(" ").slice(0, 4).join(" "); return c + ": " + t + "…"; };
+      box.innerHTML = '<p class="ln-lg"><span><i style="background:#257de0"></i>South African outlet</span><span><i style="background:#f47230"></i>International outlet</span></p>';
+      if (!rows.length) { box.insertAdjacentHTML("beforeend", '<p class="ln-empty">Nothing matches these filters.</p>'); return; }
+      const x = d3.scaleUtc([t0, end], [lab + 10, w - (P ? 34 : 40)]);
+      const svg = d3.select(box).append("svg").attr("width", w).attr("height", rows.length * rowH + 30);
+      svg.append("g").attr("transform", `translate(0,${rows.length * rowH + 4})`).call(d3.axisBottom(x).ticks(P ? 4 : 8).tickFormat(d3.utcFormat("%-d %b")))
+        .call((g) => g.select(".domain").attr("stroke", "#ccc")).call((g) => g.selectAll("line").attr("stroke", "#ccc")).call((g) => g.selectAll("text").attr("fill", "#5a6577"));
+      rows.forEach(({ s, k }, i) => {
+        const y = i * rowH + (P ? 34 : rowH / 2 + 4), g = svg.append("g").attr("class", "ln-row").on("click", () => { if (typeof inspect === "function") inspect(s); });
+        g.append("rect").attr("x", 0).attr("y", y - (P ? 30 : rowH / 2)).attr("width", w).attr("height", rowH).attr("fill", "transparent");
+        g.append("line").attr("x1", lab).attr("x2", w).attr("y1", y).attr("y2", y).attr("stroke", "#eee");
+        g.append("text").attr("class", "ln-name").attr("x", 0).attr("y", P ? y - 16 : y + 4).attr("font-size", P ? 12.5 : 13).attr("font-weight", 600).text(name(s)).append("title").text(s.label || "");
+        g.append("text").attr("x", w).attr("y", P ? y - 16 : y + 4).attr("text-anchor", "end").attr("font-size", 11.5).attr("fill", "#5a6577").text(k.length);
+        const early = k.filter((c) => parse(c.d) < t0).length;
+        if (early) g.append("text").attr("x", x(t0)).attr("y", y - 7).attr("font-size", 10.5).attr("fill", "#5a6577").text("← " + early + " earlier");
+        d3.group(k.filter((c) => parse(c.d) >= t0), (c) => c.d).forEach((cs, dd) => {
+          const cx = x(parse(dd));
+          cs.slice(0, 5).forEach((c, j) => g.append("circle").attr("cx", cx).attr("cy", y - (j % 2 ? 1 : -1) * Math.ceil(j / 2) * 6).attr("r", 4.5)
+            .attr("fill", c.intl ? "#f47230" : "#257de0").attr("stroke", "#fff").attr("stroke-width", 1.5).append("title").text(`${c.src} · ${c.label || ""}`));
+          if (cs.length > 5) g.append("text").attr("x", cx - 7).attr("y", y - 12).attr("text-anchor", "end").attr("font-size", 10.5).attr("font-weight", 700).text("+" + (cs.length - 5));
+        });
+      });
+    }
+    function setLanes(on) {
+      S.lanes = on; $(".bf-x").classList.toggle("lanes-on", on);
+      if (on) lanes(); else $(".pnt-lanes").innerHTML = "";
+    }
+    addEventListener("resize", () => { if (S.lanes) lanes(); });
     function render(animate) {
       const shown = inWin;
       if (nodeSel) nodeSel.each(function (n) {
@@ -974,6 +1022,7 @@
       counts(); trending(); bar(); global(); today(); topStories(); hist(); if (document.body.classList.contains("bx-on")) { if (S.focus) inspect(S.focus); }
       $(".pnt-dl").textContent = longDate(S.days[S.cur]);
       $(".pnt-ds").textContent = shortDate(S.days[S.cur]);
+      lanes();
     }
 
     function counts() {
@@ -1520,11 +1569,19 @@
         if (matchMedia("(max-width: 720px)").matches) { $(".pnt-map").append($(".bx-rail")); x.classList.add("bx-ph"); } // phones: the filters float over the map
         if (!S.focus) inspect(d3.greatest(S.stories, (s) => s.kids.filter((c) => c.day === S.cur).length * 1e4 + s.total));
       }
-      document.querySelectorAll(".pnt-view a").forEach((a) => { if ((a.dataset.v === "faces") === FACES) a.setAttribute("aria-current", "true"); });
+      document.querySelectorAll(".pnt-view a").forEach((a) => { if (S.lanes ? a.dataset.v === "lanes" : a.dataset.v !== "lanes" && (a.dataset.v === "faces") === FACES) a.setAttribute("aria-current", "true"); });
+      if (S.lanes) setLanes(true);
       // Dots / Faces: switch on this page, keeping the tracker (?t=) and the reader's place
       document.querySelectorAll(".pnt-view a").forEach((a) => a.addEventListener("click", (e) => {
         e.preventDefault();
         const v = a.dataset.v, q = new URLSearchParams(location.search); q.set("view", v);
+        if (v === "lanes" || S.lanes) {
+          setLanes(v === "lanes");
+          if (v !== "lanes" && S.applyFaces) S.applyFaces(v === "faces");
+          document.querySelectorAll(".pnt-view a").forEach((x) => { if (x === a) x.setAttribute("aria-current", "true"); else x.removeAttribute("aria-current"); });
+          try { history.replaceState(null, "", location.pathname + "?" + q + location.hash); } catch (err) {}
+          if (v === "lanes" || S.applyFaces || (v === "dots" && !FACES)) return;
+        }
         if (!S.applyFaces) { location.replace(location.pathname + "?" + q + location.hash); return; } // opened in dots: faces need a fresh draw
         S.applyFaces(v === "faces");
         document.querySelectorAll(".pnt-view a").forEach((x) => { if (x === a) x.setAttribute("aria-current", "true"); else x.removeAttribute("aria-current"); });
