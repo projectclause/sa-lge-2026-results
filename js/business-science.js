@@ -145,8 +145,17 @@
     // reported figures from the latest results announcement: this period, the same period a year earlier, and the change
     const ORDER = ["revenue", "ebitda", "ebit", "eps", "heps"];
     const NAME = { revenue: "Revenue", ebitda: "EBITDA", ebit: "EBIT", eps: "EPS", heps: "HEPS" };
-    const num = (v, u) => { if (v == null || v === "") return "–"; const n = +v; if (isNaN(n)) return esc(v); const big = /million|bn|billion/i.test(u || "");
-      return big ? (Math.abs(n) >= 1000 ? (n / 1000).toLocaleString("en-ZA", { maximumFractionDigits: 1 }) + "bn" : n.toLocaleString("en-ZA", { maximumFractionDigits: 0 }) + "m") : n.toLocaleString("en-ZA", { maximumFractionDigits: 2 }); };
+    // a reported figure in the unit the company used, shown short: R58.8bn, US$405m, 1 517.9c, 146.1p, €4.27
+    const num = (v, u) => { if (v == null || v === "") return "–"; const n = +v; if (isNaN(n)) return esc(v); u = u || "";
+      const sym = /US\$|USD|US cents|US c/i.test(u) ? "US$" : /EUR|€|euro/i.test(u) ? "€" : /GBP|£|pence/i.test(u) ? "£" : /CHF/i.test(u) ? "CHF " : /^\$/.test(u) ? "US$" : "R";
+      const f = (x, d, min) => x.toLocaleString("en-GB", { maximumFractionDigits: d, minimumFractionDigits: min || 0 });
+      if (/cent/i.test(u)) return f(n, 2) + (/US/i.test(u) ? " US c" : /euro|EUR/i.test(u) ? " € c" : "c");
+      if (/pence/i.test(u)) return f(n, 2) + "p";
+      let m = null; // the figure in millions
+      if (/'000|R000|thousand/i.test(u)) m = n / 1000; else if (/billion|bn/i.test(u)) m = n * 1000; else if (/million|m\b/i.test(u)) m = n;
+      if (m == null) return (n < 0 ? "-" : "") + sym + f(Math.abs(n), 2, 2); // per-share amounts in rand, euro or dollars
+      const a = Math.abs(m), s0 = m < 0 ? "-" : "";
+      return s0 + sym + (a >= 1000 ? f(a / 1000, 1) + "bn" : f(a, a < 10 ? 1 : 0) + "m"); };
     const cur = (u) => /US\$|USD|US cents/i.test(u) ? "US$" : /EUR|€/i.test(u) ? "€" : /GBP|£|pence/i.test(u) ? "£" : /CHF/i.test(u) ? "CHF" : "R";
     function finTable(t, full) {
       const F = FIN[t]; if (!F || !(F.metrics || []).length) return full ? '<p class="bs-empty">No reported figures collected yet.</p>' : "";
@@ -154,9 +163,9 @@
       const ch = (m) => { if (m.value == null || m.prior == null || +m.prior === 0 || isNaN(+m.value) || isNaN(+m.prior)) return ""; const p = (+m.value - +m.prior) / Math.abs(+m.prior) * 100;
         return `<span class="bs-chg ${p < 0 ? "dn" : "up"}">${p > 0 ? "+" : ""}${p.toFixed(1)}%</span>`; };
       const units = [...new Set(ms.map((m) => m.unit).filter(Boolean))];
-      return `<div class="bs-fin"><div class="bs-fin-h"><span>${esc(units.filter((u) => /million|bn|billion/i.test(u))[0] ? "in " + units.filter((u) => /million|bn|billion/i.test(u))[0] : "")}</span><span>${esc(F.period)}</span><span>${esc(F.comparative || "Prior")}</span><span>Change</span></div>
-        ${ms.map((m) => `<div class="bs-fin-r" title="${esc(m.quote || "")}"><span><b>${esc(NAME[m.key] || m.key)}</b>${m.label && m.label.toLowerCase() !== (NAME[m.key] || "").toLowerCase() ? `<small>${esc(m.label)}</small>` : ""}</span><span class="v">${num(m.value, m.unit)}${/cents/i.test(m.unit || "") ? "<i>c</i>" : ""}</span><span class="p">${num(m.prior, m.unit)}${/cents/i.test(m.unit || "") ? "<i>c</i>" : ""}</span><span>${ch(m)}</span></div>`).join("")}
-        <p class="bs-fin-s">Reported by the company${F.source_url ? ` · <a href="${esc(F.source_url)}" target="_blank" rel="noopener">${esc(F.source_title || "results announcement")} ↗</a>` : ""}${units.length ? " · " + units.map(esc).join(", ") : ""}. EPS and HEPS in ${esc(units.find((u) => /cent/i.test(u)) || "cents")}. Change worked out from the two reported figures.</p></div>`;
+      return `<div class="bs-fin"><div class="bs-fin-h"><span>Reported</span><span>${esc(F.period)}</span><span>${esc(F.comparative || "Prior")}</span><span>Change</span></div>
+        ${ms.map((m) => `<div class="bs-fin-r" title="${esc(m.quote || "")}"><span><b>${esc(NAME[m.key] || m.key)}</b>${m.label && m.label.toLowerCase() !== (NAME[m.key] || "").toLowerCase() ? `<small>${esc(m.label)}</small>` : ""}</span><span class="v">${num(m.value, m.unit)}</span><span class="p">${num(m.prior, m.unit)}</span><span>${ch(m)}</span></div>`).join("")}
+        <p class="bs-fin-s">Reported by the company${F.source_url ? ` · <a href="${esc(F.source_url)}" target="_blank" rel="noopener">${esc(F.source_title || "results announcement")} ↗</a>` : ""}${units.length ? " · " + units.map(esc).join(", ") : ""}. Change worked out from the two reported figures.</p></div>`;
     }
 
     // five years of reported figures: one bar chart per measure (annual or interim), then the table with sources
@@ -172,13 +181,13 @@
         const W = 320, Hh = 120, bw = Math.min(34, (W - (pts.length - 1) * 6) / pts.length), gap = (W - bw * pts.length) / Math.max(1, pts.length - 1);
         const y0 = Hh * (max / span);
         const bars = pts.map((x, i) => { const v = +x.m.value, h = Math.max(2, Math.abs(v) / span * Hh), y = v >= 0 ? y0 - h : y0, last = i === pts.length - 1;
-          return `<g class="bar${last ? " last" : ""}" tabindex="0" data-tip="${esc(x.p.period)}: ${esc(num(v, x.m.unit))}${/cents/i.test(x.m.unit) ? "c" : ""} (${esc(x.m.unit)})"><rect x="${(i * (bw + gap)).toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="4"/><rect class="hit" x="${(i * (bw + gap) - gap / 2).toFixed(1)}" y="0" width="${(bw + gap).toFixed(1)}" height="${Hh}"/></g>`; }).join("");
+          return `<g class="bar${last ? " last" : ""}" tabindex="0" data-tip="${esc(x.p.period)}: ${esc(num(v, x.m.unit))}"><rect x="${(i * (bw + gap)).toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="4"/><rect class="hit" x="${(i * (bw + gap) - gap / 2).toFixed(1)}" y="0" width="${(bw + gap).toFixed(1)}" height="${Hh}"/></g>`; }).join("");
         const lastV = pts[pts.length - 1];
-        return `<figure class="bs-hc"><figcaption><b>${esc(NAME[k])}</b><span>${esc(units.join(", "))}${units.length > 1 ? " · units differ between periods" : ""}</span><em>${esc(num(lastV.m.value, lastV.m.unit))}${/cents/i.test(lastV.m.unit) ? "c" : ""} <small>${esc(lastV.p.period)}</small></em></figcaption>
+        return `<figure class="bs-hc"><figcaption><b>${esc(NAME[k])}</b><span>${esc(units.join(", "))}${units.length > 1 ? " · units differ between periods" : ""}</span><em>${esc(num(lastV.m.value, lastV.m.unit))} <small>${esc(lastV.p.period)}</small></em></figcaption>
           <svg viewBox="-2 -4 ${W + 4} ${Hh + 26}" role="img" aria-label="${esc(NAME[k])} by period">${bars}<line x1="-2" x2="${W + 2}" y1="${y0.toFixed(1)}" y2="${y0.toFixed(1)}" class="base"/>${pts.map((x, i) => (i === 0 || i === pts.length - 1) ? `<text x="${(i * (bw + gap) + bw / 2).toFixed(1)}" y="${Hh + 18}" text-anchor="middle">${esc(x.p.period)}</text>` : "").join("")}</svg></figure>`;
       }).join("");
       const rows = H.periods.slice().sort((a, b) => String(b.period_end || b.published || "").localeCompare(String(a.period_end || a.published || "")));
-      const cell = (m) => m && m.value != null ? `${esc(num(m.value, m.unit))}${/cents/i.test(m.unit || "") ? "c" : ""}` : "–";
+      const cell = (m) => m && m.value != null ? `${esc(num(m.value, m.unit))}` : "–";
       return `<h3>Five-year history</h3><div class="bs-chips bs-fk"><button class="bs-chip" data-fk="annual" aria-pressed="${fst.kind === "annual"}">Annual</button><button class="bs-chip" data-fk="interim" aria-pressed="${fst.kind !== "annual"}">Interim</button></div>
         ${charts || '<p class="bs-empty">Not enough periods for a chart.</p>'}<div class="bs-tip" hidden></div>
         <h3>All reported periods</h3><div class="bs-htab"><table><thead><tr><th>Period</th>${ORDER.map((k) => `<th>${NAME[k]}</th>`).join("")}<th></th></tr></thead><tbody>${rows.map((p) => `<tr><th>${esc(p.period)}<small>${esc(p.type || "")}${p.restated ? " · restated" : ""}</small></th>${ORDER.map((k) => `<td title="${esc(((p.metrics || {})[k] || {}).label || "")} ${esc(((p.metrics || {})[k] || {}).unit || "")}">${cell((p.metrics || {})[k])}</td>`).join("")}<td>${p.source_url ? `<a href="${esc(p.source_url)}" target="_blank" rel="noopener" aria-label="Source for ${esc(p.period)}">↗</a>` : ""}</td></tr>`).join("")}</tbody></table></div>
