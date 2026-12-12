@@ -50,7 +50,7 @@
 .su .su-note{color:#334155}.su .su-priv{color:#55657a}
 .su .su-row input,.su .su-in{background:rgba(255,255,255,.72);border:1px solid rgba(11,27,51,.15);color:#0b1b33;border-radius:999px;padding:13px 18px}
 .su .su-row input::placeholder,.su .su-in::placeholder{color:#7b8aa0}
-.su .su-row input:focus,.su .su-in:focus{outline:2px solid #38bdf8}
+.su .su-row input:focus,.su .su-in:focus{outline:none;border-color:rgba(11,27,51,.35);background:rgba(255,255,255,.9);box-shadow:0 1px 6px rgba(11,27,51,.08)}
 .su .su-go{border-radius:999px;padding:0 24px}.su .su-go-w{padding:14px}
 .su .su-x{background:rgba(11,27,51,.08);color:#0b1b33}
 .su .su-ok{color:#0a7a4a}.su .su-err{color:#b3261e}
