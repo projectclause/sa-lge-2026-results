@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>try { if (localStorage.getItem("pre-theme") !== "light") document.documentElement.classList.add("dark"); } catch (e) { document.documentElement.classList.add("dark"); }</script>
   <script>document.documentElement.dataset.btn = (new URLSearchParams(location.search).get("btn") || "d").toLowerCase();</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -495,15 +496,50 @@
     .card .pick .open-t { display: none; }
     .secs-prev .open-t { border-top: 0; padding-top: 4px; }
     html[data-btn] .foot:hover, html[data-btn] .open-t:hover { text-decoration: none; color: inherit; }
+    /* Navy mode (default). Readers can switch to light with the toggle; the choice is kept on their device. */
+    html.dark { --text:#e8edf3; --muted:#aab4c2; --muted2:#8695a7; --rule:#22364a; --rule2:#2a4058; --bg:#0c1724; --soft:#12202f; color-scheme: dark; }
+    html.dark, html.dark body { background:#0c1724 !important; color:#e8edf3 !important; }
+    html.dark :is(.sample-tag,.mh,.secs,.secs-prev,.metros,.hm-links,main.wrap,.ft), html.dark :is(.sample-tag,.mh,.secs,.secs-prev,.metros,.hm-links,main.wrap,.ft) * { border-color:#22364a !important; }
+    html.dark :is(.sample-tag,.mh,.secs,.secs-prev,.metros,.hm-links,main.wrap,.ft) *:not(img):not(svg):not(path):not(circle):not(.hl-pill):not(.live-b):not(.sc-c):not(.vw-ph):not(.tg):not(.tg i):not(.secsheet) { background-color:transparent !important; color:inherit; }
+    html.dark .sample-tag { background:#08111b !important; }
+    html.dark .mh, html.dark .secs, html.dark .metros { background:#0a1420 !important; }
+    html.dark .hm-links { background:#0c1724 !important; }
+    html.dark .hm-links::after { background:linear-gradient(to right, rgba(12,23,36,0), #0c1724 85%); }
+    html.dark .secsheet { background:#0f1c2b !important; box-shadow:0 18px 40px rgba(0,0,0,.55) !important; }
+    html.dark .ask { color:#121212; --text:#121212; --muted:#5c5c5c; --muted2:#767676; --rule:#e6e6e6; --rule2:#d9d9d9; --bg:#fff; --soft:#f5f5f3; } /* the floating story card and ask bar stay light glass */
+    html.dark .card, html.dark .vw a, html.dark .hl, html.dark .cu { background:#12202f !important; }
+    html.dark :is(.sample-tag,.mh,.secs,.secs-prev,.metros,.hm-links,main.wrap,.ft) :is(h1,h2,h3,h4,b,strong,.hl-h) { color:#fff !important; }
+    html.dark :is(.sample-tag,.mh,.secs,.secs-prev,.metros,.hm-links,main.wrap,.ft) :is(small,time,.hl-num,.card p) { color:#aab4c2 !important; }
+    html.dark :is(.sample-tag,.mh,.secs,.secs-prev,.metros,.hm-links,main.wrap,.ft) a { color:inherit !important; }
+    html.dark :is(.sample-tag,.mh,.secs,.secs-prev,.metros,.hm-links,main.wrap,.ft) img[src*="logos"] { filter:brightness(0) invert(1); opacity:.85; }
+    html.dark .hl-ph .hl-row::before { background:#2a3a4c; color:#c9d3df; }
+    html.dark .hl-ph .hl-row:has(.hl-pill.hl-emerging)::before { background:#fbd56b; color:#5e3f00; }
+    html.dark .hl-ph .hl-row:has(.hl-pill.hl-trending)::before { background:#c9f078; color:#20380a; }
+    /* light / navy toggle */
+    .tg { position:relative; display:inline-flex; align-items:center; width:66px; height:34px; padding:3px; border-radius:999px; border:1px solid #d9d9d9; background:#f3f3f1; cursor:pointer; flex:none; margin-left:8px; }
+    .tg i { position:absolute; top:3px; left:3px; width:26px; height:26px; border-radius:50%; background:#fff; box-shadow:0 1px 3px rgba(0,0,0,.18); transition:transform .25s ease; }
+    .tg svg { position:relative; z-index:1; width:30px; height:16px; flex:none; }
+    .tg .sun { color:#121212; } .tg .moon { color:#8a8a8a; }
+    html.dark .tg { background:rgba(255,255,255,.08) !important; border-color:rgba(255,255,255,.16) !important; }
+    html.dark .tg i { transform:translateX(32px); background:#e8edf3 !important; }
+    html.dark .tg .sun { color:#8695a7; } html.dark .tg .moon { color:#0c1724; }
+    @media (prefers-reduced-motion: reduce) { .tg i { transition:none; } }
+    .sm-search { display:none; }
+    @media (max-width: 700px) {
+      .mh-tools [data-search] { display:none; }
+      .tg { margin-left:0; }
+      .sm-search { display:flex; align-items:center; gap:8px; width:100%; margin:0 0 12px; padding:11px 14px; border:1px solid var(--rule2); border-radius:10px; background:transparent; color:inherit; font:500 15px/1 "DM Sans", sans-serif; cursor:pointer; }
+      .sm-search svg { width:18px; height:18px; }
+    }
   </style>
 </head>
 <body>
   <div class="sample-tag"><b>BETA</b> · We’re testing a new home page built around the people in each story. <a href="mailto:preamblehq@gmail.com?subject=Preamble%20Beta" style="text-decoration:underline">Tell us what you think</a></div>
   <header class="mh"><div class="wrap mh-row">
-    <details class="secmenu"><summary aria-label="Sections"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><div class="secsheet"><p class="secsheet-h">Sections</p><ul><li><a class="sm-sec" href="us-sa-relations.html">US–SA</a></li><li><a class="sm-sec" href="madlanga.html">Madlanga Commission</a></li><li><a class="sm-sec" href="mbalula-v-dlamini-zuma.html">NDZ vs Mbalula</a></li><li><a class="sm-sec" href="mayors.html">Metros</a><ul><li><a href="coalitions.html">Coalitions Tracker</a></li><li><a href="mayors-johannesburg.html">Mayors</a></li></ul></li><li><a class="sm-sec" href="presidency.html">President’s Office</a><ul><li><a href="presidency.html">Presidency</a></li><li><a href="gnu.html">GNU</a></li><li><a href="sa-wef.html">SA at WEF</a></li></ul></li><li><a class="sm-sec" href="saffa.html">SAFFA</a></li><li><a class="sm-sec" href="index.html?full=1">2026 LGE Results</a><ul><li><a href="index.html?full=1">Results</a></li><li><a href="build-your-coalition.html">Build Your Coalition</a></li><li><a href="map.html">Detailed Map</a></li><li><a href="polling.html">Polling</a></li><li><a href="party-intelligence.html">Party Intelligence</a></li></ul></li></ul></div></details>
+    <details class="secmenu"><summary aria-label="Sections"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><div class="secsheet"><button type="button" class="sm-search" data-search><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Search stories</button><p class="secsheet-h">Sections</p><ul><li><a class="sm-sec" href="us-sa-relations.html">US–SA</a></li><li><a class="sm-sec" href="madlanga.html">Madlanga Commission</a></li><li><a class="sm-sec" href="mbalula-v-dlamini-zuma.html">NDZ vs Mbalula</a></li><li><a class="sm-sec" href="mayors.html">Metros</a><ul><li><a href="coalitions.html">Coalitions Tracker</a></li><li><a href="mayors-johannesburg.html">Mayors</a></li></ul></li><li><a class="sm-sec" href="presidency.html">President’s Office</a><ul><li><a href="presidency.html">Presidency</a></li><li><a href="gnu.html">GNU</a></li><li><a href="sa-wef.html">SA at WEF</a></li></ul></li><li><a class="sm-sec" href="saffa.html">SAFFA</a></li><li><a class="sm-sec" href="index.html?full=1">2026 LGE Results</a><ul><li><a href="index.html?full=1">Results</a></li><li><a href="build-your-coalition.html">Build Your Coalition</a></li><li><a href="map.html">Detailed Map</a></li><li><a href="polling.html">Polling</a></li><li><a href="party-intelligence.html">Party Intelligence</a></li></ul></li></ul></div></details>
     <a class="mh-brand" href="index.html">PREAMBLE</a>
     <nav class="mh-nav"><a href="us-sa-relations.html">US–SA</a><a href="madlanga.html">Madlanga Commission</a><a href="mbalula-v-dlamini-zuma.html">NDZ vs Mbalula</a><a href="mayors.html">Metros</a><a href="presidency.html">President’s Office</a><a href="saffa.html">SAFFA</a><a href="index.html?full=1">2026 LGE Results</a></nav>
-    <div class="mh-tools"><span class="mh-date" id="todayM" aria-hidden="true"></span><button class="ib" data-search><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span> <kbd>/</kbd></button></div>
+    <div class="mh-tools"><span class="mh-date" id="todayM" aria-hidden="true"></span><button class="ib" data-search><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span> <kbd>/</kbd></button><button type="button" class="tg" id="tg" aria-label="Switch to light mode"><i></i><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div>
   </div></header>
   <nav class="secs" aria-label="Sections"><a class="sc sc-face sc-trump" href="us-sa-relations.html"><span class="sc-c"><img src="assets/issues/donald-trump.webp" alt=""></span><span class="sc-l">Trump</span></a><a class="sc sc-wh" href="us-sa-relations.html" data-card="us-sa"><span class="sc-c"><img src="assets/sections/white-house.png" alt=""></span><span class="sc-l">US–SA</span></a><a class="sc sc-face sc-ram" href="presidency.html"><span class="sc-c"><img src="assets/presidency/cyril-ramaphosa.webp" alt=""></span><span class="sc-l">Ramaphosa</span></a><a class="sc sc-face sc-ndz" href="mbalula-v-dlamini-zuma.html"><span class="sc-c"><img src="assets/sections/ndz-cut.png" alt=""></span><span class="sc-l">Dlamini-Zuma</span></a><a class="sc sc-map" href="index.html?full=1"><span class="sc-c"><img src="assets/sections/sa-map.png" alt=""></span><span class="sc-l">2026 Elections</span></a><a class="sc sc-face sc-motha" href="judge-motha.html"><span class="sc-c"><img src="assets/sections/motha-cut.png" alt=""></span><span class="sc-l">Motha</span></a><a class="sc sc-uct" href="uct-gaza.html" data-card="uct-gaza"><span class="sc-c"><img src="assets/sections/uct.png?v=2" alt=""></span><span class="sc-l">UCT</span></a></nav>
   <div class="secs-prev" id="secsPrev" hidden></div>
@@ -932,6 +968,15 @@
       if (v === "C") card.querySelector(".slot3").innerHTML = `<div style="padding-bottom:14px">${html}</div>`;
     });
   })();
+  </script>
+  <script>
+    (() => {
+      const t = document.getElementById("tg"), root = document.documentElement;
+      const meta = document.querySelector('meta[name="theme-color"]') || document.head.appendChild(Object.assign(document.createElement("meta"), { name: "theme-color" }));
+      const sync = () => { const d = root.classList.contains("dark"); t.setAttribute("aria-pressed", d); t.setAttribute("aria-label", d ? "Switch to light mode" : "Switch to navy mode"); meta.content = d ? "#0c1724" : "#ffffff"; };
+      t.addEventListener("click", () => { root.classList.toggle("dark"); try { localStorage.setItem("pre-theme", root.classList.contains("dark") ? "dark" : "light"); } catch (e) {} sync(); });
+      sync();
+    })();
   </script>
 </body>
 </html>
