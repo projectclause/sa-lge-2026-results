@@ -552,6 +552,60 @@
    ],
    "q": "\"Clicks Group\" OR \"Clicks pharmacy\" OR \"Clicks stores\" OR \"Clicks retailer\" OR \"Clicks store\" OR \"Clicks+\" OR \"Bertina Engelbrecht\" OR \"Clicks ARC\" OR \"Clicks buying\" OR \"Clicks Group Ltd\"",
    "x": "job opportunit|vacanc|cashier|learnership|internship|click here|clicks away|seo|google|ad clicks|ai clicks|clickbait|mouse"
+  },
+  "AGL": {
+   "company": "Anglo American",
+   "source": "https://www.angloamerican.com/about-us/leadership-team",
+   "source_checked": "2026-12-12",
+   "note": "Anglo American's chair, executive directors and the CEOs of its production businesses, as listed on angloamerican.com. Roles change when the Teck merger completes.",
+   "people": [
+    {
+     "name": "Duncan Wanblad",
+     "role": "Chief Executive Officer",
+     "detail": "Executive director · CEO since 19 April 2022 · CEO designate of Anglo Teck",
+     "group": "exec"
+    },
+    {
+     "name": "John Heasley",
+     "role": "Chief Financial Officer",
+     "detail": "Executive director · CFO since 1 December 2023",
+     "group": "exec"
+    },
+    {
+     "name": "Stuart Chambers",
+     "role": "Chair",
+     "detail": "Director since September 2017 · Chair since November 2017",
+     "group": "exec"
+    },
+    {
+     "name": "Mpumi Zikalala",
+     "role": "CEO, Kumba Iron Ore",
+     "detail": "CEO of a production business · since January 2022",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-mpumi-zikalala.webp"
+    },
+    {
+     "name": "Ana Sanches",
+     "role": "CEO, Brazil",
+     "detail": "CEO of a production business · since December 2023",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-ana-sanches.webp"
+    },
+    {
+     "name": "Tony Power",
+     "role": "CEO, Peru",
+     "detail": "CEO of a production business · since January 2025",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-tony-power.webp"
+    },
+    {
+     "name": "Tzveta Tchorbadjieva",
+     "role": "Interim CEO, Chile",
+     "detail": "CEO of a production business · interim since July 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-tzveta-tchorbadjieva.webp"
+    }
+   ]
   }
  }
 }
