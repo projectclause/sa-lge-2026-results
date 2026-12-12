@@ -13,6 +13,7 @@
   const DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
   const longDay = (d) => `${DOW[new Date(d + "T12:00:00Z").getUTCDay()]} ${+d.slice(8)} ${MON[+d.slice(5, 7) - 1]}`;
   const whenTxt = (d) => { const n = dnum(d); return n === 0 ? "Today" : n === 1 ? "Tomorrow" : n === -1 ? "Yesterday" : longDay(d); };
+  const fmtShort = (d) => `${+d.slice(8)} ${MON[+d.slice(5, 7) - 1]}`;
   const ago = (t) => { const m = Math.max(1, Math.round((Date.now() - Date.parse(t)) / 6e4)); return m < 60 ? `${m}m` : m < 1440 ? `${Math.round(m / 60)}h` : `${Math.round(m / 1440)}d`; };
 
   let follow = []; try { follow = JSON.parse(localStorage.getItem("bs-follow") || "[]"); } catch (e) { /* private mode */ }
@@ -46,6 +47,7 @@
     const st = { scope: "all", kind: "All", all: false, day: null, q: "" };
 
     root.innerHTML = `
+      <nav class="bs-strip" id="bs-strip" aria-label="Reporting next"></nav>
       <div class="bs-pad bs-top"><div><p class="bs-kicker">Business Science <span class="bs-beta" title="Business Science is new and still being built">Beta</span></p><h1>Companies</h1>
         <p class="bs-sub">JSE Top 40 · results, calls and filings</p></div>
         <button class="bs-bell" type="button" aria-label="Followed companies reporting in the next 7 days"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>
@@ -76,6 +78,9 @@
       $("#bs-now").innerHTML = list.length ? list.map((e) => { const n = dnum(e.date);
         return `<button class="bs-st ${n === 0 ? "live" : n > 0 && n < 7 ? "soon" : ""}" data-t="${esc(e.c.ticker)}" title="${esc(e.c.name + ": " + e.type)}"><span class="ring"><span>${logo(e.c)}</span></span><b>${esc(e.c.short)}</b><small>${esc(whenTxt(e.date))}</small></button>`; }).join("")
         : `<p class="bs-empty bs-pad">${st.scope === "follow" ? "Follow companies below to see their dates here." : "No dates in the next few weeks."}</p>`;
+      // phones: the same seven-circle strip as the home page, pinned under the menu
+      $("#bs-strip").innerHTML = list.slice(0, 7).map((e) => { const n = dnum(e.date);
+        return `<button class="bs-sc ${n === 0 ? "live" : n > 0 && n < 7 ? "soon" : ""}" data-t="${esc(e.c.ticker)}" aria-label="${esc(e.c.name + ", " + e.type + ", " + whenTxt(e.date))}"><span class="c">${logo(e.c)}</span><span class="l">${esc(e.c.short)}</span><span class="d">${esc(n === 0 ? "Today" : n === 1 ? "Tomorrow" : fmtShort(e.date))}</span></button>`; }).join("");
     }
 
     function drawCal() {
