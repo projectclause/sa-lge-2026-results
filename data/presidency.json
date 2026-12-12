@@ -9,6 +9,62 @@
   },
   "reports": [
     {
+      "id": "p155",
+      "d": "2026-12-10",
+      "t": "2026-12-10T09:25:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "‘I have work to do’: Ramaphosa rejects calls to resign",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcWZDN1ktenFURjJhZGJYVGhWeVhzb3prLUFHSzU0UWJYNzZvaXNhM0FXZVFIbGN2dUQ5TkUyM2F0WXlMZngtNFhnQkU0dl9IaU1XdkE2QmMyTVRNT1otTWNfSzh0WDRUaFVkb19TSlRnRmJ3V2I0WlpQRFJLOGlVMDlPWmpobnRzWXZMNnpGYkpMN19BMVZIcTdPVWdXNDBVbkE0?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p154",
+      "d": "2026-12-12",
+      "t": "2026-12-12T10:53:14Z",
+      "scope": "South Africa",
+      "src": "The Presidency",
+      "logo": null,
+      "h": "President Ramaphosa meets with Sam Altman, Chief Executive Officer of OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM2VIamNPV0lHM2h3bVVXQnNUY2JzME9oWFA4b0pvU3EyN2syVmpORHh6andNbGh4Vi1BYnRnZGdFYmlwREFEMnRXYWZ5TWZodWFNaW12cnFQbzBqdkpMazVYZEtNYTZwNy04d1ZPM0kwN1N5eU9PMVhacDhmbVVzQXdWREVvMmJZQjd1Tk12WEJxNFJKaTF0S0p3Y1hlZUdNdkE?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p153",
+      "d": "2026-12-12",
+      "t": "2026-12-12T11:44:39Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Ramaphosa champions SA in talks with OpenAI's Sam Altman",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0d6dV9YdmJRTVBVZnRPUnAyeHBuQVhaTGlsX2RLenZRc0R1LU5ZWkJEVmxRd0pLS1UwUUFGeWRBTFJLU09pN25LR2tuTVc1M3BQQzdIZ281SndrSFNpUXU0cV9CWkRCbThNdWx1VWItV3JrMk5FTndDZW1HX3k1N25xSnBHeDZQbzBlMHozbGdqQQ?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p152",
+      "d": "2026-12-12",
+      "t": "2026-12-12T13:27:43Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Ramaphosa, OpenAI CEO Sam Altman explore AI co-operation in South Africa",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnpGeEJRZmxGdm9MNjM3VGtIb3lBNzA4ejVTNnR1QUVHXzc5TFVKcnJwYnppYnpvV2Z6Q09QYWZGaUZIRFRkNlFWWmJPeG9JRmY0emlqQ0hubkVhamlmeG5xSE9pSHVpWHpsOXdnYngwZVh6N0dtVEVGeU0wakE0dENESGl2V25oYWdtdmhkMW1lNHJ0RXdDZDdqa250Y3dyaXVxYUtjM1o2TkRNdGk4Y1ZQTGVxVnNsbmtZ?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p151",
       "d": "2026-12-12",
       "t": "2026-12-12T11:11:23Z",
@@ -1980,14 +2036,19 @@
     {
       "id": "openai-talks",
       "cat": "Economy",
-      "h": "Ramaphosa meets OpenAI’s Sam Altman on AI collaboration after Silicon Valley visit",
-      "dek": "President Cyril Ramaphosa has held talks with OpenAI chief executive Sam Altman on artificial intelligence collaboration for South Africa, Wisevoter reports. SABC News reports the meeting followed his Silicon Valley visit.",
+      "h": "Ramaphosa meets OpenAI’s Sam Altman on AI co-operation for South Africa",
+      "dek": "President Cyril Ramaphosa has met OpenAI chief executive Sam Altman to explore artificial intelligence co-operation in South Africa, The Presidency, IOL and EWN report. SABC News reports the meeting followed his Silicon Valley visit.",
       "brief": [
-        "Wisevoter reports Ramaphosa held virtual talks with OpenAI chief executive Sam Altman on AI collaboration for South Africa.",
-        "SABC News reports the President met the OpenAI chief executive after his visit to Silicon Valley."
+        "The Presidency says President Ramaphosa met Sam Altman, chief executive of OpenAI.",
+        "IOL reports the two explored AI co-operation in South Africa.",
+        "EWN reports Ramaphosa championed South Africa in the talks.",
+        "SABC News reports the meeting followed the President’s Silicon Valley visit."
       ],
       "auto": true,
       "r": [
+        "p154",
+        "p153",
+        "p152",
         "p151",
         "p148"
       ]
@@ -2118,6 +2179,7 @@
         "In Daily Maverick a writer argues he has had a bad year and next year will be worse, and in the Financial Mail Natasha Marrian writes the ANC’s succession scramble is under way"
       ],
       "r": [
+        "p155",
         "p140",
         "p116",
         "p117",

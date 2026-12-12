@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m259",
+      "d": "2026-12-12",
+      "t": "2026-12-12T06:52:17Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "Buffalo City mayor Princess Faku brushes off calls for her removal",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaUVhRjdfOXdiMzhRZkJwbWItSEtIU3hYTldIYlFZUkhPcU5DSVVWWHA3ZFZ4OFZLWUdFSTZ5VEdvNzZSSzRVaHR2ZXFJTDRPenJURGd3MDhfT1pKQTU4NHpPWVNhSHJHWm9MX1BILW5PWmxVYV9WU0hhVnk0dXNYTkhuQTg3SUU5NkRQVDMxSTJLXy1oVmJJQXA3MktYSW0xMEpGdHF3RVBFczFoQmxFbFE4cEFmU2M?oc=5",
+      "who": [
+        "buf"
+      ],
+      "auto": true
+    },
+    {
       "id": "m258",
       "d": "2026-12-11",
       "t": "2026-12-11T13:10:00Z",
@@ -3873,6 +3887,7 @@
         "News24 reports Kwankwa will return to Parliament"
       ],
       "r": [
+        "m259",
         "m219",
         "m220",
         "m202",
