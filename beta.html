@@ -924,6 +924,38 @@
       }).join("");
     })();
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
+    // Business Science company tracker: the Top 40 company that reports next (Richemont before its 14 Jan update) leads the
+    // home page, drawn as a story card: the company and its board as players, each with the stories that name them (30 days).
+    // Data from data/jse-trackers.json (board, photos) and data/jse-tracker-news.json (hourly Google News); its own clicks.
+    try {
+      const [TC, TN, T4] = await Promise.all(["data/jse-trackers.json", "data/jse-tracker-news.json", "data/jse-top40.json"].map((u) => fetch(u, { cache: "no-cache" }).then((r) => r.json())));
+      const CO = Object.fromEntries(T4.companies.map((c) => [c.ticker, c]));
+      const nextEv = (tk) => ((CO[tk] || {}).events || []).filter((e) => e.date >= D.today).sort((a, b) => a.date.localeCompare(b.date))[0];
+      const tk = Object.keys(TC.trackers).filter((k) => CO[k] && nextEv(k)).sort((a, b) => nextEv(a).date.localeCompare(nextEv(b).date))[0];
+      const T = tk && TC.trackers[tk], N = tk && (TN.trackers || {})[tk];
+      if (T && N) {
+        const c = CO[tk], ev = nextEv(tk), co = T.company || c.short;
+        // the stories kept (the latest 20), counted as the full 30-day total: the list is padded with empty slots, which the
+        // home card's helpers skip when they pick stories to show but which the ring and "N reports" count
+        const rs = (x) => { const l = ((x && x.items) || []).map((r) => ({ h: r.h, url: r.url, src: r.src, t: r.t, d: String(r.t || "").slice(0, 10) })); if (x && x.n > l.length) l.length = x.n; return l; };
+        const SR = { "Group Chief Executive Officer": "CEO", "Chief Executive Officer": "CEO", "Chief Finance Officer": "CFO", "Chief Financial Officer": "CFO", "Non-executive Co-Deputy Chairman": "Deputy chair", "Lead Independent Director": "Lead independent", "Group Company Secretary & Director of Corporate Affairs": "Company secretary", "Independent Chairman": "Chairman", "Independent Non-executive Director": "Independent", "Alternate Non-executive Director": "Alternate", "Non-executive Director": "Non-executive" };
+        const BP = [{ n: co, role: `${c.sector || "Company"} · JSE: ${c.ticker}`, short: "JSE: " + c.ticker, img: c.logo, rs: rs(N.company), surname: co }]
+          .concat(T.people.map((p) => ({ n: p.name, role: p.role, short: SR[p.role] || p.role, img: p.img, rs: rs((N.people || {})[p.name]), surname: p.name.split(" ").slice(1).join(" ") })));
+        BP.forEach((p, i) => { if (i && BP.filter((q, j) => j && q.surname === p.surname).length > 1) p.dup = true; }); BP.forEach((p) => { if (p.dup) p.surname = p.n[0] + ". " + p.surname; });
+        const bmax = Math.max(1, ...BP.map((p) => p.rs.length));
+        const newestT = BP.flatMap((p) => p.rs.filter(Boolean)).map((r) => r.t).filter(Boolean).sort().pop();
+        const html = `<article class="card A bsc" data-v="A"><div class="c-head"><b><a href="business-science.html">${esc(co)} tracker</a></b><span class="when-t${whenAgo({ rs: [{ t: newestT }] }).fresh ? " fresh" : ""}">${whenAgo({ rs: [{ t: newestT }] }).txt}</span></div>
+          <div class="pad"><p class="clbl">Important people at ${esc(co)}</p><div class="players">${BP.map((p, i) => `<button class="pl" data-bp="${i}" aria-pressed="${i === 0}">${ring(p, bmax, "", true)}<b>${esc(p.surname)}</b><small>${esc(p.short)}</small></button>`).join("")}</div>
+            <div class="slot" style="margin-top:10px">${pickP(BP[0], bmax)}</div></div>
+          ${ev ? `<div class="pad hr"><div class="watch"><b>Watch for · ${day(ev.date)}</b>${esc(co)} ${esc(String(ev.type).toLowerCase())}</div></div>` : ""}
+          <a class="foot" href="business-science.html"><span>Business Science · JSE Top 40</span><span class="sar">See all the reporting <i aria-hidden="true">→</i></span></a></article>`;
+        cols.insertAdjacentHTML("afterbegin", html);
+        const bc = cols.querySelector(".bsc");
+        bc.addEventListener("click", (e) => { const b = e.target.closest("[data-bp]"); if (!b) return; e.stopPropagation();
+          bc.querySelectorAll("[data-bp]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+          bc.querySelector(".slot").innerHTML = pickP(BP[+b.dataset.bp], bmax); });
+      }
+    } catch (e) { /* the company card is extra: the page carries on without it */ }
     { const first = cols.querySelector(".card"); if (first && window.__hl) first.insertAdjacentHTML("afterend", `<section class="hl-ph" aria-label="News events we are following">${window.__hl}</section>`); }
     // today's date (South African time) sits above the column; the LIVE line always sits at the top of the first card
     // Always South African time (SAST, UTC+2, no daylight saving), written out in full: "Friday, 11 December 2026".
