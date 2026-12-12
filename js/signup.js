@@ -27,7 +27,7 @@
 .su .su-x{position:absolute;top:12px;right:12px;width:32px;height:32px;border:0;border-radius:50%;background:rgba(255,255,255,.1);color:#c7d3e3;font-size:20px;line-height:32px;cursor:pointer}
 .su .su-brand{margin:0;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#7fe9ff}
 .su .su-box h2{margin:10px 0 10px;font-size:34px;line-height:1.06;font-weight:800;letter-spacing:-.02em;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
-.su .su-note{margin:0 auto 20px;max-width:380px;color:#c7d3e3;font:400 16px/1.5 Georgia,"Source Serif 4",serif}
+.su .su-note{margin:0 auto 20px;max-width:380px;color:#c7d3e3;font:500 17px/1.45 "DM Sans",system-ui,sans-serif}
 .su .su-lab{display:none}
 .su .su-row{display:flex;gap:8px}
 .su .su-row input,.su .su-in{flex:1;min-width:0;width:100%;box-sizing:border-box;padding:13px 14px;border:1px solid rgba(255,255,255,.25);border-radius:8px;background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:16px;margin:0 0 10px}
@@ -126,7 +126,7 @@
         <button type="button" class="su-x" aria-label="Close">×</button>
         <p class="su-brand">Early Access</p>
         <h2 id="su-h">${TAG}</h2>
-        <p class="su-note">Business, politics and sport in South Africa, tracked hour by hour. Get what's rising before it's everywhere.</p>
+        <p class="su-note">Discover Trends Before Everyone Else</p>
         <label class="su-lab" for="su-email">Email address</label>
         <div class="su-row">
           <input id="su-email" type="email" name="email" autocomplete="email" inputmode="email" required placeholder="Your email">
