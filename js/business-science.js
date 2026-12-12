@@ -128,7 +128,7 @@
     const DOCICON = { "Results announcement": "📄", Presentation: "📊", Webcast: "🎧", Transcript: "📝", "Annual financial statements": "📘", "Data pack / supplementary": "🧮", Video: "🎬" };
     const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
     const fmtDay = (d) => d ? `${+d.slice(8)} ${MON[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}` : "";
-    const docRow = (x) => `<a class="bs-doc" href="${esc(x.url)}" target="_blank" rel="noopener"><span class="di" aria-hidden="true">${DOCICON[x.kind] || "📄"}</span><span class="dt"><b>${esc(x.kind)}</b><small>${esc(x.title && x.title !== x.kind ? x.title : host(x.url))}</small></span><span class="dx" aria-hidden="true">↗</span></a>`;
+    const docRow = (x) => `<a class="bs-doc" href="${esc(x.url)}" target="_blank" rel="noopener"><span class="di" aria-hidden="true">${DOCICON[x.kind] || "📄"}</span><span class="dt"><b>${esc(x.kind)}</b><small>${x.source === "republisher" ? `Copy on ${esc(host(x.url))} · ` : ""}${esc(x.title && x.title !== x.kind ? x.title : host(x.url))}</small></span><span class="dx" aria-hidden="true">↗</span></a>`;
     function coTab(t, tab) {
       const c = BY[t], D = DOCS[t] || {};
       const ev = (c.events || []).slice().sort((a, b) => a.date.localeCompare(b.date));
