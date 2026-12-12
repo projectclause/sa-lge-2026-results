@@ -48,10 +48,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .graph svg{display:block}
 .graph svg .hit{cursor:pointer}
 .leg{position:absolute;left:16px;bottom:12px;display:flex;gap:14px;font:500 10.5px "DM Sans";color:var(--mute)}.leg i{display:inline-block;vertical-align:-1px;margin-right:5px;width:9px;height:9px;border-radius:50%}
-.insp .lvw{margin:2px 0 14px;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.live{display:flex;flex-wrap:wrap;align-items:center;gap:4px 7px;font:500 12px "DM Sans"}
+.bar .live{margin-left:auto;display:flex;flex-wrap:nowrap;align-items:center;gap:7px;font:500 12px "DM Sans"}
 .live-b{background:#c0272d;color:#fff;font:800 11.5px "DM Sans";letter-spacing:.06em;padding:3px 7px;border-radius:3px}
-.live-t{color:#ef5350}.live-c{color:var(--mute);flex-basis:100%}.live-c .live-dot{display:none}.live-c b{display:inline-block;min-width:2ch;text-align:right;color:var(--txt)}
+.live-t{color:#ef5350}.live-c{color:var(--mute)}.live-c b{display:inline-block;min-width:2ch;text-align:right;color:var(--txt)}
 .idt{display:block;font:500 12.5px "DM Sans";color:#aab4c2;margin-bottom:6px}
 .insp h1{font:600 21px/1.22 "Cooper Hewitt","DM Sans",sans-serif;letter-spacing:-.005em;color:#fff;margin:0 0 10px}
 .insp h1 .pre{color:#6f7d90}
@@ -71,7 +70,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .bar{height:auto;min-height:52px;flex-wrap:wrap;padding:10px 16px;gap:10px}.crumb{display:none}.q{bottom:14px;height:46px}
   .grid{display:flex;flex-direction:column}
   .note{order:9}.insp{order:1}.graph{order:2;height:620px}.side{order:3}.hist{order:4}.wire{order:5}
-  .live-c{flex-basis:auto}.live-c .live-dot{display:inline}
+  .bar .live{font-size:11.5px}.live-c{display:none}
   .side .ent:nth-child(n+9){display:none}.side.all .ent{display:grid}
 }
 </style>
@@ -80,6 +79,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <header class="bar">
   <a class="logo" href="index.html">PREAMBLE</a>
   <nav class="crumb"><a href="news-tracker.html">News Tracker</a> / <a id="tlink" href="#"><b id="tname">…</b></a></nav>
+  <p class="live" id="live"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p>
 </header>
 <label class="q"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search people, journalists, outlets, stories…" aria-label="Search this tracker"></label>
 <main class="grid">
@@ -93,7 +93,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <div class="leg" id="leg"></div>
   </section>
   <section class="p insp" aria-label="Selected story" id="insp">
-    <div class="lvw"><p class="live" id="live"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p></div>
     <div id="story"></div>
   </section>
   <section class="p hist" aria-label="Daily reports, last 60 days">
