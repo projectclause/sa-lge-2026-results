@@ -393,7 +393,7 @@
     .hl-num { grid-column: 2; grid-row: 1; text-align: right; white-space: nowrap; }
     .hl-num b { font: 500 19px/1 "DM Sans", sans-serif; } .hl-num small { font-size: 11px; margin-left: 3px; }
     .hl-num em { display: block; font-style: normal; font-size: 10.5px; color: #777; margin-top: 3px; }
-    .hl-trending { background: #f2d4d4; color: #8f1d1d; } .hl-emerging { background: #d3e1ee; color: #2c5d88; }
+    .hl-trending { background: #c9f078; color: #20380a; } .hl-emerging { background: #fbd56b; color: #5e3f00; }
     .hl-developing { background: #e4e4e4; color: #555; } .hl-cooling { background: #eeeae0; color: #7a6a45; }
     @media (max-width: 1239px) { .side-top { display: none; } }
     /* phones: the same list sits under the first story card, numbered, each number in its story's label colour */
@@ -404,8 +404,8 @@
       .hl-ph .hl-row { position: relative; padding-left: 34px; counter-increment: hl; }
       .hl-ph .hl-row::before { content: counter(hl); position: absolute; left: 0; top: 11px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
         font: 600 10.5px/1 "DM Sans", sans-serif; font-variant-numeric: tabular-nums; background: #ececec; color: #555; }
-      .hl-ph .hl-row:has(.hl-pill.hl-emerging)::before { background: #dbe6f3; color: #1f4f8a; }
-      .hl-ph .hl-row:has(.hl-pill.hl-trending)::before { background: #f6dcdc; color: #a3262b; }
+      .hl-ph .hl-row:has(.hl-pill.hl-emerging)::before { background: #fbd56b; color: #5e3f00; }
+      .hl-ph .hl-row:has(.hl-pill.hl-trending)::before { background: #c9f078; color: #20380a; }
     }
     /* desktop: 28px of space between the Metros strip and the columns below it */
     @media (min-width: 701px) { main.wrap { padding-top: 28px; } }
