@@ -288,3 +288,21 @@
 .bs-htab tbody th small { display: block; color: #8a8b92; font-weight: 400; font-size: 11.5px; }
 .bs-htab th:first-child, .bs-htab td:first-child { position: sticky; left: 0; background: #111214; text-align: left; }
 .bs-htab a { color: #c9cad0; text-decoration: none; font-size: 16px; }
+
+/* ---- webcasts: blurred preview with "Coming soon" ---- */
+.bs-soon { position: relative; border-radius: 18px; overflow: hidden; }
+.bs-soon-in { filter: blur(9px) saturate(.9); opacity: .75; pointer-events: none; user-select: none; transform: scale(1.02); }
+.bs-soon-tag { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 16px; background: radial-gradient(closest-side, rgba(10,10,12,.55), rgba(10,10,12,.15)); }
+.bs-soon-tag b { display: inline-block; padding: 8px 18px; border-radius: 999px; background: #f4f4f5; color: #111; font-size: 15px; font-weight: 700; letter-spacing: .02em; }
+.bs-soon-tag span { color: rgba(255,255,255,.85); font-size: 14px; max-width: 30ch; }
+.bs-soon-pl { margin: 26px 0 8px; background: rgba(255,255,255,.08); }
+.bs-player { padding: 26px 22px 22px; }
+.bs-player .bar { height: 6px; border-radius: 3px; background: rgba(255,255,255,.22); }
+.bs-player .bar i { display: block; height: 100%; border-radius: 3px; background: #fff; }
+.bs-player .tm { display: flex; justify-content: space-between; margin-top: 8px; color: rgba(255,255,255,.6); font-size: 13px; }
+.bs-player .ctl { display: flex; align-items: center; justify-content: center; gap: 34px; margin-top: 14px; }
+.bs-player .sk { width: 44px; height: 44px; border-radius: 50%; border: 2px solid rgba(255,255,255,.7); display: grid; place-items: center; font-size: 13px; font-weight: 700; }
+.bs-player .pb { width: 72px; height: 72px; border-radius: 50%; background: #f4f4f5; color: #111; display: grid; place-items: center; }
+.bs-player .pb svg { width: 30px; height: 30px; }
+.bs-ext { margin: 6px 4px 0; font-size: 14px; }
+.bs-ext a { color: rgba(255,255,255,.7); }

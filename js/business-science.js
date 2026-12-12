@@ -111,8 +111,8 @@
       const casts = events.filter((e) => e.webcast_url && dnum(e.date) <= 0).sort((a, b) => b.date.localeCompare(a.date));
       const mine = last && casts.find((e) => e.c.ticker === last.t && e.date === last.d);
       const list = mine ? [mine, ...casts.filter((e) => e !== mine)].slice(0, 3) : casts.slice(0, 3);
-      $("#bs-listen").innerHTML = list.length ? `<h2 class="bs-h bs-pad">${mine ? "Continue listening" : "Results webcasts"}</h2><p class="bs-hs bs-pad">${mine ? "Pick up where you left off" : "Recordings of the latest results presentations"}</p>
-        <div class="bs-list bs-casts">${list.map((e) => `<a class="bs-cast" href="${esc(e.webcast_url)}" target="_blank" rel="noopener" data-lt="${esc(e.c.ticker)}" data-ld="${esc(e.date)}" data-pi="${periodsOf(e.c.ticker).findIndex((p) => p.date === e.date)}">${logo(e.c)}<span class="tx"><b>${esc(e.c.short)}</b><small><i>T</i><i>▭</i><i>▮</i> ${esc(e.period || e.type)}</small></span><span class="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l9 5-9 5z" fill="currentColor"/></svg></span></a>`).join("")}</div>` : "";
+      $("#bs-listen").innerHTML = list.length ? `<h2 class="bs-h bs-pad">Results webcasts</h2><p class="bs-hs bs-pad">Listen to results calls right here, with live transcripts</p>
+        <div class="bs-soon"><div class="bs-soon-in" aria-hidden="true" inert><div class="bs-list bs-casts">${list.map((e) => `<a class="bs-cast" href="${esc(e.webcast_url)}" target="_blank" rel="noopener" data-lt="${esc(e.c.ticker)}" data-ld="${esc(e.date)}" data-pi="${periodsOf(e.c.ticker).findIndex((p) => p.date === e.date)}">${logo(e.c)}<span class="tx"><b>${esc(e.c.short)}</b><small><i>T</i><i>▭</i><i>▮</i> ${esc(e.period || e.type)}</small></span><span class="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l9 5-9 5z" fill="currentColor"/></svg></span></a>`).join("")}</div></div><div class="bs-soon-tag"><b>Coming soon</b><span>Webcasts and transcripts in Preamble</span></div></div>` : "";
     }
 
     function drawGrid() {
@@ -261,7 +261,11 @@
       show(`<div class="bs-pg-top"><button class="bs-round bs-back" data-co-back="${esc(t)}" aria-label="Back to ${esc(c.short)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="bs-pg-t"></span>${followBtn(t, "glass")}</div>
         <div class="bs-art">${logo(c)}</div>
         <div class="bs-evh"><div><h2 id="bs-sh-n">${esc(p.period)}</h2><p>${esc(c.short)} · ${esc(p.type || "Results")}</p></div></div>
-        ${web ? `<a class="bs-listen" href="${esc(web.url)}" target="_blank" rel="noopener"><span class="pb">${playI}</span><span><b>Listen to the webcast</b><small>Opens on ${esc(host(web.url))}</small></span></a>` : `<p class="bs-nocast">No webcast recording collected for this event.</p>`}
+        <div class="bs-soon bs-soon-pl"><div class="bs-soon-in bs-player" aria-hidden="true" inert>
+          <div class="bar"><i style="width:34%"></i></div><div class="tm"><span>–:–</span><span>–:–</span></div>
+          <div class="ctl"><span class="sk">15</span><span class="pb">${playI}</span><span class="sk">15</span></div></div>
+          <div class="bs-soon-tag"><b>Coming soon</b><span>Listen to the webcast in Preamble, with a live transcript</span></div></div>
+        ${web ? `<p class="bs-ext"><a href="${esc(web.url)}" target="_blank" rel="noopener">Meanwhile, listen on ${esc(host(web.url))} ↗</a></p>` : ""}
         ${tr ? `<a class="bs-card" href="${esc(tr.url)}" target="_blank" rel="noopener"><p>${esc(tr.title && tr.title !== "Transcript" ? tr.title : "Everything management said on the call, word for word.")}</p><span class="bs-chipb">T&nbsp; Transcript</span></a>` : ""}
         ${sl ? `<a class="bs-card bs-slidecard" href="${esc(sl.url)}" target="_blank" rel="noopener" style="--lb:${esc(c.logo_bg || "#26272b")}">${logo(c)}<small>Investor presentation</small><b>${esc(p.period)} results</b>${p.date ? `<small>${esc(fmtDay(p.date))}</small>` : ""}<span class="bs-chipb">▭&nbsp; Slides</span></a>` : ""}
         ${rep ? `<a class="bs-rowcard" href="${esc(rep.url)}" target="_blank" rel="noopener"><span class="ri">▮</span><b>Report</b><small>${rep.source === "republisher" ? "Copy on " + esc(host(rep.url)) : esc(host(rep.url))}</small>${chev}</a>` : ""}
