@@ -40,24 +40,24 @@
 .su .su-msg{margin:10px 0 0;font-size:14px}.su .su-msg:empty{display:none}.su .su-ok{color:#3dff8f;font-weight:700;font-size:16px}.su .su-err{color:#ff8a80}
 .su .su-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 @media (max-width:420px){.su .su-box{padding:34px 20px 24px}.su .su-box h2{font-size:29px}.su .su-row{flex-direction:column}.su .su-go{padding:13px}}
-/* smoky grey liquid glass, white text, white pill button */
-.su .su-box{background:linear-gradient(180deg,rgba(30,30,32,.55),rgba(30,30,32,.42));-webkit-backdrop-filter:blur(26px) saturate(170%);backdrop-filter:blur(26px) saturate(170%);color:#fff;border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 20px 50px rgba(0,0,0,.35)}
+/* solid black, white text, white button with rounded corners */
+.su .su-box{background:#000;color:#fff;border:1px solid rgba(255,255,255,.1);box-shadow:0 20px 50px rgba(0,0,0,.45)}
 .su .su-box::before,.su .su-box::after{display:none}
 .su-back{background:rgba(6,14,28,.35)}
 .su .su-brand{color:rgba(255,255,255,.65)}
 .su .su-box h2{background:none;-webkit-background-clip:initial;background-clip:initial;color:#fff}
 .su .su-note{color:rgba(255,255,255,.8)}.su .su-priv{color:rgba(255,255,255,.7)}
-.su .su-row input,.su .su-in{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:999px;padding:13px 18px}
+.su .su-row input,.su .su-in{background:#1a1a1a;border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:10px;padding:13px 16px}
 .su .su-row input::placeholder,.su .su-in::placeholder{color:rgba(255,255,255,.55)}
 .su .su-row input:focus,.su .su-in:focus{outline:none;border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.15)}
-.su .su-go{border-radius:999px;padding:0 24px;background:#fff;color:#0a0a0a}.su .su-go-w{padding:14px}
+.su .su-go{border-radius:10px;padding:0 24px;background:#fff;color:#0a0a0a}.su .su-go-w{padding:14px}
 .su .su-x{background:rgba(255,255,255,.14);color:#fff}
 .su .su-ok{color:#fff}.su .su-err{color:#ffb4ab}
 @media (max-width:420px){.su .su-go{padding:14px 24px}}
 /* phones: the one-minute pop-up is a sheet that slides up over the bottom half of the screen */
 @media (max-width:720px){
 .su.su-bar{place-items:end stretch;padding:0}
-.su.su-bar .su-box{width:100%;max-width:none;min-height:50vh;border-radius:26px 26px 0 0;display:flex;flex-direction:column;justify-content:center;padding:34px 22px max(26px,env(safe-area-inset-bottom));transform:translateY(100%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.su.su-bar .su-box{width:100%;max-width:none;min-height:50vh;border-radius:0;border-width:1px 0 0;display:flex;flex-direction:column;justify-content:center;padding:34px 22px max(26px,env(safe-area-inset-bottom));transform:translateY(100%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
 .su.su-bar.on .su-box{transform:none}
 .su.su-bar .su-box::before{display:block;content:"";position:absolute;top:10px;left:50%;width:40px;height:5px;margin-left:-20px;border-radius:3px;background:rgba(255,255,255,.35)}
 .su.su-bar .su-x{top:16px}
