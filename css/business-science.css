@@ -316,8 +316,9 @@ body.bs-page *:not(.brand):not(.brand *), body.bs-page input, body.bs-page butto
 .bs-strip { display: none; }
 @media (max-width: 700px) {
   .bs { padding-top: 0; }
-  .bs-strip { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; padding: 10px 8px 8px; margin: 0 0 18px; background: #0a1420; border-bottom: 1px solid #22364a; position: sticky; top: 52px; z-index: 25; }
-  .bs-sc { display: grid; justify-items: center; align-content: start; gap: 5px; min-width: 0; padding: 0; border: 0; background: none; color: #e8edf3; cursor: pointer; font: inherit; }
+  .bs-strip { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 12px) / 7); gap: 2px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; padding: 10px 8px 8px; margin: 0 0 18px; background: #0a1420; border-bottom: 1px solid #22364a; position: sticky; top: 52px; z-index: 25; }
+  .bs-strip::-webkit-scrollbar { display: none; }
+  .bs-sc { scroll-snap-align: start; display: grid; justify-items: center; align-content: start; gap: 5px; min-width: 0; padding: 0; border: 0; background: none; color: #e8edf3; cursor: pointer; font: inherit; }
   .bs-sc .c { width: min(44px, 11.5vw); height: min(44px, 11.5vw); border-radius: 50%; display: grid; place-items: center; position: relative; box-shadow: 0 0 0 1px #2a4058; }
   .bs-sc .c .bs-logo { width: 100%; height: 100%; border-radius: 50%; font-size: 12px; }
   .bs-sc .c .bs-logo.own img { transform: scale(.8); }

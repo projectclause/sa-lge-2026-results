@@ -79,7 +79,8 @@
         return `<button class="bs-st ${n === 0 ? "live" : n > 0 && n < 7 ? "soon" : ""}" data-t="${esc(e.c.ticker)}" title="${esc(e.c.name + ": " + e.type)}"><span class="ring"><span>${logo(e.c)}</span></span><b>${esc(e.c.short)}</b><small>${esc(whenTxt(e.date))}</small></button>`; }).join("")
         : `<p class="bs-empty bs-pad">${st.scope === "follow" ? "Follow companies below to see their dates here." : "No dates in the next few weeks."}</p>`;
       // phones: the same seven-circle strip as the home page, pinned under the menu
-      $("#bs-strip").innerHTML = list.slice(0, 7).map((e) => { const n = dnum(e.date);
+      const all = (up.length ? up : past).filter((e, i, a) => a.findIndex((x) => x.c.ticker === e.c.ticker) === i);
+      $("#bs-strip").innerHTML = all.map((e) => { const n = dnum(e.date);
         return `<button class="bs-sc ${n === 0 ? "live" : n > 0 && n < 7 ? "soon" : ""}" data-t="${esc(e.c.ticker)}" aria-label="${esc(e.c.name + ", " + e.type + ", " + whenTxt(e.date))}"><span class="c">${logo(e.c)}</span><span class="l">${esc(e.c.short)}</span><span class="d">${esc(n === 0 ? "Today" : n === 1 ? "Tomorrow" : fmtShort(e.date))}</span></button>`; }).join("");
     }
 
