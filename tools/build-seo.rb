@@ -104,7 +104,7 @@ STORIES.each do |s|
   title = "#{s[:h]} | Coalitions Tracker | PREAMBLE"
   ld = { "@context" => "https://schema.org", "@type" => "NewsArticle", "headline" => s[:h][0, 110], "description" => s[:dek],
          "datePublished" => s[:first], "dateModified" => s[:upd], "url" => url, "mainEntityOfPage" => url, "inLanguage" => "en-ZA",
-         "image" => ["#{SITE}/assets/share-card.png"], "articleSection" => "Coalitions Tracker · #{s[:scope]}",
+         "image" => ["#{SITE}/assets/share-preview.jpg"], "articleSection" => "Coalitions Tracker · #{s[:scope]}",
          "author" => { "@type" => "Organization", "name" => "Preamble", "url" => "#{SITE}/" }, "publisher" => PUBLISHER,
          "about" => ["2026 South African municipal elections", "Coalition government", s[:place]].compact,
          "isBasedOn" => s[:cov].first(20).map { |c| c[3] } }
@@ -145,12 +145,12 @@ STORIES.each do |s|
       <meta property="og:title" content="#{esc(s[:h])}">
       <meta property="og:description" content="#{esc(s[:dek])}">
       <meta property="og:url" content="#{url}">
-      <meta property="og:image" content="#{SITE}/assets/share-card.png">
+      <meta property="og:image" content="#{SITE}/assets/share-preview.jpg">
       <meta property="article:modified_time" content="#{s[:upd]}">
       <meta name="twitter:card" content="summary_large_image">
       <meta name="twitter:title" content="#{esc(s[:h])}">
       <meta name="twitter:description" content="#{esc(s[:dek])}">
-      <meta name="twitter:image" content="#{SITE}/assets/share-card.png">
+      <meta name="twitter:image" content="#{SITE}/assets/share-preview.jpg">
       <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet">
       #{css}
       #{jsonld(ld)}
