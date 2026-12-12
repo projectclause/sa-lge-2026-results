@@ -11,6 +11,37 @@
   const send = (fields) => SIGNUP_URL
     ? fetch(SIGNUP_URL, { method: "POST", mode: "no-cors", body: new URLSearchParams(Object.assign({ page: location.pathname, device: matchMedia("(max-width: 720px)").matches ? "phone" : "desktop" }, fields)) })
     : Promise.reject(new Error("off"));
+  // the Preamble Briefing look (design B): navy card, neon-green-to-sky-blue headline and button.
+  // Kept here so every page that loads this file (Beta included) gets the same box.
+  const TAG = "Find Trends Before Competitors";
+  if (!document.getElementById("su-b-css")) {
+    const st = document.createElement("style"); st.id = "su-b-css";
+    st.textContent = `
+.su{position:fixed;inset:0;z-index:10050;display:grid;place-items:center;padding:16px;opacity:0;transition:opacity .25s;font-family:"DM Sans",system-ui,sans-serif}
+.su.on{opacity:1}.su-back{position:absolute;inset:0;background:rgba(6,14,28,.6);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.su .su-box{--g:linear-gradient(90deg,#3dff8f 0%,#2ff3e0 45%,#38bdf8 100%);position:relative;width:min(480px,100%);box-sizing:border-box;background:#0b1b33;color:#fff;text-align:center;padding:38px 30px 28px;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);transform:translateY(10px);transition:transform .25s}
+.su.on .su-box{transform:none}
+.su .su-box::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--g)}
+.su .su-box::after{content:"";position:absolute;inset:auto -15% -75% -15%;height:120%;background:radial-gradient(closest-side,rgba(47,243,224,.2),transparent);pointer-events:none}
+.su .su-box>*{position:relative;z-index:1}
+.su .su-x{position:absolute;top:12px;right:12px;width:32px;height:32px;border:0;border-radius:50%;background:rgba(255,255,255,.1);color:#c7d3e3;font-size:20px;line-height:32px;cursor:pointer}
+.su .su-brand{margin:0;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#7fe9ff}
+.su .su-box h2{margin:10px 0 10px;font-size:34px;line-height:1.06;font-weight:800;letter-spacing:-.02em;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.su .su-note{margin:0 auto 20px;max-width:380px;color:#c7d3e3;font:400 16px/1.5 Georgia,"Source Serif 4",serif}
+.su .su-lab{display:none}
+.su .su-row{display:flex;gap:8px}
+.su .su-row input,.su .su-in{flex:1;min-width:0;width:100%;box-sizing:border-box;padding:13px 14px;border:1px solid rgba(255,255,255,.25);border-radius:8px;background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:16px;margin:0 0 10px}
+.su .su-row input{margin:0}
+.su .su-row input::placeholder,.su .su-in::placeholder{color:#9fb0c6}
+.su .su-row input:focus,.su .su-in:focus{outline:2px solid #2ff3e0;outline-offset:1px}
+.su .su-go{flex:none;padding:0 20px;border:0;border-radius:8px;background:var(--g);color:#04121f;font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.su .su-go-w{width:100%;padding:14px}.su .su-go:disabled{opacity:.6}
+.su .su-priv{margin:12px 0 0;font-size:12px;line-height:1.4;color:#8ea0b8}.su .su-priv a{color:inherit;text-decoration:underline}
+.su .su-msg{margin:10px 0 0;font-size:14px}.su .su-msg:empty{display:none}.su .su-ok{color:#3dff8f;font-weight:700;font-size:16px}.su .su-err{color:#ff8a80}
+.su .su-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+@media (max-width:420px){.su .su-box{padding:34px 20px 24px}.su .su-box h2{font-size:29px}.su .su-row{flex-direction:column}.su .su-go{padding:13px}}`;
+    document.head.appendChild(st);
+  }
   // under the submit button of any form that asks for an email
   const PRIVACY = `<p class="su-priv">We’ll only use your email for Preamble updates. <a href="privacy.html">Privacy &amp; cookies</a></p>`;
   // a small form prompt in the same style as the sign-up box; resolves with the values, or null if closed
@@ -21,8 +52,8 @@
       wrap.innerHTML = `<div class="su-back"></div>
         <form class="su-box" role="dialog" aria-modal="true" aria-labelledby="su-h" novalidate>
           <button type="button" class="su-x" aria-label="Close">×</button>
-          <p class="su-brand">PREAMBLE</p><h2 id="su-h">${title}</h2>${note ? `<p class="su-note">${note}</p>` : ""}
-          ${fields.map((f) => `<label class="su-lab" for="su-${f.name}">${f.label}</label><input class="su-in" id="su-${f.name}" name="${f.name}" type="${f.type || "text"}" autocomplete="${f.auto || "off"}" required>`).join("")}
+          <p class="su-brand">${TAG}</p><h2 id="su-h">${title}</h2>${note ? `<p class="su-note">${note}</p>` : ""}
+          ${fields.map((f) => `<label class="su-lab" for="su-${f.name}">${f.label}</label><input class="su-in" id="su-${f.name}" name="${f.name}" type="${f.type || "text"}" autocomplete="${f.auto || "off"}" placeholder="${f.label}" required>`).join("")}
           <button type="submit" class="su-go su-go-w">${button}</button>
           ${fields.some((f) => f.type === "email") ? PRIVACY : ""}
           <p class="su-msg" aria-live="polite"></p></form>`;
@@ -61,12 +92,13 @@
       <div class="su-back"></div>
       <form class="su-box" role="dialog" aria-modal="true" aria-labelledby="su-h" novalidate>
         <button type="button" class="su-x" aria-label="Close">×</button>
-        <p class="su-brand">PREAMBLE</p>
-        <h2 id="su-h">Signup to Preamble</h2>
+        <p class="su-brand">The Preamble Briefing</p>
+        <h2 id="su-h">${TAG}</h2>
+        <p class="su-note">Business, politics and sport in South Africa, tracked hour by hour. Get what's rising before it's everywhere.</p>
         <label class="su-lab" for="su-email">Email address</label>
         <div class="su-row">
-          <input id="su-email" type="email" name="email" autocomplete="email" inputmode="email" required placeholder="you@example.com">
-          <button type="submit" class="su-go">Sign up</button>
+          <input id="su-email" type="email" name="email" autocomplete="email" inputmode="email" required placeholder="Your email">
+          <button type="submit" class="su-go">Sign up free</button>
         </div>
         <input type="text" name="website" class="su-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         ${PRIVACY}
@@ -96,10 +128,10 @@
         await fetch(SIGNUP_URL, { method: "POST", mode: "no-cors", body });
         store("pre-signed", "1"); remember({ email });
         form.querySelector(".su-row").remove(); form.querySelector(".su-lab").remove();
-        msg.textContent = "Thanks, you’re signed up."; msg.className = "su-msg su-ok";
+        msg.textContent = "✓ You’re on the list."; msg.className = "su-msg su-ok";
         setTimeout(() => close(false), 2200);
       } catch (err) {
-        btn.disabled = false; btn.textContent = "Sign up";
+        btn.disabled = false; btn.textContent = "Sign up free";
         msg.textContent = "Something went wrong. Please try again."; msg.className = "su-msg su-err";
       }
     };
