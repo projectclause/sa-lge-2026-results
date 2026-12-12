@@ -2,17 +2,13 @@
 <html lang="en">
 <head>
   <script>
-    /* Theme follows South African time: navy from 18:00 to 06:00 SAST, light from 06:00 to 18:00.
-       A reader who taps the toggle keeps their choice until the next 06:00 or 18:00. */
+    /* Light by default. A reader who taps the toggle gets navy, and the site remembers that choice on their device. */
     window.preTheme = (() => {
-      const H = 3600000, SAST = 2 * H, DAY = 24 * H;
-      const auto = (now) => { const h = Math.floor((now + SAST) / H) % 24; return h >= 18 || h < 6 ? "dark" : "light"; };
-      const nextSwitch = (now) => { const s = now + SAST, d0 = s - (s % DAY); return [6, 18, 30].map((x) => d0 + x * H).find((t) => t > s) - SAST; };
-      const pick = (now) => { try { const o = JSON.parse(localStorage.getItem("pre-theme") || "null"); if (o && o.until > now) return o.mode; } catch (e) {} return auto(now); };
-      const apply = (now = Date.now()) => document.documentElement.classList.toggle("dark", pick(now) === "dark");
-      const choose = (mode, now = Date.now()) => { try { localStorage.setItem("pre-theme", JSON.stringify({ mode, until: nextSwitch(now) })); } catch (e) {} apply(now); };
+      const pick = () => { try { const v = localStorage.getItem("pre-theme"); return v === "dark" ? "dark" : "light"; } catch (e) { return "light"; } };
+      const apply = () => document.documentElement.classList.toggle("dark", pick() === "dark");
+      const choose = (mode) => { try { localStorage.setItem("pre-theme", mode); } catch (e) {} apply(); };
       apply();
-      return { apply, choose, auto, nextSwitch };
+      return { apply, choose };
     })();
   </script>
   <script>document.documentElement.dataset.btn = (new URLSearchParams(location.search).get("btn") || "d").toLowerCase();</script>
@@ -989,8 +985,6 @@
       const meta = document.querySelector('meta[name="theme-color"]') || document.head.appendChild(Object.assign(document.createElement("meta"), { name: "theme-color" }));
       const sync = () => { const d = root.classList.contains("dark"); t.setAttribute("aria-pressed", d); t.setAttribute("aria-label", d ? "Switch to light mode" : "Switch to navy mode"); meta.content = d ? "#0c1724" : "#ffffff"; };
       t.addEventListener("click", () => { window.preTheme.choose(root.classList.contains("dark") ? "light" : "dark"); sync(); });
-      setInterval(() => { window.preTheme.apply(); sync(); }, 60000); /* flips at 06:00 and 18:00 SAST while the page is open */
-      document.addEventListener("visibilitychange", () => { if (!document.hidden) { window.preTheme.apply(); sync(); } });
       sync();
     })();
   </script>
