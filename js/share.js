@@ -348,7 +348,7 @@ const OPTS = [
     // the home page shares its plain address; Mayors and Coalitions share the city or story that is open
     const url = document.querySelector(".rs-grid") ? location.href.split("#")[0] : location.href;
     // the title shown when the site is shared; the same wording is in each page's og:title
-    const text = "PREAMBLE | South Africa's Global and Local Data";
+    const text = "Preamble | South African Business, Political, and Sports Data";
     return { url, text };
   }
   function hrefs() {
