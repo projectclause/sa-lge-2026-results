@@ -306,3 +306,7 @@
 .bs-player .pb svg { width: 30px; height: 30px; }
 .bs-ext { margin: 6px 4px 0; font-size: 14px; }
 .bs-ext a { color: rgba(255,255,255,.7); }
+
+/* ---- the whole Business Science section uses DM Sans (headlines included); the Preamble wordmark keeps its own face ---- */
+body.bs-page { --serif: var(--font); --body-serif: var(--font); }
+body.bs-page *:not(.brand):not(.brand *), body.bs-page input, body.bs-page button, body.bs-page select, body.bs-page textarea { font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif !important; }

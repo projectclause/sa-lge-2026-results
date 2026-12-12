@@ -163,7 +163,7 @@
       const ch = (m) => { if (m.value == null || m.prior == null || +m.prior === 0 || isNaN(+m.value) || isNaN(+m.prior)) return ""; const p = (+m.value - +m.prior) / Math.abs(+m.prior) * 100;
         return `<span class="bs-chg ${p < 0 ? "dn" : "up"}">${p > 0 ? "+" : ""}${p.toFixed(1)}%</span>`; };
       const units = [...new Set(ms.map((m) => m.unit).filter(Boolean))];
-      return `<div class="bs-fin"><div class="bs-fin-h"><span>Reported</span><span>${esc(F.period)}</span><span>${esc(F.comparative || "Prior")}</span><span>Change</span></div>
+      return `<div class="bs-fin"><div class="bs-fin-h"><span>Reported</span><span>${esc(F.period)}</span><span title="${esc(F.comparative || "")}">${esc(String(F.comparative || "Prior").replace(/\s*\(.*$/, ""))}</span><span>Change</span></div>
         ${ms.map((m) => `<div class="bs-fin-r" title="${esc(m.quote || "")}"><span><b>${esc(NAME[m.key] || m.key)}</b>${m.label && m.label.toLowerCase() !== (NAME[m.key] || "").toLowerCase() ? `<small>${esc(m.label)}</small>` : ""}</span><span class="v">${num(m.value, m.unit)}</span><span class="p">${num(m.prior, m.unit)}</span><span>${ch(m)}</span></div>`).join("")}
         <p class="bs-fin-s">Reported by the company${F.source_url ? ` · <a href="${esc(F.source_url)}" target="_blank" rel="noopener">${esc(F.source_title || "results announcement")} ↗</a>` : ""}${units.length ? " · " + units.map(esc).join(", ") : ""}. Change worked out from the two reported figures.</p></div>`;
     }
