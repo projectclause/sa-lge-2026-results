@@ -9,6 +9,48 @@
   },
   "reports": [
     {
+      "id": "p150",
+      "d": "2026-12-10",
+      "t": "2026-12-09T23:21:56Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Mashatile Faces Parliamentary Questions on Executive Accountability and Government Performance",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdXMyUnB3WlZYZ3RpX1Z1RXlERHVCeW1Za05jaWhvdk1SSFNoSlZfbkxxVXI1N3BwQ0JFVGxsOXdfUThtRlJDakM0aTlHbktTeXE5N2RkNjdXdTlBamNhdHBDT0NoRllzb1Y5dW9ZN1hCMW9ZaU9STktqX2hzZWVjMW1obFhIa3Nudl9ydFlndjdIeVNYUjVwOXR3dUw3d0Z4UFBpblBUVHhWazZtVTNlSzdpYllGajFmX2EwSWtn?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p149",
+      "d": "2026-12-10",
+      "t": "2026-12-10T10:52:02Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Ramaphosa hails 30 years of the Constitution",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQV9nbDJ2NDFQTHRHOUpNQmg0OUxybjE3eDlnZGpfQ1gzZHFHZnN5akdKcHRHdTlWeVAzbFJhUVMxRmtwbGRzODJ6WUtqQVpmeUhxcjIyWGNXMFo0a3pmdmJDYzMxRGJkZ1JjZGRfOG9RVWE2cWZiTkVDWGlBd2hBbXFqTmJ0QQ?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p148",
+      "d": "2026-12-12",
+      "t": "2026-12-12T10:35:00Z",
+      "scope": "South Africa",
+      "src": "Wisevoter",
+      "logo": "wisevoter",
+      "h": "Ramaphosa Holds Virtual Talks With OpenAI CEO Sam Altman on AI Collaboration for South Africa",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3ROVUtqS1hickVETjZOcUlPN1VoZmthSG1XdHo3cThkblJMU2dWclBtbWd3amRZUnZLd3VOWW9aQVJuN1oyQmNOWldBcjdpY3QxZW82UkltdnBzT29KbzNvV3EzV3E3cVMtVm43blBiR3U0MnFPLXBpV0IxVGlkcVZ1T1dydWs4SW5FLTR3?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p147",
       "d": "2026-12-11",
       "t": "2026-12-11T06:55:00Z",
@@ -1922,6 +1964,20 @@
   ],
   "stories": [
     {
+      "id": "openai-talks",
+      "cat": "Economy",
+      "h": "Ramaphosa holds virtual talks with OpenAI’s Sam Altman on AI collaboration",
+      "dek": "President Cyril Ramaphosa has held virtual talks with OpenAI chief executive Sam Altman on artificial intelligence collaboration for South Africa, Wisevoter reports.",
+      "brief": [
+        "Ramaphosa held virtual talks with OpenAI CEO Sam Altman, Wisevoter reports.",
+        "The talks focused on AI collaboration for South Africa, according to the report."
+      ],
+      "auto": true,
+      "r": [
+        "p148"
+      ]
+    },
+    {
       "id": "ntshavheni-madlanga",
       "cat": "Cabinet",
       "h": "Ntshavheni appears before the Madlanga Commission",
@@ -1966,14 +2022,15 @@
       "id": "constitution-30",
       "cat": "Government",
       "h": "Ramaphosa leads the Constitution’s 30th anniversary and honours its writers",
-      "dek": "President Cyril Ramaphosa has lit the Flame of Democracy and led a ceremonial signing of the Bill of Rights as South Africa marks 30 years of its Constitution, IOL and Central News South Africa report.",
+      "dek": "President Cyril Ramaphosa has lit the Flame of Democracy, led a ceremonial signing of the Bill of Rights and hailed 30 years of the Constitution, IOL, Central News South Africa and SABC News report.",
       "brief": [
-        "Ramaphosa lit the Flame of Democracy for the anniversary, IOL reports.",
-        "He led a ceremonial signing of the Bill of Rights and honoured the Constitution’s writers, Central News South Africa reports.",
-        "Ramaphosa said Nelson Mandela gave South Africa its “true birth certificate” by signing the Constitution, Central News South Africa reports."
+        "Ramaphosa lit the Flame of Democracy and led a ceremonial signing of the Bill of Rights, IOL and Central News South Africa report.",
+        "He honoured the Constitution’s writers as South Africa marked its 30th anniversary.",
+        "SABC News reports that Ramaphosa hailed 30 years of the Constitution."
       ],
       "auto": true,
       "r": [
+        "p149",
         "p145",
         "p144",
         "p143",
@@ -2295,6 +2352,7 @@
         "Mashatile reaffirmed the government’s commitment to BBBEE, EWN reports"
       ],
       "r": [
+        "p150",
         "p111",
         "p112",
         "p113",
