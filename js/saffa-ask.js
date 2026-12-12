@@ -125,6 +125,26 @@
     try { localStorage.setItem("pre-signed", "1"); } catch (e) {}
     return true;
   }
+  // answers arrive like a chat reply: a moment of "thinking" dots, then the words type in, then the button
+  function typeAnswer(a) {
+    const d = bubble("bot", `<p><span class="ask-dots" aria-label="Thinking"><i></i><i></i><i></i></span></p>`), p = d.querySelector("p");
+    const done = () => {
+      p.textContent = a.text;
+      if (a.act) { const b = document.createElement("button"); b.type = "button"; b.className = "ask-act ask-in-fade"; b.textContent = a.act[0] + " ›"; b.onclick = a.act[1]; d.appendChild(b); }
+      msgs.scrollTop = msgs.scrollHeight;
+    };
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { done(); return; }
+    const words = a.text.split(/(\s+)/), step = Math.max(14, Math.min(38, 2400 / words.length));
+    setTimeout(() => {
+      p.textContent = ""; const t = document.createTextNode(""), caret = document.createElement("span"); caret.className = "ask-caret";
+      p.append(t, caret); let i = 0;
+      const tick = setInterval(() => {
+        if (!d.isConnected) return clearInterval(tick);
+        t.data += words.slice(i, i + 2).join(""); i += 2; msgs.scrollTop = msgs.scrollHeight;
+        if (i >= words.length) { clearInterval(tick); caret.remove(); done(); }
+      }, step);
+    }, 420);
+  }
   async function send(text) {
     if (!text.trim()) return;
     if (!(await gate(text))) { input.focus(); return; }
@@ -134,8 +154,7 @@
     ready().then((S) => {
       if (!S) { bubble("bot", "<p>The globe’s data hasn’t loaded. Please refresh the page.</p>"); return; }
       const a = answer(text, S);
-      const d = bubble("bot", `<p>${esc(a.text)}</p>${a.act ? `<button type="button" class="ask-act">${esc(a.act[0])} ›</button>` : ""}`);
-      if (a.act) d.querySelector(".ask-act").onclick = a.act[1];
+      typeAnswer(a);
     });
   }
   form.addEventListener("submit", (e) => { e.preventDefault(); send(input.value); });

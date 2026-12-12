@@ -1695,3 +1695,12 @@ body:has(.secmenu[open]) { overflow: hidden; }
 .secsheet li.sm-beta .beta-tip { right: auto; left: -8px; }
 @media (min-width: 981px) and (max-width: 1100px) { .secnav { gap: 8px; } .secnav .sec > a { font-size: 12.5px; gap: 3px; } .secnav .beta-i { margin-left: 3px; } } /* keeps the last tab on screen just above the phone menu */
 @media (max-width: 980px) { .secsheet { padding-bottom: 45vh; } } /* the sheet can start below the results strip, so leave room to scroll the last section (Business Science) into view */
+/* Ask bar answers type in like a chat reply (js/search.js, js/saffa-ask.js) */
+.ask-dots { display: inline-flex; gap: 4px; padding: 4px 0; }
+.ask-dots i { width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .35; animation: ask-dot 1s ease-in-out infinite; }
+.ask-dots i:nth-child(2) { animation-delay: .15s; } .ask-dots i:nth-child(3) { animation-delay: .3s; }
+@keyframes ask-dot { 0%, 80%, 100% { opacity: .25; transform: translateY(0); } 40% { opacity: .8; transform: translateY(-3px); } }
+.ask-caret { display: inline-block; width: 7px; height: 1em; margin-left: 2px; vertical-align: -2px; border-radius: 2px; background: currentColor; opacity: .55; animation: ask-blink .8s steps(2) infinite; }
+@keyframes ask-blink { 50% { opacity: 0; } }
+.ask-in-fade { animation: ask-fade .3s ease-out; }
+@keyframes ask-fade { from { opacity: 0; transform: translateY(4px); } }

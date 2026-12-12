@@ -49,7 +49,7 @@
       else if (x.n) out.people.push({ k: x.k || low(x.n), n: x.n, role: x.role || x.short || role || "", short: x.short || "" });
       else if (typeof x === "object") Object.values(x).forEach((p) => p && typeof p === "object" && addPeople(p, role));
     };
-    const addVoices = (vs) => (vs || []).forEach((v) => v && v.n && out.voices.push({ n: v.n, o: v.o || "", role: v.role || "", arts: (v.arts || v.items || []).map((a) => ({ h: a.h, src: a.src || v.o || "", t: a.t || a.d || "", url: a.url || "" })) }));
+    const addVoices = (vs) => (vs || []).forEach((v) => v && v.n && out.voices.push({ n: v.n, o: v.o || "", role: v.role || "", scope: v.scope || "", arts: (v.arts || v.items || []).map((a) => ({ h: a.h, src: a.src || v.o || "", t: a.t || a.d || "", url: a.url || "" })) }));
     if (src.kind === "stories" || src.kind === "city") {
       const D = js[0] || {};
       let reps = (D.reports || []).slice(), stories = (D.stories || []).slice();
@@ -126,6 +126,70 @@
   const repLine = (r) => `“${r.h}” (${r.src || "report"}${day(when(r)) ? ", " + day(when(r)) : ""})`;
   const storyOf = (r) => P.stories.find((s) => s.reps.includes(r));
 
+  // who / what / when / where / why / which questions about the page's key players and voices
+  const QW = /\b(who|what|when|where|why|which|how many)\b/;
+  const qword = (raw) => { const m = raw.match(/\b(how many|which|when|where|why|who|what)\b/); return m ? m[1] : ""; };
+  const mentionsOf = (p) => { const sur = surOf(p.n); return P.reports.filter((r) => (r.who || []).includes(p.k) || hasWord(r.h, sur) || low(r.h).includes(low(p.n))); };
+  const storiesOf = (reps) => { const m = new Map(); reps.forEach((r) => { const st = storyOf(r); if (st) m.set(st, (m.get(st) || 0) + 1); }); return [...m].sort((a, b) => b[1] - a[1]); };
+  const outletsOf = (reps) => { const m = new Map(); reps.forEach((r) => r.src && m.set(r.src, (m.get(r.src) || 0) + 1)); return [...m].sort((a, b) => b[1] - a[1]); };
+  const artReport = (a) => P.reports.find((r) => (a.url && r.url === a.url) || (a.h && r.h === a.h));
+  const list = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ") + " and " + xs[xs.length - 1];
+  const plural = (n, w) => n + " " + (n === 1 ? w : /[^aeiou]y$/.test(w) ? w.slice(0, -1) + "ies" : w + "s");
+  const first = (n) => n.split(" ").pop();
+  function personQ(p, raw) {
+    const w = qword(raw), mine = mentionsOf(p), sts = storiesOf(mine), outs = outletsOf(mine), nm = first(p.n);
+    const go = sts[0] ? goStory(sts[0][0]) : mine[0] ? goReport(mine[0]) : goName(p.n);
+    const act = ["Show " + nm + " in the story", go];
+    if (!mine.length && w !== "who" && w !== "where") return { text: `${p.n}${p.role ? ", " + p.role : ""}. There are no reports naming them on this page yet.`, act: ["Show " + nm + " on this page", goName(p.n)] };
+    if (w === "who") return { text: `${p.n} is ${p.role ? (/^(the|a|an) /i.test(p.role) || /[’']s\b/.test(p.role.split(" ").slice(0, 3).join(" ")) ? "" : "the ") + p.role : "one of the key players on this page"}. ${mine.length ? `${nm} is named in ${plural(mine.length, "report")}${sts.length ? ", mostly in “" + sts[0][0].h + "”" : ""}.` : "No reports on this page name them yet."}`, act };
+    if (w === "when") {
+      const lo = mine[mine.length - 1], hi = mine[0];
+      if (mine.length === 1) return { text: `${nm} is named once on this page, on ${day(when(hi))}: ${repLine(hi)}.`, act };
+      return { text: `${nm} was first named on this page on ${day(when(lo))}, in ${repLine(lo)}. The latest mention is from ${day(when(hi))}: ${repLine(hi)}.`, act };
+    }
+    if (w === "where") return { text: `${p.n}${p.role ? " (" + p.role + ")" : ""} appears in ${plural(sts.length, "story")} on this page: ${list(sts.slice(0, 3).map(([st, n]) => `“${st.h}” (${n})`))}.`, act };
+    if (w === "why") { const st = sts[0] && sts[0][0]; return { text: st ? `${nm} is in the news because of “${st.h}”. ${st.dek || ""}`.trim() : `${nm} is named in ${repLine(mine[0])}.`, act }; }
+    if (w === "which" || w === "how many") {
+      if (/\b(outlets?|papers?|media|publications?|sites?)\b/.test(raw)) return { text: `${plural(outs.length, "outlet")} on this page have reported on ${nm}. Most: ${list(outs.slice(0, 5).map(([o, n]) => `${o} (${n})`))}.`, act };
+      return { text: `${nm} appears in ${plural(sts.length, "story")} on this page: ${list(sts.slice(0, 4).map(([st, n]) => `“${st.h}” (${plural(n, "report")})`))}.`, act };
+    }
+    return null; // "what": the usual latest-reports answer below
+  }
+  function voiceQ(v, raw) {
+    const w = qword(raw), arts = v.arts.slice().sort((a, b) => String(b.t).localeCompare(String(a.t))), nm = first(v.n);
+    const sts = storiesOf(arts.map(artReport).filter(Boolean));
+    const act = ["Show " + nm + " on this page", goName(v.n, arts[0] && arts[0].url ? () => open(arts[0].url, "_blank", "noopener") : null)];
+    const desc = [v.role, v.role && v.role.includes(v.o) ? "" : v.o].filter(Boolean).join(", ");
+    if (w === "who") return { text: `${v.n}: ${desc ? desc : "journalist"}${v.scope === "intl" ? ", reporting for an international outlet" : ""}. ${v.n.split(" ")[0]} has ${plural(arts.length, "piece")} on this page${arts[0] ? ", most recently " + repLine(arts[0]) : ""}.`, act };
+    if (w === "where") return { text: `${v.n} writes for ${v.o || "an outlet not named here"}${v.role && !v.role.includes(v.o || "@") ? " (" + v.role + ")" : ""}.${sts.length ? " On this page, " + nm + " covers " + list(sts.slice(0, 3).map(([st]) => "“" + st.h + "”")) + "." : ""}`, act };
+    if (!arts.length) return { text: `${v.n}${desc ? " (" + desc + ")" : ""} has no pieces on this page yet.`, act };
+    if (w === "when") { const lo = arts[arts.length - 1]; if (arts.length === 1) return { text: `${nm} has one piece on this page, from ${day(lo.t)}: ${repLine(lo)}.`, act }; return { text: `${nm}'s first piece on this page was on ${day(lo.t)}: ${repLine(lo)}. The latest was on ${day(arts[0].t)}: ${repLine(arts[0])}.`, act }; }
+    if (w === "why") return { text: `${nm} is tracked here for ${plural(arts.length, "piece")} on ${sts.length ? list(sts.slice(0, 2).map(([st]) => "“" + st.h + "”")) : "this page's stories"}.`, act };
+    if (w === "which" || w === "how many") return { text: sts.length ? `${nm} has written about ${plural(sts.length, "story")} on this page: ${list(sts.slice(0, 4).map(([st, n]) => `“${st.h}” (${plural(n, "piece")})`))}.` : `${nm} has ${plural(arts.length, "piece")} on this page: ${list(arts.slice(0, 3).map(repLine))}.`, act };
+    return null;
+  }
+  // question words with no name: about the page's key players and voices in general
+  function crowdQ(raw) {
+    const w = qword(raw);
+    const ranked = P.people.map((p) => [mentionsOf(p).length, p]).filter((x) => x[0]).sort((a, b) => b[0] - a[0]);
+    const vs = P.voices.slice().sort((a, b) => b.arts.length - a.arts.length);
+    if (w === "who" && /\b(key|main|important|players?|people|involved|most|mentioned|named|figures?|behind)\b/.test(raw) && ranked.length) {
+      return { text: `The key players named most on this page: ${list(ranked.slice(0, 5).map(([n, p]) => `${p.n}${p.short || p.role ? ", " + (p.short || p.role) : ""} (${plural(n, "report")})`))}.`, act: ["Show " + first(ranked[0][1].n), goName(ranked[0][1].n)] };
+    }
+    if ((w === "which" || w === "who" || w === "how many") && /\b(outlets?|papers?|media|publications?|newsrooms?)\b/.test(raw)) {
+      const outs = outletsOf(P.reports);
+      return { text: `${plural(outs.length, "outlet")} have reports on this page. Most: ${list(outs.slice(0, 5).map(([o, n]) => `${o} (${n})`))}.`, act: ["Show the latest " + outs[0][0] + " report", goReport(P.reports.find((r) => r.src === outs[0][0]))] };
+    }
+    if ((w === "which" || w === "who" || w === "how many") && /\b(journalists?|reporters?|voices?|writers?|wrote|written|writing)\b/.test(raw) && vs.length) {
+      return { text: `${plural(vs.length, "journalist")} and voices are tracked on this page. Most active: ${list(vs.slice(0, 4).map((v) => `${v.n} (${v.o || v.role}, ${v.arts.length})`))}.`, act: ["Show " + first(vs[0].n), goName(vs[0].n)] };
+    }
+    if (w === "when" && /\b(start|begin|began|first|break|broke)\b/.test(raw) && P.reports.length) {
+      const lo = P.reports[P.reports.length - 1], st = storyOf(lo);
+      return { text: `The earliest report on this page is from ${day(when(lo))}: ${repLine(lo)}${st ? ", part of “" + st.h + "”" : ""}.`, act: ["Show it", st ? goStory(st) : goReport(lo)] };
+    }
+    if (w === "why" && /\b(matter|important|news|happening|this)\b/.test(raw) && P.stories[0]) { const r = P.reports[0], st = (r && storyOf(r)) || P.stories[0]; return storyAnswer(st, "Why it matters now: "); }
+    return null;
+  }
   function storyAnswer(s, lead) {
     const n = s.reps.length, last = s.reps[0];
     const brief = s.brief.slice(0, 2).map((b) => String(b).replace(/\.$/, "")).join("; ");
@@ -162,6 +226,11 @@
     const voice = P.voices.find((v) => hasName(raw, v.n));
     // a key player on this page
     const person = P.people.find((p) => hasName(raw, p.n));
+    if (QW.test(raw)) {
+      const viaVoice = voice && (!person || low(text).includes(low(voice.n)));
+      const q = viaVoice ? voiceQ(voice, raw) : person ? personQ(person, raw) : crowdQ(raw);
+      if (q) return q;
+    }
     if (voice && (!person || low(text).includes(low(voice.n)))) {
       const arts = voice.arts.slice().sort((a, b) => String(b.t).localeCompare(String(a.t)));
       const a = arts[0];
@@ -249,10 +318,16 @@
     P.stories.slice(0, 4).forEach((st) => { if (nCat < 2 && st.cat && st.cat.length > 3 && !/^(latest|background|update|news|reaction|in |witness|ruling)/i.test(st.cat)) { const q = "What's happening with " + st.cat.replace(/^the /i, "") + "?"; const a = answer(q); if (a && a.act && a.act[0] === "Show this story" && rank(q)[0] && rank(q)[0][1] === st) { push(q); nCat++; } } });
     const oc = {}; P.reports.forEach((r) => { if (r.src) oc[r.src] = (oc[r.src] || 0) + 1; });
     const top = Object.entries(oc).sort((a, b) => b[1] - a[1])[0]; if (top) push("What did " + top[0] + " report?");
+    const kp = P.people.map((p) => [cnt(p), p]).filter((x) => x[0]).sort((a, b) => b[0] - a[0]);
+    if (kp[0]) push("Who is " + kp[0][1].n + "?");
+    if (kp[1]) push("Why is " + kp[1][1].n + " in the news?");
+    if (kp.length > 2) push("Who are the key players?");
+    const tv = P.voices.slice().sort((a, b) => b.arts.length - a.arts.length)[0];
+    if (tv && tv.arts.length) push("Where does " + tv.n + " work?");
     if (P.voices.length) push("Who is covering this?");
     if (P.terms.length) push("What is " + P.terms[0].t + "?");
     // keep only questions this page really answers
-    window.ASK_EXAMPLES = ex.filter((q) => answer(q)).slice(0, 8);
+    window.ASK_EXAMPLES = ex.filter((q) => answer(q)).slice(0, 10);
     if (!window.ASK_EXAMPLES.length) window.ASK_EXAMPLES = ["What's the latest?"];
   }
 

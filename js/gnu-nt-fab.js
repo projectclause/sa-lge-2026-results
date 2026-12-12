@@ -5,7 +5,7 @@
     const ask = document.querySelector(".ask"); if (!ask) return false;
     if (ask.querySelector(".gnt-fab")) return true;
     const a = document.createElement("a");
-    a.className = "gnt-fab"; a.href = "gnu-news-tracker.html";
+    a.className = "gnt-fab"; a.href = "news-tracker.html?t=gnu";
     a.setAttribute("aria-label", "Open the GNU News Tracker"); a.title = "GNU News Tracker";
     a.innerHTML = '<img src="assets/news-tracker-icon.svg" alt="" width="22" height="22"><span>GNU News Tracker</span>';
     ask.insertBefore(a, ask.querySelector(".ask-thread") || ask.firstChild);
