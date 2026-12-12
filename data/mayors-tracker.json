@@ -1,6 +1,6 @@
 {
   "note": "Mayors Tracker (preview): reports on the eight metro mayors. Headlines are each outlet’s own; summaries Preamble’s.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "mayors": [
     {
       "k": "jhb",
@@ -65,6 +65,20 @@
     }
   ],
   "reports": [
+    {
+      "id": "m253",
+      "d": "2026-12-11",
+      "t": "2026-12-11T08:06:15Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "DA opposes proposed 4% salary increase for Joburg City councillors",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWWFVMlJYcnNaZEtNTGRIY3RGMW1iUVhGMUZMbXp1Y1F2X0x6Y1RWLU9pOEczb2g0YmhxLXVrRTVGZTVONzFxaEd6b1Q4cm43SU1JRnBtSmV3aXJzMURnakNaMEh0NkN5aGRuQlo1Y1hkd0plc1AtelpwRk1QdnVhUkVyNWZqWHBtM0RBQV9YTXc?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
     {
       "id": "m252",
       "d": "2026-12-10",
@@ -3441,6 +3455,7 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m253",
         "m251",
         "m247",
         "m245",
