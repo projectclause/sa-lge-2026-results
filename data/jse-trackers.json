@@ -223,19 +223,28 @@
    "company": "Sasol",
    "source": "https://www.sasol.com/who-we-are/leadership",
    "source_checked": "2026-12-12",
-   "note": "Sasol's Group Executive Committee, as listed on Sasol's Leadership page and in its 2026 integrated report.",
+   "note": "Sasol's board and Group Executive Committee, as listed on Sasol's Leadership page and in its 2026 integrated report.",
    "people": [
     {
      "name": "Simon Baloyi",
      "role": "Executive Director, President and Chief Executive Officer",
      "detail": "CEO since 1 April 2024 · on the Group Executive Committee since 2022",
-     "group": "exec"
+     "group": "exec",
+     "img": "assets/business-science/people/sol-simon-baloyi.webp"
     },
     {
      "name": "Walt Bruns",
      "role": "Executive Director and Chief Financial Officer",
      "detail": "CFO since 1 September 2024",
-     "group": "exec"
+     "group": "exec",
+     "img": "assets/business-science/people/sol-walt-bruns.webp"
+    },
+    {
+     "name": "Muriel Dube",
+     "role": "Independent Non-executive Director and Chairman",
+     "detail": "Chairs the Nomination and Governance, and Safety, Social and Ethics committees · board since 2018",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-muriel-dube.webp"
     },
     {
      "name": "Vuyo Kahla",
@@ -283,6 +292,55 @@
      "detail": "Appointed 1 September 2025",
      "group": "exec",
      "img": "assets/business-science/people/sol-sandile-siyaya.webp"
+    },
+    {
+     "name": "Martina Flöel",
+     "role": "Lead Independent Director",
+     "detail": "Chairs the Remuneration Committee · board since 2018",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-martina-floel.webp"
+    },
+    {
+     "name": "Trix Kennealy",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Audit Committee · board since 2017",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-trix-kennealy.webp"
+    },
+    {
+     "name": "Manuel Cuambe",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Capital Investment Committee · board since 2016",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-manuel-cuambe.webp"
+    },
+    {
+     "name": "Stanley Subramoney",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit and Remuneration committees · board since 2021",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-stanley-subramoney.webp"
+    },
+    {
+     "name": "David Eyton",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Safety, Social and Ethics Committee · board since 2024",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-david-g-p-eyton.webp"
+    },
+    {
+     "name": "Xikongomelo Maluleke",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit, and Safety, Social and Ethics committees · board since 2025",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-xikongomelo-maluleke.webp"
+    },
+    {
+     "name": "Mametja Moshe",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit Committee · board since 2026",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-mametja-moshe.webp"
     }
    ]
   }
