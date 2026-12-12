@@ -39,7 +39,24 @@
 .su .su-priv{margin:12px 0 0;font-size:12px;line-height:1.4;color:#8ea0b8}.su .su-priv a{color:inherit;text-decoration:underline}
 .su .su-msg{margin:10px 0 0;font-size:14px}.su .su-msg:empty{display:none}.su .su-ok{color:#3dff8f;font-weight:700;font-size:16px}.su .su-err{color:#ff8a80}
 .su .su-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-@media (max-width:420px){.su .su-box{padding:34px 20px 24px}.su .su-box h2{font-size:29px}.su .su-row{flex-direction:column}.su .su-go{padding:13px}}`;
+@media (max-width:420px){.su .su-box{padding:34px 20px 24px}.su .su-box h2{font-size:29px}.su .su-row{flex-direction:column}.su .su-go{padding:13px}}
+/* desktop: the one-minute pop-up is a bar along the bottom of the screen; the page stays usable */
+@media (min-width:721px){
+.su.su-bar{place-items:end stretch;padding:0;pointer-events:none}
+.su.su-bar .su-back{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;pointer-events:none}
+.su.su-bar .su-box{pointer-events:auto;width:100%;max-width:none;border-radius:0;display:grid;grid-template-columns:auto 1fr minmax(380px,460px);grid-template-areas:"brand note form" "h note form" "h note priv";column-gap:36px;align-items:center;text-align:left;padding:22px max(64px,calc(50% - 600px)) 20px;transform:translateY(100%)}
+.su.su-bar.on .su-box{transform:none}
+.su.su-bar .su-brand{grid-area:brand;align-self:end}
+.su.su-bar .su-box h2{grid-area:h;font-size:30px;margin:4px 0 0;align-self:start}
+.su.su-bar .su-note{grid-area:note;margin:0;max-width:none;font-size:15px}
+.su.su-bar .su-row{grid-area:form}
+.su.su-bar .su-priv{grid-area:priv;margin:4px 0 0}
+.su.su-bar .su-msg{grid-area:priv}
+.su.su-bar .su-x{top:50%;transform:translateY(-50%);right:16px}
+.su.su-bar .su-box::after{inset:-40% 30% auto 30%}
+.su.su-bar .su-box{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+}
+@media (min-width:721px) and (max-width:1100px){.su.su-bar .su-box{grid-template-columns:auto minmax(320px,1fr);grid-template-areas:"brand form" "h form" "h priv";padding:20px 64px 18px 28px}.su.su-bar .su-note{display:none}}`;
     document.head.appendChild(st);
   }
   // under the submit button of any form that asks for an email
@@ -87,7 +104,7 @@
     if (document.querySelector(".su") || store("pre-signed")) return; // signed up elsewhere during this visit (e.g. the News Tracker search)
     const last = document.activeElement;
     const wrap = document.createElement("div");
-    wrap.className = "su";
+    wrap.className = "su su-bar";
     wrap.innerHTML = `
       <div class="su-back"></div>
       <form class="su-box" role="dialog" aria-modal="true" aria-labelledby="su-h" novalidate>
@@ -106,7 +123,7 @@
       </form>`;
     document.body.appendChild(wrap);
     const form = wrap.querySelector("form"), input = wrap.querySelector("#su-email"), msg = wrap.querySelector(".su-msg");
-    requestAnimationFrame(() => { wrap.classList.add("on"); input.focus(); });
+    requestAnimationFrame(() => { wrap.classList.add("on"); if (!matchMedia("(min-width: 721px)").matches) input.focus(); else form.setAttribute("aria-modal", "false"); }); // the desktop bar does not grab the keyboard
     const close = (later) => {
       if (later) store("pre-signup-later", String(Date.now()));
       wrap.classList.remove("on"); setTimeout(() => wrap.remove(), 250);
