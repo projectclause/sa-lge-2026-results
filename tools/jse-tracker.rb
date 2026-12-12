@@ -40,7 +40,9 @@ CFG["trackers"].each do |tk, t|
     sleep 0.6
     xml = JseNews.get(JseNews.rss(%("#{p["name"]}" "#{co}" when:30d)))
     if xml
-      n, keep = pick(JseNews.items(xml))
+      # keep only stories whose headline names the company or the person (drops passing mentions)
+      keys = (names + [p["name"].split(" ", 2)[1..].join(" "), p["name"].split.last]).compact.map(&:downcase).uniq
+      n, keep = pick(JseNews.items(xml).select { |x| h = x["h"].downcase; keys.any? { |k| h.include?(k) } })
       tr["people"][p["name"]] = { "n" => n, "items" => keep }
     else
       tr["people"][p["name"]] = (prev["people"] || {})[p["name"]] || {}
