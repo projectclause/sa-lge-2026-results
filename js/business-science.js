@@ -31,11 +31,11 @@
     Event: '<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' };
   const ic = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k] || ICON.News}</svg>`;
 
-  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-ceos.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ ceos: [] })), fetch("data/jse-prices.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ prices: {} }))])
-    .then(([top, news, docs, fin, hist, ceos, prices]) => render(top, news, docs, fin, hist, ceos, prices))
+  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-ceos.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ ceos: [] })), fetch("data/jse-prices.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ prices: {} })), fetch("data/jse-trackers.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ trackers: {} })), fetch("data/jse-tracker-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ trackers: {} }))])
+    .then(([top, news, docs, fin, hist, ceos, prices, trk, trkNews]) => render(top, news, docs, fin, hist, ceos, prices, trk, trkNews))
     .catch(() => { root.innerHTML = '<p class="bs-note">The JSE Top 40 could not be loaded. Please refresh the page.</p>'; });
 
-  function render(top, news, docs, fin, hist, ceos, prices) {
+  function render(top, news, docs, fin, hist, ceos, prices, trk, trkNews) {
     const HIST = Object.fromEntries((hist.companies || []).map((x) => [x.ticker, x]));
     const fst = { kind: "annual" };
     const DOCS = docs.companies || {};
@@ -52,6 +52,7 @@
       <div class="bs-pad bs-top"><div><p class="bs-kicker">Business Science <span class="bs-beta" title="Business Science is new and still being built">Beta</span></p><h1>Companies</h1>
         <p class="bs-sub">JSE Top 40 · results, calls and filings</p></div>
         <button class="bs-bell" type="button" aria-label="Followed companies reporting in the next 7 days"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>
+      <section class="bs-trk" id="bs-trk" aria-label="Company tracker"></section>
       <h2 class="bs-h bs-pad" id="bs-now-h"></h2><p class="bs-hs bs-pad" id="bs-now-s"></p><div class="bs-row" id="bs-now"></div>
       <div id="bs-listen"></div>
       <div class="bs-hrow bs-pad"><div><h2 class="bs-h" id="bs-cal-h">Calendar</h2><p class="bs-hs" id="bs-cal-s"></p></div></div>
@@ -88,6 +89,40 @@
         <span class="bscr-row">${logo(c)}<b>${esc(c.ticker)}</b>${price(c.ticker)}</span>
         <span class="bscr-row">${face(x)}<b>${esc(x ? x.surname.replace(/^./, (m) => m.toUpperCase()) : "CEO")}</b><em class="bscr-n">${x && n.ceo != null ? n.ceo : "–"}</em></span></button>`).join("") + `<a class="bscr-more" href="#explore" aria-label="All 40 companies">›</a>`;
     }
+
+    // Company tracker (Shoprite first): the company and each of its directors, like the Mayors Tracker. Tabs for the company and
+    // every board member; each shows the stories of the last 30 days naming them with the company, refreshed hourly.
+    const TRK = (trk && trk.trackers) || {};
+    const TRKN = (trkNews && trkNews.trackers) || {};
+    const tst = { tk: Object.keys(TRK)[0], who: "", all: false };
+    const ago = (t) => { const d = Math.round((Date.now() - Date.parse(t)) / 864e5); return d <= 0 ? "today" : d === 1 ? "yesterday" : fmtShort(t.slice(0, 10)); };
+    function drawTrk() {
+      const el = $("#bs-trk"); const T = TRK[tst.tk]; const c = BY[tst.tk];
+      if (!T || !c) { el.hidden = true; return; }
+      const N = TRKN[tst.tk] || { company: {}, people: {} };
+      const P = T.people || [];
+      const cur = P.find((p) => p.name === tst.who);
+      const sel = cur ? (N.people || {})[cur.name] || {} : N.company || {};
+      const total = (N.company || {}).n || 0;
+      const tabs = `<button class="trk-tab${cur ? "" : " on"}" data-who="" aria-pressed="${!cur}">${logo(c)}<span>${esc(T.company || c.short)}</span></button>` +
+        P.map((p) => `<button class="trk-tab${cur === p ? " on" : ""}" data-who="${esc(p.name)}" aria-pressed="${cur === p}"><img alt="" loading="lazy" src="${esc(p.img)}"><span>${esc(p.name)}</span></button>`).join("");
+      const head = cur
+        ? `<div class="trk-who"><img alt="" src="${esc(cur.img)}"><div><b>${esc(cur.name)}</b><span>${esc(cur.role)} · ${esc(T.company || c.short)}</span><small>${esc(cur.detail || "")}</small></div></div>`
+        : `<div class="trk-who">${logo(c)}<div><b>${esc(c.name)}</b><span>${esc(c.sector || "")} · JSE: ${esc(c.ticker)}</span><small>${P.length} directors on the board</small></div></div>`;
+      const its = sel.items || [];
+      const shown = tst.all ? its : its.slice(0, 5);
+      const list = its.length ? shown.map((x) => `<a class="trk-it" href="${esc(x.url)}" target="_blank" rel="noopener"><small>${esc(x.src)} · ${esc(ago(x.t))}</small><b>${esc(x.h)}</b></a>`).join("")
+        : `<p class="bs-empty">No stories in the last 30 days name ${esc(cur ? cur.name : c.short)}${cur ? " with " + esc(T.company || c.short) : ""}.</p>`;
+      const more = its.length > 5 ? `<button class="trk-all" type="button">${tst.all ? "Show fewer" : (its.length >= (sel.n || 0) ? `Show all ${its.length}` : `Show the latest ${its.length}`)}</button>` : "";
+      el.innerHTML = `<div class="bs-pad trk-hd"><p class="bs-kicker">Company tracker</p><h2 class="bs-h">${esc(T.company || c.short)} Tracker</h2>
+          <p class="bs-hs">${esc(T.company || c.short)} and its board · ${total} report${total === 1 ? "" : "s"} in the last 30 days${trkNews && trkNews.updated ? " · updated " + esc(new Date(trkNews.updated).toLocaleTimeString("en-ZA", { hour: "2-digit", minute: "2-digit" })) : ""}</p></div>
+        <nav class="trk-tabs" aria-label="${esc(T.company || c.short)} and its directors">${tabs}</nav>
+        <div class="bs-pad trk-body">${head}<p class="trk-n"><b>${sel.n || 0}</b> report${sel.n === 1 ? "" : "s"} in the last 30 days${cur ? " naming " + esc(cur.name.split(" ")[0]) + " with " + esc(T.company || c.short) : ""}</p>${list}${more}
+          <p class="bs-more-l">Board from <a href="${esc(T.source)}" target="_blank" rel="noopener">${esc(host(T.source))} ↗</a> · stories from Google News · <button class="trk-co" data-t="${esc(c.ticker)}">${esc(c.short)} company page ›</button></p></div>`;
+      const on = el.querySelector(".trk-tab.on"); if (on && cur) on.scrollIntoView({ block: "nearest", inline: "center" });
+    }
+    $("#bs-trk").addEventListener("click", (e) => { if (e.target.closest(".trk-all")) { e.stopPropagation(); tst.all = !tst.all; drawTrk(); return; }
+      const b = e.target.closest(".trk-tab"); if (!b) return; e.stopPropagation(); tst.who = b.dataset.who; tst.all = false; drawTrk(); });
 
     function drawNow() {
       const up = scoped(events).filter((e) => dnum(e.date) >= 0);
@@ -333,7 +368,7 @@
 
     function drawAll() {
       root.querySelectorAll("#bs-scope .bs-chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.s === st.scope));
-      drawNow(); drawCR(); drawListen(); drawCal(); drawAct(); drawGrid(); drawBell();
+      drawTrk(); drawNow(); drawCR(); drawListen(); drawCal(); drawAct(); drawGrid(); drawBell();
     }
 
     root.addEventListener("click", (ev) => {

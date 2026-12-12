@@ -1,0 +1,104 @@
+{
+ "updated": "2026-12-12",
+ "note": "Company trackers: a company and its board. Names, roles and dates from the company's own directors page.",
+ "trackers": {
+  "SHP": {
+   "company": "Shoprite",
+   "source": "https://www.shopriteholdings.co.za/group/directors.html",
+   "source_checked": "2026-12-12",
+   "people": [
+    {
+     "name": "Pieter Engelbrecht",
+     "role": "Chief Executive Officer",
+     "detail": "Executive director · board since 1 January 2017",
+     "group": "exec",
+     "img": "assets/business-science/people/shp-pieter-engelbrecht.webp"
+    },
+    {
+     "name": "Anton de Bruyn",
+     "role": "Chief Financial Officer",
+     "detail": "Executive director · board since 2 July 2018",
+     "group": "exec",
+     "img": "assets/business-science/people/shp-anton-de-bruyn.webp"
+    },
+    {
+     "name": "Wendy Lucas-Bull",
+     "role": "Independent Chairman",
+     "detail": "Chairs the Nomination Committee · since 1 October 2020",
+     "group": "chair",
+     "img": "assets/business-science/people/shp-wendy-lucas-bull.webp"
+    },
+    {
+     "name": "Christo Wiese",
+     "role": "Non-executive Director",
+     "detail": "Chairs the Finance and Investment Committee · on the board since 30 October 1991; chairman 1991–2020",
+     "group": "ned",
+     "img": "assets/business-science/people/shp-christo-wiese.webp"
+    },
+    {
+     "name": "Jacob Wiese",
+     "role": "Alternate Non-executive Director",
+     "detail": "Advocate of the High Court · since 19 September 2005",
+     "group": "ned",
+     "img": "assets/business-science/people/shp-jacob-wiese.webp"
+    },
+    {
+     "name": "Peter Cooper",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Remuneration Committee · since 11 August 2021",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-peter-cooper.webp"
+    },
+    {
+     "name": "Linda de Beer",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Audit and Risk Committee · since 11 May 2021",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-linda-de-beer.webp"
+    },
+    {
+     "name": "Graham Dempster",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit and Risk; Finance and Investment · since 15 November 2021",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-graham-dempster.webp"
+    },
+    {
+     "name": "Dawn Marole",
+     "role": "Independent Non-executive Director",
+     "detail": "Social and Ethics Committee · since 4 March 2022",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-dawn-marole.webp"
+    },
+    {
+     "name": "Sipho Maseko",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit and Risk; Finance and Investment · since 27 June 2023",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-sipho-maseko.webp"
+    },
+    {
+     "name": "Hlengani Mathebula",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Social and Ethics Committee · since 27 June 2023",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-hlengani-mathebula.webp"
+    },
+    {
+     "name": "Paul Norman",
+     "role": "Independent Non-executive Director",
+     "detail": "Social and Ethics; Remuneration · since 4 March 2022",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-paul-norman.webp"
+    },
+    {
+     "name": "Eileen Wilton",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit and Risk; Social and Ethics · since 11 August 2021",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-eileen-wilton.webp"
+    }
+   ]
+  }
+ }
+}
