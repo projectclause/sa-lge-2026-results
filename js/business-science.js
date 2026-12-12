@@ -46,7 +46,7 @@
     const st = { scope: "all", kind: "All", all: false, day: null, q: "" };
 
     root.innerHTML = `
-      <div class="bs-pad bs-top"><div><p class="bs-kicker">Business Science</p><h1>Companies</h1>
+      <div class="bs-pad bs-top"><div><p class="bs-kicker">Business Science <span class="bs-beta" title="Business Science is new and still being built">Beta</span></p><h1>Companies</h1>
         <p class="bs-sub">JSE Top 40 · results, calls and filings</p></div>
         <button class="bs-bell" type="button" aria-label="Followed companies reporting in the next 7 days"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>
       <h2 class="bs-h bs-pad" id="bs-now-h"></h2><p class="bs-hs bs-pad" id="bs-now-s"></p><div class="bs-row" id="bs-now"></div>
