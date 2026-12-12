@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m258",
+      "d": "2026-12-11",
+      "t": "2026-12-11T13:10:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "eThekwini welcomes 480 new metro officers ahead of festive season",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUVjMTVpcEhPWnVkemlyc3dMcXBRNGZkaVM2NjIwSDVWa2Q0VC14MHZCOWJSUWh4dF9pX2VWNFBUSGpDUTdCei1oMTF0Y2k4Q2p2bkpLeDFLYUNCM0M3MHU1S1BZbkJsY3pvd0ZjVG90a3RBZmEtZWs5c3ZPaDF1dk9UUWhwcHQ5UngwdkdsYWtNZF9XeU9NTlJTWTN5cHFYdVNVZWJ4X2xjTXdpaDhj?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
+    {
       "id": "m257",
       "d": "2026-12-12",
       "t": "2026-12-12T09:59:16Z",
@@ -3757,6 +3771,7 @@
         "IOL reports the city is owed R50 billion as the council debates a new R2 billion loan"
       ],
       "r": [
+        "m258",
         "m248",
         "m229",
         "m230",

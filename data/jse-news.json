@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T13:16:46+02:00",
+  "updated": "2026-12-12T14:20:50+02:00",
   "companies": {
     "ABG": [
       {
@@ -77,6 +77,13 @@
     ],
     "ANG": [
       {
+        "h": "AngloGold Ashanti (NYSE:AU): A GARP Investing Checklist Candidate",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRFZTWUxTNy1LTERYUHJXcVNRQ1EtZW5QSzJGMWJqdzRaRlZSVXU4ZVRXMmJybmZITkNKZlJ0bzNjVVBzZEh2Y01DT2FoUTJiUGJ2NnVGajI1LUxielBIVmVVZUY3WU96cklwMDdCOGFMSjB6NzVKQXh1bGFtUVBpaHR0Sm9RSXE0UmMzTG1jb1lLMUg3VmI2bWNyRFVOZE02R2RORk9fcktwTDBCMnk0UQ?oc=5",
+        "src": "ChartMill",
+        "t": "2026-12-12T13:10:32+02:00",
+        "k": "News"
+      },
+      {
         "h": "AngloGold Ashanti (NYSE:AU) Gains Strategic Edge In Gold Exploration",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMTh5MmVUUTQ4R1BjaWdNcE9KUnR3S1lkTlgwLUp0OWlhdGZ5NFJ2eXBVcUR4UU82YXJtLTU4RnYxaTZ6X2kya1FNa1ZrckZUcmhwTWwtTUxVaUdjY1VRX0JZZGhmZENhMUk5YUdGU1JFb2tEdG9VUTFjd3RBc1lweExTQ0lEQW5ScUY0eEdDVmU5SzhfTDJ4THp5MTVJTDNsSl9PUlBNdko?oc=5",
         "src": "Kalkine Media",
@@ -102,13 +109,6 @@
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRVpZVzJ2cVBEOXFHLXhzUzA4SVk1SDQxbk85dUVaUkp1eURzek1tTHhvZDk3UHBkOG9wN2duNXF5bmNOQ0FmdVdubkdqOFpITWg5R05wX0xUdEhJVjU3X3dnb05hQ1V4VTR1RDhaaldkX2NRQmdsa0xoYlozSFJnbUg3dlRkSVpVUWxTVlVuQUZ5cE01aW13T0JnYV9zdEZIc0JHbnhFNnEwaUoyN2V3cm1sR3JzQQ?oc=5",
         "src": "GuruFocus",
         "t": "2026-12-10T00:33:39+02:00",
-        "k": "News"
-      },
-      {
-        "h": "Sitka Gold Slips as AngloGold Investment Plan Brings Dilution Questions Into Focus",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRm5hTjEyaDZtVnQ0NmxfMmZPMHRSNGQ4RjZmbUhzWWtFcjdPVk03OTJMYVhHeUdZQlVFdllqRWRoazlQdVhKcmRxOXZMOXdpWXd2X215VjVmMDVBdFpmYzdJTWM0ZG1VQS1mTHZpNGUtLUJRcTdJS01XWk43Y1pHbmlyQXBsb2NDb21YYmdUT2ZjV2VFclNjS3B5eWozZkRSa1lPaFY1cnlJa01LdDE3ZlRfQQ?oc=5",
-        "src": "kalkine.ca",
-        "t": "2026-12-08T14:18:00+02:00",
         "k": "News"
       }
     ],
@@ -289,13 +289,6 @@
         "src": "Wisevoter",
         "t": "2026-12-11T10:41:00+02:00",
         "k": "Deal"
-      },
-      {
-        "h": "Clicks Group Says Lazard Asset Management Increases Stake In Co To 8.30%",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb2c1WGJlYTBicldLZkxZandaRXJuU1JUaFdEeFVOWFNWRE1LbVpaNU0xd0UwVHpUOWpQSG5TajMyaU9qVU9qamZXblM0OVRrUkNZWXRfczBXbUVERTZOdTB2ODFUN2sxdDlnOHNON25RMlRNM1RHSlU2aTJXbTk0UmFFMU5BLTA4eFB3dG8xTHVqeENLNkNwQ0M2eWZxeTNvMzdEb3B3M3YxNFhvMmZBVi1QNENzM091MzRHSXQ5ZE94UzJlTDg0clZ5c2JyTEtCcFlabnlxSHI?oc=5",
-        "src": "TradingView",
-        "t": "2026-12-04T12:59:00+02:00",
-        "k": "Deal"
       }
     ],
     "CPI": [
@@ -448,11 +441,11 @@
     ],
     "GLN": [
       {
-        "h": "Key facts: Glencore transfers Koniambo stake; target rises to 680.58p",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFpkVjVkMUhxejZvWG91bElxSVRSM3BzNGpLN1A3cXNOWERuamZ4MUhGaTdrZHJKY0JITFVBVUpnREZERUZqUWJxREdBa2M3OWFWVG1TS2lHd25nTFhNbTJUYU9ZTGpydDgtVGUydEtRaXZpN1hEOUZVbkhqSnM3UHh2TnNabGcxeTlfUHVja3ZMdmdPOGpiNnVaRS1mM0tIaXJRYzNkQmZ2TWVub2lObjJQaW9iMEJnbnZzV2xvbTlJSUo0WjR6bQ?oc=5",
+        "h": "Datos clave: Glencore transfiere su participación en Koniambo y su precio objetivo sube a 680.58 peniques",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MZzliSUVCcDl0bnZHY0ZRUjBFa1M3anp3djNNcE1sdExpNExBRE5MamVYTmM5VjM4Q09TTjFsLWVFai1VbkZ0OS1Xb0JXZmdtN3Z1Q1pGQWpLMGRiS2tiWnBwazFzMEVWYjJoVDNB?oc=5",
         "src": "TradingView",
         "t": "2026-12-12T10:00:00+02:00",
-        "k": "Deal"
+        "k": "News"
       },
       {
         "h": "Glencore’s Energy Trading Profits Soar on Iran War - Energy News, Top Headlines, Commentaries, Features & Events",
@@ -460,13 +453,6 @@
         "src": "EnergyNow.com",
         "t": "2026-12-12T00:41:46+02:00",
         "k": "Results"
-      },
-      {
-        "h": "Glencore commits $428 million to curb Horne emissions",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUZtR05qX25STlRJVmJsYWh6RHl6VFZzZmxkSTNtc1ozNHV6VGJYakd3ZUhxZGlsZjZHRHBibkI2UTN0c0Q3NkgzX1BhclRuRTlVVHRsSmYtMTVZMjVUYWotQ1VUR2VyTldnWjNtbFA4NzFmU21tR0FqN1VKdlJZaw?oc=5",
-        "src": "Mining.com.au",
-        "t": "2026-12-12T00:08:47+02:00",
-        "k": "News"
       },
       {
         "h": "Investment in the Horne smelter, updated feasibility study for Goldboro, and Glencore and First Quantum consider a U.S.-based smelter",
@@ -481,6 +467,13 @@
         "src": "ChemAnalyst",
         "t": "2026-12-11T19:26:47+02:00",
         "k": "News"
+      },
+      {
+        "h": "Glencore sells New Caledonia nickel stake for just $1",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaVJYTzh2R3BObEhOSk02dnpEeGVmeHVseXZJbzg4YkVabDNCdTdnRjVFZXdvZ1N2UlFFY1FMM1N1eUFHVWF3OUgzY3AwZFZrWGtmMVRjT2FfTjJjMWxWWHkyeUZuaWRvd3RGeFZ4VDBKc1V3bjNPcklkbDRyTGlLb0tn?oc=5",
+        "src": "Mining.com",
+        "t": "2026-12-11T18:35:56+02:00",
+        "k": "Deal"
       }
     ],
     "GRT": [
@@ -575,6 +568,13 @@
     ],
     "INP": [
       {
+        "h": "Investec revenue rises to R26.6bn",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiWnNWeEl4cDdKZ0NJVkRZX3J4V0VKYzZfWmxlZUJlZk1sRTI3aWg5NXZFOEFLdHlHZVJjSmNCNnQ4ZEJxWVZvc09PT2NMbldQR056bnA2WTBZVXN1NzFVRVE4VFRvd2QxVlZNU3Vn?oc=5",
+        "src": "Primedia Plus",
+        "t": "2026-12-12T01:54:04+02:00",
+        "k": "Results"
+      },
+      {
         "h": "Investec Bank Limited Announces Appointment of Pieter Jacobus Grové as Executive Director, Effective December 11, 2026",
         "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPM0stMDZYWFR2bUQ1OERDeWNVbUI4c0NzeWhEdWptQ1pCU0tHZXdRUnk4SHo0a3JJWDdITUxuNkM0Rm9qdUdWbkcyamZIYXoteUlaTF83TFdDZXpZSjZCSFZBbEZDek1kM0Rsb1JLaWdvQzZveEVNX1RFYlBNcTNxdVFxaTZUWUpuajdNVnJXenhMdW1sSmZ1U2h3dFpoV0NjclcyeWo2ODM3YlV3cDd0WXVTRW82MXhxSE1pSXd3ajZjbkpkWkp6dUtjdHNLbjJ0U2ZMQmhUcU1jR01PYVJSUWgyaTRkV3BCOVRhbkdhVExMZlFMQmg2X2x2YlU1U2FZaVI2RkNWM3NncV9BQWdmNnZtd1VxMGNJbGVmeE9SaVE2WG0zc0ZhdHdVaXRLZ1VrVWlTQUQwa2RjNkxjUHRjT2liT1pWWnN1TWplOXJKRkdMYnFDV1hEV0czSkk0OFNiVGc?oc=5",
         "src": "www.marketscreener.com",
@@ -601,13 +601,6 @@
         "src": "Kalkine Media",
         "t": "2026-12-10T19:13:00+02:00",
         "k": "Deal"
-      },
-      {
-        "h": "Investec to launch real estate lending business in Continental Europe",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlBNamZrVXFpa0NORDBZelpyVXM0NVhNbXhnVTQ1QWdYdFhwY1FJaEhDY3FRTTdLS05TQm9XZVpXZDlfWjFfeVRVZndkNzJnM3NZZzg1UzhrdVFKNVl3WlI0TWRULW93RXlHeGlRX0xCTWMxcHNpWEVHcWNjNE1Ga1MxZnpwRk14eUpPcWphU09nOVBjS21oMEQ5bFVYeTQ3cjk0clllUkF6UQ?oc=5",
-        "src": "Green Street News",
-        "t": "2026-12-10T17:20:48+02:00",
-        "k": "News"
       }
     ],
     "MRP": [
@@ -877,17 +870,17 @@
     ],
     "PRX": [
       {
+        "h": "Prosus stock: Navi investment and IPO plans mark the week",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQczdxR2RSWTVfdm4ySkZTdVpQSWtvaWVVLWtqc0gta1FUb1ZqUFp4YVUyaTd0OTJuRDNvb0hrNi1aNzFTQmlHVUsxSndVTjNmaE8tdmo5a1dzeHd3cExrMUVjRnlVRE9fb28wb3pVSzR4WXNVek5mYUdkLTRWakxVVDRBZk5TMkZITFBpTHZvaG12VmhNVHpQVzdXaDRhLVV0cGlNSW5mM0xVU2VqN2xsUlJwOFB5LTktLXJN?oc=5",
+        "src": "ad-hoc-news.de",
+        "t": "2026-12-12T13:18:43+02:00",
+        "k": "News"
+      },
+      {
         "h": "Navi raises USD 100 mln Series B led by Elevation Capital and Prosus",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDhIalZWdW0wWFloTHZxS3V1aFB1SWxOTXJaOFhWb1Jyay0zLUF4UXpQV2dma29xWGx5QS04RjhCUW1Hdlh6ODAwMGE2VTJlQ1VLTFF2UTJDWXBuWERLVjhPSFNxdTRaOExXTTNpT2xGendVYUVPZU9WbnhkTkR0RURwc0pkT1g0VHpaSzAxX1NtamhrNGxJSUhLbG9BU1EtY1EyRXFtSQ?oc=5",
         "src": "The Paypers",
         "t": "2026-12-11T19:29:53+02:00",
-        "k": "News"
-      },
-      {
-        "h": "Prosus stock: Navi files for an IPO worth up to $323.7 million",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS2dpOURKNFlpSWNLbEdYZnI3cVU4Q2JRVU1CaXp6YWFfTjhXYzMyR3V6YXFlSVpDNUhZRzJ4MkRERWtHZi1pNTIwLWRUSF9rRnpsMmlTdWRselJHVkk4MGhJY2VuOWRJZ2lxTDl3aHBXakhxcTctSDY4V2I1cFRjaVZMVTFtdEhVaHNYOWVJcVR0V25EckNQMHdCUE9KRlZ4YUFYTGF2aEJSX01uZTcwSU1TVHNQVThJY1ZldTFER0w?oc=5",
-        "src": "ad-hoc-news.de",
-        "t": "2026-12-11T18:42:11+02:00",
         "k": "News"
       },
       {
@@ -958,8 +951,8 @@
         "k": "News"
       },
       {
-        "h": "Reinet Investments S.C.A. (REINI) Completes 8M-Share Buyback",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUEk3aE0zc0E4dVBSNzhSa2hnOERYLS1ScjdaVThkYi1KTmpNV2NnSElvN3lYTmVpQktGMl9aUlhhR0prOTRqbkE2bm5vTW5waEpOd3BEbGJSbW5EaDlGaFo3Zm80OVB2WGtja29SYi1LT0hoUnNfVGtGbkhnVEZSY1RjMmFwbjhRTWpsQmFPYmpkb0ZDX2VrcS1YV0ZNaTd3bEkzb2lVRW9TZTU5UnpqbS03dkhFNWR6TldV?oc=5",
+        "h": "Reinet Investments (REINI) Completes 8M-Share Buyback for ZAR 3.6B",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUzQwaDA3aDE0UVpRaURGck9HeEhEWTEydmN1blZ1MkpVRGZieFpVZVphN2tGZ3Brbkk5WVRPejhBZ3FPMmhtMGdSUXZwLS1LcTFjMGxpal9rLUZZdUNQbjlhM3Y5OUxZbENMSHNMRTh0UzFxRXVSQUhOdFdwOFFzSzNxWXRWX1JfV3VQT1ZTVkZVWTJMdUtWaFFINjhLQzh5YVFhQXhCRE1iWmI4VVFMTEoyQjN0aElBU0Nkb2I2blJfNS0x?oc=5",
         "src": "TradingView",
         "t": "2026-12-08T08:00:00+02:00",
         "k": "Dividend"
@@ -1171,7 +1164,7 @@
         "h": "Get more this Summer with Vodacom: 20GB on VodaPay for only R129 #LetsDoSummer",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEFkMFUwWnRjSWV1S0RZbk43elZyRV8xWFdSOTlkRllQTzd5SDhPU0k0aFRxMXFzRVhQemYwLVZYUUMtQ216Rzd4OG1qd0xISmVjUmFvR0l1VVhoS29WZjR3eU9vb2d1dFhOZmxaWUF2clpPMFRPRFZ4QVIyWE55bGdIdHBJMXZUTkFmd1dKbzFmNzluaUU0RjZxSmE4Y1ZWRkZXTHlmdGhRbVE3YnhFTlRhRjBTQVAwOHVnQQ?oc=5",
         "src": "IOL",
-        "t": "2026-12-12T10:33:59+02:00",
+        "t": "2026-12-12T12:03:59+02:00",
         "k": "News"
       },
       {

@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p151",
+      "d": "2026-12-12",
+      "t": "2026-12-12T11:11:23Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "President Ramaphosa meets with OpenAI CEO after Silicon Valley visit",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVndNeU4wM2lKQS1DT0RKLTVZTkFxTEVZd0pZWHJXdHdxT2NPQmFvc3RFeEk5S050V0JwQlY0bURBNjRwakMyQmp2YkdyNWE2V3BZU3ktNG40bnpBeVBWdzZ1VXE2NWtBNzdfVlBfX0plTkhKN0liUVpORHhJV3ZsVGJlTEZvWDdPRkxoOU9kYVl2QkYwQzNSVDhvQ0ExN0J1OThiSG5R?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p150",
       "d": "2026-12-10",
       "t": "2026-12-09T23:21:56Z",
@@ -1966,14 +1980,15 @@
     {
       "id": "openai-talks",
       "cat": "Economy",
-      "h": "Ramaphosa holds virtual talks with OpenAI’s Sam Altman on AI collaboration",
-      "dek": "President Cyril Ramaphosa has held virtual talks with OpenAI chief executive Sam Altman on artificial intelligence collaboration for South Africa, Wisevoter reports.",
+      "h": "Ramaphosa meets OpenAI’s Sam Altman on AI collaboration after Silicon Valley visit",
+      "dek": "President Cyril Ramaphosa has held talks with OpenAI chief executive Sam Altman on artificial intelligence collaboration for South Africa, Wisevoter reports. SABC News reports the meeting followed his Silicon Valley visit.",
       "brief": [
-        "Ramaphosa held virtual talks with OpenAI CEO Sam Altman, Wisevoter reports.",
-        "The talks focused on AI collaboration for South Africa, according to the report."
+        "Wisevoter reports Ramaphosa held virtual talks with OpenAI chief executive Sam Altman on AI collaboration for South Africa.",
+        "SABC News reports the President met the OpenAI chief executive after his visit to Silicon Valley."
       ],
       "auto": true,
       "r": [
+        "p151",
         "p148"
       ]
     },
