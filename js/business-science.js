@@ -109,7 +109,7 @@
       const mine = last && casts.find((e) => e.c.ticker === last.t && e.date === last.d);
       const list = mine ? [mine, ...casts.filter((e) => e !== mine)].slice(0, 3) : casts.slice(0, 3);
       $("#bs-listen").innerHTML = list.length ? `<h2 class="bs-h bs-pad">${mine ? "Continue listening" : "Results webcasts"}</h2><p class="bs-hs bs-pad">${mine ? "Pick up where you left off" : "Recordings of the latest results presentations"}</p>
-        <div class="bs-list bs-casts">${list.map((e) => `<a class="bs-cast" href="${esc(e.webcast_url)}" target="_blank" rel="noopener" data-lt="${esc(e.c.ticker)}" data-ld="${esc(e.date)}">${logo(e.c)}<span class="tx"><b>${esc(e.c.short)}</b><small><i>T</i><i>▭</i><i>▮</i> ${esc(e.period || e.type)}</small></span><span class="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l9 5-9 5z" fill="currentColor"/></svg></span></a>`).join("")}</div>` : "";
+        <div class="bs-list bs-casts">${list.map((e) => `<a class="bs-cast" href="${esc(e.webcast_url)}" target="_blank" rel="noopener" data-lt="${esc(e.c.ticker)}" data-ld="${esc(e.date)}" data-pi="${periodsOf(e.c.ticker).findIndex((p) => p.date === e.date)}">${logo(e.c)}<span class="tx"><b>${esc(e.c.short)}</b><small><i>T</i><i>▭</i><i>▮</i> ${esc(e.period || e.type)}</small></span><span class="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l9 5-9 5z" fill="currentColor"/></svg></span></a>`).join("")}</div>` : "";
     }
 
     function drawGrid() {
@@ -129,43 +129,82 @@
     const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
     const fmtDay = (d) => d ? `${+d.slice(8)} ${MON[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}` : "";
     const docRow = (x) => `<a class="bs-doc" href="${esc(x.url)}" target="_blank" rel="noopener"><span class="di" aria-hidden="true">${DOCICON[x.kind] || "📄"}</span><span class="dt"><b>${esc(x.kind)}</b><small>${x.source === "republisher" ? `Copy on ${esc(host(x.url))} · ` : ""}${esc(x.title && x.title !== x.kind ? x.title : host(x.url))}</small></span><span class="dx" aria-hidden="true">↗</span></a>`;
-    function coTab(t, tab) {
-      const c = BY[t], D = DOCS[t] || {};
-      const ev = (c.events || []).slice().sort((a, b) => a.date.localeCompare(b.date));
+    // ---- company page and event page (full screen, in the style of the Quartr app) ----
+    const periodsOf = (t) => ((DOCS[t] || {}).periods || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+    const has = (p, k) => (p.docs || []).find((d) => d.kind === k);
+    const marks = (p) => `<span class="bs-marks">${has(p, "Transcript") ? "<i title=\"Transcript\">T</i>" : ""}${has(p, "Presentation") ? "<i title=\"Slides\">▭</i>" : ""}${has(p, "Results announcement") ? "<i title=\"Report\">▮</i>" : ""}</span>`;
+    const back = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const chev = '<svg class="cv" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const playI = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l9 5-9 5z" fill="currentColor"/></svg>';
+    const followBtn = (t, cls) => `<button class="bs-pill ${cls || ""}${isF(t) ? " on" : ""}" data-f="${esc(t)}">${isF(t) ? "Following" : "Follow"}</button>`;
+    const evLine = (t, p, i) => `<button class="bs-evl" data-ev="${esc(t)}" data-i="${i}">${logo(BY[t])}<span class="tx"><b>${esc(p.period)}</b><small>${marks(p)}${esc(p.date ? fmtDay(p.date) : p.type || "")}</small></span>${has(p, "Webcast") ? `<span class="bs-play">${playI}</span>` : chev}</button>`;
+    const TABS = [["overview", "Overview"], ["events", "Events"], ["documents", "Documents"], ["press", "Press releases"], ["mentions", "Mentions"]];
+
+    function coBody(t, tab) {
+      const c = BY[t], D = DOCS[t] || {}, ps = periodsOf(t);
       const nw = ((news.companies || {})[t] || []).map((n) => ({ ...n, c }));
-      if (tab === "results") {
-        const ps = (D.periods || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
-        return ps.length ? ps.map((p) => `<section class="bs-per"><header><b>${esc(p.period)}</b><span>${esc(p.type || "")}${p.date ? " · " + esc(fmtDay(p.date)) : ""}</span></header>${(p.docs || []).map(docRow).join("")}</section>`).join("")
-          + (D.results_url ? `<p class="bs-more-l"><a href="${esc(D.results_url)}" target="_blank" rel="noopener">Every past result on ${esc(host(D.results_url))} ↗</a></p>` : "")
-          : `<p class="bs-empty">No documents collected yet.${c.ir_url ? ` See <a href="${esc(c.ir_url)}" target="_blank" rel="noopener">the investor-relations page</a>.` : ""}</p>`;
+      const next = (c.events || []).filter((e) => dnum(e.date) >= 0).sort((a, b) => a.date.localeCompare(b.date));
+      if (tab === "events") {
+        return (next.length ? `<h3>Upcoming</h3><div class="bs-list">${next.map((e) => evRow({ ...e, c }, true)).join("")}</div>` : "")
+          + `<h3>Past events</h3>${ps.length ? ps.map((p, i) => evLine(t, p, i)).join("") : '<p class="bs-empty">No past events collected yet.</p>'}`;
       }
-      if (tab === "filings") {
+      if (tab === "documents") {
+        return (ps.length ? ps.map((p) => `<section class="bs-per"><header><b>${esc(p.period)}</b><span>${esc(p.type || "")}${p.date ? " · " + esc(fmtDay(p.date)) : ""}</span></header>${(p.docs || []).map(docRow).join("")}</section>`).join("") : "")
+          + ((D.reports || []).length ? `<section class="bs-per"><header><b>Annual reports</b><span></span></header>${D.reports.map((r) => docRow({ kind: r.kind + (r.year ? " " + r.year : ""), title: r.title, url: r.url, source: r.source })).join("")}</section>` : "")
+          + (D.results_url ? `<p class="bs-more-l"><a href="${esc(D.results_url)}" target="_blank" rel="noopener">Every past result on ${esc(host(D.results_url))} ↗</a></p>` : "")
+          || '<p class="bs-empty">No documents collected yet.</p>';
+      }
+      if (tab === "press") {
         const ss = (D.sens || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
         return ss.length ? `<div class="bs-list">${ss.map((x) => `<div class="bs-it"><span class="ic">${logo(c)}<i>${ic("News")}</i></span><a class="tx" href="${esc(x.url)}" target="_blank" rel="noopener"><b>SENS<small>${esc(fmtDay(x.date))}</small></b><p>${esc(x.title)} <span>(${esc(host(x.url))})</span></p></a></div>`).join("")}</div>
           <p class="bs-more-l">SENS is the JSE's company announcement service. Links open the copy on the company's site or a news service that republishes SENS.</p>` : '<p class="bs-empty">No announcements collected yet.</p>';
       }
-      if (tab === "reports") {
-        const rs = D.reports || [];
-        return rs.length ? rs.map((r) => docRow({ kind: r.kind + (r.year ? " " + r.year : ""), title: r.title, url: r.url })).join("") : '<p class="bs-empty">No reports collected yet.</p>';
-      }
-      return `<div class="bs-facts">${c.year_end ? `<div><small>Financial year ends</small><b>${esc(c.year_end)}</b></div>` : ""}${ev.find((e) => dnum(e.date) >= 0) ? `<div><small>Next date</small><b>${esc(whenTxt(ev.find((e) => dnum(e.date) >= 0).date))}</b></div>` : ""}${(D.periods || []).length ? `<div><small>Latest results</small><b>${esc(D.periods.slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")))[0].period)}</b></div>` : ""}</div>
-        <h3>Results and events</h3><div class="bs-list">${ev.length ? ev.map((e) => evRow({ ...e, c }, true)).join("") : '<p class="bs-empty">No dates sourced yet. See the investor-relations page.</p>'}</div>
-        <h3>Latest news</h3><div class="bs-list">${nw.length ? nw.map(newsRow).join("") : '<p class="bs-empty">Nothing in the last two weeks.</p>'}</div>`;
+      if (tab === "mentions") return `<div class="bs-list">${nw.length ? nw.map(newsRow).join("") : '<p class="bs-empty">Nothing in the news in the last two weeks.</p>'}</div>`;
+      const rel = C.filter((x) => x.ticker !== t && x.sector && x.sector === c.sector);
+      const slides = ps.map((p) => ({ p, d: has(p, "Presentation") })).filter((x) => x.d).slice(0, 4);
+      return `${ps.length ? `<h3>Latest event</h3>${evLine(t, ps[0], 0)}` : ""}
+        ${ps.length > 1 ? `<button class="bs-rowlink" data-tab="events" data-co="${esc(t)}">All ${ps.length - 1} earlier event${ps.length > 2 ? "s" : ""}${chev}</button>` : ""}
+        ${next.length ? `<h3>Next event</h3><a class="bs-evl" href="${esc(next[0].source || c.ir_url || "#")}" target="_blank" rel="noopener">${logo(c)}<span class="tx"><b>${esc(next[0].type)}${next[0].period ? " · " + esc(next[0].period) : ""}</b><small>${esc(fmtDay(next[0].date))}${next[0].note ? " · " + esc(next[0].note) : ""}</small></span>${chev}</a>` : ""}
+        ${slides.length ? `<h3>Slides</h3><div class="bs-slides">${slides.map((x) => `<a class="bs-slide" href="${esc(x.d.url)}" target="_blank" rel="noopener" style="--lb:${esc(c.logo_bg || "#26272b")}">${logo(c)}<b>${esc(x.p.period)}</b><span>Results presentation</span><em>▭ Slides</em></a>`).join("")}</div>` : ""}
+        <h3>About</h3><div class="bs-facts">${c.sector ? `<div><small>Sector</small><b>${esc(c.sector)}</b></div>` : ""}${c.year_end ? `<div><small>Financial year ends</small><b>${esc(c.year_end)}</b></div>` : ""}<div><small>JSE code</small><b>${esc(c.ticker)}</b></div>${c.domain ? `<div><small>Website</small><b><a href="https://${esc(c.domain)}" target="_blank" rel="noopener">${esc(c.domain)}</a></b></div>` : ""}</div>
+        ${c.ir_url ? `<p class="bs-more-l"><a href="${esc(c.ir_url)}" target="_blank" rel="noopener">Investor relations on ${esc(host(c.ir_url))} ↗</a></p>` : ""}
+        ${rel.length ? `<h3>Related companies</h3><div class="bs-rel">${rel.map((x) => `<button data-t="${esc(x.ticker)}">${logo(x)}<b>${esc(x.short)}</b></button>`).join("")}</div>` : ""}`;
+    }
+
+    function show(html, tint) {
+      const sh = $("#bs-sheet");
+      sh.firstElementChild.innerHTML = html;
+      sh.style.setProperty("--tint", tint || "transparent");
+      sh.classList.toggle("tinted", !!tint);
+      sh.hidden = false; document.documentElement.style.overflow = "hidden";
+      sh.scrollTop = 0; sh.firstElementChild.scrollTop = 0;
+      const b = sh.querySelector(".bs-back"); if (b && !sh.contains(document.activeElement)) b.focus();
     }
     function openCo(t, tab) {
       const c = BY[t]; if (!c) return;
-      tab = tab || "overview";
-      const D = DOCS[t] || {};
-      const n = { results: (D.periods || []).reduce((a, p) => a + (p.docs || []).length, 0), filings: (D.sens || []).length, reports: (D.reports || []).length };
-      const TABS = [["overview", "Overview"], ["results", "Results"], ["filings", "Filings"], ["reports", "Reports"]];
-      const sh = $("#bs-sheet");
-      sh.firstElementChild.innerHTML = `<div class="bs-sh-top">${logo(c)}<div><h2 id="bs-sh-n">${esc(c.name)}</h2><p>JSE: ${esc(c.ticker)}${c.sector ? " · " + esc(c.sector) : ""}</p></div><button class="bs-sh-x" type="button" aria-label="Close">×</button></div>
-        <div class="bs-sh-act"><button class="bs-btn${isF(t) ? " on" : ""}" data-f="${esc(t)}">${isF(t) ? "★ Following" : "☆ Follow"}</button>${c.ir_url ? `<a class="bs-btn" href="${esc(c.ir_url)}" target="_blank" rel="noopener">Investor relations ↗</a>` : ""}</div>
-        <nav class="bs-tabs2" role="tablist">${TABS.map(([k, l]) => `<button role="tab" data-tab="${k}" data-co="${esc(t)}" aria-selected="${k === tab}">${l}${n[k] ? ` <small>${n[k]}</small>` : ""}</button>`).join("")}</nav>
-        <div class="bs-tabp">${coTab(t, tab)}</div>`;
-      sh.hidden = false; document.documentElement.style.overflow = "hidden";
-      if (!sh.contains(document.activeElement)) sh.querySelector(".bs-sh-x").focus();
+      tab = TABS.some(([k]) => k === tab) ? tab : "overview";
+      show(`<div class="bs-pg-top"><button class="bs-round bs-back" data-close="1" aria-label="Back">${back}</button><span class="bs-pg-t">${esc(c.short)}</span>${followBtn(t)}</div>
+        <div class="bs-hero">${logo(c)}<div><h2 id="bs-sh-n">${esc(c.short)}</h2><p><span class="flag" aria-label="South Africa">🇿🇦</span> ${esc(c.ticker)}</p></div></div>
+        <nav class="bs-tabs3" role="tablist">${TABS.map(([k, l]) => `<button role="tab" data-tab="${k}" data-co="${esc(t)}" aria-selected="${k === tab}">${l}</button>`).join("")}</nav>
+        <div class="bs-tabp">${coBody(t, tab)}</div>`);
+      const cur = $("#bs-sheet").querySelector('.bs-tabs3 [aria-selected="true"]'); if (cur) cur.scrollIntoView({ block: "nearest", inline: "center" });
       history.replaceState(null, "", "#" + t + (tab === "overview" ? "" : "/" + tab));
+    }
+    function openEv(t, i) {
+      const c = BY[t], p = periodsOf(t)[i]; if (!c || !p) return openCo(t);
+      const web = has(p, "Webcast"), tr = has(p, "Transcript"), sl = has(p, "Presentation"), rep = has(p, "Results announcement");
+      const rest = (p.docs || []).filter((d) => ![web, tr, sl, rep].includes(d));
+      show(`<div class="bs-pg-top"><button class="bs-round bs-back" data-co-back="${esc(t)}" aria-label="Back to ${esc(c.short)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="bs-pg-t"></span>${followBtn(t, "glass")}</div>
+        <div class="bs-art">${logo(c)}</div>
+        <div class="bs-evh"><div><h2 id="bs-sh-n">${esc(p.period)}</h2><p>${esc(c.short)} · ${esc(p.type || "Results")}</p></div></div>
+        ${web ? `<a class="bs-listen" href="${esc(web.url)}" target="_blank" rel="noopener"><span class="pb">${playI}</span><span><b>Listen to the webcast</b><small>Opens on ${esc(host(web.url))}</small></span></a>` : `<p class="bs-nocast">No webcast recording collected for this event.</p>`}
+        ${tr ? `<a class="bs-card" href="${esc(tr.url)}" target="_blank" rel="noopener"><p>${esc(tr.title && tr.title !== "Transcript" ? tr.title : "Everything management said on the call, word for word.")}</p><span class="bs-chipb">T&nbsp; Transcript</span></a>` : ""}
+        ${sl ? `<a class="bs-card bs-slidecard" href="${esc(sl.url)}" target="_blank" rel="noopener" style="--lb:${esc(c.logo_bg || "#26272b")}">${logo(c)}<small>Investor presentation</small><b>${esc(p.period)} results</b>${p.date ? `<small>${esc(fmtDay(p.date))}</small>` : ""}<span class="bs-chipb">▭&nbsp; Slides</span></a>` : ""}
+        ${rep ? `<a class="bs-rowcard" href="${esc(rep.url)}" target="_blank" rel="noopener"><span class="ri">▮</span><b>Report</b><small>${rep.source === "republisher" ? "Copy on " + esc(host(rep.url)) : esc(host(rep.url))}</small>${chev}</a>` : ""}
+        ${rest.length ? `<div class="bs-per">${rest.map(docRow).join("")}</div>` : ""}
+        <h3>Company</h3><div class="bs-corow"><button class="bs-co2" data-t="${esc(t)}">${logo(c)}<span><b>${esc(c.short)}</b><small>🇿🇦 ${esc(c.ticker)}</small></span></button>${followBtn(t, "dark")}</div>
+        ${p.date ? `<p class="bs-pub">Published · ${esc(fmtDay(p.date))}</p>` : ""}`, c.logo_bg || "#3a1414");
+      history.replaceState(null, "", `#${t}/e/${i}`);
     }
     function closeCo() { $("#bs-sheet").hidden = true; document.documentElement.style.overflow = ""; history.replaceState(null, "", location.pathname + location.search); }
 
@@ -176,13 +215,15 @@
 
     root.addEventListener("click", (ev) => {
       const cast = ev.target.closest(".bs-cast");
-      if (cast) { try { localStorage.setItem("bs-listen", JSON.stringify({ t: cast.dataset.lt, d: cast.dataset.ld })); } catch (e) { /* ignore */ } setTimeout(drawListen, 300); return; }
-      const el = ev.target.closest("button, .bs-sheet");
+      if (cast) { try { localStorage.setItem("bs-listen", JSON.stringify({ t: cast.dataset.lt, d: cast.dataset.ld })); } catch (e) { /* ignore */ } if (+cast.dataset.pi >= 0) { ev.preventDefault(); openEv(cast.dataset.lt, +cast.dataset.pi); } setTimeout(drawListen, 300); return; }
+      const el = ev.target.closest("button, .bs-sheet, a.bs-evl[data-ev]");
       if (!el) return;
       if (el.id === "bs-sheet") { if (ev.target === el) closeCo(); return; }
-      if (el.classList.contains("bs-sh-x")) return closeCo();
+      if (el.dataset.close) return closeCo();
+      if (el.dataset.coBack) return openCo(el.dataset.coBack);
+      if (el.dataset.ev) return openEv(el.dataset.ev, +el.dataset.i);
       if (el.dataset.tab) return openCo(el.dataset.co, el.dataset.tab);
-      if (el.dataset.f) { const t = el.dataset.f; follow = isF(t) ? follow.filter((x) => x !== t) : [...follow, t]; saveFollow(); drawAll(); openCo(t); return; }
+      if (el.dataset.f) { const t = el.dataset.f; follow = isF(t) ? follow.filter((x) => x !== t) : [...follow, t]; saveFollow(); drawAll(); $("#bs-sheet").querySelectorAll(`[data-f="${t}"]`).forEach((b) => { b.classList.toggle("on", isF(t)); b.textContent = isF(t) ? "Following" : "Follow"; }); return; }
       if (el.dataset.t) return openCo(el.dataset.t);
       if (el.dataset.s) { st.scope = el.dataset.s; st.day = null; return drawAll(); }
       if (el.dataset.k) { st.kind = el.dataset.k; return drawAct(); }
@@ -194,7 +235,7 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#bs-sheet").hidden) closeCo(); });
 
     drawAll();
-    const [h, ht] = decodeURIComponent(location.hash.slice(1)).split("/");
-    if (BY[(h || "").toUpperCase()]) openCo(h.toUpperCase(), ht);
+    const [h, ht, hi] = decodeURIComponent(location.hash.slice(1)).split("/");
+    if (BY[(h || "").toUpperCase()]) { if (ht === "e") openEv(h.toUpperCase(), +hi || 0); else openCo(h.toUpperCase(), ht); }
   }
 })();
