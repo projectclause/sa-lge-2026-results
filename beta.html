@@ -396,6 +396,17 @@
     .hl-trending { background: #f2d4d4; color: #8f1d1d; } .hl-emerging { background: #d3e1ee; color: #2c5d88; }
     .hl-developing { background: #e4e4e4; color: #555; } .hl-cooling { background: #eeeae0; color: #7a6a45; }
     @media (max-width: 1239px) { .side-top { display: none; } }
+    /* phones: the same list sits under the first story card, numbered, each number in its story's label colour */
+    .hl-ph { display: none; }
+    @media (max-width: 700px) {
+      .hl-ph { display: block; margin: 0 0 16px; }
+      .hl-ph .hl { counter-reset: hl; padding: 14px 16px 6px; }
+      .hl-ph .hl-row { position: relative; padding-left: 34px; counter-increment: hl; }
+      .hl-ph .hl-row::before { content: counter(hl); position: absolute; left: 0; top: 11px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
+        font: 600 10.5px/1 "DM Sans", sans-serif; font-variant-numeric: tabular-nums; background: #ececec; color: #555; }
+      .hl-ph .hl-row:has(.hl-pill.hl-emerging)::before { background: #dbe6f3; color: #1f4f8a; }
+      .hl-ph .hl-row:has(.hl-pill.hl-trending)::before { background: #f6dcdc; color: #a3262b; }
+    }
     /* desktop: 28px of space between the Metros strip and the columns below it */
     @media (min-width: 701px) { main.wrap { padding-top: 28px; } }
     /* "Coming up" timeline: left of the story column on wide screens only */
@@ -833,7 +844,7 @@
             const small = e.month ? a.getUTCFullYear() : MS[a.getUTCMonth()] + (a.getUTCFullYear() !== yr ? " " + a.getUTCFullYear() : "");
             return `<li class="${now ? "now" : ""}${e.ext ? " ext" : ""}"><span class="upc-d"><b>${big}</b><i>${small}</i></span><span class="upc-x"><a href="${esc(e.page)}"${e.ext ? ' target="_blank" rel="noopener"' : ""}>${esc(e.h)}</a><small>${e.ext ? `<em>${esc(e.c)}</em> · ${esc(e.src)}` : esc(e.t)}</small></span></li>`; }).join("") + `</ul>`; }).join("");
       })();
-      document.getElementById("sideTop").innerHTML =
+      window.__hl = document.getElementById("sideTop").innerHTML =
         `<div class="hl"><div class="hl-hd"><h2>News Events We Are Following</h2><a href="news-tracker.html">See all</a></div>` +
         `<div class="hl-cols"><span>Story</span><span>Reports</span></div>` +
         items.map(({ t, st }) => {
@@ -859,6 +870,7 @@
       }).join("");
     })();
     cols.innerHTML = list.map((m) => A(m).replace('class="card A" data-v="A"', `class="card A" data-v="A" data-k="${m.t.k}"`)).join("");
+    { const first = cols.querySelector(".card"); if (first && window.__hl) first.insertAdjacentHTML("afterend", `<section class="hl-ph" aria-label="News events we are following">${window.__hl}</section>`); }
     // today's date (South African time) sits above the column; the LIVE line always sits at the top of the first card
     // Always South African time (SAST, UTC+2, no daylight saving), written out in full: "Friday, 11 December 2026".
     // Checked every minute, so a page left open past midnight rolls over to the new day by itself.
