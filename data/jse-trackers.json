@@ -714,6 +714,114 @@
      "img": "assets/business-science/people/agl-anne-wade.webp"
     }
    ]
+  },
+  "BTI": {
+   "company": "BAT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1620737/000119312526160395/ck0000000000-ex99_2.pdf",
+   "source_checked": "2026-12-12",
+   "note": "BAT's Management Board, as listed in BAT's 2026 SEC filings, with Dragos Constantinescu as CFO from 1 September 2026.",
+   "q": "\"British American Tobacco\" OR \"BAT\" tobacco OR \"Tadeu Marroco\" OR Vuse OR Velo",
+   "x": "cricket|Lashes|nerf|species|coronavirus|Proteas|bat signal|batman|baseball",
+   "people": [
+    {
+     "name": "Tadeu Marroco",
+     "role": "Chief Executive",
+     "detail": "Executive director · Chief Executive since May 2023",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-tadeu-marroco.webp"
+    },
+    {
+     "name": "Dragos Constantinescu",
+     "role": "Chief Financial Officer",
+     "detail": "Executive director · CFO since 1 September 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-dragos-constantinescu.webp"
+    },
+    {
+     "name": "Johan Vandermeulen",
+     "role": "Chief Operating Officer",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-johan-vandermeulen.webp"
+    },
+    {
+     "name": "Kingsley Wheaton",
+     "role": "Chief Corporate Officer",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-kingsley-wheaton.webp"
+    },
+    {
+     "name": "Javed Iqbal",
+     "role": "Director, Digital and Information",
+     "detail": "Management Board · interim CFO until September 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-javed-iqbal.webp"
+    },
+    {
+     "name": "Luciano Comin",
+     "role": "Chief Marketing Officer",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-luciano-comin.webp"
+    },
+    {
+     "name": "Cora Koppe-Stahrenberg",
+     "role": "Chief People Officer",
+     "detail": "Management Board · since November 2023",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-cora-koppe-stahrenberg.webp"
+    },
+    {
+     "name": "Paul McCrory",
+     "role": "Director, Legal and General Counsel",
+     "detail": "Management Board · since 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-paul-mccrory.webp"
+    },
+    {
+     "name": "James Murphy",
+     "role": "Director, Research and Science",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-james-murphy.webp"
+    },
+    {
+     "name": "Zafar Khan",
+     "role": "Director, Operations",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-zafar-khan.webp"
+    },
+    {
+     "name": "James Barrett",
+     "role": "Director, Business Development",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-james-barrett.webp"
+    },
+    {
+     "name": "Fred Monteiro",
+     "role": "Regional Director, Americas and Europe",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-fred-monteiro.webp"
+    },
+    {
+     "name": "Pascale Meulemeester",
+     "role": "Regional Director, Asia-Pacific, Middle East and Africa",
+     "detail": "Management Board · since January 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-pascale-meulemeester.webp"
+    },
+    {
+     "name": "David Waterfield",
+     "role": "President and CEO, Reynolds American",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-david-waterfield.webp"
+    }
+   ]
   }
  }
 }
