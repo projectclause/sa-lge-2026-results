@@ -169,28 +169,35 @@
     }
 
     // five years of reported figures: one bar chart per measure (annual or interim), then the table with sources
+    const baseV = (v, u) => { u = u || ""; v = +v;
+      if (/cent|pence|\bp\b|GBp/i.test(u)) return { v, k: "ps" };
+      if (/per share|\/share|^rand$|^R$|^€$|^US\$$|^\$$|^EUR$|^USD$/i.test(u.trim())) return { v: v * 100, k: "ps" };
+      if (/'000|R000|thousand/i.test(u)) return { v: v / 1000, k: "m" };
+      if (/billion|bn/i.test(u)) return { v: v * 1000, k: "m" };
+      return { v, k: "m" }; };
     function histView(t) {
       const H = HIST[t]; if (!H || !(H.periods || []).length) return FIN[t] ? "" : '<p class="bs-empty">No reported figures collected yet.</p>';
       const isAnn = (p) => /annual|full|FY|year/i.test(p.type || "") && !/interim|half|H1|quarter/i.test(p.type || "");
       const ps = H.periods.filter((p) => (fst.kind === "annual" ? isAnn(p) : !isAnn(p))).sort((a, b) => String(a.period_end || a.published || "").localeCompare(String(b.period_end || b.published || "")));
       const charts = ORDER.map((k) => {
-        const pts = ps.map((p) => ({ p, m: (p.metrics || {})[k] })).filter((x) => x.m && x.m.value != null && !isNaN(+x.m.value));
+        const pts = ps.map((p) => ({ p, m: (p.metrics || {})[k] })).filter((x) => x.m && x.m.value != null && !isNaN(+x.m.value)).map((x) => ({ ...x, b: baseV(x.m.value, x.m.unit).v }));
+        const labels = [...new Set(pts.map((x) => x.m.label).filter(Boolean))];
         if (pts.length < 2) return "";
         const units = [...new Set(pts.map((x) => x.m.unit))];
-        const max = Math.max(...pts.map((x) => +x.m.value), 0), min = Math.min(...pts.map((x) => +x.m.value), 0), span = (max - min) || 1;
+        const max = Math.max(...pts.map((x) => x.b), 0), min = Math.min(...pts.map((x) => x.b), 0), span = (max - min) || 1;
         const W = 320, Hh = 120, bw = Math.min(34, (W - (pts.length - 1) * 6) / pts.length), gap = (W - bw * pts.length) / Math.max(1, pts.length - 1);
         const y0 = Hh * (max / span);
-        const bars = pts.map((x, i) => { const v = +x.m.value, h = Math.max(2, Math.abs(v) / span * Hh), y = v >= 0 ? y0 - h : y0, last = i === pts.length - 1;
-          return `<g class="bar${last ? " last" : ""}" tabindex="0" data-tip="${esc(x.p.period)}: ${esc(num(v, x.m.unit))}"><rect x="${(i * (bw + gap)).toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="4"/><rect class="hit" x="${(i * (bw + gap) - gap / 2).toFixed(1)}" y="0" width="${(bw + gap).toFixed(1)}" height="${Hh}"/></g>`; }).join("");
+        const bars = pts.map((x, i) => { const v = x.b, h = Math.max(2, Math.abs(v) / span * Hh), y = v >= 0 ? y0 - h : y0, last = i === pts.length - 1;
+          return `<g class="bar${last ? " last" : ""}" tabindex="0" data-tip="${esc(x.p.period)}: ${esc(num(x.m.value, x.m.unit))}${x.m.label ? " · " + esc(x.m.label) : ""}${x.p.restated ? " · restated" : ""}"><rect x="${(i * (bw + gap)).toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="4"/><rect class="hit" x="${(i * (bw + gap) - gap / 2).toFixed(1)}" y="0" width="${(bw + gap).toFixed(1)}" height="${Hh}"/></g>`; }).join("");
         const lastV = pts[pts.length - 1];
-        return `<figure class="bs-hc"><figcaption><b>${esc(NAME[k])}</b><span>${esc(units.join(", "))}${units.length > 1 ? " · units differ between periods" : ""}</span><em>${esc(num(lastV.m.value, lastV.m.unit))} <small>${esc(lastV.p.period)}</small></em></figcaption>
+        return `<figure class="bs-hc"><figcaption><b>${esc(NAME[k])}</b><span>${esc(units.join(", "))}${labels.length > 1 ? " · the company changed this line's definition, hover each bar" : ""}${(H.chart_notes || {})[k] ? " · " + esc(H.chart_notes[k]) : ""}</span><em>${esc(num(lastV.m.value, lastV.m.unit))} <small>${esc(lastV.p.period)}</small></em></figcaption>
           <svg viewBox="-2 -4 ${W + 4} ${Hh + 26}" role="img" aria-label="${esc(NAME[k])} by period">${bars}<line x1="-2" x2="${W + 2}" y1="${y0.toFixed(1)}" y2="${y0.toFixed(1)}" class="base"/>${pts.map((x, i) => (i === 0 || i === pts.length - 1) ? `<text x="${(i * (bw + gap) + bw / 2).toFixed(1)}" y="${Hh + 18}" text-anchor="middle">${esc(x.p.period)}</text>` : "").join("")}</svg></figure>`;
       }).join("");
       const rows = H.periods.slice().sort((a, b) => String(b.period_end || b.published || "").localeCompare(String(a.period_end || a.published || "")));
       const cell = (m) => m && m.value != null ? `${esc(num(m.value, m.unit))}` : "–";
       return `<h3>Five-year history</h3><div class="bs-chips bs-fk"><button class="bs-chip" data-fk="annual" aria-pressed="${fst.kind === "annual"}">Annual</button><button class="bs-chip" data-fk="interim" aria-pressed="${fst.kind !== "annual"}">Interim</button></div>
         ${charts || '<p class="bs-empty">Not enough periods for a chart.</p>'}<div class="bs-tip" hidden></div>
-        <h3>All reported periods</h3><div class="bs-htab"><table><thead><tr><th>Period</th>${ORDER.map((k) => `<th>${NAME[k]}</th>`).join("")}<th></th></tr></thead><tbody>${rows.map((p) => `<tr><th>${esc(p.period)}<small>${esc(p.type || "")}${p.restated ? " · restated" : ""}</small></th>${ORDER.map((k) => `<td title="${esc(((p.metrics || {})[k] || {}).label || "")} ${esc(((p.metrics || {})[k] || {}).unit || "")}">${cell((p.metrics || {})[k])}</td>`).join("")}<td>${p.source_url ? `<a href="${esc(p.source_url)}" target="_blank" rel="noopener" aria-label="Source for ${esc(p.period)}">↗</a>` : ""}</td></tr>`).join("")}</tbody></table></div>
+        <h3>All reported periods</h3><div class="bs-htab"><table><thead><tr><th>Period</th>${ORDER.map((k) => `<th>${NAME[k]}</th>`).join("")}<th></th></tr></thead><tbody>${rows.map((p) => `<tr><th${p.note ? ` title="${esc(p.note)}"` : ""}>${esc(p.period)}<small>${esc(p.type || "")}${p.restated ? " · restated" : ""}${p.note ? " · note" : ""}</small></th>${ORDER.map((k) => `<td title="${esc(((p.metrics || {})[k] || {}).label || "")} ${esc(((p.metrics || {})[k] || {}).unit || "")}">${cell((p.metrics || {})[k])}</td>`).join("")}<td>${p.source_url ? `<a href="${esc(p.source_url)}" target="_blank" rel="noopener" aria-label="Source for ${esc(p.period)}">↗</a>` : ""}</td></tr>`).join("")}</tbody></table></div>
         <p class="bs-fin-s">Figures as each company reported them, with the unit it used (hover a cell for the company's own label). Money in millions unless marked; EPS and HEPS in cents (c) or the company's currency cents. ↗ opens the document each period came from.</p>`;
     }
 
