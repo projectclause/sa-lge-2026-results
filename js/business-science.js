@@ -107,7 +107,7 @@
       const ppl = [{ co: true, name: c.name, sur: co, role: "Company", n: (N.company || {}).n || 0, items: (N.company || {}).items || [] }]
         .concat((T.people || []).map((p) => { const x = (N.people || {})[p.name] || {}; return { ...p, sur: p.name.split(" ").slice(1).join(" "), short: SHORT[p.role] || p.role, n: x.n || 0, items: x.items || [] }; }));
       // two people with one surname (Christo and Jacob Wiese): add the first initial
-      ppl.forEach((q) => { if (!q.co && ppl.filter((r) => !r.co && r.sur === q.sur).length > 1) q.sur = q.name[0] + ". " + q.sur; });
+      ppl.filter((q) => !q.co && ppl.filter((r) => !r.co && r.sur === q.sur).length > 1).forEach((q) => { q.sur = q.name[0] + ". " + q.sur; });
       const max = Math.max(1, ...ppl.map((p) => p.n));
       const i = Math.min(tst.sel || 0, ppl.length - 1), p = ppl[i];
       const ring = (q, cnt) => `<span class="trk-ring${q.co ? " co" : ""}" style="--p:${Math.round(q.n / max * 100)}%">${q.co ? logo(c) : `<img alt="" loading="lazy" src="${esc(q.img)}">`}${cnt ? `<span class="n">${q.n}</span>` : ""}</span>`;
