@@ -719,7 +719,7 @@
    "company": "BAT",
    "source": "https://www.sec.gov/Archives/edgar/data/1620737/000119312526160395/ck0000000000-ex99_2.pdf",
    "source_checked": "2026-12-12",
-   "note": "BAT's Management Board, as listed in BAT's 2026 SEC filings, with Dragos Constantinescu as CFO from 1 September 2026.",
+   "note": "BAT's board (from the 2026 AGM results and later board changes) and its Management Board (from BAT's 2026 SEC filings).",
    "q": "\"British American Tobacco\" OR \"BAT\" tobacco OR \"Tadeu Marroco\" OR Vuse OR Velo",
    "x": "cricket|Lashes|nerf|species|coronavirus|Proteas|bat signal|batman|baseball",
    "people": [
@@ -736,6 +736,12 @@
      "detail": "Executive director · CFO since 1 September 2026",
      "group": "exec",
      "img": "assets/business-science/people/bti-dragos-constantinescu.webp"
+    },
+    {
+     "name": "Luc Jobin",
+     "role": "Chair",
+     "detail": "Board since July 2017 · Chair since April 2021 · tenure extended to the 2028 AGM",
+     "group": "ned"
     },
     {
      "name": "Johan Vandermeulen",
@@ -820,6 +826,48 @@
      "detail": "Management Board",
      "group": "exec",
      "img": "assets/business-science/people/bti-david-waterfield.webp"
+    },
+    {
+     "name": "Karen Guerra",
+     "role": "Senior Independent Director",
+     "detail": "Non-executive director since 2020 · Senior Independent Director since the April 2026 AGM",
+     "group": "ned"
+    },
+    {
+     "name": "Kandy Anand",
+     "role": "Independent Non-executive Director",
+     "detail": "Remuneration Committee chair",
+     "group": "ned"
+    },
+    {
+     "name": "Darrell Thomas",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit Committee chair",
+     "group": "ned"
+    },
+    {
+     "name": "Uta Kemmerich-Keil",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned"
+    },
+    {
+     "name": "Véronique Laury",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned"
+    },
+    {
+     "name": "Serpil Timuray",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned"
+    },
+    {
+     "name": "Matthew Wright",
+     "role": "Independent Non-executive Director",
+     "detail": "Elected at the April 2026 AGM",
+     "group": "ned"
     }
    ]
   }
