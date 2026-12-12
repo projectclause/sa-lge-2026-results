@@ -30,12 +30,13 @@
     Event: '<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' };
   const ic = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k] || ICON.News}</svg>`;
 
-  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} }))])
-    .then(([top, news, docs]) => render(top, news, docs))
+  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] }))])
+    .then(([top, news, docs, fin]) => render(top, news, docs, fin))
     .catch(() => { root.innerHTML = '<p class="bs-note">The JSE Top 40 could not be loaded. Please refresh the page.</p>'; });
 
-  function render(top, news, docs) {
+  function render(top, news, docs, fin) {
     const DOCS = docs.companies || {};
+    const FIN = Object.fromEntries((fin.companies || []).map((x) => [x.ticker, x]));
     const C = top.companies;
     const BY = Object.fromEntries(C.map((c) => [c.ticker, c]));
     const events = C.flatMap((c) => (c.events || []).map((e) => ({ ...e, c }))).sort((a, b) => a.date.localeCompare(b.date));
@@ -138,7 +139,23 @@
     const playI = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l9 5-9 5z" fill="currentColor"/></svg>';
     const followBtn = (t, cls) => `<button class="bs-pill ${cls || ""}${isF(t) ? " on" : ""}" data-f="${esc(t)}">${isF(t) ? "Following" : "Follow"}</button>`;
     const evLine = (t, p, i) => `<button class="bs-evl" data-ev="${esc(t)}" data-i="${i}">${logo(BY[t])}<span class="tx"><b>${esc(p.period)}</b><small>${marks(p)}${esc(p.date ? fmtDay(p.date) : p.type || "")}</small></span>${has(p, "Webcast") ? `<span class="bs-play">${playI}</span>` : chev}</button>`;
-    const TABS = [["overview", "Overview"], ["events", "Events"], ["documents", "Documents"], ["press", "Press releases"], ["mentions", "Mentions"]];
+    const TABS = [["overview", "Overview"], ["events", "Events"], ["documents", "Documents"], ["financials", "Financials"], ["press", "Press releases"], ["mentions", "Mentions"]];
+    // reported figures from the latest results announcement: this period, the same period a year earlier, and the change
+    const ORDER = ["revenue", "ebitda", "ebit", "eps", "heps"];
+    const NAME = { revenue: "Revenue", ebitda: "EBITDA", ebit: "EBIT", eps: "EPS", heps: "HEPS" };
+    const num = (v, u) => { if (v == null || v === "") return "–"; const n = +v; if (isNaN(n)) return esc(v); const big = /million|bn|billion/i.test(u || "");
+      return big ? (Math.abs(n) >= 1000 ? (n / 1000).toLocaleString("en-ZA", { maximumFractionDigits: 1 }) + "bn" : n.toLocaleString("en-ZA", { maximumFractionDigits: 0 }) + "m") : n.toLocaleString("en-ZA", { maximumFractionDigits: 2 }); };
+    const cur = (u) => /US\$|USD|US cents/i.test(u) ? "US$" : /EUR|€/i.test(u) ? "€" : /GBP|£|pence/i.test(u) ? "£" : /CHF/i.test(u) ? "CHF" : "R";
+    function finTable(t, full) {
+      const F = FIN[t]; if (!F || !(F.metrics || []).length) return full ? '<p class="bs-empty">No reported figures collected yet.</p>' : "";
+      const ms = F.metrics.slice().sort((a, b) => ORDER.indexOf(a.key) - ORDER.indexOf(b.key));
+      const ch = (m) => { if (m.value == null || m.prior == null || +m.prior === 0 || isNaN(+m.value) || isNaN(+m.prior)) return ""; const p = (+m.value - +m.prior) / Math.abs(+m.prior) * 100;
+        return `<span class="bs-chg ${p < 0 ? "dn" : "up"}">${p > 0 ? "+" : ""}${p.toFixed(1)}%</span>`; };
+      const units = [...new Set(ms.map((m) => m.unit).filter(Boolean))];
+      return `<div class="bs-fin"><div class="bs-fin-h"><span>${esc(units.filter((u) => /million|bn|billion/i.test(u))[0] ? "in " + units.filter((u) => /million|bn|billion/i.test(u))[0] : "")}</span><span>${esc(F.period)}</span><span>${esc(F.comparative || "Prior")}</span><span>Change</span></div>
+        ${ms.map((m) => `<div class="bs-fin-r" title="${esc(m.quote || "")}"><span><b>${esc(NAME[m.key] || m.key)}</b>${m.label && m.label.toLowerCase() !== (NAME[m.key] || "").toLowerCase() ? `<small>${esc(m.label)}</small>` : ""}</span><span class="v">${num(m.value, m.unit)}${/cents/i.test(m.unit || "") ? "<i>c</i>" : ""}</span><span class="p">${num(m.prior, m.unit)}${/cents/i.test(m.unit || "") ? "<i>c</i>" : ""}</span><span>${ch(m)}</span></div>`).join("")}
+        <p class="bs-fin-s">Reported by the company${F.source_url ? ` · <a href="${esc(F.source_url)}" target="_blank" rel="noopener">${esc(F.source_title || "results announcement")} ↗</a>` : ""}${units.length ? " · " + units.map(esc).join(", ") : ""}. EPS and HEPS in ${esc(units.find((u) => /cent/i.test(u)) || "cents")}. Change worked out from the two reported figures.</p></div>`;
+    }
 
     function coBody(t, tab) {
       const c = BY[t], D = DOCS[t] || {}, ps = periodsOf(t);
@@ -159,10 +176,12 @@
         return ss.length ? `<div class="bs-list">${ss.map((x) => `<div class="bs-it"><span class="ic">${logo(c)}<i>${ic("News")}</i></span><a class="tx" href="${esc(x.url)}" target="_blank" rel="noopener"><b>SENS<small>${esc(fmtDay(x.date))}</small></b><p>${esc(x.title)} <span>(${esc(host(x.url))})</span></p></a></div>`).join("")}</div>
           <p class="bs-more-l">SENS is the JSE's company announcement service. Links open the copy on the company's site or a news service that republishes SENS.</p>` : '<p class="bs-empty">No announcements collected yet.</p>';
       }
+      if (tab === "financials") return `<h3>${FIN[t] ? esc(FIN[t].period) + " results" : "Financials"}</h3>${finTable(t, true)}`;
       if (tab === "mentions") return `<div class="bs-list">${nw.length ? nw.map(newsRow).join("") : '<p class="bs-empty">Nothing in the news in the last two weeks.</p>'}</div>`;
       const rel = C.filter((x) => x.ticker !== t && x.sector && x.sector === c.sector);
       const slides = ps.map((p) => ({ p, d: has(p, "Presentation") })).filter((x) => x.d).slice(0, 4);
       return `${ps.length ? `<h3>Latest event</h3>${evLine(t, ps[0], 0)}` : ""}
+        ${finTable(t)}
         ${ps.length > 1 ? `<button class="bs-rowlink" data-tab="events" data-co="${esc(t)}">All ${ps.length - 1} earlier event${ps.length > 2 ? "s" : ""}${chev}</button>` : ""}
         ${next.length ? `<h3>Next event</h3><a class="bs-evl" href="${esc(next[0].source || c.ir_url || "#")}" target="_blank" rel="noopener">${logo(c)}<span class="tx"><b>${esc(next[0].type)}${next[0].period ? " · " + esc(next[0].period) : ""}</b><small>${esc(fmtDay(next[0].date))}${next[0].note ? " · " + esc(next[0].note) : ""}</small></span>${chev}</a>` : ""}
         ${slides.length ? `<h3>Slides</h3><div class="bs-slides">${slides.map((x) => `<a class="bs-slide" href="${esc(x.d.url)}" target="_blank" rel="noopener" style="--lb:${esc(c.logo_bg || "#26272b")}">${logo(c)}<b>${esc(x.p.period)}</b><span>Results presentation</span><em>▭ Slides</em></a>`).join("")}</div>` : ""}

@@ -248,3 +248,18 @@
 .bs-pub { text-align: right; color: #8a8b92; margin-top: 30px; font-size: 15px; }
 .bs-slidecard { padding-top: 130px; }
 .bs-round:focus:not(:focus-visible) { outline: none; }
+/* reported figures table (like the estimates table in the design, with reported numbers) */
+.bs-fin { margin-top: 6px; }
+.bs-fin-h, .bs-fin-r { display: grid; grid-template-columns: 1.3fr 1fr 1fr .9fr; gap: 8px; align-items: center; }
+.bs-fin-h { color: #9b9ca3; font-size: 14px; font-weight: 600; padding: 12px 0; border-bottom: 1px solid #2c2d31; }
+.bs-fin-h span:nth-child(n+2), .bs-fin-r span:nth-child(n+2) { text-align: right; }
+.bs-fin-r { padding: 16px 0; border-bottom: 1px solid #2c2d31; }
+.bs-fin-r b { font-size: 18px; font-weight: 500; display: block; }
+.bs-fin-r small { display: block; color: #8a8b92; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bs-fin-r .v { font-size: 18px; font-weight: 700; }
+.bs-fin-r .p { font-size: 17px; color: #9b9ca3; }
+.bs-fin-r i { font-style: normal; font-size: .8em; margin-left: 1px; }
+.bs-chg { display: inline-block; padding: 5px 10px; border-radius: 16px; border: 1px solid #4a4b50; font-size: 14px; font-weight: 600; }
+.bs-chg.up { color: #7ee2a0; } .bs-chg.dn { color: #ff8a80; }
+.bs-fin-s { color: #8a8b92; font-size: 13px; line-height: 1.5; margin: 12px 0 0; }
+.bs-fin-s a { color: #c9cad0; text-decoration: underline; }
