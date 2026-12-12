@@ -231,8 +231,7 @@
       if (tab === "mentions") return `<div class="bs-list">${nw.length ? nw.map(newsRow).join("") : '<p class="bs-empty">Nothing in the news in the last two weeks.</p>'}</div>`;
       const rel = C.filter((x) => x.ticker !== t && x.sector && x.sector === c.sector);
       const slides = ps.map((p) => ({ p, d: has(p, "Presentation") })).filter((x) => x.d).slice(0, 4);
-      return `<h3>Share price</h3><div class="bs-tv" data-sym="JSE:${esc(t)}" data-name="${esc(c.short)}"></div>
-        ${ps.length ? `<h3>Latest event</h3>${evLine(t, ps[0], 0)}` : ""}
+      return `${ps.length ? `<h3>Latest event</h3>${evLine(t, ps[0], 0)}` : ""}
         ${finTable(t)}
         ${ps.length > 1 ? `<button class="bs-rowlink" data-tab="events" data-co="${esc(t)}">All ${ps.length - 1} earlier event${ps.length > 2 ? "s" : ""}${chev}</button>` : ""}
         ${next.length ? `<h3>Next event</h3><a class="bs-evl" href="${esc(next[0].source || c.ir_url || "#")}" target="_blank" rel="noopener">${logo(c)}<span class="tx"><b>${esc(next[0].type)}${next[0].period ? " · " + esc(next[0].period) : ""}</b><small>${esc(fmtDay(next[0].date))}${next[0].note ? " · " + esc(next[0].note) : ""}</small></span>${chev}</a>` : ""}
