@@ -31,11 +31,11 @@
     Event: '<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' };
   const ic = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k] || ICON.News}</svg>`;
 
-  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-ceos.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ ceos: [] }))])
-    .then(([top, news, docs, fin, hist, ceos]) => render(top, news, docs, fin, hist, ceos))
+  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-ceos.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ ceos: [] })), fetch("data/jse-prices.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ prices: {} }))])
+    .then(([top, news, docs, fin, hist, ceos, prices]) => render(top, news, docs, fin, hist, ceos, prices))
     .catch(() => { root.innerHTML = '<p class="bs-note">The JSE Top 40 could not be loaded. Please refresh the page.</p>'; });
 
-  function render(top, news, docs, fin, hist, ceos) {
+  function render(top, news, docs, fin, hist, ceos, prices) {
     const HIST = Object.fromEntries((hist.companies || []).map((x) => [x.ticker, x]));
     const fst = { kind: "annual" };
     const DOCS = docs.companies || {};
@@ -48,7 +48,7 @@
 
     root.innerHTML = `
       <nav class="bs-strip" id="bs-strip" aria-label="Reporting next"></nav>
-      <nav class="bs-cr" id="bs-cr" aria-label="Company and CEO reports, last 30 days"></nav>
+      <nav class="bs-cr" id="bs-cr" aria-label="Share price and CEO reports"></nav>
       <div class="bs-pad bs-top"><div><p class="bs-kicker">Business Science <span class="bs-beta" title="Business Science is new and still being built">Beta</span></p><h1>Companies</h1>
         <p class="bs-sub">JSE Top 40 · results, calls and filings</p></div>
         <button class="bs-bell" type="button" aria-label="Followed companies reporting in the next 7 days"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>
@@ -68,20 +68,24 @@
     const $ = (s) => root.querySelector(s);
     const scoped = (list) => (st.scope === "follow" ? list.filter((x) => isF(x.c.ticker)) : list);
 
-    // "Company & CEO Reports" cards, laid out like the home page's Office & Mayor Reports cards:
-    // the company's logo, JSE code and the number of different news stories naming it in the last 30 days,
-    // then its chief executive's photo, surname and the stories naming them. Counts come from the hourly news update.
+    // "Share price & CEO reports" cards (the design Goodman chose): company logo, JSE code and share price with the day's move,
+    // then the chief executive's photo, surname and the number of news stories naming them in the last 30 days.
+    // Prices come from data/jse-prices.json when a licensed price feed fills it; until then the price is blurred, marked "soon".
     const CEO = Object.fromEntries(((ceos && ceos.ceos) || []).filter((x) => x.name).map((x) => [x.ticker, x]));
+    const PX = (prices && prices.prices) || {};
     function drawCR() {
       const cnt = news.counts || {};
-      const face = (t, x) => x && x.img ? `<img class="bscr-face" alt="" loading="lazy" src="${esc(x.img)}">` : `<i class="bscr-face ini">${esc(x ? (x.surname || x.name || "?").slice(0, 1) : "?")}</i>`;
-      const rows = C.filter((c) => cnt[c.ticker]).map((c) => ({ c, n: cnt[c.ticker], x: CEO[c.ticker] }))
-        .sort((a, b) => ((b.n.co || 0) + (b.n.ceo || 0)) - ((a.n.co || 0) + (a.n.ceo || 0)));
-      const el = $("#bs-cr");
-      if (!rows.length) { el.hidden = true; return; }
-      el.innerHTML = rows.map(({ c, n, x }) => `<button class="bscr" data-t="${esc(c.ticker)}" title="${esc(c.name)}: ${n.co || 0} company reports${x ? `, ${n.ceo || 0} reports on ${esc(x.name)}` : ""} in the last 30 days"><span class="bscr-top">Company &amp; CEO Reports</span>
-        <span class="bscr-row">${logo(c)}<b>${esc(c.ticker)}</b><em>${n.co || 0}</em></span>
-        <span class="bscr-row">${face(c.ticker, x)}<b>${esc(x ? x.surname : "CEO")}</b><em>${x && n.ceo != null ? n.ceo : "–"}</em></span></button>`).join("");
+      const face = (x) => x && x.img ? `<img class="bscr-face" alt="" loading="lazy" src="${esc(x.img)}">`
+        : `<i class="bscr-face ini" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.8-4.6 4.3-7 8.5-7s7.7 2.4 8.5 7z"/></svg></i>`;
+      const price = (t) => { const p = PX[t];
+        if (!p || p.price == null) return `<em class="bscr-px soon" title="Share prices coming soon"><span>R000.00</span><small>soon</small></em>`;
+        const up = (p.change_pct || 0) >= 0;
+        return `<em class="bscr-px"><span>R${Number(p.price).toLocaleString("en-ZA", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span><small class="${up ? "up" : "dn"}">${up ? "▲" : "▼"} ${Math.abs(p.change_pct || 0).toFixed(1)}%</small></em>`; };
+      const rows = C.map((c) => ({ c, n: cnt[c.ticker] || {}, x: CEO[c.ticker] }))
+        .sort((a, b) => ((b.n.ceo || 0) + (b.n.co || 0)) - ((a.n.ceo || 0) + (a.n.co || 0)));
+      $("#bs-cr").innerHTML = rows.map(({ c, n, x }) => `<button class="bscr" data-t="${esc(c.ticker)}" title="${esc(c.name)}${x ? ` · ${esc(x.name)}, ${esc(x.title || "CEO")}: ${n.ceo || 0} news reports in the last 30 days` : ""}"><span class="bscr-top">Share price &amp; CEO reports</span>
+        <span class="bscr-row">${logo(c)}<b>${esc(c.ticker)}</b>${price(c.ticker)}</span>
+        <span class="bscr-row">${face(x)}<b>${esc(x ? x.surname.replace(/^./, (m) => m.toUpperCase()) : "CEO")}</b><em class="bscr-n">${x && n.ceo != null ? n.ceo : "–"}</em></span></button>`).join("");
     }
 
     function drawNow() {

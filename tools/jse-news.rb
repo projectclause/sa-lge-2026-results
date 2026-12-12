@@ -9,7 +9,7 @@
 # one per outlet, from the last 14 days. Each is tagged with a kind (Results, Trading statement, Dividend, Deal…)
 # from words in the headline, for the filter chips on the page.
 # Counts for the "Company & CEO Reports" cards: how many different headlines in the last 30 days name the company,
-# and how many name its chief executive (from data/jse-ceos.json, matched on the surname), under "counts".
+# and how many mention its chief executive by full name together with the company (from data/jse-ceos.json), under "counts".
 require "json"
 require "net/http"
 require "cgi"
@@ -95,10 +95,10 @@ TOP["companies"].each do |c|
   ceo = CEOS[tk]
   if ceo && ceo["name"] && ceo["surname"]
     sleep 0.6
-    cx = get("https://news.google.com/rss/search?q=#{CGI.escape(%("#{ceo["q"] || ceo["name"]}" when:30d))}&hl=en-ZA&gl=ZA&ceid=ZA:en")
+    # stories that mention the chief executive by full name together with the company, so others with the same name don't count
+    cx = get("https://news.google.com/rss/search?q=#{CGI.escape(%("#{ceo["q"] || ceo["name"]}" "#{c["short"]}" when:30d))}&hl=en-ZA&gl=ZA&ceid=ZA:en")
     if cx
-      sur = ceo["surname"].downcase
-      cl = items(cx).select { |x| x["t"] && x["h"].downcase.include?(sur) && !(JUNK =~ "#{x["h"]} | #{x["src"]}") }
+      cl = items(cx).select { |x| x["t"] && !x["h"].empty? && !(JUNK =~ "#{x["h"]} | #{x["src"]}") && !(ex && ex.match?("#{x["h"]} | #{x["src"]}")) }
       out["counts"][tk]["ceo"] = distinct(cl)
     elsif prev["ceo"]
       out["counts"][tk]["ceo"] = prev["ceo"]
