@@ -1704,3 +1704,6 @@ body:has(.secmenu[open]) { overflow: hidden; }
 @keyframes ask-blink { 50% { opacity: 0; } }
 .ask-in-fade { animation: ask-fade .3s ease-out; }
 @keyframes ask-fade { from { opacity: 0; transform: translateY(4px); } }
+
+/* Business Science: kept off the desktop menu bar for now; it stays in the phone ☰ menu */
+.secnav .sec-beta { display: none !important; }
