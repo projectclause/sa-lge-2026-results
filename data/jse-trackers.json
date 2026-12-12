@@ -557,7 +557,7 @@
    "company": "Anglo American",
    "source": "https://www.angloamerican.com/about-us/leadership-team",
    "source_checked": "2026-12-12",
-   "note": "Anglo American's chair, executive directors, Executive Leadership Team and the CEOs of its production businesses, as listed on angloamerican.com. Roles change when the Teck merger completes.",
+   "note": "Anglo American's board, Executive Leadership Team and the CEOs of its production businesses, as listed on angloamerican.com. Roles change when the Teck merger completes.",
    "people": [
     {
      "name": "Duncan Wanblad",
@@ -577,7 +577,8 @@
      "name": "Stuart Chambers",
      "role": "Chair",
      "detail": "Director since September 2017 · Chair since November 2017",
-     "group": "exec"
+     "group": "exec",
+     "img": "assets/business-science/people/agl-stuart-chambers.webp"
     },
     {
      "name": "Ruben Fernandes",
@@ -662,6 +663,55 @@
      "detail": "CEO of a production business · interim since July 2026",
      "group": "exec",
      "img": "assets/business-science/people/agl-tzveta-tchorbadjieva.webp"
+    },
+    {
+     "name": "Ian Tyler",
+     "role": "Senior Independent Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-ian-tyler.webp"
+    },
+    {
+     "name": "Hilary Maxson",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors · Audit Committee chair",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-hilary-maxson.webp"
+    },
+    {
+     "name": "Magali Anderson",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-magali-anderson.webp"
+    },
+    {
+     "name": "Ian Ashby",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-ian-ashby.webp"
+    },
+    {
+     "name": "Marcelo Bastos",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-marcelo-bastos.webp"
+    },
+    {
+     "name": "Nonkululeko Nyembezi",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-nonkululeko-nyembezi.webp"
+    },
+    {
+     "name": "Anne Wade",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-anne-wade.webp"
     }
    ]
   }
