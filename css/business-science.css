@@ -342,13 +342,13 @@ body.bs-page *:not(.brand):not(.brand *), body.bs-page input, body.bs-page butto
 .bscr-row b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .bscr-row em { font-style: normal; text-align: right; font-variant-numeric: tabular-nums; }
 @media (max-width: 700px) {
-  /* phone: .mt.mt-ra on the home page */
+  /* phone: the home page's .mt.mt-ra card, rule for rule (navy mode), so the boxes are the same size */
   .bs-cr { gap: 4px; padding: 6px 0; margin: -18px 0 18px; background: #0a1420; border-bottom: 1px solid #22364a; }
-  .bscr { min-width: 128px; padding: 7px 8px; row-gap: 5px; }
-  .bscr-top { font-size: 8px; line-height: 1; color: #aab4c2; white-space: nowrap; letter-spacing: .01em; }
-  .bscr-row { gap: 5px; }
-  .bscr-row b { font-size: 11.5px; font-weight: 600; max-width: 62px; }
-  .bscr-row em { font-size: 12px; font-weight: 700; color: #fff; }
+  .bscr { grid-template-columns: auto auto; align-items: center; column-gap: 0; row-gap: 5px; padding: 7px 8px; border-radius: 0; min-width: 136.3px; box-sizing: border-box; }
+  .bscr-top { grid-column: 1 / -1; font-size: 8px; line-height: 1; color: #e8edf3; white-space: nowrap; letter-spacing: .01em; }
+  .bscr-row { grid-column: 1; grid-template-columns: 20px 1fr 1.3em; gap: 5px; }
+  .bscr-row b { font-size: 11.5px; font-weight: 600; max-width: 62px; color: #fff; }
+  .bscr-row em { font-size: 12px; font-weight: 700; color: #e8edf3; }
 }
 @media (min-width: 701px) {
   /* desktop: the home page's 158 x 56 metro cards, in a strip across the top */
