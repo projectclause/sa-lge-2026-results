@@ -25,10 +25,10 @@ CFG["trackers"].each do |tk, t|
   co = t["company"] || c["short"]
   prev = (old["trackers"][tk] || {})
   tr = { "company" => {}, "people" => {} }
-  q = c["q"] || %("#{co}")
+  q = t["q"] || c["q"] || %("#{co}")
   xml = JseNews.get(JseNews.rss("#{q} when:30d"))
   if xml
-    ex = c["x"] && Regexp.new(c["x"], Regexp::IGNORECASE)
+    ex = (t["x"] || c["x"]) && Regexp.new(t["x"] || c["x"], Regexp::IGNORECASE)
     names = ([co, c["name"]] + Array(c["match"])).compact.uniq.map(&:downcase)
     l = JseNews.items(xml).select { |x| names.any? { |n| x["h"].downcase.include?(n) } && !(ex && ex.match?("#{x["h"]} | #{x["src"]}")) }
     n, keep = pick(l)
