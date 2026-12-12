@@ -1,6 +1,6 @@
 {
   "note": "Presidency Tracker (preview): reporting on President Cyril Ramaphosa from South African and international outlets, grouped into stories. Headlines are each outlet's own; summaries are Preamble's.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "president": {
     "n": "Cyril Ramaphosa",
     "role": "President of South Africa",
@@ -8,6 +8,34 @@
     "k": "cyril"
   },
   "reports": [
+    {
+      "id": "p141",
+      "d": "2026-12-10",
+      "t": "2026-12-10T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "'Possession does not make you the rightful owner': Ramaphosa vows to bring ancestors home",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdVhIcjVLMm9POGpHMEhkM0h2NWZfR3I0a3JTVHF0aEVaQUtQQnVQSXFvMXgwcGs0UE9tSlVNRGF1Y3dVYVVXWkNOM2U0RmVGRnBYVG5aVEFGZHBnS3p6czcxSkhtbnBmdWJIWFg1Z2kxd0Z2S2dQVE9haG5DTG9INHcwUTlHamRYS2hmbEhCQlhXV1J5U1lydFJpUFh5dUtrLS1xalRMeWFBZjdUQWhIOUhhSkM5RXJZSndBd2o5V3k2ZkRBc3g0dXNB?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p140",
+      "d": "2026-12-10",
+      "t": "2026-12-10T11:06:46Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Ramaphosa rejects resignation call as MPs raise municipal governance concerns",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV1ZDTDNLZDNnVjYyeTk1VnNKdzVSNFp4S19YY3ZPdG95Y0lTQmszTy1EZnpTdjZNS1ZLWXRyWUljeXVIUExXZ052TC1NYmdwRmR2NThINTFGTW9iNXpSUlpfeHRjSmFMbkFJajZmNGVoUG55T1RNOEhoVHRDVVoxZmYzQVphUTlGeTFUWFQ0a0hucGxlOWdBTE9KeWdYdzVuVzY2WGRIMzZfREZpZmxzSTFFYTNic01LUHRBVjVtdw?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
     {
       "id": "p139",
       "d": "2026-12-11",
@@ -1810,6 +1838,20 @@
   ],
   "stories": [
     {
+      "id": "ancestors-home",
+      "cat": "Heritage",
+      "h": "Ramaphosa vows to bring ancestors home",
+      "dek": "President Cyril Ramaphosa has vowed to bring South Africa’s ancestors home, saying “possession does not make you the rightful owner”, IOL reports.",
+      "brief": [
+        "IOL reports that President Cyril Ramaphosa has vowed to bring ancestors home.",
+        "Ramaphosa is quoted as saying: “Possession does not make you the rightful owner.”"
+      ],
+      "auto": true,
+      "r": [
+        "p141"
+      ]
+    },
+    {
       "id": "constitution-30",
       "cat": "Government",
       "h": "Ramaphosa lights the Flame of Democracy for the Constitution’s 30th anniversary",
@@ -1889,6 +1931,7 @@
         "In Daily Maverick a writer argues he has had a bad year and next year will be worse, and in the Financial Mail Natasha Marrian writes the ANC’s succession scramble is under way"
       ],
       "r": [
+        "p140",
         "p116",
         "p117",
         "p114",
