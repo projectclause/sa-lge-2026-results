@@ -31,11 +31,11 @@
     Event: '<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' };
   const ic = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k] || ICON.News}</svg>`;
 
-  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] }))])
-    .then(([top, news, docs, fin, hist]) => render(top, news, docs, fin, hist))
+  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-ceos.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ ceos: [] }))])
+    .then(([top, news, docs, fin, hist, ceos]) => render(top, news, docs, fin, hist, ceos))
     .catch(() => { root.innerHTML = '<p class="bs-note">The JSE Top 40 could not be loaded. Please refresh the page.</p>'; });
 
-  function render(top, news, docs, fin, hist) {
+  function render(top, news, docs, fin, hist, ceos) {
     const HIST = Object.fromEntries((hist.companies || []).map((x) => [x.ticker, x]));
     const fst = { kind: "annual" };
     const DOCS = docs.companies || {};
@@ -48,6 +48,7 @@
 
     root.innerHTML = `
       <nav class="bs-strip" id="bs-strip" aria-label="Reporting next"></nav>
+      <nav class="bs-cr" id="bs-cr" aria-label="Company and CEO reports, last 30 days"></nav>
       <div class="bs-pad bs-top"><div><p class="bs-kicker">Business Science <span class="bs-beta" title="Business Science is new and still being built">Beta</span></p><h1>Companies</h1>
         <p class="bs-sub">JSE Top 40 · results, calls and filings</p></div>
         <button class="bs-bell" type="button" aria-label="Followed companies reporting in the next 7 days"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>
@@ -66,6 +67,22 @@
 
     const $ = (s) => root.querySelector(s);
     const scoped = (list) => (st.scope === "follow" ? list.filter((x) => isF(x.c.ticker)) : list);
+
+    // "Company & CEO Reports" cards, laid out like the home page's Office & Mayor Reports cards:
+    // the company's logo, JSE code and the number of different news stories naming it in the last 30 days,
+    // then its chief executive's photo, surname and the stories naming them. Counts come from the hourly news update.
+    const CEO = Object.fromEntries(((ceos && ceos.ceos) || []).filter((x) => x.name).map((x) => [x.ticker, x]));
+    function drawCR() {
+      const cnt = news.counts || {};
+      const face = (t, x) => x && x.img ? `<img class="bscr-face" alt="" loading="lazy" src="${esc(x.img)}">` : `<i class="bscr-face ini">${esc(x ? (x.surname || x.name || "?").slice(0, 1) : "?")}</i>`;
+      const rows = C.filter((c) => cnt[c.ticker]).map((c) => ({ c, n: cnt[c.ticker], x: CEO[c.ticker] }))
+        .sort((a, b) => ((b.n.co || 0) + (b.n.ceo || 0)) - ((a.n.co || 0) + (a.n.ceo || 0)));
+      const el = $("#bs-cr");
+      if (!rows.length) { el.hidden = true; return; }
+      el.innerHTML = rows.map(({ c, n, x }) => `<button class="bscr" data-t="${esc(c.ticker)}" title="${esc(c.name)}: ${n.co || 0} company reports${x ? `, ${n.ceo || 0} reports on ${esc(x.name)}` : ""} in the last 30 days"><span class="bscr-top">Company &amp; CEO Reports</span>
+        <span class="bscr-row">${logo(c)}<b>${esc(c.ticker)}</b><em>${n.co || 0}</em></span>
+        <span class="bscr-row">${face(c.ticker, x)}<b>${esc(x ? x.surname : "CEO")}</b><em>${x && n.ceo != null ? n.ceo : "–"}</em></span></button>`).join("");
+    }
 
     function drawNow() {
       const up = scoped(events).filter((e) => dnum(e.date) >= 0);
@@ -311,7 +328,7 @@
 
     function drawAll() {
       root.querySelectorAll("#bs-scope .bs-chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.s === st.scope));
-      drawNow(); drawListen(); drawCal(); drawAct(); drawGrid(); drawBell();
+      drawNow(); drawCR(); drawListen(); drawCal(); drawAct(); drawGrid(); drawBell();
     }
 
     root.addEventListener("click", (ev) => {
