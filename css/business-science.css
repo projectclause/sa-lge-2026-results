@@ -402,3 +402,12 @@ body.bs-page footer a { color: #e8edf3; }
 .bs-htab th:first-child, .bs-htab td:first-child { background: #0c1724; }
 }
 /* ==== end navy ==== */
+
+/* TradingView share price widget on company pages */
+.bs-tv { height: 300px; margin: 0 0 6px; border-radius: 12px; overflow: hidden; background: rgba(255,255,255,.03); }
+.bs-tv .tradingview-widget-container { height: calc(100% - 22px); }
+.bs-tv .tradingview-widget-container__widget { height: 100%; }
+.bs-tv .tradingview-widget-copyright { height: 22px; padding: 4px 10px 0; font-size: 11px; color: #8a8b92; }
+.bs-tv .tradingview-widget-copyright a { color: #4ea3ff; text-decoration: none; }
+@media (min-width: 701px) { .bs-tv { height: 380px; } }
+@media (max-width: 700px) { .bs-tv { background: rgba(18,32,47,.6); } .bs-tv .tradingview-widget-copyright { color: #8695a7; } }

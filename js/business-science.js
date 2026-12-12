@@ -231,7 +231,8 @@
       if (tab === "mentions") return `<div class="bs-list">${nw.length ? nw.map(newsRow).join("") : '<p class="bs-empty">Nothing in the news in the last two weeks.</p>'}</div>`;
       const rel = C.filter((x) => x.ticker !== t && x.sector && x.sector === c.sector);
       const slides = ps.map((p) => ({ p, d: has(p, "Presentation") })).filter((x) => x.d).slice(0, 4);
-      return `${ps.length ? `<h3>Latest event</h3>${evLine(t, ps[0], 0)}` : ""}
+      return `<h3>Share price</h3><div class="bs-tv" data-sym="JSE:${esc(t)}" data-name="${esc(c.short)}"></div>
+        ${ps.length ? `<h3>Latest event</h3>${evLine(t, ps[0], 0)}` : ""}
         ${finTable(t)}
         ${ps.length > 1 ? `<button class="bs-rowlink" data-tab="events" data-co="${esc(t)}">All ${ps.length - 1} earlier event${ps.length > 2 ? "s" : ""}${chev}</button>` : ""}
         ${next.length ? `<h3>Next event</h3><a class="bs-evl" href="${esc(next[0].source || c.ir_url || "#")}" target="_blank" rel="noopener">${logo(c)}<span class="tx"><b>${esc(next[0].type)}${next[0].period ? " · " + esc(next[0].period) : ""}</b><small>${esc(fmtDay(next[0].date))}${next[0].note ? " · " + esc(next[0].note) : ""}</small></span>${chev}</a>` : ""}
@@ -250,6 +251,32 @@
       sh.scrollTop = 0; sh.firstElementChild.scrollTop = 0;
       const b = sh.querySelector(".bs-back"); if (b && !sh.contains(document.activeElement)) b.focus();
     }
+    // TradingView's free Symbol Overview widget: JSE prices delayed 15 minutes, with TradingView's credit line kept, as its terms require
+    function mountTV() {
+      const box = document.querySelector("#bs-sheet .bs-tv");
+      if (!box || box.dataset.done) return;
+      box.dataset.done = "1";
+      const sym = box.dataset.sym, name = box.dataset.name, slug = sym.replace(":", "-");
+      box.innerHTML = `<div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
+        <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/${esc(slug)}/" rel="noopener nofollow" target="_blank">${esc(name)} share price</a> by TradingView · delayed 15 min</div></div>`;
+      const sc = document.createElement("script");
+      sc.src = "https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js";
+      sc.async = true;
+      sc.textContent = JSON.stringify({
+        symbols: [[name, sym + "|1D"]],
+        chartOnly: false, width: "100%", height: "100%", autosize: true, locale: "en",
+        colorTheme: "dark", isTransparent: true, backgroundColor: "rgba(0,0,0,0)",
+        fontFamily: "DM Sans, system-ui, sans-serif", fontSize: "10", headerFontSize: "medium",
+        fontColor: "#aab4c2", widgetFontColor: "#e8edf3", gridLineColor: "rgba(170,180,194,0.08)",
+        lineWidth: 2, lineType: 0, chartType: "area", lineColor: "#4ea3ff", topColor: "rgba(78,163,255,0.28)", bottomColor: "rgba(78,163,255,0)",
+        upColor: "#22ab94", downColor: "#f7525f", borderUpColor: "#22ab94", borderDownColor: "#f7525f", wickUpColor: "#22ab94", wickDownColor: "#f7525f",
+        volumeUpColor: "rgba(34,171,148,0.5)", volumeDownColor: "rgba(247,82,95,0.5)",
+        scalePosition: "right", scaleMode: "Normal", valuesTracking: "1", changeMode: "price-and-percent",
+        dateRanges: ["1d|1", "1m|30", "3m|60", "12m|1D", "60m|1W", "all|1M"],
+        noTimeScale: false, hideDateRanges: false, hideMarketStatus: false, hideSymbolLogo: true,
+      });
+      box.querySelector(".tradingview-widget-container").appendChild(sc);
+    }
     function openCo(t, tab) {
       const c = BY[t]; if (!c) return;
       tab = TABS.some(([k]) => k === tab) ? tab : "overview";
@@ -259,6 +286,7 @@
         <div class="bs-tabp">${coBody(t, tab)}</div>`);
       const cur = $("#bs-sheet").querySelector('.bs-tabs3 [aria-selected="true"]'); if (cur) cur.scrollIntoView({ block: "nearest", inline: "center" });
       history.replaceState(null, "", "#" + t + (tab === "overview" ? "" : "/" + tab));
+      mountTV();
     }
     function openEv(t, i) {
       const c = BY[t], p = periodsOf(t)[i]; if (!c || !p) return openCo(t);
