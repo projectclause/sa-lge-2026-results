@@ -31,11 +31,11 @@
     Event: '<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' };
   const ic = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k] || ICON.News}</svg>`;
 
-  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-ceos.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ ceos: [] })), fetch("data/jse-prices.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ prices: {} })), fetch("data/jse-trackers.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ trackers: {} })), fetch("data/jse-tracker-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ trackers: {} }))])
-    .then(([top, news, docs, fin, hist, ceos, prices, trk, trkNews]) => render(top, news, docs, fin, hist, ceos, prices, trk, trkNews))
+  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-ceos.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ ceos: [] })), fetch("data/jse-prices.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ prices: {} })), fetch("data/jse-trackers.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ trackers: {} })), fetch("data/jse-tracker-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ trackers: {} })), fetch("data/webcasts.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ webcasts: {} }))])
+    .then(([top, news, docs, fin, hist, ceos, prices, trk, trkNews, wc]) => render(top, news, docs, fin, hist, ceos, prices, trk, trkNews, wc))
     .catch(() => { root.innerHTML = '<p class="bs-note">The JSE Top 40 could not be loaded. Please refresh the page.</p>'; });
 
-  function render(top, news, docs, fin, hist, ceos, prices, trk, trkNews) {
+  function render(top, news, docs, fin, hist, ceos, prices, trk, trkNews, wc) {
     const HIST = Object.fromEntries((hist.companies || []).map((x) => [x.ticker, x]));
     const fst = { kind: "annual" };
     const DOCS = docs.companies || {};
@@ -192,12 +192,11 @@
     }
 
     function drawListen() {
-      let last = null; try { last = JSON.parse(localStorage.getItem("bs-listen") || "null"); } catch (e) { /* private mode */ }
-      const casts = events.filter((e) => e.webcast_url && dnum(e.date) <= 0).sort((a, b) => b.date.localeCompare(a.date));
-      const mine = last && casts.find((e) => e.c.ticker === last.t && e.date === last.d);
-      const list = mine ? [mine, ...casts.filter((e) => e !== mine)].slice(0, 3) : casts.slice(0, 3);
-      $("#bs-listen").innerHTML = list.length ? `<h2 class="bs-h bs-pad">Results webcasts</h2><p class="bs-hs bs-pad">Listen to results calls right here, with live transcripts</p>
-        <div class="bs-soon"><div class="bs-soon-in" aria-hidden="true" inert><div class="bs-list bs-casts">${list.map((e) => `<a class="bs-cast" href="${esc(e.webcast_url)}" target="_blank" rel="noopener" data-lt="${esc(e.c.ticker)}" data-ld="${esc(e.date)}" data-pi="${periodsOf(e.c.ticker).findIndex((p) => p.date === e.date)}">${logo(e.c)}<span class="tx"><b>${esc(e.c.short)}</b><small><i>T</i><i>▭</i><i>▮</i> ${esc(e.period || e.type)}</small></span><span class="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l9 5-9 5z" fill="currentColor"/></svg></span></a>`).join("")}</div></div><div class="bs-soon-tag"><b>Coming soon</b><span>Webcasts and transcripts in Preamble</span></div></div>` : "";
+      const last = cast.last();
+      const list = Object.keys(WC).filter((t) => BY[t]).sort((a, b) => ((last && b === last.t) - (last && a === last.t)) || (WC[b].approx_dur > 300) - (WC[a].approx_dur > 300) || BY[a].short.localeCompare(BY[b].short));
+      $("#bs-listen").innerHTML = list.length ? `<h2 class="bs-h bs-pad">${last && WC[last.t] ? "Continue listening" : "Results webcasts"}</h2><p class="bs-hs bs-pad">Listen to results calls right here, with live transcripts</p>
+        <div class="bs-list bs-casts">${list.slice(0, st.allCasts ? 99 : 4).map((t) => { const w = WC[t], pos = last && last.t === t ? last.at : 0; return `<button class="bs-cast" data-cast="${esc(t)}">${logo(BY[t])}<span class="tx"><b>${esc(BY[t].short)}</b><small><i>T</i> ${esc(shortLabel(w.label))} · ${fmtT(w.approx_dur)}</small>${pos ? `<span class="bs-cprog"><i style="width:${Math.min(100, pos / w.approx_dur * 100).toFixed(1)}%"></i></span>` : ""}</span><span class="bs-cplay">${playI}</span></button>`; }).join("")}</div>
+        ${list.length > 4 ? `<button class="bs-more bs-pad" id="bs-allcasts">${st.allCasts ? "Show fewer" : `All ${list.length} webcasts`}</button>` : ""}` : "";
     }
 
     function drawGrid() {
@@ -373,10 +372,10 @@
       show(`<div class="bs-pg-top"><button class="bs-round bs-back" data-co-back="${esc(t)}" aria-label="Back to ${esc(c.short)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="bs-pg-t"></span>${followBtn(t, "glass")}</div>
         <div class="bs-art">${logo(c)}</div>
         <div class="bs-evh"><div><h2 id="bs-sh-n">${esc(p.period)}</h2><p>${esc(c.short)} · ${esc(p.type || "Results")}</p></div></div>
-        <div class="bs-soon bs-soon-pl"><div class="bs-soon-in bs-player" aria-hidden="true" inert>
+        ${castPi(t) === i ? `<button class="bs-castcard" data-cast="${esc(t)}"><span class="bs-cplay">${playI}</span><span><b>Listen to the webcast</b><small>${fmtT(WC[t].approx_dur)} · with a live transcript</small></span></button>` : `<div class="bs-soon bs-soon-pl"><div class="bs-soon-in bs-player" aria-hidden="true" inert>
           <div class="bar"><i style="width:34%"></i></div><div class="tm"><span>–:–</span><span>–:–</span></div>
           <div class="ctl"><span class="sk">15</span><span class="pb">${playI}</span><span class="sk">15</span></div></div>
-          <div class="bs-soon-tag"><b>Coming soon</b><span>Listen to the webcast in Preamble, with a live transcript</span></div></div>
+          <div class="bs-soon-tag"><b>Coming soon</b><span>Listen to the webcast in Preamble, with a live transcript</span></div></div>`}
         ${web ? `<p class="bs-ext"><a href="${esc(web.url)}" target="_blank" rel="noopener">Meanwhile, listen on ${esc(host(web.url))} ↗</a></p>` : ""}
         ${tr ? `<a class="bs-card" href="${esc(tr.url)}" target="_blank" rel="noopener"><p>${esc(tr.title && tr.title !== "Transcript" ? tr.title : "Everything management said on the call, word for word.")}</p><span class="bs-chipb">T&nbsp; Transcript</span></a>` : ""}
         ${sl ? `<a class="bs-card bs-slidecard" href="${esc(sl.url)}" target="_blank" rel="noopener" style="--lb:${esc(c.logo_bg || "#26272b")}">${logo(c)}<small>Investor presentation</small><b>${esc(p.period)} results</b>${p.date ? `<small>${esc(fmtDay(p.date))}</small>` : ""}<span class="bs-chipb">▭&nbsp; Slides</span></a>` : ""}
@@ -386,7 +385,114 @@
         ${p.date ? `<p class="bs-pub">Published · ${esc(fmtDay(p.date))}</p>` : ""}`, c.logo_bg || "#3a1414");
       history.replaceState(null, "", `#${t}/e/${i}`);
     }
-    function closeCo() { $("#bs-sheet").hidden = true; document.documentElement.style.overflow = ""; history.replaceState(null, "", location.pathname + location.search); }
+    // ---- webcasts: audio player with a live transcript (the Quartr-style player page) ----
+    const WC = (wc && wc.webcasts) || {}, AB = new URLSearchParams(location.search).get("audio") || (wc && wc.audio_base) || "";
+    const nrm = (x) => String(x || "").toUpperCase().replace(/\s+/g, "").replace(/FY(\d\d)(?!\d)/g, "FY20$1");
+    const shortLabel = (l) => String(l || "").replace(/\s*(interim|annual|half-year|full-year)?\s*results$/i, "").trim() || l;
+    const fmtT = (x) => { x = Math.max(0, Math.round(x || 0)); const h = Math.floor(x / 3600), m = Math.floor(x % 3600 / 60), q = String(x % 60).padStart(2, "0"); return h ? `${h}:${String(m).padStart(2, "0")}:${q}` : `${m}:${q}`; };
+    const castPi = (t) => WC[t] ? periodsOf(t).findIndex((p) => nrm(WC[t].label).startsWith(nrm(p.period))) : -1;
+    const au = new Audio(); au.preload = "metadata";
+    const cast = { t: null, paras: [], cur: -1, q: "", hit: 0, follow: true, userScroll: 0, speeds: [1, 1.25, 1.5, 2, 0.75],
+      last() { try { return JSON.parse(localStorage.getItem("bs-cast") || "null"); } catch (e) { return null; } },
+      save() { if (this.t) try { localStorage.setItem("bs-cast", JSON.stringify({ t: this.t, at: Math.round(au.currentTime || 0) })); } catch (e) { /* private mode */ } } };
+    const pauseI = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h3v12H8zM13 6h3v12h-3z" fill="currentColor"/></svg>';
+    const skipI = (d) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="${d < 0 ? "M9 9a10 10 0 1 1-3 8" : "M23 9a10 10 0 1 0 3 8"}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="${d < 0 ? "M9 3v6h6" : "M23 3v6h-6"}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="16" y="21" text-anchor="middle" font-size="9" font-weight="700" fill="currentColor">15</text></svg>`;
+    async function openCast(t, at) {
+      const c = BY[t], w = WC[t]; if (!c || !w) return openCo(t);
+      if (cast.t !== t) {
+        cast.t = t; cast.paras = []; cast.cur = -1; cast.q = ""; cast.hit = 0;
+        if (AB) { au.src = AB + t + ".mp3"; const l = cast.last(); const start = at != null ? at : (l && l.t === t ? l.at : 0); au.addEventListener("loadedmetadata", () => { if (start) au.currentTime = start; }, { once: true }); }
+        else au.removeAttribute("src");
+      }
+      const pi = castPi(t), p = pi >= 0 ? periodsOf(t)[pi] : null;
+      const sl = p && has(p, "Presentation"), rep = p && has(p, "Results announcement");
+      const tabA = (u, l) => u ? `<a href="${esc(u.url)}" target="_blank" rel="noopener">${l}</a>` : `<span class="off" title="Not available for this event">${l}</span>`;
+      show(`<div class="bs-ch"><button class="bs-round bs-back" data-close="1" aria-label="Close transcript">${back}</button>${logo(c)}
+          <div class="bs-ch-t"><b><button class="bs-linkbtn" data-t="${esc(t)}">${esc(c.short)}</button></b><span><i>›</i> ${esc(shortLabel(w.label))}${p && p.date ? ` · ${esc(fmtDay(p.date))}` : ""}</span></div>
+          <div class="bs-ch-a"><button class="bs-round" data-pc="share" aria-label="Copy link to this transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${followBtn(t, "dark")}</div></div>
+        <nav class="bs-ctabs" aria-label="Event">${pi >= 0 ? `<button data-ev="${esc(t)}" data-i="${pi}">Overview</button>` : ""}<button class="on" aria-current="page" id="bs-sh-n">Transcript</button>${tabA(sl, "Slides")}${tabA(rep, "Report")}
+          <span class="sep" aria-hidden="true"></span><button class="bs-playaud" data-pc="play" ${AB ? "" : "disabled"}><span class="bs-cplay">${playI}</span><b>${AB ? "Play audio" : "Audio coming soon"}</b><small>${fmtT(w.approx_dur)}</small></button></nav>
+        <div class="bs-txbar"><button class="bs-pc" data-pc="copy" aria-label="Copy transcript" title="Copy transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button class="bs-pc" data-pc="dl" aria-label="Download transcript" title="Download transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="bs-pc" data-pc="follow" aria-pressed="${cast.follow}" aria-label="Follow along with the audio" title="Follow along with the audio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <label class="bs-find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="bs-find" type="search" placeholder="Find" aria-label="Find in transcript" value="${esc(cast.q)}"><span id="bs-findn"></span><button class="bs-pc" data-pc="up" aria-label="Previous match">⌃</button><button class="bs-pc" data-pc="down" aria-label="Next match">⌄</button></label></div>
+        <div class="bs-txl" id="bs-txl"><p class="bs-dim">Loading transcript…</p></div>
+        <p class="bs-pub">Automatic transcript of ${esc(c.short)}'s ${esc(w.label)} webcast, without speaker names. Names and figures can be misheard; check the results documents.</p>`, c.logo_bg || "#3a1414");
+      $("#bs-sheet").classList.add("bs-castsheet");
+      history.replaceState(null, "", `#${t}/listen`);
+      if (!cast.paras.length) { try { const d = await fetch(`data/webcasts/${t}.json`).then((r) => r.json()); if (cast.t === t) cast.paras = d.paras || []; } catch (e) { cast.paras = []; } }
+      renderTx(); drawDock();
+      if (au.currentTime > 0) { cast.cur = -1; paintCast(true); }
+    }
+    const hl = (x, q) => { if (!q) return esc(x); const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"); let o = "", k = 0, m; while ((m = re.exec(x))) { o += esc(x.slice(k, m.index)) + `<mark>${esc(m[0])}</mark>`; k = m.index + m[0].length; if (!m[0].length) break; } return o + esc(x.slice(k)); };
+    const cardHead = (k) => { const c = BY[cast.t]; return `<header>${logo(c)}<span><b>${esc(c.short)}</b><small>Results webcast</small></span><button class="bs-ts" data-seek="${cast.paras[k][0]}" aria-label="Play from ${fmtT(cast.paras[k][0])}">${fmtT(cast.paras[k][0])}</button></header>`; };
+    function cardBody(k) {
+      const P = cast.paras, x = au.currentTime || 0, q = cast.q;
+      if (k !== cast.cur || !(x > 0)) return hl(P[k][1], q);
+      const end = P[k + 1] ? P[k + 1][0] : P[k][0] + 30, w = P[k][1].split(" ");
+      const n = Math.max(0, Math.min(w.length, Math.round((x - P[k][0]) / Math.max(1, end - P[k][0]) * w.length)));
+      return `<span class="sp">${hl(w.slice(0, n).join(" "), q)}</span> <span class="up">${hl(w.slice(n).join(" "), q)}</span>`;
+    }
+    function renderTx() {
+      const box = $("#bs-txl"); if (!box) return;
+      if (!cast.paras.length) { box.innerHTML = '<p class="bs-dim">The transcript could not be loaded.</p>'; return; }
+      cast.cur = au.currentTime > 0 ? paraAt(au.currentTime) : -1;
+      box.innerHTML = cast.paras.map((p, k) => `<article class="bs-txc${k === cast.cur ? " on" : ""}" data-k="${k}">${cardHead(k)}<p>${cardBody(k)}</p></article>`).join("");
+      findCount();
+    }
+    function findCount() {
+      const n = $("#bs-findn"); if (!n) return; const ms = [...document.querySelectorAll("#bs-txl mark")];
+      ms.forEach((m, i) => m.classList.toggle("on", i === cast.hit));
+      n.textContent = cast.q ? (ms.length ? `${Math.min(cast.hit + 1, ms.length)} of ${ms.length}` : "0 of 0") : "";
+      return ms;
+    }
+    function paraAt(x) { let i = 0; for (let k = 0; k < cast.paras.length; k++) { if (cast.paras[k][0] <= x + 0.3) i = k; else break; } return i; }
+    function paintCast(force) {
+      drawDock();
+      const box = $("#bs-txl"); if (!box || $("#bs-sheet").hidden || !cast.paras.length) return;
+      const pa = $("#bs-sheet .bs-playaud"); if (pa && AB) { pa.querySelector(".bs-cplay").innerHTML = au.paused ? playI : pauseI; pa.querySelector("b").textContent = au.paused ? (au.currentTime > 0 ? "Resume audio" : "Play audio") : "Pause audio"; pa.querySelector("small").textContent = au.currentTime > 0 ? fmtT(au.currentTime) : fmtT((WC[cast.t] || {}).approx_dur); }
+      const i = paraAt(au.currentTime || 0), moved = i !== cast.cur;
+      if (moved) { const old = box.querySelector(`.bs-txc[data-k="${cast.cur}"]`); if (old) { old.classList.remove("on"); old.querySelector("p").innerHTML = hl(cast.paras[cast.cur][1], cast.q); } cast.cur = i; }
+      const card = box.querySelector(`.bs-txc[data-k="${i}"]`); if (!card) return;
+      card.classList.add("on"); card.querySelector("p").innerHTML = cardBody(i);
+      if ((moved || force) && cast.follow && !au.paused && Date.now() - cast.userScroll > 6000) card.scrollIntoView({ block: "center", behavior: force ? "auto" : "smooth" });
+    }
+    function drawDock() {
+      let m = document.getElementById("bs-dock"); const on = cast.t && AB && (au.currentTime > 0 || !au.paused);
+      if (!on) { if (m) m.hidden = true; document.body.classList.remove("bs-docked"); return; }
+      const c = BY[cast.t], w = WC[cast.t], d = isFinite(au.duration) ? au.duration : w.approx_dur, x = au.currentTime || 0;
+      if (!m) {
+        m = document.createElement("div"); m.id = "bs-dock"; m.className = "bs-dock"; document.body.appendChild(m);
+        m.addEventListener("click", (ev) => { const b = ev.target.closest("[data-pc],[data-cast]"); if (!b) return; if (b.dataset.cast) return openCast(b.dataset.cast); castCtl(b); });
+        m.addEventListener("input", (ev) => { if (ev.target.matches(".bs-seek")) au.currentTime = +ev.target.value; });
+        m.innerHTML = `<button class="bs-dock-o" data-cast=""></button><div class="bs-dock-bar"><input class="bs-seek" type="range" min="0" step="1" aria-label="Position in the webcast"><span class="bs-dock-tm"></span></div>
+          <div class="bs-dock-c"><button class="bs-pc" data-pc="-15" aria-label="Back 15 seconds">${skipI(-1)}</button><button class="bs-pc bs-dock-pp" data-pc="play"></button><button class="bs-pc" data-pc="15" aria-label="Forward 15 seconds">${skipI(1)}</button><button class="bs-pc bs-spd" data-pc="speed" aria-label="Playback speed"></button><button class="bs-pc bs-dock-tx" data-cast="" aria-label="Open transcript" title="Transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M12 6v13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button><button class="bs-pc" data-pc="stop" aria-label="Close player">✕</button></div>`;
+      }
+      m.hidden = false; document.body.classList.add("bs-docked");
+      m.querySelectorAll("[data-cast]").forEach((b) => { b.dataset.cast = cast.t; });
+      const o = m.querySelector(".bs-dock-o"); if (o.dataset.k !== cast.t) { o.dataset.k = cast.t; o.innerHTML = `${logo(c)}<span><b>${esc(c.short)}</b><small>${esc(shortLabel(w.label))}</small></span>`; }
+      const sk = m.querySelector(".bs-seek"); if (!sk.matches(":active")) { sk.max = Math.round(d); sk.value = Math.round(x); sk.style.setProperty("--p", (d ? x / d * 100 : 0) + "%"); }
+      m.querySelector(".bs-dock-tm").textContent = `${fmtT(x)} / ${fmtT(d)}`;
+      const pp = m.querySelector(".bs-dock-pp"); pp.innerHTML = au.paused ? playI : pauseI; pp.setAttribute("aria-label", au.paused ? "Play" : "Pause");
+      m.querySelector(".bs-spd").textContent = au.playbackRate + "×";
+    }
+    let lastSave = 0;
+    au.addEventListener("timeupdate", () => { paintCast(); if (Date.now() - lastSave > 5000) { lastSave = Date.now(); cast.save(); } });
+    ["play", "pause", "ratechange", "loadedmetadata", "ended", "seeked"].forEach((e) => au.addEventListener(e, () => { cast.save(); paintCast(e === "seeked" || e === "play"); }));
+    function castCtl(el) {
+      const k = el.dataset.pc, P = cast.paras;
+      if (k === "play") { if (au.paused) au.play().catch(() => {}); else au.pause(); }
+      else if (k === "speed") { const s = cast.speeds; au.playbackRate = s[(s.indexOf(au.playbackRate) + 1) % s.length]; drawDock(); }
+      else if (k === "stop") { au.pause(); cast.save(); au.currentTime = 0; drawDock(); drawListen(); }
+      else if (k === "follow") { cast.follow = !cast.follow; el.setAttribute("aria-pressed", cast.follow); if (cast.follow) { cast.userScroll = 0; paintCast(true); } }
+      else if (k === "copy" || k === "dl") {
+        const c = BY[cast.t], txt = `${c.short} · ${WC[cast.t].label} (automatic transcript)\n\n` + P.map((p) => `[${fmtT(p[0])}] ${p[1]}`).join("\n\n");
+        if (k === "copy") { (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => { el.classList.add("done"); setTimeout(() => el.classList.remove("done"), 1200); }).catch(() => {}); }
+        else { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([txt], { type: "text/plain" })); a.download = `${cast.t} ${WC[cast.t].label}.txt`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }
+      }
+      else if (k === "share") { const u = location.href; (navigator.share ? navigator.share({ url: u, title: document.title }) : navigator.clipboard.writeText(u)).catch(() => {}); }
+      else if (k === "up" || k === "down") { const ms = findCount(); if (!ms.length) return; cast.hit = (cast.hit + (k === "up" ? -1 : 1) + ms.length) % ms.length; findCount()[cast.hit].scrollIntoView({ block: "center", behavior: "smooth" }); cast.userScroll = Date.now(); }
+      else au.currentTime = Math.max(0, Math.min((au.duration || 1e9) - 1, au.currentTime + +k));
+    }
+    function closeCo() { $("#bs-sheet").hidden = true; document.documentElement.style.overflow = ""; history.replaceState(null, "", location.pathname + location.search); $("#bs-sheet").classList.remove("bs-castsheet"); drawDock(); drawListen(); }
 
     function drawAll() {
       root.querySelectorAll("#bs-scope .bs-chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.s === st.scope));
@@ -396,8 +502,13 @@
     root.addEventListener("click", (ev) => {
       const cast = ev.target.closest(".bs-cast");
       if (cast) { try { localStorage.setItem("bs-listen", JSON.stringify({ t: cast.dataset.lt, d: cast.dataset.ld })); } catch (e) { /* ignore */ } if (+cast.dataset.pi >= 0) { ev.preventDefault(); openEv(cast.dataset.lt, +cast.dataset.pi); } setTimeout(drawListen, 300); return; }
+      const sk = ev.target.closest("[data-seek]");
+      if (sk && $("#bs-sheet").contains(sk)) { if (AB) { au.currentTime = +sk.dataset.seek; if (au.paused) au.play().catch(() => {}); } return; }
       const el = ev.target.closest("button, .bs-sheet, a.bs-evl[data-ev]");
       if (!el) return;
+      if (el.dataset.pc) return castCtl(el);
+      if (el.dataset.cast) return openCast(el.dataset.cast);
+      if (el.id === "bs-allcasts") { st.allCasts = !st.allCasts; return drawListen(); }
       if (el.id === "bs-sheet") { if (ev.target === el) closeCo(); return; }
       if (el.dataset.close) return closeCo();
       if (el.dataset.coBack) return openCo(el.dataset.coBack);
@@ -417,10 +528,13 @@
     root.addEventListener("focusin", (e) => tipAt(e.target.closest("#bs-sheet g.bar")));
     root.addEventListener("pointerout", (e) => { if (e.target.closest("#bs-sheet g.bar")) tipAt(null); });
     $("#bs-q").addEventListener("input", (e) => { st.q = e.target.value; drawGrid(); });
+    root.addEventListener("input", (e) => { if (e.target.id === "bs-find") { cast.q = e.target.value.trim(); cast.hit = 0; renderTx(); const m = document.querySelector("#bs-txl mark"); if (m) { m.scrollIntoView({ block: "center" }); cast.userScroll = Date.now(); } } });
+    root.addEventListener("keydown", (e) => { if (e.target.id === "bs-find" && e.key === "Enter") { e.preventDefault(); castCtl({ dataset: { pc: e.shiftKey ? "up" : "down" } }); } });
+    ["wheel", "touchmove"].forEach((k) => $("#bs-sheet").addEventListener(k, () => { cast.userScroll = Date.now(); }, { passive: true }));
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#bs-sheet").hidden) closeCo(); });
 
     drawAll();
     const [h, ht, hi] = decodeURIComponent(location.hash.slice(1)).split("/");
-    if (BY[(h || "").toUpperCase()]) { if (ht === "e") openEv(h.toUpperCase(), +hi || 0); else openCo(h.toUpperCase(), ht); }
+    if (BY[(h || "").toUpperCase()]) { if (ht === "e") openEv(h.toUpperCase(), +hi || 0); else if (ht === "listen") openCast(h.toUpperCase()); else openCo(h.toUpperCase(), ht); }
   }
 })();
