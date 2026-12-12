@@ -47,10 +47,10 @@
 .su .su-brand{color:rgba(255,255,255,.65)}
 .su .su-box h2{background:none;-webkit-background-clip:initial;background-clip:initial;color:#fff}
 .su .su-note{color:rgba(255,255,255,.8)}.su .su-priv{color:rgba(255,255,255,.7)}
-.su .su-row input,.su .su-in{background:#1a1a1a;border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:999px;padding:13px 18px}
+.su .su-row input,.su .su-in{background:#1a1a1a;border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:10px;padding:13px 16px}
 .su .su-row input::placeholder,.su .su-in::placeholder{color:rgba(255,255,255,.55)}
 .su .su-row input:focus,.su .su-in:focus{outline:none;border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.15)}
-.su .su-go{border-radius:999px;padding:0 24px;background:#fff;color:#0a0a0a}.su .su-go-w{padding:14px}
+.su .su-go{border-radius:10px;padding:0 24px;background:#fff;color:#0a0a0a}.su .su-go-w{padding:14px}
 .su .su-x{background:rgba(255,255,255,.14);color:#fff}
 .su .su-ok{color:#fff}.su .su-err{color:#ffb4ab}
 @media (max-width:420px){.su .su-go{padding:14px 24px}}
