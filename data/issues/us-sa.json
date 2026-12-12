@@ -96,6 +96,20 @@
  ],
  "reports": [
   {
+   "id": "u78",
+   "d": "2026-12-12",
+   "t": "2026-12-12T16:24:00Z",
+   "scope": "South Africa",
+   "src": "Wisevoter",
+   "logo": "wisevoter",
+   "h": "South African Parliament Seeks Answers Over Ambassador's Unauthorised US Minerals Offer",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ29jZDFNMm81OEdkR1dxOHlxTjUzV3MyNTNaVVBpQUd4SmdLQm8xSGNaN3hYTDZqWUtNNGxjRElxVlAxQ1BLLVdfbEFIOVlWOXN6Wlk3NkhlcVFQbFZCaGpDNWQtQzBMek45elFnRG03VnlxVlBqYUp4R1huTDVCSFdUUlR4UEl0ZXMyQ1o5dmw0RWpZZWc?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
    "id": "u77",
    "d": "2026-12-12",
    "t": "2026-12-12T15:52:56Z",
@@ -1112,6 +1126,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u78",
     "u77",
     "u76",
     "u74",

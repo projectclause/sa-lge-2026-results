@@ -9,6 +9,34 @@
   },
   "reports": [
     {
+      "id": "p159",
+      "d": "2026-12-09",
+      "t": "2026-12-09T18:12:20Z",
+      "scope": "South Africa",
+      "src": "Business Day",
+      "logo": "businessday",
+      "h": "‘I will not step down’: Ramaphosa rejects calls to resign",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaUFrd0ZLZk83M05LWlRTcXFwc3NmTVBjY3kwMVF6TEd4dlZMUWN1NTlnODZPazF0QkI5eENIaHBlY1d0bDRtUEx4dnRJTlQwdndmb1FqN3hoWWpsMGJ0ZVVTVHBFbFF2V1BTcDFJdHVDX0Fjenh5SjlwUmpHUGhSY1MzRkhGZ1ZnQUg0anRTRmt4djMwV0lkclhleGdkMGVpUnlGTThHRnA?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p158",
+      "d": "2026-12-10",
+      "t": "2026-12-10T07:11:38Z",
+      "scope": "South Africa",
+      "src": "TimesLIVE",
+      "logo": "timeslive",
+      "h": "SA must not put all our exports in one basket, Ramaphosa tells MPs",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSHY0Nm11N3drNm92QXhscHk3VkpuQ1lMakdobGNlUFIyZTFpQU9mUmt0TEx1b2N3NkRfYXlVa1JDaUVmX3c2YTc5NXIwd0FkWGVCT3V0WjFhOGtJNVpWZlBONndhZVFPTlBfR0dURVFqdTV1c1ZydEhsZ3FOS25oaG1RSTgzOFBvZFlGN0pNTmdSUTBiTWZhRy1Ecy1mRnJ1MFMwZy12eTZpWjJ0Y2hhMGZST0M?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p157",
       "d": "2026-12-12",
       "t": "2026-12-12T15:03:39Z",
@@ -2064,6 +2092,20 @@
   ],
   "stories": [
     {
+      "id": "export-diversification",
+      "cat": "Parliament",
+      "h": "Ramaphosa tells MPs South Africa must not put all its exports in one basket",
+      "dek": "President Cyril Ramaphosa has told MPs that South Africa must not put all its exports in one basket, TimesLIVE reports.",
+      "brief": [
+        "President Cyril Ramaphosa addressed MPs on South Africa’s exports, TimesLIVE reports.",
+        "He said the country must not put all its exports in one basket, according to TimesLIVE."
+      ],
+      "auto": true,
+      "r": [
+        "p158"
+      ]
+    },
+    {
       "id": "openai-talks",
       "cat": "Economy",
       "h": "Ramaphosa meets OpenAI’s Sam Altman on AI co-operation for South Africa",
@@ -2209,6 +2251,7 @@
         "In Daily Maverick a writer argues he has had a bad year and next year will be worse, and in the Financial Mail Natasha Marrian writes the ANC’s succession scramble is under way"
       ],
       "r": [
+        "p159",
         "p155",
         "p140",
         "p116",
