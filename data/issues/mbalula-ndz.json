@@ -1,6 +1,6 @@
 {
  "note": "Mbalula v Dlamini-Zuma (preview): the defamation case over vote-buying claims at the ANC’s 2022 Nasrec conference. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "page": {
   "key": "mbalula-ndz",
   "title": "Mbalula v Dlamini-Zuma",
@@ -52,6 +52,22 @@
   }
  ],
  "reports": [
+  {
+   "id": "c28",
+   "d": "2026-12-12",
+   "t": "2026-12-12T06:00:00Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "Mbalula vs Dlamini-Zuma: Slain witness’s affidavits take centre stage",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOakVKY3d4VWFkc3lJd3RveEhBeV90TjlJMDhhdDdGdVYtb2VGYnQtcUNUNEtvQ1U0eXYyTHlrWEk5Z2E4UzVScnh5U0ZMQW9KMjMyVkcybG5RMHpCVzh6WmFaM2R0R0ZjZzVDODJzRG84UldoM2xjZ3NLa1FoQnJaXzlSVTRqOXZHTGtOYUU0MmVHbTZ4QWtvVVowNHFERWRfQ05xOUlxT0wxb3BkZXJrWXFINVg5SGRGT1ZJ?oc=5",
+   "who": [
+    "mbalula",
+    "ndz",
+    "sibiya"
+   ],
+   "auto": true
+  },
   {
    "id": "c27",
    "d": "2026-12-09",
@@ -439,6 +455,7 @@
     "Dlamini-Zuma says two remaining witnesses fear for their lives, EWN reports"
    ],
    "r": [
+    "c28",
     "c27",
     "c26",
     "c21",
