@@ -361,7 +361,7 @@ body.bs-page *:not(.brand):not(.brand *), body.bs-page input, body.bs-page butto
   .bscr-face.ini svg { width: 14px; height: 14px; }
   .bscr-row b { font-size: 11.5px; font-weight: 600; }
   .bscr-row em { font-size: 12px; }
-  .bscr-px small { font-size: 8px; }
+  .bscr-px { line-height: 1; } .bscr-px span { display: block; } .bscr-px small { font-size: 8px; line-height: 1; }
 }
 @media (min-width: 701px) {
   .bs-cr { justify-content: safe center; width: 100vw; margin: -22px 0 24px calc(50% - 50vw); padding: 10px 12px; background: #18191c; border-bottom: 1px solid #2c2d31; }
