@@ -224,6 +224,7 @@
   window.ASK_PAGE = (text) => answer(text);
   window.ASK_PAGE_MISS = (text) => P ? { text: `Nothing on this page matches “${text.trim()}”. Try a name, an outlet or a topic from this page, for example “${(window.ASK_EXAMPLES || ["What's the latest?"])[0]}”.` } : null;
   window.ASK_PAGE_LOAD = load;
+  window.ASK_DATA = () => P; // the page's stories, for js/suggest.js
   // suggestions while typing: this page's stories, key players, voices and outlets
   window.ASK_SUGGEST = (q) => {
     if (!P || q.length < 2) return [];
