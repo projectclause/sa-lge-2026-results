@@ -66,6 +66,34 @@
   ],
   "reports": [
     {
+      "id": "m255",
+      "d": "2026-12-11",
+      "t": "2026-12-11T10:05:25Z",
+      "scope": "South Africa",
+      "src": "Sunday Tribune",
+      "logo": null,
+      "h": "Water cut at Nizamiye Complex amid R20.5m billing dispute with City of Johannesburg",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbnNLdG9hTHRKNnUycF91UmlkTEpFOTNUVURydTJvN1I3NU9kd1pfNHRtRTRMWlJUd1NnSnZ1anpMWDg5TEdNdkRwa0NpRHgwZkR6Qk9neEtGOTRsWXNyWVNuejZFUURRVmR4MGtSWTJPZ0JlNzM5SDlsMFR4a1pHZTlMZzhYSE52YlFvVTRTaEZnWkptR0I3a2Vsa2x3Nk1RanlFMF9ueFBUc2s0ODE5UkprRXFZRFRLMk1xQ0NSeURBLTgzWXc?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m254",
+      "d": "2026-12-11",
+      "t": "2026-12-11T17:44:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Joburg councillors approve pay increases of up to 4% despite R14bn debt crisis",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeWpHaWI2SnlfUnZhQ2R6bUw4Z3Jxc1N5dFFVQ3N6RExELTd5aEMyZGFoeEVudlhZb2tQbHlyN2RpaHNiQkwtaHdKX2pITVlsd0RuR01hNGdfVlBwZWZxckdlVVN3VURyWFdKSms1Vmh3ZUpNb1NOc3M3VEVsWFVxMl8yZGplMG5GTU53Tm1KSmQyUDZGRjl2YW5tZVVGdXJUWVJ1cHNtRkRDMHB5cEN1V0FrQnBia3dwc1dZLWp3?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
       "id": "m253",
       "d": "2026-12-11",
       "t": "2026-12-11T08:06:15Z",
@@ -3455,6 +3483,8 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m255",
+        "m254",
         "m253",
         "m251",
         "m247",
