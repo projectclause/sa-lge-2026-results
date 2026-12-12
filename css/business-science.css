@@ -438,7 +438,7 @@ body.bs-page *:not(.brand):not(.brand *), body.bs-page input, body.bs-page butto
   .trk-chead b { font-size: 13px; letter-spacing: .03em; }
   .trk-top { padding: 0 18px; flex-wrap: wrap; gap: 8px; } .trk-date { padding: 0; } .trk-sw { margin-left: 0; width: 100%; }
   .trk-ini { border-color: #12202f; }
-  .trk-chead { flex-wrap: wrap; row-gap: 8px; } .trk-chead b { order: 1; } .trk-chead > span { order: 2; margin-left: auto; } .trk-next { order: 3; margin-left: 0; }
+  .trk-chead { flex-wrap: wrap; row-gap: 8px; } .trk-chead b { order: 1; } .trk-chead > span { order: 2; margin-left: auto; } .trk-chead::after { content: ""; order: 3; flex-basis: 100%; height: 0; } .trk-next { order: 4; margin-left: 0; }
   .trk-live { font-size: 12.5px; gap: 7px; } .trk-live .live-c { font-size: 12px; }
   .trk-chead span { font-size: 11.5px; }
 }

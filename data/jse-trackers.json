@@ -218,6 +218,73 @@
      "img": "assets/business-science/people/shp-eileen-wilton.webp"
     }
    ]
+  },
+  "SOL": {
+   "company": "Sasol",
+   "source": "https://www.sasol.com/who-we-are/leadership",
+   "source_checked": "2026-12-12",
+   "note": "Sasol's Group Executive Committee, as listed on Sasol's Leadership page and in its 2026 integrated report.",
+   "people": [
+    {
+     "name": "Simon Baloyi",
+     "role": "Executive Director, President and Chief Executive Officer",
+     "detail": "CEO since 1 April 2024 · on the Group Executive Committee since 2022",
+     "group": "exec"
+    },
+    {
+     "name": "Walt Bruns",
+     "role": "Executive Director and Chief Financial Officer",
+     "detail": "CFO since 1 September 2024",
+     "group": "exec"
+    },
+    {
+     "name": "Vuyo Kahla",
+     "role": "Executive Director and Executive Vice President: Commercial and Legal",
+     "detail": "On the Group Executive Committee since 2011 · board since 2019",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-vuyo-kahla.webp"
+    },
+    {
+     "name": "Victor Bester",
+     "role": "Executive Vice President: Southern Africa Operations and Transformation",
+     "detail": "On the Group Executive Committee since 2024",
+     "group": "exec"
+    },
+    {
+     "name": "Antje Gerber",
+     "role": "Executive Vice President: International Chemicals",
+     "detail": "On the Group Executive Committee since 2024",
+     "group": "exec"
+    },
+    {
+     "name": "Christian Herrmann",
+     "role": "Executive Vice President: Marketing and Sales, Energy and Chemicals Southern Africa",
+     "detail": "On the Group Executive Committee since 2024",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-christian-herrmann.webp"
+    },
+    {
+     "name": "Sarushen Pillay",
+     "role": "Executive Vice President: Business Building, Strategy and Technology",
+     "detail": "On the Group Executive Committee since 2024",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-sarushen-pillay.webp"
+    },
+    {
+     "name": "Thabile Makgala",
+     "role": "Executive Vice President: People, Risk, SHE and Corporate Affairs",
+     "detail": "Appointed 1 October 2025",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-thabile-makgala.webp"
+    },
+    {
+     "name": "Sandile Siyaya",
+     "role": "Executive Vice President: Mining",
+     "detail": "Appointed 1 September 2025",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-sandile-siyaya.webp"
+    }
+   ]
   }
  }
 }
