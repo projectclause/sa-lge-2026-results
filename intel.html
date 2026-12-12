@@ -58,6 +58,23 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .insp h1{font:600 21px/1.22 "Cooper Hewitt","DM Sans",sans-serif;letter-spacing:-.005em;color:#fff;margin:0 0 10px}
 .insp h1 .pre{color:#6f7d90}
 .insp .dek{font:400 13.5px/1.55 "DM Sans";color:#aab4c2}
+/* listen and share bar (js/listen.js), in the navy look */
+.ls-bar{display:flex;align-items:center;gap:9px;margin:14px 0 2px;min-height:44px}
+.ls-play,.ls-ic{flex:none;display:inline-grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid #2a3d52;border-radius:50%;background:#102030;color:#fff;cursor:pointer}
+.ls-play{background:#fff;color:#0c1724;border-color:#fff}
+.ls-play svg{width:18px;height:18px}.ls-ic svg{width:20px;height:20px}
+.ls-t{font:500 13px "DM Sans";color:#c9d1dc;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ls-r{position:relative;display:flex;align-items:center;gap:8px;margin-left:auto}
+.ls-share{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;height:40px;padding:0 12px 0 10px;border:1px solid #2a3d52;border-radius:999px;background:#102030;color:#fff;font:600 13px "DM Sans";cursor:pointer}
+.ls-share svg{width:19px;height:19px}
+@media (hover:hover){.ls-ic:hover,.ls-share:hover{border-color:#9aabff}}
+.ls-copy[aria-expanded="true"]{border-color:#9aabff}
+.ls-menu,.sm-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:60;width:280px;max-height:60vh;overflow-y:auto;background:#0f1c2b;border:1px solid #22364a;border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.55);padding:12px 14px 8px;text-align:left}
+.ls-menu[hidden],.sm-menu[hidden]{display:none}
+.sm-h{font:700 14px "DM Sans";color:#fff;margin:0 0 6px}.sm-note{font:500 12px "DM Sans";color:#3ddc97;margin:0 0 6px}
+.sm-item{display:flex;align-items:center;gap:12px;padding:6px 2px;border-bottom:1px solid #17283a;color:#d3dae3;font:500 13.5px "DM Sans"}.sm-item:last-of-type{border-bottom:0}.sm-item:hover{color:#fff}
+.sm-ic{width:32px;height:32px;border-radius:50%;border:1px solid #2a3d52;display:grid;place-items:center;flex:none}.sm-ic svg{width:17px;height:17px}
+.sv-toast{position:fixed;left:50%;top:16px;z-index:110;transform:translate(-50%,-12px);opacity:0;padding:9px 16px;border-radius:999px;background:#fff;color:#0c1724;font:600 13px "DM Sans";transition:opacity .25s,transform .25s}.sv-toast.on{opacity:1;transform:translate(-50%,0)}
 .kx{margin:14px 0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 14px 12px}
 .kx p{font:600 15px/1.4 "DM Sans";color:#fff}
 .ends{display:flex;justify-content:space-between;font:600 10px "DM Sans";letter-spacing:.1em;color:var(--mute);margin-top:6px}.ends b{display:block;font:700 13px "DM Sans";color:#fff;letter-spacing:0}
@@ -241,6 +258,7 @@ function renderStory(){
   const pre=`${esc(s.cat)}${STATS?` / ${STATS.toLocaleString("en-US")} Articles Tracked`:""} / `;
   document.getElementById("story").innerHTML=`<time class="idt">${fmtLong(s.last)}</time>
     <h1><span class="pre">${pre}</span>${esc(s.h)}</h1><p class="dek">${esc(s.dek)}</p>
+    <div class="ls-bar ls-lead" data-id="${esc(TID+"-"+s.id)}" data-url="https://preamble.co.za/intel.html?t=${encodeURIComponent(TID)}&amp;s=${encodeURIComponent(s.id)}" data-text="${esc([s.h,s.dek].filter(Boolean).join(" \n"))}"></div>
     <div class="kx"><p>${sent}</p>${chart}<div class="ends"><div>FIRST SEEN<b>${endT(all[0])}</b></div><div style="text-align:right">LAST SEEN<b>${endT(last)}</b></div></div></div>
     <div class="ph" style="margin:4px 0 6px"><span>Sources for this story</span></div><ul class="src">${srcs.map(([n,c])=>`<li><span>${esc(n)}</span><i>${c}</i></li>`).join("")}</ul>
     <a class="go" href="news-tracker.html?t=${encodeURIComponent(TID)}">Read every report on the News Tracker →</a>`;
@@ -298,7 +316,7 @@ document.getElementById("q").addEventListener("focus",()=>{if(ph())document.quer
 let rw=innerWidth;addEventListener("resize",()=>{if(M&&(rw<720)!==(innerWidth<720)){rw=innerWidth;renderGraph();renderWire();renderChart()}});
 
 Promise.all([fetch(SRC,{cache:"no-store"}).then(r=>r.json()),fetch("data/site-stats.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,st])=>{
-  STATS=st&&st.articles||null;M=model(d);SEL=(M.stories[0]||{}).id;
+  STATS=st&&st.articles||null;M=model(d);const want=new URLSearchParams(location.search).get("s");SEL=(M.stories.find(x=>x.id===want)||M.stories[0]||{}).id;
   const name=(d.page&&d.page.title)||({"us-sa":"US–SA Relations"}[TID])||TID.replace(/-/g," ").replace(/\b\w/g,c=>c.toUpperCase());
   document.getElementById("tname").textContent=name;document.getElementById("tlink").href=`news-tracker.html?t=${encodeURIComponent(TID)}`;
   document.title=`${name} · Intelligence view | Preamble`;
@@ -309,5 +327,6 @@ Promise.all([fetch(SRC,{cache:"no-store"}).then(r=>r.json()),fetch("data/site-st
 })();
 </script>
 <script src="js/live.js?v=20261212tz" defer></script>
+<script src="js/listen.js?v=20261205bm" defer></script>
 </body>
 </html>
