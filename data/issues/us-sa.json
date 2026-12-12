@@ -1,6 +1,6 @@
 {
  "note": "US–SA Relations (preview): reporting on relations between the United States and South Africa. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "page": {
   "key": "us-sa",
   "title": "US–SA Relations",
@@ -95,6 +95,32 @@
   }
  ],
  "reports": [
+  {
+   "id": "u76",
+   "d": "2026-12-12",
+   "t": "2026-12-12T08:19:11Z",
+   "scope": "South Africa",
+   "src": "The South African",
+   "logo": "thesouthafrican",
+   "h": "UPDATE | Roelf Meyer in hot water over unauthorised minerals offer to US",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcW9HZ3pSZ3FCMEZqMmNudzI5emFiQXFmbVlVRHdGNEFFc1YwTXh4b1FrRWl2WmVXQm9Qem9UbXN4NWJsbnlLRDU5cGVmeEhoeEtXYmhMV3JPcURPSVlUeGxoaGVjNkRfRW43dVlJUmVpbThMRVRMa1RlazJ0cDNPTnlYQVUwZF9CcE9qZk5DM0UxemRkX014Wm9uZW1Pd3VreEtHSWNGNzdHcUlLWTNfLUNOMDNfVzF4?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u75",
+   "d": "2026-12-12",
+   "t": "2026-12-12T08:54:36Z",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "logo": "dailymaverick",
+   "h": "South Africa’s Agoa standoff circles back to Obama-era chicken and pork disagreement",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQWGpHTkFZT2RkWExKblVKRTdCcVpnaEZlWUVwbjQ5aC16S3NQU1YtVXgwbjRlM2Z5cm5MTzlVc2I1b1pVaEZSV2dORmtlWkJmaWFjWU9RU3R1TkE5b1RfUUtDcDE3QVdUVlVWMDNWcGhtc2ZRSGd0cmNqanFaMURfNFl2YVZIUnNWLWZQcFYxS09NZUxRUVl4aE83LWdUM0psYndib1VMOE9kZ1p6QkhWdWM5aVBubDlQMGh4Z3g2QXU3YVB5VVZEOVk3X1lVWGJKVGJqT2U2dVF1SmhnNmFVcGItVlN3aUMtSmJlSElOaE5RVHFXZTdfa0FlVXF5YzY3eW80YlhwN1pRV3d4bkdsRnZUZWl2aElHOEZvYzI5bGV2TnpzaHc?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "u66",
    "d": "2026-12-11",
@@ -1071,6 +1097,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u76",
     "u74",
     "u73",
     "u72",
@@ -1161,6 +1188,7 @@
     "In November, Ramaphosa said he was “not really holding any hope” of saving AGOA and that South Africa is turning to new markets, News24 reported"
    ],
    "r": [
+    "u75",
     "u59",
     "u47",
     "u41",

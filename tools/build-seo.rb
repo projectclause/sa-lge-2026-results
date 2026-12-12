@@ -318,6 +318,7 @@ pages = {
   "editorial-standards.html" => { "@type" => "WebPage", "name" => "Editorial standards", "description" => "How Preamble reports: accuracy, attribution, the right to respond, corrections, complaints, and how automation and AI are used." },
   "build-your-coalition.html" => { "@type" => "WebPage", "name" => "Build your coalition", "description" => "Pick a metro, add parties until they hold a council majority, and see who would become mayor after South Africa’s 2026 local elections." },
   "saffa.html" => { "@type" => "WebPage", "name" => "SAFFA: where South Africans live abroad", "description" => "A globe of the countries where South Africans live abroad, and every embassy, high commission and consulate South Africa keeps around the world." },
+  "business-science.html" => { "@type" => "WebPage", "name" => "JSE Top 40: results dates, company news and investor relations", "description" => "Results dates, company news and investor-relations links for the 40 biggest companies on the JSE, the FTSE/JSE Top 40 Index." },
   "presidential-brief.html" => { "@type" => "WebPage", "name" => "Heads of State of South Africa", "description" => "Every monarch, Governor-General, State President and President who has served as South Africa’s head of state since the Union was formed in 1910." } }
 pages.each do |f, pg|
   path = File.join(ROOT, f); s = File.read(path)
@@ -351,6 +352,8 @@ urls << ["#{SITE}/gnu-news-tracker.html", "2026-12-09", "daily", "0.5"]
 urls << ["#{SITE}/sa-wef.html", "2026-12-05", "daily", "0.6"]
 urls << ["#{SITE}/party-intelligence.html", "2026-12-06", "weekly", "0.6"]
 urls << ["#{SITE}/mayors-ethekwini.html", "2026-12-05", "daily", "0.6"]
+# Business Science is hidden for now; restore this line to list it again.
+# urls << ["#{SITE}/business-science.html", "2026-12-12", "daily", "0.6"]
 urls << ["#{SITE}/saffa.html", "2026-11-26", "monthly", "0.6"]
 urls << ["#{SITE}/presidential-brief.html", "2026-11-27", "monthly", "0.6"]
 urls << ["#{SITE}/build-your-coalition.html", "2026-11-27", "weekly", "0.7"]

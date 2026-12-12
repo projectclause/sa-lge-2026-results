@@ -1,0 +1,1211 @@
+{
+ "review": "FTSE/JSE Africa Index Series December 2026 Quarterly Review (announced 2 Dec 2026; effective Mon 21 Dec 2026): NO Top 40 additions or deletions. Last constituent change was the September 2026 review (effective 21 Sep 2026): Aspen Pharmacare (APN) in, Woolworths (WHL) out.",
+ "review_source": "https://senspdf.jse.co.za/documents/SENS_20261202_S607806.pdf",
+ "review_sources_other": [
+  "https://www.moneyweb.co.za/mny_sens/index-change-advice-sens-announcement-20260921-september-2026-quarterly-review-ica/",
+  "https://satrix.co.za/products/product-details?id=44",
+  "https://www.fnb.co.za/downloads/unittrust/exchange-traded-funds/2026/FNBT40_Basket.pdf"
+ ],
+ "note": "Constituent list taken from the Satrix Top 40 ETF holdings as at 11 Dec 2026 (41 share lines / 40 companies; Investec plc INP and Investec Ltd INL are one company, listed here once under INP) and cross-checked with the FNB Top 40 ETF basket of 2 Dec 2026 and the September/December 2026 review notices. The December review makes no changes, so this list remains current after 21 Dec 2026. Reserve list (not constituents): VKE, MTM, RDF, EXX, TBS. Events: only dates found with a source; analyst/data-vendor 'estimated' dates (e.g. MTN 16 Mar 2027, Valterra 22 Feb 2027, Capitec 22 Apr 2027, Sanlam/Old Mutual March 2027) were deliberately omitted. 'note' on an event marks provisional/unconfirmed items. Sector labels are broad editorial groupings, not ICB codes. Also: INL (Investec Limited) is a separate JSE share line in the index.",
+ "companies": [
+  {
+   "ticker": "ABG",
+   "name": "Absa Group Limited",
+   "short": "Absa",
+   "sector": "Banks",
+   "domain": "absa.africa",
+   "ir_url": "https://www.absa.africa/investor-relations/",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-11-23",
+     "type": "Capital markets day",
+     "period": "FY2026 pre-close",
+     "webcast_url": null,
+     "source": "https://www.absa.africa/investor-relations/investor-events-presentations/"
+    },
+    {
+     "date": "2026-11-23",
+     "type": "Trading update",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.absa.africa/wp-content/uploads/2026/11/Absa-Group-Capital-Markets-Day-and-Trading-update-for-the-year-ending-31-December-2026-23-November-2026.pdf"
+    },
+    {
+     "date": "2027-03-16",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.absa.africa/investor-relations/investor-events-presentations/",
+     "note": "Provisional per company calendar"
+    },
+    {
+     "date": "2027-06-02",
+     "type": "AGM",
+     "period": "2027",
+     "webcast_url": null,
+     "source": "https://www.absa.africa/investor-relations/shareholders/",
+     "note": "Provisional per company calendar"
+    }
+   ],
+   "logo": "assets/business-science/logos/ABG.webp",
+   "logo_bg": "#d00031"
+  },
+  {
+   "ticker": "AGL",
+   "name": "Anglo American plc",
+   "short": "Anglo American",
+   "sector": "Basic Resources",
+   "domain": "angloamerican.com",
+   "ir_url": "https://www.angloamerican.com/investors/investor-calendar",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-10-20",
+     "type": "Production report",
+     "period": "Q3 2026",
+     "webcast_url": null,
+     "source": "https://www.angloamerican.com/media/press-releases/2026/20-10-2026"
+    },
+    {
+     "date": "2027-02-04",
+     "type": "Production report",
+     "period": "Q4 2026",
+     "webcast_url": null,
+     "source": "https://www.angloamerican.com/investors/investor-calendar"
+    },
+    {
+     "date": "2027-02-25",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.angloamerican.com/investors/investor-calendar"
+    }
+   ],
+   "logo": "assets/business-science/logos/AGL.webp",
+   "logo_bg": "#1a1e21"
+  },
+  {
+   "ticker": "ANG",
+   "name": "AngloGold Ashanti plc",
+   "short": "AngloGold",
+   "sector": "Basic Resources",
+   "domain": "anglogoldashanti.com",
+   "ir_url": "https://www.anglogoldashanti.com/investors/",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-11-05",
+     "type": "Quarterly update",
+     "period": "Q3 2026",
+     "webcast_url": null,
+     "source": "https://www.anglogoldashanti.com/investors/reporting-centre/financial-results/"
+    },
+    {
+     "date": "2027-02-18",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.anglogoldashanti.com/investors/shareholders/events-calendar/"
+    },
+    {
+     "date": "2027-05-07",
+     "type": "Quarterly update",
+     "period": "Q1 2027",
+     "webcast_url": null,
+     "source": "https://www.anglogoldashanti.com/investors/shareholders/events-calendar/"
+    }
+   ],
+   "logo": "assets/business-science/logos/ANG.webp",
+   "logo_bg": "#e28b1d"
+  },
+  {
+   "ticker": "ANH",
+   "name": "Anheuser-Busch InBev SA/NV",
+   "short": "AB InBev",
+   "sector": "Food, Beverage & Tobacco",
+   "domain": "ab-inbev.com",
+   "ir_url": "https://www.ab-inbev.com/investors/events-center",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-10-29",
+     "type": "Quarterly update",
+     "period": "Q3 2026",
+     "webcast_url": null,
+     "source": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm"
+    },
+    {
+     "date": "2027-02-18",
+     "type": "Annual results",
+     "period": "FY2026 (4Q26)",
+     "webcast_url": null,
+     "source": "https://www.ab-inbev.com/investors/events-center"
+    },
+    {
+     "date": "2027-04-29",
+     "type": "Quarterly update",
+     "period": "Q1 2027",
+     "webcast_url": null,
+     "source": "https://www.ab-inbev.com/investors/events-center"
+    }
+   ],
+   "logo": "assets/business-science/logos/ANH.webp",
+   "logo_bg": "#1a1e21"
+  },
+  {
+   "ticker": "APN",
+   "name": "Aspen Pharmacare Holdings Limited",
+   "short": "Aspen",
+   "sector": "Health Care",
+   "domain": "aspenpharma.com",
+   "ir_url": "https://www.aspenpharma.com/investor-relations/",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.listcorp.com/jse/apn/aspen-pharmacare-holdings/news/report-on-annual-general-meeting-proceedings-3447321.html"
+    }
+   ],
+   "q": "\"Aspen Pharmacare\" OR \"Aspen Pharma\" OR \"Stephen Saad\"",
+   "re": "Aspen Pharma|Aspen['’]s|Aspen (shares|results|profit|CEO|Holdings|drug|vaccine|sells|buys)|Stephen Saad",
+   "x": "Aspen Institute|Aspen Times|Colorado|Snowmass|aspen trees|Emerson|AspenTech|Aspen Unified",
+   "logo": "assets/business-science/logos/APN.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "BHG",
+   "name": "BHP Group Limited",
+   "short": "BHP",
+   "sector": "Basic Resources",
+   "domain": "bhp.com",
+   "ir_url": "https://www.bhp.com/investor-centre",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-10-20",
+     "type": "Production report",
+     "period": "Q1 FY2027",
+     "webcast_url": null,
+     "source": "https://www.bhp.com/investor-centre/financial-calendar"
+    },
+    {
+     "date": "2026-10-22",
+     "type": "AGM",
+     "period": "2026",
+     "webcast_url": null,
+     "source": "https://www.bhp.com/investor-centre/financial-calendar"
+    },
+    {
+     "date": "2027-01-21",
+     "type": "Production report",
+     "period": "Q2 FY2027",
+     "webcast_url": null,
+     "source": "https://www.bhp.com/investor-centre/financial-calendar"
+    },
+    {
+     "date": "2027-02-16",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://www.bhp.com/investor-centre/financial-calendar"
+    },
+    {
+     "date": "2027-04-20",
+     "type": "Production report",
+     "period": "Q3 FY2027",
+     "webcast_url": null,
+     "source": "https://www.bhp.com/investor-centre/financial-calendar"
+    }
+   ],
+   "logo": "assets/business-science/logos/BHG.webp",
+   "logo_bg": "#e55400"
+  },
+  {
+   "ticker": "BID",
+   "name": "Bid Corporation Limited",
+   "short": "Bidcorp",
+   "sector": "Food Retail & Distribution",
+   "domain": "bidcorpgroup.com",
+   "ir_url": "https://www.bidcorpgroup.com/investor-calendar.php",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-10-22",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.bidcorpgroup.com/investor-calendar.php"
+    },
+    {
+     "date": "2026-11-10",
+     "type": "Trading update",
+     "period": "4 months to Oct 2026 (Q1 F2027)",
+     "webcast_url": null,
+     "source": "https://www.moneyweb.co.za/mny_sens/bid-corporation-limited-capital-markets-update-6/"
+    }
+   ],
+   "logo": "assets/business-science/logos/BID.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "BTI",
+   "name": "British American Tobacco p.l.c.",
+   "short": "BAT",
+   "sector": "Food, Beverage & Tobacco",
+   "domain": "bat.com",
+   "ir_url": "https://www.bat.com/investors-and-reporting/results-centre",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "type": "Trading update",
+     "period": "FY2026 pre-close",
+     "webcast_url": null,
+     "source": "https://www.bat.com/media/press-releases/_2026/december/2026-full-year-pre-close-trading-update"
+    },
+    {
+     "date": "2027-02-11",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.londonstockexchange.com/en/news/article/BATS/half-year-report/17712793"
+    }
+   ],
+   "q": "\"British American Tobacco\" OR \"BAT\" tobacco",
+   "re": "British American Tobacco|\\bBAT\\b",
+   "x": "cricket|Lashes|nerf|species|coronavirus|Proteas",
+   "logo": "assets/business-science/logos/BTI.webp",
+   "logo_bg": "#17478b"
+  },
+  {
+   "ticker": "BVT",
+   "name": "The Bidvest Group Limited",
+   "short": "Bidvest",
+   "sector": "Industrials",
+   "domain": "bidvest.com",
+   "ir_url": "https://bidvest.com/investor-relations",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.moneyweb.co.za/mny_sens/the-bidvest-group-limited-report-on-agm-proceedings-granting-and-acceptance-of-long-term-incentive-awards-director-dealings-in-securities-and-notice-in-terms-of-section-455-companies-act-of-2008/"
+    }
+   ],
+   "x": "Bafana|Wits|midfielder|football|soccer|\\bstar\\b",
+   "logo": "assets/business-science/logos/BVT.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "CFR",
+   "name": "Compagnie Financière Richemont SA",
+   "short": "Richemont",
+   "sector": "Luxury Goods",
+   "domain": "richemont.com",
+   "ir_url": "https://www.richemont.com/investors/corporate-calendar/",
+   "year_end": "March",
+   "events": [
+    {
+     "date": "2026-11-13",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": "https://www.richemont.com/investors/results-reports-presentations/",
+     "source": "https://www.richemont.com/news-media/press-releases-news/richemont-posts-strong-results-for-the-six-month-period-ended-30-september-2026-driven-by-sustained-double-digit-sales-growth/"
+    },
+    {
+     "date": "2027-01-14",
+     "type": "Quarterly update",
+     "period": "Q3 FY2027 sales",
+     "webcast_url": null,
+     "source": "https://www.richemont.com/investors/corporate-calendar/"
+    }
+   ],
+   "logo": "assets/business-science/logos/CFR.webp",
+   "logo_bg": "#00446f"
+  },
+  {
+   "ticker": "CLS",
+   "name": "Clicks Group Limited",
+   "short": "Clicks",
+   "sector": "Health & Pharmacy Retail",
+   "domain": "clicksgroup.co.za",
+   "ir_url": "https://www.clicksgroup.co.za/investors/shareholders-diary/",
+   "year_end": "August",
+   "events": [
+    {
+     "date": "2026-10-22",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.clicksgroup.co.za/clicks-group-turnover-exceeds-r50-billion-for-the-first-time-as-retail-footprint-expands/"
+    },
+    {
+     "date": "2027-01-25",
+     "type": "Dividend payment",
+     "period": "FY2026 final",
+     "webcast_url": null,
+     "source": "https://www.clicksgroup.co.za/investors/shareholders-diary/"
+    },
+    {
+     "date": "2027-01-28",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://senspdf.jse.co.za/documents/SENS_20261123_S606880.pdf"
+    },
+    {
+     "date": "2027-04-22",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://clicksgroup.co.za/iar2026/wp-content/uploads/CGL-YE26-Notice-of-AGM.pdf",
+     "note": "'On or about' per shareholders' diary"
+    }
+   ],
+   "q": "\"Clicks Group\" OR \"Clicks pharmacy\" OR \"Clicks stores\"",
+   "re": "Clicks (Group|pharmac|stor|shares|profit|results|sales|CEO|retail|chain|says|reports|posts|plans|opens|expands|to open)|Clicks['’]",
+   "logo": "assets/business-science/logos/CLS.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "CPI",
+   "name": "Capitec Limited",
+   "short": "Capitec",
+   "sector": "Banks",
+   "domain": "capitecbank.co.za",
+   "ir_url": "https://www.capitecbank.co.za/financial-results/2027/",
+   "year_end": "February",
+   "events": [
+    {
+     "date": "2026-09-30",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": "https://www.capitecbank.co.za/investor-relations/financial-results/2027/",
+     "source": "https://www.moneyweb.co.za/mny_sens/capitec-limited-unaudited-condensed-consolidated-financial-results-and-ordinary-cash-dividend-declaration-for-the-6-months-ended-31-august-2026/"
+    }
+   ],
+   "logo": "assets/business-science/logos/CPI.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "DSY",
+   "name": "Discovery Limited",
+   "short": "Discovery",
+   "sector": "Insurance",
+   "domain": "discovery.co.za",
+   "ir_url": "https://www.discovery.co.za/corporate/investor-relations/",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-11-19",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.discovery.co.za/wcm/discoverycoza/assets/investor-relations/2026/discovery-agm-notice.pdf"
+    },
+    {
+     "date": "2026-11-26",
+     "type": "Capital markets day",
+     "period": "2026",
+     "webcast_url": null,
+     "source": "https://www.discovery.co.za/corporate/investor-relations/"
+    },
+    {
+     "date": "2027-03-02",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://quartr.com/companies/discovery-limited_15887",
+     "note": "Per Quartr; not seen on company calendar"
+    }
+   ],
+   "q": "\"Discovery Limited\" OR \"Discovery Health\" OR \"Discovery Bank\" OR \"Discovery Vitality\" OR \"Discovery Insure\" OR \"Adrian Gore\"",
+   "re": "Discovery (Health|Bank|Vitality|Insure|Invest|Life|Limited|Group|Ltd|CEO|shares|results|profit|Medical)|Adrian Gore|Vitality",
+   "x": "Beyond Discovery",
+   "logo": "assets/business-science/logos/DSY.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "FSR",
+   "name": "FirstRand Limited",
+   "short": "FirstRand",
+   "sector": "Banks",
+   "domain": "firstrand.co.za",
+   "ir_url": "https://www.firstrand.co.za/investors/key-investor-dates/",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "type": "Trading update",
+     "period": "H1 FY2027 (voluntary)",
+     "webcast_url": null,
+     "source": "https://senspdf.jse.co.za/documents/SENS_20261203_S607830.pdf"
+    },
+    {
+     "date": "2026-12-04",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://nsx.com.na/report-on-proceedings-at-the-annual-general-meeting-3/"
+    },
+    {
+     "date": "2027-03-04",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://www.firstrand.co.za/investors/key-investor-dates/",
+     "note": "Company key-dates page text is jumbled; 4 March 2027 appears matched to interim results for six months ending 31 Dec 2026"
+    }
+   ],
+   "logo": "assets/business-science/logos/FSR.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "GFI",
+   "name": "Gold Fields Limited",
+   "short": "Gold Fields",
+   "sector": "Basic Resources",
+   "domain": "goldfields.com",
+   "ir_url": "https://www.goldfields.com/sens-announcements.php",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-11-05",
+     "type": "Production report",
+     "period": "Q3 2026 operating update",
+     "webcast_url": null,
+     "source": "https://www.goldfields.com/sens-announcements.php"
+    },
+    {
+     "date": "2027-02-26",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.moneyweb.co.za/tools-and-data/click-a-company/GFI/",
+     "note": "Moneyweb lists as confirmed; other sources cite 25 Feb or 18 Feb 2027"
+    }
+   ],
+   "logo": "assets/business-science/logos/GFI.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "GLN",
+   "name": "Glencore plc",
+   "short": "Glencore",
+   "sector": "Basic Resources",
+   "domain": "glencore.com",
+   "ir_url": "https://www.glencore.com/publications",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-10-29",
+     "type": "Production report",
+     "period": "Q3 2026",
+     "webcast_url": null,
+     "source": "https://www.glencore.com/media-and-insights/news/2026-corporate-calendar"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Capital markets day",
+     "period": "2026 Annual Investor Update",
+     "webcast_url": null,
+     "source": "https://www.glencore.com/publications/latest-presentations-and-events"
+    }
+   ],
+   "logo": "assets/business-science/logos/GLN.webp",
+   "logo_bg": "#1a1e21"
+  },
+  {
+   "ticker": "GRT",
+   "name": "Growthpoint Properties Limited",
+   "short": "Growthpoint",
+   "sector": "Real Estate",
+   "domain": "growthpoint.co.za",
+   "ir_url": "https://growthpoint.co.za/ir_calendar",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-11-24",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://growthpoint.co.za/ir_calendar"
+    },
+    {
+     "date": "2026-11-26",
+     "type": "Trading update",
+     "period": "Q1 FY2027 (3 months to 30 Sep 2026)",
+     "webcast_url": null,
+     "source": "https://rodemedia.co.za/wp-content/uploads/2026/11/GRT-FY27-Three-Month-Update-Final12.pdf"
+    },
+    {
+     "date": "2026-11-26",
+     "type": "Capital markets day",
+     "period": "2026",
+     "webcast_url": null,
+     "source": "https://growthpoint.co.za/ir_calendar"
+    },
+    {
+     "date": "2027-03-10",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://rodemedia.co.za/wp-content/uploads/2026/11/GRT-FY27-Three-Month-Update-Final12.pdf"
+    }
+   ],
+   "logo": "assets/business-science/logos/GRT.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "HAR",
+   "name": "Harmony Gold Mining Company Limited",
+   "short": "Harmony",
+   "sector": "Basic Resources",
+   "domain": "harmony.co.za",
+   "ir_url": "https://www.harmony.co.za/invest/",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-11-09",
+     "type": "Production report",
+     "period": "Q1 FY2027 operational update",
+     "webcast_url": null,
+     "source": "https://www.sec.gov/Archives/edgar/data/1023514/000162828026071932/0001628280-26-071932.txt"
+    },
+    {
+     "date": "2026-11-24",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.harmony.co.za/media/"
+    }
+   ],
+   "q": "\"Harmony Gold\"",
+   "re": "Harmony Gold|Harmony['’]s? (gold|output|results|shares|profit|mine|production|CEO)",
+   "logo": "assets/business-science/logos/HAR.webp",
+   "logo_bg": "#e31f1f"
+  },
+  {
+   "ticker": "IMP",
+   "name": "Impala Platinum Holdings Limited",
+   "short": "Implats",
+   "sector": "Basic Resources",
+   "domain": "implats.co.za",
+   "ir_url": "https://www.implats.co.za/investor-overview.php",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-10-29",
+     "type": "Production report",
+     "period": "Q1 FY2027",
+     "webcast_url": null,
+     "source": "https://www.implats.co.za/sens-announcements.php"
+    },
+    {
+     "date": "2026-10-29",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.implats.co.za/sens-announcements.php"
+    },
+    {
+     "date": "2027-03-04",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://www.implats.co.za/investor-overview.php"
+    },
+    {
+     "date": "2027-04-30",
+     "type": "Production report",
+     "period": "Q3 FY2027",
+     "webcast_url": null,
+     "source": "https://www.implats.co.za/investor-overview.php"
+    }
+   ],
+   "logo": "assets/business-science/logos/IMP.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "INP",
+   "name": "Investec Group (Investec plc / Investec Limited)",
+   "short": "Investec",
+   "sector": "Banks",
+   "domain": "investec.com",
+   "ir_url": "https://www.investec.com/en_int/welcome-to-investec/about-us/investor-relations/financial-information.html",
+   "year_end": "March",
+   "events": [
+    {
+     "date": "2026-09-18",
+     "type": "Trading update",
+     "period": "H1 FY2027 pre-close",
+     "webcast_url": null,
+     "source": "https://www.londonstockexchange.com/en/news/article/INVP/pre-close-trading-statement/17793148"
+    },
+    {
+     "date": "2026-11-19",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": "https://www.investec.com/en_int/welcome-to-investec/about-us/investor-relations/financial-information.html",
+     "source": "https://www.moneyweb.co.za/mny_sens/investec-limited-reviewed-condensed-combined-consolidated-financial-results-for-the-six-months-ended-30-september-2026-and-cash-dividend-declaration/"
+    }
+   ],
+   "x": "Champions Cup|rugby|Leinster|Sharks|cricket|hockey|polo|Lineups|Rugbypass|Confluence|Reports Investec Trading|Investec Trading",
+   "logo": "assets/business-science/logos/INP.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "MRP",
+   "name": "Mr Price Group Limited",
+   "short": "Mr Price",
+   "sector": "Retail",
+   "domain": "mrpricegroup.com",
+   "ir_url": "https://mrpricegroup.com/investor-relations/",
+   "year_end": "March",
+   "events": [
+    {
+     "date": "2026-11-20",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://senspdf.jse.co.za/documents/SENS_20261120_S606961.pdf"
+    }
+   ],
+   "x": "Kildare|Ballina|Irish|Ireland|Galway|Cork|Dublin|Limerick|Mayo|Wexford|Sligo|Kerry|Donegal|westernpeople|wlrfm|Business Post|Waterford|Tipperary|Clare|RTE",
+   "logo": "assets/business-science/logos/MRP.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "MTN",
+   "name": "MTN Group Limited",
+   "short": "MTN",
+   "sector": "Telecommunications",
+   "domain": "mtn.com",
+   "ir_url": "https://www.mtn.com/investors/",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-11-09",
+     "type": "Quarterly update",
+     "period": "Q3 2026",
+     "webcast_url": "https://presentations.corpcam.com/PreRegPage.aspx?id=MTN09112026",
+     "source": "https://www.moneyweb.co.za/mny_sens/mtn-group-limited-quarterly-update-for-the-period-ended-30-september-2026/"
+    }
+   ],
+   "q": "\"MTN Group\" OR \"MTN South Africa\" OR \"MTN Nigeria\" OR \"MTN Ghana\" OR \"MTN Uganda\"",
+   "re": "\\bMTN\\b",
+   "x": "golf|Pro Tee|MTN ?8|Wafa|football|soccer|league|Bafana|final leg",
+   "logo": "assets/business-science/logos/MTN.webp",
+   "logo_bg": "#ffcc00"
+  },
+  {
+   "ticker": "NED",
+   "name": "Nedbank Group Limited",
+   "short": "Nedbank",
+   "sector": "Banks",
+   "domain": "nedbank.co.za",
+   "ir_url": "https://group.nedbank.co.za/explore-investor-relations/results-and-reports.html",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "type": "Trading update",
+     "period": "FY2026 pre-close",
+     "webcast_url": null,
+     "source": "https://www.moneyweb.co.za/mny_sens/nedbank-group-limited-nedbank-group-fy-2026-pre-close-investor-update/"
+    },
+    {
+     "date": "2027-03-02",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://group.nedbank.co.za/content/dam/group/pdf/20_financial-results/2026/nedbank-group-pre-close-calls/20261201-pre-close-call-update-nedbank.pdf",
+     "note": "'On or about'"
+    }
+   ],
+   "logo": "assets/business-science/logos/NED.webp",
+   "logo_bg": "#016241"
+  },
+  {
+   "ticker": "NPH",
+   "name": "Northam Platinum Holdings Limited",
+   "short": "Northam",
+   "sector": "Basic Resources",
+   "domain": "northam.co.za",
+   "ir_url": "https://northam.co.za/investors-and-media/events-calendar",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-10-26",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://northam.co.za/investors-and-media/events-calendar"
+    },
+    {
+     "date": "2027-02-26",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://northam.co.za/investors-and-media/events-calendar"
+    }
+   ],
+   "x": "Western Australia|\\bWA\\b|Avon|Shire",
+   "re": "Northam Platinum|Northam['’]s|Northam (shares|results|output|production|CEO)",
+   "logo": "assets/business-science/logos/NPH.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "NPN",
+   "name": "Naspers Limited",
+   "short": "Naspers",
+   "sector": "Technology",
+   "domain": "naspers.com",
+   "ir_url": "https://www.naspers.com/investors/results-reports-events/latest-financial-results",
+   "year_end": "March",
+   "events": [
+    {
+     "date": "2026-11-19",
+     "type": "Trading update",
+     "period": "H1 FY2027 trading statement",
+     "webcast_url": null,
+     "source": "https://www.moneyweb.co.za/mny_sens/naspers-limited-trading-statement-28/"
+    },
+    {
+     "date": "2026-11-25",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": "https://naspers-and-prosus-fy2027-half-year-results.open-exchange.net/",
+     "source": "https://www.moneyweb.co.za/mny_sens/naspers-limited-interim-results-announcement-for-the-six-months-ended-30-september-2026/"
+    }
+   ],
+   "logo": "assets/business-science/logos/NPN.webp",
+   "logo_bg": "#1a1e21"
+  },
+  {
+   "ticker": "NRP",
+   "name": "NEPI Rockcastle N.V.",
+   "short": "NEPI Rockcastle",
+   "sector": "Real Estate",
+   "domain": "nepirockcastle.com",
+   "ir_url": "https://nepirockcastle.com/investors/financial-calendar/",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-11-18",
+     "type": "Quarterly update",
+     "period": "Q3 2026",
+     "webcast_url": null,
+     "source": "https://nepirockcastle.com/investors/financial-calendar/"
+    },
+    {
+     "date": "2027-02-16",
+     "type": "Annual results",
+     "period": "FY2026 (reviewed)",
+     "webcast_url": null,
+     "source": "https://www.moneyweb.co.za/mny_sens/nepi-rockcastle-nv-financial-reporting-schedule-2/"
+    },
+    {
+     "date": "2027-05-13",
+     "type": "Quarterly update",
+     "period": "Q1 2027",
+     "webcast_url": null,
+     "source": "https://www.moneyweb.co.za/mny_sens/nepi-rockcastle-nv-financial-reporting-schedule-2/"
+    }
+   ],
+   "logo": "assets/business-science/logos/NRP.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "OMU",
+   "name": "Old Mutual Limited",
+   "short": "Old Mutual",
+   "sector": "Insurance",
+   "domain": "oldmutual.com",
+   "ir_url": "https://oldmutual.com/investor-relations",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "type": "Quarterly update",
+     "period": "Q3 2026 voluntary operating update",
+     "webcast_url": null,
+     "source": "https://www.londonstockexchange.com/en/news/article/OMU/q3-2026-voluntary-operating-update-27-11-2026/20f1-b4-08-4c-80-4175bc"
+    }
+   ],
+   "x": "Chymamusique|YoMzansi|lyrics|feat\\.|\\bsong\\b",
+   "logo": "assets/business-science/logos/OMU.webp",
+   "logo_bg": "#32a565"
+  },
+  {
+   "ticker": "OUT",
+   "name": "OUTsurance Group Limited",
+   "short": "OUTsurance",
+   "sector": "Insurance",
+   "domain": "outsurance.co.za",
+   "ir_url": "https://group.outsurance.co.za/results-and-reports/shareholder-calendar/",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-09-10",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://group.outsurance.co.za/globalassets/documents/investor-relations/reports-and-results/2026/ogl-annual-results-sens-2026.pdf"
+    },
+    {
+     "date": "2026-11-24",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://senspdf.jse.co.za/documents/SENS_20261008_S604600.pdf"
+    }
+   ],
+   "logo": "assets/business-science/logos/OUT.webp",
+   "logo_bg": "#79378a"
+  },
+  {
+   "ticker": "PAN",
+   "name": "Pan African Resources PLC",
+   "short": "Pan African",
+   "sector": "Basic Resources",
+   "domain": "panafricanresources.com",
+   "ir_url": "https://www.panafricanresources.com/investors/corporate-calendar/",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-09-16",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.panafricanresources.com/investors/press-releases/"
+    },
+    {
+     "date": "2026-11-19",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.panafricanresources.com/investors/corporate-calendar/"
+    },
+    {
+     "date": "2027-02-17",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://www.panafricanresources.com/investors/corporate-calendar/"
+    }
+   ],
+   "q": "\"Pan African Resources\"",
+   "re": "Pan African Resources",
+   "logo": "assets/business-science/logos/PAN.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "PPH",
+   "name": "Pepkor Holdings Limited",
+   "short": "Pepkor",
+   "sector": "Retail",
+   "domain": "pepkor.co.za",
+   "ir_url": "https://pepkor.co.za/latest-results/",
+   "year_end": "September",
+   "events": [
+    {
+     "date": "2026-11-24",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": "https://pepkor.co.za/latest-results/",
+     "source": "https://pepkor.co.za/wp-content/uploads/Pepkor-FY26-results.pdf"
+    }
+   ],
+   "logo": "assets/business-science/logos/PPH.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "PRX",
+   "name": "Prosus N.V.",
+   "short": "Prosus",
+   "sector": "Technology",
+   "domain": "prosus.com",
+   "ir_url": "https://www.prosus.com/investors/financial-information/results",
+   "year_end": "March",
+   "events": [
+    {
+     "date": "2026-11-25",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": "https://naspers-and-prosus-fy2027-half-year-results.open-exchange.net/",
+     "source": "https://www.prosus.com/investors/financial-information/results"
+    }
+   ],
+   "logo": "assets/business-science/logos/PRX.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "REM",
+   "name": "Remgro Limited",
+   "short": "Remgro",
+   "sector": "Financial Services",
+   "domain": "remgro.com",
+   "ir_url": "https://www.remgro.com/financial-calendar",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.remgro.com/agm-details-notices"
+    }
+   ],
+   "logo": "assets/business-science/logos/REM.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "RNI",
+   "name": "Reinet Investments S.C.A.",
+   "short": "Reinet",
+   "sector": "Financial Services",
+   "domain": "reinet.com",
+   "ir_url": "https://reinet.com/investor-relations/financial-calendar.html",
+   "year_end": "March",
+   "events": [
+    {
+     "date": "2026-10-21",
+     "type": "Quarterly update",
+     "period": "Reinet Fund NAV at 30 Sep 2026",
+     "webcast_url": null,
+     "source": "https://www.reinet.com/press-centre.html"
+    },
+    {
+     "date": "2026-11-18",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://senspdf.jse.co.za/documents/2026/JSE/ISSE/RNIE/RMS30Sep26.pdf"
+    }
+   ],
+   "x": "Graaff",
+   "logo": "assets/business-science/logos/RNI.webp",
+   "logo_bg": "#ffffff"
+  },
+  {
+   "ticker": "SBK",
+   "name": "Standard Bank Group Limited",
+   "short": "Standard Bank",
+   "sector": "Banks",
+   "domain": "standardbank.com",
+   "ir_url": "https://www.standardbank.com/sbg/standard-bank-group/investor-relations/equity-investors/investor-calendar",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "type": "Trading update",
+     "period": "11 months to 30 Nov 2026 (pre-close)",
+     "webcast_url": null,
+     "source": "https://www.moneyweb.co.za/mny_sens/standard-bank-group-limited-voluntary-trading-update-for-the-eleven-months-to-30-november-2026/"
+    },
+    {
+     "date": "2027-03-11",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.standardbank.com/sbg/standard-bank-group/investor-relations/equity-investors/investor-calendar"
+    },
+    {
+     "date": "2027-06-10",
+     "type": "AGM",
+     "period": "2027",
+     "webcast_url": null,
+     "source": "https://www.standardbank.com/sbg/standard-bank-group/investor-relations/equity-investors/investor-calendar"
+    }
+   ],
+   "logo": "assets/business-science/logos/SBK.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "SHP",
+   "name": "Shoprite Holdings Limited",
+   "short": "Shoprite",
+   "sector": "Food Retail",
+   "domain": "shopriteholdings.co.za",
+   "ir_url": "https://www.shopriteholdings.co.za/shareholders-investors.html",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-11-06",
+     "type": "Trading update",
+     "period": "4 months to Oct 2026",
+     "webcast_url": null,
+     "source": "https://www.listcorp.com/jse/shp/shoprite-holdings-limited/news/operational-update-for-the-four-months-ended-october-2026-3433949.html"
+    },
+    {
+     "date": "2026-11-06",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.shopriteholdings.co.za/shareholders-investors/annual-general-meeting.html"
+    },
+    {
+     "date": "2027-02-23",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://www.shopriteholdings.co.za/shareholders-investors.html",
+     "note": "Company diary: results announcement and webcast presentation; dates subject to change"
+    }
+   ],
+   "q": "\"Shoprite\" South Africa",
+   "re": "\\bShoprite\\b",
+   "x": "Wakefern|Long Island|Bethpage|Nassau|Emerson|New Jersey|\\bNJ\\b|Connecticut|Delaware|Maryland|Pennsylvania|New York|News12|Newsday|WDHA",
+   "logo": "assets/business-science/logos/SHP.webp",
+   "logo_bg": "#ee1b22"
+  },
+  {
+   "ticker": "SLM",
+   "name": "Sanlam Limited",
+   "short": "Sanlam",
+   "sector": "Insurance",
+   "domain": "sanlam.com",
+   "ir_url": "https://www.sanlam.com/financial-reporting",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-11-19",
+     "type": "Quarterly update",
+     "period": "9 months to 30 Sep 2026",
+     "webcast_url": null,
+     "source": "https://www.sanlam.com/downloads/results-announcements/2026/2026-nine-month-operational-update.pdf"
+    }
+   ],
+   "logo": "assets/business-science/logos/SLM.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "SOL",
+   "name": "Sasol Limited",
+   "short": "Sasol",
+   "sector": "Chemicals & Energy",
+   "domain": "sasol.com",
+   "ir_url": "https://www.sasol.com/investor-centre/investor-calendar",
+   "year_end": "June",
+   "events": [
+    {
+     "date": "2026-10-21",
+     "type": "Quarterly update",
+     "period": "Q1 FY2027 business performance metrics",
+     "webcast_url": null,
+     "source": "https://www.sasol.com/sites/default/files/2026-10/Business%20Performance%20Metrics%20for%20the%20three%20months%20ended%2030%20September%202026.pdf"
+    },
+    {
+     "date": "2026-11-13",
+     "type": "AGM",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.sasol.com/general-meeting-and-annual-general-meeting"
+    },
+    {
+     "date": "2027-01-21",
+     "type": "Quarterly update",
+     "period": "Q2 FY2027 business performance metrics",
+     "webcast_url": null,
+     "source": "https://www.sasol.com/investor-centre/investor-calendar"
+    },
+    {
+     "date": "2027-02-22",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": null,
+     "source": "https://www.sasol.com/investor-centre/investor-calendar"
+    }
+   ],
+   "logo": "assets/business-science/logos/SOL.webp",
+   "logo_bg": "#183e6a"
+  },
+  {
+   "ticker": "SSW",
+   "name": "Sibanye Stillwater Limited",
+   "short": "Sibanye-Stillwater",
+   "sector": "Basic Resources",
+   "domain": "sibanyestillwater.com",
+   "ir_url": "https://www.sibanyestillwater.com/news-investors/",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-11-05",
+     "type": "Production report",
+     "period": "Q3 2026 operating update",
+     "webcast_url": null,
+     "source": "https://www.listcorp.com/jse/ssw/sibanye-stillwater-limited/news/operating-update-quarter-ended-30-september-2026-3433444.html"
+    },
+    {
+     "date": "2027-02-25",
+     "type": "Annual results",
+     "period": "FY2026",
+     "webcast_url": null,
+     "source": "https://www.sibanyestillwater.com/news-investors/events/"
+    },
+    {
+     "date": "2027-05-07",
+     "type": "Production report",
+     "period": "Q1 2027 operating update",
+     "webcast_url": null,
+     "source": "https://www.sibanyestillwater.com/news-investors/events/"
+    }
+   ],
+   "logo": "assets/business-science/logos/SSW.webp",
+   "logo_bg": "#f0f3fb"
+  },
+  {
+   "ticker": "VAL",
+   "name": "Valterra Platinum Limited",
+   "short": "Valterra",
+   "sector": "Basic Resources",
+   "domain": "valterraplatinum.com",
+   "ir_url": "https://www.valterraplatinum.com/investor-centre/investor-calendar/",
+   "year_end": "December",
+   "events": [
+    {
+     "date": "2026-10-23",
+     "type": "Production report",
+     "period": "Q3 2026",
+     "webcast_url": null,
+     "source": "https://www.valterraplatinum.com/media_centre/valterra-platinum-limited-production-report-for-the-third-quarter-ending-30-september-2026/"
+    }
+   ]
+  },
+  {
+   "ticker": "VOD",
+   "name": "Vodacom Group Limited",
+   "short": "Vodacom",
+   "sector": "Telecommunications",
+   "domain": "vodacom.com",
+   "ir_url": "https://www.vodacom.com/interim-results.php",
+   "year_end": "March",
+   "events": [
+    {
+     "date": "2026-10-28",
+     "type": "Trading update",
+     "period": "H1 FY2027 trading statement",
+     "webcast_url": null,
+     "source": "https://www.vodacom.com/share-price-and-sens.php"
+    },
+    {
+     "date": "2026-11-10",
+     "type": "Interim results",
+     "period": "H1 FY2027",
+     "webcast_url": "https://www.vodacom.com/interim-results.php",
+     "source": "https://vodacom.com/pdf/sens/2026/vodacom-group-interim-results-and-cash-dividend-distribution-for-the-six-months-ended-30-september-2026.pdf"
+    }
+   ],
+   "x": "Bulls|Ackermann|Pirates|rugby|Montpellier|\\bURC\\b|football|soccer|Banyana",
+   "logo": "assets/business-science/logos/VOD.webp",
+   "logo_bg": "#e60000"
+  }
+ ]
+}
