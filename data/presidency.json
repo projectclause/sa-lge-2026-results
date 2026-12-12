@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p142",
+      "d": "2026-12-09",
+      "t": "2026-12-09T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Hill-Lewis eyes presidency as he predicts early election face-off with Ramaphosa by 2027",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZk1aUVl0aG1QYjE4MGNLaWFXdlk4blBrRWlpeTN0b2tjSWdadmY1b2Z5SW9kR3J1NU85M3AyanVPc1pPeS1PUWNwemFodEk4dWI1OWpFNFcxY2ZDbjAxU2pzY0toc1B2V0c3VWNyOGw4enB5SFRqdWxzczBPYmFVTk5NSjZhcl9CakNQV0w2cWdBSU9zSWtCT0s0eTNjbjFjWlYyWWdvdWJyWFJ5MUJ3UV94cDdkcy1SWFBjeXBsMnBGTE1iYW1vc1FQN2Q?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p141",
       "d": "2026-12-10",
       "t": "2026-12-10T08:00:00Z",
@@ -1837,6 +1851,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "hill-lewis-early-election",
+      "cat": "GNU",
+      "h": "Hill-Lewis eyes the presidency and predicts an early election against Ramaphosa",
+      "dek": "DA leader Geordin Hill-Lewis has set his sights on the presidency and predicts an early election face-off with President Cyril Ramaphosa by 2027, IOL reports.",
+      "brief": [
+        "IOL reports that DA leader Geordin Hill-Lewis is eyeing the presidency.",
+        "According to IOL, Hill-Lewis predicts an early election contest with President Cyril Ramaphosa by 2027."
+      ],
+      "auto": true,
+      "r": [
+        "p142"
+      ]
+    },
     {
       "id": "ancestors-home",
       "cat": "Heritage",
