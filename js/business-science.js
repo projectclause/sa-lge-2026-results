@@ -83,9 +83,10 @@
         return `<em class="bscr-px"><span>R${Number(p.price).toLocaleString("en-ZA", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span><small class="${up ? "up" : "dn"}">${up ? "▲" : "▼"} ${Math.abs(p.change_pct || 0).toFixed(1)}%</small></em>`; };
       const rows = C.map((c) => ({ c, n: cnt[c.ticker] || {}, x: CEO[c.ticker] }))
         .sort((a, b) => ((b.n.ceo || 0) + (b.n.co || 0)) - ((a.n.ceo || 0) + (a.n.co || 0)));
-      $("#bs-cr").innerHTML = rows.map(({ c, n, x }) => `<button class="bscr" data-t="${esc(c.ticker)}" title="${esc(c.name)}${x ? ` · ${esc(x.name)}, ${esc(x.title || "CEO")}: ${n.ceo || 0} news reports in the last 30 days` : ""}"><span class="bscr-top">Share price &amp; CEO reports</span>
+      // eight cards, as on the home page's Office & Mayor Reports row; on desktop a › after them opens the full list
+      $("#bs-cr").innerHTML = rows.slice(0, 8).map(({ c, n, x }) => `<button class="bscr" data-t="${esc(c.ticker)}" title="${esc(c.name)}${x ? ` · ${esc(x.name)}, ${esc(x.title || "CEO")}: ${n.ceo || 0} news reports in the last 30 days` : ""}"><span class="bscr-top">Share price &amp; CEO reports</span>
         <span class="bscr-row">${logo(c)}<b>${esc(c.ticker)}</b>${price(c.ticker)}</span>
-        <span class="bscr-row">${face(x)}<b>${esc(x ? x.surname.replace(/^./, (m) => m.toUpperCase()) : "CEO")}</b><em class="bscr-n">${x && n.ceo != null ? n.ceo : "–"}</em></span></button>`).join("");
+        <span class="bscr-row">${face(x)}<b>${esc(x ? x.surname.replace(/^./, (m) => m.toUpperCase()) : "CEO")}</b><em class="bscr-n">${x && n.ceo != null ? n.ceo : "–"}</em></span></button>`).join("") + `<a class="bscr-more" href="#explore" aria-label="All 40 companies">›</a>`;
     }
 
     function drawNow() {
