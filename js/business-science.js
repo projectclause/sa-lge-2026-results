@@ -1,0 +1,152 @@
+// Business Science: JSE Top 40 (business-science.html).
+// Reads data/jse-top40.json (the companies, their investor-relations pages and the results dates we have sourced)
+// and data/jse-news.json (the latest news about each company, refreshed hourly by tools/jse-news.rb).
+// Followed companies are kept in this browser only (localStorage "bs-follow").
+(function () {
+  const root = document.getElementById("bs");
+  if (!root) return;
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Johannesburg" }).format(new Date()); // YYYY-MM-DD in SAST
+  const dnum = (d) => Math.round((Date.parse(d + "T00:00:00Z") - Date.parse(today + "T00:00:00Z")) / 864e5);
+  const dayName = (d) => { const n = dnum(d); return n === 0 ? "Today" : n === 1 ? "Tomorrow" : n === -1 ? "Yesterday" : MON[+d.slice(5, 7) - 1]; };
+  const whenTxt = (d) => { const n = dnum(d); return n === 0 ? "Today" : n === 1 ? "Tomorrow" : n > 1 && n < 7 ? `in ${n} days` : n < 0 && n > -7 ? `${-n} day${n === -1 ? "" : "s"} ago` : `${+d.slice(8)} ${MON[+d.slice(5, 7) - 1]}`; };
+  const ago = (t) => { const m = Math.max(1, Math.round((Date.now() - Date.parse(t)) / 6e4)); return m < 60 ? `${m}m` : m < 1440 ? `${Math.round(m / 60)}h` : `${Math.round(m / 1440)}d`; };
+
+  let follow = []; try { follow = JSON.parse(localStorage.getItem("bs-follow") || "[]"); } catch (e) { /* private mode */ }
+  const saveFollow = () => { try { localStorage.setItem("bs-follow", JSON.stringify(follow)); } catch (e) { /* ignore */ } };
+  const isF = (t) => follow.includes(t);
+
+  // a steady colour per company for its monogram
+  const hue = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
+  const mono = (c) => (c.mono || c.short.replace(/[^A-Za-z0-9 ]/g, "").split(/\s+/).map((w) => w[0]).join("").slice(0, 3) || c.ticker).toUpperCase();
+  const logo = (c) => `<span class="bs-logo" style="--lc:hsl(${hue(c.ticker)} 45% 32%)">${esc(mono(c))}${c.domain ? `<img alt="" loading="lazy" src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(c.domain)}&sz=128" onload="if(this.naturalWidth>=64)this.classList.add('ok')">` : ""}</span>`;
+  const ICON = { News: '<path d="M5 4h11a2 2 0 0 1 2 2v13H7a2 2 0 0 1-2-2zM18 9h1.5a1.5 1.5 0 0 1 1.5 1.5V17a2 2 0 0 1-2 2M8 8h7M8 12h7M8 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+    Results: '<path d="M5 20V10M12 20V4M19 20v-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
+    Event: '<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' };
+  const ic = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k] || ICON.News}</svg>`;
+
+  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} }))])
+    .then(([top, news]) => render(top, news))
+    .catch(() => { root.innerHTML = '<p class="bs-note">The JSE Top 40 could not be loaded. Please refresh the page.</p>'; });
+
+  function render(top, news) {
+    const C = top.companies;
+    const BY = Object.fromEntries(C.map((c) => [c.ticker, c]));
+    const events = C.flatMap((c) => (c.events || []).map((e) => ({ ...e, c }))).sort((a, b) => a.date.localeCompare(b.date));
+    const items = C.flatMap((c) => ((news.companies || {})[c.ticker] || []).map((n) => ({ ...n, c }))).sort((a, b) => String(b.t).localeCompare(String(a.t)));
+    const st = { scope: "all", kind: "All", all: false, day: null, q: "" };
+
+    root.innerHTML = `
+      <div class="bs-pad bs-top"><div><p class="bs-kicker">Business Science</p><h1>JSE Top 40</h1>
+        <p class="bs-sub">Results dates, company news and investor-relations links for the 40 biggest companies on the JSE.</p></div>
+        <button class="bs-bell" type="button" aria-label="Followed companies reporting in the next 7 days"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>
+      <h2 class="bs-h bs-pad" id="bs-now-h"></h2><p class="bs-hs bs-pad" id="bs-now-s"></p><div class="bs-row" id="bs-now"></div>
+      <div class="bs-hrow bs-pad"><div><h2 class="bs-h" id="bs-cal-h">Calendar</h2><p class="bs-hs" id="bs-cal-s"></p></div></div>
+      <div class="bs-chips" id="bs-scope"><button class="bs-chip" data-s="all">All Top 40</button><button class="bs-chip" data-s="follow">Following</button></div>
+      <div class="bs-cal" id="bs-cal" style="margin-top:10px"></div><div class="bs-evlist" id="bs-evlist" hidden></div>
+      <div class="bs-hrow bs-pad"><div><h2 class="bs-h">Latest activities</h2><p class="bs-hs" id="bs-act-s"></p></div><button class="bs-more" type="button" id="bs-all">See all ›</button></div>
+      <div class="bs-chips" id="bs-kinds"></div><div class="bs-list" id="bs-act"></div>
+      <h2 class="bs-h bs-pad" id="explore">Explore</h2><p class="bs-hs bs-pad">Every company in the index. Tap one for its results dates, news and investor-relations page; follow it to see it first.</p>
+      <label class="bs-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="bs-q" placeholder="Search company, ticker or sector" aria-label="Search the JSE Top 40"></label>
+      <div class="bs-grid" id="bs-grid"></div>
+      <p class="bs-note">Index: ${esc(top.review || "FTSE/JSE Top 40")}${top.review_source ? ` (<a href="${esc(top.review_source)}" target="_blank" rel="noopener">source</a>)` : ""}. Dates come from each company's own financial calendar or announcements and can move; check the company's investor-relations page before relying on one. News is gathered from Google News every hour${news.updated ? `, last at ${esc(new Date(news.updated).toLocaleString("en-ZA", { timeZone: "Africa/Johannesburg", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }))}` : ""}. Not investment advice.</p>
+      <div class="bs-sheet" id="bs-sheet" hidden><div role="dialog" aria-modal="true" aria-labelledby="bs-sh-n"></div></div>`;
+
+    const $ = (s) => root.querySelector(s);
+    const scoped = (list) => (st.scope === "follow" ? list.filter((x) => isF(x.c.ticker)) : list);
+
+    function drawNow() {
+      const up = scoped(events).filter((e) => dnum(e.date) >= 0);
+      const past = scoped(events).filter((e) => dnum(e.date) < 0 && dnum(e.date) > -15).reverse();
+      const live = up.some((e) => dnum(e.date) === 0);
+      const list = (up.length ? up : past).filter((e, i, a) => a.findIndex((x) => x.c.ticker === e.c.ticker) === i).slice(0, 14);
+      $("#bs-now-h").textContent = live ? "Reporting today" : up.length ? "Reporting next" : "Reported recently";
+      $("#bs-now-s").textContent = st.scope === "follow" ? "Followed companies" : "Results, updates and meetings across the Top 40";
+      $("#bs-now").innerHTML = list.length ? list.map((e) => { const n = dnum(e.date);
+        return `<button class="bs-st ${n === 0 ? "live" : n > 0 && n < 7 ? "soon" : ""}" data-t="${esc(e.c.ticker)}" title="${esc(e.c.name + ": " + e.type)}"><span class="ring"><span>${logo(e.c)}</span></span><b>${esc(e.c.short)}</b><small>${esc(whenTxt(e.date))}</small></button>`; }).join("")
+        : `<p class="bs-empty bs-pad">${st.scope === "follow" ? "Follow companies below to see their dates here." : "No dates in the next few weeks."}</p>`;
+    }
+
+    function drawCal() {
+      const up = scoped(events).filter((e) => dnum(e.date) >= 0);
+      const days = [...new Set([today, ...up.map((e) => e.date)])].slice(0, 30);
+      $("#bs-cal-s").textContent = st.scope === "follow" ? "Followed companies" : "All Top 40 companies";
+      $("#bs-cal").innerHTML = days.map((d) => { const ev = up.filter((e) => e.date === d); const cos = [...new Map(ev.map((e) => [e.c.ticker, e.c])).values()];
+        return `<button class="bs-day${d === today ? " today" : ""}" data-d="${d}" aria-pressed="${st.day === d}"><span class="d"><b>${+d.slice(8)}</b><span>${esc(dayName(d))}</span></span>
+          <span class="ev${cos.length ? "" : " none"}">${cos.length ? cos.slice(0, 3).map(logo).join("") + (cos.length === 1 ? `<em>${esc(cos[0].short)}</em>` : `<em>${cos.length > 3 ? "+" + (cos.length - 3) : ""}</em>`) : "No events"}</span></button>`; }).join("");
+      const box = $("#bs-evlist");
+      const ev = st.day ? up.filter((e) => e.date === st.day) : [];
+      box.hidden = !ev.length;
+      box.innerHTML = ev.map((e) => evRow(e)).join("");
+    }
+    // in the company sheet (own = true) the row leads with the event, not the company's name again
+    const evRow = (e, own) => `<div class="bs-it"><span class="ic">${logo(e.c)}<i>${ic("Event")}</i></span><a class="tx" href="${esc(e.webcast_url || e.source || e.c.ir_url || "#")}" target="_blank" rel="noopener"><b>${esc(own ? e.type : e.c.short)}<small>${esc(whenTxt(e.date))}</small></b><p>${own ? "" : `<span class="k">${esc(e.type)}</span>`}${[own ? "" : " ", e.period, e.webcast_url ? "Webcast" : "", e.note].filter((x) => x && x.trim()).map(esc).join(" • ").replace(/^/, own ? "" : " • ")}</p></a></div>`;
+
+    const KINDS = ["All", "Results", "Trading statement", "Dividend", "Deal", "Leadership", "Regulation"];
+    $("#bs-kinds").innerHTML = KINDS.map((k) => `<button class="bs-chip" data-k="${k}">${k}</button>`).join("");
+    const newsRow = (n) => `<div class="bs-it"><span class="ic">${logo(n.c)}<i>${ic(n.k === "Results" ? "Results" : "News")}</i></span><a class="tx" href="${esc(n.url)}" target="_blank" rel="noopener"><b>${esc(n.c.short)}<small class="${Date.now() - Date.parse(n.t) < 12 * 36e5 ? "new" : ""}">${ago(n.t)}</small></b><p><span class="k">${esc(n.k === "News" ? n.src : n.k)}</span> • ${esc(n.h)}${n.k === "News" ? "" : ` <span>(${esc(n.src)})</span>`}</p></a></div>`;
+    function drawAct() {
+      let list = scoped(items);
+      if (st.kind !== "All") list = list.filter((n) => n.k === st.kind);
+      $("#bs-act-s").textContent = st.scope === "follow" ? "Followed companies" : "All Top 40 companies";
+      $("#bs-act").innerHTML = list.length ? list.slice(0, st.all ? 120 : 10).map(newsRow).join("") : `<p class="bs-empty">${st.scope === "follow" && !follow.length ? "Follow companies below to see their news here." : "Nothing in the last two weeks."}</p>`;
+      $("#bs-all").hidden = list.length <= 10;
+      $("#bs-all").textContent = st.all ? "Show less ‹" : "See all ›";
+      root.querySelectorAll("#bs-kinds .bs-chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.k === st.kind));
+    }
+
+    function drawGrid() {
+      const q = st.q.trim().toLowerCase();
+      const list = C.filter((c) => !q || [c.name, c.short, c.ticker, c.sector].join(" ").toLowerCase().includes(q))
+        .sort((a, b) => (isF(b.ticker) - isF(a.ticker)) || a.short.localeCompare(b.short));
+      $("#bs-grid").innerHTML = list.map((c) => `<button class="bs-co" data-t="${esc(c.ticker)}">${logo(c)}<span><b>${esc(c.short)}</b><small>${isF(c.ticker) ? '<span class="star">★</span> ' : ""}${esc(c.ticker)} · ${esc(c.sector || "")}</small></span></button>`).join("") || '<p class="bs-empty">No company matches.</p>';
+    }
+
+    function drawBell() {
+      const n = events.filter((e) => isF(e.c.ticker) && dnum(e.date) >= 0 && dnum(e.date) < 7).length;
+      const b = $(".bs-bell"); if (n) b.dataset.n = n; else delete b.dataset.n;
+    }
+
+    function openCo(t) {
+      const c = BY[t]; if (!c) return;
+      const ev = (c.events || []).slice().sort((a, b) => a.date.localeCompare(b.date));
+      const nw = ((news.companies || {})[t] || []).map((n) => ({ ...n, c }));
+      const sh = $("#bs-sheet");
+      sh.firstElementChild.innerHTML = `<div class="bs-sh-top">${logo(c)}<div><h2 id="bs-sh-n">${esc(c.name)}</h2><p>JSE: ${esc(c.ticker)}${c.sector ? " · " + esc(c.sector) : ""}</p></div><button class="bs-sh-x" type="button" aria-label="Close">×</button></div>
+        <div class="bs-sh-act"><button class="bs-btn${isF(t) ? " on" : ""}" data-f="${esc(t)}">${isF(t) ? "★ Following" : "☆ Follow"}</button>${c.ir_url ? `<a class="bs-btn" href="${esc(c.ir_url)}" target="_blank" rel="noopener">Investor relations ↗</a>` : ""}${c.domain ? `<a class="bs-btn" href="https://${esc(c.domain)}" target="_blank" rel="noopener">${esc(c.domain)} ↗</a>` : ""}</div>
+        <div class="bs-facts">${c.year_end ? `<div><small>Financial year ends</small><b>${esc(c.year_end)}</b></div>` : ""}${ev.find((e) => dnum(e.date) >= 0) ? `<div><small>Next date</small><b>${esc(whenTxt(ev.find((e) => dnum(e.date) >= 0).date))}</b></div>` : ""}</div>
+        <h3>Results and events</h3><div class="bs-list">${ev.length ? ev.map((e) => evRow({ ...e, c }, true)).join("") : '<p class="bs-empty">No dates sourced yet. See the investor-relations page.</p>'}</div>
+        <h3>Latest news</h3><div class="bs-list">${nw.length ? nw.map(newsRow).join("") : '<p class="bs-empty">Nothing in the last two weeks.</p>'}</div>`;
+      sh.hidden = false; document.documentElement.style.overflow = "hidden";
+      sh.querySelector(".bs-sh-x").focus();
+      history.replaceState(null, "", "#" + t);
+    }
+    function closeCo() { $("#bs-sheet").hidden = true; document.documentElement.style.overflow = ""; history.replaceState(null, "", location.pathname + location.search); }
+
+    function drawAll() {
+      root.querySelectorAll("#bs-scope .bs-chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.s === st.scope));
+      drawNow(); drawCal(); drawAct(); drawGrid(); drawBell();
+    }
+
+    root.addEventListener("click", (ev) => {
+      const el = ev.target.closest("button, .bs-sheet");
+      if (!el) return;
+      if (el.id === "bs-sheet") { if (ev.target === el) closeCo(); return; }
+      if (el.classList.contains("bs-sh-x")) return closeCo();
+      if (el.dataset.f) { const t = el.dataset.f; follow = isF(t) ? follow.filter((x) => x !== t) : [...follow, t]; saveFollow(); drawAll(); openCo(t); return; }
+      if (el.dataset.t) return openCo(el.dataset.t);
+      if (el.dataset.s) { st.scope = el.dataset.s; st.day = null; return drawAll(); }
+      if (el.dataset.k) { st.kind = el.dataset.k; return drawAct(); }
+      if (el.dataset.d) { st.day = st.day === el.dataset.d ? null : el.dataset.d; return drawCal(); }
+      if (el.id === "bs-all") { st.all = !st.all; return drawAct(); }
+      if (el.classList.contains("bs-bell")) { st.scope = follow.length ? "follow" : "all"; drawAll(); $("#bs-cal-h").scrollIntoView({ behavior: "smooth", block: "start" }); }
+    });
+    $("#bs-q").addEventListener("input", (e) => { st.q = e.target.value; drawGrid(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#bs-sheet").hidden) closeCo(); });
+
+    drawAll();
+    const h = decodeURIComponent(location.hash.slice(1)).toUpperCase();
+    if (BY[h]) openCo(h);
+  }
+})();
