@@ -94,35 +94,37 @@
     // every board member; each shows the stories of the last 30 days naming them with the company, refreshed hourly.
     const TRK = (trk && trk.trackers) || {};
     const TRKN = (trkNews && trkNews.trackers) || {};
-    const tst = { tk: Object.keys(TRK)[0], who: "", all: false };
+    const tst = { tk: Object.keys(TRK)[0], sel: 0, all: false };
     const ago = (t) => { const d = Math.round((Date.now() - Date.parse(t)) / 864e5); return d <= 0 ? "today" : d === 1 ? "yesterday" : fmtShort(t.slice(0, 10)); };
+    // the company tracker, drawn like the home page's story card: "Important people at Shoprite" rings, then the picked one
+    const SHORT = { "Chief Executive Officer": "CEO", "Chief Financial Officer": "CFO", "Independent Chairman": "Chairman", "Non-executive Director": "Non-executive", "Alternate Non-executive Director": "Alternate", "Independent Non-executive Director": "Independent" };
+    const sinceTxt = (t) => { const m = Math.max(1, Math.round((Date.now() - Date.parse(t)) / 6e4)); return m < 60 ? `${m}m ago` : m < 1440 ? `${Math.round(m / 60)}h ago` : m < 2880 ? "Yesterday" : `${Math.round(m / 1440)} days ago`; };
     function drawTrk() {
       const el = $("#bs-trk"); const T = TRK[tst.tk]; const c = BY[tst.tk];
       if (!T || !c) { el.hidden = true; return; }
       const N = TRKN[tst.tk] || { company: {}, people: {} };
-      const P = T.people || [];
-      const cur = P.find((p) => p.name === tst.who);
-      const sel = cur ? (N.people || {})[cur.name] || {} : N.company || {};
-      const total = (N.company || {}).n || 0;
-      const tabs = `<button class="trk-tab${cur ? "" : " on"}" data-who="" aria-pressed="${!cur}">${logo(c)}<span>${esc(T.company || c.short)}</span></button>` +
-        P.map((p) => `<button class="trk-tab${cur === p ? " on" : ""}" data-who="${esc(p.name)}" aria-pressed="${cur === p}"><img alt="" loading="lazy" src="${esc(p.img)}"><span>${esc(p.name)}</span></button>`).join("");
-      const head = cur
-        ? `<div class="trk-who"><img alt="" src="${esc(cur.img)}"><div><b>${esc(cur.name)}</b><span>${esc(cur.role)} · ${esc(T.company || c.short)}</span><small>${esc(cur.detail || "")}</small></div></div>`
-        : `<div class="trk-who">${logo(c)}<div><b>${esc(c.name)}</b><span>${esc(c.sector || "")} · JSE: ${esc(c.ticker)}</span><small>${P.length} directors on the board</small></div></div>`;
-      const its = sel.items || [];
-      const shown = tst.all ? its : its.slice(0, 5);
-      const list = its.length ? shown.map((x) => `<a class="trk-it" href="${esc(x.url)}" target="_blank" rel="noopener"><small>${esc(x.src)} · ${esc(ago(x.t))}</small><b>${esc(x.h)}</b></a>`).join("")
-        : `<p class="bs-empty">No stories in the last 30 days name ${esc(cur ? cur.name : c.short)}${cur ? " with " + esc(T.company || c.short) : ""}.</p>`;
-      const more = its.length > 5 ? `<button class="trk-all" type="button">${tst.all ? "Show fewer" : (its.length >= (sel.n || 0) ? `Show all ${its.length}` : `Show the latest ${its.length}`)}</button>` : "";
-      el.innerHTML = `<div class="bs-pad trk-hd"><p class="bs-kicker">Company tracker</p><h2 class="bs-h">${esc(T.company || c.short)} Tracker</h2>
-          <p class="bs-hs">${esc(T.company || c.short)} and its board · ${total} report${total === 1 ? "" : "s"} in the last 30 days${trkNews && trkNews.updated ? " · updated " + esc(new Date(trkNews.updated).toLocaleTimeString("en-ZA", { hour: "2-digit", minute: "2-digit" })) : ""}</p></div>
-        <nav class="trk-tabs" aria-label="${esc(T.company || c.short)} and its directors">${tabs}</nav>
-        <div class="bs-pad trk-body">${head}<p class="trk-n"><b>${sel.n || 0}</b> report${sel.n === 1 ? "" : "s"} in the last 30 days${cur ? " naming " + esc(cur.name.split(" ")[0]) + " with " + esc(T.company || c.short) : ""}</p>${list}${more}
-          <p class="bs-more-l">Board from <a href="${esc(T.source)}" target="_blank" rel="noopener">${esc(host(T.source))} ↗</a> · stories from Google News · <button class="trk-co" data-t="${esc(c.ticker)}">${esc(c.short)} company page ›</button></p></div>`;
-      const on = el.querySelector(".trk-tab.on"); if (on && cur) on.scrollIntoView({ block: "nearest", inline: "center" });
+      const co = T.company || c.short;
+      const ppl = [{ co: true, name: c.name, sur: co, role: "Company", n: (N.company || {}).n || 0, items: (N.company || {}).items || [] }]
+        .concat((T.people || []).map((p) => { const x = (N.people || {})[p.name] || {}; return { ...p, sur: p.name.split(" ").slice(1).join(" "), short: SHORT[p.role] || p.role, n: x.n || 0, items: x.items || [] }; }));
+      // two people with one surname (Christo and Jacob Wiese): add the first initial
+      ppl.forEach((q) => { if (!q.co && ppl.filter((r) => !r.co && r.sur === q.sur).length > 1) q.sur = q.name[0] + ". " + q.sur; });
+      const max = Math.max(1, ...ppl.map((p) => p.n));
+      const i = Math.min(tst.sel || 0, ppl.length - 1), p = ppl[i];
+      const ring = (q, cnt) => `<span class="trk-ring${q.co ? " co" : ""}" style="--p:${Math.round(q.n / max * 100)}%">${q.co ? logo(c) : `<img alt="" loading="lazy" src="${esc(q.img)}">`}${cnt ? `<span class="n">${q.n}</span>` : ""}</span>`;
+      const newest = ppl.flatMap((q) => q.items).map((x) => x.t).filter(Boolean).sort().pop();
+      const its = p.items, shown = tst.all ? its : its.slice(0, 2);
+      const list = its.length ? shown.map((x) => `<a class="trk-r" href="${esc(x.url)}" target="_blank" rel="noopener"><span>${esc(x.src)} · ${esc(ago(x.t))}</span>${esc(x.h)}</a>`).join("")
+        : `<p class="trk-empty">No stories in the last 30 days name ${esc(p.co ? co : p.name)}${p.co ? "" : " with " + esc(co)}.</p>`;
+      const more = its.length > 2 ? `<button class="trk-all" type="button"><span class="sar">${tst.all ? "Show fewer" : `See all ${its.length} reports`} <i aria-hidden="true">${tst.all ? "↑" : "→"}</i></span></button>` : "";
+      el.innerHTML = `<article class="trk-card">
+        <div class="trk-chead"><b>${esc(co)} tracker</b>${newest ? `<span class="${Date.now() - Date.parse(newest) < 864e5 ? "fresh" : ""}">${esc(sinceTxt(newest))}</span>` : ""}</div>
+        <div class="trk-pad"><p class="trk-lbl">Important people at ${esc(co)}</p>
+          <div class="trk-players">${ppl.map((q, k) => `<button class="trk-pl" type="button" data-p="${k}" aria-pressed="${k === i}">${ring(q, true)}<b>${esc(q.sur)}</b><small>${esc(q.co ? "JSE: " + c.ticker : q.short)}</small></button>`).join("")}</div>
+          <div class="trk-pick"><div class="trk-who">${ring(p)}<div><b>${esc(p.co ? c.name : p.name)}</b><small>${esc(p.co ? (c.sector || "") : p.role)} · ${p.n} report${p.n === 1 ? "" : "s"}</small></div></div>${list}${more}</div></div>
+        <p class="trk-foot">Board from <a href="${esc(T.source)}" target="_blank" rel="noopener">${esc(host(T.source))} ↗</a> · 30 days of Google News · <button class="trk-co" type="button" data-t="${esc(c.ticker)}">${esc(c.short)} company page ›</button></p></article>`;
     }
     $("#bs-trk").addEventListener("click", (e) => { if (e.target.closest(".trk-all")) { e.stopPropagation(); tst.all = !tst.all; drawTrk(); return; }
-      const b = e.target.closest(".trk-tab"); if (!b) return; e.stopPropagation(); tst.who = b.dataset.who; tst.all = false; drawTrk(); });
+      const b = e.target.closest(".trk-pl"); if (!b) return; e.stopPropagation(); tst.sel = +b.dataset.p; tst.all = false; drawTrk(); });
 
     function drawNow() {
       const up = scoped(events).filter((e) => dnum(e.date) >= 0);
