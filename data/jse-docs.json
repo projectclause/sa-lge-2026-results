@@ -403,7 +403,13 @@
      ]
     }
    ],
-   "reports": [],
+   "reports": [
+    {
+     "kind": "Annual report",
+     "year": "2025",
+     "url": "https://www.ab-inbev.com/investors/annual-and-half-year-reports"
+    }
+   ],
    "sens": [
     {
      "date": "2026-12-08",
@@ -1369,6 +1375,12 @@
      "title": "Availability of Integrated Annual Report, Notice of Annual General Meeting and Retirement of a Director (listed on Discovery's hosted SENS feed)",
      "url": "https://irhosted.profiledata.co.za/ir_feeds3/sens/sens.aspx?id=YwI%2FRD9sK4EKzsjLzPERQQ%3D%3D",
      "source": "company"
+    },
+    {
+     "date": "2026-09-03",
+     "title": "Annual Results for the year ended 30 June 2026 and Cash Dividend Declaration",
+     "url": "https://www.sharenet.co.za/v3/sens_display.php?seq=18&tdate=20260903080000",
+     "source": "republisher"
     }
    ]
   },
@@ -1551,6 +1563,12 @@
      "date": "2026-12-02",
      "title": "Improved non-binding, indicative and conditional proposal to acquire Northern Star Resources Ltd and cautionary announcement",
      "url": "https://www.moneyweb.co.za/mny_sens/gold-fields-limited-improved-non-binding-indicative-and-conditional-proposal-to-acquire-northern-star-resources-ltd-northern-star-and-cautionary-announcement/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-05",
+     "title": "Operational update for the quarter ended 30 September 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/gold-fields-limited-operational-update-for-the-quarter-ended-30-september-2026/",
      "source": "republisher"
     }
    ]
@@ -1762,6 +1780,12 @@
      "source": "republisher"
     },
     {
+     "date": "2026-11-26",
+     "title": "Investor update for the three months ended 30 September 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/growthpoint-properties-limited-investor-update-for-the-three-months-ended-30-september-2026/",
+     "source": "republisher"
+    },
+    {
      "date": "2026-09-09",
      "title": "Group audited annual results and cash dividend declaration for the year ended 30 June 2026",
      "url": "https://www.sharenet.co.za/v3/sens_display.php?scode=GRT&seq=1&tdate=20260909070500",
@@ -1866,6 +1890,12 @@
      "title": "Harmony reports a loss-of-life incident at its Moab Khotsong mine",
      "url": "https://www.harmony.co.za/media/",
      "source": "company"
+    },
+    {
+     "date": "2026-11-09",
+     "title": "Operational update for the three months ended 30 September 2026 (Q1FY27)",
+     "url": "https://sharedata.co.za/sens.asp?id=565782",
+     "source": "republisher"
     }
    ]
   },
@@ -2826,6 +2856,12 @@
      "source": "republisher"
     },
     {
+     "date": "2026-11-30",
+     "title": "Old Mutual Voluntary Operating Update for the period ended 30 September 2026",
+     "url": "https://www.listcorp.com/jse/omu/old-mutual-limited/news/old-mutual-voluntary-operating-update-for-the-period-ended-30-september-2026-3445212.html",
+     "source": "republisher"
+    },
+    {
      "date": "2026-09-08",
      "title": "Unaudited interim results and interim dividend declaration for the six months ended 30 June 2026",
      "url": "https://www.moneyweb.co.za/mny_sens/old-mutual-limited-unaudited-interim-results-and-interim-dividend-declaration-for-the-six-months-ended-30-june-2026/",
@@ -3029,6 +3065,12 @@
      "title": "PAR Funding Company - Interest payment notification",
      "url": "https://www.panafricanresources.com/investors/sens-rns-releases/",
      "source": "company"
+    },
+    {
+     "date": "2026-09-16",
+     "title": "Summarised audited results for the year ended June 2026",
+     "url": "https://www.londonstockexchange.com/en/news/article/PAF/summarised-audited-results-for-the-year-ended-30-june-2026/5325-d9-36-b5-09-4c5fb9",
+     "source": "republisher"
     }
    ]
   },
@@ -3134,6 +3176,1341 @@
      "title": "Reviewed annual results for the year ended 30 September 2026 and dividend declaration",
      "url": "https://www.moneyweb.co.za/mny_sens/pepkor-holdings-limited-reviewed-annual-results-for-the-year-ended-30-september-2026-and-dividend-declaration/",
      "source": "republisher"
+    }
+   ]
+  },
+  "PRX": {
+   "results_url": "https://www.prosus.com/investors/financial-information/results",
+   "periods": [
+    {
+     "period": "H1 FY2027",
+     "type": "Interim results",
+     "date": "2026-11-25",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Interim results announcement for the six months ended 30 September 2026 (SENS)",
+       "url": "https://www.moneyweb.co.za/mny_sens/prosus-nv-interim-results-announcement-for-the-six-months-ended-30-september-2026/",
+       "source": "republisher"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "HY2027 Short-form release",
+       "url": "https://www.moneyweb.co.za/wp-content/uploads/2026/11/Prosus_HY2027_advert.pdf",
+       "source": "republisher"
+      },
+      {
+       "kind": "Annual financial statements",
+       "title": "HY2027 Summary consolidated financial statements (condensed consolidated interim financial statements)",
+       "url": "https://www.medianama.com/wp-content/uploads/2026/11/hy2027-consolidated-financial-statements.pdf",
+       "source": "republisher"
+      },
+      {
+       "kind": "Presentation",
+       "title": "HY2027 Results presentation",
+       "url": "https://www.medianama.com/wp-content/uploads/2026/11/hy2027-results-presentation.pdf",
+       "source": "republisher"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "Half-year Financial Report (LSE RNS 5058E)",
+       "url": "https://www.londonstockexchange.com/en/news/article/0A28/half-year-financial-report/3138-ab-87-c5-4c-4eddaa",
+       "source": "republisher"
+      }
+     ]
+    },
+    {
+     "period": "FY2026",
+     "type": "Annual results",
+     "date": "2026-06-29",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Prosus profitability jumps 84%, free cash flow up US$2bn in 3 years (media release)",
+       "url": "https://www.prosus.com/news-insights/2026/prosus-profitability-jumps-84-percent-free-cash-flow-up-usd-2bn-in-3-years",
+       "source": "company"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "Final Results - Summary from the annual report (LSE RNS 0530K)",
+       "url": "https://www.londonstockexchange.com/en/news/article/0A28/final-results/ada6-49-3b-65-a2-4a29aa",
+       "source": "republisher"
+      },
+      {
+       "kind": "Transcript",
+       "title": "Naspers & Prosus FY2026 Full Year Results - Transcript",
+       "url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-results-webcast-transcript.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "FY2026 Results Presentation",
+       "url": "https://www.medianama.com/wp-content/uploads/2026/07/fy2026-results-presentation.pdf",
+       "source": "republisher"
+      }
+     ]
+    }
+   ],
+   "reports": [
+    {
+     "kind": "Annual report",
+     "year": "2026",
+     "url": "https://www.prosus.com/investors/financial-information/annual-reports"
+    },
+    {
+     "kind": "Annual report",
+     "year": "2026",
+     "url": "https://www.medianama.com/wp-content/uploads/2026/07/fy2026-annual-report.pdf"
+    }
+   ],
+   "sens": [
+    {
+     "date": "2026-12-08",
+     "title": "Update on Repurchase Programme",
+     "url": "https://www.prosus.com/news-insights/2026/update-on-repurchase-programme-08-12-2026",
+     "source": "company"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "Update on Repurchase Programme",
+     "url": "https://www.moneyweb.co.za/mny_sens/prosus-nv-update-on-repurchase-programme-136/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-25",
+     "title": "Interim results announcement for the six months ended 30 September 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/prosus-nv-interim-results-announcement-for-the-six-months-ended-30-september-2026/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-24",
+     "title": "Update on Repurchase Programme",
+     "url": "https://www.moneyweb.co.za/mny_sens/prosus-nv-update-on-repurchase-programme-135/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Trading statement",
+     "url": "https://www.moneyweb.co.za/mny_sens/prosus-nv-trading-statement-6/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "Update on Repurchase Programme",
+     "url": "https://www.moneyweb.co.za/mny_sens/prosus-nv-update-on-repurchase-programme-134/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-10",
+     "title": "Update on Repurchase Programme",
+     "url": "https://www.moneyweb.co.za/mny_sens/prosus-nv-update-on-repurchase-programme-133/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-10-28",
+     "title": "Finalisation of Distributions to Shareholders",
+     "url": "https://www.moneyweb.co.za/mny_sens/prosus-nv-finalisation-of-distributions-to-shareholders-3/",
+     "source": "republisher"
+    }
+   ]
+  },
+  "REM": {
+   "results_url": "https://www.remgro.com/reporting",
+   "periods": [
+    {
+     "period": "FY2026",
+     "type": "Annual results",
+     "date": "2026-09-18",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Audited summary consolidated results for the year ended 30 June 2026 and cash dividend declarations",
+       "url": "https://www.remgro.com/pdf/annual-results/2026/audited-summary-consolidated-results.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "Final Results Presentation for the year ended 30 June 2026",
+       "url": "https://www.remgro.com/pdf/annual-results/2026/presentation.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Annual financial statements",
+       "title": "Annual Financial Statements 2026",
+       "url": "https://www.remgro.com/pdf/reporting-suite/2026/afs-remgro-limited.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Results Press Release for the year ended 30 June 2026",
+       "url": "https://www.remgro.com/uploads/2026/results-media-release-2026-ENG.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Webcast",
+       "title": "Previous events - playback webcast",
+       "url": "https://www.remgro.com/financial-calendar",
+       "source": "company"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "Summary of audited results for the year ended 30 June 2026 and cash dividend declarations (SENS)",
+       "url": "https://www.moneyweb.co.za/mny_sens/remgro-limited-summary-of-audited-results-for-the-year-ended-30-june-2026-and-cash-dividend-declarations/",
+       "source": "republisher"
+      }
+     ]
+    },
+    {
+     "period": "H1 FY2026",
+     "type": "Interim results",
+     "date": "2026-03-25",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Interim Report - unaudited results for the six months ended 31 December 2025 and cash dividend declaration",
+       "url": "https://www.remgro.com/pdf/interim-results/2026/remgro-interim-results-booklet.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "Interim Results Presentation for the six months ended 31 December 2025",
+       "url": "https://www.remgro.com/pdf/interim-results/2026/remgro-presentation.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Results Press Release for the unaudited six months ended 31 December 2025",
+       "url": "https://www.remgro.com/uploads/2026/remgro-press-release.pdf",
+       "source": "company"
+      }
+     ]
+    }
+   ],
+   "reports": [
+    {
+     "kind": "Integrated report",
+     "year": "2026",
+     "url": "https://www.remgro.com/pdf/reporting-suite/2026/integrated-annual-report-of-remgro-limited-2026.pdf"
+    },
+    {
+     "kind": "Notice of AGM",
+     "year": "2026",
+     "url": "https://www.remgro.com/pdf/reporting-suite/2026/notice-of-annual-general-meeting-2026.pdf"
+    }
+   ],
+   "sens": [
+    {
+     "date": "2026-12-09",
+     "title": "Dealings in securities by executive directors, prescribed officers and the company secretary",
+     "url": "https://www.moneyweb.co.za/mny_sens/remgro-limited-dealings-in-securities-by-executive-directors-prescribed-officers-and-the-company-secretary-5/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-10-30",
+     "title": "Availability of the Notice of Annual General Meeting and the Integrated Annual Report",
+     "url": "https://www.moneyweb.co.za/mny_sens/remgro-limited-availability-of-the-notice-of-annual-general-meeting-and-the-integrated-annual-report/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-09-30",
+     "title": "Finalisation announcement regarding the declaration of a special dividend",
+     "url": "https://www.moneyweb.co.za/mny_sens/remgro-limited-finalisation-announcement-regarding-the-declaration-of-a-special-dividend-2/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-09-18",
+     "title": "Summary of audited results for the year ended 30 June 2026 and cash dividend declarations",
+     "url": "https://www.moneyweb.co.za/mny_sens/remgro-limited-summary-of-audited-results-for-the-year-ended-30-june-2026-and-cash-dividend-declarations/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-09-11",
+     "title": "Trading statement for the year ended 30 June 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/remgro-limited-trading-statement-for-the-year-ended-30-june-2026/",
+     "source": "republisher"
+    }
+   ]
+  },
+  "RNI": {
+   "results_url": "https://reinet.com/investor-relations/reports.html",
+   "periods": [
+    {
+     "period": "H1 FY2027",
+     "type": "Interim results",
+     "date": "2026-11-18",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Consolidated unaudited financial results for the six-month period ended 30 September 2026 (management statement)",
+       "url": "https://senspdf.jse.co.za/documents/2026/JSE/ISSE/RNIE/RMS30Sep26.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "Consolidated unaudited financial results for the six-month period ended 30 September 2026 (SENS)",
+       "url": "https://www.moneyweb.co.za/mny_sens/reinet-investments-sca-consolidated-unaudited-financial-results-for-the-six-month-period-ended-30-september-2026/",
+       "source": "republisher"
+      },
+      {
+       "kind": "Annual financial statements",
+       "title": "Interim Report at 30 September 2026 (reports page)",
+       "url": "https://reinet.com/investor-relations/reports.html",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "Q1 FY2027",
+     "type": "Quarterly update",
+     "date": null,
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Management Statement for the first quarter ended 30 June 2026",
+       "url": "https://reinet.com/investor-relations/company-announcements.html?id=451&view=article",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "FY2026",
+     "type": "Annual results",
+     "date": "2026-05-27",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Consolidated audited financial results for the year ended 31 March 2026 and proposed dividend",
+       "url": "https://senspdf.jse.co.za/documents/2026/JSE/ISSE/RNIE/RMS31Mar26.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "Consolidated audited financial results for the year ended 31 March 2026 and proposed dividend (SENS)",
+       "url": "https://www.moneyweb.co.za/mny_sens/reinet-investments-sca-consolidated-audited-financial-results-for-the-year-ended-31-march-2026-and-proposed-dividend/",
+       "source": "republisher"
+      },
+      {
+       "kind": "Annual financial statements",
+       "title": "Annual Report at 31 March 2026 (includes consolidated financial statements)",
+       "url": "https://senspdf.jse.co.za/documents/2026/JSE/ISSE/RNIE/ARMar26.pdf",
+       "source": "company"
+      }
+     ]
+    }
+   ],
+   "reports": [
+    {
+     "kind": "Annual report",
+     "year": "2026",
+     "url": "https://senspdf.jse.co.za/documents/2026/JSE/ISSE/RNIE/ARMar26.pdf"
+    },
+    {
+     "kind": "Annual report",
+     "year": "2026",
+     "url": "https://reinet.com/investor-relations/reports.html"
+    }
+   ],
+   "sens": [
+    {
+     "date": "2026-12-08",
+     "title": "Reinet Investments S.C.A. announces completion of share buyback programme",
+     "url": "https://www.moneyweb.co.za/mny_sens/reinet-investments-sca-reinet-investments-s-c-a-announces-completion-of-share-buyback-programme-3/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "Press centre (weekly share buyback updates, CFO appointment 21 Oct 2026, NAV of Reinet Fund at 30 Sep 2026)",
+     "url": "https://www.reinet.com/press-centre.html",
+     "source": "company"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "Reinet Investments S.C.A. Interim Report at 30 September 2026 available on reinet.com",
+     "url": "https://www.eqs-news.com/news/inside-information-ad-hoc-release/reinet-investments-s-c-a-interim-report-at-30-september-2026-available-on-reinet-com/3ef16884-7529-45e2-83a6-b236b27bc98f_en",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-18",
+     "title": "Consolidated unaudited financial results for the six-month period ended 30 September 2026",
+     "url": "https://www.listcorp.com/jse/rni/reinet-investments/news/consolidated-unaudited-financial-results-for-the-six-month-period-ended-30-september-2026-3438857.html",
+     "source": "republisher"
+    }
+   ]
+  },
+  "SBK": {
+   "results_url": "https://www.standardbank.com/sbg/standard-bank-group/investor-relations/results-and-reports/financial-results",
+   "periods": [
+    {
+     "period": "9M FY2026",
+     "type": "Quarterly update",
+     "date": "2026-10-21",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Financial information provided to ICBC for the nine months ended 30 September 2026 (SENS)",
+       "url": "https://www.moneyweb.co.za/mny_sens/standard-bank-group-limited-financial-information-provided-to-the-industrial-and-commercial-bank-of-china-limited-for-the-nine-months-ended-30-september-2026/",
+       "source": "republisher"
+      }
+     ]
+    },
+    {
+     "period": "H1 FY2026",
+     "type": "Interim results",
+     "date": "2026-08-13",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Standard Bank Group results announcement and dividend declaration for the six months ended 30 June 2026",
+       "url": "https://www.standardbank.com/static_file/Investor%20Relations/Documents/Financial-results/Interim-Results/SBG-2026-Interim-Results-SENS-Short-Form-and-Dividend-Declaration.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Analysis of interim financial results for the six months ended 30 June 2026 (results booklet)",
+       "url": "https://www.standardbank.com/static_file/Investor%20Relations/Documents/Financial-results/Interim-Results/SBG-2026-Interim-Results-Booklet.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "Standard Bank Group Interim Results 2026 presentation",
+       "url": "https://www.standardbank.com/file_source/Investor%20Relations/Documents/Financial-results/Interim-Results/SBG-2026-Interim-Results-Presentation.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Fact sheet for the six months ended 30 June 2026",
+       "url": "https://www.standardbank.com/static_file/Investor%20Relations/Documents/Financial-results/Interim-Results/SBG-2026-Interim-Results-Factsheet.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Webcast",
+       "title": "Standard Bank Group Interim Results Presentation 2026 (webcast page)",
+       "url": "https://www.standardbank.com/sbg/standard-bank-group/investor-relations/Standard-Bank-Group-2026-Interim-Results-presentation",
+       "source": "company"
+      },
+      {
+       "kind": "Video",
+       "title": "Standard Bank delivered record half-year headline earnings and higher returns (media release with video clips)",
+       "url": "https://www.standardbank.com/file_source/Investor%20Relations/Results%20%26%20Announcements/Financial%20results/interim-results.html",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "FY2025",
+     "type": "Annual results",
+     "date": "2026-03-12",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Standard Bank Group results announcement and dividend declaration for the year ended 31 December 2025",
+       "url": "https://senspdf.jse.co.za/documents/SENS_20260312_S518245.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Standard Bank Group financial results for the year ended 31 December 2025 (results booklet)",
+       "url": "https://www.standardbank.com/static_file/Investor%20Relations/Documents/Financial-results/Annual-Results/SBG-2025-Annual-Results-Booklet-(singles).pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "Standard Bank Group 2025 Annual Results presentation",
+       "url": "https://reporting.standardbank.com/static_file/Investor%20Relations/Documents/Financial-results/Annual-Results/SBG_2025_Annual_Results_Presentation.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Transcript",
+       "title": "FY25 Results presentation 12 March 2026 - transcript",
+       "url": "https://www.standardbank.com/static_file/Investor%20Relations/Documents/Financial-results/Annual-Results/SBG_2025_Annual_Results_Transcript.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Annual financial statements",
+       "title": "Standard Bank Group Limited 2025 annual financial statements",
+       "url": "https://www.standardbank.com/static_file/Investor%20Relations/Documents/Financial-results/Annual-Results/SBG-2025-Annual-Financial-Statements.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Fact sheet FY25",
+       "url": "https://www.standardbank.com/static_file/Investor%20Relations/Documents/Financial-results/Annual-Results/SBG-2025-Annual-Results-Factsheet.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Webcast",
+       "title": "Standard Bank Group 2025 Annual Results presentation (webcast page)",
+       "url": "https://www.standardbank.com/sbg/standard-bank-group/investor-relations/results-and-reports/financial-results/Standard-Bank-Group-2025-Annual-Results-presentation",
+       "source": "company"
+      }
+     ]
+    }
+   ],
+   "reports": [
+    {
+     "kind": "Integrated report",
+     "year": "2025",
+     "url": "https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_AnnualIntegratedReport2025.pdf"
+    },
+    {
+     "kind": "Sustainability report",
+     "year": "2025",
+     "url": "https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_Report_To_Society_2025.pdf"
+    }
+   ],
+   "sens": [
+    {
+     "date": "2026-12-10",
+     "title": "Voluntary Trading Update for the Eleven Months to 30 November 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/standard-bank-group-limited-voluntary-trading-update-for-the-eleven-months-to-30-november-2026/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Announcement relating to the disposal by Liberty Group Limited of a significant portion of its interest in its direct property portfolio",
+     "url": "https://www.moneyweb.co.za/mny_sens/standard-bank-group-limited-announcement-relating-to-the-disposal-by-liberty-group-limited-of-a-significant-portion-of-its-interest-in-its-direct-property-portfolio/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "Pillar 3 quarterly disclosures as at 30 September 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/standard-bank-group-limited-pillar-3-quarterly-disclosures-as-at-30-september-2026/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "Financial information provided to the Industrial and Commercial Bank of China Limited for the nine months ended 30 September 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/standard-bank-group-limited-financial-information-provided-to-the-industrial-and-commercial-bank-of-china-limited-for-the-nine-months-ended-30-september-2026/",
+     "source": "republisher"
+    }
+   ]
+  },
+  "SHP": {
+   "results_url": "https://www.shopriteholdings.co.za/shareholders-investors.html",
+   "periods": [
+    {
+     "period": "Q1 FY2027 (4 months)",
+     "type": "Quarterly update",
+     "date": "2026-11-06",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Operational update for the four months ended October 2026 (SENS)",
+       "url": "https://www.moneyweb.co.za/mny_sens/shoprite-holdings-limited-operational-update-for-the-four-months-ended-october-2026/",
+       "source": "republisher"
+      }
+     ]
+    },
+    {
+     "period": "FY2026",
+     "type": "Annual results",
+     "date": "2026-09-01",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Reviewed results for the 52 weeks ended 28 June 2026 and cash dividend declaration",
+       "url": "https://www.shopriteholdings.co.za/docs/ye2026-sep2026.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "Group Results for the 52 weeks ended 28 June 2026 and Cash Dividend Declaration (SENS short-form)",
+       "url": "https://www.moneyweb.co.za/mny_sens/shoprite-holdings-limited-group-results-for-the-52-weeks-ended-28-june-2026-and-cash-dividend-declaration/",
+       "source": "republisher"
+      },
+      {
+       "kind": "Presentation",
+       "title": "2026 Full Year Results Presentation for the 52 weeks ended 28 June 2026",
+       "url": "https://static.seekingalpha.com/uploads/sa_presentations/232/135232/original.pdf",
+       "source": "republisher"
+      },
+      {
+       "kind": "Annual financial statements",
+       "title": "Shoprite Holdings Annual Financial Statements 2026",
+       "url": "https://www.shopriteholdings.co.za/docs/shp-afs-2026.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Webcast",
+       "title": "View the 2026 financial results webcast (shareholders & investors page)",
+       "url": "https://www.shopriteholdings.co.za/shareholders-investors.html",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "H1 FY2026",
+     "type": "Interim results",
+     "date": "2026-03-03",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Unaudited results for the 26 weeks ended 28 December 2025 and cash dividend declaration",
+       "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/SHP/ie2026.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "Results presentation for the 26 weeks ended 28 December 2025",
+       "url": "https://www.shopriteholdings.co.za/docs/interim-results-presentation-2026.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Interim results press release and press kit",
+       "url": "https://www.shopriteholdings.co.za/newsroom/2026/interim-results-announcement-2026.html",
+       "source": "company"
+      }
+     ]
+    }
+   ],
+   "reports": [
+    {
+     "kind": "Integrated report",
+     "year": "2026",
+     "url": "https://www.shopriteholdings.co.za/shareholders-investors/reports-documents.html"
+    }
+   ],
+   "sens": [
+    {
+     "date": "2026-12-10",
+     "title": "Dealings in Securities by an Associate of a Director of a Major Subsidiary",
+     "url": "https://www.moneyweb.co.za/mny_sens/shoprite-holdings-limited-dealings-in-securities-by-an-associate-of-a-director-of-a-major-subsidiary-2/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-25",
+     "title": "Grant and Acceptance of Forfeitable Performance-Based Share Awards in terms of the Shoprite Holdings CEO Executive Share Plan",
+     "url": "https://www.moneyweb.co.za/mny_sens/shoprite-holdings-limited-grant-and-acceptance-of-forfeitable-performance-based-share-awards-in-terms-of-the-shoprite-holdings-ceo-executive-share-plan/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Announcement regarding a proposed transaction to give effect to the collapse of the existing non-economic Shoprite Holdings voting structure",
+     "url": "https://www.moneyweb.co.za/mny_sens/shoprite-holdings-limited-announcement-regarding-a-proposed-transaction-to-give-effect-to-the-collapse-of-the-existing-non-economic-shoprite-holdings-voting-structure/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-06",
+     "title": "Results of Annual General Meeting",
+     "url": "https://www.moneyweb.co.za/mny_sens/shoprite-holdings-limited-results-of-annual-general-meeting-14/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-06",
+     "title": "Operational update for the four months ended October 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/shoprite-holdings-limited-operational-update-for-the-four-months-ended-october-2026/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-10-09",
+     "title": "Issue of 2026 Suite of Annual Reports and Notice of Annual General Meeting",
+     "url": "https://www.moneyweb.co.za/mny_sens/shoprite-holdings-limited-issue-of-2026-suite-of-annual-reports-and-notice-of-annual-general-meeting/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-10-01",
+     "title": "No Change Statement and Availability of Annual Financial Statements",
+     "url": "https://www.moneyweb.co.za/mny_sens/shoprite-holdings-limited-no-change-statement-and-availability-of-annual-financial-statements-2/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-09-01",
+     "title": "Group Results for the 52 weeks ended 28 June 2026 and Cash Dividend Declaration",
+     "url": "https://www.moneyweb.co.za/mny_sens/shoprite-holdings-limited-group-results-for-the-52-weeks-ended-28-june-2026-and-cash-dividend-declaration/",
+     "source": "republisher"
+    }
+   ]
+  },
+  "SLM": {
+   "results_url": "https://www.sanlam.com/financial-reporting",
+   "periods": [
+    {
+     "period": "9M FY2026",
+     "type": "Quarterly update",
+     "date": "2026-11-19",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Operational Update for the Nine Months ended 30 September 2026 (SENS)",
+       "url": "https://www.moneyweb.co.za/mny_sens/sanlam-limited-operational-update-for-the-nine-months-ended-30-september-2026/",
+       "source": "republisher"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Latest performance - 2026 nine-month operational update (press release, SENS, investor call recording)",
+       "url": "https://www.sanlam.com/latest-performance",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "H1 FY2026",
+     "type": "Interim results",
+     "date": "2026-09-10",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Interim Results 2026 - Leveraging quality, accelerating growth (spreads)",
+       "url": "https://www.sanlam.com/downloads/results-announcements/2026/2026-interim-results-spreads.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "Unaudited interim results for the six months ended 30 June 2026 (full SENS announcement)",
+       "url": "https://senspdf.jse.co.za/documents/2026/JSE/ISSE/SLM/HY26.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "Interim Results 2026 presentation",
+       "url": "https://www.sanlam.com/downloads/results-announcements/2026/2026-interim-results-presentation.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Sanlam announces first half results, optimistic about 2026 (media release)",
+       "url": "https://www.sanlam.com/pdf/media-releases/2026/2026-interim-results-media-release.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "Unaudited interim results for the six months ended 30 June (SENS short-form)",
+       "url": "https://www.moneyweb.co.za/mny_sens/sanlam-limited-unaudited-interim-results-for-the-six-months-ended-30-june/",
+       "source": "republisher"
+      }
+     ]
+    },
+    {
+     "period": "FY2025",
+     "type": "Annual results",
+     "date": "2026-03-12",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Audited annual results for the year ended 31 December 2025 and dividend declaration (SENS short-form)",
+       "url": "https://www.sanlam.com/downloads/results-announcements/2025/annual-results-sens-2025.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "Annual results 2025 (spreads)",
+       "url": "https://www.sanlam.com/downloads/results-announcements/2025/2025-annual-results-spreads.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "Annual Results 2025 presentation",
+       "url": "https://www.sanlam.com/downloads/results-announcements/2025/annual-results-presentation-2025.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Annual financial statements",
+       "title": "Sanlam Annual Financial Statements 2025 (spreads)",
+       "url": "https://www.sanlam.com/downloads/integrated-report-and-annual-financial-statements/2025/Sanlam-AFS-2025-spreads.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Sanlam reports strong performance in 2025 annual results (media release)",
+       "url": "https://www.sanlam.com/pdf/media-releases/2026/media-release-annual-results-2025.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Webcast",
+       "title": "2025 Annual results page",
+       "url": "https://www.sanlam.com/annual-results-2025",
+       "source": "company"
+      }
+     ]
+    }
+   ],
+   "reports": [
+    {
+     "kind": "Integrated report",
+     "year": "2025",
+     "url": "https://www.sharedata.co.za/Data/002945/pdfs/SANLAM_ar_dec25.pdf"
+    },
+    {
+     "kind": "Integrated report",
+     "year": "2025",
+     "url": "https://www.sanlam.com/ui/downloads-center/integrated-report-and-annual-financial-statements"
+    }
+   ],
+   "sens": [
+    {
+     "date": "2026-12-10",
+     "title": "Appointment of Joint External Auditor",
+     "url": "https://www.moneyweb.co.za/mny_sens/sanlam-limited-appointment-of-joint-external-auditor/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "Dealings by The Sanlam Limited Share Incentive Trust in Sanlam Securities",
+     "url": "https://www.moneyweb.co.za/mny_sens/sanlam-limited-dealings-by-the-sanlam-limited-share-incentive-trust-in-sanlam-securities-2/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Results of the General Meeting of Santam Shareholders",
+     "url": "https://www.moneyweb.co.za/mny_sens/sanlam-limited-results-of-the-general-meeting-of-santam-shareholders/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Operational Update for the Nine Months ended 30 September 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/sanlam-limited-operational-update-for-the-nine-months-ended-30-september-2026/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-03",
+     "title": "Posting of the Joint Scheme Circular and Notice of the General Meeting of Santam shareholders to approve the Scheme of Arrangement",
+     "url": "https://www.moneyweb.co.za/mny_sens/sanlam-limited-posting-of-the-joint-scheme-circular-and-notice-of-the-general-meeting-of-santam-shareholders-to-approve-the-scheme-of-arrangement/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-10-14",
+     "title": "Erratum: Correction to the Joint Firm Intention Announcement",
+     "url": "https://www.moneyweb.co.za/mny_sens/sanlam-limited-erratum-correction-to-the-joint-firm-intention-announcement/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-10-05",
+     "title": "Joint Firm Intention Announcement regarding an offer by Sanlam to acquire all of the issued ordinary shares of Santam not already owned by Sanlam Life, by way of a Scheme of Arrangement",
+     "url": "https://www.moneyweb.co.za/mny_sens/sanlam-limited-joint-firm-intention-announcement-regarding-an-offer-by-sanlam-acting-through-sanlam-life-to-acquire-all-of-the-issued-ordinary-shares-of-santam-not-already-owned-by-sanlam-life-by/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-09-10",
+     "title": "Unaudited interim results for the six months ended 30 June",
+     "url": "https://www.moneyweb.co.za/mny_sens/sanlam-limited-unaudited-interim-results-for-the-six-months-ended-30-june/",
+     "source": "republisher"
+    }
+   ]
+  },
+  "SOL": {
+   "results_url": "https://www.sasol.com/investor-centre/financial-results",
+   "periods": [
+    {
+     "period": "Q1 FY2027",
+     "type": "Quarterly update",
+     "date": "2026-10-21",
+     "docs": [
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Business Performance Metrics for the three months ended 30 September 2026",
+       "url": "https://www.sasol.com/sites/default/files/2026-10/Business%20Performance%20Metrics%20for%20the%20three%20months%20ended%2030%20September%202026.pdf",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "FY2026",
+     "type": "Annual results",
+     "date": "2026-09-01",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Short Form Announcement: Audited Financial Results for the year ended 30 June 2026",
+       "url": "https://www.sasol.com/sasol-sens/202609010005a-s602420",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "Results presentation for the year ended 30 June 2026",
+       "url": "https://www.sasol.com/sites/default/files/2026-09/Results%20presentation%20for%20the%20year%20ended%2030%20June%202026_0.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Annual financial statements",
+       "title": "Annual Financial Statements for the year ended 30 June 2026",
+       "url": "https://www.sasol.com/sites/default/files/2026-09/Annual%20Financial%20Statements%20for%20the%20year%20ended%2030%20June%202026.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Additional Information for Analysts for the year ended 30 June 2026",
+       "url": "https://www.sasol.com/sites/default/files/2026-09/Additional%20Information%20for%20Analysts%20for%20the%20year%20ended%2030%20June%202026.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Business Performance Metrics for the year ended 30 June 2026",
+       "url": "https://sasol.com/sites/default/files/2026-07/Business%20Performance%20Metrics%20for%20the%20year%20ended%2030%20June%202026.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Webcast",
+       "title": "FY2026 results webcast (recording on financial results page)",
+       "url": "https://www.corpcam.com/Sasol01092026",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Sasol delivers stronger FY2026 performance and strengthens financial resilience (media release)",
+       "url": "https://sasol.com/media-centre/media-releases/sasol-delivers-stronger-fy2026-performance-and-strengthens-financial-resilience",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "H1 FY2026",
+     "type": "Interim results",
+     "date": "2026-02-23",
+     "docs": [
+      {
+       "kind": "Annual financial statements",
+       "title": "Condensed consolidated interim financial statements for the six months ended 31 December 2025",
+       "url": "https://sasol.com/sites/default/files/2026-02/Interim%20Financial%20Statements%20for%20the%206%20months%20ended%2031%20December%202025.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "Interim Financial Results presentation, 23 February 2026",
+       "url": "https://www.sasol.com/sites/default/files/2026-02/Results%20presentation%20for%20the%20six%20months%20ended%2031%20December%202025.pdf",
+       "source": "company"
+      }
+     ]
+    }
+   ],
+   "reports": [
+    {
+     "kind": "Integrated report",
+     "year": "2026",
+     "url": "https://www.sasol.com/sites/default/files/2026-08/Integrated_Annual_Report_2026.pdf"
+    },
+    {
+     "kind": "Annual report",
+     "year": "2026",
+     "url": "https://www.sasol.com/sites/default/files/2026-08/Form20-F_30_June_2026.pdf"
+    },
+    {
+     "kind": "Sustainability report",
+     "year": "2026",
+     "url": "https://sasol.com/sites/default/files/2026-09/SASOL%20PERFORMANCE%20DATA%202026.pdf"
+    }
+   ],
+   "sens": [
+    {
+     "date": "2026-11-25",
+     "title": "Announcements page (convertible bond offering and repurchase 16-17 Nov 2026, dealings 25 Nov 2026, BPM 20 Oct 2026)",
+     "url": "https://www.sasol.com/investor-centre/announcements",
+     "source": "company"
+    },
+    {
+     "date": "2026-11-16",
+     "title": "Results of the Annual General Meeting of Sasol Limited held on 13 November 2026",
+     "url": "https://sasol.com/sasol-sens/202611160006a-s606614",
+     "source": "company"
+    },
+    {
+     "date": "2026-11-12",
+     "title": "Appointment of Chairman of the Audit Committee",
+     "url": "https://www.moneyweb.co.za/mny_sens/sasol-limited-appointment-of-chairman-of-the-audit-committee/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-10-15",
+     "title": "Notice of the Annual General Meeting of Sasol Limited",
+     "url": "https://www.moneyweb.co.za/mny_sens/sasol-limited-notice-of-the-annual-general-meeting-of-sasol-limited-2/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-09-01",
+     "title": "Short Form Announcement: Audited Financial Results for the year ended 30 June 2026",
+     "url": "https://www.sasol.com/sasol-sens/202609010005a-s602420",
+     "source": "company"
+    }
+   ]
+  },
+  "SSW": {
+   "results_url": "https://www.sibanyestillwater.com/news-investors/",
+   "periods": [
+    {
+     "period": "Q3 2026",
+     "type": "Quarterly update",
+     "date": "2026-11-05",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Operating update quarter ended 30 September 2026 (SENS)",
+       "url": "https://www.moneyweb.co.za/mny_sens/sibanye-stillwater-limited-operating-update-quarter-ended-30-september-2026/",
+       "source": "republisher"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Operating update for the quarter ended 30 September 2026 and operational statistics (IR page)",
+       "url": "https://www.sibanyestillwater.com/news-investors/",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "H1 2026",
+     "type": "Interim results",
+     "date": "2026-09-01",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Results for the six months ended 30 June 2026 and interim dividend declaration - short form announcement",
+       "url": "https://www.resource-capital.ch/fileadmin/news/Sibanye_Gold/2026/010926_EN_SBSW_Results_for_the_six_months_ended_30Jun26_Shortform.pdf",
+       "source": "republisher"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "Operating and financial results for the six months ended 30 June 2026 (results booklet, JSE cloudlink)",
+       "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/sswe/HY26Result.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "Operating and financial results for H1 2026 presentation",
+       "url": "https://thevault.exchange/?get_group_doc=245%2F1788250073-ssw-H12026-results-presentation-2026-sep-01.pdf",
+       "source": "republisher"
+      },
+      {
+       "kind": "Results announcement",
+       "title": "Financial Results for the six months ended 30 June 2026 and Interim Dividend Declaration (SENS)",
+       "url": "https://www.sharenet.co.za/v3/sens_display.php?scode=&seq=50&tdate=20260901120000",
+       "source": "republisher"
+      }
+     ]
+    },
+    {
+     "period": "H2 & FY2025",
+     "type": "Annual results",
+     "date": "2026-02-20",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Booklet: Operating and financial results for the six months and year ended 31 December 2025",
+       "url": "https://thevault.exchange/?get_group_doc=245%2F1771561775-ssw-booklet-results-six-months-year-ended-31Dec2025-20feb2026.pdf",
+       "source": "republisher"
+      },
+      {
+       "kind": "Presentation",
+       "title": "Operating and financial results for H2 & YE 2025 presentation",
+       "url": "https://thevault.exchange/?get_group_doc=245%2F1773757512-FinalH2YE2025resultspresentation20Feb2026v2.pdf",
+       "source": "republisher"
+      },
+      {
+       "kind": "Webcast",
+       "title": "H2 & YE 2025 results webcast, conference call and operational statistics (quarterly updates page)",
+       "url": "https://www.sibanyestillwater.com/news-investors/reports/quarterly/2025/",
+       "source": "company"
+      }
+     ]
+    }
+   ],
+   "reports": [
+    {
+     "kind": "Integrated report",
+     "year": "2025",
+     "url": "https://www.sibanyestillwater.com/news-investors/"
+    }
+   ],
+   "sens": [
+    {
+     "date": "2026-12-11",
+     "title": "Sibanye-Stillwater concludes avoidance measures agreement at Kwezi shaft",
+     "url": "https://www.moneyweb.co.za/mny_sens/sibanye-stillwater-limited-sibanye-stillwater-concludes-avoidance-measures-agreement-at-kwezi-shaft/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "Company news list 2026 (incl. 9 Dec voluntary announcement on disposal of Century mining tenements)",
+     "url": "https://www.sibanyestillwater.com/news-investors/news/",
+     "source": "company"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "Notification of an acquisition of beneficial interest in securities by JPMorgan Chase & Co.",
+     "url": "https://www.moneyweb.co.za/mny_sens/sibanye-stillwater-limited-notification-of-an-acquisition-of-beneficial-interest-in-securities-by-jpmorgan-chase-co-4/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-25",
+     "title": "Notification of an acquisition of beneficial interest in securities by UBS Group AG",
+     "url": "https://www.moneyweb.co.za/mny_sens/sibanye-stillwater-limited-notification-of-an-acquisition-of-beneficial-interest-in-securities-by-ubs-group-ag-10/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-16",
+     "title": "Notification of an acquisition of beneficial interest in securities by JPMorgan Chase & Co.",
+     "url": "https://www.moneyweb.co.za/mny_sens/sibanye-stillwater-limited-notification-of-an-acquisition-of-beneficial-interest-in-securities-by-jpmorgan-chase-co-3/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-05",
+     "title": "Operating update quarter ended 30 September 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/sibanye-stillwater-limited-operating-update-quarter-ended-30-september-2026/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-09-29",
+     "title": "Secondary listing on A2X",
+     "url": "https://www.moneyweb.co.za/mny_sens/sibanye-stillwater-limited-secondary-listing-on-a2x/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-09-01",
+     "title": "Financial Results for the six months ended 30 June 2026 and Interim Dividend Declaration",
+     "url": "https://www.sharenet.co.za/v3/sens_display.php?scode=&seq=50&tdate=20260901120000",
+     "source": "republisher"
+    }
+   ]
+  },
+  "VAL": {
+   "results_url": "https://www.valterraplatinum.com/investor-centre/company-results-reports-presentations/",
+   "periods": [
+    {
+     "period": "Q3 2026",
+     "type": "Quarterly update",
+     "date": "2026-10-23",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Production report for the third quarter ending 30 September 2026",
+       "url": "https://www.valterraplatinum.com/wp-content/uploads/2026/10/Production-report-Q3-2026-23.10.26.pdf",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "H1 2026",
+     "type": "Interim results",
+     "date": "2026-07-29",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Interim results announcement for the six months ended 30 June 2026 and board committee change (short-form)",
+       "url": "https://www.valterraplatinum.com/wp-content/uploads/2026/07/Valterra_Platinum_H1-2026-_short-form-announcement.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Annual financial statements",
+       "title": "Interim results 2026 booklet (incl. condensed consolidated interim financial statements and performance data)",
+       "url": "https://www.valterraplatinum.com/wp-content/uploads/2026/07/Valterra_Platinum_H1-2026_results_booklet-1.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "2026 Interim Results presentation",
+       "url": "https://www.valterraplatinum.com/wp-content/uploads/2026/07/Valterra_Platinum_H1-2026_results_presentation.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Valterra Platinum headline earnings surge 1633% (press release)",
+       "url": "https://www.valterraplatinum.com/media_centre/valterra-platinum-headline-earnings-surge-1633/",
+       "source": "company"
+      },
+      {
+       "kind": "Webcast",
+       "title": "2026 H1 Interim results event page",
+       "url": "https://www.valterraplatinum.com/investor-calendar/2026-h1-interim-results/",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "FY2025",
+     "type": "Annual results",
+     "date": "2026-02-25",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Annual results 2025 booklet (incl. presentation)",
+       "url": "https://www.valterraplatinum.com/wp-content/uploads/2026/05/annual-results-booklet-presentation-2025.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "2025 Annual Results presentation",
+       "url": "https://www.valterraplatinum.com/wp-content/uploads/2026/05/annual-results-presentation-2025.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Annual Results 2025 media release",
+       "url": "https://www.valterraplatinum.com/media_centre/annual-results-2025/",
+       "source": "company"
+      }
+     ]
+    }
+   ],
+   "reports": [
+    {
+     "kind": "Integrated report",
+     "year": "2025",
+     "url": "https://reports.valterraplatinum.com/25/downloads/valterra-platinum-integrated-report-2025.pdf"
+    },
+    {
+     "kind": "Sustainability report",
+     "year": "2025",
+     "url": "https://reports.valterraplatinum.com/25/index.html"
+    }
+   ],
+   "sens": [
+    {
+     "date": "2026-11-24",
+     "title": "Notice of disposal of beneficial interests in the securities of the Company in terms of Section 122 of the Companies Act (Ninety One)",
+     "url": "https://www.moneyweb.co.za/mny_sens/valterra-platinum-limited-notice-of-disposal-of-beneficial-interests-in-the-securities-of-the-company-in-terms-of-section-122-of-the-companies-act-south-africa-2/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-13",
+     "title": "Interest payment notification",
+     "url": "https://www.moneyweb.co.za/mny_sens/valterra-platinum-limited-interest-payment-notification-2/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-11-09",
+     "title": "Notice of disposal of beneficial interests in the securities of the Company in terms of Section 122 of the Companies Act (PIC)",
+     "url": "https://www.moneyweb.co.za/mny_sens/valterra-platinum-limited-notice-of-disposal-of-beneficial-interests-in-the-securities-of-the-company-in-terms-of-section-122-of-the-companies-act-south-africa/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-10-30",
+     "title": "Board Declaration",
+     "url": "https://www.moneyweb.co.za/mny_sens/valterra-platinum-limited-board-declaration-2/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-10-23",
+     "title": "Production Report for the Third Quarter Ending 30 September 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/valterra-platinum-limited-production-report-for-the-third-quarter-ending-30-september-2026/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-09-28",
+     "title": "Board Declaration",
+     "url": "https://www.moneyweb.co.za/mny_sens/valterra-platinum-limited-board-declaration/",
+     "source": "republisher"
+    }
+   ]
+  },
+  "VOD": {
+   "results_url": "https://www.vodacom.com/financial-results.php",
+   "periods": [
+    {
+     "period": "H1 FY2027",
+     "type": "Interim results",
+     "date": "2026-11-10",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Vodacom Group interim results and cash dividend distribution for the six months ended 30 September 2026 (SENS short-form)",
+       "url": "https://vodacom.com/pdf/sens/2026/vodacom-group-interim-results-and-cash-dividend-distribution-for-the-six-months-ended-30-september-2026.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Annual financial statements",
+       "title": "Reviewed Interim Results and cash dividend distribution for the six months ended 30 September 2026 (results booklet)",
+       "url": "https://www.vodacom.com/pdf/investor/interim-results/2026/booklet.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "1H27 results presentation",
+       "url": "https://vodacom.com/pdf/investor/interim-results/2026/presentation.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Transcript",
+       "title": "Vodacom 1H 2027 Investor call - 10 November 2026",
+       "url": "https://www.vodacom.com/pdf/investor/interim-results/2026/transcript.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Webcast",
+       "title": "Interim results page (webcast Q&A, CEO/CFO videos)",
+       "url": "https://www.vodacom.com/interim-results.php",
+       "source": "company"
+      },
+      {
+       "kind": "Data pack / supplementary",
+       "title": "Vodacom Group reviewed interim results and cash dividend declaration (media release)",
+       "url": "https://www.vodacom.com/news-article.php?articleID=17107",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "Q1 FY2027",
+     "type": "Quarterly update",
+     "date": "2026-07-27",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Trading update for the quarter ended 30 June 2026",
+       "url": "https://www.vodacom.com/pdf/investor/quarterly-results/2026/vodacom-trading-update-1q27.pdf",
+       "source": "company"
+      }
+     ]
+    },
+    {
+     "period": "FY2026",
+     "type": "Annual results",
+     "date": "2026-05-11",
+     "docs": [
+      {
+       "kind": "Results announcement",
+       "title": "Vodacom Group reviewed annual results and cash dividend distribution for the year ended 31 March 2026 (SENS short-form)",
+       "url": "https://vodacom.com/pdf/sens/2026/vodacom-group-reviewed-annual-results-and-cash-dividend-distribution-for-the-year-ended-31-march-2026.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Annual financial statements",
+       "title": "Reviewed Annual Results and cash dividend distribution for the year ended 31 March 2026 (results booklet)",
+       "url": "https://www.vodacom.com/pdf/investor/annual-results/2026/results-booklet.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Presentation",
+       "title": "FY26 results presentation",
+       "url": "https://www.vodacom.com/pdf/investor/annual-results/2026/presentation.pdf",
+       "source": "company"
+      },
+      {
+       "kind": "Webcast",
+       "title": "Annual results page (webcast, transcript, CEO/CFO videos)",
+       "url": "https://www.vodacom.com/annual-results.php",
+       "source": "company"
+      }
+     ]
+    }
+   ],
+   "reports": [
+    {
+     "kind": "Integrated report",
+     "year": "2026",
+     "url": "https://vodacom-reports.co.za/integrated-reports/ir-2026/documents/vodacom-group-limited-integrated-report-2026.pdf"
+    },
+    {
+     "kind": "Sustainability report",
+     "year": "2026",
+     "url": "https://vodacom.com/integrated-reports.php"
+    }
+   ],
+   "sens": [
+    {
+     "date": "2026-11-26",
+     "title": "SENS list (incl. Change constitution of a committee 26 Nov; Safaricom acquisition updates 16 Oct and 15 Sep; directorate change 8 Sep)",
+     "url": "https://vodacom.com/share-price-and-sens.php",
+     "source": "company"
+    },
+    {
+     "date": "2026-11-10",
+     "title": "Vodacom Group interim results and cash dividend distribution for the six months ended 30 September 2026",
+     "url": "https://www.moneyweb.co.za/mny_sens/vodacom-group-limited-vodacom-group-interim-results-and-cash-dividend-distribution-for-the-six-months-ended-30-september-2026/",
+     "source": "republisher"
+    },
+    {
+     "date": "2026-10-28",
+     "title": "Trading statement for the interim results period ended 30 September 2026",
+     "url": "https://vodacom.com/pdf/sens/2026/trading-statement-for-the-interim-results-period-ended-30-september-2026.pdf",
+     "source": "company"
     }
    ]
   }
