@@ -30,11 +30,13 @@
     Event: '<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' };
   const ic = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k] || ICON.News}</svg>`;
 
-  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] }))])
-    .then(([top, news, docs, fin]) => render(top, news, docs, fin))
+  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] }))])
+    .then(([top, news, docs, fin, hist]) => render(top, news, docs, fin, hist))
     .catch(() => { root.innerHTML = '<p class="bs-note">The JSE Top 40 could not be loaded. Please refresh the page.</p>'; });
 
-  function render(top, news, docs, fin) {
+  function render(top, news, docs, fin, hist) {
+    const HIST = Object.fromEntries((hist.companies || []).map((x) => [x.ticker, x]));
+    const fst = { kind: "annual" };
     const DOCS = docs.companies || {};
     const FIN = Object.fromEntries((fin.companies || []).map((x) => [x.ticker, x]));
     const C = top.companies;
@@ -157,6 +159,32 @@
         <p class="bs-fin-s">Reported by the company${F.source_url ? ` · <a href="${esc(F.source_url)}" target="_blank" rel="noopener">${esc(F.source_title || "results announcement")} ↗</a>` : ""}${units.length ? " · " + units.map(esc).join(", ") : ""}. EPS and HEPS in ${esc(units.find((u) => /cent/i.test(u)) || "cents")}. Change worked out from the two reported figures.</p></div>`;
     }
 
+    // five years of reported figures: one bar chart per measure (annual or interim), then the table with sources
+    function histView(t) {
+      const H = HIST[t]; if (!H || !(H.periods || []).length) return FIN[t] ? "" : '<p class="bs-empty">No reported figures collected yet.</p>';
+      const isAnn = (p) => /annual|full|FY|year/i.test(p.type || "") && !/interim|half|H1|quarter/i.test(p.type || "");
+      const ps = H.periods.filter((p) => (fst.kind === "annual" ? isAnn(p) : !isAnn(p))).sort((a, b) => String(a.period_end || a.published || "").localeCompare(String(b.period_end || b.published || "")));
+      const charts = ORDER.map((k) => {
+        const pts = ps.map((p) => ({ p, m: (p.metrics || {})[k] })).filter((x) => x.m && x.m.value != null && !isNaN(+x.m.value));
+        if (pts.length < 2) return "";
+        const units = [...new Set(pts.map((x) => x.m.unit))];
+        const max = Math.max(...pts.map((x) => +x.m.value), 0), min = Math.min(...pts.map((x) => +x.m.value), 0), span = (max - min) || 1;
+        const W = 320, Hh = 120, bw = Math.min(34, (W - (pts.length - 1) * 6) / pts.length), gap = (W - bw * pts.length) / Math.max(1, pts.length - 1);
+        const y0 = Hh * (max / span);
+        const bars = pts.map((x, i) => { const v = +x.m.value, h = Math.max(2, Math.abs(v) / span * Hh), y = v >= 0 ? y0 - h : y0, last = i === pts.length - 1;
+          return `<g class="bar${last ? " last" : ""}" tabindex="0" data-tip="${esc(x.p.period)}: ${esc(num(v, x.m.unit))}${/cents/i.test(x.m.unit) ? "c" : ""} (${esc(x.m.unit)})"><rect x="${(i * (bw + gap)).toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="4"/><rect class="hit" x="${(i * (bw + gap) - gap / 2).toFixed(1)}" y="0" width="${(bw + gap).toFixed(1)}" height="${Hh}"/></g>`; }).join("");
+        const lastV = pts[pts.length - 1];
+        return `<figure class="bs-hc"><figcaption><b>${esc(NAME[k])}</b><span>${esc(units.join(", "))}${units.length > 1 ? " · units differ between periods" : ""}</span><em>${esc(num(lastV.m.value, lastV.m.unit))}${/cents/i.test(lastV.m.unit) ? "c" : ""} <small>${esc(lastV.p.period)}</small></em></figcaption>
+          <svg viewBox="-2 -4 ${W + 4} ${Hh + 26}" role="img" aria-label="${esc(NAME[k])} by period">${bars}<line x1="-2" x2="${W + 2}" y1="${y0.toFixed(1)}" y2="${y0.toFixed(1)}" class="base"/>${pts.map((x, i) => (i === 0 || i === pts.length - 1) ? `<text x="${(i * (bw + gap) + bw / 2).toFixed(1)}" y="${Hh + 18}" text-anchor="middle">${esc(x.p.period)}</text>` : "").join("")}</svg></figure>`;
+      }).join("");
+      const rows = H.periods.slice().sort((a, b) => String(b.period_end || b.published || "").localeCompare(String(a.period_end || a.published || "")));
+      const cell = (m) => m && m.value != null ? `${esc(num(m.value, m.unit))}${/cents/i.test(m.unit || "") ? "c" : ""}` : "–";
+      return `<h3>Five-year history</h3><div class="bs-chips bs-fk"><button class="bs-chip" data-fk="annual" aria-pressed="${fst.kind === "annual"}">Annual</button><button class="bs-chip" data-fk="interim" aria-pressed="${fst.kind !== "annual"}">Interim</button></div>
+        ${charts || '<p class="bs-empty">Not enough periods for a chart.</p>'}<div class="bs-tip" hidden></div>
+        <h3>All reported periods</h3><div class="bs-htab"><table><thead><tr><th>Period</th>${ORDER.map((k) => `<th>${NAME[k]}</th>`).join("")}<th></th></tr></thead><tbody>${rows.map((p) => `<tr><th>${esc(p.period)}<small>${esc(p.type || "")}${p.restated ? " · restated" : ""}</small></th>${ORDER.map((k) => `<td title="${esc(((p.metrics || {})[k] || {}).label || "")} ${esc(((p.metrics || {})[k] || {}).unit || "")}">${cell((p.metrics || {})[k])}</td>`).join("")}<td>${p.source_url ? `<a href="${esc(p.source_url)}" target="_blank" rel="noopener" aria-label="Source for ${esc(p.period)}">↗</a>` : ""}</td></tr>`).join("")}</tbody></table></div>
+        <p class="bs-fin-s">Figures as each company reported them, with the unit it used (hover a cell for the company's own label). Money in millions unless marked; EPS and HEPS in cents (c) or the company's currency cents. ↗ opens the document each period came from.</p>`;
+    }
+
     function coBody(t, tab) {
       const c = BY[t], D = DOCS[t] || {}, ps = periodsOf(t);
       const nw = ((news.companies || {})[t] || []).map((n) => ({ ...n, c }));
@@ -176,7 +204,7 @@
         return ss.length ? `<div class="bs-list">${ss.map((x) => `<div class="bs-it"><span class="ic">${logo(c)}<i>${ic("News")}</i></span><a class="tx" href="${esc(x.url)}" target="_blank" rel="noopener"><b>SENS<small>${esc(fmtDay(x.date))}</small></b><p>${esc(x.title)} <span>(${esc(host(x.url))})</span></p></a></div>`).join("")}</div>
           <p class="bs-more-l">SENS is the JSE's company announcement service. Links open the copy on the company's site or a news service that republishes SENS.</p>` : '<p class="bs-empty">No announcements collected yet.</p>';
       }
-      if (tab === "financials") return `<h3>${FIN[t] ? esc(FIN[t].period) + " results" : "Financials"}</h3>${finTable(t, true)}`;
+      if (tab === "financials") return `${FIN[t] ? `<h3>${esc(FIN[t].period)} results</h3>${finTable(t, true)}` : ""}${histView(t)}`;
       if (tab === "mentions") return `<div class="bs-list">${nw.length ? nw.map(newsRow).join("") : '<p class="bs-empty">Nothing in the news in the last two weeks.</p>'}</div>`;
       const rel = C.filter((x) => x.ticker !== t && x.sector && x.sector === c.sector);
       const slides = ps.map((p) => ({ p, d: has(p, "Presentation") })).filter((x) => x.d).slice(0, 4);
@@ -242,6 +270,7 @@
       if (el.dataset.coBack) return openCo(el.dataset.coBack);
       if (el.dataset.ev) return openEv(el.dataset.ev, +el.dataset.i);
       if (el.dataset.tab) return openCo(el.dataset.co, el.dataset.tab);
+      if (el.dataset.fk) { fst.kind = el.dataset.fk; const t = (location.hash.slice(1).split("/")[0] || "").toUpperCase(); return openCo(t, "financials"); }
       if (el.dataset.f) { const t = el.dataset.f; follow = isF(t) ? follow.filter((x) => x !== t) : [...follow, t]; saveFollow(); drawAll(); $("#bs-sheet").querySelectorAll(`[data-f="${t}"]`).forEach((b) => { b.classList.toggle("on", isF(t)); b.textContent = isF(t) ? "Following" : "Follow"; }); return; }
       if (el.dataset.t) return openCo(el.dataset.t);
       if (el.dataset.s) { st.scope = el.dataset.s; st.day = null; return drawAll(); }
@@ -250,6 +279,10 @@
       if (el.id === "bs-all") { st.all = !st.all; return drawAct(); }
       if (el.classList.contains("bs-bell")) { st.scope = follow.length ? "follow" : "all"; drawAll(); $("#bs-cal-h").scrollIntoView({ behavior: "smooth", block: "start" }); }
     });
+    const tipAt = (g) => { const tip = $("#bs-sheet .bs-tip"); if (!tip) return; if (!g) { tip.hidden = true; return; } const r = g.getBoundingClientRect(); tip.textContent = g.dataset.tip; tip.hidden = false; tip.style.left = Math.min(innerWidth - 220, Math.max(8, r.left + r.width / 2 - 100)) + "px"; tip.style.top = (r.top - 44) + "px"; };
+    root.addEventListener("pointerover", (e) => tipAt(e.target.closest("#bs-sheet g.bar")));
+    root.addEventListener("focusin", (e) => tipAt(e.target.closest("#bs-sheet g.bar")));
+    root.addEventListener("pointerout", (e) => { if (e.target.closest("#bs-sheet g.bar")) tipAt(null); });
     $("#bs-q").addEventListener("input", (e) => { st.q = e.target.value; drawGrid(); });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#bs-sheet").hidden) closeCo(); });
 

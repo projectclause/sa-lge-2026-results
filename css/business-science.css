@@ -263,3 +263,28 @@
 .bs-chg.up { color: #7ee2a0; } .bs-chg.dn { color: #ff8a80; }
 .bs-fin-s { color: #8a8b92; font-size: 13px; line-height: 1.5; margin: 12px 0 0; }
 .bs-fin-s a { color: #c9cad0; text-decoration: underline; }
+/* five-year history charts and table */
+.bs-hc { margin: 0 0 18px; padding: 14px 16px 10px; border-radius: 16px; background: #1c1d20; }
+.bs-hc figcaption { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 2px 10px; margin-bottom: 8px; }
+.bs-hc figcaption b { font-size: 16px; }
+.bs-hc figcaption span { grid-row: 2; color: #8a8b92; font-size: 12.5px; }
+.bs-hc figcaption em { grid-row: 1 / span 2; grid-column: 2; font-style: normal; font-size: 20px; font-weight: 700; text-align: right; }
+.bs-hc figcaption em small { display: block; font-size: 12px; font-weight: 500; color: #8a8b92; }
+.bs-hc svg { width: 100%; height: auto; display: block; overflow: visible; }
+.bs-hc .bar rect:first-child { fill: #6e7079; }
+.bs-hc .bar.last rect:first-child { fill: #e9e9ec; }
+.bs-hc .bar:hover rect:first-child, .bs-hc .bar:focus rect:first-child { fill: #3b82f6; }
+.bs-hc .bar:focus { outline: none; }
+.bs-hc .hit { fill: transparent; cursor: pointer; }
+.bs-hc .base { stroke: #3a3b40; stroke-width: 1; }
+.bs-hc text { fill: #8a8b92; font-size: 11px; font-family: var(--font); }
+.bs-tip { position: fixed; z-index: 90; width: 200px; padding: 7px 10px; border-radius: 10px; background: #f4f4f5; color: #111; font-size: 13px; font-weight: 600; text-align: center; pointer-events: none; box-shadow: 0 6px 20px rgba(0,0,0,.35); }
+.bs-fk { padding: 0 0 12px; margin: 0; }
+.bs-htab { overflow-x: auto; margin: 0 -20px; padding: 0 20px; }
+.bs-htab table { border-collapse: collapse; min-width: 560px; width: 100%; font-variant-numeric: tabular-nums; }
+.bs-htab th, .bs-htab td { padding: 10px 8px; border-bottom: 1px solid #2c2d31; text-align: right; font-size: 14px; white-space: nowrap; }
+.bs-htab thead th { color: #9b9ca3; font-weight: 600; font-size: 12.5px; }
+.bs-htab tbody th { text-align: left; font-weight: 600; }
+.bs-htab tbody th small { display: block; color: #8a8b92; font-weight: 400; font-size: 11.5px; }
+.bs-htab th:first-child, .bs-htab td:first-child { position: sticky; left: 0; background: #111214; text-align: left; }
+.bs-htab a { color: #c9cad0; text-decoration: none; font-size: 16px; }
