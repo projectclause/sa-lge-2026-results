@@ -1683,3 +1683,13 @@ body:has(.secmenu[open]) { overflow: hidden; }
   box-shadow: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -1px 0 rgba(140,196,228,.4), inset 1px 0 0 rgba(255,200,230,.3), inset -1px 0 0 rgba(140,196,228,.35), 0 14px 40px rgba(16,32,64,.16), 0 2px 6px rgba(16,32,64,.06);
 }
 @media (max-width: 620px) { .pl-infopop { box-shadow: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -1px 0 rgba(140,196,228,.4), inset 1px 0 0 rgba(255,200,230,.3), inset -1px 0 0 rgba(140,196,228,.35), 0 10px 28px rgba(16,32,64,.12); background: linear-gradient(180deg, rgba(246,250,253,.9), rgba(228,240,249,.75)); } }
+
+/* Ask bar answers type in like a chat reply (js/search.js, js/saffa-ask.js) */
+.ask-dots { display: inline-flex; gap: 4px; padding: 4px 0; }
+.ask-dots i { width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .35; animation: ask-dot 1s ease-in-out infinite; }
+.ask-dots i:nth-child(2) { animation-delay: .15s; } .ask-dots i:nth-child(3) { animation-delay: .3s; }
+@keyframes ask-dot { 0%, 80%, 100% { opacity: .25; transform: translateY(0); } 40% { opacity: .8; transform: translateY(-3px); } }
+.ask-caret { display: inline-block; width: 7px; height: 1em; margin-left: 2px; vertical-align: -2px; border-radius: 2px; background: currentColor; opacity: .55; animation: ask-blink .8s steps(2) infinite; }
+@keyframes ask-blink { 50% { opacity: 0; } }
+.ask-in-fade { animation: ask-fade .3s ease-out; }
+@keyframes ask-fade { from { opacity: 0; transform: translateY(4px); } }
