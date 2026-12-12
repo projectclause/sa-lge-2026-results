@@ -22,7 +22,9 @@
   // a steady colour per company for its monogram
   const hue = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
   const mono = (c) => (c.mono || c.short.replace(/[^A-Za-z0-9 ]/g, "").split(/\s+/).map((w) => w[0]).join("").slice(0, 3) || c.ticker).toUpperCase();
-  const logo = (c) => `<span class="bs-logo" style="--lc:hsl(${hue(c.ticker)} 55% 38%)">${esc(mono(c))}${c.domain ? `<img alt="" loading="lazy" src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(c.domain)}&sz=128" onload="if(this.naturalWidth>=64)this.classList.add('ok')">` : ""}</span>`;
+  // the company's own logo (assets/business-science/logos), else its site icon over a monogram
+  const logo = (c) => c.logo ? `<span class="bs-logo own" style="--lb:${esc(c.logo_bg || "#fff")}"><img class="ok" alt="" loading="lazy" src="${esc(c.logo)}"></span>`
+    : `<span class="bs-logo" style="--lc:hsl(${hue(c.ticker)} 55% 38%)">${esc(mono(c))}${c.domain ? `<img alt="" loading="lazy" src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(c.domain)}&sz=128" onload="if(this.naturalWidth>=64)this.classList.add('ok')">` : ""}</span>`;
   const ICON = { News: '<path d="M5 4h11a2 2 0 0 1 2 2v13H7a2 2 0 0 1-2-2zM18 9h1.5a1.5 1.5 0 0 1 1.5 1.5V17a2 2 0 0 1-2 2M8 8h7M8 12h7M8 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
     Results: '<path d="M5 20V10M12 20V4M19 20v-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
     Event: '<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' };

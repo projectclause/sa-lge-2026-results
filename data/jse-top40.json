@@ -47,7 +47,9 @@
      "source": "https://www.absa.africa/investor-relations/shareholders/",
      "note": "Provisional per company calendar"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/ABG.webp",
+   "logo_bg": "#d00031"
   },
   {
    "ticker": "AGL",
@@ -79,7 +81,9 @@
      "webcast_url": null,
      "source": "https://www.angloamerican.com/investors/investor-calendar"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/AGL.webp",
+   "logo_bg": "#1a1e21"
   },
   {
    "ticker": "ANG",
@@ -111,7 +115,9 @@
      "webcast_url": null,
      "source": "https://www.anglogoldashanti.com/investors/shareholders/events-calendar/"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/ANG.webp",
+   "logo_bg": "#e28b1d"
   },
   {
    "ticker": "ANH",
@@ -143,7 +149,9 @@
      "webcast_url": null,
      "source": "https://www.ab-inbev.com/investors/events-center"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/ANH.webp",
+   "logo_bg": "#1a1e21"
   },
   {
    "ticker": "APN",
@@ -164,7 +172,9 @@
    ],
    "q": "\"Aspen Pharmacare\" OR \"Aspen Pharma\" OR \"Stephen Saad\"",
    "re": "Aspen Pharma|Aspen['’]s|Aspen (shares|results|profit|CEO|Holdings|drug|vaccine|sells|buys)|Stephen Saad",
-   "x": "Aspen Institute|Aspen Times|Colorado|Snowmass|aspen trees|Emerson|AspenTech|Aspen Unified"
+   "x": "Aspen Institute|Aspen Times|Colorado|Snowmass|aspen trees|Emerson|AspenTech|Aspen Unified",
+   "logo": "assets/business-science/logos/APN.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "BHG",
@@ -210,7 +220,9 @@
      "webcast_url": null,
      "source": "https://www.bhp.com/investor-centre/financial-calendar"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/BHG.webp",
+   "logo_bg": "#e55400"
   },
   {
    "ticker": "BID",
@@ -235,7 +247,9 @@
      "webcast_url": null,
      "source": "https://www.moneyweb.co.za/mny_sens/bid-corporation-limited-capital-markets-update-6/"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/BID.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "BTI",
@@ -263,7 +277,9 @@
    ],
    "q": "\"British American Tobacco\" OR \"BAT\" tobacco",
    "re": "British American Tobacco|\\bBAT\\b",
-   "x": "cricket|Lashes|nerf|species|coronavirus|Proteas"
+   "x": "cricket|Lashes|nerf|species|coronavirus|Proteas",
+   "logo": "assets/business-science/logos/BTI.webp",
+   "logo_bg": "#17478b"
   },
   {
    "ticker": "BVT",
@@ -282,7 +298,9 @@
      "source": "https://www.moneyweb.co.za/mny_sens/the-bidvest-group-limited-report-on-agm-proceedings-granting-and-acceptance-of-long-term-incentive-awards-director-dealings-in-securities-and-notice-in-terms-of-section-455-companies-act-of-2008/"
     }
    ],
-   "x": "Bafana|Wits|midfielder|football|soccer|\\bstar\\b"
+   "x": "Bafana|Wits|midfielder|football|soccer|\\bstar\\b",
+   "logo": "assets/business-science/logos/BVT.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "CFR",
@@ -307,7 +325,9 @@
      "webcast_url": null,
      "source": "https://www.richemont.com/investors/corporate-calendar/"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/CFR.webp",
+   "logo_bg": "#00446f"
   },
   {
    "ticker": "CLS",
@@ -349,7 +369,9 @@
     }
    ],
    "q": "\"Clicks Group\" OR \"Clicks pharmacy\" OR \"Clicks stores\"",
-   "re": "Clicks (Group|pharmac|stor|shares|profit|results|sales|CEO|retail|chain|says|reports|posts|plans|opens|expands|to open)|Clicks['’]"
+   "re": "Clicks (Group|pharmac|stor|shares|profit|results|sales|CEO|retail|chain|says|reports|posts|plans|opens|expands|to open)|Clicks['’]",
+   "logo": "assets/business-science/logos/CLS.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "CPI",
@@ -367,7 +389,9 @@
      "webcast_url": "https://www.capitecbank.co.za/investor-relations/financial-results/2027/",
      "source": "https://www.moneyweb.co.za/mny_sens/capitec-limited-unaudited-condensed-consolidated-financial-results-and-ordinary-cash-dividend-declaration-for-the-6-months-ended-31-august-2026/"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/CPI.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "DSY",
@@ -403,7 +427,9 @@
    ],
    "q": "\"Discovery Limited\" OR \"Discovery Health\" OR \"Discovery Bank\" OR \"Discovery Vitality\" OR \"Discovery Insure\" OR \"Adrian Gore\"",
    "re": "Discovery (Health|Bank|Vitality|Insure|Invest|Life|Limited|Group|Ltd|CEO|shares|results|profit|Medical)|Adrian Gore|Vitality",
-   "x": "Beyond Discovery"
+   "x": "Beyond Discovery",
+   "logo": "assets/business-science/logos/DSY.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "FSR",
@@ -436,7 +462,9 @@
      "source": "https://www.firstrand.co.za/investors/key-investor-dates/",
      "note": "Company key-dates page text is jumbled; 4 March 2027 appears matched to interim results for six months ending 31 Dec 2026"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/FSR.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "GFI",
@@ -462,7 +490,9 @@
      "source": "https://www.moneyweb.co.za/tools-and-data/click-a-company/GFI/",
      "note": "Moneyweb lists as confirmed; other sources cite 25 Feb or 18 Feb 2027"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/GFI.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "GLN",
@@ -487,7 +517,9 @@
      "webcast_url": null,
      "source": "https://www.glencore.com/publications/latest-presentations-and-events"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/GLN.webp",
+   "logo_bg": "#1a1e21"
   },
   {
    "ticker": "GRT",
@@ -526,7 +558,9 @@
      "webcast_url": null,
      "source": "https://rodemedia.co.za/wp-content/uploads/2026/11/GRT-FY27-Three-Month-Update-Final12.pdf"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/GRT.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "HAR",
@@ -553,7 +587,9 @@
     }
    ],
    "q": "\"Harmony Gold\"",
-   "re": "Harmony Gold|Harmony['’]s? (gold|output|results|shares|profit|mine|production|CEO)"
+   "re": "Harmony Gold|Harmony['’]s? (gold|output|results|shares|profit|mine|production|CEO)",
+   "logo": "assets/business-science/logos/HAR.webp",
+   "logo_bg": "#e31f1f"
   },
   {
    "ticker": "IMP",
@@ -592,7 +628,9 @@
      "webcast_url": null,
      "source": "https://www.implats.co.za/investor-overview.php"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/IMP.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "INP",
@@ -618,7 +656,9 @@
      "source": "https://www.moneyweb.co.za/mny_sens/investec-limited-reviewed-condensed-combined-consolidated-financial-results-for-the-six-months-ended-30-september-2026-and-cash-dividend-declaration/"
     }
    ],
-   "x": "Champions Cup|rugby|Leinster|Sharks|cricket|hockey|polo|Lineups|Rugbypass|Confluence|Reports Investec Trading|Investec Trading"
+   "x": "Champions Cup|rugby|Leinster|Sharks|cricket|hockey|polo|Lineups|Rugbypass|Confluence|Reports Investec Trading|Investec Trading",
+   "logo": "assets/business-science/logos/INP.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "MRP",
@@ -637,7 +677,9 @@
      "source": "https://senspdf.jse.co.za/documents/SENS_20261120_S606961.pdf"
     }
    ],
-   "x": "Kildare|Ballina|Irish|Ireland|Galway|Cork|Dublin|Limerick|Mayo|Wexford|Sligo|Kerry|Donegal|westernpeople|wlrfm|Business Post|Waterford|Tipperary|Clare|RTE"
+   "x": "Kildare|Ballina|Irish|Ireland|Galway|Cork|Dublin|Limerick|Mayo|Wexford|Sligo|Kerry|Donegal|westernpeople|wlrfm|Business Post|Waterford|Tipperary|Clare|RTE",
+   "logo": "assets/business-science/logos/MRP.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "MTN",
@@ -658,7 +700,9 @@
    ],
    "q": "\"MTN Group\" OR \"MTN South Africa\" OR \"MTN Nigeria\" OR \"MTN Ghana\" OR \"MTN Uganda\"",
    "re": "\\bMTN\\b",
-   "x": "golf|Pro Tee|MTN ?8|Wafa|football|soccer|league|Bafana|final leg"
+   "x": "golf|Pro Tee|MTN ?8|Wafa|football|soccer|league|Bafana|final leg",
+   "logo": "assets/business-science/logos/MTN.webp",
+   "logo_bg": "#ffcc00"
   },
   {
    "ticker": "NED",
@@ -684,7 +728,9 @@
      "source": "https://group.nedbank.co.za/content/dam/group/pdf/20_financial-results/2026/nedbank-group-pre-close-calls/20261201-pre-close-call-update-nedbank.pdf",
      "note": "'On or about'"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/NED.webp",
+   "logo_bg": "#016241"
   },
   {
    "ticker": "NPH",
@@ -711,7 +757,9 @@
     }
    ],
    "x": "Western Australia|\\bWA\\b|Avon|Shire",
-   "re": "Northam Platinum|Northam['’]s|Northam (shares|results|output|production|CEO)"
+   "re": "Northam Platinum|Northam['’]s|Northam (shares|results|output|production|CEO)",
+   "logo": "assets/business-science/logos/NPH.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "NPN",
@@ -736,7 +784,9 @@
      "webcast_url": "https://naspers-and-prosus-fy2027-half-year-results.open-exchange.net/",
      "source": "https://www.moneyweb.co.za/mny_sens/naspers-limited-interim-results-announcement-for-the-six-months-ended-30-september-2026/"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/NPN.webp",
+   "logo_bg": "#1a1e21"
   },
   {
    "ticker": "NRP",
@@ -768,7 +818,9 @@
      "webcast_url": null,
      "source": "https://www.moneyweb.co.za/mny_sens/nepi-rockcastle-nv-financial-reporting-schedule-2/"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/NRP.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "OMU",
@@ -787,7 +839,9 @@
      "source": "https://www.londonstockexchange.com/en/news/article/OMU/q3-2026-voluntary-operating-update-27-11-2026/20f1-b4-08-4c-80-4175bc"
     }
    ],
-   "x": "Chymamusique|YoMzansi|lyrics|feat\\.|\\bsong\\b"
+   "x": "Chymamusique|YoMzansi|lyrics|feat\\.|\\bsong\\b",
+   "logo": "assets/business-science/logos/OMU.webp",
+   "logo_bg": "#32a565"
   },
   {
    "ticker": "OUT",
@@ -812,7 +866,9 @@
      "webcast_url": null,
      "source": "https://senspdf.jse.co.za/documents/SENS_20261008_S604600.pdf"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/OUT.webp",
+   "logo_bg": "#79378a"
   },
   {
    "ticker": "PAN",
@@ -846,7 +902,9 @@
     }
    ],
    "q": "\"Pan African Resources\"",
-   "re": "Pan African Resources"
+   "re": "Pan African Resources",
+   "logo": "assets/business-science/logos/PAN.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "PPH",
@@ -864,7 +922,9 @@
      "webcast_url": "https://pepkor.co.za/latest-results/",
      "source": "https://pepkor.co.za/wp-content/uploads/Pepkor-FY26-results.pdf"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/PPH.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "PRX",
@@ -882,7 +942,9 @@
      "webcast_url": "https://naspers-and-prosus-fy2027-half-year-results.open-exchange.net/",
      "source": "https://www.prosus.com/investors/financial-information/results"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/PRX.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "REM",
@@ -900,7 +962,9 @@
      "webcast_url": null,
      "source": "https://www.remgro.com/agm-details-notices"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/REM.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "RNI",
@@ -926,7 +990,9 @@
      "source": "https://senspdf.jse.co.za/documents/2026/JSE/ISSE/RNIE/RMS30Sep26.pdf"
     }
    ],
-   "x": "Graaff"
+   "x": "Graaff",
+   "logo": "assets/business-science/logos/RNI.webp",
+   "logo_bg": "#ffffff"
   },
   {
    "ticker": "SBK",
@@ -958,7 +1024,9 @@
      "webcast_url": null,
      "source": "https://www.standardbank.com/sbg/standard-bank-group/investor-relations/equity-investors/investor-calendar"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/SBK.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "SHP",
@@ -994,7 +1062,9 @@
    ],
    "q": "\"Shoprite\" South Africa",
    "re": "\\bShoprite\\b",
-   "x": "Wakefern|Long Island|Bethpage|Nassau|Emerson|New Jersey|\\bNJ\\b|Connecticut|Delaware|Maryland|Pennsylvania|New York|News12|Newsday|WDHA"
+   "x": "Wakefern|Long Island|Bethpage|Nassau|Emerson|New Jersey|\\bNJ\\b|Connecticut|Delaware|Maryland|Pennsylvania|New York|News12|Newsday|WDHA",
+   "logo": "assets/business-science/logos/SHP.webp",
+   "logo_bg": "#ee1b22"
   },
   {
    "ticker": "SLM",
@@ -1012,7 +1082,9 @@
      "webcast_url": null,
      "source": "https://www.sanlam.com/downloads/results-announcements/2026/2026-nine-month-operational-update.pdf"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/SLM.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "SOL",
@@ -1051,7 +1123,9 @@
      "webcast_url": null,
      "source": "https://www.sasol.com/investor-centre/investor-calendar"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/SOL.webp",
+   "logo_bg": "#183e6a"
   },
   {
    "ticker": "SSW",
@@ -1083,7 +1157,9 @@
      "webcast_url": null,
      "source": "https://www.sibanyestillwater.com/news-investors/events/"
     }
-   ]
+   ],
+   "logo": "assets/business-science/logos/SSW.webp",
+   "logo_bg": "#f0f3fb"
   },
   {
    "ticker": "VAL",
@@ -1127,7 +1203,9 @@
      "source": "https://vodacom.com/pdf/sens/2026/vodacom-group-interim-results-and-cash-dividend-distribution-for-the-six-months-ended-30-september-2026.pdf"
     }
    ],
-   "x": "Bulls|Ackermann|Pirates|rugby|Montpellier|\\bURC\\b|football|soccer|Banyana"
+   "x": "Bulls|Ackermann|Pirates|rugby|Montpellier|\\bURC\\b|football|soccer|Banyana",
+   "logo": "assets/business-science/logos/VOD.webp",
+   "logo_bg": "#e60000"
   }
  ]
 }

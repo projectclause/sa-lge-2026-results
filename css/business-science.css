@@ -146,3 +146,7 @@
   .bs-tabs a svg { width: 23px; height: 23px; }
   .bs-tabs a[aria-current] { background: rgba(255,255,255,.12); color: #fff; }
 }
+.bs-logo.own { background: transparent; }
+.bs-logo.own img { padding: 0; background: transparent; object-fit: cover; }
+.bs-logo.own { background: var(--lb, #fff); }
+.bs-st .bs-logo.own img { transform: scale(.8); } /* circles cut the corners: keep wordmarks inside */
