@@ -375,7 +375,8 @@ body.bs-page *:not(.brand):not(.brand *), body.bs-page input, body.bs-page butto
 }
 
 /* ---- company tracker (Shoprite first), laid out like the Mayors Tracker ---- */
-.bs-trk { margin: 26px 0 30px; }
+.bs-trk { margin: 8px 0 26px; }
+.bs-trk + .bs-top { margin-top: 4px; }
 /* the company tracker: the home page's story card ("Important people in this story"), in the section's dark colours */
 .trk-card { background: #18191c; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; }
 .trk-chead { display: flex; align-items: center; gap: 9px; padding: 16px 18px 0; }
@@ -412,7 +413,7 @@ body.bs-page *:not(.brand):not(.brand *), body.bs-page input, body.bs-page butto
 .trk-foot a { color: inherit; text-decoration: underline; }
 .trk-co { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 @media (max-width: 700px) {
-  .bs-trk { margin: 18px 0 26px; }
+  .bs-trk { margin: 14px 0 22px; }
   .trk-card { background: #12202f; border-color: #22364a; }
   .trk-ring > img, .trk-ring > .bs-logo { border-color: #12202f; }
   .trk-pick, .trk-all, .trk-foot { border-color: #22364a; }
