@@ -9,6 +9,9 @@ import sys, os, re, glob, json
 SRC = sys.argv[1]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 TS = re.compile(r"(\d+):(\d\d):(\d\d)\.(\d+)")
+# paragraph where the Q&A starts, checked by reading each transcript; leave a company out when the start is not clear
+QA = {"ABG": 57, "ANG": 36, "ANH": 29, "APN": 117, "BID": 78, "BVT": 79, "CFR": 45, "CPI": 106, "DSY": 134, "FSR": 116, "GFI": 57, "GLN": 52, "GRT": 81, "IMP": 55, "MTN": 95, "NPH": 92, "NPN": 70, "PPH": 173, "SHP": 112, "SSW": 121}
+
 def sec(s):
     h, m, x, ms = TS.match(s).groups(); return int(h) * 3600 + int(m) * 60 + int(x) + int(ms) / 1000
 
@@ -65,8 +68,9 @@ for key, (_, f) in sorted(by.items()):
     ps = paras(ws) if len(ws) > 50 else paras(plain(f))
     if not ps: continue
     dur = round(max(p[0] for p in ps) + 10)
-    json.dump({"ticker": tk, "company": co, "label": label, "paras": ps}, open(os.path.join(OUT, "webcasts", tk + ".json"), "w"), ensure_ascii=False)
-    index[tk] = {"label": label, "file": key, "paras": len(ps), "words": sum(len(p[1].split()) for p in ps), "approx_dur": dur}
+    qa = ps[QA[tk]][0] if tk in QA and QA[tk] < len(ps) else None
+    json.dump({"ticker": tk, "company": co, "label": label, "paras": ps, "qa": qa}, open(os.path.join(OUT, "webcasts", tk + ".json"), "w"), ensure_ascii=False)
+    index[tk] = {"label": label, "file": key, "paras": len(ps), "words": sum(len(p[1].split()) for p in ps), "approx_dur": dur, "qa": qa}
     print(tk, label, len(ps), "paragraphs", index[tk]["words"], "words", f"~{dur//60} min")
 json.dump({"note": "Transcripts are automatic captions of each company's results webcast; names and figures can be misheard.", "webcasts": index},
           open(os.path.join(OUT, "webcasts.json"), "w"), indent=1, ensure_ascii=False)

@@ -411,7 +411,7 @@
           <div class="bs-ch-t"><b><button class="bs-linkbtn" data-t="${esc(t)}">${esc(c.short)}</button></b><span><i>›</i> ${esc(shortLabel(w.label))}${p && p.date ? ` · ${esc(fmtDay(p.date))}` : ""}</span></div>
           <div class="bs-ch-a"><button class="bs-round" data-pc="share" aria-label="Copy link to this transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${followBtn(t, "dark")}</div></div>
         <nav class="bs-ctabs" aria-label="Event">${pi >= 0 ? `<button data-ev="${esc(t)}" data-i="${pi}">Overview</button>` : ""}<button class="on" aria-current="page" id="bs-sh-n">Transcript</button>${tabA(sl, "Slides")}${tabA(rep, "Report")}
-          <span class="sep" aria-hidden="true"></span><button class="bs-playaud" data-pc="play" ${AB ? "" : "disabled"}><span class="bs-cplay">${playI}</span><b>${AB ? "Play audio" : "Audio coming soon"}</b><small>${fmtT(w.approx_dur)}</small></button></nav>
+          <span class="sep" aria-hidden="true"></span><button class="bs-playaud" data-pc="play" ${AB ? "" : "disabled"}><span class="bs-cplay">${playI}</span><b>${AB ? "Play audio" : "Audio coming soon"}</b><small>${fmtT(w.approx_dur)}</small></button>${w.qa != null ? `<button class="bs-qa" data-pc="qa" aria-label="Jump to the Q&A, at ${fmtT(w.qa)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Q&amp;A</b></button>` : ""}</nav>
         <div class="bs-txbar"><button class="bs-pc" data-pc="copy" aria-label="Copy transcript" title="Copy transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button class="bs-pc" data-pc="dl" aria-label="Download transcript" title="Download transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="bs-pc" data-pc="follow" aria-pressed="${cast.follow}" aria-label="Follow along with the audio" title="Follow along with the audio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <label class="bs-find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="bs-find" type="search" placeholder="Find" aria-label="Find in transcript" value="${esc(cast.q)}"><span id="bs-findn"></span><button class="bs-pc" data-pc="up" aria-label="Previous match">⌃</button><button class="bs-pc" data-pc="down" aria-label="Next match">⌄</button></label></div>
         <div class="bs-txl" id="bs-txl"><p class="bs-dim">Loading transcript…</p></div>
@@ -442,7 +442,7 @@
       const box = $("#bs-txl"); if (!box) return;
       if (!cast.paras.length) { box.innerHTML = '<p class="bs-dim">The transcript could not be loaded.</p>'; return; }
       cast.cur = au.currentTime > 0 ? paraAt(au.currentTime) : -1;
-      box.innerHTML = cast.paras.map((p, k) => `<article class="bs-txc${k === cast.cur ? " on" : ""}" data-k="${k}">${cardHead(k)}<p>${cardBody(k)}</p></article>`).join("");
+      const qk = qaPara(); box.innerHTML = cast.paras.map((p, k) => `${k === qk ? '<div class="bs-qamark" id="bs-qamark">Q&amp;A begins</div>' : ""}<article class="bs-txc${k === cast.cur ? " on" : ""}" data-k="${k}">${cardHead(k)}<p>${cardBody(k)}</p></article>`).join("");
       findCount();
     }
     function findCount() {
@@ -451,6 +451,7 @@
       n.textContent = cast.q ? (ms.length ? `${Math.min(cast.hit + 1, ms.length)} of ${ms.length}` : "0 of 0") : "";
       return ms;
     }
+    function qaPara() { const q = (WC[cast.t] || {}).qa; return q == null ? -1 : cast.paras.findIndex((p) => p[0] >= q - 0.05); }
     function paraAt(x) { let i = 0; for (let k = 0; k < cast.paras.length; k++) { if (cast.paras[k][0] <= x + 0.3) i = k; else break; } return i; }
     function paintCast(force) {
       drawDock();
@@ -471,12 +472,13 @@
         m.addEventListener("click", (ev) => { const b = ev.target.closest("[data-pc],[data-cast]"); if (!b) return; if (b.dataset.cast) return openCast(b.dataset.cast); castCtl(b); });
         m.addEventListener("input", (ev) => { if (ev.target.matches(".bs-seek")) au.currentTime = +ev.target.value; });
         m.innerHTML = `<button class="bs-dock-o" data-cast=""></button><div class="bs-dock-bar"><input class="bs-seek" type="range" min="0" step="1" aria-label="Position in the webcast"><span class="bs-dock-tm"></span></div>
-          <div class="bs-dock-c"><button class="bs-pc" data-pc="-15" aria-label="Back 15 seconds">${skipI(-1)}</button><button class="bs-pc bs-dock-pp" data-pc="play"></button><button class="bs-pc" data-pc="15" aria-label="Forward 15 seconds">${skipI(1)}</button><button class="bs-pc bs-spd" data-pc="speed" aria-label="Playback speed"></button><button class="bs-pc bs-dock-tx" data-cast="" aria-label="Open transcript" title="Transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M12 6v13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button><button class="bs-pc" data-pc="stop" aria-label="Close player">✕</button></div>`;
+          <div class="bs-dock-c"><button class="bs-pc" data-pc="-15" aria-label="Back 15 seconds">${skipI(-1)}</button><button class="bs-pc bs-dock-pp" data-pc="play"></button><button class="bs-pc" data-pc="15" aria-label="Forward 15 seconds">${skipI(1)}</button><button class="bs-pc bs-spd" data-pc="speed" aria-label="Playback speed"></button><button class="bs-qa bs-dock-qa" data-pc="qa" aria-label="Jump to the Q&A"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Q&amp;A</b></button><button class="bs-pc bs-dock-tx" data-cast="" aria-label="Open transcript" title="Transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M12 6v13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button><button class="bs-pc" data-pc="stop" aria-label="Close player">✕</button></div>`;
       }
       m.hidden = false; document.body.classList.add("bs-docked");
       m.querySelectorAll("[data-cast]").forEach((b) => { b.dataset.cast = cast.t; });
       const o = m.querySelector(".bs-dock-o"); if (o.dataset.k !== cast.t) { o.dataset.k = cast.t; o.innerHTML = `${logo(c)}<span><b>${esc(c.short)}</b><small>${esc(shortLabel(w.label))}</small></span>`; }
       const sk = m.querySelector(".bs-seek"); if (!sk.matches(":active")) { sk.max = Math.round(d); sk.value = Math.round(x); sk.style.setProperty("--p", (d ? x / d * 100 : 0) + "%"); }
+      const qa = w.qa; m.querySelector(".bs-dock-qa").hidden = qa == null; m.querySelector(".bs-dock-bar").style.setProperty("--qa", qa != null && d ? (qa / d * 100) + "%" : "-10%"); m.classList.toggle("has-qa", qa != null);
       m.querySelector(".bs-dock-tm").textContent = `${fmtT(x)} / ${fmtT(d)}`;
       const pp = m.querySelector(".bs-dock-pp"); pp.innerHTML = au.paused ? playI : pauseI; pp.setAttribute("aria-label", au.paused ? "Play" : "Pause");
       m.querySelector(".bs-spd").textContent = au.playbackRate + "×";
@@ -489,6 +491,12 @@
       if (k === "play") { if (au.paused) au.play().catch(() => {}); else au.pause(); }
       else if (k === "speed") { const s = cast.speeds; au.playbackRate = s[(s.indexOf(au.playbackRate) + 1) % s.length]; drawDock(); }
       else if (k === "stop") { au.pause(); cast.save(); au.currentTime = 0; drawDock(); drawListen(); }
+      else if (k === "qa") {
+        const q = (WC[cast.t] || {}).qa; if (q == null) return;
+        if (AB) { au.currentTime = q; if (au.paused) au.play().catch(() => {}); }
+        const go = () => { const mk = document.getElementById("bs-qamark"); if (mk) { cast.userScroll = 0; mk.scrollIntoView({ block: "start", behavior: "smooth" }); } };
+        if (document.getElementById("bs-qamark") && !$("#bs-sheet").hidden) go(); else openCast(cast.t).then(() => setTimeout(go, 60));
+      }
       else if (k === "follow") { cast.follow = !cast.follow; el.setAttribute("aria-pressed", cast.follow); if (cast.follow) { cast.userScroll = 0; paintCast(true); } }
       else if (k === "copy" || k === "dl") {
         const c = BY[cast.t], txt = `${c.short} · ${WC[cast.t].label} (automatic transcript)\n\n` + P.map((p) => `[${fmtT(p[0])}] ${p[1]}`).join("\n\n");

@@ -608,3 +608,15 @@ body.bs-docked .bs-castsheet > div { padding-bottom: 120px; }
 .bs-txc header.bare { justify-content: flex-end; margin: -6px -6px 2px 0; }
 .bs-av { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; background: #2a2b30; display: inline-flex; align-items: center; justify-content: center; font-style: normal; font-weight: 700; font-size: 15px; color: #d4d4d8; }
 .bs-txc header b { font-size: 17px; }
+
+/* ---- webcasts: jump to the Q&A ---- */
+.bs-qa { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border: 0; border-radius: 999px; background: #2b2d33; color: #f2f3f5; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.bs-qa svg { width: 16px; height: 16px; }
+.bs-qa:hover { background: #383a41; }
+.bs-qa[hidden] { display: none; }
+.bs-qamark { display: flex; align-items: center; gap: 10px; margin: 18px 2px 10px; color: #f2f3f5; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; scroll-margin-top: 120px; }
+.bs-qamark::before, .bs-qamark::after { content: ""; flex: 1; height: 1px; background: #3a3c43; }
+.bs-dock-bar { position: relative; }
+.bs-dock.has-qa .bs-dock-bar::after { content: ""; position: absolute; left: var(--qa); top: 50%; width: 3px; height: 12px; margin: -6px 0 0 -1px; border-radius: 2px; background: #f2f3f5; pointer-events: none; }
+.bs-dock-qa { height: 30px; padding: 0 11px; font-size: 13px; }
+@media (max-width: 700px) { .bs-ctabs .bs-qa { height: 30px; padding: 0 11px; font-size: 13px; } }
