@@ -13,7 +13,8 @@
   .sg-p h4{margin:0 26px 4px 0;font:700 15px/1.3 "DM Sans",sans-serif}.sg-p .sg-d{margin:0 0 10px;font-size:13px;line-height:1.4;color:#5a6577}
   .sg-x{all:unset;position:absolute;right:12px;top:10px;font-size:20px;line-height:1;color:#5a6577;cursor:pointer;padding:4px}
   .sg-p input,.sg-p textarea{box-sizing:border-box;display:block;width:100%;border:1px solid #d6dae1;border-radius:12px;padding:10px 12px;font:14px "DM Sans",sans-serif;background:#fff;color:#121212;margin:0 0 8px;resize:vertical}
-  .sg-p textarea{height:58px}
+  .sg-p textarea.sg-n{height:58px}
+  .sg-p textarea.sg-u{height:auto;min-height:42px;resize:none;overflow:hidden;word-break:break-all;line-height:1.35}
   .sg-chk{font-size:12.5px;margin:-2px 0 8px;min-height:1em}.sg-chk.ok{color:#0b5d97}.sg-chk.bad{color:#b42318}
   .sg-lab{font:700 11px "DM Sans",sans-serif;letter-spacing:.08em;color:#5a6577;margin:2px 0 6px}
   .sg-sel{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
@@ -43,6 +44,20 @@
   .sg-ok .sg-copy{all:unset;cursor:pointer;display:inline-block;margin-top:10px;font:600 12.5px "DM Sans";padding:7px 12px;border-radius:999px;border:1px solid #d9d9de;background:#fff;color:#121212}`;
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const host = (u) => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) && x.hostname.includes(".") ? x.hostname.replace(/^www\./, "") : null; } catch (e) { return null; } };
+  // tidy a pasted link: add https://, unwrap Google/Facebook redirects, drop tracking tags, trim stray characters
+  const fix = (raw) => {
+    let v = String(raw || "").trim().replace(/^[<("'\s]+|[>)"'.,;\s]+$/g, "");
+    const m = v.match(/https?:\/\/\S+/i); if (m) v = m[0]; // a link pasted with words around it
+    if (v && !/^https?:\/\//i.test(v) && /^[\w-]+(\.[\w-]+)+(\/|$)/.test(v)) v = "https://" + v;
+    let x; try { x = new URL(v); } catch (e) { return v; }
+    for (let k = 0; k < 2; k++) {
+      const inner = (/(^|\.)google\.[a-z.]+$/.test(x.hostname) && x.pathname === "/url" && (x.searchParams.get("q") || x.searchParams.get("url")))
+        || (/(^|\.)facebook\.com$/.test(x.hostname) && x.pathname === "/l.php" && x.searchParams.get("u"));
+      if (!inner) break; try { x = new URL(inner); } catch (e) { break; }
+    }
+    [...x.searchParams.keys()].forEach((k) => { if (/^(utm_|mc_|fbclid$|gclid$|igshid$|ref$|ref_src$|cmpid$|ocid$|s$|smid$|at_|_ga$|share$)/i.test(k)) x.searchParams.delete(k); });
+    x.hash = ""; return x.toString().replace(/\?$/, "");
+  };
   const norm = (u) => { try { const x = new URL(u); return (x.hostname.replace(/^www\./, "") + x.pathname).replace(/\/$/, "").toLowerCase(); } catch (e) { return ""; } };
 
   function mount() {
@@ -62,7 +77,7 @@
       pick = "";
       p.innerHTML = `<button type="button" class="sg-x" aria-label="Close">×</button><h4>Suggest a story for ${esc(name)}</h4>
         <p class="sg-d">Seen a piece we’ve missed? Paste the link. An editor checks every suggestion before anything is added.</p>
-        <input type="url" class="sg-u" placeholder="Paste a link to the article" aria-label="Link to the article" autocomplete="off">
+        <textarea class="sg-u" rows="1" inputmode="url" placeholder="Paste a link to the article" aria-label="Link to the article" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
         <p class="sg-chk" aria-live="polite"></p>
         ${stories.length ? `<p class="sg-lab">IT FITS</p><div class="sg-sel">${stories.map((s) => `<button type="button" aria-pressed="false" data-v="${esc(s.h)}" title="${esc(s.h)}">${esc((s.cat ? s.cat + ": " : "") + s.h.split(/[;:,]/)[0].split(" ").slice(0, 4).join(" ") + "…")}</button>`).join("")}<button type="button" aria-pressed="false" data-v="A new story">New story</button><button type="button" aria-pressed="true" data-v="">Not sure</button></div>` : ""}
         <textarea class="sg-n" placeholder="Optional: why it matters (e.g. it names a new official)" aria-label="Note for the editors"></textarea>
@@ -70,18 +85,25 @@
         <p class="sg-f">Opens your email app, addressed to ${TO}. We only use the link and your note.</p>`;
       const u = p.querySelector(".sg-u"), chk = p.querySelector(".sg-chk"), go = p.querySelector(".sg-go");
       const have = new Set([...document.querySelectorAll("a[href]")].map((a) => norm(a.href)).filter(Boolean));
+      const grow = () => { u.style.height = "auto"; u.style.height = u.scrollHeight + 2 + "px"; };
+      let tidied = false;
+      const tidy = () => { const was = u.value, now = fix(was); if (now && now !== was.trim()) { u.value = now; tidied = true; } grow(); };
       const check = () => {
+        grow();
         const v = u.value.trim(), hst = host(v);
         if (!v) { chk.textContent = ""; chk.className = "sg-chk"; go.disabled = true; return; }
         if (!hst) { chk.textContent = "That doesn’t look like a web link."; chk.className = "sg-chk bad"; go.disabled = true; return; }
         if (have.has(norm(v))) { chk.textContent = "This piece is already on the tracker. Thanks!"; chk.className = "sg-chk bad"; go.disabled = true; return; }
-        chk.textContent = "✓ " + hst; chk.className = "sg-chk ok"; go.disabled = false;
+        chk.textContent = "✓ " + hst + (tidied ? " · link tidied up" : ""); chk.className = "sg-chk ok"; go.disabled = false;
       };
-      u.addEventListener("input", check); u.addEventListener("paste", () => setTimeout(check, 0));
+      u.addEventListener("input", check);
+      u.addEventListener("paste", () => setTimeout(() => { tidy(); check(); }, 0));
+      u.addEventListener("blur", () => { tidy(); check(); });
+      u.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); tidy(); check(); if (!go.disabled) go.focus(); } });
       p.querySelectorAll(".sg-sel button").forEach((b) => b.addEventListener("click", () => { p.querySelectorAll(".sg-sel button").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); pick = b.dataset.v; }));
       p.querySelector(".sg-x").addEventListener("click", close);
       go.addEventListener("click", () => {
-        const link = u.value.trim(), note = p.querySelector(".sg-n").value.trim();
+        const link = fix(u.value), note = p.querySelector(".sg-n").value.trim();
         const body = [`Link: ${link}`, `Tracker: ${name}`, `Story: ${pick || "Not sure"}`, note ? `Note: ${note}` : "", `Sent from: ${location.href.split("#")[0]}`].filter(Boolean).join("\n");
         const subject = `Story suggestion: ${name}`;
         location.href = `mailto:${TO}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
