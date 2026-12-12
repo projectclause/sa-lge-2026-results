@@ -2,6 +2,125 @@
  "updated": "2026-12-12",
  "note": "Company trackers: a company and its board. Names, roles and dates from the company's own directors page.",
  "trackers": {
+  "CFR": {
+   "company": "Richemont",
+   "source": "https://www.richemont.com/about-us/corporate-governance/",
+   "source_checked": "2026-12-12",
+   "note": "Board and company secretary as listed on Richemont's Corporate governance page; all 15 directors re-elected at the AGM on 9 September 2026.",
+   "people": [
+    {
+     "name": "Nicolas Bos",
+     "role": "Group Chief Executive Officer",
+     "detail": "Executive director · CEO and on the board since 2024",
+     "group": "exec",
+     "img": "assets/business-science/people/cfr-nicolas-bos.webp"
+    },
+    {
+     "name": "Burkhart Grund",
+     "role": "Chief Finance Officer",
+     "detail": "Executive director · on the board since 2017",
+     "group": "exec",
+     "img": "assets/business-science/people/cfr-burkhart-grund.webp"
+    },
+    {
+     "name": "Johann Rupert",
+     "role": "Chairman",
+     "detail": "Chairs the Chairman's, Nominations and Senior Executive committees",
+     "group": "chair",
+     "img": "assets/business-science/people/cfr-johann-rupert.webp"
+    },
+    {
+     "name": "Bram Schot",
+     "role": "Non-executive Co-Deputy Chairman",
+     "detail": "Chairs the Compensation Committee · on the board since 2023",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-bram-schot.webp"
+    },
+    {
+     "name": "Anton Rupert",
+     "role": "Non-executive Co-Deputy Chairman",
+     "detail": "Strategic Security Committee · on the board since 2017",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-anton-rupert.webp"
+    },
+    {
+     "name": "Nikesh Arora",
+     "role": "Lead Independent Director",
+     "detail": "Chairs the Strategic Security Committee · on the board since 2017",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-nikesh-arora.webp"
+    },
+    {
+     "name": "Fiona Druckenmiller",
+     "role": "Non-executive Director",
+     "detail": "Compensation Committee · on the board since 2023",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-fiona-druckenmiller.webp"
+    },
+    {
+     "name": "Keyu Jin",
+     "role": "Non-executive Director",
+     "detail": "Compensation and Nominations committees · on the board since 2017",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-keyu-jin.webp"
+    },
+    {
+     "name": "Wendy Luhabe",
+     "role": "Non-executive Director",
+     "detail": "Represents the 'A' shareholders · on the board since 2020",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-wendy-luhabe.webp"
+    },
+    {
+     "name": "Josua Malherbe",
+     "role": "Non-executive Director",
+     "detail": "Deputy Chairman 2013–2024 · on the board since 2010",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-josua-malherbe.webp"
+    },
+    {
+     "name": "Jeff Moss",
+     "role": "Non-executive Director",
+     "detail": "Strategic Security Committee · on the board since 2016",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-jeff-moss.webp"
+    },
+    {
+     "name": "Vesna Nevistic",
+     "role": "Non-executive Director",
+     "detail": "Audit, and Governance and Sustainability committees · on the board since 2017",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-vesna-nevistic.webp"
+    },
+    {
+     "name": "Gary Saage",
+     "role": "Non-executive Director",
+     "detail": "Chairs the Audit Committee · on the board since 2024",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-gary-saage.webp"
+    },
+    {
+     "name": "Patrick Thomas",
+     "role": "Non-executive Director",
+     "detail": "On the board since 2021",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-patrick-thomas.webp"
+    },
+    {
+     "name": "Jasmine Whitbread",
+     "role": "Non-executive Director",
+     "detail": "On the board since 2021",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-jasmine-whitbread.webp"
+    },
+    {
+     "name": "Swen Grundmann",
+     "role": "Group Company Secretary & Director of Corporate Affairs",
+     "detail": "Senior Executive Committee",
+     "group": "exec"
+    }
+   ]
+  },
   "SHP": {
    "company": "Shoprite",
    "source": "https://www.shopriteholdings.co.za/group/directors.html",

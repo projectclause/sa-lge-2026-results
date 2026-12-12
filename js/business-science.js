@@ -107,10 +107,12 @@
       if (x && live.sig && x !== live.sig) { try { const d = await fetch("data/jse-tracker-news.json?v=" + Date.now()).then((r) => r.json()); TRKN = d.trackers || TRKN; } catch (e) {} }
       if (x) live.sig = x; live.at = new Date(); live.n = 60; drawTrk();
     }, 1000);
-    const tst = { tk: Object.keys(TRK)[0], sel: 0, all: false };
+    const nextDate = (tk) => { const c = BY[tk]; const e = c && (c.events || []).map((x) => x.date).filter((d) => dnum(d) >= 0).sort()[0]; return e || "9999"; };
+    const TRK_ORDER = Object.keys(TRK).filter((tk) => BY[tk]).sort((a, b) => nextDate(a).localeCompare(nextDate(b)));
+    const tst = { tk: TRK_ORDER[0], sel: 0, all: false };
     const ago = (t) => { const d = Math.round((Date.now() - Date.parse(t)) / 864e5); return d <= 0 ? "today" : d === 1 ? "yesterday" : fmtShort(t.slice(0, 10)); };
     // the company tracker, drawn like the home page's story card: "Important people at Shoprite" rings, then the picked one
-    const SHORT = { "Chief Executive Officer": "CEO", "Chief Financial Officer": "CFO", "Independent Chairman": "Chairman", "Non-executive Director": "Non-executive", "Alternate Non-executive Director": "Alternate", "Independent Non-executive Director": "Independent" };
+    const SHORT = { "Chief Executive Officer": "CEO", "Chief Financial Officer": "CFO", "Independent Chairman": "Chairman", "Non-executive Director": "Non-executive", "Alternate Non-executive Director": "Alternate", "Independent Non-executive Director": "Independent", "Group Chief Executive Officer": "CEO", "Chief Finance Officer": "CFO", "Chairman": "Chairman", "Non-executive Co-Deputy Chairman": "Deputy chair", "Lead Independent Director": "Lead independent", "Group Company Secretary & Director of Corporate Affairs": "Company Secretary" };
     const sinceTxt = (t) => { const m = Math.max(1, Math.round((Date.now() - Date.parse(t)) / 6e4)); return m < 60 ? `${m}m ago` : m < 1440 ? `${Math.round(m / 60)}h ago` : m < 2880 ? "Yesterday" : `${Math.round(m / 1440)} days ago`; };
     function drawTrk() {
       const el = $("#bs-trk"); const T = TRK[tst.tk]; const c = BY[tst.tk];
@@ -123,22 +125,25 @@
       ppl.filter((q) => !q.co && ppl.filter((r) => !r.co && r.sur === q.sur).length > 1).forEach((q) => { q.sur = q.name[0] + ". " + q.sur; });
       const max = Math.max(1, ...ppl.map((p) => p.n));
       const i = Math.min(tst.sel || 0, ppl.length - 1), p = ppl[i];
-      const ring = (q, cnt) => `<span class="trk-ring${q.co ? " co" : ""}" style="--p:${Math.round(q.n / max * 100)}%">${q.co ? logo(c) : `<img alt="" loading="lazy" src="${esc(q.img)}">`}${cnt ? `<span class="n">${q.n}</span>` : ""}</span>`;
+      const ring = (q, cnt) => `<span class="trk-ring${q.co ? " co" : ""}" style="--p:${Math.round(q.n / max * 100)}%">${q.co ? logo(c) : q.img ? `<img alt="" loading="lazy" src="${esc(q.img)}">` : `<i class="trk-ini">${esc(q.name.split(" ").map((w) => w[0]).join("").slice(0, 2))}</i>`}${cnt ? `<span class="n">${q.n}</span>` : ""}</span>`;
       const newest = ppl.flatMap((q) => q.items).map((x) => x.t).filter(Boolean).sort().pop();
       const its = p.items, shown = tst.all ? its : its.slice(0, 2);
       const list = its.length ? shown.map((x) => `<a class="trk-r" href="${esc(x.url)}" target="_blank" rel="noopener"><span>${esc(x.src)} · ${esc(ago(x.t))}</span>${esc(x.h)}</a>`).join("")
         : `<p class="trk-empty">No stories in the last 30 days name ${esc(p.co ? co : p.name)}${p.co ? "" : " with " + esc(co)}.</p>`;
       const more = its.length > 2 ? `<button class="trk-all" type="button"><span class="sar">${tst.all ? "Show fewer" : `See all ${its.length} reports`} <i aria-hidden="true">${tst.all ? "↑" : "→"}</i></span></button>` : "";
       const today = new Date().toLocaleDateString("en-ZA", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Africa/Johannesburg" });
-      el.innerHTML = `<p class="trk-date">${esc(today)}</p><article class="trk-card">
+      const nxt = (BY[tst.tk].events || []).filter((x) => dnum(x.date) >= 0).sort((a, b) => a.date.localeCompare(b.date))[0];
+      const sw = TRK_ORDER.length > 1 ? `<div class="trk-sw" role="tablist" aria-label="Company trackers">${TRK_ORDER.map((tk) => `<button type="button" role="tab" data-tk="${esc(tk)}" aria-selected="${tk === tst.tk}">${logo(BY[tk])}<span>${esc(TRK[tk].company || BY[tk].short)}</span></button>`).join("")}</div>` : "";
+      el.innerHTML = `<div class="trk-top"><p class="trk-date">${esc(today)}</p>${sw}</div><article class="trk-card">
         <p class="live trk-live"><span class="live-b">LIVE</span><span class="live-t">Last updated <time datetime="${live.at.toISOString()}">${esc(sastT(live.at))}</time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">${live.n}</b>s</span></p>
-        <div class="trk-chead"><b>${esc(co)} tracker</b>${newest ? `<span class="${Date.now() - Date.parse(newest) < 864e5 ? "fresh" : ""}">${esc(sinceTxt(newest))}</span>` : ""}</div>
+        <div class="trk-chead"><b>${esc(co)} tracker</b>${nxt ? `<em class="trk-next">${esc(nxt.type)} · ${esc(whenTxt(nxt.date))}</em>` : ""}${newest ? `<span class="${Date.now() - Date.parse(newest) < 864e5 ? "fresh" : ""}">${esc(sinceTxt(newest))}</span>` : ""}</div>
         <div class="trk-pad"><p class="trk-lbl">Important people at ${esc(co)}</p>
           <div class="trk-players">${ppl.map((q, k) => `<button class="trk-pl" type="button" data-p="${k}" aria-pressed="${k === i}">${ring(q, true)}<b>${esc(q.sur)}</b><small>${esc(q.co ? "JSE: " + c.ticker : q.short)}</small></button>`).join("")}</div>
           <div class="trk-pick"><div class="trk-who">${ring(p)}<div><b>${esc(p.co ? c.name : p.name)}</b><small>${esc(p.co ? (c.sector || "") : p.role)} · ${p.n} report${p.n === 1 ? "" : "s"}</small></div></div>${list}${more}</div></div>
         <p class="trk-foot">Board from <a href="${esc(T.source)}" target="_blank" rel="noopener">${esc(host(T.source))} ↗</a> · 30 days of Google News · <button class="trk-co" type="button" data-t="${esc(c.ticker)}">${esc(c.short)} company page ›</button></p></article>`;
     }
-    $("#bs-trk").addEventListener("click", (e) => { if (e.target.closest(".trk-all")) { e.stopPropagation(); tst.all = !tst.all; drawTrk(); return; }
+    $("#bs-trk").addEventListener("click", (e) => { const sb = e.target.closest(".trk-sw button"); if (sb) { e.stopPropagation(); tst.tk = sb.dataset.tk; tst.sel = 0; tst.all = false; drawTrk(); return; }
+      if (e.target.closest(".trk-all")) { e.stopPropagation(); tst.all = !tst.all; drawTrk(); return; }
       const b = e.target.closest(".trk-pl"); if (!b) return; e.stopPropagation(); tst.sel = +b.dataset.p; tst.all = false; drawTrk(); });
 
     function drawNow() {
