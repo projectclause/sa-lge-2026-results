@@ -605,3 +605,6 @@ body.bs-docked .bs-castsheet > div { padding-bottom: 120px; }
   .bs-find input { width: 70px; } .bs-find input:focus { width: 110px; }
   .bs-txc { padding: 14px 15px; } .bs-txc p { font-size: 16px; }
 }
+.bs-txc header.bare { justify-content: flex-end; margin: -6px -6px 2px 0; }
+.bs-av { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; background: #2a2b30; display: inline-flex; align-items: center; justify-content: center; font-style: normal; font-weight: 700; font-size: 15px; color: #d4d4d8; }
+.bs-txc header b { font-size: 17px; }

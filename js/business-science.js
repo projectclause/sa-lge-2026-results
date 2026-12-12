@@ -415,15 +415,22 @@
         <div class="bs-txbar"><button class="bs-pc" data-pc="copy" aria-label="Copy transcript" title="Copy transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button class="bs-pc" data-pc="dl" aria-label="Download transcript" title="Download transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="bs-pc" data-pc="follow" aria-pressed="${cast.follow}" aria-label="Follow along with the audio" title="Follow along with the audio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <label class="bs-find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="bs-find" type="search" placeholder="Find" aria-label="Find in transcript" value="${esc(cast.q)}"><span id="bs-findn"></span><button class="bs-pc" data-pc="up" aria-label="Previous match">⌃</button><button class="bs-pc" data-pc="down" aria-label="Next match">⌄</button></label></div>
         <div class="bs-txl" id="bs-txl"><p class="bs-dim">Loading transcript…</p></div>
-        <p class="bs-pub">Automatic transcript of ${esc(c.short)}'s ${esc(w.label)} webcast, without speaker names. Names and figures can be misheard; check the results documents.</p>`, c.logo_bg || "#3a1414");
+        <p class="bs-pub">Automatic transcript of ${esc(c.short)}'s ${esc(w.label)} webcast. Names and figures can be misheard; check the results documents.</p>`, c.logo_bg || "#3a1414");
       $("#bs-sheet").classList.add("bs-castsheet");
       history.replaceState(null, "", `#${t}/listen`);
-      if (!cast.paras.length) { try { const d = await fetch(`data/webcasts/${t}.json`).then((r) => r.json()); if (cast.t === t) cast.paras = d.paras || []; } catch (e) { cast.paras = []; } }
+      if (!cast.paras.length) { try { const d = await fetch(`data/webcasts/${t}.json`).then((r) => r.json()); if (cast.t === t) { cast.paras = d.paras || []; cast.speakers = d.speakers || []; } } catch (e) { cast.paras = []; } }
       renderTx(); drawDock();
       if (au.currentTime > 0) { cast.cur = -1; paintCast(true); }
     }
     const hl = (x, q) => { if (!q) return esc(x); const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"); let o = "", k = 0, m; while ((m = re.exec(x))) { o += esc(x.slice(k, m.index)) + `<mark>${esc(m[0])}</mark>`; k = m.index + m[0].length; if (!m[0].length) break; } return o + esc(x.slice(k)); };
-    const cardHead = (k) => { const c = BY[cast.t]; return `<header>${logo(c)}<span><b>${esc(c.short)}</b><small>Results webcast</small></span><button class="bs-ts" data-seek="${cast.paras[k][0]}" aria-label="Play from ${fmtT(cast.paras[k][0])}">${fmtT(cast.paras[k][0])}</button></header>`; };
+    // a speaker header only where the transcript says who is talking; otherwise just the time
+    const cardHead = (k) => {
+      const p = cast.paras[k], sp = p[2] != null ? (cast.speakers || [])[p[2]] : null;
+      const ts = `<button class="bs-ts" data-seek="${p[0]}" aria-label="Play from ${fmtT(p[0])}">${fmtT(p[0])}</button>`;
+      if (!sp) return `<header class="bare">${ts}</header>`;
+      const av = sp.img ? `<img class="bs-av" src="${esc(sp.img)}" alt="" loading="lazy">` : `<i class="bs-av">${esc(sp.name.split(" ").map((w) => w[0]).slice(0, 2).join(""))}</i>`;
+      return `<header>${av}<span><b>${esc(sp.name)}</b>${sp.role ? `<small>${esc(sp.role)}</small>` : ""}</span>${ts}</header>`;
+    };
     function cardBody(k) {
       const P = cast.paras, x = au.currentTime || 0, q = cast.q;
       if (k !== cast.cur || !(x > 0)) return hl(P[k][1], q);
