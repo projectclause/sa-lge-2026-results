@@ -674,3 +674,5 @@ body.bs-docked .bs-castsheet > div { padding-bottom: 120px; }
 .bt-go svg{width:18px;height:18px}
 .bt-mail{position:relative;margin-top:12px;font:500 13px "DM Sans";color:#7c8798}.bt-mail b{color:#c9d1dc;font-weight:500}
 .bt-no{position:relative;margin-top:14px;background:none;border:0;color:#7c8798;font:500 13px "DM Sans";text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.bt-tag{position:relative;align-self:flex-start;margin:0 0 14px;padding:5px 10px;border-radius:999px;background:#f2c94c;color:#0c1724;font:700 11px "DM Sans";letter-spacing:.02em}
+.bt-no{text-decoration:none;color:#c9d1dc;font-size:14px}
