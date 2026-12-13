@@ -92,7 +92,8 @@
 
     // Company tracker (Shoprite first): the company and each of its directors, like the Mayors Tracker. Tabs for the company and
     // every board member; each shows the stories of the last 30 days naming them with the company, refreshed hourly.
-    const TRK = (trk && trk.trackers) || {};
+    // a tracker marked draft (e.g. still waiting for photos) is kept off the page
+    const TRK = Object.fromEntries(Object.entries((trk && trk.trackers) || {}).filter(([, v]) => !v.draft));
     let TRKN = (trkNews && trkNews.trackers) || {};
     // the LIVE line, as on the home page: "Last updated" is the last check, and every 60 seconds the tracker's news file is
     // checked again; if it has changed, the new stories are loaded and the card redrawn in place (the picked person stays)
@@ -200,7 +201,7 @@
     }
     function drawListen() {
       const last = cast.last();
-      const list = Object.keys(WC).filter((t) => BY[t] && WC[t].audio).sort((a, b) => ((last && b === last.t) - (last && a === last.t)) || (WC[b].approx_dur > 300) - (WC[a].approx_dur > 300) || BY[a].short.localeCompare(BY[b].short));
+      const list = Object.keys(WC).filter((t) => BY[t] && WC[t].audio && (AB || WC[t].paras)).sort((a, b) => ((last && b === last.t) - (last && a === last.t)) || (WC[b].approx_dur > 300) - (WC[a].approx_dur > 300) || BY[a].short.localeCompare(BY[b].short));
       $("#bs-listen").innerHTML = list.length ? `<h2 class="bs-h bs-pad">${last && WC[last.t] ? "Continue listening" : "Results webcasts"}</h2><p class="bs-hs bs-pad">Listen to results calls right here, with live transcripts</p>
         <div class="bs-list bs-casts">${list.slice(0, st.allCasts ? 99 : 4).map((t) => { const w = WC[t], pos = last && last.t === t ? last.at : 0; return `<button class="bs-cast" data-cast="${esc(t)}">${logo(BY[t])}<span class="tx"><b>${esc(BY[t].short)}</b><small><i>T</i> ${esc(shortLabel(w.label))} · ${fmtT(w.approx_dur)}</small>${pos ? `<span class="bs-cprog"><i style="width:${Math.min(100, pos / w.approx_dur * 100).toFixed(1)}%"></i></span>` : ""}</span><span class="bs-cplay">${playI}</span></button>`; }).join("")}</div>
         ${list.length > 4 ? `<button class="bs-more bs-pad" id="bs-allcasts">${st.allCasts ? "Show fewer" : `All ${list.length} webcasts`}</button>` : ""}${soonCasts(list)}` : "";
@@ -397,7 +398,7 @@
     const nrm = (x) => String(x || "").toUpperCase().replace(/\s+/g, "").replace(/FY(\d\d)(?!\d)/g, "FY20$1");
     const shortLabel = (l) => String(l || "").replace(/\s*(interim|annual|half-year|full-year)?\s*results$/i, "").trim() || l;
     const fmtT = (x) => { x = Math.max(0, Math.round(x || 0)); const h = Math.floor(x / 3600), m = Math.floor(x % 3600 / 60), q = String(x % 60).padStart(2, "0"); return h ? `${h}:${String(m).padStart(2, "0")}:${q}` : `${m}:${q}`; };
-    const castPi = (t) => WC[t] && WC[t].audio ? periodsOf(t).findIndex((p) => nrm(WC[t].label).startsWith(nrm(p.period))) : -1;
+    const castPi = (t) => WC[t] && WC[t].audio && (AB || WC[t].paras) ? periodsOf(t).findIndex((p) => nrm(WC[t].label).startsWith(nrm(p.period))) : -1;
     const au = new Audio(); au.preload = "metadata";
     const cast = { t: null, paras: [], cur: -1, q: "", hit: 0, follow: true, userScroll: 0, speeds: [1, 1.25, 1.5, 2, 0.75],
       last() { try { return JSON.parse(localStorage.getItem("bs-cast") || "null"); } catch (e) { return null; } },
@@ -522,7 +523,7 @@
     }
 
     root.addEventListener("click", (ev) => {
-      const cast = ev.target.closest(".bs-cast");
+      const cast = ev.target.closest(".bs-cast[data-lt]");
       if (cast) { try { localStorage.setItem("bs-listen", JSON.stringify({ t: cast.dataset.lt, d: cast.dataset.ld })); } catch (e) { /* ignore */ } if (+cast.dataset.pi >= 0) { ev.preventDefault(); openEv(cast.dataset.lt, +cast.dataset.pi); } setTimeout(drawListen, 300); return; }
       const sk = ev.target.closest("[data-seek]");
       if (sk && $("#bs-sheet").contains(sk)) { if (AB) { au.currentTime = +sk.dataset.seek; if (au.paused) au.play().catch(() => {}); } return; }
