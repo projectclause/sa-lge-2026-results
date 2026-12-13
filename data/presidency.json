@@ -9,6 +9,62 @@
   },
   "reports": [
     {
+      "id": "p167",
+      "d": "2026-12-10",
+      "t": "2026-12-10T09:12:24Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Opposition Parties Urge Ramaphosa to Show Restraint Over Proposed 3.5% Salary Increase",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUhMM2lQMjVYVkhQSkFFamY5blVNR3B3VGpnMnlRZmpHLXEwcEVsWlFYeFBSaXVDWTE3UE1FYkNkM01Ga2VzTWJtdHRjTm1xVklzdFFKNHd1akx3UzhhWjM2ZVlaNTh5d1hORlMySkZjQkNfYV94Nm5LdWdRa2ZoNjhVNkxTVDdYanRTQXF6SDV3UWxrRzJ2cVBrcTBybG5UeUdpWEpDSVNFSUE3ekNDNVB3?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p166",
+      "d": "2026-12-13",
+      "t": "2026-12-13T06:09:53Z",
+      "scope": "South Africa",
+      "src": "BusinessTech",
+      "logo": "businesstech",
+      "h": "Ramaphosa still considering the closure of the Israeli embassy in South Africa, and bad news for people with rooftop solar",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR05temZjWGdGSWxYbml1RzJUTjZtTTJOTkhiTEJkQTUwSHZ5NEdHYTlWTFRoZ0g0R3NYbUE2bmNsZDYzbTJMUUVfWnZxX3R1UkhEelRrYUZGTFNXZjZxVGhyM0s1eDh6QmtnNmZTQ2tydDVtVGgzbXc3VFdmSlFqY2pZV2hpd21qcG5BUjRJOTF5ZDBDd2RJNTRWczNfbjRJU1o1cnB2MEdlOVZaUVowOXpnTWg0YWJqTU1IcmlMRDl5bmUwRDdJT1hZTmhMRERrU1JpUXpKYnRmeVpNTjB4Q3FTQmJhalJ5VUdhUEhaamIxQzhzcjNWZ1prS3JJM0E?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p165",
+      "d": "2026-12-13",
+      "t": "2026-12-13T06:48:00Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Ramaphosa Holds Virtual Talks with OpenAI CEO Sam Altman Following Silicon Valley Visit",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVl4UlNXakNJTU9SOFdnU3YwV2JtODZwdkF4RFBTYzkwWUhPQnpoa0xCTFByWm1YLTBmcWx1M2paX1hFcW1hbUI0M1ZsM0RJSnpicDZ5R2xwdlUta3NKM0lWYUNveXdoLXRPVVlhc0V2UmoweWxvWU9UYkNYcnBuVVZ5VFcyNXNNYW9JY1J1UnJmMEduLTN1UmROYl9kNk5LM2lud0drTjJselpzRkdxYVpZTWs?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p164",
+      "d": "2026-12-13",
+      "t": "2026-12-13T07:45:31Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Ramaphosa cancels Jordan trip after doctors advise against travel",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODF4QVVHVlBfZFpHcWYyemNqUWpzR3pxZWVuekFIa3hzdU9pdkwzNDVlbHhzUTdTdzJDTmhtS19wRy1NdFR0OEpoS1F4SUpzS2hIRWQyWkp3Y0Q1QWpaZzNpcnhuMGdBSUwzYnJ4Y2Y3TmxoeTVIeHEwZ0VLQ25Ga2JJalVWd2dnRXk0R2JONExmZ0FmYXBVSDhMaDZQQl9DS3BvOHIwLWRtVnNQSGc?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p163",
       "d": "2026-12-10",
       "t": "2026-12-10T10:55:07Z",
@@ -2148,6 +2204,33 @@
   ],
   "stories": [
     {
+      "id": "israeli-embassy",
+      "cat": "International",
+      "h": "Ramaphosa still considering closing the Israeli embassy",
+      "dek": "President Cyril Ramaphosa is still considering the closure of the Israeli embassy in South Africa, BusinessTech reports.",
+      "brief": [
+        "BusinessTech reports that Ramaphosa has not yet decided on closing the Israeli embassy in South Africa and is still considering it."
+      ],
+      "auto": true,
+      "r": [
+        "p166"
+      ]
+    },
+    {
+      "id": "jordan-trip",
+      "cat": "Presidency",
+      "h": "Ramaphosa cancels Jordan trip after doctors advise against travel",
+      "dek": "President Cyril Ramaphosa has cancelled a trip to Jordan after doctors advised him against travelling, IOL reports.",
+      "brief": [
+        "IOL reports that Ramaphosa has cancelled a planned trip to Jordan.",
+        "According to IOL, the decision followed advice from doctors against travel."
+      ],
+      "auto": true,
+      "r": [
+        "p164"
+      ]
+    },
+    {
       "id": "export-diversification",
       "cat": "Parliament",
       "h": "Ramaphosa tells MPs South Africa must not put all its exports in one basket",
@@ -2165,14 +2248,15 @@
       "id": "openai-talks",
       "cat": "Economy",
       "h": "Ramaphosa meets OpenAI’s Sam Altman on AI co-operation for South Africa",
-      "dek": "President Cyril Ramaphosa has met OpenAI chief executive Sam Altman to explore artificial intelligence co-operation in South Africa, The Presidency, IOL, EWN and The Citizen report. News24 reports he pitched South Africa as Africa’s AI hub, and SABC News reports the meeting followed his Silicon Valley visit.",
+      "dek": "President Cyril Ramaphosa has met OpenAI chief executive Sam Altman to explore artificial intelligence co-operation in South Africa, The Presidency, IOL, EWN and The Citizen report. News24 reports he pitched South Africa as Africa’s AI hub, while SABC News and Central News South Africa report the talks, held virtually, followed his Silicon Valley visit.",
       "brief": [
-        "Ramaphosa met OpenAI chief executive Sam Altman to discuss artificial intelligence co-operation, The Presidency, IOL, EWN and The Citizen report.",
-        "News24 reports Ramaphosa pitched South Africa as Africa’s AI hub in the talks.",
-        "SABC News reports the meeting followed his visit to Silicon Valley."
+        "Ramaphosa and Sam Altman discussed artificial intelligence co-operation for South Africa, The Presidency, IOL, EWN and The Citizen report.",
+        "News24 reports Ramaphosa pitched South Africa as Africa’s AI hub.",
+        "Central News South Africa reports the talks were held virtually after his Silicon Valley visit."
       ],
       "auto": true,
       "r": [
+        "p165",
         "p161",
         "p156",
         "p154",
@@ -2346,6 +2430,7 @@
         "EWN reports parties reject the increase"
       ],
       "r": [
+        "p167",
         "p118",
         "p107",
         "p108",

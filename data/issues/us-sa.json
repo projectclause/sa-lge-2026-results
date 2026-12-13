@@ -1,6 +1,6 @@
 {
  "note": "US–SA Relations (preview): reporting on relations between the United States and South Africa. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "page": {
   "key": "us-sa",
   "title": "US–SA Relations",
@@ -95,6 +95,44 @@
   }
  ],
  "reports": [
+  {
+   "id": "u83",
+   "d": "2026-12-12",
+   "t": "2026-12-12T07:54:42Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "ANC says ambassadors must follow government mandates amid Roelf Meyer minerals proposal row",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNU90WFlkRm9xWUktaEtYaXVObV9jbDRpNF82VW5SOGdMYnBtOThEY0J3bVVHWHBuaXlsVG9WU1JnWnNVNXRqVENQT1pPbXdpY0Zob3MyWmRqZFFxZExMSGtRempzQkdScEdyci1hNFpET09sbFNFRDN6YlFJWVg5YmotQ1ZrVTRMRmN2SnJnQ3NnMDdkMHFrcG1Ma1dodE1xMk1rb0hJNThHcWd3RFpDRkJWQlNpTXozMGd0U3hwMl8ycXF3WHFRakY0TU50SHJn?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u82",
+   "d": "2026-12-13",
+   "t": "2026-12-13T06:03:07Z",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "South Africa looks forward to UK G20 summit in 2027 after US exclusion",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalZpMGRaVU1hU29NZ2VRS1BoV2lYTTg1LWRPQ2JHTkY1ZUFFNjU1Q2d5RnNvRGpscjFSLURqTWhjWkJVMnk1ajNLS3JpOWZweFBNZ195cnFpNlVWLW11bWllaVhFWlpjdTk0RFpvUXJnQnJGMHliYlRHbVVqaXd1UXQwS3ktYkhGMXpBVlpMSWI2YVNyV3BLZUNtaE52YUlCZURKak82M0hfdw?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u81",
+   "d": "2026-12-13",
+   "t": "2026-12-13T06:24:00Z",
+   "scope": "South Africa",
+   "src": "Wisevoter",
+   "logo": "wisevoter",
+   "h": "US Excludes South Africa From G20 Leaders Summit in Florida in December 2026",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTkhKdzdjbFN5RXJuaFdRYl9iaHVFWHBZTnMtZzBYRDJRanU1RTZOOGpYT1FzOEVib1d3WEpuY3VGY0hkZ1dObjRCMVVkZUkwbVh5Zkp6b2hIVjMwWXNGanpuS2c4Y1NHRnc1RXQ1RzdVMURyRng0cDFUNGFaNzVXOEh1aw?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "u80",
    "d": "2026-12-11",
@@ -1155,6 +1193,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u83",
     "u80",
     "u79",
     "u78",
@@ -1216,6 +1255,8 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u82",
+    "u81",
     "u55",
     "u56",
     "u48",
