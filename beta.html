@@ -550,8 +550,10 @@
       .sm-search svg { width:18px; height:18px; }
     }
     /* the bottom glider + search replaces the ask bar here; the latest-stories card sits just above it */
-    .ask .ask-bar, .ask .ask-sug, .ask .ask-thread { display: none !important; }
-    .ask { bottom: calc(80px + env(safe-area-inset-bottom)) !important; }
+    @media (max-width: 700px) { /* phones: the News / Business / Sports bar takes the bottom; desktop keeps the ask bar */
+      .ask .ask-bar, .ask .ask-sug, .ask .ask-thread { display: none !important; }
+      .ask { bottom: calc(80px + env(safe-area-inset-bottom)) !important; }
+    }
   </style>
   <style>
     /* first visit: grey placeholder cards until the stories arrive */
@@ -625,7 +627,7 @@
   </script>
   <script src="js/signup.js?v=20261212rs"></script>
   <script src="js/search.js?v=20261212tz"></script>
-  <script src="js/glide-search.js?v=20261213sp" data-section="news"></script>
+  <script src="js/glide-search.js?v=20261213d1" data-section="news"></script>
   <script src="js/notify.js?v=20261213sp"></script>
   <script>
   (async () => {

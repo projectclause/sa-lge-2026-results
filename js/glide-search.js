@@ -62,7 +62,7 @@
   .gb-tx small{display:block;font:400 12px "DM Sans",sans-serif;color:#666;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .gb-r mark{background:#fbd56b;color:inherit;border-radius:2px;padding:0 1px}
   .gb-none{padding:14px 16px;font:400 14px "DM Sans",sans-serif;color:#666}
-  @media (min-width:700px){.gb,.gb-r{width:440px}}
+  @media (min-width:701px){.gb,.gb-r{display:none!important}}
   @media (prefers-reduced-motion:reduce){.gb-th,.gb-s,.gb-gl,.gb-r,.gb-in{transition:none}}
   .gb-dk.gb-glass,.gb-dk .gb-glass,html.dark .gb-glass{background:linear-gradient(180deg,rgba(18,32,47,.86),rgba(12,23,36,.74));border-color:rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 12px 32px rgba(0,0,0,.5)}
   :is(html.dark,.gb-dk) .gb-gl a{color:#d6dde6}
