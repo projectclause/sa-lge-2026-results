@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Data Company of South Africa</title>
-<meta name="claude:search" content="An interactive explorer of public South African data. Pick a national series such as GDP growth, unemployment or inflation and work with it three ways: aggregate it into a radial histogram, project it forward against the IMF, or see its running totals and rates of change. Below it, the same series drawn six ways (radial histogram, forecast line, change bars, heatmap, histogram, waterfall) and a catalogue of ten public South African databases. Styled like a chart-type catalogue, with Family, Function, Shape and Input labels.">
+<meta name="claude:search" content="An interactive explorer of public South African data. Pick a national series such as GDP growth, unemployment or inflation and work with it three ways: aggregate it into a radial histogram, project it forward against the IMF, or see its running totals and rates of change. Below it, an icon navigation of six chart types (radial histogram, forecast line, change bars, heatmap, histogram, waterfall) that redraws the series in each and a catalogue of ten public South African databases. Styled like a chart-type catalogue, with Family, Function, Shape and Input labels.">
 <meta name="description" content="Explore public South African data: aggregation, prediction, and accumulations and derivatives, built on World Bank and IMF series, plus ten public databases to start from.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -93,22 +93,26 @@ input[type=range]{accent-color:var(--acc);min-height:44px;width:180px}
 .db a{font-size:14px;font-weight:600}
 .db button{font:inherit;font-size:14px;font-weight:700;border:0;background:none;color:var(--acc);cursor:pointer;padding:6px 0;min-height:36px}
 footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--mute);font-size:14px}
-.ways{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
-.way{background:var(--card);border:1px solid var(--line);border-radius:8px;display:flex;flex-direction:column;overflow:hidden}
-.way .lab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px;padding:14px 16px;background:var(--bg);border-bottom:1px solid var(--line)}
-.way .lab h4{margin:0;font-size:11px;font-weight:500;color:var(--mute);text-transform:uppercase;letter-spacing:.02em}
-.way .lab p{margin:0;font-weight:800;font-size:14px;line-height:1.25}
-.way .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
-.way h3{margin:0;font-size:18px;font-weight:800;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
-.way h3 span{font-size:12px;font-weight:700;border-radius:4px;padding:2px 7px;background:var(--soft);flex:none}
-.way h3 span.new{background:var(--acc);color:#fff}
-.way .chart{min-height:200px}
-.way p.d{margin:0;color:var(--mute);font-size:14px}
-.way button.go{align-self:start;font:inherit;font-size:14px;font-weight:700;border:0;background:none;color:var(--acc);cursor:pointer;padding:6px 0;min-height:36px;margin-top:auto}
-.hm{display:grid;gap:2px;font-size:11px;color:var(--mute)}
-.hm div{aspect-ratio:1;border-radius:2px}
-.hm span{display:flex;align-items:center;justify-content:flex-end;padding-right:4px}
+.vnav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;border:1px solid var(--line);border-bottom:0;background:var(--card)}
+.vnav button{font:inherit;color:var(--mute);background:var(--card);border:0;border-right:1px solid var(--line);border-bottom:3px solid transparent;padding:16px 8px 12px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;min-height:44px;text-align:center}
+.vnav button:last-child{border-right:0}
+.vnav svg{width:52px;height:52px;display:block}
+.vnav b{font-size:14px;font-weight:700;color:var(--ink);line-height:1.2}
+.vnav small{font-size:12px;line-height:1.2}
+.vnav button:hover{background:var(--bg)}
+.vnav button[aria-selected=true]{background:var(--bg);border-bottom-color:var(--acc);color:var(--ink)}
+.vnav button[aria-selected=true] svg{color:var(--acc)}
+.vgroup{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--mute);margin-bottom:6px}
+.vgroup span:last-child{color:var(--acc)}
+.stage h3{margin:0 0 4px;font-size:22px;font-weight:800}
+.stage .d{margin:0 0 12px;color:var(--mute);max-width:70ch}
+.go{font:inherit;font-size:15px;font-weight:700;border:0;background:none;color:var(--acc);cursor:pointer;padding:8px 0;min-height:44px}
+.hm{display:grid;gap:3px;font-size:12px;color:var(--mute);max-width:640px}
+.hm div{aspect-ratio:1;border-radius:3px}
+.hm span{display:flex;align-items:center;justify-content:flex-end;padding-right:6px}
 .hm b{font-weight:600;text-align:center}
+@media(max-width:860px){.stage .main{order:-1}.stage .side{border-bottom:0;border-top:1px solid var(--line)}}
+@media(max-width:700px){.vnav{grid-template-columns:repeat(3,minmax(0,1fr))}.vnav button:nth-child(3){border-right:0}.vnav button:nth-child(-n+3){border-bottom-color:var(--line);border-bottom-width:1px}.vnav button[aria-selected=true]{border-bottom:3px solid var(--acc)}.vnav svg{width:40px;height:40px}.vnav small{display:none}.vgroup{display:none}}
 .legend{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--mute)}
 .legend i{display:inline-block;width:80px;height:8px;border-radius:2px}
 @media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:32px}.heroart{max-width:460px;margin:0 auto}.panel{grid-template-columns:1fr}.side{border-right:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.side .in{grid-column:1/-1}}
@@ -118,7 +122,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--mute);fo
 <body>
 <header><div class="wrap">
   <a class="mark" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="2"/><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M16 9V3M21 11l4-4M23 16h6M21 21l3 3M16 23v4M11 21l-3 3M9 16H5M11 11 6 6"/></g></svg>The Data Company of South Africa</a>
-  <nav><a href="#explore">Explore</a><a href="#ways">Six views</a><a href="#databases">10 databases</a><a href="#method">Method</a></nav>
+  <nav><a href="#explore">Explore</a><a href="#ways">Chart types</a><a href="#databases">10 databases</a><a href="#method">Method</a></nav>
 </div></header>
 
 <main id="top">
@@ -208,8 +212,24 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--mute);fo
 
 <section id="ways"><div class="wrap">
   <h2>Six ways to see the same numbers</h2>
-  <p class="sub">The series you picked above, drawn six ways. The first three are the tools above in miniature. The last three are other chart types for the same data, each suited to a different question.</p>
-  <div class="ways" id="wayg"></div>
+  <p class="sub">Choose a chart type from the icons. The series picked above is drawn in it straight away. The first three are the tools above; the last three are other chart types for the same data, each suited to a different question.</p>
+  <div class="vgroup" aria-hidden="true"><span>From the tools above</span><span>Three other ways</span></div>
+  <div class="vnav" role="tablist" aria-label="Chart types" id="vnav"></div>
+  <div class="panel stage" role="tabpanel" id="vstage" aria-labelledby="">
+    <aside class="side">
+      <div><h4>Family</h4><p id="v-fam"></p></div>
+      <div><h4>Function</h4><p id="v-fn"></p></div>
+      <div><h4>Shape</h4><div class="shape" id="v-sh"></div></div>
+      <div class="in"><h4>Input</h4><div id="in-v"></div></div>
+    </aside>
+    <div class="main">
+      <h3 id="v-t"></h3>
+      <p class="d" id="v-d"></p>
+      <div class="chart" id="wv"></div>
+      <div class="read" id="r-v"></div>
+      <button class="go" id="v-go" hidden></button>
+    </div>
+  </div>
 </div></section>
 
 <section id="databases"><div class="wrap">
@@ -348,47 +368,74 @@ function acc(){const s=cur,ys=yrs(s),n=s.v.length;if(!views(s).some(v=>v[0]===C.
   $("#r-acc").innerHTML=type==="bar"?`<span>Biggest rise: <b>${hi[0]}</b> (${esc(fv(hi[1]))})</span><span>Biggest fall: <b>${lo[0]}</b> (${esc(fv(lo[1]))})</span>`:`<span>${pts[0][0]}: <b>${esc(fv(pts[0][1]))}</b></span><span>${pts[pts.length-1][0]}: <b>${esc(fv(pts[pts.length-1][1]))}</b></span>`}
 
 
-/* SIX WAYS */
-const WAYS=[
-{id:"w1",t:"Radial histogram",tag:"Aggregation",fam:"Chart",fn:"Comparison",sh:"Circular",d:"Every year as a bar around a circle. Long runs of good or bad years stand out as arcs.",go:"agg"},
-{id:"w2",t:"Line with forecast",tag:"Prediction",fam:"Chart",fn:"Trend over time",sh:"Line",d:"The last 20 years and a smoothed-trend projection, with the IMF's view as dots.",go:"pre"},
-{id:"w3",t:"Change per year",tag:"Derivatives",fam:"Chart",fn:"Change",sh:"Bars",d:"How much the series moved each year. Red bars are falls.",go:"acc"},
-{id:"w4",t:"Heatmap",tag:"New",fam:"Table",fn:"Pattern",sh:"Grid",d:"One square per year: decades down, year in the decade across. Darker means higher; red means below zero."},
-{id:"w5",t:"Histogram",tag:"New",fam:"Chart",fn:"Distribution",sh:"Bars",d:"How many years fell in each range of values. Shows what is normal and what is rare."},
-{id:"w6",t:"Waterfall",tag:"New",fam:"Chart",fn:"Accumulation",sh:"Floating bars",d:"Starts at the value 10 years ago and steps through each year's rise or fall to today."}];
-$("#wayg").innerHTML=WAYS.map(w=>`<article class="way"><div class="lab"><div><h4>Family</h4><p>${w.fam}</p></div><div><h4>Function</h4><p>${w.fn}</p></div><div><h4>Shape</h4><p>${w.sh}</p></div></div><div class="body"><h3>${w.t}<span class="${w.tag==="New"?"new":""}">${w.tag==="New"?"New view":w.tag}</span></h3><div class="chart" id="${w.id}">${w.id==="w4"?"":'<svg></svg><div class="tip"></div>'}</div><p class="d">${w.d}</p>${w.go?`<button class="go" data-go="${w.go}">Open in the ${w.tag.toLowerCase()} tool</button>`:""}</div></article>`).join("");
-$("#wayg").onclick=e=>{const b=e.target.closest("[data-go]");if(!b)return;$("#t-"+b.dataset.go).click();$("#explore").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
-function fbars(box,items,f){const svg=box.querySelector("svg"),W=svg.clientWidth||340,H=220,m={l:40,r:6,t:10,b:24},n=items.length;
-  let y0=Math.min(0,...items.map(d=>Math.min(d.lo,d.hi))),y1=Math.max(0,...items.map(d=>Math.max(d.lo,d.hi)));if(items.some(d=>d.lo!==0)){const pd=(y1-y0)*.08;y0=Math.min(...items.map(d=>Math.min(d.lo,d.hi)))-pd;y1+=pd}
+/* SIX WAYS: icon navigation + stage */
+const IC={
+radial:`<svg viewBox="0 0 64 64" fill="none" stroke="currentColor"><circle cx="32" cy="32" r="12" stroke-width="2"/><g stroke-width="4"><path d="M32 20V6M40.5 23.5l8-8M44 32h14M40.5 40.5l5 5M32 44v7M23.5 40.5l-7 7M20 32h-9M23.5 23.5l-4-4"/></g></svg>`,
+forecast:`<svg viewBox="0 0 64 64" fill="none" stroke="currentColor"><path d="M40 33 58 12v34z" fill="currentColor" opacity=".18" stroke="none"/><path d="M5 46l9-9 8 5 9-13 9 4" stroke-width="2.5" stroke-linejoin="round"/><path d="M40 33l18-10" stroke-width="2.5" stroke-dasharray="4 3"/><path d="M40 8v50" stroke-width="1" stroke-dasharray="2 3"/></svg>`,
+change:`<svg viewBox="0 0 64 64" fill="currentColor"><path d="M4 34h56" stroke="currentColor" stroke-width="2"/><rect x="7" y="24" width="6" height="10"/><rect x="16" y="34" width="6" height="8" opacity=".55"/><rect x="25" y="14" width="6" height="20"/><rect x="34" y="34" width="6" height="18" opacity=".55"/><rect x="43" y="22" width="6" height="12"/><rect x="52" y="28" width="6" height="6"/></svg>`,
+heatmap:`<svg viewBox="0 0 64 64" fill="currentColor">${[0,1,2,3].map(r=>[0,1,2,3].map(c=>`<rect x="${6+c*13.5}" y="${6+r*13.5}" width="11.5" height="11.5" rx="1.5" opacity="${[.9,.5,.2,.7,.3,1,.6,.15,.75,.4,.85,.25,.5,.95,.35,.65][r*4+c]}"/>`).join("")).join("")}</svg>`,
+histogram:`<svg viewBox="0 0 64 64" fill="currentColor"><path d="M4 56h56" stroke="currentColor" stroke-width="2"/><rect x="6" y="46" width="8" height="10"/><rect x="14" y="34" width="8" height="22"/><rect x="22" y="16" width="8" height="40"/><rect x="30" y="10" width="8" height="46"/><rect x="38" y="24" width="8" height="32"/><rect x="46" y="40" width="8" height="16"/><g stroke="var(--card)" stroke-width="1"><path d="M14 34v22M22 16v40M30 10v46M38 24v32M46 40v16"/></g></svg>`,
+waterfall:`<svg viewBox="0 0 64 64" fill="currentColor"><path d="M4 58h56" stroke="currentColor" stroke-width="2"/><rect x="5" y="34" width="8" height="24" opacity=".45"/><rect x="15" y="24" width="8" height="10"/><rect x="25" y="16" width="8" height="8"/><rect x="35" y="16" width="8" height="12" opacity=".55"/><rect x="45" y="28" width="8" height="0"/><rect x="51" y="28" width="8" height="30" opacity=".45"/><g stroke="currentColor" stroke-width="1"><path d="M13 34h2M23 24h2M33 16h2M43 28h8"/></g></svg>`};
+const VIEWS=[
+{id:"radial",t:"Radial histogram",fam:"Chart",fn:"Comparison",d:"Every year as a bar around a circle. Bars pointing in are years below zero, and long runs of good or bad years show as arcs.",go:"agg",gl:"Aggregation"},
+{id:"forecast",t:"Line with forecast",fam:"Chart",fn:"Trend over time",d:"The last 20 years and a five-year smoothed-trend projection. Shaded: the range the model expects 8 years in 10. Dots: the IMF's projection.",go:"pre",gl:"Prediction"},
+{id:"change",t:"Change per year",fam:"Chart",fn:"Change",d:"How much the series moved each year, the first derivative. Red bars are falls.",go:"acc",gl:"Accumulations & derivatives"},
+{id:"heatmap",t:"Heatmap",fam:"Table",fn:"Pattern",d:"One square per year: decades down, year in the decade across. Darker means higher; red means below zero."},
+{id:"histogram",t:"Histogram",fam:"Chart",fn:"Distribution",d:"How many years fell in each range of values: what is normal for this series and what is rare. The red bar holds the latest year."},
+{id:"waterfall",t:"Waterfall",fam:"Chart",fn:"Accumulation",d:"Starts at the value ten years ago and steps through each year's rise or fall to the latest year."}];
+let view="radial";
+$("#vnav").innerHTML=VIEWS.map(v=>`<button role="tab" id="vt-${v.id}" aria-controls="vstage" aria-selected="${v.id===view}">${IC[v.id]}<b>${v.t}</b><small>${v.fn}</small></button>`).join("");
+function fbars(box,items,f){box.innerHTML='<svg></svg><div class="tip"></div>';const svg=box.querySelector("svg"),W=svg.clientWidth||640,H=Math.max(240,Math.min(360,W*.5)),m={l:44,r:8,t:12,b:26},n=items.length;
+  let y0=Math.min(0,...items.map(d=>Math.min(d.lo,d.hi))),y1=Math.max(0,...items.map(d=>Math.max(d.lo,d.hi)));const pd=(y1-y0)*.06;y1+=pd;if(y0<0)y0-=pd;
   const Y=v=>m.t+(1-(v-y0)/(y1-y0||1))*(H-m.t-m.b),bw=(W-m.l-m.r)/n;let h="";
-  const st0=(y1-y0)/4,mg=10**Math.floor(Math.log10(st0||1)),stp=[1,2,2.5,5,10].map(k=>k*mg).find(k=>k>=st0);
-  for(let v=Math.ceil(y0/stp)*stp;v<=y1+1e-9;v+=stp)h+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${css("--line")}" stroke-width=".7"/><text x="${m.l-5}" y="${Y(v)+4}" text-anchor="end">${fmt(v)}</text>`;
+  const st0=(y1-y0)/5,mg=10**Math.floor(Math.log10(st0||1)),stp=[1,2,2.5,5,10].map(k=>k*mg).find(k=>k>=st0);
+  for(let v=Math.ceil(y0/stp)*stp;v<=y1+1e-9;v+=stp)h+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${css("--line")}" stroke-width=".7"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${fmt(v)}</text>`;
+  if(y0<0)h+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="${css("--ink")}"/>`;
   items.forEach((d,i)=>{const x=m.l+i*bw;h+=`<rect data-i="${i}" x="${x+bw*.12}" y="${Math.min(Y(d.lo),Y(d.hi))}" width="${bw*.76}" height="${Math.max(1,Math.abs(Y(d.hi)-Y(d.lo)))}" fill="${d.c||css("--ink")}"/>`;
     if(i<n-1&&d.link!=null)h+=`<line x1="${x+bw*.88}" x2="${x+bw*1.12}" y1="${Y(d.link)}" y2="${Y(d.link)}" stroke="${css("--mute")}"/>`;
-    const every=Math.ceil(n/(W/48));if(i%every===0||i===n-1&&d.total)h+=`<text x="${x+bw/2}" y="${H-6}" text-anchor="middle">${esc(d.k)}</text>`});
+    const every=Math.ceil(n/(W/56));if(i%every===0||i===n-1)h+=`<text x="${x+bw/2}" y="${H-7}" text-anchor="middle">${esc(d.k)}</text>`});
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.style.height=H+"px";svg.innerHTML=h;
   tipOn(box,svg,(x,y,e)=>{const r=e.target.closest("rect[data-i]");if(!r)return null;return{x,y,t:f(items[+r.dataset.i])}})}
-function ways(){const s=cur,ys=yrs(s),n=s.v.length;
-  /* 1 radial */ {const box=$("#w1"),svg=box.querySelector("svg"),W=Math.min(box.clientWidth||320,340),it=s.v.map((v,i)=>({k:String(ys[i]),v}));radial(svg,it,{size:W,pad:30,labels:false,center:[ys[0]+"–"+ys[n-1],s.unit],cs:13});svg.style.height="auto";svg.style.maxWidth="340px";svg.style.margin="0 auto";tipOn(box,svg,(x,y,e)=>{const p=e.target.closest("path[data-i]");if(!p)return null;const d=it[+p.dataset.i];return{x,y,t:d.k+": "+withU(d.v,s)}})}
-  /* 2 line+forecast */ {const w=Math.min(15,n),M=fitHolt(s.v.slice(n-w)),Ly=ys[n-1],fc=[[Ly,s.v[n-1],s.v[n-1],s.v[n-1]]];for(let h=1;h<=5;h++){const v=M.f(h),e=1.28*M.sd*Math.sqrt(h);fc.push([Ly+h,v,v-e,v+e])}
+function ways(){const s=cur,ys=yrs(s),n=s.v.length,box=$("#wv"),V=VIEWS.find(v=>v.id===view),pts=s.unit==="%"?" pts":"";
+  $("#v-fam").textContent=V.fam;$("#v-fn").textContent=V.fn;$("#v-sh").innerHTML=IC[view];$("#v-t").textContent=V.t+": "+s.name;$("#v-d").textContent=V.d;
+  const go=$("#v-go");go.hidden=!V.go;if(V.go){go.textContent="Open in the "+V.gl.toLowerCase()+" tool";go.dataset.go=V.go}
+  let rows,hx="Year",hy="Y",read="";
+  if(view==="radial"){box.innerHTML='<svg></svg><div class="tip"></div>';const svg=box.querySelector("svg"),W=Math.min(box.clientWidth||520,540),it=s.v.map((v,i)=>({k:String(ys[i]),v}));
+    radial(svg,it,{size:W,pad:W<420?34:46,labels:true,center:[s.name.length>18?s.name.split(" ").slice(0,2).join(" "):s.name,ys[0]+"–"+ys[n-1]]});svg.style.height="auto";svg.style.maxWidth="540px";svg.style.margin="0 auto";
+    tipOn(box,svg,(x,y,e)=>{const p=e.target.closest("path[data-i]");if(!p)return null;const d=it[+p.dataset.i];return{x,y,t:d.k+": "+withU(d.v,s)}});
+    rows=it.map(d=>[d.k,fmt(d.v)]);const hi=it.reduce((a,b)=>b.v>a.v?b:a),lo=it.reduce((a,b)=>b.v<a.v?b:a);read=`<span>Highest: <b>${hi.k}</b> at ${esc(withU(hi.v,s))}</span><span>Lowest: <b>${lo.k}</b> at ${esc(withU(lo.v,s))}</span>`}
+  else if(view==="forecast"){box.innerHTML='<svg></svg><div class="tip"></div>';const w=Math.min(15,n),M=fitHolt(s.v.slice(n-w)),Ly=ys[n-1],fc=[[Ly,s.v[n-1],s.v[n-1],s.v[n-1]]];for(let h=1;h<=5;h++){const v=M.f(h),e=1.28*M.sd*Math.sqrt(h);fc.push([Ly+h,v,v-e,v+e])}
     const hist=ys.map((y,i)=>[y,s.v[i]]).filter(p=>p[0]>Ly-20),ser=[{name:"Known",pts:hist},{name:"Model",pts:fc,band:true,dash:true,c:css("--acc")}];if(s.imf)ser.push({name:"IMF",type:"dot",pts:Object.entries(s.imf).map(([y,v])=>[+y,v]).filter(p=>p[0]<=Ly+5)});
-    xy($("#w2"),{series:ser,mark:Ly,f:v=>withU(v,s)});const sv=$("#w2 svg");sv.style.height="220px";}
-  /* 3 change bars */ {const pts=ys.slice(1).map((y,i)=>[y,s.v[i+1]-s.v[i]]).filter(p=>p[0]>ys[n-1]-25);xy($("#w3"),{series:[{type:"bar",pts}],zero:true,f:v=>(v>0?"+":"")+fmt(v)+(s.unit==="%"?" pts":"")});$("#w3 svg").style.height="220px"}
-  /* 4 heatmap */ {const d0=Math.floor(ys[0]/10)*10,d1=Math.floor(ys[n-1]/10)*10,mx=Math.max(...s.v.map(Math.abs)),neg=s.v.some(v=>v<0),mn=Math.min(...s.v),M=Math.max(...s.v);
-    let h=`<div class="hm" style="grid-template-columns:3.2em repeat(10,minmax(0,1fr))"><span></span>${[...Array(10)].map((_,i)=>`<b>${i}</b>`).join("")}`;
+    xy(box,{series:ser,mark:Ly,f:v=>withU(v,s)});rows=[...hist.map(p=>[p[0],fmt(p[1])]),...fc.slice(1).map(p=>[p[0]+"*",fmt(p[1])])];hy="Y (*model)";
+    const e=fc[fc.length-1],im=s.imf&&s.imf[String(Ly+5)];read=`<span>${Ly+5}: <b>${esc(withU(e[1],s))}</b> (range ${esc(fmt(e[2]))} to ${esc(fmt(e[3]))})</span>${im!=null?`<span>IMF: <b>${esc(withU(im,s))}</b></span>`:""}`}
+  else if(view==="change"){box.innerHTML='<svg></svg><div class="tip"></div>';const p=ys.slice(1).map((y,i)=>[y,s.v[i+1]-s.v[i]]).filter(p=>p[0]>ys[n-1]-30);
+    xy(box,{series:[{type:"bar",pts:p}],zero:true,f:v=>(v>0?"+":"")+fmt(v)+pts});rows=p.map(q=>[q[0],(q[1]>0?"+":"")+fmt(q[1])]);hy="Change";
+    const hi=p.reduce((a,b)=>b[1]>a[1]?b:a),lo=p.reduce((a,b)=>b[1]<a[1]?b:a);read=`<span>Biggest rise: <b>${hi[0]}</b> (+${esc(fmt(hi[1]))}${pts})</span><span>Biggest fall: <b>${lo[0]}</b> (${esc(fmt(lo[1]))}${pts})</span>`}
+  else if(view==="heatmap"){const d0=Math.floor(ys[0]/10)*10,d1=Math.floor(ys[n-1]/10)*10,mx=Math.max(...s.v.map(Math.abs)),neg=s.v.some(v=>v<0),mn=Math.min(...s.v),M=Math.max(...s.v);
+    let h=`<div class="hm" style="grid-template-columns:3.4em repeat(10,minmax(0,1fr))"><span></span>${[...Array(10)].map((_,i)=>`<b>${i}</b>`).join("")}`;
     for(let d=d0;d<=d1;d+=10){h+=`<span>${d}s</span>`;for(let k=0;k<10;k++){const y=d+k,i=y-s.y0,v=s.v[i];if(i<0||i>=n){h+=`<div></div>`;continue}
-      const t=neg?Math.abs(v)/mx:(v-mn)/((M-mn)||1),col=v<0?"var(--acc)":"var(--ink)";h+=`<div data-y="${y}" title="${y}: ${esc(withU(v,s))}" style="background:color-mix(in srgb,${col} ${Math.round(8+t*92)}%,var(--card))"></div>`}}
-    $("#w4").innerHTML=h+`</div><div class="legend" style="margin-top:8px">${neg?"0":fmt(mn)}<i style="background:linear-gradient(90deg,color-mix(in srgb,var(--ink) 8%,var(--card)),var(--ink))"></i>${fmt(neg?mx:M)}${neg?`<span style="margin-left:10px">red = below zero</span>`:""}</div>`}
-  /* 5 histogram */ {const k=Math.min(12,Math.max(5,Math.round(Math.sqrt(n)))),mn=Math.min(...s.v),M=Math.max(...s.v),w=(M-mn)/k||1,bins=[...Array(k)].map((_,i)=>({lo0:mn+i*w,hi0:mn+(i+1)*w,c:0,yrs:[]}));
-    s.v.forEach((v,i)=>{const b=bins[Math.min(k-1,Math.floor((v-mn)/w))];b.c++;b.yrs.push(ys[i])});const last=s.v[n-1],lb=Math.min(k-1,Math.floor((last-mn)/w));
-    fbars($("#w5"),bins.map((b,i)=>({k:fmt(b.lo0),lo:0,hi:b.c,c:i===lb?css("--acc"):(b.hi0<=0?css("--mute"):css("--ink")),b})),d=>`${fmt(d.b.lo0)} to ${fmt(d.b.hi0)}: ${d.hi} year${d.hi===1?"":"s"}`);
-    $("#w5").nextElementSibling.textContent=`How many years fell in each range of values. The red bar holds ${ys[n-1]}'s ${withU(last,s)}.`}
-  /* 6 waterfall */ {const st=Math.max(0,n-11),it=[{k:String(ys[st]),lo:0,hi:s.v[st],link:s.v[st],c:css("--mute"),t:"Start"}];
-    for(let i=st+1;i<n;i++){const dv=s.v[i]-s.v[i-1];it.push({k:String(ys[i]).slice(2),lo:s.v[i-1],hi:s.v[i],link:s.v[i],c:dv<0?css("--acc"):css("--ink"),dv,y:ys[i]})}
-    it.push({k:"Now",lo:0,hi:s.v[n-1],c:css("--mute"),total:1,t:"Now"});
-    const anyNeg=s.v.slice(st).some(v=>v<0);if(anyNeg)it.forEach(d=>{if(d.t)d.lo=0});
-    fbars($("#w6"),it,d=>d.t?`${d.t==="Start"?ys[st]:ys[n-1]}: ${withU(d.hi,s)}`:`${d.y}: ${d.dv>0?"+":""}${fmt(d.dv)}${s.unit==="%"?" pts":""} → ${withU(d.hi,s)}`)}
-}
+      const t=neg?Math.abs(v)/mx:(v-mn)/((M-mn)||1),col=v<0?"var(--acc)":"var(--ink)";h+=`<div title="${y}: ${esc(withU(v,s))}" style="background:color-mix(in srgb,${col} ${Math.round(8+t*92)}%,var(--card))"></div>`}}
+    box.innerHTML=h+`</div><div class="legend" style="margin-top:10px">${neg?"0":esc(fmt(mn))}<i style="background:linear-gradient(90deg,color-mix(in srgb,var(--ink) 8%,var(--card)),var(--ink))"></i>${esc(fmt(neg?mx:M))}${neg?`<span style="margin-left:10px">red = below zero</span>`:""}</div>`;
+    rows=s.v.map((v,i)=>[ys[i],fmt(v)]);const dec={};s.v.forEach((v,i)=>{const k=Math.floor(ys[i]/10)*10;(dec[k]=dec[k]||[]).push(v)});const ds=Object.entries(dec).map(([k,a])=>[k,stat.mean(a)]);const bd=ds.reduce((a,b)=>b[1]>a[1]?b:a),wd=ds.reduce((a,b)=>b[1]<a[1]?b:a);
+    read=`<span>Highest decade on average: <b>${bd[0]}s</b> (${esc(withU(bd[1],s))})</span><span>Lowest: <b>${wd[0]}s</b> (${esc(withU(wd[1],s))})</span>`}
+  else if(view==="histogram"){const k=Math.min(12,Math.max(5,Math.round(Math.sqrt(n)))),mn=Math.min(...s.v),M=Math.max(...s.v),w=(M-mn)/k||1,bins=[...Array(k)].map((_,i)=>({lo0:mn+i*w,hi0:mn+(i+1)*w,c:0}));
+    s.v.forEach(v=>bins[Math.min(k-1,Math.floor((v-mn)/w))].c++);const last=s.v[n-1],lb=Math.min(k-1,Math.floor((last-mn)/w));
+    fbars(box,bins.map((b,i)=>({k:fmt(b.lo0),lo:0,hi:b.c,c:i===lb?css("--acc"):(b.hi0<=0?css("--mute"):css("--ink")),b})),d=>`${fmt(d.b.lo0)} to ${fmt(d.b.hi0)}: ${d.hi} year${d.hi===1?"":"s"}`);
+    rows=bins.map(b=>[fmt(b.lo0)+" to "+fmt(b.hi0),b.c]);hx="Range";hy="Years";const mode=bins.reduce((a,b)=>b.c>a.c?b:a);
+    read=`<span>Most common: <b>${esc(fmt(mode.lo0))} to ${esc(fmt(mode.hi0))}</b> (${mode.c} years)</span><span>${ys[n-1]}: <b>${esc(withU(last,s))}</b>, one of ${bins[lb].c} year${bins[lb].c===1?"":"s"} in that range</span>`}
+  else{const st=Math.max(0,n-11),it=[{k:String(ys[st]),lo:0,hi:s.v[st],link:s.v[st],c:css("--mute"),t:"s"}];
+    for(let i=st+1;i<n;i++){const dv=s.v[i]-s.v[i-1];it.push({k:String(ys[i]),lo:s.v[i-1],hi:s.v[i],link:s.v[i],c:dv<0?css("--acc"):css("--ink"),dv,y:ys[i]})}
+    it.push({k:"Now",lo:0,hi:s.v[n-1],c:css("--mute"),t:"e"});
+    fbars(box,it,d=>d.t?`${d.t==="s"?ys[st]:ys[n-1]}: ${withU(d.hi,s)}`:`${d.y}: ${d.dv>0?"+":""}${fmt(d.dv)}${pts} → ${withU(d.hi,s)}`);
+    rows=it.map(d=>[d.t==="s"?ys[st]+" start":d.t==="e"?"Now":d.y,d.t?fmt(d.hi):(d.dv>0?"+":"")+fmt(d.dv)]);hy="Step";const tot=s.v[n-1]-s.v[st];
+    read=`<span>${ys[st]} to ${ys[n-1]}: <b>${tot>0?"+":""}${esc(fmt(tot))}${pts}</b></span><span>${it.filter(d=>d.dv>0).length} years up, ${it.filter(d=>d.dv<0).length} down</span>`}
+  inputTable($("#in-v"),rows,hx,hy);$("#r-v").innerHTML=read}
+const setView=(id,push)=>{if(!VIEWS.some(v=>v.id===id))return;view=id;$$("#vnav button").forEach(b=>b.setAttribute("aria-selected",b.id==="vt-"+id));$("#vstage").setAttribute("aria-labelledby","vt-"+id);ways();if(push)try{history.replaceState(null,"","#"+id)}catch(e){}};
+$("#vnav").onclick=e=>{const b=e.target.closest("button");if(b)setView(b.id.slice(3),true)};
+$("#vnav").onkeydown=e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const i=VIEWS.findIndex(v=>v.id===view),j=(i+(e.key==="ArrowRight"?1:VIEWS.length-1))%VIEWS.length;setView(VIEWS[j].id,true);$("#vt-"+VIEWS[j].id).focus()};
+$("#v-go").onclick=e=>{$("#t-"+e.currentTarget.dataset.go).click();$("#explore").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
+const fromHash=()=>{const h=location.hash.slice(1);if(VIEWS.some(v=>v.id===h)){setView(h);$("#ways").scrollIntoView()}};
+addEventListener("hashchange",fromHash);
 /* wiring */
 const TABS=["agg","pre","acc"];let tab="agg";
 const draw=()=>{({agg,pre,acc})[tab]();ways()};
@@ -410,7 +457,7 @@ function dbs(){$("#chips").innerHTML=TH.map(t=>`<button aria-pressed="${t===th}"
   $("#dbs").innerHTML=DB.map((d,i)=>[d,i]).filter(([d])=>th==="All"||d.t===th).map(([d,i])=>`<article class="db"><span class="n">${String(i+1).padStart(2,"0")}</span><h3>${esc(d.n)}</h3><p class="who">${esc(d.who)} · ${esc(d.t)}</p><p>${esc(d.d)}</p><div class="row"><span class="st ${d.st}">${STL[d.st]}</span>${d.st==="live"?`<button data-db="${d.id}">Explore</button>`:""}<a href="${esc(d.u)}" rel="noopener">Source</a></div></article>`).join("")}
 $("#chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;th=b.textContent;dbs()};
 $("#dbs").onclick=e=>{const b=e.target.closest("button[data-db]");if(!b)return;setSeries(b.dataset.db==="imf"?"gdpg":"unemp");$("#t-pre").click();$("#explore").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
-dbs();hero();setSeries("gdpg");
+dbs();hero();setSeries("gdpg");fromHash();
 const ro=new ResizeObserver(()=>draw());ro.observe($("#explore .wrap"));
 new MutationObserver(()=>{hero();draw()}).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
 matchMedia("(prefers-color-scheme:dark)").addEventListener("change",()=>{hero();draw()});
