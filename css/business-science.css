@@ -649,3 +649,13 @@ body.bs-docked .bs-castsheet > div { padding-bottom: 120px; }
 @media (max-width: 700px) { .bs-castsheet .bs-txbar { gap: 4px; } .bs-castsheet .bs-find input { width: 100%; min-width: 0; } }
 .bs-soon-casts { margin: 10px 16px 6px; min-height: 150px; }
 .bs-soon-casts .bs-casts { margin: 0; }
+
+/* ---- listening not online yet: play controls blurred, marked Soon ---- */
+.bs-soonp, .bs-soonaud { position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; margin-left: auto; }
+.bs-soonp .bs-cplay, .bs-soonaud-in { filter: blur(4px); opacity: .55; }
+.bs-soonp b, .bs-soonaud b { position: absolute; inset: 50% auto auto 50%; transform: translate(-50%, -50%); padding: 3px 9px; border-radius: 999px; background: #f4f4f5; color: #111; font-size: 11px; font-weight: 700; letter-spacing: .02em; white-space: nowrap; }
+.bs-soonaud-in { display: inline-flex; align-items: center; gap: 10px; }
+.bs-soonaud-in .bs-cplay { width: 34px; height: 34px; }
+.bs-soonaud-in i { display: block; width: 90px; height: 6px; border-radius: 6px; background: #c9d2de; }
+.bs-castcard .bs-soonp { margin-left: 0; }
+@media (max-width: 700px) { .bs-castsheet .bs-ctabs { padding-right: 6px; } .bs-soonaud-in i { display: none; } .bs-soonaud { margin-left: auto; margin-right: 4px; } }
