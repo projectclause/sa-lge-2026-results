@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-13",
-    "time": "00:24"
+    "time": "02:12"
   },
   "items": [
     {
@@ -5367,6 +5367,18 @@
       "src": "News24",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTkFqRG1jLUg5MzdSZFN2dmlWWEVaeVgxVUhvdG9NbUx3empxNjFKMzZra2VHUjladWVqakxzZ1o2RXdlMk9HMUdlVHBuVjl4RlR5eUJNamZBVkVWYkJERFhMb0RkMElyUFBLWV9kdjhzZ3kwMXlsaF84b0hpajhpUV9FVEtRSGhLc0dTaGZMcFBuMnpYV3VnYl90VGdNMHluUUhLNHpKcS1KY204Y2R3UVJRb2tDVDlhN3BHcmk1NmN0QWxpX1ZiRw?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-e161cb801d",
+      "j": "cyril",
+      "d": "2026-12-10",
+      "kind": "Article",
+      "place": "National",
+      "h": "Ramaphosa rejects resignation call as MPs raise municipal governance concerns",
+      "s": "DailyNews reports Ramaphosa has rejected a call to resign as MPs raised concerns about municipal governance.",
+      "src": "DailyNews.co.za",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUGhHWEJaamRMWkdncXg2YU83OS1fUUQwNHFxbF9PNkhweEs0NXp1Tnd2RTFOOHlkeDNMWm1yVE5xbkp2ay1JLUlxUEprbTg1Ulg0WEwzN1R2QlRaMGVseFZXcEpEU3JpY1dMaHZjV2ZOOENzTHlLbTlmSUZJMVR2d3hXOGZvbVROSV8tVTNmUHFCekd4SUJjZU5fc0djTVBSX2h2Z2VJb2hoMXJVYjlmQi1CSC1kVzRPbEE?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -10193,6 +10205,12 @@
           "h": "eThekwini deploys 1,500 police officers in festive safety plan",
           "d": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHFOTmRMLVJQT2xWRVNYdm1pYUdiZURnRTA3Q0NpdVh3UDdvZl80REpwbzFMUWN5VjlVQThFdVc0LU5hd1d0dlNzWlV3eE1UNFAxamVxNjFLTGFJVjdtNHpOZF95TVBUb0U4Q1UwNS1VNENtMTZIdnhnd3IyTmMybTNVNlFZejFIOV85SXllZDUxekp0bVdwUDNiWEgzVGtiTDl4Ql9NVUs2Sm0wMHJBaGpZY0RwVFdxMEdoSXo5RQ?oc=5"
+        },
+        {
+          "src": "Green Building Africa",
+          "h": "eThekwini Municipality approves up to 50% debt write off, including electricity bills, under newly formed council",
+          "d": "2026-12-13",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON2lBcWR1VlBpZXg5LVNXV19LWUJQRTBZQXRfNHFpVi11QlhfdXZaN0RQYTIyaUg5MGpQSWFjZWx2UlMzdHNnTEp2N2w1NXN6VExfaElzQ0t6eE5panV5YV92RzZENXUzclVfR1VscU1JeXRpQk1KSjNxdHRTd3R1dVRVenExaGxSU21ybUswMEl1VG5Ub3NJOTBybnltQy1VWWVGVDZUbEdFUWVZOEJ3eGJyTW9RWFMxUmNQWG9rQzhidWhycWQ2d004MHBKdWlsU2cwWS1CX2FwbWlRSmVibmNYUQ?oc=5"
         }
       ],
       "sec": [
@@ -12345,7 +12363,8 @@
         "a-0493c36617",
         "a-d9bc853028",
         "a-9a3517b378",
-        "a-f5165b8ac5"
+        "a-f5165b8ac5",
+        "a-e161cb801d"
       ],
       "coverage": [
         {
@@ -19296,6 +19315,9 @@
     "e2e938d228bb",
     "e70ee4dd36b2",
     "9e3a4254ce36",
-    "389f6c9c3c9a"
+    "389f6c9c3c9a",
+    "305566a83b1d",
+    "92b81e9b9826",
+    "e161cb801de7"
   ]
 }
