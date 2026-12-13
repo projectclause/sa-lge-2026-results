@@ -1,0 +1,3099 @@
+{
+ "note": "Which players from 'SA football tournaments - all players.xlsx' already have a photo on the site, so a new photo search does not ask for them again. Built 13 Dec 2026 from the spreadsheet and the preview branch.",
+ "already_have_photo": {
+  "Andre De Jong": "assets/sports/players/dejong.jpg",
+  "Bheki Mabuza": "assets/sports/players/mabuza.jpg",
+  "Bohlale Ngwato": "assets/sports/players/ngwato.jpg",
+  "Boitumelo Radiopane": "assets/sports/players/radiopane.jpg",
+  "Bulelani Sigomoshe": "assets/sports/players/sigomoshe.jpg",
+  "Cemran Dansin": "assets/sports/players/dansin.jpg",
+  "Cristian Derbyshire": "assets/sports/players/derbyshire.jpg",
+  "Daniel Msendami": "assets/sports/players/msendami.jpg",
+  "Deon Hotto": "assets/sports/players/hotto.jpg",
+  "Dublin Boon": "assets/sports/players/boon.jpg",
+  "Evidence Makgopa": "assets/sports/players/makgopa.jpg",
+  "Gamphani Lungu": "assets/sports/players/lungu.jpg",
+  "Kabelo Dlamini": "assets/sports/players/dlamini.jpg",
+  "Kabelo Kgositsile": "assets/sports/players/kgositsile.jpg",
+  "Kamogelo Sebelebele": "assets/sports/players/sebelebele.jpg",
+  "Lebone Seema": "assets/sports/players/seema.jpg",
+  "Makhehleni Makhaula": "assets/sports/players/makhaula.jpg",
+  "Masindi Nemtajela": "assets/sports/players/nemtajela.jpg",
+  "Matome Mmolai": "assets/sports/players/mmolai.jpg",
+  "Mohau Nkota": "assets/sports/players/nkota.jpg",
+  "Mpho Chabatsane": "assets/sports/players/chabatsane.jpg",
+  "Mpho Padime": "assets/sports/players/padime.jpg",
+  "Mthetheleli Mthiyane": "assets/sports/players/mthiyane.jpg",
+  "Neo Rapoo": "assets/sports/players/rapoo.jpg",
+  "Nkosikhona Ndaba": "assets/sports/players/ndaba.jpg",
+  "Nkosinathi Sibisi": "assets/sports/players/sibisi.jpg",
+  "Oswin Appollis": "assets/sports/players/appollis.jpg",
+  "Reece Braithwaite": "assets/sports/players/braithwaite.jpg",
+  "Sbangani Zulu": "assets/sports/players/szulu.jpg",
+  "Sebastian Pedersen": "assets/sports/players/pedersen.jpg",
+  "Sifiso Luthuli": "assets/sports/players/luthuli.jpg",
+  "Sihle Nduli": "assets/sports/players/nduli.jpg",
+  "Simphiwe Masilela": "assets/sports/players/masilela.jpg",
+  "Simphiwe Selepe": "assets/sports/players/selepe.jpg",
+  "Sipho Chaine": "assets/sports/players/chaine.jpg",
+  "Siyabonga Dladla": "assets/sports/players/sdladla.jpg",
+  "Tapelo Xoki": "assets/sports/players/xoki.jpg",
+  "Thalente Mbatha": "assets/sports/players/mbatha.jpg",
+  "Thapelo Mokobodi": "assets/sports/players/mokobodi.jpg",
+  "Tshepang Moremi": "assets/sports/players/moremi.jpg",
+  "Yanela Mbuthuma": "assets/sports/players/mbuthuma.jpg",
+  "Zoey Monyepao": "assets/sports/players/monyepao.jpg"
+ },
+ "already_have_photo_extra": {
+  "Abdoulaye Fousseyni Mariko": "assets/sports/players/mariko.jpg",
+  "Tshepo Mashiloane": "assets/sports/players/mashiloane.jpg",
+  "Deano van Rooyen": "assets/sports/players/vanrooyen.jpg",
+  "Daniel Msendami": "assets/sports/players/msendami.jpg",
+  "Goodman Mosele (former, Pirates kit)": "assets/sports/players/former/mosele.jpg",
+  "Yanga Madiba (former, Pirates kit)": "assets/sports/players/former/madiba.jpg",
+  "Thuso Moleleki (former, Pirates kit)": "assets/sports/players/former/moleleki.jpg"
+ },
+ "do_not_request": {
+  "Maswanganyi": "Patrick Maswanganyi — already have (assets/sports/players/maswanganyi.jpg)",
+  "Ndlozi": "Siyabonga Ndlozi — already have, Pirates kit (assets/sports/players/ndlozi.jpg); now at Sekhukhune",
+  "Denis Onyango": "Photo already sent but in a Pirates shirt (wrong club) — unused; needs a Sundowns-kit photo"
+ },
+ "still_need_photo": [
+  {
+   "name": "Mpho Phadime",
+   "teams": [
+    "Orlando Pirates"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Marcelo Allende",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Allende.jpg",
+   "profile": "https://sundownsfc.co.za/player/marcelo-allende/"
+  },
+  {
+   "name": "Teboho Mokoena",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Mokoena-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/teboho-mokoena/"
+  },
+  {
+   "name": "Tashreeq Matthews",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Matthews-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/tashreeq-matthews/"
+  },
+  {
+   "name": "Ronwen Williams",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Williams-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/ronwen-williams/"
+  },
+  {
+   "name": "Aubrey Modiba",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Modiba-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/aubrey-modiba/"
+  },
+  {
+   "name": "Cassius Mailula",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Malibongwe Khoza",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2020/12/Khoza-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/malibongwe-khoza/"
+  },
+  {
+   "name": "Brayan León",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2026/01/0Y8A8655.jpg",
+   "profile": "https://sundownsfc.co.za/player/brayan-leon/"
+  },
+  {
+   "name": "Fawaaz Basadien",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Basadien-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/fawaaz-basadien/"
+  },
+  {
+   "name": "Siyanda Ndlovu",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Thapelo Morena",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Morena-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/thapelo-morena/"
+  },
+  {
+   "name": "Grant Kekana",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Grant-Kekana-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/grant-kekana/"
+  },
+  {
+   "name": "Kegan Johannes",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2020/12/Johannes.jpg",
+   "profile": "https://sundownsfc.co.za/player/kegan-johannes/"
+  },
+  {
+   "name": "Khulumani Ndamane",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2026/01/0Y8A8282.jpg",
+   "profile": "https://sundownsfc.co.za/player/khulumani-ndamane/"
+  },
+  {
+   "name": "Ricardo Goss",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Antonio van Wyk",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Iqraam Rayners",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Rayners-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/iqram-rayners/"
+  },
+  {
+   "name": "Zuko Mdunyelwa",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Mdunyelwa-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/zuko-mdunyelwa/"
+  },
+  {
+   "name": "Lebo Mothiba",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Mothiba-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/lebo-mothiba/"
+  },
+  {
+   "name": "Nuno Santos",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/10/Nuno-Santos-Profile.jpg",
+   "profile": "https://sundownsfc.co.za/player/nuno-santos/"
+  },
+  {
+   "name": "Bathusi Aubaas",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Aubaas-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/bathusi-aubaas/"
+  },
+  {
+   "name": "Khuliso Mudau",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2020/12/Mudau-3.jpg",
+   "profile": "https://sundownsfc.co.za/player/khuliso-mudau/"
+  },
+  {
+   "name": "Thabang Matuludi",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Themba Zwane",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Zwane-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/themba-zwane/"
+  },
+  {
+   "name": "Sphelele Mkhulise",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Mkhulise-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/sphelele-mkhulise/"
+  },
+  {
+   "name": "Mothobi Mvala",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2020/12/Mvala-3.jpg",
+   "profile": "https://sundownsfc.co.za/player/mothobi-mvala/"
+  },
+  {
+   "name": "Divine Lunga",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Lunga-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/divine-lunga-2/"
+  },
+  {
+   "name": "Kutlwano Letlhaku",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Thabo Cele",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Brandon Peterson",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Inácio Miguel",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/3112da63-08b0-4132-b9c4-fc1070bfffeb",
+   "profile": "https://www.kaizerchiefs.com/player/null-inacio-miguel"
+  },
+  {
+   "name": "Lebohang Maboe",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/0af132aa-3525-4f31-b1a3-787da058058e",
+   "profile": "https://www.kaizerchiefs.com/player/lebohang-maboe"
+  },
+  {
+   "name": "Luke Baartman",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/3a9d933f-c00e-4f86-b1ba-c9438391ca5f",
+   "profile": "https://www.kaizerchiefs.com/player/luke-baartman"
+  },
+  {
+   "name": "Mfundo Vilakazi",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/9a299499-ffd1-4304-bbce-cd1e846af7ab",
+   "profile": "https://www.kaizerchiefs.com/player/mfundo-vilakazi"
+  },
+  {
+   "name": "Mtasingwa",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Nkosingiphile Ngcobo",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/3f146441-76c4-49fe-acfd-f17160ae9002",
+   "profile": "https://www.kaizerchiefs.com/player/nkosingiphile-ngcobo"
+  },
+  {
+   "name": "Reeve Frosler",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/ad4de583-f0cb-47bb-9d1e-4f53db7e258a",
+   "profile": "https://www.kaizerchiefs.com/player/reeve-frosler"
+  },
+  {
+   "name": "Thabiso Monyane",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/928ea6ca-ccb7-4e76-8a33-b48c899bd466",
+   "profile": "https://www.kaizerchiefs.com/player/thabiso-monyane"
+  },
+  {
+   "name": "Wandile Duba",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/26e4f935-cf7c-4b7e-94b6-4b7ac8f0e99e",
+   "profile": "https://www.kaizerchiefs.com/player/wandile-duba"
+  },
+  {
+   "name": "Zitha Kwinika",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/f3dfe76c-9afc-4bfc-9763-bd43e29b2ede",
+   "profile": "https://www.kaizerchiefs.com/player/zitha-kwinika"
+  },
+  {
+   "name": "Dillan Solomons",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/ead8e18d-5240-43da-bb17-a73db5cdcf52",
+   "profile": "https://www.kaizerchiefs.com/player/dillan-solomons"
+  },
+  {
+   "name": "Etiosa Ighodaro",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/96e926bf-cca6-484b-9b0a-215c5a37aabe",
+   "profile": "https://www.kaizerchiefs.com/player/etiosa-ighodaro"
+  },
+  {
+   "name": "Kabelo Nkgwesa",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/7788dd7b-50c8-4afd-906b-4061ab91622a",
+   "profile": "https://www.kaizerchiefs.com/player/kabelo-nkgwesa"
+  },
+  {
+   "name": "Langelihle Phili",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/d7bd7238-4c87-4ee6-9662-444072380ab6",
+   "profile": "https://www.kaizerchiefs.com/player/langelihle-phili"
+  },
+  {
+   "name": "Mduduzi Shabalala",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/dd746427-1312-4d2d-b9a8-ee96581a661c",
+   "profile": "https://www.kaizerchiefs.com/player/mduduzi-shabalala"
+  },
+  {
+   "name": "Renaldo Leaner",
+   "teams": [
+    "Kaizer Chiefs",
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/b8ae5bc1-4715-4f70-8a15-16da6bcc3865",
+   "profile": "https://www.kaizerchiefs.com/player/renaldo-leaner"
+  },
+  {
+   "name": "Sibongiseni Mthethwa",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/e2faaa2f-fa27-48ed-9817-c74a6b39dbdb",
+   "profile": "https://www.kaizerchiefs.com/player/sibongiseni-mthethwa"
+  },
+  {
+   "name": "Siphesihle Ndlovu",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/b35b0468-a4d7-499c-8bbf-99deaf2c24dc",
+   "profile": "https://www.kaizerchiefs.com/player/siphesihle-ndlovu"
+  },
+  {
+   "name": "Thabo Moloisane",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/b33a7a67-52da-4e3c-aa62-ff3b6bbc7b58",
+   "profile": "https://www.kaizerchiefs.com/player/thabo-moloisane"
+  },
+  {
+   "name": "Athini Maqokola",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Faveur Wilfried Kouassi",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/faveur-kouassi/"
+  },
+  {
+   "name": "Gape Moralo",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/gape-moralo/"
+  },
+  {
+   "name": "Keegan Allan",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/keegan-allan/"
+  },
+  {
+   "name": "Mlondi Mbanjwa",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/mlondi-mbanjwa/"
+  },
+  {
+   "name": "Nkosikhona Radebe",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/nkosikhona-radebe/"
+  },
+  {
+   "name": "Omega Mdaka",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/omega-mdaka/"
+  },
+  {
+   "name": "Riaan Hanamub",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/riaan-hanamub/"
+  },
+  {
+   "name": "Siphamandla Zikhali",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Taariq Fielies",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/taariq-fielies/"
+  },
+  {
+   "name": "Thandolwenkosi Ngwenya",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/thandolwenkosi-ngwenya/"
+  },
+  {
+   "name": "Andiswa Sithole",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/andiswa-sithole/"
+  },
+  {
+   "name": "Khomotjo Lekoloane",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Langelihle Mhlongo",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/langelihle-mhlongo/"
+  },
+  {
+   "name": "Liam Bern",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/liam-bern/"
+  },
+  {
+   "name": "Neo Mokoena",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/neo-mokoena/"
+  },
+  {
+   "name": "Olwethu Mzimela",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/olwethu-mzimela/"
+  },
+  {
+   "name": "Sandile Mthethwa",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/sandile-mthethwa/"
+  },
+  {
+   "name": "Siyanda Hlangabeza",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/siyanda-hlangabeza/"
+  },
+  {
+   "name": "Tebogo Mashigo",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/tebogo-mashigo/"
+  },
+  {
+   "name": "Bright Ndlovu",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Daniel Cardoso",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Daniel-Cardoso-4-06-10-1988-Defender-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/daniel-cardoso/"
+  },
+  {
+   "name": "Kazeem",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Mojela",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Mpho Rammala",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Siphesihle Mkhize",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Siphesihle-Mkhize-15-05-02-1999-Midfielder-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/siphesihle-mkhize/"
+  },
+  {
+   "name": "Tsepo Matsimbi",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Karabo Tlaka",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Mobbie",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Toaster Nsabata",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Tshepo Mokoena",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Tshepo-Mokoena-31-17-02-2002-Midfielder-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/tshepo-mokoena/"
+  },
+  {
+   "name": "Buthelezi",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Khupe",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Muzeu",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Khiba",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Mcaba",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Phiri",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Sphiwe Mahlangu",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Manuel Sapunga",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Nkwana",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Ramabu",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Sydney Malivha",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Ayabulela Maxwele",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/25.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/ayabulela-maxwele/"
+  },
+  {
+   "name": "Junior Dion",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Khulekani Shezi",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/08/img_2107.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/khulekani-shezi/"
+  },
+  {
+   "name": "Nhlanhla Zwane",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/41.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/nhlanhla-zwane/"
+  },
+  {
+   "name": "Nqobeko Dlamini",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/24.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/nqubeko-dlamini/"
+  },
+  {
+   "name": "Nhlanhla Gasa",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/49.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/nhlanhla-gasa/"
+  },
+  {
+   "name": "Sabelo Sithole",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/29.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/sabelo-sithole/"
+  },
+  {
+   "name": "Angnikoi",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Edward Maova",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/34.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/edward-maova/"
+  },
+  {
+   "name": "Ntandoyenkosi Mabaso",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/38.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/ntandoyenkosi-mabaso/"
+  },
+  {
+   "name": "Osborn Maluleke",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/20.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/osborn-maluleke/"
+  },
+  {
+   "name": "Thokozani Khumalo",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/17.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/thokozani-khumalo/"
+  },
+  {
+   "name": "Thakasani Mbanjwa",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/27.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/thakasani-mbanjwa/"
+  },
+  {
+   "name": "Themba Mantshiyane",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/35.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/themba-mantshiyane/"
+  },
+  {
+   "name": "Ronaldo van Neel",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/28.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/van-neel-1/"
+  },
+  {
+   "name": "Ayanda Jiyane",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/08/img_5043.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/ayanda-jiyane/"
+  },
+  {
+   "name": "Sbonelo Cele",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/30.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/sbonelo-cele/"
+  },
+  {
+   "name": "Angelo Van Rooi",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/14.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/angelo-van-rooi/"
+  },
+  {
+   "name": "Jerome Karelse",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/22.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/jerome-karelse/"
+  },
+  {
+   "name": "Phabonke Mbatha",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/44.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/phabonke-mbatha-1/"
+  },
+  {
+   "name": "Sboniso Madonsela",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/47.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/sboniso-madonsela/"
+  },
+  {
+   "name": "Keabetswe Rakosa",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/45.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/keabetswe-rakosa-1/"
+  },
+  {
+   "name": "Mfanuvele Mafuleka",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/51.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/mfanuvele-mafuleka/"
+  },
+  {
+   "name": "Ousmane",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Siphesihle Msomi",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/46.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/siphesihle-msomi/"
+  },
+  {
+   "name": "Tshadzheleni Radzhadzhi",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/img_1446.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/radzhadzhi-1-2/"
+  },
+  {
+   "name": "Xolani Ngcobo",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "MTN 8 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/31.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/xolani-ngcobo/"
+  },
+  {
+   "name": "Bathlabane",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Bonginkosi Dlamini",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Lebohang Nkaki",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Lindokuhle Mathebula",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Manuel Kambala",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Molokwane",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Ndamulelo Maphangule",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Philander",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Ramaja",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Surprise Manthosi",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Tlou Nkwe",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Ayanda Ngwenya",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Kelp",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Khoza",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Mashele",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Matube",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Mnguni",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Modise",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Nikon",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Raymond Daniels",
+   "teams": [
+    "Polokwane City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Bandile Shandu",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Brooklyn Poggenpoel",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Fredrick Asare",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Gastón Sirino",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Lubumba",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Luphumlo Sifumba",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Mokone",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Msomi",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Siphamandla Ncanana",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Thabo Nodada",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Tylo Sanger",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Aden Dreyer",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Bongani Mthembu",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Fezile Gcaba",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Haashim Domingo",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Kabelo Mofokeng",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Lifa Makua",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Samkelo Maseko",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Seth Green",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Tashreeq Morris",
+   "teams": [
+    "Durban City"
+   ],
+   "tournaments": [
+    "MTN 8 2026"
+   ],
+   "photo": null,
+   "profile": null
+  },
+  {
+   "name": "Katlego Ntsabeleng",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Ntsabaleng-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/katlego-ntsabeleng/"
+  },
+  {
+   "name": "Arthur Sales",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Sales-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/arthur-sales/"
+  },
+  {
+   "name": "Iqram Rayners",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Rayners-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/iqram-rayners/"
+  },
+  {
+   "name": "Monnapule Saleng",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2026/01/Saleng-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/monnapule-saleng/"
+  },
+  {
+   "name": "Keanu Cupido",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Cupido-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/keanu-cupido/"
+  },
+  {
+   "name": "Reyaad Pieterse",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Pieterse-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/reyaad-pieterse/"
+  },
+  {
+   "name": "Jody Febraury",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2020/12/February-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/jody-febraury/"
+  },
+  {
+   "name": "Kutlwano Lethlaku",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Letlhaku-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/kutlwano-lethlaku/"
+  },
+  {
+   "name": "Gomolemo Kekana",
+   "teams": [
+    "Mamelodi Sundowns"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sundownsfc.co.za/wp-content/uploads/2025/09/Gomolemo-Kekana-1.jpg",
+   "profile": "https://sundownsfc.co.za/player/gomolemo-kekana/"
+  },
+  {
+   "name": "Bruce Bvuma",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/001b38c9-787a-4aea-bdaa-5356932eba2a",
+   "profile": "https://www.kaizerchiefs.com/player/bruce-bvuma"
+  },
+  {
+   "name": "Ethan Chislett",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/6be07cac-aeec-48b2-92e1-73530f1676c6",
+   "profile": "https://www.kaizerchiefs.com/player/ethan-chislett"
+  },
+  {
+   "name": "Bradley Cross",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/93e226b2-4b9a-4f41-b320-bfebb93cf2f6",
+   "profile": "https://www.kaizerchiefs.com/player/bradley-cross"
+  },
+  {
+   "name": "Rushwin Dortley",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/adc1de0c-ae3c-4116-bd90-528d1803a99f",
+   "profile": "https://www.kaizerchiefs.com/player/rushwin-dortley"
+  },
+  {
+   "name": "Flavio Silva",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/b6ca523f-47cd-455e-a4b4-eee97e59d083",
+   "profile": "https://www.kaizerchiefs.com/player/null-flavio-silva"
+  },
+  {
+   "name": "Thulani Mabaso",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/7a05c67e-523d-4b34-b072-a6f2fe4f16c2",
+   "profile": "https://www.kaizerchiefs.com/player/thulani-mabaso"
+  },
+  {
+   "name": "Paseka Mako",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/7743af81-76a8-4427-bac8-f3688a2bae7a",
+   "profile": "https://www.kaizerchiefs.com/player/paseka-mako"
+  },
+  {
+   "name": "Pule Mmodi",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/6836dcbf-76b4-4468-9e7b-ca88a5f8524f",
+   "profile": "https://www.kaizerchiefs.com/player/pule-mmodi"
+  },
+  {
+   "name": "Brandon Petersen",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/26df5525-1a3b-4ca6-a673-b0b89905cf97",
+   "profile": "https://www.kaizerchiefs.com/player/brandon-petersen"
+  },
+  {
+   "name": "Nkanyiso Shinga",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/0ad1d77f-db8e-4ccc-b132-a9073865a7d0",
+   "profile": "https://www.kaizerchiefs.com/player/nkanyiso-shinga"
+  },
+  {
+   "name": "Asenele Velebayi",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/5e8e9b20-18d5-4f4a-b9e0-81a0d544da79",
+   "profile": "https://www.kaizerchiefs.com/player/asenele-velebayi"
+  },
+  {
+   "name": "Khanyisa Mayo",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/1e7bcc6b-94be-47cd-9056-e2e9d9b7129c",
+   "profile": "https://www.kaizerchiefs.com/player/khanyisa-mayo"
+  },
+  {
+   "name": "Takalani Mazhamba",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/77638220-d0e6-4e79-af38-76dd664e6087",
+   "profile": "https://www.kaizerchiefs.com/player/takalani-mazhamba"
+  },
+  {
+   "name": "Faiz Abrahams",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/8dd6cc51-5386-42ff-bc2d-8e84d63d2d30",
+   "profile": "https://www.kaizerchiefs.com/player/faiz-abrahams"
+  },
+  {
+   "name": "Adolf Bitegeko",
+   "teams": [
+    "Kaizer Chiefs"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://api.kaizerchiefs.com/assets/caec7e90-55cc-4a1a-8aab-dd4ef77ff9d9",
+   "profile": "https://www.kaizerchiefs.com/player/adolf-bitegeko"
+  },
+  {
+   "name": "Faveur Kouassi",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/faveur-kouassi/"
+  },
+  {
+   "name": "Siphelele Zulu",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/siphelele-zulu/"
+  },
+  {
+   "name": "Darren Johnson",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/darren-johnson/"
+  },
+  {
+   "name": "Keenan Phillips",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/keenan-phillips/"
+  },
+  {
+   "name": "Zouzou Landry",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/zouzou-landry/"
+  },
+  {
+   "name": "Minenhle Ngcobo",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/minenhle-ngcobo/"
+  },
+  {
+   "name": "Asanda Mzobe",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/asanda-mzobe/"
+  },
+  {
+   "name": "Kgomotjo Lekoloane",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/kgomotjo-lekoloane/"
+  },
+  {
+   "name": "Siphesihle Maduna",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/siphesihle-maduna/"
+  },
+  {
+   "name": "Luyolo Slatsha",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/luyolo-slatsha/"
+  },
+  {
+   "name": "Sphamandla Zikhali",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/sphamandla-zikhali/"
+  },
+  {
+   "name": "Hendrick Ekstein",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/hendrick-ekstein/"
+  },
+  {
+   "name": "Bayanda Thabede",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/bayanda-thabede/"
+  },
+  {
+   "name": "Moses Shumah",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/moses-shumah/"
+  },
+  {
+   "name": "Athini Maqokolo",
+   "teams": [
+    "AmaZulu"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": null,
+   "profile": "https://amazulufc.com/our-players/athini-maqokolo/"
+  },
+  {
+   "name": "Loydt Kazapua",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Loydt-Kazapua-1-25-03-1989-Goalkeeper-Namibia--500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/loydt-kazapua/"
+  },
+  {
+   "name": "Badra Ali Sangare",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Badra-Ali-Sangare-30-30-05-1986-Goalkeeper-Ivory-Coast-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/badra-ali-sangare/"
+  },
+  {
+   "name": "Siseko Gunya",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Siseko-Gunya-40-11-10-1999-Goalkeeper-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/siseko-gunya/"
+  },
+  {
+   "name": "Alves Ngakosso Oko",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "//www.gravatar.com/avatar/?s=150&d=mm&f=y",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/alves-ngakosso-oko/"
+  },
+  {
+   "name": "Ryan Baartman",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Ryan-Baartman-5-26-11-1997-Defender-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/ryan-baartman/"
+  },
+  {
+   "name": "Shuane Mogaila",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Shaune-Mogaila-12-17-06-1995-Defender-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/shuane-mogaila/"
+  },
+  {
+   "name": "Sikhosonke Langa",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Sikhosonke-Langa-14-19-06-1994-Defender-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/sikhosonke-langa/"
+  },
+  {
+   "name": "Vuyo Letlapa",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Vuyo-Letlapa-25-08-08-2003-Defender-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/vuyo-letlapa/"
+  },
+  {
+   "name": "Katlego Mkhabela",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Katlego-Mkhabela-27-11-12-1995-Defender-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/katlego-mkhabela/"
+  },
+  {
+   "name": "Njabulo Nqcobo",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Njabulo-Nqcobo-28-27-05-1994-Defender-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/njabulo-nqcobo/"
+  },
+  {
+   "name": "Tresor Yamba Yamba",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Tresor-Tshibwabwa-29-08-11-1998-Defender-Congo-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/tresor-yamba-yamba/"
+  },
+  {
+   "name": "Pogiso Mahlangu",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Pogiso-Mahlangu-35-01-06-1992-Defender-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/pogiso-mahlangu/"
+  },
+  {
+   "name": "Katlego Mohamme",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Katlego-Mohamme-45-10-03-1998-Defender-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/katlego-mohamme/"
+  },
+  {
+   "name": "Cameron Carnell",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Cameron-Carnell-37-02-06-2000-Defender-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/cameron-carnell/"
+  },
+  {
+   "name": "Keletso Matlala Makgalwa",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Keletso-Makgalwa-7-03-01-1997-Midfielder-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/keletso-matlala-makgalwa/"
+  },
+  {
+   "name": "Vusimuzi Mncube",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Vusimuzi-Mncube-10-06-09-1993-Midfielder-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/vusimuzi-mncube/"
+  },
+  {
+   "name": "Lesedi Kapinga",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Lesedi-Kapinga-17-25-05-1995-Midfielder-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/lesedi-kapinga/"
+  },
+  {
+   "name": "Thabang Monare",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Thabang-Monare-18-16-09-1989-Midfielder-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/thabang-monare/"
+  },
+  {
+   "name": "Camren Ashby",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Camren-Ashby-19-06-08-2001-Midfielder-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/camren-ashby/"
+  },
+  {
+   "name": "Teboho Letsema",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Teboho-Letsema-20-09-09-2002-Midfielder-Lesotho-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/teboho-letsema/"
+  },
+  {
+   "name": "Relebogile Mokhuoane",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Relebogile-Mokhuoane-21-08-12-1994-Midfielder-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/relebogile-mokhuoane/"
+  },
+  {
+   "name": "Sipho Mbule",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Sipho-Mbule-22-22-03-1998-Midfielder-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/sipho-mbule/"
+  },
+  {
+   "name": "Linda Mntambo",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Linda-Mntambo-23-03-06-1989-Midfielder-SA-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/linda-mntambo/"
+  },
+  {
+   "name": "Andy Boyeli",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2023/01/Andy-Boyeli-9-05-09-2001-Striker-Congo-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/andy-boyeli/"
+  },
+  {
+   "name": "Chibuike Ohizu",
+   "teams": [
+    "Sekhukhune United"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://sekhukhuneunitedfc.co.za/wp-content/uploads/2022/12/Chibuike-Ohizu-34-18-09-1996-Striker-Nigeria-500x500.png",
+   "profile": "https://sekhukhuneunitedfc.co.za/player/chibuike-ohizu/"
+  },
+  {
+   "name": "Dumisani Msibi",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/09/img_4706.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/dumisani-msibi-1/"
+  },
+  {
+   "name": "Eroine Agnikoi",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/img_1450.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/agnikoi-erione-1-2/"
+  },
+  {
+   "name": "Tyrese Mncube",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/32.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/tyrese-mncube-1/"
+  },
+  {
+   "name": "Athandile Moniso",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/img_1447.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/athandile-moniso-1/"
+  },
+  {
+   "name": "Katlego Moloi",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/12/0dc4b757-e413-4981-bd13-0c480fbdd459.jpg",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/katlego-moloi/"
+  },
+  {
+   "name": "Jonah Fabisch",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/09/img_4705.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/jonah-fabisch-1/"
+  },
+  {
+   "name": "Velemseni Ndwandwe",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/12.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/velemsini-ndwandwe/"
+  },
+  {
+   "name": "Ousmane Barry",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/23.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/ousmane-barry-1-2/"
+  },
+  {
+   "name": "Philani Khumalo",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/img_1448.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/philani-khumalo/"
+  },
+  {
+   "name": "Sifiso Mazibuko",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/37.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/sifiso-mazibuko-1-2/"
+  },
+  {
+   "name": "Andiswa Booysen",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/39.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/andiswa-booysen/"
+  },
+  {
+   "name": "Gcina Nkosi",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/img_1451.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/ricardo-nkosi-1/"
+  },
+  {
+   "name": "Sede Junior Dion",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/18.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/sede-junior-dion/"
+  },
+  {
+   "name": "Lungelo Nguse",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/40.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/lungelo-nguse/"
+  },
+  {
+   "name": "Hlumelo Mandla",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/img_1449.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/hlumelo-mandla-1/"
+  },
+  {
+   "name": "Siphesihle Buthelezi",
+   "teams": [
+    "Golden Arrows"
+   ],
+   "tournaments": [
+    "Betway Premiership 2026/27",
+    "Carling Knockout 2026",
+    "Nedbank Cup 2027"
+   ],
+   "photo": "https://www.goldenarrowsfc.com/wp-content/uploads/2026/07/50.png",
+   "profile": "https://www.goldenarrowsfc.com/1st-team/siphe-buthelezi-1/"
+  }
+ ]
+}
