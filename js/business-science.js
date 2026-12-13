@@ -129,7 +129,7 @@
       const N = TRKN[tst.tk] || { company: {}, people: {} };
       const co = T.company || c.short;
       const ppl = [{ co: true, name: c.name, sur: co, role: "Company", n: (N.company || {}).n || 0, items: (N.company || {}).items || [] }]
-        .concat((T.people || []).map((p) => { const x = (N.people || {})[p.name] || {}; return { ...p, sur: p.name.split(" ").slice(1).join(" "), short: SHORT[p.role] || shortRole(p.role), n: x.n || 0, items: x.items || [] }; }));
+        .concat((T.people || []).map((p) => { const x = (N.people || {})[p.name] || {}; return { ...p, sur: p.sur || p.name.split(" ").slice(1).join(" "), short: p.short || SHORT[p.role] || shortRole(p.role), n: x.n || 0, items: x.items || [] }; }));
       // two people with one surname (Christo and Jacob Wiese): add the first initial
       ppl.filter((q) => !q.co && ppl.filter((r) => !r.co && r.sur === q.sur).length > 1).forEach((q) => { q.sur = q.name[0] + ". " + q.sur; });
       const max = Math.max(1, ...ppl.map((p) => p.n));
