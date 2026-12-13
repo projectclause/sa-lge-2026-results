@@ -4,7 +4,9 @@
   "use strict";
   // Paste the Apps Script web app URL here after deploying google-apps-script/signup.gs
   const SIGNUP_URL = "https://script.google.com/macros/s/AKfycbzQ1dVbTh65mMQ2DRUu7SCzUDcplcfyr4Rtw2YiNQwe08SOoE40s4IckZPNNHradaZ7ig/exec";
-  const DELAY = 60 * 1000;
+  // a page can ask for its own timing: data-delay="6" (seconds on this page) and data-phone-only (no pop-up on desktop)
+  const CS = document.currentScript, OWN = CS && Number(CS.dataset.delay) > 0, PHONE_ONLY = !!(CS && "phoneOnly" in CS.dataset);
+  const DELAY = OWN ? Number(CS.dataset.delay) * 1000 : 60 * 1000;
   // what we remember about the reader in this browser: { email, first, last }
   const me = () => { try { return JSON.parse(localStorage.getItem("pre-me") || "{}"); } catch (e) { return {}; } };
   const remember = (o) => { try { localStorage.setItem("pre-me", JSON.stringify(Object.assign(me(), o))); } catch (e) {} };
@@ -120,7 +122,7 @@
   if (store("pre-signed") || Date.now() - Number(store("pre-signup-later") || 0) < 7 * 864e5) return;
   // the minute counts across pages in the same visit
   let start = Number(sess("pre-start")) || Date.now(); sess("pre-start", String(start));
-  const wait = Math.max(0, DELAY - (Date.now() - start));
+  const wait = OWN ? DELAY : Math.max(0, DELAY - (Date.now() - start));
 
   function open() {
     if (document.querySelector(".su") || store("pre-signed")) return; // signed up elsewhere during this visit (e.g. the News Tracker search)
@@ -174,5 +176,5 @@
       }
     };
   }
-  setTimeout(open, wait);
+  if (!PHONE_ONLY || matchMedia("(max-width: 720px)").matches) setTimeout(open, wait);
 })();
