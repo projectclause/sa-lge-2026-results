@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p163",
+      "d": "2026-12-10",
+      "t": "2026-12-10T10:55:07Z",
+      "scope": "South Africa",
+      "src": "The Presidency",
+      "logo": null,
+      "h": "Address by President Cyril Ramaphosa at the Commemoration of the 30th Anniversary of the Signing of the Constitution of the Republic of South Africa, Constitution Hill, Johannesburg",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVWNVUWU0Z1J4YTk0cktTWjduQjUwS2FLeXFEMzg2UTNSNU1fZk45Z0xzWWl2cjZhUDhyb1BDWTVZMl9YVGRNTktQTDNzdjVRZEljSU9TTkQyWXF6T1JON3FJaC16eUgxcnBEMkVxUXphamtBV0FRd0wtbWdzb29pSmdLN0VQWkR6RlNOQkpiMUVXUnJubXMtR2c3V1duSERfZXpXZ1Zxb1ZTdXJDb3RYSGpjRjhhdlowNS1mMXVOeUViLXhmeEE?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p162",
       "d": "2026-12-11",
       "t": "2026-12-11T08:39:56Z",
@@ -2213,14 +2227,15 @@
       "id": "constitution-30",
       "cat": "Government",
       "h": "Ramaphosa leads the Constitution’s 30th anniversary and honours its writers",
-      "dek": "President Cyril Ramaphosa has lit the Flame of Democracy, led a ceremonial signing of the Bill of Rights and hailed 30 years of the Constitution, IOL, Central News South Africa and SABC News report.",
+      "dek": "President Cyril Ramaphosa has lit the Flame of Democracy, led a ceremonial signing of the Bill of Rights and hailed 30 years of the Constitution, IOL, Central News South Africa and SABC News report. The Presidency has published his address at the commemoration at Constitution Hill in Johannesburg.",
       "brief": [
-        "Ramaphosa lit the Flame of Democracy and led a ceremonial signing of the Bill of Rights, IOL and Central News South Africa report.",
-        "He honoured the Constitution’s writers as South Africa marked its 30th anniversary.",
-        "SABC News reports that Ramaphosa hailed 30 years of the Constitution."
+        "Ramaphosa lit the Flame of Democracy and led a ceremonial signing of the Bill of Rights, IOL, Central News South Africa and SABC News report.",
+        "He hailed 30 years of the Constitution and honoured its writers.",
+        "The Presidency has published his address at the commemoration of the 30th anniversary of the Constitution’s signing, held at Constitution Hill, Johannesburg."
       ],
       "auto": true,
       "r": [
+        "p163",
         "p162",
         "p149",
         "p145",
