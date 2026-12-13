@@ -1,4 +1,4 @@
-// Business Science on phones, while the section is still being built: visitors get 6 seconds, then the
+// Business Science on phones, while the section is still being built: visitors get 60 seconds, then the
 // "Email us to get started" sheet from the News Tracker slides up and can't be closed. The only ways on are
 // to email us or go back to the Preamble home page. Every visit, every time. Desktop never shows it.
 (function () {
@@ -19,7 +19,7 @@
     requestAnimationFrame(() => box.classList.add("on"));
     box.querySelector(".bt-go").focus({ preventScroll: true });
   };
-  let t = setTimeout(show, 6000);
-  // coming back via the browser's back/forward cache restarts the 6 seconds
-  addEventListener("pageshow", (e) => { if (e.persisted && !document.querySelector(".bt-wrap")) { clearTimeout(t); t = setTimeout(show, 6000); } });
+  let t = setTimeout(show, 60000);
+  // coming back via the browser's back/forward cache restarts the 60 seconds
+  addEventListener("pageshow", (e) => { if (e.persisted && !document.querySelector(".bt-wrap")) { clearTimeout(t); t = setTimeout(show, 60000); } });
 })();
