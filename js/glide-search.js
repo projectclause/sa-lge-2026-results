@@ -4,6 +4,7 @@
 (() => {
   const me = document.currentScript;
   const ACTIVE = (me && me.dataset.section) || "news";
+  const SPORTS_SOON = true; // the sports page is "Coming soon": leave its stories out of search until it opens
   const DARK = !!(me && me.dataset.theme === "dark"); // pages with their own dark design (Business Science) get the navy glass
   const SECTIONS = [
     { k: "news", name: "News", url: "beta.html" },
@@ -123,7 +124,7 @@
     const nc = (news && news.companies) || {};
     Object.keys(nc).forEach((tk) => (nc[tk] || []).slice(0, 6).forEach((n) => { const c = byT[tk] || {}; out.push({ sec: "biz", h: n.h, s: `${n.src || ""}${c.short ? " · " + c.short : ""}`, url: n.url, ext: 1, t: `${n.h} ${c.name || ""} ${c.short || ""} ${tk}`, w: 2, logo: c.logo, bg: c.logo_bg }); }));
     DATA_PAGES.forEach((d) => out.push({ sec: "news", h: d.h, s: d.s, url: d.url, t: `${d.h} ${d.s} ${d.w}`, w: 2, doc: 1 }));
-    ((sport && sport.topics) || []).forEach((t) => out.push({ sec: "sport", h: t.h, s: `${sport.competition || "Sports"}${t.round ? " · " + t.round : ""}`, url: "samples/sports.html", t: `${t.h} ${t.dek || ""} ${t.round || ""} ${sport.competition || ""}`, w: t.lead ? 4 : 3 }));
+    if (!SPORTS_SOON) ((sport && sport.topics) || []).forEach((t) => out.push({ sec: "sport", h: t.h, s: `${sport.competition || "Sports"}${t.round ? " · " + t.round : ""}`, url: "samples/sports.html", t: `${t.h} ${t.dek || ""} ${t.round || ""} ${sport.competition || ""}`, w: t.lead ? 4 : 3 }));
     return (idx = out);
   };
 
@@ -141,7 +142,7 @@
     else pool = pool.filter((d) => d.w >= 3);
     const per = filter === "all" ? 3 : 8;
     hits = [];
-    let html = `<div class="gb-ch" role="group" aria-label="Search in">${["all", "news", "biz", "sport"].map((k) => `<button type="button" data-f="${k}" aria-pressed="${filter === k}">${k === "all" ? "All" : NAMES[k]}</button>`).join("")}</div>`;
+    let html = `<div class="gb-ch" role="group" aria-label="Search in">${["all", "news", "biz", "sport"].filter((k) => !(SPORTS_SOON && k === "sport")).map((k) => `<button type="button" data-f="${k}" aria-pressed="${filter === k}">${k === "all" ? "All" : NAMES[k]}</button>`).join("")}</div>`;
     ["news", "biz", "sport"].forEach((sec) => {
       const g = pool.filter((d) => d.sec === sec).slice(0, per);
       if (!g.length) return;
