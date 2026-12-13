@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Data Company of South Africa</title>
+<meta name="claude:search" content="An interactive explorer of public South African data. Pick a national series such as GDP growth, unemployment or inflation and work with it three ways: aggregate it into a radial histogram, project it forward against the IMF, or see its running totals and rates of change. Below it, a catalogue of ten public South African databases. Styled like a chart-type catalogue, with Family, Function, Shape and Input labels.">
+<meta name="description" content="Explore public South African data: aggregation, prediction, and accumulations and derivatives, built on World Bank and IMF series, plus ten public databases to start from.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f4,#141827);--card:light-dark(#fff,#1d2235);--ink:light-dark(#262c45,#eceef5);--mute:light-dark(#6c7280,#9aa0b4);--line:light-dark(#d9dbe0,#30364d);--acc:light-dark(#e5402a,#ff6a52);--soft:light-dark(#e9eae8,#232840);--pos:var(--ink);--neg:var(--acc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--bg)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.mark{font-weight:800;font-size:18px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.mark svg{width:28px;height:28px}
+header nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
+header nav a{text-decoration:none;font-weight:600;color:var(--mute)}
+header nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding:48px 20px 40px}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.05;font-weight:800;margin:0 0 16px;letter-spacing:-.01em}
+.lede{font-size:17px;color:var(--mute);max-width:56ch;margin:0 0 28px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px}
+.kpi b{display:block;font-size:34px;font-weight:800;line-height:1.1}
+.kpi span{color:var(--mute);font-size:14px}
+.kpi i{font-style:normal;font-weight:600;font-size:14px}
+.up{color:var(--acc)}
+.heroart{position:relative}
+.heroart svg{width:100%;height:auto;display:block}
+.heroart figcaption{color:var(--mute);font-size:13px;text-align:center;margin-top:6px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.1;font-weight:800;margin:0 0 8px}
+.sub{color:var(--mute);margin:0 0 24px;max-width:70ch}
+.pick{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:20px}
+label.f{display:grid;gap:4px;font-size:13px;color:var(--mute);font-weight:600}
+select,input[type=range]{font:inherit;font-size:16px;color:var(--ink)}
+select{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px;min-height:44px;max-width:100%}
+input[type=range]{accent-color:var(--acc);min-height:44px;width:180px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tabs{display:flex;gap:6px;overflow-x:auto;border-bottom:2px solid var(--line);margin-bottom:0}
+.tabs button{flex:none;font:inherit;font-weight:700;font-size:15px;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:12px 14px;color:var(--mute);cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--acc)}
+.tabs button:disabled{cursor:default;opacity:.55;font-weight:500}
+.tabs button small{font-size:11px;font-weight:600;margin-left:6px;background:var(--soft);border-radius:4px;padding:2px 6px}
+.panel{display:grid;grid-template-columns:200px minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-top:0}
+.side{background:var(--bg);padding:22px 20px;border-right:1px solid var(--line)}
+.side h4{margin:0;font-size:13px;font-weight:500;color:var(--mute);text-transform:uppercase;letter-spacing:.02em}
+.side p{margin:2px 0 18px;font-weight:800;font-size:18px}
+.side .shape{margin:6px 0 18px}
+.side .shape svg{width:64px;height:64px;display:block;color:var(--ink)}
+.itab{border-collapse:collapse;font-weight:700;font-size:13px;width:100%;max-width:150px;background:var(--card)}
+.itab th,.itab td{border:1px solid var(--line);padding:6px 6px;text-align:center}
+.itab th{font-weight:800}
+.itab tbody{display:block;max-height:none}
+.itab.open tbody{max-height:260px;overflow-y:auto}
+.itab tr{display:table;width:100%;table-layout:fixed}
+.more{display:block;width:100%;max-width:150px;border:1px solid var(--line);border-top:0;background:var(--card);height:36px;cursor:pointer;color:var(--ink)}
+.more svg{width:14px;height:14px;transition:transform .2s}
+.itab.open+.more svg{transform:rotate(180deg)}
+.main{padding:22px 24px 26px}
+.ctrl{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:end;margin-bottom:12px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;font-weight:600;background:var(--card);color:var(--ink);border:0;border-right:1px solid var(--line);padding:0 12px;min-height:44px;cursor:pointer}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.chart{position:relative}
+.chart svg{display:block;width:100%;overflow:visible}
+.chart text{fill:var(--mute);font-size:12px;font-family:inherit}
+.read{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:10px;font-size:15px}
+.read b{font-weight:800}
+.note{color:var(--mute);font-size:13px;margin:10px 0 0}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--card);font-size:13px;font-weight:600;padding:6px 9px;border-radius:5px;white-space:nowrap;transform:translate(-50%,-115%);opacity:0;transition:opacity .1s}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chips button{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:0 16px;min-height:40px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.dbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.db{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.db .n{font-size:30px;font-weight:800;line-height:1;color:var(--line)}
+.db h3{margin:0;font-size:18px;line-height:1.25;font-weight:800}
+.db .who{color:var(--mute);font-size:14px;margin:0}
+.db p{margin:0;font-size:15px}
+.db .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:8px}
+.st{font-size:12px;font-weight:700;border-radius:4px;padding:3px 8px;background:var(--soft)}
+.st.live{background:var(--acc);color:#fff}
+.st.env{background:var(--ink);color:var(--card)}
+.db a{font-size:14px;font-weight:600}
+.db button{font:inherit;font-size:14px;font-weight:700;border:0;background:none;color:var(--acc);cursor:pointer;padding:6px 0;min-height:36px}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--mute);font-size:14px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:32px}.heroart{max-width:460px;margin:0 auto}.panel{grid-template-columns:1fr}.side{border-right:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.side .in{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="mark" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="2"/><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M16 9V3M21 11l4-4M23 16h6M21 21l3 3M16 23v4M11 21l-3 3M9 16H5M11 11 6 6"/></g></svg>The Data Company of South Africa</a>
+  <nav><a href="#explore">Explore</a><a href="#databases">10 databases</a><a href="#method">Method</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1>South Africa grew 3.6% a year from 1995 to 2008. Since 2015 it has averaged 0.7%.</h1>
+    <p class="lede">Over the same years unemployment rose from 25% to 32%. Pick any public series below and explore it three ways: group it, project it forward, or follow how fast it is changing.</p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+  <figure class="heroart" style="margin:0">
+    <svg id="hero" viewBox="0 0 520 520" role="img" aria-label="Radial histogram of South Africa's GDP growth for every year from 1961 to 2025"></svg>
+    <figcaption>GDP growth every year since 1961, as a radial histogram. Red bars point inward: years the economy shrank.</figcaption>
+  </figure>
+</div>
+
+<section id="explore"><div class="wrap">
+  <h2>Explore a series</h2>
+  <p class="sub">Each tool works on the series you choose here. The labels on the left say what kind of chart it is, the same way a chart catalogue does, and Input shows the numbers being drawn.</p>
+  <div class="pick">
+    <label class="f">Series<select id="series"></select></label>
+    <span class="note" id="srcline" style="margin:0 0 12px"></span>
+  </div>
+  <div class="tabs" role="tablist" id="tabs">
+    <button role="tab" id="t-agg" aria-selected="true" aria-controls="p-agg">Aggregation</button>
+    <button role="tab" id="t-pre" aria-selected="false" aria-controls="p-pre">Prediction</button>
+    <button role="tab" id="t-acc" aria-selected="false" aria-controls="p-acc">Accumulations &amp; derivatives</button>
+    <button disabled>Experimentation<small>Next</small></button>
+    <button disabled>Clustering<small>Next</small></button>
+    <button disabled>Decision trees<small>Next</small></button>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p-agg" aria-labelledby="t-agg">
+    <aside class="side">
+      <div><h4>Family</h4><p>Chart</p></div>
+      <div><h4>Function</h4><p>Comparison</p></div>
+      <div><h4>Shape</h4><div class="shape" id="sh-agg"></div></div>
+      <div class="in"><h4>Input</h4><div id="in-agg"></div></div>
+    </aside>
+    <div class="main">
+      <div class="ctrl">
+        <label class="f">Group years<span class="seg" id="agg-bin"><button data-v="1">Each year</button><button data-v="5" aria-pressed="true">5 years</button><button data-v="10">Decade</button></span></label>
+        <label class="f">Summarise with<select id="agg-stat"><option value="mean">Average</option><option value="median">Median</option><option value="max">Highest</option><option value="min">Lowest</option><option value="range">Spread (highest − lowest)</option></select></label>
+        <label class="f">Shape<span class="seg" id="agg-shape"><button data-v="radial" aria-pressed="true">Radial histogram</button><button data-v="bars">Bars</button></span></label>
+      </div>
+      <div class="chart" id="c-agg"><svg></svg><div class="tip"></div></div>
+      <div class="read" id="r-agg"></div>
+    </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p-pre" aria-labelledby="t-pre" hidden>
+    <aside class="side">
+      <div><h4>Family</h4><p>Chart</p></div>
+      <div><h4>Function</h4><p>Trend over time</p></div>
+      <div><h4>Shape</h4><div class="shape" id="sh-pre"></div></div>
+      <div class="in"><h4>Input</h4><div id="in-pre"></div></div>
+    </aside>
+    <div class="main">
+      <div class="ctrl">
+        <label class="f">Method<span class="seg" id="pre-m"><button data-v="holt" aria-pressed="true">Smoothed trend</button><button data-v="ols">Straight line</button></span></label>
+        <label class="f"><span>Learn from last <output id="pre-wv">15</output> years</span><input type="range" id="pre-w" min="6" max="30" value="15"></label>
+        <label class="f"><span>Look ahead <output id="pre-hv">5</output> years</span><input type="range" id="pre-h" min="1" max="8" value="5"></label>
+      </div>
+      <div class="chart" id="c-pre"><svg></svg><div class="tip"></div></div>
+      <div class="read" id="r-pre"></div>
+      <p class="note">Shaded: the range the model expects 8 years in 10 to fall in. Grey dots: the IMF's own projection, where it publishes one. The test hides the last five known years, forecasts them, and reports the average miss.</p>
+    </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p-acc" aria-labelledby="t-acc" hidden>
+    <aside class="side">
+      <div><h4>Family</h4><p>Chart</p></div>
+      <div><h4>Function</h4><p id="acc-fn">Trend over time</p></div>
+      <div><h4>Shape</h4><div class="shape" id="sh-acc"></div></div>
+      <div class="in"><h4>Input</h4><div id="in-acc"></div></div>
+    </aside>
+    <div class="main">
+      <div class="ctrl">
+        <label class="f">Show<span class="seg" id="acc-v"></span></label>
+        <label class="f"><span>From <output id="acc-fv"></output></span><input type="range" id="acc-f"></label>
+      </div>
+      <div class="chart" id="c-acc"><svg></svg><div class="tip"></div></div>
+      <div class="read" id="r-acc"></div>
+      <p class="note" id="acc-note"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="databases"><div class="wrap">
+  <h2>Ten public databases to start with</h2>
+  <p class="sub">All are free and published by public bodies. Two feed this preview today. Two more are already open to our data environment, and the rest are next to connect.</p>
+  <div class="chips" id="chips"></div>
+  <div class="dbs" id="dbs"></div>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <h2>How the numbers are made</h2>
+  <p class="sub">Every series comes from the World Bank's World Development Indicators, downloaded on 13 December 2026. Projections beyond the last known year come from the IMF World Economic Outlook (DataMapper). Unemployment is the ILO modelled estimate, which runs close to but not exactly on Stats SA's official rate. Central government debt starts in 2015 because the World Bank's earlier years have a gap. The forecasts on this page are simple statistical extrapolations, shown to explain the method, not economic forecasts.</p>
+</div></section>
+</main>
+<footer><div class="wrap">The Data Company of South Africa · Preview · Sources: World Bank WDI, IMF WEO.</div></footer>
+
+<script>
+{
+const S=[{"id":"gdpg","code":"NY.GDP.MKTP.KD.ZG","name":"GDP growth","unit":"%","db":"wb","growth":1,"y0":1961,"v":[3.845,6.178,7.374,7.94,6.123,4.438,7.197,4.153,4.716,5.249,4.279,1.655,4.572,6.111,1.695,2.25,-0.094,3.014,3.791,6.621,5.361,-0.383,-1.847,5.099,-1.212,0.018,2.101,4.2,2.395,-0.318,-1.018,-2.137,1.234,3.2,3.1,4.3,2.6,0.5,2.4,4.2,2.7,3.7,2.949,4.555,5.277,5.604,5.36,3.191,-1.538,3.04,3.169,2.396,2.485,1.414,1.322,0.665,1.158,1.557,0.26,-6.169,4.859,2.058,0.806,0.535,1.115],"imf":{"2026":1,"2027":1.3,"2028":1.5,"2029":1.7,"2030":1.8,"2031":1.8},"imfcode":"NGDP_RPCH"},{"id":"unemp","code":"SL.UEM.TOTL.ZS","name":"Unemployment rate","unit":"%","db":"wb","growth":0,"y0":1991,"v":[23.137,23.463,23.361,23.067,22.705,22.5,22.549,22.739,22.884,22.788,22.652,22.579,22.679,22.567,22.472,22.304,22.26,22.407,23.523,24.683,24.639,24.727,24.561,24.89,25.149,26.536,27.035,26.906,28.468,29.217,34.007,33.268,32.098,32.279,32.391],"imf":{"2026":33.2,"2027":33,"2028":32.7,"2029":32.4,"2030":32,"2031":31.9},"imfcode":"LUR"},{"id":"youth","code":"SL.UEM.1524.ZS","name":"Youth unemployment (15–24)","unit":"%","db":"wb","growth":0,"y0":1991,"v":[43.491,44.065,44.322,43.892,42.81,42.142,42.093,42.637,43.108,43.185,43.21,43.35,43.796,43.863,43.93,43.868,44.044,44.577,47.473,50.451,49.745,51.322,51.205,51.194,50.115,53.452,53.396,53.634,57.317,59.607,65.451,61.676,60.259,60.248,59.93]},{"id":"cpi","code":"FP.CPI.TOTL.ZG","name":"Consumer inflation","unit":"%","db":"wb","growth":1,"y0":1960,"v":[1.289,2.102,1.246,1.338,2.535,4.069,3.489,3.539,1.986,3.238,4.992,5.957,6.426,9.434,11.724,13.426,11.02,11.152,11.136,13.294,13.66,15.254,14.639,12.303,11.526,16.294,18.655,16.161,12.78,14.731,14.321,15.335,13.875,9.717,8.939,8.68,7.354,8.598,6.881,5.181,5.339,5.702,9.495,5.679,-0.692,2.063,3.244,6.178,9.91,7.238,4.067,5.001,5.738,5.78,6.133,4.519,6.603,5.186,4.51,4.103,3.232,4.619,7.04,6.075,4.361,3.206],"imf":{"2026":4.4,"2027":3.9,"2028":3.3,"2029":3,"2030":3,"2031":3},"imfcode":"PCPIPCH"},{"id":"gdp","code":"NY.GDP.MKTP.CD","name":"GDP, current US$","unit":"US$ bn","db":"wb","growth":0,"y0":1960,"v":[8.749,9.226,9.814,10.854,11.956,13.069,14.211,15.821,17.125,19.257,21.218,23.411,24.516,33.263,41.389,42.907,41.15,45.328,51.607,63.039,89.412,93.141,85.904,96.204,84.87,64.459,73.355,96.536,103.977,108.056,126.048,135.204,146.956,147.195,153.513,171.736,163.235,168.978,152.983,151.517,151.753,135.43,129.088,197.019,255.807,288.867,303.859,333.077,316.131,329.754,417.364,458.199,434.401,400.886,381.199,346.71,323.586,381.449,405.261,389.33,337.975,419.986,407.596,381.441,401.145,427.184]},{"id":"pop","code":"SP.POP.TOTL","name":"Population","unit":"million","db":"wb","growth":0,"y0":1960,"v":[16.44,16.908,17.419,17.955,18.511,19.089,19.69,20.314,20.957,21.615,22.28,22.942,23.609,24.294,24.989,25.691,26.395,27.119,27.87,28.634,29.519,30.541,31.615,32.739,33.893,35.042,36.181,37.326,38.481,39.629,40.746,41.688,42.444,43.297,44.004,44.542,45.123,45.667,46.224,46.73,47.16,47.567,48.019,48.5,48.991,49.49,49.998,50.529,51.115,51.729,52.344,52.995,53.783,54.679,55.595,56.724,57.26,57.635,58.613,59.588,60.562,61.503,62.378,63.212,64.007,64.747]},{"id":"zar","code":"PA.NUS.FCRF","name":"Rand per US dollar","unit":"R","db":"wb","growth":0,"y0":1960,"v":[0.714,0.714,0.714,0.714,0.714,0.714,0.714,0.714,0.714,0.714,0.714,0.715,0.769,0.694,0.679,0.74,0.87,0.87,0.87,0.842,0.779,0.878,1.086,1.114,1.475,2.229,2.285,2.036,2.273,2.623,2.587,2.761,2.852,3.268,3.551,3.627,4.299,4.608,5.528,6.109,6.94,8.609,10.541,7.565,6.46,6.359,6.772,7.045,8.261,8.474,7.321,7.261,8.21,9.655,10.853,12.759,14.71,13.324,13.234,14.448,16.459,14.779,16.356,18.45,18.329,17.889]},{"id":"debt","code":"GC.DOD.TOTL.GD.ZS","name":"Central government debt","unit":"% of GDP","db":"wb","growth":0,"y0":2015,"v":[52.651,53.739,56.26,59.102,64.589,75.726,74.083,76.233,79.414,82.763]},{"id":"life","code":"SP.DYN.LE00.IN","name":"Life expectancy at birth","unit":"years","db":"wb","growth":0,"y0":1960,"v":[52.575,53.067,53.566,53.895,54.215,54.427,54.731,54.955,55.191,55.44,55.681,56.02,56.377,56.72,57.11,57.591,58,58.48,58.991,59.472,59.961,60.445,60.936,61.393,61.837,62.195,62.421,62.694,62.902,63.017,62.942,62.983,62.839,62.618,62.069,61.603,61.079,60.538,59.912,59.19,58.368,57.161,55.58,54.245,53.963,53.914,54.22,54.948,55.982,57.413,58.886,60.602,61.737,62.388,63.184,64.053,64.749,65.422,65.726,66.071,65.15,62.01,65.454,66.139,66.312]},{"id":"elec","code":"EG.ELC.ACCS.ZS","name":"Access to electricity","unit":"% of people","db":"wb","growth":0,"y0":1996,"v":[57.6,69.483,64.9,71.332,72.4,70.2,76.7,78.8,80.6,80.8,80.7,82,81.9,82.6,82.8,83.6,85.2,85.2,85.9,85.3,83.9,84.4,84.7,85,90,89.3,86.5,87.7,90.2]},{"id":"net","code":"IT.NET.USER.ZS","name":"Internet users","unit":"% of people","db":"wb","growth":0,"y0":1990,"v":[0,0.013,0.039,0.114,0.247,0.677,0.842,1.63,2.91,4.12,5.349,6.347,6.71,7.008,8.425,7.489,7.607,8.065,8.43,10,24,33.97,41,46.5,49,51.919,54,56.167,62.4,69.697,72.113,74.969,78.293,78.337,78.358]},{"id":"co2","code":"EN.GHG.CO2.PC.CE.AR5","name":"CO₂ emissions per person","unit":"tonnes","db":"wb","growth":0,"y0":1970,"v":[8.329,8.04,8.094,8.572,8.604,8.988,9.295,9.038,8.004,7.982,8.225,8.398,8.318,8.099,8.341,8.202,7.879,8.068,7.919,7.607,7.712,7.343,7.06,6.97,7.012,7.301,7.454,7.69,7.729,7.292,7.364,7.513,7.721,8.115,8.69,8.815,8.812,9.103,9.546,8.834,8.871,8.378,8.577,8.689,8.753,8.149,8.037,8.148,8.077,8.014,7.445,7.293,6.883,6.759,6.877]},{"id":"urban","code":"SP.URB.TOTL.IN.ZS","name":"Urban population","unit":"% of people","db":"wb","growth":0,"y0":1960,"v":[46.693,46.863,47.01,47.14,47.256,47.359,47.453,47.539,47.62,47.699,47.777,47.849,47.911,47.966,48.017,48.067,48.119,48.175,48.239,48.313,48.4,48.505,48.633,48.789,48.977,49.2,49.56,50.099,50.735,51.385,51.968,52.4,52.681,52.894,53.084,53.296,53.575,54.004,54.656,55.441,56.259,57.001,57.672,58.372,59.098,59.824,60.528,61.184,61.769,62.259,62.63,62.851,62.962,63.052,63.135,63.21,63.275,63.331,63.377,63.413,63.437,63.45,63.477,63.582,63.692,63.815]},{"id":"exp","code":"NE.EXP.GNFS.ZS","name":"Exports","unit":"% of GDP","db":"wb","growth":0,"y0":1960,"v":[25.588,25.341,25.464,24.842,23.806,22.292,21.978,21.396,21.959,20.044,18.402,18.478,21.458,21.687,24.155,23.845,23.914,26.284,28.425,31.243,31.871,25.203,23.388,21.768,22.499,27.903,27.248,26.891,25.802,23.707,21.539,19.341,18.955,19.914,19.549,20.038,21.775,21.661,22.519,22.269,24.404,26.357,28.431,23.915,22.758,23.6,26.098,27.959,32.255,24.983,25.783,27.698,27.139,28.379,29.001,27.714,28.156,27.34,27.497,27.202,27.576,31.192,33.539,33.254,31.792,31.41]},{"id":"edu","code":"SE.XPD.TOTL.GD.ZS","name":"Public spending on education","unit":"% of GDP","db":"wb","growth":0,"y0":1999,"v":[5.291,4.909,4.636,4.546,4.352,4.509,4.525,4.527,4.447,4.374,4.761,5.135,5.289,5.523,5.351,5.49,5.483,5.444,5.599,5.644,5.912,6.171,6.555,6.156,6.123,6.021]}];
+const DB=[
+{id:"statssa",n:"Statistics South Africa",who:"Stats SA",t:"Economy",st:"env",u:"https://www.statssa.gov.za",d:"Census 2022, the Quarterly Labour Force Survey, CPI, GDP by industry and the General Household Survey."},
+{id:"sarb",n:"Reserve Bank statistics",who:"South African Reserve Bank",t:"Money",st:"env",u:"https://www.resbank.co.za",d:"The repo rate, daily exchange rates, money supply and the Quarterly Bulletin's 3,000-plus time series."},
+{id:"wb",n:"World Development Indicators",who:"World Bank",t:"Economy",st:"live",u:"https://data.worldbank.org/country/south-africa",d:"Comparable yearly series on growth, jobs, prices, health, energy and education, many back to 1960."},
+{id:"imf",n:"World Economic Outlook",who:"International Monetary Fund",t:"Money",st:"live",u:"https://www.imf.org/external/datamapper/profile/ZAF",d:"Growth, inflation, unemployment and debt, with the IMF's projections five years ahead."},
+{id:"iec",n:"Election results",who:"Electoral Commission (IEC)",t:"Politics",st:"next",u:"https://results.elections.org.za",d:"Every national, provincial and municipal result since 1994, down to the ward and voting district."},
+{id:"mm",n:"Municipal Money",who:"National Treasury",t:"Government",st:"next",u:"https://municipalmoney.gov.za",d:"Audited income, spending, debt and audit outcomes for all 257 municipalities."},
+{id:"saps",n:"Crime statistics",who:"South African Police Service",t:"Society",st:"next",u:"https://www.saps.gov.za/services/crimestats.php",d:"Reported crime by category, quarter and police station."},
+{id:"eskom",n:"Eskom Data Portal",who:"Eskom",t:"Energy",st:"next",u:"https://www.eskom.co.za/dataportal/",d:"Hourly demand, generation by source, outages and load-shedding stages."},
+{id:"dbe",n:"Schools and matric results",who:"Department of Basic Education",t:"Society",st:"next",u:"https://www.education.gov.za",d:"The school masterlist (EMIS) with every school's location and learners, and NSC pass rates by school."},
+{id:"sassa",n:"Social grant statistics",who:"SASSA",t:"Society",st:"next",u:"https://www.sassa.gov.za",d:"Grant recipients by grant type and province, published monthly."}];
+const STL={live:"Live in this preview",env:"Open to our data environment",next:"Next to connect"};
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const yrs=s=>s.v.map((_,i)=>s.y0+i);
+const fmt=(v,s)=>{if(v==null||isNaN(v))return"–";const a=Math.abs(v),d=a>=100?0:a>=10?1:2;return v.toLocaleString("en-GB",{maximumFractionDigits:d,minimumFractionDigits:0})};
+const withU=(v,s)=>{const f=fmt(v);return s.unit==="%"?f+"%":s.unit==="R"?"R"+f:s.unit==="US$ bn"?"$"+f+" bn":f+" "+s.unit};
+let cur=S[0];
+
+/* key figures */
+const g=id=>S.find(s=>s.id===id),last=s=>s.v[s.v.length-1],prev=s=>s.v[s.v.length-2],ly=s=>s.y0+s.v.length-1;
+$("#kpis").innerHTML=[["gdpg","GDP growth"],["unemp","Unemployment"],["cpi","Inflation"],["pop","Population"]].map(([id,l])=>{const s=g(id),d=last(s)-prev(s);return`<div class="kpi"><b>${withU(last(s),s).replace(" million","m")}</b><span>${l}, ${ly(s)} </span><i class="${d>0?"up":""}">${d>0?"▲":"▼"} ${fmt(Math.abs(d))}${s.unit==="%"?" pts":s.unit==="million"?"m":""} on ${ly(s)-1}</i></div>`}).join("");
+
+/* radial histogram drawer used by hero and aggregation */
+function radial(svg,items,o){
+  const W=o.size,c=W/2,R=W/2-(o.pad||40),r0=o.r0||R*.42,vals=items.map(d=>d.v),mx=Math.max(...vals.map(Math.abs),1e-9),neg=Math.min(...vals)<0;
+  const base=neg?r0+(R-r0)*(Math.abs(Math.min(...vals))/(mx+Math.abs(Math.min(...vals)))):r0,sc=(neg?R-r0:R-r0)/(neg?mx+Math.abs(Math.min(...vals)):mx);
+  const n=items.length,step=2*Math.PI/n,gap=Math.min(step*.18,.04);let h="";
+  h+=`<circle cx="${c}" cy="${c}" r="${base}" fill="none" stroke="${css("--line")}"/>`;
+  items.forEach((d,i)=>{const a0=i*step+gap/2-Math.PI/2,a1=(i+1)*step-gap/2-Math.PI/2,ra=base,rb=base+d.v*sc;
+    const p=(r,a)=>`${(c+r*Math.cos(a)).toFixed(2)},${(c+r*Math.sin(a)).toFixed(2)}`;const lg=a1-a0>Math.PI?1:0;
+    const inner=Math.min(ra,rb),outer=Math.max(ra,rb);
+    h+=`<path data-i="${i}" d="M${p(inner,a0)}L${p(outer,a0)}A${outer},${outer} 0 ${lg} 1 ${p(outer,a1)}L${p(inner,a1)}A${inner},${inner} 0 ${lg} 0 ${p(inner,a0)}Z" fill="${d.v<0?css("--neg"):css("--pos")}"/>`;
+    if(o.labels&&(n<=24||i%Math.ceil(n/16)===0)){const am=(a0+a1)/2,lr=Math.max(outer,base)+14,x=c+lr*Math.cos(am),y=c+lr*Math.sin(am);h+=`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${Math.cos(am)>.2?"start":Math.cos(am)<-.2?"end":"middle"}" dominant-baseline="middle" style="font-size:${W<420?10.5:12}px">${esc(d.k)}</text>`}});
+  if(o.center)h+=`<text x="${c}" y="${c-6}" text-anchor="middle" style="font-size:${o.cs||15}px;font-weight:800;fill:${css("--ink")}">${esc(o.center[0])}</text><text x="${c}" y="${c+14}" text-anchor="middle">${esc(o.center[1])}</text>`;
+  svg.setAttribute("viewBox",`0 0 ${W} ${W}`);svg.innerHTML=h;
+}
+function hero(){const s=g("gdpg");radial($("#hero"),s.v.map((v,i)=>({k:String(s.y0+i),v})),{size:520,pad:48,labels:true,r0:120,center:["GDP growth","1961–2025"],cs:20})}
+
+/* shared helpers */
+const stat={mean:a=>a.reduce((x,y)=>x+y,0)/a.length,median:a=>{const b=[...a].sort((x,y)=>x-y),m=b.length>>1;return b.length%2?b[m]:(b[m-1]+b[m])/2},max:a=>Math.max(...a),min:a=>Math.min(...a),range:a=>Math.max(...a)-Math.min(...a)};
+function inputTable(el,rows,hx,hy){const id=el.id;el.innerHTML=`<table class="itab"><thead><tr><th>${esc(hx)}</th><th>${esc(hy)}</th></tr></thead><tbody>${rows.map((r,i)=>`<tr ${i>2?'data-x hidden':''}><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join("")}</tbody></table>${rows.length>3?`<button class="more" aria-expanded="false" aria-label="Show all input rows"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>`:""}`;
+  const b=el.querySelector(".more");if(b)b.onclick=()=>{const t=el.querySelector(".itab"),o=!t.classList.contains("open");t.classList.toggle("open",o);b.setAttribute("aria-expanded",o);t.querySelectorAll("[data-x]").forEach(r=>r.hidden=!o)}}
+const glyph={agg:`<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="14" fill="none" stroke="currentColor" stroke-width="2"/><g stroke="currentColor" stroke-width="3"><path d="M32 18V4M46 32h12M32 46v8M18 32H10M42 22l7-7M42 42l5 5M22 42l-4 4M22 22l-8-8"/></g></svg>`,
+pre:`<svg viewBox="0 0 64 64"><path d="M6 48l10-8 9 4 10-14 6 4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M41 34l17-14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 4"/><path d="M41 34l17-24v26z" fill="currentColor" opacity=".15"/></svg>`,
+acc:`<svg viewBox="0 0 64 64"><path d="M6 54V40l12-6 12 4 12-14 16-8v38z" fill="currentColor" opacity=".18"/><path d="M6 40l12-6 12 4 12-14 16-8" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M8 58h50" stroke="currentColor" stroke-width="2"/></svg>`};
+function tipOn(box,svg,hit){const tip=box.querySelector(".tip");svg.onpointermove=e=>{const r=svg.getBoundingClientRect(),h=hit(e.clientX-r.left,e.clientY-r.top,e);if(!h){tip.style.opacity=0;return}tip.textContent=h.t;tip.style.left=h.x+"px";tip.style.top=h.y+"px";tip.style.opacity=1};svg.onpointerleave=()=>tip.style.opacity=0}
+
+/* line/bar chart */
+function xy(box,o){const svg=box.querySelector("svg"),W=svg.clientWidth||640,H=Math.max(260,Math.min(380,W*.55)),m={l:48,r:14,t:14,b:30};
+  const xs=o.series.flatMap(s=>s.pts.map(p=>p[0])),ys=o.series.flatMap(s=>s.pts.flatMap(p=>[p[1],p[2]??p[1],p[3]??p[1]])).filter(v=>v!=null);
+  let x0=Math.min(...xs),x1=Math.max(...xs);if(o.bars){x0-=.5;x1+=.5}let y0=Math.min(...ys),y1=Math.max(...ys);if(o.zero){y0=Math.min(0,y0);y1=Math.max(0,y1)}const pad=(y1-y0||1)*.08;y0-=y0===0?0:pad;y1+=pad;
+  const X=v=>m.l+(v-x0)/(x1-x0||1)*(W-m.l-m.r),Y=v=>m.t+(1-(v-y0)/(y1-y0||1))*(H-m.t-m.b);
+  let h="";const st0=(y1-y0)/5,mg=10**Math.floor(Math.log10(st0)),stp=[1,2,2.5,5,10].map(k=>k*mg).find(k=>k>=st0);for(let v=Math.ceil(y0/stp)*stp;v<=y1+1e-9;v+=stp){h+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${css("--line")}" stroke-width=".7"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${fmt(v)}</text>`}
+  if(o.zero&&y0<0)h+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="${css("--ink")}" stroke-width="1"/>`;
+  const span=x1-x0,ev=Math.max(1,Math.ceil(span/(W/70)));for(let v=Math.ceil(x0);v<=x1;v++)if(v%ev===0||ev===1)h+=`<text x="${X(v)}" y="${H-8}" text-anchor="middle">${v}</text>`;
+  o.series.forEach(s=>{if(s.band)h+=`<path d="M${s.pts.map(p=>X(p[0])+","+Y(p[3])).join("L")}L${[...s.pts].reverse().map(p=>X(p[0])+","+Y(p[2])).join("L")}Z" fill="${css("--acc")}" opacity=".14"/>`;
+    if(s.type==="bar"){const bw=Math.max(1.5,(W-m.l-m.r)/(span||1)*.72);s.pts.forEach(p=>h+=`<rect x="${X(p[0])-bw/2}" y="${Math.min(Y(p[1]),Y(0))}" width="${bw}" height="${Math.abs(Y(p[1])-Y(0))}" fill="${p[1]<0?css("--neg"):css("--pos")}"/>`)}
+    else if(s.type==="dot")s.pts.forEach(p=>h+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="4" fill="${css("--mute")}"/>`);
+    else h+=`<path d="M${s.pts.map(p=>X(p[0])+","+Y(p[1])).join("L")}" fill="none" stroke="${s.c||css("--ink")}" stroke-width="2.4" ${s.dash?'stroke-dasharray="6 5"':""} stroke-linejoin="round"/>`});
+  if(o.mark)h+=`<line x1="${X(o.mark)}" x2="${X(o.mark)}" y1="${m.t}" y2="${H-m.b}" stroke="${css("--mute")}" stroke-dasharray="2 4"/>`;
+  h+=`<line class="hl" y1="${m.t}" y2="${H-m.b}" stroke="${css("--ink")}" opacity="0"/>`;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.style.height=H+"px";svg.innerHTML=h;
+  tipOn(box,svg,(px)=>{const xv=Math.round(x0+(px-m.l)/(W-m.l-m.r)*(x1-x0));const hits=o.series.map(s=>[s,s.pts.find(p=>p[0]===xv)]).filter(a=>a[1]);const hl=svg.querySelector(".hl");if(!hits.length){hl.setAttribute("opacity",0);return null}hl.setAttribute("x1",X(xv));hl.setAttribute("x2",X(xv));hl.setAttribute("opacity",.3);return{x:X(xv)*svg.clientWidth/W,y:Y(hits[0][1][1])*svg.clientHeight/H,t:xv+": "+hits.map(([s,p])=>(s.name?s.name+" ":"")+o.f(p[1])).join(" · ")}});
+}
+
+/* AGGREGATION */
+const A={bin:5,stat:"mean",shape:"radial"};
+function agg(){const s=cur,ys=yrs(s),bins=[];
+  ys.forEach((y,i)=>{const k=A.bin===1?y:Math.floor(y/A.bin)*A.bin;let b=bins[bins.length-1];if(!b||b.k0!==k)bins.push(b={k0:k,a:[]});b.a.push(s.v[i])});
+  const items=bins.map(b=>({k:A.bin===1?String(b.k0):A.bin===10?b.k0+"s":Math.min(b.k0+4,ys[ys.length-1])===b.k0?String(b.k0):b.k0+"–"+String(Math.min(b.k0+4,ys[ys.length-1])).slice(2),v:stat[A.stat](b.a),n:b.a.length}));
+  inputTable($("#in-agg"),items.map(d=>[d.k,fmt(d.v)]),"X","Y");
+  const box=$("#c-agg"),svg=box.querySelector("svg");
+  if(A.shape==="radial"){const W=Math.min(box.clientWidth||520,560);radial(svg,items,{size:W,pad:W<420?34:46,labels:true,center:[s.name.length>18?s.name.split(" ").slice(0,2).join(" "):s.name,$("#agg-stat").selectedOptions[0].text]});svg.style.height="auto";svg.style.maxWidth="560px";svg.style.margin="0 auto";
+    tipOn(box,svg,(x,y,e)=>{const p=e.target.closest("path[data-i]");if(!p)return null;const d=items[+p.dataset.i];return{x,y,t:`${d.k}: ${withU(d.v,s)}${d.n>1?` (${d.n} yrs)`:""}`}})}
+  else{svg.style.maxWidth="";svg.style.margin="";xy(box,{bars:true,zero:true,f:v=>withU(v,s),series:[{type:"bar",pts:items.map((d,i)=>[i,d.v])}]});svg.querySelectorAll("text").forEach(t=>{const n=t.textContent;if(/^-?\d+$/.test(n)&&t.getAttribute("text-anchor")==="middle"&&+t.getAttribute("y")>100&&items[+n])t.textContent=items[+n].k});
+    tipOn(box,svg,(px,py)=>{const W=svg.viewBox.baseVal.width,i=Math.round(-.5+(px*W/svg.clientWidth-48)/(W-62)*items.length);const d=items[i];return d?{x:px,y:py,t:`${d.k}: ${withU(d.v,s)}`}:null})}
+  const hi=items.reduce((a,b)=>b.v>a.v?b:a),lo=items.reduce((a,b)=>b.v<a.v?b:a);
+  $("#r-agg").innerHTML=`<span>Highest: <b>${esc(hi.k)}</b> at ${esc(withU(hi.v,s))}</span><span>Lowest: <b>${esc(lo.k)}</b> at ${esc(withU(lo.v,s))}</span><span>${items.length} groups from ${s.v.length} years</span>`}
+
+/* PREDICTION */
+const P={m:"holt",w:15,h:5};
+function fitOLS(y){const n=y.length,xm=(n-1)/2,ym=stat.mean(y);let sxy=0,sxx=0;y.forEach((v,i)=>{sxy+=(i-xm)*(v-ym);sxx+=(i-xm)**2});const b=sxy/sxx,a=ym-b*xm;const res=y.map((v,i)=>v-(a+b*i));return{f:h=>a+b*(n-1+h),sd:Math.sqrt(res.reduce((x,r)=>x+r*r,0)/Math.max(1,n-2))}}
+function fitHolt(y){let best=null;for(let al=.1;al<=.91;al+=.1)for(let be=.05;be<=.51;be+=.05){let l=y[0],t=y[1]-y[0],sse=0,errs=[];for(let i=1;i<y.length;i++){const f=l+t,e=y[i]-f;errs.push(e);sse+=e*e;const ln=al*y[i]+(1-al)*(l+t);t=be*(ln-l)+(1-be)*t;l=ln}if(!best||sse<best.sse)best={sse,l,t,al,be,errs}}
+  const sd=Math.sqrt(best.sse/Math.max(1,y.length-3));return{f:h=>best.l+best.t*h,sd,al:best.al,be:best.be}}
+const fit=y=>P.m==="ols"?fitOLS(y):fitHolt(y);
+function pre(){const s=cur,ys=yrs(s),n=s.v.length,w=Math.min(P.w,n),tr=s.v.slice(n-w),M=fit(tr),Ly=ys[n-1];
+  $("#pre-w").max=Math.min(30,n);$("#pre-wv").textContent=w;$("#pre-hv").textContent=P.h;
+  const fc=[[Ly,s.v[n-1],s.v[n-1],s.v[n-1]]];for(let h=1;h<=P.h;h++){const v=M.f(h),e=1.28*M.sd*Math.sqrt(h);fc.push([Ly+h,v,v-e,v+e])}
+  let mae=null;if(n-5>=6){const bt=fit(s.v.slice(Math.max(0,n-5-w),n-5));mae=stat.mean([1,2,3,4,5].map(h=>Math.abs(bt.f(h)-s.v[n-6+h])))}
+  const hist=ys.map((y,i)=>[y,s.v[i]]).filter(p=>p[0]>=Ly-Math.max(w,20));
+  const ser=[{name:"Known",pts:hist},{name:"Model",pts:fc,band:true,dash:true,c:css("--acc")}];
+  const imf=s.imf?Object.entries(s.imf).map(([y,v])=>[+y,v]).filter(p=>p[0]<=Ly+P.h):[];if(imf.length)ser.push({name:"IMF",type:"dot",pts:imf});
+  xy($("#c-pre"),{series:ser,mark:Ly,zero:s.unit==="%"&&Math.min(...hist.map(p=>p[1]))<0,f:v=>withU(v,s)});
+  inputTable($("#in-pre"),tr.map((v,i)=>[ys[n-w+i],fmt(v)]),"Year","Y");
+  const end=fc[fc.length-1],im=s.imf&&s.imf[String(Ly+P.h)];
+  $("#r-pre").innerHTML=`<span>${Ly+P.h}: <b>${esc(withU(end[1],s))}</b> (range ${esc(fmt(end[2]))} to ${esc(fmt(end[3]))})</span>${im!=null?`<span>IMF says <b>${esc(withU(im,s))}</b></span>`:s.imf?"":`<span>No IMF projection for this series</span>`}${mae!=null?`<span>Test on the last 5 years: off by <b>${esc(fmt(mae))}</b>${s.unit==="%"?" pts":""} on average</span>`:""}`}
+
+/* ACCUMULATIONS & DERIVATIVES */
+const C={v:"level",from:null};
+const views=s=>[["level","Level"],["d1","Change per year"],["d2","Change in the change"],[s.growth?"idx":"cum",s.growth?"Compounded (start = 100)":"Running total"]];
+function acc(){const s=cur,ys=yrs(s),n=s.v.length;if(!views(s).some(v=>v[0]===C.v))C.v="level";
+  $("#acc-v").innerHTML=views(s).map(([k,l])=>`<button data-v="${k}" aria-pressed="${k===C.v}">${l}</button>`).join("");
+  const f=$("#acc-f");f.min=s.y0;f.max=ys[n-3];if(C.from==null||C.from<s.y0||C.from>ys[n-3])C.from=Math.max(s.y0,ys[n-1]-30);f.value=C.from;$("#acc-fv").textContent=C.from;
+  const i0=C.from-s.y0,y=s.v.slice(i0),yy=ys.slice(i0);let pts,type="line",unit=s.unit,fn="Trend over time",note;
+  if(C.v==="level"){pts=yy.map((x,i)=>[x,y[i]]);note="The series as published."}
+  else if(C.v==="d1"){pts=yy.slice(1).map((x,i)=>[x,y[i+1]-y[i]]);type="bar";fn="Change";note="First derivative: this year minus last year. Bars above the line mean the series rose."}
+  else if(C.v==="d2"){pts=yy.slice(2).map((x,i)=>[x,(y[i+2]-y[i+1])-(y[i+1]-y[i])]);type="bar";fn="Change";note="Second derivative: is the change speeding up (up) or slowing (down)?"}
+  else if(C.v==="idx"){let a=100;pts=yy.map((x,i)=>[x,i===0?100:(a*=1+y[i]/100)]);unit="index";fn="Accumulation";note=`Compounds each year's rate from ${C.from} onward: ${s.id==="cpi"?"how much a basket costing 100 then costs now":"how much bigger the real economy is than in "+C.from}.`}
+  else{let a=0;pts=yy.map((x,i)=>[x,a+=y[i]]);fn="Accumulation";note="Adds up every year's value from the start year."}
+  $("#acc-fn").textContent=fn;$("#acc-note").textContent=note;
+  const fv=v=>unit==="index"?fmt(v):C.v==="level"||C.v==="cum"?withU(v,s):(v>0?"+":"")+fmt(v)+(s.unit==="%"?" pts":" "+(s.unit==="R"?"rand":s.unit));
+  xy($("#c-acc"),{series:[{type,pts}],zero:type==="bar",f:fv});
+  inputTable($("#in-acc"),pts.map(p=>[p[0],fmt(p[1])]),"Year","Y");
+  const hi=pts.reduce((a,b)=>b[1]>a[1]?b:a),lo=pts.reduce((a,b)=>b[1]<a[1]?b:a);
+  $("#r-acc").innerHTML=type==="bar"?`<span>Biggest rise: <b>${hi[0]}</b> (${esc(fv(hi[1]))})</span><span>Biggest fall: <b>${lo[0]}</b> (${esc(fv(lo[1]))})</span>`:`<span>${pts[0][0]}: <b>${esc(fv(pts[0][1]))}</b></span><span>${pts[pts.length-1][0]}: <b>${esc(fv(pts[pts.length-1][1]))}</b></span>`}
+
+/* wiring */
+const TABS=["agg","pre","acc"];let tab="agg";
+const draw=()=>{({agg,pre,acc})[tab]()};
+$("#series").innerHTML=S.map(s=>`<option value="${s.id}">${esc(s.name)} (${esc(s.unit)})</option>`).join("");
+const setSeries=id=>{cur=g(id);$("#series").value=id;$("#srcline").textContent=`World Bank ${cur.code}, ${cur.y0}–${ly(cur)}${cur.imf?" · IMF projections to "+Object.keys(cur.imf).pop():""}`;draw()};
+$("#series").onchange=e=>setSeries(e.target.value);
+$$("#tabs [role=tab]").forEach(b=>b.onclick=()=>{tab=b.id.slice(2);$$("#tabs [role=tab]").forEach(x=>x.setAttribute("aria-selected",x===b));TABS.forEach(t=>$("#p-"+t).hidden=t!==tab);draw()});
+$("#tabs").onkeydown=e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const i=TABS.indexOf(tab),j=(i+(e.key==="ArrowRight"?1:2))%3;$("#t-"+TABS[j]).click();$("#t-"+TABS[j]).focus()};
+const seg=(sel,fn)=>$(sel).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$$(sel+" button").forEach(x=>x.setAttribute("aria-pressed",x===b));fn(b.dataset.v);draw()});
+seg("#agg-bin",v=>A.bin=+v);seg("#agg-shape",v=>A.shape=v);seg("#pre-m",v=>P.m=v);seg("#acc-v",v=>C.v=v);
+$("#agg-stat").onchange=e=>{A.stat=e.target.value;draw()};
+$("#pre-w").oninput=e=>{P.w=+e.target.value;draw()};$("#pre-h").oninput=e=>{P.h=+e.target.value;draw()};
+$("#acc-f").oninput=e=>{C.from=+e.target.value;draw()};
+$("#sh-agg").innerHTML=glyph.agg;$("#sh-pre").innerHTML=glyph.pre;$("#sh-acc").innerHTML=glyph.acc;
+
+/* databases */
+const TH=["All",...new Set(DB.map(d=>d.t))];let th="All";
+function dbs(){$("#chips").innerHTML=TH.map(t=>`<button aria-pressed="${t===th}">${esc(t)}</button>`).join("");
+  $("#dbs").innerHTML=DB.map((d,i)=>[d,i]).filter(([d])=>th==="All"||d.t===th).map(([d,i])=>`<article class="db"><span class="n">${String(i+1).padStart(2,"0")}</span><h3>${esc(d.n)}</h3><p class="who">${esc(d.who)} · ${esc(d.t)}</p><p>${esc(d.d)}</p><div class="row"><span class="st ${d.st}">${STL[d.st]}</span>${d.st==="live"?`<button data-db="${d.id}">Explore</button>`:""}<a href="${esc(d.u)}" rel="noopener">Source</a></div></article>`).join("")}
+$("#chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;th=b.textContent;dbs()};
+$("#dbs").onclick=e=>{const b=e.target.closest("button[data-db]");if(!b)return;setSeries(b.dataset.db==="imf"?"gdpg":"unemp");$("#t-pre").click();$("#explore").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
+dbs();hero();setSeries("gdpg");
+const ro=new ResizeObserver(()=>draw());ro.observe($("#explore .wrap"));
+new MutationObserver(()=>{hero();draw()}).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+matchMedia("(prefers-color-scheme:dark)").addEventListener("change",()=>{hero();draw()});
+}
+</script>
+</body>
+</html>
