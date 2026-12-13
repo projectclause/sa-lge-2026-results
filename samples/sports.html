@@ -664,15 +664,18 @@
       const dmy = (dob) => dob ? dob.split("-").reverse().join("-") : "";
       const face = (p) => p.img ? `<span class="av sqr-av"><img src="${esc(p.img)}" alt=""></span>` : `<span class="av sqr-av sqr-none" aria-hidden="true"></span>`;
       const cell = (v, txt) => v == null || v === "" ? `<td data-v="" class="sqr-na">–</td>` : `<td data-v="${v}">${txt}</td>`;
-      const row = (q) => { const p = bio(q), age = ageOf(p.dob); return `<tr><td data-v="${esc(p.n)}"><span class="pl">${face(p)}<span class="nm"><i class="sqr-full">${esc(p.n)}</i><i class="sqr-short">${esc(shortN(p.n))}</i><span>${p.no ? `#${p.no}` : "No number"}${p.cap ? ` · <b class="sqr-cap">${p.cap === "C" ? "Captain" : "Vice-captain"}</b>` : ""}${p.to ? ` · on loan at ${esc(p.to.replace(/ F\.C\.$/, ""))}` : ""}</span></span></span></td><td data-v="${esc(AB[p.pos] || "")}">${esc(AB[p.pos] || "–")}</td>${cell(p.ht, p.ht ? (p.ht / 100).toFixed(2) + " m" : "")}${cell(p.wt, p.wt ? p.wt + " kg" : "")}${cell(p.dob, dmy(p.dob))}${cell(age, age)}</tr>`; };
+      const row = (q) => { const p = bio(q), age = ageOf(p.dob); return `<tr><td data-v="${esc(p.n)}"><span class="pl">${face(p)}<span class="nm"><i class="sqr-full">${esc(p.n)}</i><i class="sqr-short">${esc(shortN(p.n))}</i><span>${p.no ? `#${p.no}` : "No number"}${p.cap ? ` · <b class="sqr-cap">${p.cap === "C" ? "Captain" : "Vice-captain"}</b>` : ""}${p.to ? ` · on loan at ${esc(p.to.replace(/ F\.C\.$/, ""))}` : ""}${p.from ? ` · on loan from ${esc(p.from)}` : ""}</span></span></span></td><td data-v="${esc(AB[p.pos] || "")}">${esc(AB[p.pos] || "–")}</td>${cell(p.ht, p.ht ? (p.ht / 100).toFixed(2) + " m" : "")}${cell(p.wt, p.wt ? p.wt + " kg" : "")}${cell(p.dob, dmy(p.dob))}${cell(age, age)}</tr>`; };
       const sqTh = `<thead><tr><th class="sort">Name</th><th class="sort">Pos</th><th class="sort">Ht</th><th class="sort">Wt</th><th class="sort">DOB</th><th class="sort">Age</th></tr></thead>`;
       const tbl = (ps) => `<div class="sp-tbl-w"><table class="sp-tbl sqr" style="--sqr:${esc(T[id].c2)}">${sqTh}<tbody>${ps.map(row).join("")}</tbody></table></div>`;
       const grp = (pos, title) => { const ps = R.players.filter((p) => p.pos === pos); return ps.length ? `<h2 class="sp-h2">${title}</h2>${tbl(ps)}` : ""; };
-      return `<p class="sqr-src">Real squad from <a href="${esc(R.src)}" target="_blank" rel="noopener">${esc(R.srcName)}</a>; shirt numbers from <a href="${esc(R.numSrc)}" target="_blank" rel="noopener">the club’s 2026/27 numbers list</a> (30 July 2026); height, weight and date of birth from each player’s page on the club site. A dash means the club doesn’t give it.</p>
+      const lnk = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+      const note = R.numSrc ? `Real squad from ${lnk(R.src, R.srcName)}; shirt numbers from ${lnk(R.numSrc, "the club’s 2026/27 numbers list")} (30 July 2026); height, weight and date of birth from each player’s page on the club site. A dash means the club doesn’t give it.`
+        : esc(R.note).replace(/\{(\d)\}/g, (_, i) => lnk(R.links[i][0], R.links[i][1])); // {0}, {1}… are links from R.links
+      return `<p class="sqr-src">${note}</p>
         ${grp("Goalkeeper", "Goalkeepers")}${grp("Defender", "Defenders")}${grp("Midfielder", "Midfielders")}${grp("Forward", "Forwards")}
         ${R.loan && R.loan.length ? `<h2 class="sp-h2">Out on loan</h2>${tbl(R.loan)}` : ""}
-        <h2 class="sp-h2">On the July numbers list, not on the squad page now</h2><p class="sqr-src">These players had 2026/27 numbers on 30 July but the club’s squad page no longer lists them.</p>
-        ${tbl(R.gone)}`;
+        ${R.gone && R.gone.length ? `<h2 class="sp-h2">On the July numbers list, not on the squad page now</h2><p class="sqr-src">These players had 2026/27 numbers on 30 July but the club’s squad page no longer lists them.</p>
+        ${tbl(R.gone)}` : ""}`;
     }
     if (tab === "squad") {
       const cols = ["POS", "HT", "WT", "DOB", "AGE", "NAT"];
