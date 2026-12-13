@@ -1,6 +1,6 @@
 {
   "note": "Presidency Tracker (preview): reporting on President Cyril Ramaphosa from South African and international outlets, grouped into stories. Headlines are each outlet's own; summaries are Preamble's.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "president": {
     "n": "Cyril Ramaphosa",
     "role": "President of South Africa",
@@ -8,6 +8,20 @@
     "k": "cyril"
   },
   "reports": [
+    {
+      "id": "p160",
+      "d": "2026-12-10",
+      "t": "2026-12-10T03:00:00Z",
+      "scope": "South Africa",
+      "src": "Sowetan",
+      "logo": "sowetan",
+      "h": "‘I will not step down,’ Ramaphosa tells MPs",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcldWVnVCcmxpQ3dWTEJ2RVdFRTFxWHJJWmdSQ2ZBWDdIQ1lPNEJFdlY4T1BHdy1CRWNLMlRmWDkxNGJWT3MxaE5UaTVibE45ZEVUYml5b052Mk12QlpVV2NNRDFyVG1XZjluUUp5MFBqbUtlU3RfZnFqbHc3TE1FNjZIT1hpSTBFa21N?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
     {
       "id": "p159",
       "d": "2026-12-09",
@@ -2251,6 +2265,7 @@
         "In Daily Maverick a writer argues he has had a bad year and next year will be worse, and in the Financial Mail Natasha Marrian writes the ANC’s succession scramble is under way"
       ],
       "r": [
+        "p160",
         "p159",
         "p155",
         "p140",
