@@ -34,6 +34,10 @@
     parties: [["ANC", 30.75, "#00843d"], ["DA", 24.65, "#005ba6"], ["MK", 9.77, "#2b2b2b"], ["EFF", 6.22, "#c8102e"], ["ActionSA", 5.67, "#1b8a3d"], ["IFP", 4.69, "#e5a50a"]],
   };
 
+  // start every download as soon as this file runs, before the page's other scripts have loaded; js/speed.js hands
+  // the same download to HomeData() when it asks a moment later
+  [...TRACKERS.filter((t) => t.src && t.k !== "coalitions").map((t) => t.src), "data/coalition-home.json", "data/mayco.json", "data/calendar.json"]
+    .forEach((u) => { try { fetch(u, { cache: "no-cache" }).catch(() => {}); } catch (e) {} });
   window.HomeData = async function () {
     const [ds, ca, mc] = await Promise.all([Promise.all(TRACKERS.filter((t) => t.k !== "coalitions" && !t.city).map((t) => get(t.src))), get("data/coalition-home.json").catch(() => get("data/coalition-auto.json")), get("data/mayco.json").catch(() => null)]);
     const stories = [], reports = [], people = {}, trackers = [];

@@ -553,6 +553,17 @@
     .ask .ask-bar, .ask .ask-sug, .ask .ask-thread { display: none !important; }
     .ask { bottom: calc(80px + env(safe-area-inset-bottom)) !important; }
   </style>
+  <style>
+    /* first visit: grey placeholder cards until the stories arrive */
+    .sk-msg { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .sk-card { background: #fff; border: 1px solid #e6e6e6; border-radius: 18px; padding: 20px; margin: 0 0 16px; display: grid; gap: 14px; }
+    .sk { display: block; border-radius: 8px; background: linear-gradient(90deg, #ececec 0%, #f6f6f6 45%, #ececec 90%); background-size: 200% 100%; animation: sk 1.2s linear infinite; }
+    .sk-t { height: 16px; width: 45%; } .sk-l { height: 14px; width: 92%; } .sk-s { width: 60%; }
+    .sk-row { display: flex; gap: 14px; } .sk-c { width: 64px; height: 64px; border-radius: 50%; }
+    html.dark .sk-card { background: #12202f; border-color: #22364a; } html.dark .sk { background: linear-gradient(90deg, #1a2b3d 0%, #22364a 45%, #1a2b3d 90%); background-size: 200% 100%; }
+    @keyframes sk { to { background-position: -200% 0; } }
+    @media (prefers-reduced-motion: reduce) { .sk { animation: none; } }
+  </style>
 </head>
 <body>
   <div class="sample-tag"><b>BETA</b> · We’re testing a new home page built around the people in each story. <a href="mailto:preamblehq@gmail.com?subject=Preamble%20Beta" style="text-decoration:underline">Tell us what you think</a></div>
@@ -587,11 +598,21 @@
     <p class="live" data-files="data/presidency.json,data/gnu.json,data/issues/us-sa.json,data/issues/mbalula-ndz.json,data/mayors-tracker.json,data/sa-wef.json"><span class="live-b">LIVE</span><span class="live-t">Last updated <time class="live-time"></time></span><span class="live-c" aria-live="off"><i class="live-dot">· </i>Refreshing in <b class="live-n">60</b>s</span></p>
     <aside class="upc" id="upc" aria-label="Coming up"></aside>
     <aside class="side" id="side"><div class="side-top" id="sideTop"></div><div class="vw" id="views"></div></aside>
-    <div class="grid" id="cols"><p class="meta">Loading…</p></div>
+    <div class="grid" id="cols"><p class="sk-msg" role="status">Loading today’s stories…</p><div class="sk-card" aria-hidden="true"><i class="sk sk-t"></i><span class="sk-row"><i class="sk sk-c"></i><i class="sk sk-c"></i><i class="sk sk-c"></i><i class="sk sk-c"></i></span><i class="sk sk-l"></i><i class="sk sk-l sk-s"></i></div><div class="sk-card" aria-hidden="true"><i class="sk sk-t"></i><span class="sk-row"><i class="sk sk-c"></i><i class="sk sk-c"></i><i class="sk sk-c"></i><i class="sk sk-c"></i></span><i class="sk sk-l"></i><i class="sk sk-l sk-s"></i></div></div>
   </main>
+  <script>
+    // Return visits open at once: the page as the reader last saw it (kept on their device, at most 3 days old) is
+    // shown while today's data loads, then replaced in place. Links work straight away; nothing is sent anywhere.
+    (function () { try {
+      var S = JSON.parse(localStorage.getItem("pre-home-snap") || "null");
+      if (!S || Date.now() - S.at > 3 * 864e5 || S.w !== (innerWidth > 700 ? "d" : "m")) return;
+      ["metros", "upc", "sideTop", "views", "cols"].forEach(function (id) { var el = document.getElementById(id); if (el && S[id]) el.innerHTML = S[id]; });
+      document.documentElement.classList.add("snap");
+    } catch (e) {} })();
+  </script>
   <footer class="ft"><div class="wrap">PREAMBLE · Beta: a test version of the home page. Every summary says only what the cited outlets report.</div></footer>
   <script src="js/people-rail.js?v=20261213sp"></script>
-  <script src="js/beta-data.js?v=20261213sp"></script>
+  <script src="js/beta-data.js?v=20261213s2"></script>
   <script src="js/beta-search.js?v=20261208b"></script>
   <script src="js/live.js?v=20261209b"></script>
   <script src="js/elected.js?v=20261127hl"></script>
@@ -947,6 +968,14 @@
       if (todayM) todayM.textContent = t; };
     setToday(); setInterval(setToday, 60e3);
     { const lv = document.querySelector("main.wrap > .live"), c1 = cols.querySelector(".card"); if (lv && c1) c1.prepend(lv); }
+    document.documentElement.classList.remove("snap");
+    const keepSnap = () => { try {
+      const S = { at: Date.now(), w: innerWidth > 700 ? "d" : "m" };
+      ["metros", "upc", "sideTop", "views", "cols"].forEach((id) => { const el = document.getElementById(id); if (!el) return;
+        const c = el.cloneNode(true); c.querySelectorAll(".live, .today-d, .gb, .gb-r").forEach((x) => x.remove()); S[id] = c.innerHTML; });
+      localStorage.setItem("pre-home-snap", JSON.stringify(S));
+    } catch (e) {} };
+    setTimeout(keepSnap, 3000); addEventListener("pagehide", keepSnap);
 
     // phone circles: open the person, outlet or card right here on the page instead of leaving it
     const SP = document.getElementById("secsPrev");
