@@ -84,12 +84,6 @@
    "position": "Midfielder"
   },
   {
-   "name": "Katlego Ntsabeleng",
-   "club": "Mamelodi Sundowns",
-   "no": 34,
-   "position": "Midfielder"
-  },
-  {
    "name": "Lazola Maku",
    "club": "Mamelodi Sundowns",
    "no": 47,
@@ -114,34 +108,10 @@
    "position": "Forward"
   },
   {
-   "name": "Kutlwano Lethlaku",
-   "club": "Mamelodi Sundowns",
-   "no": 43,
-   "position": "Forward"
-  },
-  {
    "name": "Bennet Mokoena",
    "club": "Mamelodi Sundowns",
    "no": 46,
    "position": "Forward"
-  },
-  {
-   "name": "Brandon Petersen",
-   "club": "Kaizer Chiefs",
-   "no": 1,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Takalani Mazhamba",
-   "club": "Kaizer Chiefs",
-   "no": 41,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Asenele Velebayi",
-   "club": "Kaizer Chiefs",
-   "no": 17,
-   "position": "Midfielder"
   },
   {
    "name": "Elias Mokwana",
@@ -150,82 +120,10 @@
    "position": "Forward"
   },
   {
-   "name": "Tyrese Mncube",
-   "club": "Golden Arrows",
-   "no": 32,
-   "position": "Defender"
-  },
-  {
-   "name": "Athandile Moniso",
-   "club": "Golden Arrows",
-   "no": 26,
-   "position": "Defender"
-  },
-  {
-   "name": "Katlego Moloi",
-   "club": "Golden Arrows",
-   "no": 53,
-   "position": "Defender"
-  },
-  {
-   "name": "Jonah Fabisch",
-   "club": "Golden Arrows",
-   "no": 6,
-   "position": "Defender"
-  },
-  {
    "name": "Nduduzo Moli",
    "club": "Golden Arrows",
    "no": 11,
    "position": "Midfielder"
-  },
-  {
-   "name": "Ousmane Barry",
-   "club": "Golden Arrows",
-   "no": 23,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Philani Khumalo",
-   "club": "Golden Arrows",
-   "no": 36,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Sifiso Mazibuko",
-   "club": "Golden Arrows",
-   "no": 37,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Andiswa Booysen",
-   "club": "Golden Arrows",
-   "no": 39,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Sede Junior Dion",
-   "club": "Golden Arrows",
-   "no": 18,
-   "position": "Forward"
-  },
-  {
-   "name": "Hlumelo Mandla",
-   "club": "Golden Arrows",
-   "no": 42,
-   "position": "Forward"
-  },
-  {
-   "name": "Gcina Nkosi",
-   "club": "Golden Arrows",
-   "no": 48,
-   "position": "Forward"
-  },
-  {
-   "name": "Siphesihle Buthelezi",
-   "club": "Golden Arrows",
-   "no": 50,
-   "position": "Forward"
   },
   {
    "name": "Melusi Buthelezi",
@@ -986,6 +884,11 @@
     "team": "Kaizer Chiefs",
     "no": 22
    },
+   "Andiswa Booysen": {
+    "img": "assets/sports/players/golden-arrows/andiswa-booysen.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
+   },
    "Andy Boyeli": {
     "img": "assets/sports/players/sekhukhune-united/andy-boyeli.jpg",
     "team": "Sekhukhune United",
@@ -1001,6 +904,16 @@
     "img": "assets/sports/players/mamelodi-sundowns/arthur-sales.jpg",
     "team": "Mamelodi Sundowns",
     "no": 9
+   },
+   "Asenele Velebayi": {
+    "img": "assets/sports/players/kaizer-chiefs/asenele-velebayi.jpg",
+    "team": "Kaizer Chiefs",
+    "from": "no_bg.zip"
+   },
+   "Athandile Moniso": {
+    "img": "assets/sports/players/golden-arrows/athandile-moniso.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
    },
    "Aubrey Modiba": {
     "img": "assets/sports/players/mamelodi-sundowns/aubrey-modiba.jpg",
@@ -1026,6 +939,11 @@
     "img": "assets/sports/players/kaizer-chiefs/bradley-cross.jpg",
     "team": "Kaizer Chiefs",
     "no": 48
+   },
+   "Brandon Petersen": {
+    "img": "assets/sports/players/kaizer-chiefs/brandon-petersen.jpg",
+    "team": "Kaizer Chiefs",
+    "from": "no_bg.zip"
    },
    "Brayan León": {
     "img": "assets/sports/players/mamelodi-sundowns/brayan-leon.jpg",
@@ -1104,6 +1022,11 @@
     "team": "Kaizer Chiefs",
     "no": 77
    },
+   "Gcina Nkosi": {
+    "img": "assets/sports/players/golden-arrows/gcina-nkosi.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
+   },
    "Gomolemo Kekana": {
     "img": "assets/sports/players/mamelodi-sundowns/gomolemo-kekana.jpg",
     "team": "Mamelodi Sundowns",
@@ -1113,6 +1036,11 @@
     "img": "assets/sports/players/mamelodi-sundowns/grant-kekana.jpg",
     "team": "Mamelodi Sundowns",
     "no": 20
+   },
+   "Hlumelo Mandla": {
+    "img": "assets/sports/players/golden-arrows/hlumelo-mandla.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
    },
    "Inácio Miguel": {
     "img": "assets/sports/players/kaizer-chiefs/inacio-miguel.jpg",
@@ -1129,6 +1057,11 @@
     "team": "Golden Arrows",
     "no": 22
    },
+   "Jonah Fabisch": {
+    "img": "assets/sports/players/golden-arrows/jonah-fabisch.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
+   },
    "Kabelo Nkgwesa": {
     "img": "assets/sports/players/kaizer-chiefs/kabelo-nkgwesa.jpg",
     "team": "Kaizer Chiefs",
@@ -1139,6 +1072,16 @@
     "team": "Sekhukhune United",
     "no": 26,
     "note": "Sekhukhune’s squad page looks several seasons out of date, so check he is still at the club"
+   },
+   "Katlego Moloi": {
+    "img": "assets/sports/players/golden-arrows/katlego-moloi.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
+   },
+   "Katlego Ntsabeleng": {
+    "img": "assets/sports/players/mamelodi-sundowns/katlego-ntsabeleng.jpg",
+    "team": "Mamelodi Sundowns",
+    "from": "no_bg.zip"
    },
    "Keabetswe Rakosa": {
     "img": "assets/sports/players/golden-arrows/keabetswe-rakosa.jpg",
@@ -1180,6 +1123,11 @@
     "img": "assets/sports/players/mamelodi-sundowns/khulumani-ndamane.jpg",
     "team": "Mamelodi Sundowns",
     "no": 3
+   },
+   "Kutlwano Lethlaku": {
+    "img": "assets/sports/players/mamelodi-sundowns/kutlwano-lethlaku.jpg",
+    "team": "Mamelodi Sundowns",
+    "from": "no_bg.zip"
    },
    "Langelihle Phili": {
     "img": "assets/sports/players/kaizer-chiefs/langelihle-phili.jpg",
@@ -1287,6 +1235,11 @@
     "team": "Golden Arrows",
     "no": 20
    },
+   "Ousmane Barry": {
+    "img": "assets/sports/players/golden-arrows/ousmane-barry.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
+   },
    "Paseka Mako": {
     "img": "assets/sports/players/kaizer-chiefs/paseka-mako.jpg",
     "team": "Kaizer Chiefs",
@@ -1296,6 +1249,11 @@
     "img": "assets/sports/players/golden-arrows/phabonke-mbatha.jpg",
     "team": "Golden Arrows",
     "no": null
+   },
+   "Philani Khumalo": {
+    "img": "assets/sports/players/golden-arrows/philani-khumalo.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
    },
    "Pule Mmodi": {
     "img": "assets/sports/players/kaizer-chiefs/pule-mmodi.jpg",
@@ -1347,16 +1305,31 @@
     "team": "Golden Arrows",
     "no": 47
    },
+   "Sede Junior Dion": {
+    "img": "assets/sports/players/golden-arrows/sede-junior-dion.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
+   },
    "Sibongiseni Mthethwa": {
     "img": "assets/sports/players/kaizer-chiefs/sibongiseni-mthethwa.jpg",
     "team": "Kaizer Chiefs",
     "no": 5
+   },
+   "Sifiso Mazibuko": {
+    "img": "assets/sports/players/golden-arrows/sifiso-mazibuko.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
    },
    "Sikhosonke Langa": {
     "img": "assets/sports/players/sekhukhune-united/sikhosonke-langa.jpg",
     "team": "Sekhukhune United",
     "no": 14,
     "note": "Sekhukhune’s squad page looks several seasons out of date, so check he is still at the club"
+   },
+   "Siphesihle Buthelezi": {
+    "img": "assets/sports/players/golden-arrows/siphesihle-buthelezi.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
    },
    "Siphesihle Mkhize": {
     "img": "assets/sports/players/sekhukhune-united/siphesihle-mkhize.jpg",
@@ -1378,6 +1351,11 @@
     "img": "assets/sports/players/mamelodi-sundowns/sphelele-mkhulise.jpg",
     "team": "Mamelodi Sundowns",
     "no": 21
+   },
+   "Takalani Mazhamba": {
+    "img": "assets/sports/players/kaizer-chiefs/takalani-mazhamba.jpg",
+    "team": "Kaizer Chiefs",
+    "from": "no_bg.zip"
    },
    "Tashreeq Matthews": {
     "img": "assets/sports/players/mamelodi-sundowns/tashreeq-matthews.jpg",
@@ -1445,6 +1423,11 @@
     "team": "Sekhukhune United",
     "no": null,
     "note": "Sekhukhune’s squad page looks several seasons out of date, so check he is still at the club"
+   },
+   "Tyrese Mncube": {
+    "img": "assets/sports/players/golden-arrows/tyrese-mncube.jpg",
+    "team": "Golden Arrows",
+    "from": "no_bg.zip"
    },
    "Velemseni Ndwandwe": {
     "img": "assets/sports/players/golden-arrows/velemseni-ndwandwe.jpg",
@@ -1524,7 +1507,11 @@
    "yanela-mbuthuma": "assets/sports/players/_held/orlando-pirates-official/yanela-mbuthuma.jpg",
    "dublin-boon": "assets/sports/players/_held/orlando-pirates-official/dublin-boon.jpg",
    "mohau-nkota": "assets/sports/players/_held/orlando-pirates-official/mohau-nkota.jpg",
-   "sifiso-luthuli": "assets/sports/players/_held/orlando-pirates-official/sifiso-luthuli.jpg"
+   "sifiso-luthuli": "assets/sports/players/_held/orlando-pirates-official/sifiso-luthuli.jpg",
+   "bheki-mabuza": "assets/sports/players/_held/orlando-pirates-official/bheki-mabuza.jpg",
+   "bulelani-sigomoshe": "assets/sports/players/_held/orlando-pirates-official/bulelani-sigomoshe.jpg",
+   "cristian-derbyshire": "assets/sports/players/_held/orlando-pirates-official/cristian-derbyshire.jpg",
+   "mpho-padime": "assets/sports/players/_held/orlando-pirates-official/mpho-padime.jpg"
   }
  },
  "archive_problems": {
@@ -1534,7 +1521,8 @@
    "AmaZulu/langelihle-mhlongo (also AmaZulu/50-langelihle-mhlongo)",
    "Sekhukhune-United/16-renaldo-leaner (also Kaizer-Chiefs/16-renaldo-leaner)"
   ],
-  "Renaldo Leaner": "Sent for both Chiefs and Sekhukhune; the sheet has him at Chiefs (#16), so the Chiefs photo is used"
+  "Renaldo Leaner": "Sent for both Chiefs and Sekhukhune; the sheet has him at Chiefs (#16), so the Chiefs photo is used",
+  "AmaZulu (no_bg.zip)": "The 4 AmaZulu files (Maqokolo, Lekoloane, Zikhali, Zouzou Landry) are again half-face promo graphics; none used"
  },
  "still_need_photo_note": "Rebuilt 13 Dec 2026: exactly the players on the real Squad tabs (Sundowns, Chiefs, Arrows, Sekhukhune, AmaZulu, Polokwane City, Durban City) who have no photo yet; every Pirates player has one. Names, numbers and positions as on the Squad tab. Players who have left these clubs are no longer listed.",
  "photos_not_used_left_club": {
@@ -1547,6 +1535,91 @@
    "Sikhosonke Langa": "left Sekhukhune",
    "Thabang Monare": "left Sekhukhune",
    "Tshepo Mokoena": "the club’s old “Tshepo Mokoena” page looks like an earlier player, not Tshepo Mokoane (#31), so this photo is not used for him"
+  },
+  "Jody Febraury": {
+   "img": "assets/sports/players/mamelodi-sundowns/jody-febraury.jpg",
+   "team": "Mamelodi Sundowns",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Kutlwano Lethlaku": {
+   "img": "assets/sports/players/mamelodi-sundowns/kutlwano-lethlaku.jpg",
+   "team": "Mamelodi Sundowns",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Badra Ali Sangare": {
+   "img": "assets/sports/players/sekhukhune-united/badra-ali-sangare.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Cameron Carnell": {
+   "img": "assets/sports/players/sekhukhune-united/cameron-carnell.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Camren Ashby": {
+   "img": "assets/sports/players/sekhukhune-united/camren-ashby.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Katlego Mkhabela": {
+   "img": "assets/sports/players/sekhukhune-united/katlego-mkhabela.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Lesedi Kapinga": {
+   "img": "assets/sports/players/sekhukhune-united/lesedi-kapinga.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Loydt Kazapua": {
+   "img": "assets/sports/players/sekhukhune-united/loydt-kazapua.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Njabulo Nqcobo": {
+   "img": "assets/sports/players/sekhukhune-united/njabulo-nqcobo.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Pogiso Mahlangu": {
+   "img": "assets/sports/players/sekhukhune-united/pogiso-mahlangu.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Relebogile Mokhuoane": {
+   "img": "assets/sports/players/sekhukhune-united/relebogile-mokhuoane.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Ryan Baartman": {
+   "img": "assets/sports/players/sekhukhune-united/ryan-baartman.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Shuane Mogaila": {
+   "img": "assets/sports/players/sekhukhune-united/shuane-mogaila.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Sipho Mbule": {
+   "img": "assets/sports/players/sekhukhune-united/sipho-mbule.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Siseko Gunya": {
+   "img": "assets/sports/players/sekhukhune-united/siseko-gunya.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Teboho Letsema": {
+   "img": "assets/sports/players/sekhukhune-united/teboho-letsema.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Tresor Yamba Yamba": {
+   "img": "assets/sports/players/sekhukhune-united/tresor-yamba-yamba.jpg",
+   "team": "Sekhukhune United",
+   "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
   }
  }
 }
