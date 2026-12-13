@@ -1,0 +1,876 @@
+{
+ "updated": "2026-12-12",
+ "note": "Company trackers: a company and its board. Names, roles and dates from the company's own directors page.",
+ "trackers": {
+  "CFR": {
+   "company": "Richemont",
+   "source": "https://www.richemont.com/about-us/corporate-governance/",
+   "source_checked": "2026-12-12",
+   "note": "Board and company secretary as listed on Richemont's Corporate governance page; all 15 directors re-elected at the AGM on 9 September 2026.",
+   "people": [
+    {
+     "name": "Nicolas Bos",
+     "role": "Group Chief Executive Officer",
+     "detail": "Executive director · CEO and on the board since 2024",
+     "group": "exec",
+     "img": "assets/business-science/people/cfr-nicolas-bos.webp"
+    },
+    {
+     "name": "Burkhart Grund",
+     "role": "Chief Finance Officer",
+     "detail": "Executive director · on the board since 2017",
+     "group": "exec",
+     "img": "assets/business-science/people/cfr-burkhart-grund.webp"
+    },
+    {
+     "name": "Johann Rupert",
+     "role": "Chairman",
+     "detail": "Chairs the Chairman's, Nominations and Senior Executive committees",
+     "group": "chair",
+     "img": "assets/business-science/people/cfr-johann-rupert.webp"
+    },
+    {
+     "name": "Bram Schot",
+     "role": "Non-executive Co-Deputy Chairman",
+     "detail": "Chairs the Compensation Committee · on the board since 2023",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-bram-schot.webp"
+    },
+    {
+     "name": "Anton Rupert",
+     "role": "Non-executive Co-Deputy Chairman",
+     "detail": "Strategic Security Committee · on the board since 2017",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-anton-rupert.webp"
+    },
+    {
+     "name": "Nikesh Arora",
+     "role": "Lead Independent Director",
+     "detail": "Chairs the Strategic Security Committee · on the board since 2017",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-nikesh-arora.webp"
+    },
+    {
+     "name": "Fiona Druckenmiller",
+     "role": "Non-executive Director",
+     "detail": "Compensation Committee · on the board since 2023",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-fiona-druckenmiller.webp"
+    },
+    {
+     "name": "Keyu Jin",
+     "role": "Non-executive Director",
+     "detail": "Compensation and Nominations committees · on the board since 2017",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-keyu-jin.webp"
+    },
+    {
+     "name": "Wendy Luhabe",
+     "role": "Non-executive Director",
+     "detail": "Represents the 'A' shareholders · on the board since 2020",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-wendy-luhabe.webp"
+    },
+    {
+     "name": "Josua Malherbe",
+     "role": "Non-executive Director",
+     "detail": "Deputy Chairman 2013–2024 · on the board since 2010",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-josua-malherbe.webp"
+    },
+    {
+     "name": "Jeff Moss",
+     "role": "Non-executive Director",
+     "detail": "Strategic Security Committee · on the board since 2016",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-jeff-moss.webp"
+    },
+    {
+     "name": "Vesna Nevistic",
+     "role": "Non-executive Director",
+     "detail": "Audit, and Governance and Sustainability committees · on the board since 2017",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-vesna-nevistic.webp"
+    },
+    {
+     "name": "Gary Saage",
+     "role": "Non-executive Director",
+     "detail": "Chairs the Audit Committee · on the board since 2024",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-gary-saage.webp"
+    },
+    {
+     "name": "Patrick Thomas",
+     "role": "Non-executive Director",
+     "detail": "On the board since 2021",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-patrick-thomas.webp"
+    },
+    {
+     "name": "Jasmine Whitbread",
+     "role": "Non-executive Director",
+     "detail": "On the board since 2021",
+     "group": "ned",
+     "img": "assets/business-science/people/cfr-jasmine-whitbread.webp"
+    },
+    {
+     "name": "Swen Grundmann",
+     "role": "Group Company Secretary & Director of Corporate Affairs",
+     "detail": "Senior Executive Committee",
+     "group": "exec"
+    }
+   ]
+  },
+  "SHP": {
+   "company": "Shoprite",
+   "source": "https://www.shopriteholdings.co.za/group/directors.html",
+   "source_checked": "2026-12-12",
+   "people": [
+    {
+     "name": "Pieter Engelbrecht",
+     "role": "Chief Executive Officer",
+     "detail": "Executive director · board since 1 January 2017",
+     "group": "exec",
+     "img": "assets/business-science/people/shp-pieter-engelbrecht.webp"
+    },
+    {
+     "name": "Anton de Bruyn",
+     "role": "Chief Financial Officer",
+     "detail": "Executive director · board since 2 July 2018",
+     "group": "exec",
+     "img": "assets/business-science/people/shp-anton-de-bruyn.webp"
+    },
+    {
+     "name": "Wendy Lucas-Bull",
+     "role": "Independent Chairman",
+     "detail": "Chairs the Nomination Committee · since 1 October 2020",
+     "group": "chair",
+     "img": "assets/business-science/people/shp-wendy-lucas-bull.webp"
+    },
+    {
+     "name": "Christo Wiese",
+     "role": "Non-executive Director",
+     "detail": "Chairs the Finance and Investment Committee · on the board since 30 October 1991; chairman 1991–2020",
+     "group": "ned",
+     "img": "assets/business-science/people/shp-christo-wiese.webp"
+    },
+    {
+     "name": "Jacob Wiese",
+     "role": "Alternate Non-executive Director",
+     "detail": "Advocate of the High Court · since 19 September 2005",
+     "group": "ned",
+     "img": "assets/business-science/people/shp-jacob-wiese.webp"
+    },
+    {
+     "name": "Peter Cooper",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Remuneration Committee · since 11 August 2021",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-peter-cooper.webp"
+    },
+    {
+     "name": "Linda de Beer",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Audit and Risk Committee · since 11 May 2021",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-linda-de-beer.webp"
+    },
+    {
+     "name": "Graham Dempster",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit and Risk; Finance and Investment · since 15 November 2021",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-graham-dempster.webp"
+    },
+    {
+     "name": "Dawn Marole",
+     "role": "Independent Non-executive Director",
+     "detail": "Social and Ethics Committee · since 4 March 2022",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-dawn-marole.webp"
+    },
+    {
+     "name": "Sipho Maseko",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit and Risk; Finance and Investment · since 27 June 2023",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-sipho-maseko.webp"
+    },
+    {
+     "name": "Hlengani Mathebula",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Social and Ethics Committee · since 27 June 2023",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-hlengani-mathebula.webp"
+    },
+    {
+     "name": "Paul Norman",
+     "role": "Independent Non-executive Director",
+     "detail": "Social and Ethics; Remuneration · since 4 March 2022",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-paul-norman.webp"
+    },
+    {
+     "name": "Eileen Wilton",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit and Risk; Social and Ethics · since 11 August 2021",
+     "group": "ind",
+     "img": "assets/business-science/people/shp-eileen-wilton.webp"
+    }
+   ]
+  },
+  "SOL": {
+   "company": "Sasol",
+   "source": "https://www.sasol.com/who-we-are/leadership",
+   "source_checked": "2026-12-12",
+   "note": "Sasol's board and Group Executive Committee, as listed on Sasol's Leadership page and in its 2026 integrated report.",
+   "people": [
+    {
+     "name": "Simon Baloyi",
+     "role": "Executive Director, President and Chief Executive Officer",
+     "detail": "CEO since 1 April 2024 · on the Group Executive Committee since 2022",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-simon-baloyi.webp"
+    },
+    {
+     "name": "Walt Bruns",
+     "role": "Executive Director and Chief Financial Officer",
+     "detail": "CFO since 1 September 2024",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-walt-bruns.webp"
+    },
+    {
+     "name": "Muriel Dube",
+     "role": "Independent Non-executive Director and Chairman",
+     "detail": "Chairs the Nomination and Governance, and Safety, Social and Ethics committees · board since 2018",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-muriel-dube.webp"
+    },
+    {
+     "name": "Vuyo Kahla",
+     "role": "Executive Director and Executive Vice President: Commercial and Legal",
+     "detail": "On the Group Executive Committee since 2011 · board since 2019",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-vuyo-kahla.webp"
+    },
+    {
+     "name": "Victor Bester",
+     "role": "Executive Vice President: Southern Africa Operations and Transformation",
+     "detail": "On the Group Executive Committee since 2024",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-victor-bester.webp"
+    },
+    {
+     "name": "Antje Gerber",
+     "role": "Executive Vice President: International Chemicals",
+     "detail": "On the Group Executive Committee since 2024",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-antje-gerber.webp"
+    },
+    {
+     "name": "Christian Herrmann",
+     "role": "Executive Vice President: Marketing and Sales, Energy and Chemicals Southern Africa",
+     "detail": "On the Group Executive Committee since 2024",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-christian-herrmann.webp"
+    },
+    {
+     "name": "Sarushen Pillay",
+     "role": "Executive Vice President: Business Building, Strategy and Technology",
+     "detail": "On the Group Executive Committee since 2024",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-sarushen-pillay.webp"
+    },
+    {
+     "name": "Thabile Makgala",
+     "role": "Executive Vice President: People, Risk, SHE and Corporate Affairs",
+     "detail": "Appointed 1 October 2025",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-thabile-makgala.webp"
+    },
+    {
+     "name": "Sandile Siyaya",
+     "role": "Executive Vice President: Mining",
+     "detail": "Appointed 1 September 2025",
+     "group": "exec",
+     "img": "assets/business-science/people/sol-sandile-siyaya.webp"
+    },
+    {
+     "name": "Martina Flöel",
+     "role": "Lead Independent Director",
+     "detail": "Chairs the Remuneration Committee · board since 2018",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-martina-floel.webp"
+    },
+    {
+     "name": "Trix Kennealy",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Audit Committee · board since 2017",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-trix-kennealy.webp"
+    },
+    {
+     "name": "Manuel Cuambe",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Capital Investment Committee · board since 2016",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-manuel-cuambe.webp"
+    },
+    {
+     "name": "Stanley Subramoney",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit and Remuneration committees · board since 2021",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-stanley-subramoney.webp"
+    },
+    {
+     "name": "David Eyton",
+     "role": "Independent Non-executive Director",
+     "detail": "Chairs the Safety, Social and Ethics Committee · board since 2024",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-david-g-p-eyton.webp"
+    },
+    {
+     "name": "Xikongomelo Maluleke",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit, and Safety, Social and Ethics committees · board since 2025",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-xikongomelo-maluleke.webp"
+    },
+    {
+     "name": "Mametja Moshe",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit Committee · board since 2026",
+     "group": "ned",
+     "img": "assets/business-science/people/sol-mametja-moshe.webp"
+    }
+   ]
+  },
+  "BHG": {
+   "company": "BHP",
+   "source": "https://www.bhp.com/about/board-and-management",
+   "source_checked": "2026-12-12",
+   "note": "BHP's board, company secretary and Executive Leadership Team, as listed on BHP's Board and management page.",
+   "people": [
+    {
+     "name": "Brandon Craig",
+     "role": "Chief Executive Officer",
+     "detail": "Executive director · CEO since 1 July 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/bhg-brandon-craig.webp"
+    },
+    {
+     "name": "Vandita Pant",
+     "role": "Chief Financial Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/bhg-vandita-pant.webp"
+    },
+    {
+     "name": "Ross McEwan",
+     "role": "Chair",
+     "detail": "Independent non-executive director since April 2024 · chair since 31 March 2025",
+     "group": "ned",
+     "img": "assets/business-science/people/bhg-ross-mcewan.webp"
+    },
+    {
+     "name": "Edgar Basto",
+     "role": "Chief Enterprise Performance Officer",
+     "detail": "Executive Leadership Team · health, safety and the BHP Operating System",
+     "group": "exec",
+     "img": "assets/business-science/people/bhg-edgar-basto.webp"
+    },
+    {
+     "name": "Caroline Cox",
+     "role": "Chief Legal, Governance and External Affairs Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/bhg-caroline-cox.webp"
+    },
+    {
+     "name": "Jessica Farrell",
+     "role": "President North America and Acting President South America",
+     "detail": "Executive Leadership Team since 1 July 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/bhg-jessica-farrell.webp"
+    },
+    {
+     "name": "Catherine Raw",
+     "role": "Chief Development Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/bhg-catherine-raw.webp"
+    },
+    {
+     "name": "Geraldine Slattery",
+     "role": "President Australia",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/bhg-geraldine-slattery.webp"
+    },
+    {
+     "name": "Ragnar Udd",
+     "role": "Chief Commercial Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/bhg-ragnar-udd.webp"
+    },
+    {
+     "name": "Johan van Jaarsveld",
+     "role": "Chief Technical Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/bhg-johan-van-jaarsveld.webp"
+    },
+    {
+     "name": "Jad Vodopija",
+     "role": "Chief People Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/bhg-jad-vodopija.webp"
+    },
+    {
+     "name": "Gary Goldberg",
+     "role": "Senior Independent Director",
+     "detail": "Independent non-executive director since February 2020",
+     "group": "ned",
+     "img": "assets/business-science/people/bhg-gary-goldberg.webp"
+    },
+    {
+     "name": "Xiaoqun Clever-Steg",
+     "role": "Independent Non-executive Director",
+     "detail": "Since October 2020",
+     "group": "ned",
+     "img": "assets/business-science/people/bhg-xiaoqun-clever-steg.webp"
+    },
+    {
+     "name": "Michelle Hinchliffe",
+     "role": "Independent Non-executive Director",
+     "detail": "Since March 2022",
+     "group": "ned",
+     "img": "assets/business-science/people/bhg-michelle-hinchliffe.webp"
+    },
+    {
+     "name": "Don Lindsay",
+     "role": "Independent Non-executive Director",
+     "detail": "Since May 2024",
+     "group": "ned",
+     "img": "assets/business-science/people/bhg-don-lindsay.webp"
+    },
+    {
+     "name": "Christine O'Reilly",
+     "role": "Independent Non-executive Director",
+     "detail": "Since October 2020",
+     "group": "ned",
+     "img": "assets/business-science/people/bhg-christine-oreilly.webp"
+    },
+    {
+     "name": "Catherine Tanna",
+     "role": "Independent Non-executive Director",
+     "detail": "Since April 2022",
+     "group": "ned",
+     "img": "assets/business-science/people/bhg-catherine-tanna.webp"
+    },
+    {
+     "name": "Mark Vassella",
+     "role": "Independent Non-executive Director",
+     "detail": "Since 1 June 2026",
+     "group": "ned",
+     "img": "assets/business-science/people/bhg-mark-vassella.webp"
+    },
+    {
+     "name": "Dion Weisler",
+     "role": "Independent Non-executive Director",
+     "detail": "Since June 2020",
+     "group": "ned",
+     "img": "assets/business-science/people/bhg-dion-weisler.webp"
+    },
+    {
+     "name": "Stefanie Wilkinson",
+     "role": "Group Company Secretary",
+     "detail": "Since March 2021",
+     "group": "ned",
+     "img": "assets/business-science/people/bhg-stefanie-wilkinson.webp"
+    }
+   ]
+  },
+  "CLS": {
+   "company": "Clicks",
+   "source": "https://www.clicksgroup.co.za/executive-management/",
+   "source_checked": "2026-12-12",
+   "note": "Clicks Group executive management, as listed on clicksgroup.co.za and in the 2026 integrated report.",
+   "people": [
+    {
+     "name": "Bertina Engelbrecht",
+     "role": "Chief executive officer",
+     "detail": "Executive director · CEO since January 2022",
+     "group": "exec",
+     "img": "assets/business-science/people/cls-bertina-engelbrecht.webp"
+    },
+    {
+     "name": "Gordon Traill",
+     "role": "Chief financial officer",
+     "detail": "Executive director · CFO since 2023",
+     "group": "exec",
+     "img": "assets/business-science/people/cls-gordon-traill.webp"
+    },
+    {
+     "name": "Bongiwe Ntuli",
+     "role": "Group executive: Clicks Retailers",
+     "detail": "Executive management · joined 2025",
+     "group": "exec",
+     "img": "assets/business-science/people/cls-bongiwe-ntuli.webp"
+    },
+    {
+     "name": "Trevor McCoy",
+     "role": "Managing executive: UPD",
+     "detail": "Executive management · joined 2021",
+     "group": "exec",
+     "img": "assets/business-science/people/cls-trevor-mccoy.webp"
+    },
+    {
+     "name": "Dhevan Pillay",
+     "role": "Managing executive: Retail business development",
+     "detail": "Executive management · joined 2011",
+     "group": "exec",
+     "img": "assets/business-science/people/cls-dhevan-pillay.webp"
+    },
+    {
+     "name": "Bridget Makhura",
+     "role": "Chief people officer",
+     "detail": "Executive management · joined 2025",
+     "group": "exec",
+     "img": "assets/business-science/people/cls-bridget-makhura.webp"
+    },
+    {
+     "name": "Mahomed Shaik",
+     "role": "Chief information officer",
+     "detail": "Executive management · joined July 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/cls-mahomed-shaik.webp"
+    }
+   ],
+   "q": "\"Clicks Group\" OR \"Clicks pharmacy\" OR \"Clicks stores\" OR \"Clicks retailer\" OR \"Clicks store\" OR \"Clicks+\" OR \"Bertina Engelbrecht\" OR \"Clicks ARC\" OR \"Clicks buying\" OR \"Clicks Group Ltd\"",
+   "x": "job opportunit|vacanc|cashier|learnership|internship|click here|clicks away|seo|google|ad clicks|ai clicks|clickbait|mouse"
+  },
+  "AGL": {
+   "company": "Anglo American",
+   "source": "https://www.angloamerican.com/about-us/leadership-team",
+   "source_checked": "2026-12-12",
+   "note": "Anglo American's board, Executive Leadership Team and the CEOs of its production businesses, as listed on angloamerican.com. Roles change when the Teck merger completes.",
+   "people": [
+    {
+     "name": "Duncan Wanblad",
+     "role": "Chief Executive Officer",
+     "detail": "Executive director · CEO since 19 April 2022 · CEO designate of Anglo Teck",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-duncan-wanblad.webp"
+    },
+    {
+     "name": "John Heasley",
+     "role": "Chief Financial Officer",
+     "detail": "Executive director · CFO since 1 December 2023",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-john-heasley.webp"
+    },
+    {
+     "name": "Stuart Chambers",
+     "role": "Chair",
+     "detail": "Director since September 2017 · Chair since November 2017",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-stuart-chambers.webp"
+    },
+    {
+     "name": "Ruben Fernandes",
+     "role": "Chief Operating Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-ruben-fernandes.webp"
+    },
+    {
+     "name": "Richard Price",
+     "role": "Chief Legal & Corporate Affairs Officer",
+     "detail": "Executive Leadership Team · also Company Secretary",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-richard-price.webp"
+    },
+    {
+     "name": "Monique Carter",
+     "role": "Chief People & Organisation Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-monique-carter.webp"
+    },
+    {
+     "name": "Alison Atkinson",
+     "role": "Chief Projects & Development Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-alison-atkinson.webp"
+    },
+    {
+     "name": "Helena Nonka",
+     "role": "Chief Strategy & Sustainability Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-helena-nonka.webp"
+    },
+    {
+     "name": "Tom McCulley",
+     "role": "Chief Technical Officer",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-tom-mcculley.webp"
+    },
+    {
+     "name": "Al Cook",
+     "role": "CEO, De Beers Group",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-al-cook.webp"
+    },
+    {
+     "name": "Matt Walker",
+     "role": "CEO, Marketing",
+     "detail": "Executive Leadership Team",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-matt-walker.webp"
+    },
+    {
+     "name": "Mpumi Zikalala",
+     "role": "CEO, Kumba Iron Ore",
+     "detail": "CEO of a production business · since January 2022",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-mpumi-zikalala.webp"
+    },
+    {
+     "name": "Ana Sanches",
+     "role": "CEO, Brazil",
+     "detail": "CEO of a production business · since December 2023",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-ana-sanches.webp"
+    },
+    {
+     "name": "Tony Power",
+     "role": "CEO, Peru",
+     "detail": "CEO of a production business · since January 2025",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-tony-power.webp"
+    },
+    {
+     "name": "Tzveta Tchorbadjieva",
+     "role": "Interim CEO, Chile",
+     "detail": "CEO of a production business · interim since July 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/agl-tzveta-tchorbadjieva.webp"
+    },
+    {
+     "name": "Ian Tyler",
+     "role": "Senior Independent Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-ian-tyler.webp"
+    },
+    {
+     "name": "Hilary Maxson",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors · Audit Committee chair",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-hilary-maxson.webp"
+    },
+    {
+     "name": "Magali Anderson",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-magali-anderson.webp"
+    },
+    {
+     "name": "Ian Ashby",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-ian-ashby.webp"
+    },
+    {
+     "name": "Marcelo Bastos",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-marcelo-bastos.webp"
+    },
+    {
+     "name": "Nonkululeko Nyembezi",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-nonkululeko-nyembezi.webp"
+    },
+    {
+     "name": "Anne Wade",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned",
+     "img": "assets/business-science/people/agl-anne-wade.webp"
+    }
+   ]
+  },
+  "BTI": {
+   "company": "BAT",
+   "source": "https://www.sec.gov/Archives/edgar/data/1620737/000119312526160395/ck0000000000-ex99_2.pdf",
+   "source_checked": "2026-12-12",
+   "note": "BAT's board (from the 2026 AGM results and later board changes) and its Management Board (from BAT's 2026 SEC filings).",
+   "q": "\"British American Tobacco\" OR \"BAT\" tobacco OR \"Tadeu Marroco\" OR Vuse OR Velo",
+   "x": "cricket|Lashes|nerf|species|coronavirus|Proteas|bat signal|batman|baseball",
+   "people": [
+    {
+     "name": "Tadeu Marroco",
+     "role": "Chief Executive",
+     "detail": "Executive director · Chief Executive since May 2023",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-tadeu-marroco.webp"
+    },
+    {
+     "name": "Dragos Constantinescu",
+     "role": "Chief Financial Officer",
+     "detail": "Executive director · CFO since 1 September 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-dragos-constantinescu.webp"
+    },
+    {
+     "name": "Luc Jobin",
+     "role": "Chair",
+     "detail": "Board since July 2017 · Chair since April 2021 · tenure extended to the 2028 AGM",
+     "group": "ned"
+    },
+    {
+     "name": "Johan Vandermeulen",
+     "role": "Chief Operating Officer",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-johan-vandermeulen.webp"
+    },
+    {
+     "name": "Kingsley Wheaton",
+     "role": "Chief Corporate Officer",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-kingsley-wheaton.webp"
+    },
+    {
+     "name": "Javed Iqbal",
+     "role": "Director, Digital and Information",
+     "detail": "Management Board · interim CFO until September 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-javed-iqbal.webp"
+    },
+    {
+     "name": "Luciano Comin",
+     "role": "Chief Marketing Officer",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-luciano-comin.webp"
+    },
+    {
+     "name": "Cora Koppe-Stahrenberg",
+     "role": "Chief People Officer",
+     "detail": "Management Board · since November 2023",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-cora-koppe-stahrenberg.webp"
+    },
+    {
+     "name": "Paul McCrory",
+     "role": "Director, Legal and General Counsel",
+     "detail": "Management Board · since 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-paul-mccrory.webp"
+    },
+    {
+     "name": "James Murphy",
+     "role": "Director, Research and Science",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-james-murphy.webp"
+    },
+    {
+     "name": "Zafar Khan",
+     "role": "Director, Operations",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-zafar-khan.webp"
+    },
+    {
+     "name": "James Barrett",
+     "role": "Director, Business Development",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-james-barrett.webp"
+    },
+    {
+     "name": "Fred Monteiro",
+     "role": "Regional Director, Americas and Europe",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-fred-monteiro.webp"
+    },
+    {
+     "name": "Pascale Meulemeester",
+     "role": "Regional Director, Asia-Pacific, Middle East and Africa",
+     "detail": "Management Board · since January 2026",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-pascale-meulemeester.webp"
+    },
+    {
+     "name": "David Waterfield",
+     "role": "President and CEO, Reynolds American",
+     "detail": "Management Board",
+     "group": "exec",
+     "img": "assets/business-science/people/bti-david-waterfield.webp"
+    },
+    {
+     "name": "Karen Guerra",
+     "role": "Senior Independent Director",
+     "detail": "Non-executive director since 2020 · Senior Independent Director since the April 2026 AGM",
+     "group": "ned"
+    },
+    {
+     "name": "Kandy Anand",
+     "role": "Independent Non-executive Director",
+     "detail": "Remuneration Committee chair",
+     "group": "ned"
+    },
+    {
+     "name": "Darrell Thomas",
+     "role": "Independent Non-executive Director",
+     "detail": "Audit Committee chair",
+     "group": "ned"
+    },
+    {
+     "name": "Uta Kemmerich-Keil",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned"
+    },
+    {
+     "name": "Véronique Laury",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned"
+    },
+    {
+     "name": "Serpil Timuray",
+     "role": "Independent Non-executive Director",
+     "detail": "Board of directors",
+     "group": "ned"
+    },
+    {
+     "name": "Matthew Wright",
+     "role": "Independent Non-executive Director",
+     "detail": "Elected at the April 2026 AGM",
+     "group": "ned"
+    }
+   ],
+   "draft": true
+  }
+ }
+}
