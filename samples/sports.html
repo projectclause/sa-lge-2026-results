@@ -322,8 +322,20 @@
     }
   </style>
   <script src="js/fit-lines.js" defer></script>
+
+  <style>
+    /* Sports is not open yet: the whole page sits blurred behind a "Coming soon" card; the shared bottom bar stays usable */
+    body.sp > *:not(.cs-soon):not(.gb):not(.gb-r):not(script):not(style) { filter: blur(10px); pointer-events: none; user-select: none; }
+    body.sp { overflow: hidden; height: 100vh; }
+    .cs-soon { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: 24px; background: rgba(255,255,255,.35); }
+    .cs-soon div { text-align: center; background: rgba(255,255,255,.88); backdrop-filter: blur(20px) saturate(170%); -webkit-backdrop-filter: blur(20px) saturate(170%); border: 1px solid rgba(255,255,255,.7); box-shadow: 0 18px 48px rgba(0,0,0,.16); border-radius: 24px; padding: 28px 32px; max-width: 340px; }
+    .cs-soon p { margin: 0 0 6px; font: 600 11px/1 "DM Sans", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #6b6b6b; }
+    .cs-soon h1 { margin: 0 0 8px; font: 700 30px/1.1 "DM Sans", sans-serif; color: #121212; letter-spacing: -.01em; }
+    .cs-soon span { display: block; font: 400 14.5px/1.45 "DM Sans", sans-serif; color: #555; }
+  </style>
 </head>
 <body class="sp">
+  <div class="cs-soon" role="status"><div><p>Preamble Sports</p><h1>Coming soon</h1><span>Results, fixtures and the people behind South African sport.</span></div></div>
   <div class="sp-sample">Preview. <b>The news, scores and bracket are real</b>, from the linked match reports. Player stats, and every squad except Orlando Pirates’, are still <b>sample data</b> made up for layout.</div>
 
   <!-- desktop chrome -->
@@ -697,5 +709,7 @@
   strip(); addEventListener("hashchange", render); render();
 })();
 </script>
+  <script src="js/beta-data.js?v=20261211dr"></script>
+  <script src="js/glide-search.js?v=20261213g6" data-section="sport"></script>
 </body>
 </html>
