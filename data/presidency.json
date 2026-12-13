@@ -9,6 +9,34 @@
   },
   "reports": [
     {
+      "id": "p170",
+      "d": "2026-12-11",
+      "t": "2026-12-11T10:04:00Z",
+      "scope": "South Africa",
+      "src": "Wisevoter",
+      "logo": "wisevoter",
+      "h": "Ramaphosa to Deliver 2027 State of the Nation Address in Cape Town on 11 February",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2VpaDdieUVnUzV6RUREV0JSUlpuQlNfZTkzbjFOMFdPRzltU3F5MlZFaTRyVklPbXFUUkE4Rlg5Wmc4RGYtcHdZbGtOS1Z4V1pYTDR2TDhuaWNZTEF6THdvRWZmczlHSkxWX3lYUkliVFBDQ24wVXdLTjlidXgtR2I0T1ZnRDhEUE1HNg?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p169",
+      "d": "2026-12-11",
+      "t": "2026-12-11T19:27:00Z",
+      "scope": "South Africa",
+      "src": "Wisevoter",
+      "logo": "wisevoter",
+      "h": "Ramaphosa Lights Flame of Democracy as South Africa Marks 30 Years of Its Constitution",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjhlU3ZHczU5Qm9BTWpNc1VpMk5XZ1JwLTg0WXlyVWhxeXRmOURRekVjb2wxVDUtUXktd0h3b2xEc1VCZGpRMnNsS3VCUGxhc0k0UWdkTlAxNVkwMFQ0N3dCMEN3WGR4SHljMk91cVAybk1YRUtLRnZ5VnNIUzFQYndNT1NIcHhiLThEUXN1SQ?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p168",
       "d": "2026-12-11",
       "t": "2026-12-11T03:00:00Z",
@@ -2218,6 +2246,20 @@
   ],
   "stories": [
     {
+      "id": "sona-2027",
+      "cat": "Parliament",
+      "h": "Ramaphosa to deliver the 2027 State of the Nation Address on 11 February",
+      "dek": "President Cyril Ramaphosa will deliver the 2027 State of the Nation Address in Cape Town on 11 February, Wisevoter reports.",
+      "brief": [
+        "President Cyril Ramaphosa will deliver the 2027 State of the Nation Address, Wisevoter reports.",
+        "The address will take place in Cape Town on 11 February 2027, according to the report."
+      ],
+      "auto": true,
+      "r": [
+        "p170"
+      ]
+    },
+    {
       "id": "israeli-embassy",
       "cat": "International",
       "h": "Ramaphosa still considering closing the Israeli embassy",
@@ -2333,6 +2375,7 @@
       ],
       "auto": true,
       "r": [
+        "p169",
         "p168",
         "p163",
         "p162",
