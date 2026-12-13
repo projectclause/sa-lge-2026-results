@@ -2,7 +2,7 @@
 // { stories, reports, trackers, people, mayors, dates, results, today }. Nothing here is written by hand except the
 // dates list, and each date carries the source the tracker already cites for it.
 (function () {
-  const get = (u) => fetch(u + (u.includes("?") ? "&" : "?") + "v=" + Date.now()).then((r) => r.json());
+  const get = (u) => fetch(u, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(u + " " + r.status); return r.json(); });
   const TRACKERS = [
     { k: "presidency", name: "Presidency", url: "presidency.html", src: "data/presidency.json" },
     { k: "gnu", name: "Government of National Unity", short: "GNU", url: "gnu.html", src: "data/gnu.json" },
@@ -35,7 +35,7 @@
   };
 
   window.HomeData = async function () {
-    const [ds, ca, mc] = await Promise.all([Promise.all(TRACKERS.filter((t) => t.k !== "coalitions" && !t.city).map((t) => get(t.src))), get("data/coalition-auto.json"), get("data/mayco.json").catch(() => null)]);
+    const [ds, ca, mc] = await Promise.all([Promise.all(TRACKERS.filter((t) => t.k !== "coalitions" && !t.city).map((t) => get(t.src))), get("data/coalition-home.json").catch(() => get("data/coalition-auto.json")), get("data/mayco.json").catch(() => null)]);
     const stories = [], reports = [], people = {}, trackers = [];
     let di = 0;
     for (const t of TRACKERS) {

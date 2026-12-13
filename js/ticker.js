@@ -49,7 +49,7 @@
       const f = floor(M[code]);
       return `<span class="tk-card tk-cpt" data-kind="metro" data-code="${code}">
           <span class="tk-h">${CHECK}${MNAME[code]}${CHEV}</span>
-          <span class="tk-cpt-b">${f.svg}${photo ? `<img class="tk-ph" src="${photo}" alt="">` : `<span class="tk-ph tk-ini" style="background:${col(party)}">${who.split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>`}
+          <span class="tk-cpt-b">${f.svg}${photo ? `<img loading="lazy" decoding="async" class="tk-ph" src="${photo}" alt="">` : `<span class="tk-ph tk-ini" style="background:${col(party)}">${who.split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>`}
             <span class="tk-who"><b>${who}</b><span>${(typeof label === "function" ? label() : label) || "Elected Mayor of " + MNAME[code]}</span><em><i style="background:${col(party)}"></i>${note(f)}</em></span>
           </span>
         </span>`;
@@ -66,7 +66,7 @@
       return `<span class="tk-card tk-spot" data-kind="${it.kind}" data-code="${it.code || ""}">
           <span class="tk-h">${CHECK}${it.title}${CHEV}</span>
           <span class="tk-spot-b">
-            ${LOGO[w[0]] ? `<img class="tk-spot-lg" src="assets/logos-sm/${LOGO[w[0]]}.png" alt="">` : `<i class="tk-spot-lg" style="background:${col(w[0])}"></i>`}
+            ${LOGO[w[0]] ? `<img loading="lazy" decoding="async" class="tk-spot-lg" src="assets/logos-sm/${LOGO[w[0]]}.png" alt="">` : `<i class="tk-spot-lg" style="background:${col(w[0])}"></i>`}
             <span class="tk-spot-t"><b>${wn} ${w[1] >= 50 ? "wins" : "leads"}</b><span>${d.basis}</span></span>
             <span class="tk-spot-p" style="color:${col(w[0])}">${w[1].toFixed(1)}%</span>
           </span>

@@ -12,7 +12,7 @@
     const P = D.pollsters, NAME = D.parties;
     // pollster logos (assets/logos-sm); a pollster without one keeps just its name
     const OLOGO = { SRF: "thecommonsense", Ipsos: "ipsos", SABI: "sabi", MarkData: "markdata", Brenthurst: "brenthurst" };
-    const olog = (o) => OLOGO[o] ? `<img class="po-olog" src="assets/logos-sm/${OLOGO[o]}.png" alt="" onerror="this.remove()">` : "";
+    const olog = (o) => OLOGO[o] ? `<img loading="lazy" decoding="async" class="po-olog" src="assets/logos-sm/${OLOGO[o]}.png" alt="" onerror="this.remove()">` : "";
     const legend = (orgs) => `<p class="po-legend">${orgs.map((o) => `<span><i style="background:${P[o].col}"></i>${olog(o)}${esc(P[o].name)}</span>`).join("")}<span><b class="po-res-k"></b>Result</span></p>`;
 
     // party logos beside the names in the dot strips
@@ -24,7 +24,7 @@
       const ticks = []; for (let t = 0; t <= max; t += max > 40 ? 20 : 10) ticks.push(t);
       const rows = parties.filter((p) => result[p] != null && polls.some((q) => q.v[p] != null)).map((p) => {
         const dots = polls.filter((q) => q.v[p] != null).map((q) => `<button type="button" class="po-dot" style="left:${x(q.v[p])};background:${P[q.org].col}" data-t="${esc(`${P[q.org].name}, ${q.when}: ${NAME[p]} ${q.v[p]}%`)}" aria-label="${esc(`${P[q.org].name}, ${q.when}: ${NAME[p]} ${q.v[p]}%`)}"></button>`).join("");
-        return `<div class="po-row"><span class="po-p">${PLOGO[p] ? `<img class="po-plogo" src="assets/logos-sm/${PLOGO[p]}.png" alt="">` : ""}${esc(NAME[p])}</span><div class="po-track">${ticks.map((t) => `<i class="po-grid" style="left:${x(t)}"></i>`).join("")}<b class="po-res" style="left:${x(result[p])}"></b>${dots}</div><span class="po-rv">${result[p]}%</span></div>`;
+        return `<div class="po-row"><span class="po-p">${PLOGO[p] ? `<img loading="lazy" decoding="async" class="po-plogo" src="assets/logos-sm/${PLOGO[p]}.png" alt="">` : ""}${esc(NAME[p])}</span><div class="po-track">${ticks.map((t) => `<i class="po-grid" style="left:${x(t)}"></i>`).join("")}<b class="po-res" style="left:${x(result[p])}"></b>${dots}</div><span class="po-rv">${result[p]}%</span></div>`;
       }).join("");
       return `<div class="po-strip">${rows}<div class="po-row po-axis"><span class="po-p"></span><div class="po-track">${ticks.map((t) => `<span style="left:${x(t)}">${t}%</span>`).join("")}</div><span class="po-rv po-rvh">Result</span></div></div>`;
     }

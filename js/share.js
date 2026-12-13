@@ -296,7 +296,7 @@
       if (m.hidden) return;
       const file = new File([blob], (d.file || "preamble") + ".png", { type: "image/png" });
       cur = { file, url: URL.createObjectURL(blob), title: d.title || d.region || "Preamble" };
-      img.innerHTML = `<img src="${cur.url}" alt="Image of this card to share">`;
+      img.innerHTML = `<img loading="lazy" decoding="async" src="${cur.url}" alt="Image of this card to share">`;
       // the image is ready before the Share tap, so phones allow the share sheet to open
       sh.hidden = !(navigator.canShare && navigator.canShare({ files: [file] }));
     } catch (e) { img.innerHTML = '<p class="shp-wait">Could not make the image. Please try again.</p>'; }

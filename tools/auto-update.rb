@@ -358,3 +358,5 @@ else
   File.write(AUTO_PATH, JSON.pretty_generate(auto) + "\n")
   log "Wrote data/coalition-auto.json"
 end
+# the home page's slim copy, kept in step with the file above
+system("ruby", File.join(__dir__, "home-slim.rb")) unless DRY

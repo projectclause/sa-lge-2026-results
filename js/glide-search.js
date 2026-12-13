@@ -133,7 +133,7 @@
   const rx = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const word = (w) => new RegExp("(^|[^\\p{L}\\p{N}])" + rx(w), "iu"); // match at the start of a word, so "ANC" doesn't hit "finance"
   const mark = (s, ws) => { let o = esc(s); ws.forEach((w) => { if (w.length > 1) o = o.replace(new RegExp("(^|[^\\p{L}\\p{N}])(" + rx(w) + ")", "iu"), "$1<mark>$2</mark>"); }); return o; };
-  const icon = (d) => d.logo ? `<span class="gb-ic lg" style="background:${esc(d.bg || "#f0f3fb")}"><img src="${esc(d.logo)}" alt=""></span>` : d.img ? `<span class="gb-ic"><img src="${esc(d.img)}" alt=""></span>` : `<span class="gb-ic" style="background:${d.doc ? "#eef2f7" : d.sec === "sport" ? "#fdf0dc" : "#e8eefb"}">${d.doc ? DOC.replace("#b45309", "#475569") : d.sec === "sport" ? BALL : NEWSI}</span>`;
+  const icon = (d) => d.logo ? `<span class="gb-ic lg" style="background:${esc(d.bg || "#f0f3fb")}"><img loading="lazy" decoding="async" src="${esc(d.logo)}" alt=""></span>` : d.img ? `<span class="gb-ic"><img loading="lazy" decoding="async" src="${esc((window.thumb || String)(d.img || ""))}" alt=""></span>` : `<span class="gb-ic" style="background:${d.doc ? "#eef2f7" : d.sec === "sport" ? "#fdf0dc" : "#e8eefb"}">${d.doc ? DOC.replace("#b45309", "#475569") : d.sec === "sport" ? BALL : NEWSI}</span>`;
   const render = async () => {
     const all = await load();
     const q = input.value.trim().toLowerCase(), ws = q.split(/\s+/).filter(Boolean);
