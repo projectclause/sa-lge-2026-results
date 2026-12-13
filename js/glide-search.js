@@ -157,14 +157,15 @@
     if (bar.classList.contains("open")) return;
     bar.classList.add("open"); input.tabIndex = 0;
     setTimeout(() => input.focus(), 60);
-    render().then(() => res.classList.add("on"));
+    load(); // warm the index; nothing shows until the reader types
   };
+  const update = () => { if (!input.value.trim()) { res.classList.remove("on"); return; } render().then(() => { if (input.value.trim()) res.classList.add("on"); }); };
   const close = () => { bar.classList.remove("open"); res.classList.remove("on"); input.value = ""; input.tabIndex = -1; filter = "all"; box.focus && box.blur(); };
   box.addEventListener("click", (e) => { if (e.target === xb) return; open(); });
   box.tabIndex = 0; box.setAttribute("aria-label", "Search");
   box.addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target === box) { e.preventDefault(); open(); } });
   xb.addEventListener("click", (e) => { e.stopPropagation(); close(); });
-  let tmr; input.addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(render, 90); });
+  let tmr; input.addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(update, 90); });
   input.addEventListener("keydown", (e) => {
     const as = [...res.querySelectorAll("a.gb-row")];
     if (e.key === "Escape") { close(); return; }
