@@ -1,6 +1,6 @@
 {
   "note": "Mayors Tracker (preview): reports on the eight metro mayors. Headlines are each outlet’s own; summaries Preamble’s.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "mayors": [
     {
       "k": "jhb",
@@ -65,6 +65,20 @@
     }
   ],
   "reports": [
+    {
+      "id": "m263",
+      "d": "2026-12-11",
+      "t": "2026-12-11T12:47:28Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "480 new metro police officers deployed ahead of Durban festive season",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2tyNUp6WmZPYThPWjlJRUNpWnNMZjZ6ME8teVNxUmpQZXZPOEstUFNnZWhzWkJ3VV9YMnl3dVhlcl9oc3FjOWIyZ0RZYlFfc2RHdDN6UGtudEJrU3pWVjVfS2tRVGtoV045MTlobVhkNVJUU3ZnSnltVjhnc1duOG5vcEdIaTF4V2xBZkJWOFp6djRwLWM1OHJzWnd6NW9DcFFkVi0yQjhhblpw?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
     {
       "id": "m262",
       "d": "2026-12-11",
@@ -3828,6 +3842,7 @@
         "IOL reports the city is owed R50 billion as the council debates a new R2 billion loan"
       ],
       "r": [
+        "m263",
         "m262",
         "m261",
         "m258",
