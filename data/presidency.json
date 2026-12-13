@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p171",
+      "d": "2026-12-11",
+      "t": "2026-12-11T10:40:10Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Ramaphosa tells Parliament he will not step down",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVpicm5QNUNJbEhRM3BudEVqUEpndFhmUWpEanozd293VUc3Sm05SzFuc1R2NkNsbXBfS2dQQnlOemRoXzRYNXhhRDRqY0pwT0xUUUU3eFB3MWlua2JrbkRZV0lhUHF3VE5UQ0NVLVNlRmRFakZtc0VkTDJIM0R0X3JrRXFMMXVOVzFLWVRhQkNZX3phX3c?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p170",
       "d": "2026-12-11",
       "t": "2026-12-11T10:04:00Z",
@@ -2452,6 +2466,7 @@
         "In Daily Maverick a writer argues he has had a bad year and next year will be worse, and in the Financial Mail Natasha Marrian writes the ANC’s succession scramble is under way"
       ],
       "r": [
+        "p171",
         "p160",
         "p159",
         "p155",

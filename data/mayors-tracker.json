@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m262",
+      "d": "2026-12-11",
+      "t": "2026-12-11T06:01:10Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Passing out parade celebration for 480 new Durban metro police officers",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVEFYMnpsZDJpc0ZEMkhnamVkM1JWVldwVTk4alhmZ3ZHMThqODZxdnNpUjlkb2pKRkhsVXY4UFd4LUZMTEtQQ3R6d3VidkMtcnV2b2tKMW5HalR5cWVKS0xWMHhUcGpVbERLZW5ES28zWHlnRksyeWhxRGRodXZraGNBUXhhdVhOQzJMeW1ybWtwN0JiaVpUdGp4M2tMMnlDRkE0VTI5ZTRnenN3aU5seTBXODdLbVlIWjRMOXF5Mk1PQ19WbE14OUhKYVpLQQ?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
+    {
       "id": "m261",
       "d": "2026-12-13",
       "t": "2026-12-13T10:33:20Z",
@@ -3814,6 +3828,7 @@
         "IOL reports the city is owed R50 billion as the council debates a new R2 billion loan"
       ],
       "r": [
+        "m262",
         "m261",
         "m258",
         "m248",
