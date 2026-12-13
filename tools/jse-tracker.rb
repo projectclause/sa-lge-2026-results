@@ -20,10 +20,18 @@ def pick(list, keep = 20)
 end
 
 out = { "updated" => Time.now.getlocal("+02:00").iso8601, "trackers" => {} }
-CFG["trackers"].each do |tk, t|
+# Google News refuses bursts, so each run refreshes a third of the trackers (by the hour) and keeps the rest;
+# a tracker with no stories yet, or with people it has not searched, is always fetched. ALL=1 fetches everything.
+SLOT = Time.now.utc.hour % 3
+CFG["trackers"].each_with_index do |(tk, t), i|
   c = TOP[tk] || {}
   co = t["company"] || c["short"]
   prev = (old["trackers"][tk] || {})
+  fresh = prev.empty? || t["people"].any? { |p| !(prev["people"] || {}).key?(p["name"]) }
+  if ENV["ALL"].to_s.empty? && !fresh && i % 3 != SLOT
+    out["trackers"][tk] = prev
+    next
+  end
   tr = { "company" => {}, "people" => {} }
   q = t["q"] || c["q"] || %("#{co}")
   xml = JseNews.get(JseNews.rss("#{q} when:30d"))
