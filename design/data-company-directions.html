@@ -116,7 +116,10 @@ svg text{font-family:inherit}
 .d1 .hero{grid-template-columns:1fr 1fr}.d1 .hero .chart{grid-column:1/-1;order:-1}.d1 .k.r{text-align:left}.d1 .nav{grid-template-columns:repeat(3,minmax(0,1fr))}.d1 .nav button:nth-child(3){border-right:0}.d1 .nav button:nth-child(-n+3){border-bottom:1px solid #fff6}.d1 .cred{grid-template-columns:1fr}.d1 .top{padding:16px 20px}.d1 .top a{margin:0 14px 0 0}
 .d2 .top,.d2 .pills,.d2 .arc{padding-left:20px;padding-right:20px}.d2 .stage{grid-template-columns:1fr}.d2 footer{grid-template-columns:repeat(2,minmax(0,1fr));padding:36px 20px}.d2 .cta a{padding:16px 30px;font-size:17px}
 .d3{grid-template-columns:34px minmax(0,1fr) 34px}.d3 .vt{font-size:26px;margin-top:60px}.d3 .card{grid-template-columns:1fr;padding:24px}.d3 .nav{grid-template-columns:repeat(2,minmax(0,1fr))}.d3 .pic{aspect-ratio:4/3}
-.d4 .g>*{grid-column:1/-1!important}.d4 .nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.d4 .g>*{grid-column:1/-1!important}.d4 .nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+.d4 .g>.c:nth-child(1),.d4 .g>.c:nth-child(3){grid-column:span 6!important}.d4 .g>.c:nth-child(1){order:-2}.d4 .g>.c:nth-child(3){order:-1}.d4 .mono{width:76px;font-size:28px}.d4 .n{font-size:38px}
+.d2 h1,.d2 .lede{padding:0 20px}.d2 .pills{flex-wrap:nowrap;justify-content:flex-start;scroll-snap-type:x mandatory;padding-bottom:12px}.d2 .pill{flex:none;scroll-snap-align:start}.d2 .nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.d2 .nav button{padding:6px 2px}.d2 .nav .ic svg{width:100%;height:auto;max-width:40px;margin:0 auto}.d2 .arc{padding-top:50px}
+.d3 .card>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:12px}.d3 .card h2{font-size:26px}.d3 .star{width:96px;height:96px;font-size:17px;margin:0;flex:none}.d3 .cap small{text-align:left}.d3 .crumb .hm3{display:none}.d3 .crumb span:last-child{display:none}}
 </style>
 </head>
 <body>
@@ -158,7 +161,7 @@ svg text{font-family:inherit}
 <section class="dz d3" id="brief" aria-label="Direction 3: The data brief" hidden>
   <div class="vt">13 DEC 2026</div>
   <div>
-    <div class="crumb"><span>Data Company / <b>The Data Brief · 13 December</b></span><span>Share</span></div>
+    <div class="crumb"><span><span class="hm3">Data Company / </span><b>The Data Brief · 13 December</b></span><span>Share</span></div>
     <div class="pic"><div class="tiles" id="tiles"></div><h1><i>The</i>Data Brief</h1></div>
     <div class="cap"><p>Good morning. Unemployment sits at 32.4%, inflation has cooled to 3.2%, and the economy grew 1.1% last year.</p><small>Every tile is one year of GDP growth, 1961–2025. Green: strong; ochre: weak; red: shrinking. World Bank NY.GDP.MKTP.KD.ZG.</small></div>
     <div class="card">
