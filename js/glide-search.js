@@ -4,6 +4,7 @@
 (() => {
   const me = document.currentScript;
   const ACTIVE = (me && me.dataset.section) || "news";
+  const DARK = !!(me && me.dataset.theme === "dark"); // pages with their own dark design (Business Science) get the navy glass
   const SECTIONS = [
     { k: "news", name: "News", url: "beta.html" },
     { k: "biz", name: "Business", url: "business-science.html" },
@@ -45,7 +46,7 @@
   .gb-r{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(82px + env(safe-area-inset-bottom));width:min(380px,calc(100vw - 28px));max-height:min(62vh,520px);overflow-y:auto;border-radius:22px;padding:8px 0;z-index:94;opacity:0;translate:0 10px;pointer-events:none;transition:opacity .25s,translate .3s}
   .gb-r.on{opacity:1;translate:0 0;pointer-events:auto}
   .gb-r.gb-glass{background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,255,255,.90))}
-  html.dark .gb-r.gb-glass{background:linear-gradient(180deg,rgba(18,32,47,.97),rgba(12,23,36,.94))}
+  html.dark .gb-r.gb-glass,.gb-dk .gb-r.gb-glass{background:linear-gradient(180deg,rgba(18,32,47,.97),rgba(12,23,36,.94))}
   .gb-ch{display:flex;gap:6px;padding:6px 12px;flex-wrap:wrap}
   .gb-ch button{font:600 12.5px "DM Sans",sans-serif;padding:7px 12px;border-radius:999px;border:1px solid rgba(0,0,0,.12);background:transparent;color:#333;white-space:nowrap;cursor:pointer}
   .gb-ch button[aria-pressed="true"]{background:#121212;border-color:#121212;color:#fff}
@@ -62,16 +63,16 @@
   .gb-none{padding:14px 16px;font:400 14px "DM Sans",sans-serif;color:#666}
   @media (min-width:700px){.gb,.gb-r{width:440px}}
   @media (prefers-reduced-motion:reduce){.gb-th,.gb-s,.gb-gl,.gb-r,.gb-in{transition:none}}
-  html.dark .gb-glass{background:linear-gradient(180deg,rgba(18,32,47,.86),rgba(12,23,36,.74));border-color:rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 12px 32px rgba(0,0,0,.5)}
-  html.dark .gb-gl a{color:#d6dde6}
-  html.dark .gb-th{background:#e8edf3}
-  html.dark .gb-gl a[aria-current="page"]{color:#0c1724}
-  html.dark .gb-s>svg,html.dark .gb-in{color:#e8edf3}
-  html.dark .gb-x{background:rgba(255,255,255,.12);color:#e8edf3}
-  html.dark .gb-r .gb-tx b{color:#fff} html.dark .gb-r .gb-tx small,html.dark .gb-l,html.dark .gb-none{color:#aab4c2}
-  html.dark .gb-ch button{color:#d6dde6;border-color:rgba(255,255,255,.18)}
-  html.dark .gb-ch button[aria-pressed="true"]{background:#e8edf3;color:#0c1724;border-color:#e8edf3}
-  html.dark .gb-r a.gb-row:hover,html.dark .gb-r a.gb-row.sel{background:rgba(255,255,255,.07)}
+  .gb-dk.gb-glass,.gb-dk .gb-glass,html.dark .gb-glass{background:linear-gradient(180deg,rgba(18,32,47,.86),rgba(12,23,36,.74));border-color:rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 12px 32px rgba(0,0,0,.5)}
+  :is(html.dark,.gb-dk) .gb-gl a{color:#d6dde6}
+  :is(html.dark,.gb-dk) .gb-th{background:#e8edf3}
+  :is(html.dark,.gb-dk) .gb-gl a[aria-current="page"]{color:#0c1724}
+  :is(html.dark,.gb-dk) .gb-s>svg,:is(html.dark,.gb-dk) .gb-in{color:#e8edf3}
+  :is(html.dark,.gb-dk) .gb-x{background:rgba(255,255,255,.12);color:#e8edf3}
+  :is(html.dark,.gb-dk) .gb-r .gb-tx b{color:#fff} :is(html.dark,.gb-dk) .gb-r .gb-tx small,:is(html.dark,.gb-dk) .gb-l,:is(html.dark,.gb-dk) .gb-none{color:#aab4c2}
+  :is(html.dark,.gb-dk) .gb-ch button{color:#d6dde6;border-color:rgba(255,255,255,.18)}
+  :is(html.dark,.gb-dk) .gb-ch button[aria-pressed="true"]{background:#e8edf3;color:#0c1724;border-color:#e8edf3}
+  :is(html.dark,.gb-dk) .gb-r a.gb-row:hover,:is(html.dark,.gb-dk) .gb-r a.gb-row.sel{background:rgba(255,255,255,.07)}
   `;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
 
@@ -83,7 +84,8 @@
   res.className = "gb-r gb-glass";
   res.setAttribute("role", "listbox");
   res.setAttribute("aria-label", "Search results");
-  document.body.append(res, bar);
+  if (DARK) { const wrap = document.createElement("div"); wrap.className = "gb-dk"; wrap.append(res, bar); document.body.append(wrap); }
+  else document.body.append(res, bar);
 
   const gl = bar.querySelector(".gb-gl"), th = bar.querySelector(".gb-th"), box = bar.querySelector(".gb-s"), input = bar.querySelector(".gb-in"), xb = bar.querySelector(".gb-x");
   const links = [...gl.querySelectorAll("a")];
