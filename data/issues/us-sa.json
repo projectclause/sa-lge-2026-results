@@ -96,6 +96,20 @@
  ],
  "reports": [
   {
+   "id": "u87",
+   "d": "2026-12-13",
+   "t": "2026-12-13T12:42:56Z",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "ANC reminds ambassadors of mandates as MPs seek answers on Meyer’s US trade offer",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQUx2UVJ1Z3lCaVBmOXNtMUNhcFkyUFBnUUhaYnV2VjlUbzhaeGctUUtOUGdkV19RUmFnVURta0VBOGtkN0RDTWFaUGs1cW9MWkRWLVhOSXh5SmJuUk1uZ3Z4M0NteUFhZUlrQndERXNvTU9Ub2hVWlNWZWpRTktfck9tVTFtQVE5d0dnZ3Jwem1wdXpXZlZMSlVMZG1SU1ZHWHBHX2tteF9VN1ZhLV84VmJsX0dJNC1zSUkxWXhocw?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
    "id": "u86",
    "d": "2026-12-13",
    "t": "2026-12-13T10:00:00Z",
@@ -1235,6 +1249,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u87",
     "u86",
     "u85",
     "u84",
