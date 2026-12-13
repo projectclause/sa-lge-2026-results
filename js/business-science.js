@@ -191,12 +191,19 @@
       root.querySelectorAll("#bs-kinds .bs-chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.k === st.kind));
     }
 
+    // companies we hold no recording for stay blurred, marked Coming soon
+    function soonCasts(have) {
+      const rest = C.filter((c) => !have.includes(c.ticker)).sort((a, b) => a.short.localeCompare(b.short));
+      if (!rest.length) return "";
+      return `<div class="bs-soon bs-soon-casts"><div class="bs-soon-in" aria-hidden="true" inert><div class="bs-list bs-casts">${rest.slice(0, 2).map((c) => `<div class="bs-cast">${logo(c)}<span class="tx"><b>${esc(c.short)}</b><small>Results webcast</small></span></div>`).join("")}</div></div>
+        <div class="bs-soon-tag"><b>Coming soon</b><span>${rest.length} more ${rest.length === 1 ? "company" : "companies"}: ${esc(rest.slice(0, 3).map((c) => c.short).join(", "))}${rest.length > 3 ? " and others" : ""}</span></div></div>`;
+    }
     function drawListen() {
       const last = cast.last();
-      const list = Object.keys(WC).filter((t) => BY[t]).sort((a, b) => ((last && b === last.t) - (last && a === last.t)) || (WC[b].approx_dur > 300) - (WC[a].approx_dur > 300) || BY[a].short.localeCompare(BY[b].short));
+      const list = Object.keys(WC).filter((t) => BY[t] && WC[t].audio).sort((a, b) => ((last && b === last.t) - (last && a === last.t)) || (WC[b].approx_dur > 300) - (WC[a].approx_dur > 300) || BY[a].short.localeCompare(BY[b].short));
       $("#bs-listen").innerHTML = list.length ? `<h2 class="bs-h bs-pad">${last && WC[last.t] ? "Continue listening" : "Results webcasts"}</h2><p class="bs-hs bs-pad">Listen to results calls right here, with live transcripts</p>
         <div class="bs-list bs-casts">${list.slice(0, st.allCasts ? 99 : 4).map((t) => { const w = WC[t], pos = last && last.t === t ? last.at : 0; return `<button class="bs-cast" data-cast="${esc(t)}">${logo(BY[t])}<span class="tx"><b>${esc(BY[t].short)}</b><small><i>T</i> ${esc(shortLabel(w.label))} · ${fmtT(w.approx_dur)}</small>${pos ? `<span class="bs-cprog"><i style="width:${Math.min(100, pos / w.approx_dur * 100).toFixed(1)}%"></i></span>` : ""}</span><span class="bs-cplay">${playI}</span></button>`; }).join("")}</div>
-        ${list.length > 4 ? `<button class="bs-more bs-pad" id="bs-allcasts">${st.allCasts ? "Show fewer" : `All ${list.length} webcasts`}</button>` : ""}` : "";
+        ${list.length > 4 ? `<button class="bs-more bs-pad" id="bs-allcasts">${st.allCasts ? "Show fewer" : `All ${list.length} webcasts`}</button>` : ""}${soonCasts(list)}` : "";
     }
 
     function drawGrid() {
@@ -390,7 +397,7 @@
     const nrm = (x) => String(x || "").toUpperCase().replace(/\s+/g, "").replace(/FY(\d\d)(?!\d)/g, "FY20$1");
     const shortLabel = (l) => String(l || "").replace(/\s*(interim|annual|half-year|full-year)?\s*results$/i, "").trim() || l;
     const fmtT = (x) => { x = Math.max(0, Math.round(x || 0)); const h = Math.floor(x / 3600), m = Math.floor(x % 3600 / 60), q = String(x % 60).padStart(2, "0"); return h ? `${h}:${String(m).padStart(2, "0")}:${q}` : `${m}:${q}`; };
-    const castPi = (t) => WC[t] ? periodsOf(t).findIndex((p) => nrm(WC[t].label).startsWith(nrm(p.period))) : -1;
+    const castPi = (t) => WC[t] && WC[t].audio ? periodsOf(t).findIndex((p) => nrm(WC[t].label).startsWith(nrm(p.period))) : -1;
     const au = new Audio(); au.preload = "metadata";
     const cast = { t: null, paras: [], cur: -1, q: "", hit: 0, follow: true, userScroll: 0, speeds: [1, 1.25, 1.5, 2, 0.75],
       last() { try { return JSON.parse(localStorage.getItem("bs-cast") || "null"); } catch (e) { return null; } },
@@ -418,7 +425,7 @@
         <p class="bs-pub">Automatic transcript of ${esc(c.short)}'s ${esc(w.label)} webcast. Names and figures can be misheard; check the results documents.</p>`, c.logo_bg || "#3a1414");
       $("#bs-sheet").classList.add("bs-castsheet");
       history.replaceState(null, "", `#${t}/listen`);
-      if (!cast.paras.length) { try { const d = await fetch(`data/webcasts/${t}.json`).then((r) => r.json()); if (cast.t === t) { cast.paras = d.paras || []; cast.speakers = d.speakers || []; } } catch (e) { cast.paras = []; } }
+      if (!cast.paras.length && w.paras) { try { const d = await fetch(`data/webcasts/${t}.json`).then((r) => r.json()); if (cast.t === t) { cast.paras = d.paras || []; cast.speakers = d.speakers || []; } } catch (e) { cast.paras = []; } }
       renderTx(); drawDock();
       if (au.currentTime > 0) { cast.cur = -1; paintCast(true); }
     }
@@ -440,7 +447,7 @@
     }
     function renderTx() {
       const box = $("#bs-txl"); if (!box) return;
-      if (!cast.paras.length) { box.innerHTML = '<p class="bs-dim">The transcript could not be loaded.</p>'; return; }
+      if (!cast.paras.length) { box.innerHTML = (WC[cast.t] || {}).paras === 0 ? '<p class="bs-dim">Transcript coming soon. You can listen to the call now.</p>' : '<p class="bs-dim">The transcript could not be loaded.</p>'; return; }
       cast.cur = au.currentTime > 0 ? paraAt(au.currentTime) : -1;
       const qk = qaPara(); box.innerHTML = cast.paras.map((p, k) => `${k === qk ? '<div class="bs-qamark" id="bs-qamark">Q&amp;A begins</div>' : ""}<article class="bs-txc${k === cast.cur ? " on" : ""}" data-k="${k}">${cardHead(k)}<p>${cardBody(k)}</p></article>`).join("");
       findCount();

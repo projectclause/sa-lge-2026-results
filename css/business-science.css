@@ -647,3 +647,5 @@ body.bs-docked .bs-castsheet > div { padding-bottom: 120px; }
 .bs-qa-tb { display: none; }
 @media (max-width: 700px) { .bs-castsheet .bs-ctabs .bs-qa { display: none; } .bs-castsheet .bs-qa-tb { display: inline-flex; height: 32px; padding: 0 11px; font-size: 13px; flex: none; } .bs-castsheet .bs-find { min-width: 0; flex: 1 1 auto; } }
 @media (max-width: 700px) { .bs-castsheet .bs-txbar { gap: 4px; } .bs-castsheet .bs-find input { width: 100%; min-width: 0; } }
+.bs-soon-casts { margin: 10px 16px 6px; min-height: 150px; }
+.bs-soon-casts .bs-casts { margin: 0; }
