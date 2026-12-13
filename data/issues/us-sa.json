@@ -96,6 +96,20 @@
  ],
  "reports": [
   {
+   "id": "u84",
+   "d": "2026-12-13",
+   "t": "2026-12-13T09:20:06Z",
+   "scope": "South Africa",
+   "src": "Central News South Africa",
+   "logo": null,
+   "h": "Moses Kau Warns Roelf Meyer’s US Proposal Could Have Compromised South Africa’s Sovereignty",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOEUxajN2cHVhd3lMbW5Nb256NnhmYmtOeEZwdWcwRjc4bVhiYXVrTWlTbkp3NHZUb3RlRVRFQ2h5R2taSVRLbk9sY2FpMVZTMDNUVVp6WF9WNjUyUk9yWmVqSTFlMVR3WG5abms5WUxVNWkzdmNqTmNvTHFMdENPbjU4YWtTWWN0cHNzY2JEVEpJZ1dMeC1FMm9RNkUxYk53N2FNN0FjLWttWDY0WFVZb2JLYVhBdUE?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
    "id": "u83",
    "d": "2026-12-12",
    "t": "2026-12-12T07:54:42Z",
@@ -1193,6 +1207,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u84",
     "u83",
     "u80",
     "u79",
