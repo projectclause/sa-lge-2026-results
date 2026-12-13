@@ -81,7 +81,7 @@
     let i = 0, timer = null, paused = false;
     const html = (c) => `
       <a class="nt-card" href="${c.href}" data-k="${c.k}">
-        ${c.p ? `<img class="nt-ph" src="${c.p.img}" alt="">` : `<img class="nt-ph nt-ph-ic" src="assets/news-tracker-icon.svg" alt="">`}
+        ${c.p ? `<img loading="lazy" decoding="async" class="nt-ph" src="${(window.thumb || String)(c.p.img || "")}" alt="">` : `<img loading="lazy" decoding="async" class="nt-ph nt-ph-ic" src="assets/news-tracker-icon.svg" alt="">`}
         <span class="nt-t">
           <span class="nt-top"><b>${esc(c.e.cat || "Coalitions")}</b><span>${esc(c.e.place || "")}</span><time>${day(c.upd)}</time></span>
           <span class="nt-h">${esc(c.e.h)}</span>

@@ -44,7 +44,7 @@
   // party logos for the ward candidate list (codes and names as they appear in the ward data)
   const PLOGO = { ANC: "anc", DA: "da", MK: "mk", EFF: "eff", ASA: "asa", IFP: "ifp", FFP: "ffp", SACP: "sacp", PA: "pa", UDM: "udm", ATM: "atm", ACDP: "acdp", PAC: "pac", AJ: "aj", ALJAMA: "aj", RISE: "rise", GOOD: "good", AIC: "aic", NFP: "nfp", BOSA: "bosa", UAT: "uat", APC: "apc", "National Coloured Congress": "ncc", "Afrika Mayibuye Movement": "amm", "United Africans Transformation": "uat", "African People's Convention": "apc", "Pan Africanist Congress Of Azania": "pac", "African Independent Congress": "aic", "National Freedom Party": "nfp" };
   const plogo = (id) => PLOGO[id]
-    ? `<img class="dm-sel-logo" src="assets/logos-sm/${PLOGO[id]}.png" alt="">`
+    ? `<img loading="lazy" decoding="async" class="dm-sel-logo" src="assets/logos-sm/${PLOGO[id]}.png" alt="">`
     : `<em class="dm-sel-badge" style="background:${id === "IND" ? "#5f6b73" : col(id)}">${id === "IND" ? "IND" : String(id).split(/\s+/).filter((w) => !/^(of|the|for|and)$/i.test(w)).map((w) => w[0]).join("").toUpperCase().slice(0, 4)}</em>`;
   // 2024 provincial-legislature ballot, leading parties
   const P24 = { GP: { ANC: 34.76, DA: 27.44, EFF: 13.18, MK: 10.11 }, WC: { DA: 55.3, ANC: 19.55, PA: 7.76, EFF: 5.63 }, KZN: { MK: 45.35, IFP: 18.07, ANC: 16.99, DA: 13.36 }, EC: { ANC: 62.16, DA: 14.97, EFF: 8.22 }, FS: { ANC: 51.87, DA: 21.69, EFF: 12.58 }, LP: { ANC: 73.3, EFF: 13.15, DA: 6.48 }, MP: { ANC: 51.32, MK: 17.09, EFF: 12.71, DA: 9.4 }, NW: { ANC: 57.73, EFF: 13.46, DA: 11.84 }, NC: { ANC: 49.34, DA: 21.44, EFF: 13.15 } };
@@ -289,7 +289,7 @@ root.querySelector(".dm-cands").innerHTML = cands.map((c) => {
   const party = c.logo || !c.img;
   const img = party ? (plogoSrc(c.id) || c.img) : c.img;
   const inner = img ? `<img src="${img}" alt="" loading="lazy">` : `<em>${String(pn(c.id)).split(/\s+/).map((w) => w[0]).join("").slice(0, 3)}</em>`;
-  const badge = !party && plogoSrc(c.id) ? `<img class="dm-cand-lg" src="${plogoSrc(c.id)}" alt="">` : "";
+  const badge = !party && plogoSrc(c.id) ? `<img loading="lazy" decoding="async" class="dm-cand-lg" src="${plogoSrc(c.id)}" alt="">` : "";
   const name = party ? pn(c.id) : String(c.n).split(" ").slice(-1)[0];
   return `<div class="dm-cand"><span class="dm-phw"><span class="dm-ph${party ? " logo" : ""}" style="--pc:${col(c.id)}">${inner}</span>${badge}</span><span class="dm-cand-t"><span class="dm-cand-n">${name}${c.v === mx && mx > 0 ? ' <b aria-label="Leading">✓</b>' : ""}</span><b class="dm-cand-p">${c.v.toFixed(lvl === "metro" ? 1 : 0)}%</b>${party ? "" : `<span class="dm-cand-party">${pn(c.id)}</span>`}</span></div>`;
 }).join("");

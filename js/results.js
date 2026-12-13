@@ -18,7 +18,7 @@ window.INITIALS = (id) => String(id).split(/\s+/).filter((w) => !/^(of|the|for|a
   const norm = (p) => ({ MKP: "MK", ActionSA: "ASA", "VF PLUS": "FFP" }[p] || p);
   const full = (id) => FULL[id] || id;
   const fmt = (v) => Math.round(v).toLocaleString("en-ZA").replace(/[,   ]/g, " ");
-  const logo = (id) => LOGO[id] ? `<span class="rs-logo"><img src="assets/logos-sm/${LOGO[id]}.png" alt=""></span>` : `<span class="rs-logo rs-logo-t" style="color:${col(id)}">${id.slice(0, 3)}</span>`;
+  const logo = (id) => LOGO[id] ? `<span class="rs-logo"><img loading="lazy" decoding="async" src="assets/logos-sm/${LOGO[id]}.png" alt=""></span>` : `<span class="rs-logo rs-logo-t" style="color:${col(id)}">${id.slice(0, 3)}</span>`;
 
   // National vote, IEC final (ward + PR ballots combined), with party leaders and change from 2021
   const NAT = [["ANC", 30.75, 9162166], ["DA", 24.65, 7345090], ["MK", 9.77, 2910737], ["EFF", 6.22, 1852891], ["ASA", 5.67, 1688874], ["IFP", 4.69, 1397566]];
@@ -92,7 +92,7 @@ window.INITIALS = (id) => String(id).split(/\s+/).filter((w) => !/^(of|the|for|a
   const SHORTN = { ASA: "ActionSA", FFP: "VF Plus", MK: "MK", ALJAMA: "Al Jama-ah", AJ: "Al Jama-ah", RISE: "Rise Mzansi", IND: "Independents" };
   const sname = (id) => SHORTN[id] || window.PRETTY(id);
   const LOGOX = Object.assign({ ATM: "atm", ACDP: "acdp", PAC: "pac", AJ: "aj", ALJAMA: "aj", RISE: "rise", GOOD: "good", AIC: "aic", NFP: "nfp", BOSA: "bosa", "NATIONAL COLOURED CONGRESS": "ncc", "National Coloured Congress": "ncc" }, LOGO);
-  const clogo = (id) => LOGOX[id] ? `<span class="rs-logo"><img src="assets/logos-sm/${LOGOX[id]}.png" alt=""></span>` : `<span class="rs-logo rs-logo-t" style="color:${col(id)}">${id.length > 5 ? window.INITIALS(id) : id}</span>`;
+  const clogo = (id) => LOGOX[id] ? `<span class="rs-logo"><img loading="lazy" decoding="async" src="assets/logos-sm/${LOGOX[id]}.png" alt=""></span>` : `<span class="rs-logo rs-logo-t" style="color:${col(id)}">${id.length > 5 ? window.INITIALS(id) : id}</span>`;
   const PERSON = '<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="17" r="7.5" fill="#c9ccd1"/><path d="M8 40c1.5-8 7-12 14-12s12.5 4 14 12" fill="#c9ccd1"/></svg>';
   const crow = ({ id, name, sub, img, pct, votes, seats, nophoto }) => `
     <div class="cr-row${nophoto ? " cr-nophoto" : ""}">
@@ -298,7 +298,7 @@ function buildByMuni() {
     const list = (za ? all.filter((x) => METROS.includes(x.P.id)) : all).sort((a, b) => b.I.total - a.I.total);
     const maj = all.filter(won).length;
     return `<details class="bm-prov">
-      <summary><img class="bm-arms" src="assets/arms/${code.toLowerCase()}.png" alt=""><span class="bm-pn">${name}</span><span class="bm-meta">${all.length} councils · ${maj} won outright${za ? " · metros below" : ""}</span><i class="bm-pm" aria-hidden="true"></i></summary>
+      <summary><img loading="lazy" decoding="async" class="bm-arms" src="assets/arms/${code.toLowerCase()}.png" alt=""><span class="bm-pn">${name}</span><span class="bm-meta">${all.length} councils · ${maj} won outright${za ? " · metros below" : ""}</span><i class="bm-pm" aria-hidden="true"></i></summary>
       <div class="bm-rows">${list.map(({ P, I }) => `<button type="button" class="bm-row" data-code="${P.id}">
         ${logo(I.id)}<span class="bm-name"><b>${P.name}</b><span>${I.txt}</span></span><span class="bm-seats">${I.seats} of ${I.total}</span></button>`).join("")}</div>
     </details>`;
@@ -336,7 +336,7 @@ function buildByMuni() {
   };
   const colour = (id) => (id === "OTH" ? "#e1e4ec" : col(id));
   const badge = (id) => LOGOF[id]
-    ? `<img class="rf-logo" src="assets/logos-sm/${LOGOF[id]}.png" alt="">`
+    ? `<img loading="lazy" decoding="async" class="rf-logo" src="assets/logos-sm/${LOGOF[id]}.png" alt="">`
     : `<span class="rf-badge" style="background:${colour(id)}">${esc(id.length > 5 ? window.INITIALS(id) : id)}</span>`;
 
   // national figures (IEC final, national PR vote)

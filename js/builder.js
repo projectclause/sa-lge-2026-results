@@ -62,7 +62,7 @@
       $(".bc-fill").innerHTML = inC.map(([p, n]) => `<span style="width:${(n / N * 100).toFixed(2)}%;background:${col(p)}" title="${esc(label(p))}: ${n}"></span>`).join("");
       $(".bc-line").style.left = (need / N * 100).toFixed(2) + "%";
       $(".bc-count").innerHTML = `<b>${have}</b> of ${N} seats · <b>${need}</b> needed for a majority${ok ? ` · <span class="bc-ok">Majority</span>` : have ? ` · <span class="bc-short">${need - have} short</span>` : ""}`;
-      $(".bc-parties").innerHTML = ss.map(([p, n]) => `<button type="button" class="bc-p" data-p="${esc(p)}" aria-pressed="${picked.has(p)}" style="--pc:${col(p)}">${LOGO[p] ? `<img src="assets/logos-sm/${LOGO[p]}.png" alt="">` : `<i class="bc-dot"></i>`}<span>${esc(label(p))}</span><b>${n}</b></button>`).join("");
+      $(".bc-parties").innerHTML = ss.map(([p, n]) => `<button type="button" class="bc-p" data-p="${esc(p)}" aria-pressed="${picked.has(p)}" style="--pc:${col(p)}">${LOGO[p] ? `<img loading="lazy" decoding="async" src="assets/logos-sm/${LOGO[p]}.png" alt="">` : `<i class="bc-dot"></i>`}<span>${esc(label(p))}</span><b>${n}</b></button>`).join("");
       // the mayor: the chosen partner's candidate, else the biggest party in the coalition
       const C = CANDS[code] || [], cand = (p) => C.find((c) => c[1] === p && !/^(Not named|No mayoral candidate)$/.test(c[0]));
       if (mayorP && !picked.has(mayorP)) mayorP = null;
@@ -71,7 +71,7 @@
       const others = inC.map(([p]) => p).filter((p) => p !== lead && cand(p));
       $(".bc-result").innerHTML = !inC.length ? `<p class="bc-hint">Tap parties below to add them to your coalition.</p>`
         : `<div class="bc-mayor${ok ? " ok" : ""}">
-            ${m ? `<img src="${esc(m[2])}" alt="">` : `<i class="bc-av" style="background:${col(lead)}"></i>`}
+            ${m ? `<img loading="lazy" decoding="async" src="${esc(m[2])}" alt="">` : `<i class="bc-av" style="background:${col(lead)}"></i>`}
             <div><p class="bc-mk">${ok ? "Your coalition would elect" : "Your coalition’s candidate, if it reaches a majority"}</p>
               <p class="bc-mn">${m ? esc(m[0]) : `No candidate named`} <span>${esc(label(lead))}</span></p>
               <p class="bc-ms">${esc(inC.map(([p]) => label(p)).join(" + "))} · ${have} seats</p>
