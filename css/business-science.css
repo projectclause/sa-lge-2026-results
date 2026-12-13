@@ -432,7 +432,7 @@ body.bs-page *:not(.brand):not(.brand *), body.bs-page input, body.bs-page butto
 .trk-co { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 @media (max-width: 700px) {
   .bs-trk { margin: 14px 0 22px; }
-  .trk-card { background: #12202f; border-color: #22364a; }
+  .trk-card { background: #12202f; border-color: #22364a; margin: 0 16px; } /* same side spacing as the home page cards */
   .trk-ring > img, .trk-ring > .bs-logo { border-color: #12202f; }
   .trk-pick, .trk-all, .trk-foot { border-color: #22364a; }
   .trk-chead b { font-size: 13px; letter-spacing: .03em; }
