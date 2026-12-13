@@ -56,20 +56,10 @@
  "do_not_request": {
   "Maswanganyi": "Patrick Maswanganyi — already have (assets/sports/players/maswanganyi.jpg)",
   "Ndlozi": "Siyabonga Ndlozi — already have, Pirates kit (assets/sports/players/ndlozi.jpg); now at Sekhukhune",
-  "Denis Onyango": "Photo already sent but in a Pirates shirt (wrong club) — unused; needs a Sundowns-kit photo"
+  "Denis Onyango": "Photo already sent but in a Pirates shirt (wrong club) — unused; needs a Sundowns-kit photo",
+  "Mpho Phadime": "Same player as Mpho Padime (club spelling) — already have (assets/sports/players/padime.jpg)"
  },
  "still_need_photo": [
-  {
-   "name": "Mpho Phadime",
-   "teams": [
-    "Orlando Pirates"
-   ],
-   "tournaments": [
-    "MTN 8 2026"
-   ],
-   "photo": null,
-   "profile": null
-  },
   {
    "name": "Marcelo Allende",
    "teams": [
