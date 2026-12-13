@@ -9,6 +9,34 @@
   },
   "reports": [
     {
+      "id": "p162",
+      "d": "2026-12-11",
+      "t": "2026-12-11T08:39:56Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Ramaphosa Reflects on South Africa’s Constitutional Journey at 30th Anniversary Commemoration",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVNibVd2N0hXWW9jWUhBVjJMaDhtUXYwU2ZWRC1qR0ZIMXp2NXJYLWI4d1dUZWV2VmR2aUV6VC1VXzc5SUhzaUdtYWxBUzBPYjI5ejUwYkxTdVJnVGFuZk5rVkRybC1Eb0hSSG9SbEFCMEFkbWQ2MTRyNmJFNEJWaDgzRkFlajFwMnI3RzV3WHFEQThRY1lLdHFWSVhCVEU0NmhqaGtCWXpCTU8takhnaGRkTnhqM2l1eXhn?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p161",
+      "d": "2026-12-12",
+      "t": "2026-12-12T10:51:10Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "Ramaphosa pitches SA as Africa’s AI hub in talks with OpenAI’s Sam Altman",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQek1KSXhzMEhyZWJYSVpJU2FjckVXT3hDSndqSjA3NWJPZ1paOW9uVlBlek9feEE0MVliZ0VLVi10bG14Z3J0akxlTzh0aDJxY3dING4tc1JuVXFQdGpMc2tkQkJUSmtnclM4UlhodGNIZ2Nwekt2X0p5M3Vkb012N19FS0dZbEhQN1hKOUs3OTVMNl9DWUlsY2hDNkVEVHhYSTMwOVJlRGNhdlJtZVNPT2JrM3BNNm8zS0plUXBn?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p160",
       "d": "2026-12-10",
       "t": "2026-12-10T03:00:00Z",
@@ -2123,14 +2151,15 @@
       "id": "openai-talks",
       "cat": "Economy",
       "h": "Ramaphosa meets OpenAI’s Sam Altman on AI co-operation for South Africa",
-      "dek": "President Cyril Ramaphosa has met OpenAI chief executive Sam Altman to explore artificial intelligence co-operation in South Africa, The Presidency, IOL, EWN and The Citizen report. SABC News reports the meeting followed his Silicon Valley visit.",
+      "dek": "President Cyril Ramaphosa has met OpenAI chief executive Sam Altman to explore artificial intelligence co-operation in South Africa, The Presidency, IOL, EWN and The Citizen report. News24 reports he pitched South Africa as Africa’s AI hub, and SABC News reports the meeting followed his Silicon Valley visit.",
       "brief": [
-        "Ramaphosa met OpenAI chief executive Sam Altman to explore AI co-operation, The Presidency, IOL and EWN report.",
-        "The Citizen reports the meeting comes as South Africa targets leadership in AI.",
-        "SABC News reports the meeting followed the President’s Silicon Valley visit."
+        "Ramaphosa met OpenAI chief executive Sam Altman to discuss artificial intelligence co-operation, The Presidency, IOL, EWN and The Citizen report.",
+        "News24 reports Ramaphosa pitched South Africa as Africa’s AI hub in the talks.",
+        "SABC News reports the meeting followed his visit to Silicon Valley."
       ],
       "auto": true,
       "r": [
+        "p161",
         "p156",
         "p154",
         "p153",
@@ -2192,6 +2221,7 @@
       ],
       "auto": true,
       "r": [
+        "p162",
         "p149",
         "p145",
         "p144",
