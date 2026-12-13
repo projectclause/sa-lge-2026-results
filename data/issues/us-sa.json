@@ -96,6 +96,33 @@
  ],
  "reports": [
   {
+   "id": "u89",
+   "d": "2026-12-13",
+   "t": "2026-12-13T19:00:51Z",
+   "scope": "South Africa",
+   "src": "Johannesburg Sunday World",
+   "logo": "sundayworld",
+   "h": "SA’s G20 Miami snub a wake-up call on economic vulnerability",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa2xseVA0RUpiNVdPTDBmdDZkcjdMT1JLamowaWVQMlEtcnZLUEw4cVotMUlSQ1pLdDdBZWVvc3hfY0pqN3hGRDNSeXJ6a2FkVlVkYU4xYmhOTjVTT3NBY0k1S1p3dzd3UW1BQnB1WV94UlZ3ZkIwVHlBSGtIWEdpZTJWaW1sbHNpQ3NLRERhUXRoWmVaZE1jVUFCYw?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u88",
+   "d": "2026-12-13",
+   "t": "2026-12-13T19:09:06Z",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "logo": "briefly",
+   "h": "Lamola addresses controversy over ambassador's reported US trade proposal",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON0tHZlU1THp2MUlkSlBOQ1g5T1hscjVIc0FEMUdWVWtUTUY5WDViLVAxeFdqdVdGMklaVEtVaVp3cUxlWGUyanc3WE8tZGJMQmxiYzNRQUFQV2hKcHRITldDcXJyUXNGQVlOWndSRkxtTGZRYS1aRWptY2VEcEYxNmw4dlNJV0NYQTkzbjNDaThLQWllY0pFMzBJZEIxeV85dUww?oc=5",
+   "who": [
+    "lamola",
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
    "id": "u87",
    "d": "2026-12-13",
    "t": "2026-12-13T12:42:56Z",
@@ -1249,6 +1276,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u88",
     "u87",
     "u86",
     "u85",
@@ -1315,6 +1343,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u89",
     "u82",
     "u81",
     "u55",
