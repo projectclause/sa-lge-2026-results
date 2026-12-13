@@ -96,6 +96,34 @@
  ],
  "reports": [
   {
+   "id": "u86",
+   "d": "2026-12-13",
+   "t": "2026-12-13T10:00:00Z",
+   "scope": "South Africa",
+   "src": "Wisevoter",
+   "logo": "wisevoter",
+   "h": "South Africa's Ambassador-Designate Faces Parliamentary Questions Over Minerals and Energy Letter to US",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFI1eXBkaHlSQ1ZyRDdxQ09vYVI4dHZsQnhCNXVrbVpUQTd4MTc3dzZBWGMtUDFJemk3SjZaNFlrTThxelJGYzdkNlNtOGtkNTJZOUJteEhKZjY0ZF8xd0d3anpXTWVqZVRhRU5jQlVMZVpTeXlUTVc0TTZwVEFjRk9QMW9walRVOVNIXzl3?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u85",
+   "d": "2026-12-13",
+   "t": "2026-12-13T10:57:36Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "ANC warns ambassadors to stick to mandates amid row over Roelf Meyer's reported US minerals offer",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRzBzMnZBNWNpd2VpaDBjWHFzRHJUMlZvUWdhMDlrRGprMzNnMTlDQURyd3pUcW5vQWdFVlMyRk80RkdXRHhkbFdPQ0lmdXJZcHhXbEJqN2FVRWVVU3B5aUFRSC1RSzRpTE1oc0x5aUZXd3R6ZWpXQktqRnlaTzQ3SjV5YTJId2d6ZjhvWWxHOXBURVk2QVU1bFhUZDY5UDBqWE90MDJiLXA3RW1uVUFTUHpwM1Y5UlkybGJBQVFUb2F6Q3R6Slg5Wg?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
    "id": "u84",
    "d": "2026-12-13",
    "t": "2026-12-13T09:20:06Z",
@@ -1207,6 +1235,8 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u86",
+    "u85",
     "u84",
     "u83",
     "u80",

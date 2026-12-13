@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p168",
+      "d": "2026-12-11",
+      "t": "2026-12-11T03:00:00Z",
+      "scope": "South Africa",
+      "src": "Sowetan",
+      "logo": "sowetan",
+      "h": "Ramaphosa urges unity to fulfil Constitution’s promise",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFpmVjRRcnk0aEh6WkNaUWhab2JKbHptT0tDLVNvZmxUd1VOODl4MHpMS3hfZTFSRXZTSWp2SWVRVE5oWW45M1Y5ZTFnTzhrMVdJV3ZfdU1saThtYUgzY0lVdTJFOUhKWWkxS0RQQXhncFNMTnhLSkw4aG1QS1BseEkwdlNVWEJ3QUd5dUxvR1J0cmtZd0djWWFXeDE?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p167",
       "d": "2026-12-10",
       "t": "2026-12-10T09:12:24Z",
@@ -2311,14 +2325,15 @@
       "id": "constitution-30",
       "cat": "Government",
       "h": "Ramaphosa leads the Constitution’s 30th anniversary and honours its writers",
-      "dek": "President Cyril Ramaphosa has lit the Flame of Democracy, led a ceremonial signing of the Bill of Rights and hailed 30 years of the Constitution, IOL, Central News South Africa and SABC News report. The Presidency has published his address at the commemoration at Constitution Hill in Johannesburg.",
+      "dek": "President Cyril Ramaphosa has lit the Flame of Democracy, led a ceremonial signing of the Bill of Rights and hailed 30 years of the Constitution, IOL, Central News South Africa and SABC News report. Sowetan reports he urged unity to fulfil the Constitution’s promise.",
       "brief": [
         "Ramaphosa lit the Flame of Democracy and led a ceremonial signing of the Bill of Rights, IOL, Central News South Africa and SABC News report.",
-        "He hailed 30 years of the Constitution and honoured its writers.",
-        "The Presidency has published his address at the commemoration of the 30th anniversary of the Constitution’s signing, held at Constitution Hill, Johannesburg."
+        "The Presidency has published his address at the commemoration at Constitution Hill in Johannesburg.",
+        "Sowetan reports Ramaphosa urged unity to fulfil the Constitution’s promise."
       ],
       "auto": true,
       "r": [
+        "p168",
         "p163",
         "p162",
         "p149",

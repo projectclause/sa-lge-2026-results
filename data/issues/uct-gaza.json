@@ -182,6 +182,7 @@
     "Daily Maverick reports the majority described Israel’s actions in Gaza as “brutal and genocidal”, and that the sharp dissent makes an appeal likely"
    ],
    "r": [
+    "u21",
     "u20",
     "u19",
     "u14",
@@ -242,6 +243,20 @@
   }
  ],
  "reports": [
+  {
+   "id": "u21",
+   "d": "2026-12-10",
+   "t": "2026-12-10T12:54:24Z",
+   "scope": "South Africa",
+   "src": "Politicsweb",
+   "logo": null,
+   "h": "UCT notes court ruling on Gaza resolutions - Norman Arendse",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTNhSzdNV0xQQW9CT2ZlVV8yYVhPemdHU2hpNElsT0x0V1RxUTJnM3pEMFY3V254c3JMRkZpZTU1MUdySUZsMnU5NkN2OF8zNzFvUHNiRFFCUDI2MHM0TDU1QmJBeENvTmZWMXZRMkRvZnVRa1Z6WmxYWkVBTHEzQ3ZSUV9mQ1RCQURLNGdRTGdDZGRjeUUw?oc=5",
+   "who": [
+    "arendse"
+   ],
+   "auto": true
+  },
   {
    "id": "u20",
    "d": "2026-12-11",
@@ -515,5 +530,5 @@
    ]
   }
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }
