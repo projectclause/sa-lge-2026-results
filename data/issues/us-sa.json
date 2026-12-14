@@ -1,6 +1,6 @@
 {
  "note": "US–SA Relations (preview): reporting on relations between the United States and South Africa. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "page": {
   "key": "us-sa",
   "title": "US–SA Relations",
@@ -95,6 +95,34 @@
   }
  ],
  "reports": [
+  {
+   "id": "u91",
+   "d": "2026-12-13",
+   "t": "2026-12-13T13:56:17Z",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "Trump says ‘no regrets’ over SA’s exclusion from Miami G20 Summit",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFo5VnJ1UnlKWDNyNUtNSDJWam80Z3dfZzVOWGlGQWoyQi1oLXJuLXBncGRRNTQ3MGFyTlo2MExteFRSejZMVEE3SWxXcmQ2UFE2LUV4Z2NQYXJIZHdBeWhNLUJZNkZMUzJkOFQ3MWN1U3JwRUJ4TnY2SkxxS09mamcxT01rM09mY1BVMDQyaE5CV0tZMnRkV2lmS3M0QQ?oc=5",
+   "who": [
+    "trump"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u90",
+   "d": "2026-12-14",
+   "t": "2026-12-14T05:20:38Z",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "logo": "briefly",
+   "h": "\"A much bigger territory\": Trump excludes South Africa from G20",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZaVHo2dGgyV3I1OXNYcFM0N0hVSjVNeWZUOVByTXlnZkN3X3VyREgteDNPMnA1QnZlNXJtQjYtTVhGMTdQYXBRTHNJNWJTWjJSOFdoOU5aS1Q3Z3VpOHFqWVY2VUQ5ZE82Q054SXBuMmlxSE1aY0xJR3RrQmlFWDVUWVJsNlFjZ3pVdm1nVlBhOHRnV0ljbHNB?oc=5",
+   "who": [
+    "trump"
+   ],
+   "auto": true
+  },
   {
    "id": "u89",
    "d": "2026-12-13",
@@ -1343,6 +1371,8 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u91",
+    "u90",
     "u89",
     "u82",
     "u81",

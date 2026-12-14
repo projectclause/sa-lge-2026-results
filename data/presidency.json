@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p174",
+      "d": "2026-12-14",
+      "t": "2026-12-14T04:11:28Z",
+      "scope": "South Africa",
+      "src": "Politicsweb",
+      "logo": null,
+      "h": "Full might of the law must be brought to bear on Ramaphosa’s nephew - MK Party",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnZnaDF5ZFVaYmcwSGVsWEpSWmFaX3pjU2FNX2lSaE5DUVdES2tGczJNUTh0eldzdmszMy0xd05JOWdtT3lGYlVUVzFwdVhsR0N1Yk5NeUZVR3FqcXRBSlo2ZElhZjBGS3NrcVNJSXpkTU1yeEpObWhDUUg2Mk5Tci1iWnhpRHJRZjltaDRWSjdmVTd6elhVOWJBcDVaQTlrVGxRaFk0TDhxMUZJanBB?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p173",
       "d": "2026-12-11",
       "t": "2026-12-11T13:05:51Z",
@@ -2287,6 +2301,19 @@
     }
   ],
   "stories": [
+    {
+      "id": "ramaphosa-nephew",
+      "cat": "Presidency",
+      "h": "MK Party wants the full might of the law brought against Ramaphosa’s nephew",
+      "dek": "The MK Party has called for the full might of the law to be brought to bear on President Cyril Ramaphosa’s nephew, Politicsweb reports.",
+      "brief": [
+        "The MK Party says the full might of the law must be brought to bear on President Cyril Ramaphosa’s nephew, Politicsweb reports."
+      ],
+      "auto": true,
+      "r": [
+        "p174"
+      ]
+    },
     {
       "id": "ramaphosa-madlanga",
       "cat": "Presidency",
