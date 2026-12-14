@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p173",
+      "d": "2026-12-11",
+      "t": "2026-12-11T13:05:51Z",
+      "scope": "South Africa",
+      "src": "Sunday Tribune",
+      "logo": null,
+      "h": "Ntshavheni tells Madlanga Commission of allegations linking politicians to criminal underworld",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS2g0QmdoRW9OV01ZeTJqaGxzb1V4cHBESWxxRFJoV2xobVkwdnVTQWFzNTIxZ2xHbTJ0WmQxeHMtWmUydDgwN1RRMC1zRDVTVVdoTjVrLWpibFZfNWpmTW1Ka213Y3g3cVE3WmQ3MFM5elMxbTlpUDJWTkdUT2RQNkVnUzNlMHJ4QXhycFVvcUxEQkg3T0c4VUVnSEg1b3hnWXhmNmNYV2NuUnZyZ3lIRHBhUFJ0cmNvMHVhQlpuRHNhYzVwN2I3YTh0MFN3bGFRdmFUU0tR?oc=5",
+      "who": [
+        "ntshavheni"
+      ],
+      "auto": true
+    },
+    {
       "id": "p172",
       "d": "2026-12-13",
       "t": "2026-12-13T02:00:00Z",
@@ -2367,13 +2381,15 @@
     {
       "id": "ntshavheni-madlanga",
       "cat": "Cabinet",
-      "h": "Ntshavheni appears before the Madlanga Commission",
-      "dek": "The Minister in the Presidency, Khumbudzo Ntshavheni, has appeared before the Madlanga Commission, IOL reports.",
+      "h": "Ntshavheni tells the Madlanga Commission of allegations linking politicians to the criminal underworld",
+      "dek": "The Minister in the Presidency, Khumbudzo Ntshavheni, has appeared before the Madlanga Commission, IOL reports, and the Sunday Tribune reports she told it of allegations linking politicians to the criminal underworld.",
       "brief": [
-        "IOL published video of Ntshavheni appearing before the Madlanga Commission."
+        "Khumbudzo Ntshavheni, the Minister in the Presidency, has appeared before the Madlanga Commission, IOL reports.",
+        "She told the commission of allegations linking politicians to the criminal underworld, the Sunday Tribune reports."
       ],
       "auto": true,
       "r": [
+        "p173",
         "p147"
       ]
     },
