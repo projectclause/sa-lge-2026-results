@@ -5429,6 +5429,50 @@
      "img": "assets/business-science/people/gln-mar-a-margarita-zuleta.webp"
     }
    ]
+  },
+  "NED": {
+   "company": "Nedbank",
+   "source": "https://group.nedbank.co.za/home/leadership.html",
+   "source_checked": "2026-12-14",
+   "note": "People and roles checked on the company's own pages",
+   "people": [
+    {
+     "name": "Jason Quinn",
+     "role": "Chief Executive: Nedbank Group",
+     "detail": "Executive director · Chief Executive since May 2024",
+     "group": "exec",
+     "short": "CEO",
+     "sur": "Quinn",
+     "img": "assets/business-science/people/ned-jason-quinn.webp"
+    },
+    {
+     "name": "Mike Davis",
+     "role": "Chief Financial Officer: Nedbank Group",
+     "detail": "Executive director · CFO since 1 October 2020",
+     "group": "exec",
+     "short": "CFO",
+     "sur": "Davis",
+     "img": "assets/business-science/people/ned-mike-davis.webp"
+    },
+    {
+     "name": "Daniel Mminele",
+     "role": "Chairperson, Nedbank Group Board",
+     "detail": "Independent non-executive director",
+     "group": "board",
+     "short": "Chair",
+     "sur": "Mminele",
+     "img": "assets/business-science/people/ned-daniel-mminele.webp"
+    },
+    {
+     "name": "Mfundo Nkuhlu",
+     "role": "Chief Operating Officer: Nedbank Group",
+     "detail": "Executive director · COO since 1 January 2015 · retiring at the end of 2026",
+     "group": "exec",
+     "short": "COO",
+     "sur": "Nkuhlu",
+     "img": "assets/business-science/people/ned-mfundo-nkuhlu.webp"
+    }
+   ]
   }
  }
 }
