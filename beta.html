@@ -404,7 +404,7 @@
     .hl-num b { font: 500 19px/1 "DM Sans", sans-serif; } .hl-num small { font-size: 11px; margin-left: 3px; }
     .hl-num em { display: block; font-style: normal; font-size: 10.5px; color: #777; margin-top: 3px; }
     .hl-trending { background: #c9f078; color: #20380a; } .hl-emerging { background: #fbd56b; color: #5e3f00; }
-    .hl-developing { background: #e4e4e4; color: #555; } .hl-cooling { background: #eeeae0; color: #7a6a45; }
+    .hl-developing { background: #1F51FF; color: #fff; } .hl-cooling { background: #eeeae0; color: #7a6a45; }
     @media (max-width: 1239px) { .side-top { display: none; } }
     /* phones: the same list sits under the first story card, numbered, each number in its story's label colour */
     .hl-ph { display: none; }
@@ -416,6 +416,7 @@
         font: 600 10.5px/1 "DM Sans", sans-serif; font-variant-numeric: tabular-nums; background: #ececec; color: #555; }
       .hl-ph .hl-row:has(.hl-pill.hl-emerging)::before { background: #fbd56b; color: #5e3f00; }
       .hl-ph .hl-row:has(.hl-pill.hl-trending)::before { background: #c9f078; color: #20380a; }
+      .hl-ph .hl-row:has(.hl-pill.hl-developing)::before { background: #1F51FF; color: #fff; }
     }
     /* desktop: 28px of space between the Metros strip and the columns below it */
     @media (min-width: 701px) { main.wrap { padding-top: 28px; } }
@@ -533,6 +534,7 @@
     html.dark .hl-ph .hl-row::before { background:#2a3a4c; color:#c9d3df; }
     html.dark .hl-ph .hl-row:has(.hl-pill.hl-emerging)::before { background:#fbd56b; color:#5e3f00; }
     html.dark .hl-ph .hl-row:has(.hl-pill.hl-trending)::before { background:#c9f078; color:#20380a; }
+    html.dark .hl-ph .hl-row:has(.hl-pill.hl-developing)::before { background:#1F51FF; color:#fff; }
     /* light / navy toggle */
     .tg { position:relative; display:inline-flex; align-items:center; width:66px; height:34px; padding:3px; border-radius:999px; border:1px solid #d9d9d9; background:#f3f3f1; cursor:pointer; flex:none; margin-left:8px; }
     .tg i { position:absolute; top:3px; left:3px; width:26px; height:26px; border-radius:50%; background:#fff; box-shadow:0 1px 3px rgba(0,0,0,.18); transition:transform .25s ease; }
