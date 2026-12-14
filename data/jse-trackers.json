@@ -496,7 +496,7 @@
   },
   "CLS": {
    "company": "Clicks",
-   "source": "https://www.clicksgroup.co.za/executive-management/",
+   "source": "https://www.clicksgroup.co.za/board-of-directors/",
    "source_checked": "2026-12-12",
    "note": "Clicks Group executive management, as listed on clicksgroup.co.za and in the 2026 integrated report.",
    "people": [
@@ -513,6 +513,15 @@
      "detail": "Executive director · CFO since 2023",
      "group": "exec",
      "img": "assets/business-science/people/cls-gordon-traill.webp"
+    },
+    {
+     "name": "Mfundiso Njeke",
+     "role": "Independent Non-Executive Chairman",
+     "detail": "Board since 2020 · chairman since January 2025",
+     "group": "board",
+     "short": "Chair",
+     "sur": "Njeke",
+     "img": "assets/business-science/people/cls-mfundiso-njeke.webp"
     },
     {
      "name": "Bongiwe Ntuli",
@@ -548,6 +557,60 @@
      "detail": "Executive management · joined July 2026",
      "group": "exec",
      "img": "assets/business-science/people/cls-mahomed-shaik.webp"
+    },
+    {
+     "name": "Sango Ntsaluba",
+     "role": "Lead Independent Non-Executive Director",
+     "detail": "Board since 2021 · chairs the Remuneration Committee",
+     "group": "board",
+     "short": "Lead independent",
+     "sur": "Ntsaluba",
+     "img": "assets/business-science/people/cls-sango-ntsaluba.webp"
+    },
+    {
+     "name": "Christine Ramon",
+     "role": "Independent Non-Executive Director",
+     "detail": "Board since 2023 · chairs the Audit and Risk Committee",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Ramon",
+     "img": "assets/business-science/people/cls-christine-ramon.webp"
+    },
+    {
+     "name": "Nomgando Matyumza",
+     "role": "Independent Non-Executive Director",
+     "detail": "Board since 2022 · chairs the Social and Ethics Committee",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Matyumza",
+     "img": "assets/business-science/people/cls-nomgando-matyumza.webp"
+    },
+    {
+     "name": "Richard Inskip",
+     "role": "Independent Non-Executive Director",
+     "detail": "Board since 2023",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Inskip",
+     "img": "assets/business-science/people/cls-richard-inskip.webp"
+    },
+    {
+     "name": "Penny Moumakwa",
+     "role": "Independent Non-Executive Director",
+     "detail": "Board since 2021",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Moumakwa",
+     "img": "assets/business-science/people/cls-penny-moumakwa.webp"
+    },
+    {
+     "name": "Bertie van Sittert",
+     "role": "Independent Non-Executive Director",
+     "detail": "Board since February 2026",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Sittert",
+     "img": "assets/business-science/people/cls-bertie-van-sittert.webp"
     }
    ],
    "q": "\"Clicks Group\" OR \"Clicks pharmacy\" OR \"Clicks stores\" OR \"Clicks retailer\" OR \"Clicks store\" OR \"Clicks+\" OR \"Bertina Engelbrecht\" OR \"Clicks ARC\" OR \"Clicks buying\" OR \"Clicks Group Ltd\"",
@@ -4099,6 +4162,15 @@
      "short": "Technology",
      "sur": "Ramsamy",
      "img": "assets/business-science/people/omu-dhesen-ramsamy.webp"
+    },
+    {
+     "name": "Sizeka Magwentshu-Rensburg",
+     "role": "Lead Independent Director",
+     "detail": "",
+     "group": "board",
+     "short": "Lead independent",
+     "sur": "Magwentshu-Rensburg",
+     "img": "assets/business-science/people/omu-sizeka-magwentshu-rensburg.webp"
     },
     {
      "name": "John Lister",
