@@ -1,6 +1,6 @@
 {
  "note": "US–SA Relations (preview): reporting on relations between the United States and South Africa. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "page": {
   "key": "us-sa",
   "title": "US–SA Relations",
@@ -95,6 +95,18 @@
   }
  ],
  "reports": [
+  {
+   "id": "u111",
+   "d": "2026-12-14",
+   "t": "2026-12-14T18:52:04Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "South Africa's absence from G20 raises concerns over global trade influence",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmtqZmFkeXZQd01Hek1xQXN2TXJZeGhWS1kwaHJXQmUwaTZCOFBZdGRiMTVIbnl2NlJ0SGtLdEk3N2VzYnJueHBtQTUtWExYcFpETDA1OFlSRE5MejU0ajgxRWY0ZHNBa0VJb0RaalNXeGJiWDlnUGVNcEh3aEpXVV9wb0s2blk4UkVOdktuQzFjS092aUxSam45c0xZY2c2dk1yYy1CV2RjZkk?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "u110",
    "d": "2026-12-14",
@@ -1638,6 +1650,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u111",
     "u110",
     "u108",
     "u107",
