@@ -49,7 +49,7 @@
       const f = floor(M[code]);
       return `<span class="tk-card tk-cpt" data-kind="metro" data-code="${code}">
           <span class="tk-h">${CHECK}${MNAME[code]}${CHEV}</span>
-          <span class="tk-cpt-b">${f.svg}${photo ? `<img loading="lazy" decoding="async" class="tk-ph" src="${photo}" alt="">` : `<span class="tk-ph tk-ini" style="background:${col(party)}">${who.split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>`}
+          <span class="tk-cpt-b">${f.svg}${photo ? `<img loading="lazy" decoding="async" class="tk-ph" src="${(window.thumb || String)(photo)}" alt="">` : `<span class="tk-ph tk-ini" style="background:${col(party)}">${who.split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>`}
             <span class="tk-who"><b>${who}</b><span>${(typeof label === "function" ? label() : label) || "Elected Mayor of " + MNAME[code]}</span><em><i style="background:${col(party)}"></i>${note(f)}</em></span>
           </span>
         </span>`;

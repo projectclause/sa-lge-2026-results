@@ -13,7 +13,7 @@ const OLOGO_MC = {"702": "702", "The Guardian": "guardian", "Guardian": "guardia
   const longDay = (d) => { const [y, m, dd] = d.split("-").map(Number); return `${dd} ${LONG[m - 1]} ${y}`; };
   const ago = (d) => { const t = new Date(d + "T12:00:00+02:00"), now = new Date(), n = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate())) / 864e5); return n <= 0 ? "today" : n === 1 ? "yesterday" : n < 7 ? `${n} days ago` : day(d); };
   const initials = (n) => n.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
-  const face = (x) => (x.img ? `<img src="${esc(x.img)}" alt="${esc(x.n)}" loading="lazy">` : `<i class="pr-ini" aria-hidden="true">${x.n === "To be named" || x.sworn ? "?" : initials(x.n)}</i>`);
+  const face = (x) => (x.img ? `<img src="${esc((window.thumb || String)(x.img))}" alt="${esc(x.n)}" loading="lazy">` : `<i class="pr-ini" aria-hidden="true">${x.n === "To be named" || x.sworn ? "?" : initials(x.n)}</i>`);
   const logo = (r) => ((r.logo || OLOGO_MC[r.src] || (window.PRAIL_LOGOS || {})[r.src]) ? `<img loading="lazy" class="pr-logo" src="assets/logos-sm/${esc(r.logo || OLOGO_MC[r.src] || (window.PRAIL_LOGOS || {})[r.src])}.png" alt="${esc(r.src)}" title="${esc(r.src)}">` : `<b class="pr-src">${esc(r.src)}</b>`);
   const cov = (rs, keep) => `<ul class="pr-cov">${(keep === true ? rs : rs.slice().sort((a, b) => (b.t || b.d).localeCompare(a.t || a.d))).map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><span class="pr-meta">${logo(r)}<time>${day(r.d)}</time></span><span class="pr-h">${esc(r.h)}</span></a></li>`).join("")}</ul>`;
   // party logos beside each member's party
@@ -90,7 +90,7 @@ const OLOGO_MC = {"702": "702", "The Guardian": "guardian", "Guardian": "guardia
     const updE = (e) => [...itemsOf(e).map((i) => i.d), ...(e.coverage || []).map((c) => c.d)].filter(Boolean).sort().pop() || "";
     const outletsE = (e) => new Set([...itemsOf(e).map((i) => i.src), ...(e.coverage || []).map((c) => c.src)]).size;
     const peopleE = (e) => [...new Set(itemsOf(e).map((i) => i.j))].map((k) => JJ[k]).filter((p) => p && p.img);
-    const fc = (ps, cls, max) => `<span class="${cls}">${ps.slice(0, max).map((p) => `<img loading="lazy" src="${esc(p.img)}" alt="${esc(p.n)}" title="${esc(p.n)}">`).join("")}${ps.length > max ? `<i class="pl-more-n">+${ps.length - max}</i>` : ""}</span>`;
+    const fc = (ps, cls, max) => `<span class="${cls}">${ps.slice(0, max).map((p) => `<img loading="lazy" src="${esc((window.thumb || String)(p.img))}" alt="${esc(p.n)}" title="${esc(p.n)}">`).join("")}${ps.length > max ? `<i class="pl-more-n">+${ps.length - max}</i>` : ""}</span>`;
     const tops = FE.slice().sort((x, y) => updE(y).localeCompare(updE(x)));
     // all pieces: the Coalitions Tracker's pieces about the city, the mayor's reports and the committee's, newest first
     const who = (r) => (r.who || []).map((k) => (k === K ? mayor : C.members.find((m) => m.k === k))).filter(Boolean)[0];

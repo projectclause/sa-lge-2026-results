@@ -84,7 +84,7 @@
       <p class="my-ndl-seats">${seatLine(L.a)}<br>${seatLine(L.b)}</p>` };
   }
   const ini = (n) => n.split(" ").map((w) => w[0]).slice(0, 2).join("");
-  const photo = (img, n, p, cls) => img ? `<img class="${cls}" src="${img}" alt="" loading="lazy">` : `<span class="${cls} my-ini" style="background:${col(p)}">${ini(n)}</span>`;
+  const photo = (img, n, p, cls) => img ? `<img class="${cls}" src="${cls === "my-tph" ? (window.thumb || String)(img) : img}" alt="" loading="lazy">` : `<span class="${cls} my-ini" style="background:${col(p)}">${ini(n)}</span>`;
 
   function hemi(N) {
     const r0 = 0.5;

@@ -33,7 +33,7 @@
     const a = (A.people || {})[p.k] || {}, st = a.st || p.st, last = (a.lines || [])[0];
     const pill = p.g === "witness" && st ? `<span class="mc-pw"><s class="mc-st mc-st-${st}">${esc(C.status[st])}</s>${tip(C.tips[st])}</span>` : "";
     const roleTip = p.g !== "witness" ? tip(C.tips[p.role] || (p.g === "evidence" ? C.tips["Evidence leader"] : "")) : "";
-    const img = p.img ? `<img class="mc-ph" src="${esc(p.img)}" alt="" style="background:${BG[p.g]}" loading="lazy">` : `<i class="mc-ini" style="background:${BG[p.g]}">${esc(ini(p.n))}</i>`;
+    const img = p.img ? `<img class="mc-ph" src="${esc((window.thumb || String)(p.img))}" alt="" style="background:${BG[p.g]}" loading="lazy">` : `<i class="mc-ini" style="background:${BG[p.g]}">${esc(ini(p.n))}</i>`;
     let said = "";
     if (p.g === "witness") {
       if (p.private && (st === "p" || st === "tp")) said = `<span class="mc-said">Evidence heard behind closed doors; we show only what is reported from public sittings.</span>`;
@@ -104,7 +104,7 @@
     const docs = sec("m-doc fold", "Documents", `<ul class="mx-doc">${(C.documents || []).map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ›</a></li>`).join("")}</ul>`);
     const foot = `<p class="m-end mc-foot" style="margin:28px 0 40px">Every line about a person is a trusted outlet’s own headline, quoted and credited, chosen automatically under published rules. We do not report evidence heard in private or identify witnesses the commission has ordered protected. Spotted an error? Email <b>preamblehq@gmail.com</b> and we will correct it. Photos: Madlanga Commission.</p>`;
     // top strip: a dark, swipeable row of quick links (today's sitting, the newest witnesses, the latest event, sections)
-    const ico = (img, bg) => img ? `<img loading="lazy" decoding="async" class="mcs-ic" src="${esc(img)}" alt="" style="background:${bg || "#fff"}">` : "";
+    const ico = (img, bg) => img ? `<img loading="lazy" decoding="async" class="mcs-ic" src="${esc((window.thumb || String)(img))}" alt="" style="background:${bg || "#fff"}">` : "";
     const svg = (d) => `<svg class="mcs-ic mcs-svg" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
     const sItems = [];
     if (!paused && (T.day || T.live)) sItems.push(`<a class="mcs-i mcs-live" href="${LIVE_URL}" target="_blank" rel="noopener" title="Watch the commission live on SMWX"><i class="mcs-dot"></i>${T.day ? `Day ${T.day} · ` : ""}Watch live</a>`);

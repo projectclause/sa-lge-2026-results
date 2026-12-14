@@ -122,7 +122,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
     }, true);
     addEventListener("hashchange", close);
   })();
-  const faces = (ps, cls, max = 99) => `<span class="${cls}">${ps.slice(0, max).map((p) => `<img loading="lazy" src="${p.img}" alt="${esc(p.n)}" title="${esc(p.n)}">`).join("")}${ps.length > max ? `<i class="pl-more-n" title="${esc(and(ps.slice(max).map((p) => p.n)))}">+${ps.length - max}</i>` : ""}</span>`;
+  const faces = (ps, cls, max = 99) => `<span class="${cls}">${ps.slice(0, max).map((p) => `<img loading="lazy" src="${(window.thumb || String)(p.img)}" alt="${esc(p.n)}" title="${esc(p.n)}">`).join("")}${ps.length > max ? `<i class="pl-more-n" title="${esc(and(ps.slice(max).map((p) => p.n)))}">+${ps.length - max}</i>` : ""}</span>`;
   const piece = (it) => { const p = D.journalists[it.j]; return `
     <details class="pl-piece">
       <summary><img loading="lazy" src="${p.img}" alt=""><span class="pl-pt"><span class="pl-pm">${day(it.d)} · ${esc(p.n)} · ${esc(it.kind)}</span><b>${esc(it.h)}</b></span><span class="pl-plus" aria-hidden="true"></span></summary>
@@ -161,7 +161,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
   const partyMark = (p) => { const o = p.logo ? { logo: p.logo, n: p.logoName || p.o } : ORG(p.org); return o.logo ? `<img loading="lazy" class="pl-vflag pl-plogo" src="assets/logos-sm/${o.logo}.png" alt="${esc(o.n || p.org)}" title="${esc(o.n || p.org)}">` : ""; };
   // right of reply: a key player's latest published response, the outlet's headline quoted and credited
   const replyLine = (k, p) => { const r = p.group === "player" && (D.replies || {})[k]; return r ? `<span class="pl-reply">Response · ${esc(r.src)}: “${esc(r.h)}”</span>` : ""; };
-  const card = ([k, p], n) => `<button type="button" class="pl-voice${n >= TOPN ? " pl-vx" : ""}" data-k="${k}" aria-pressed="false">${p.img ? `<img loading="lazy" src="${p.img}" alt="">` : `<i class="pl-av" aria-hidden="true">${esc(p.n.split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase())}</i>`}<span>${nameTag(p, partyMark(p))}<span>${esc(p.role || p.o)}</span>${replyLine(k, p)}${lastLine(k)}</span><em>${cnt(k)}</em></button>`;
+  const card = ([k, p], n) => `<button type="button" class="pl-voice${n >= TOPN ? " pl-vx" : ""}" data-k="${k}" aria-pressed="false">${p.img ? `<img loading="lazy" src="${(window.thumb || String)(p.img)}" alt="">` : `<i class="pl-av" aria-hidden="true">${esc(p.n.split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase())}</i>`}<span>${nameTag(p, partyMark(p))}<span>${esc(p.role || p.o)}</span>${replyLine(k, p)}${lastLine(k)}</span><em>${cnt(k)}</em></button>`;
   const grid = (list, label) => `<div class="pl-vgrid"><div class="pl-voices">${list.map(card).join("")}</div>${list.length > TOPN ? `<button type="button" class="pl-vall" aria-expanded="false" data-n="${list.length}" data-l="${label}">Show all ${list.length} ${label}</button>` : ""}</div>`;
   // key players use the shared row of faces (js/people-rail.js): each panel lists the pieces they wrote, said or posted
   const whenD = (d) => { const n = Math.round((Date.parse(new Date(Date.now() + 2 * 36e5).toISOString().slice(0, 10)) - Date.parse(d)) / 864e5); return n <= 0 ? "today" : n === 1 ? "yesterday" : n < 7 ? n + " days ago" : day(d); };
@@ -356,7 +356,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
 
   // ---------- International: the same structure as the South Africa edition, built from coverage outside the country ----------
   const initials = (n) => n.split(/\s+/).map((w) => w[0]).filter((c) => /[A-Za-z]/.test(c)).slice(0, 2).join("").toUpperCase();
-  const face = (v) => v.img ? `<img loading="lazy" src="${v.img}" alt="">` : `<i class="pl-av" aria-hidden="true">${esc(initials(v.n))}</i>`;
+  const face = (v) => v.img ? `<img loading="lazy" src="${(window.thumb || String)(v.img)}" alt="">` : `<i class="pl-av" aria-hidden="true">${esc(initials(v.n))}</i>`;
   let IX;
   function ix() {
     if (IX) return IX;
@@ -372,7 +372,7 @@ const outletLine = (e) => { const o = outletsOf(e), intl = o.filter(isIntl); ret
       // editor’s swap: a voice can take another voice’s place in the order ("swap": "<key>")
       r.slice().forEach((k) => { const w = V[k].swap, i = r.indexOf(k), j = r.indexOf(w); if (w && j >= 0 && i > j) { r[j] = k; r[i] = w; } });
       return r; };
-    const iFaces = (ks, cls, max = 99) => `<span class="${cls}">${ks.slice(0, max).map((k) => V[k].img ? `<img loading="lazy" src="${V[k].img}" alt="${esc(V[k].n)}" title="${esc(V[k].n)}">` : `<i class="pl-avs" title="${esc(V[k].n)}">${esc(initials(V[k].n))}</i>`).join("")}${ks.length > max ? `<i class="pl-more-n">+${ks.length - max}</i>` : ""}</span>`;
+    const iFaces = (ks, cls, max = 99) => `<span class="${cls}">${ks.slice(0, max).map((k) => V[k].img ? `<img loading="lazy" src="${(window.thumb || String)(V[k].img)}" alt="${esc(V[k].n)}" title="${esc(V[k].n)}">` : `<i class="pl-avs" title="${esc(V[k].n)}">${esc(initials(V[k].n))}</i>`).join("")}${ks.length > max ? `<i class="pl-more-n">+${ks.length - max}</i>` : ""}</span>`;
     const outLine = (list) => { const o = outs(list); return `${o.length} outlet${o.length > 1 ? "s" : ""}, including ${esc(and(o.slice(0, 3)))}`; };
     const by = (p) => p.j.length ? and(p.j.map((k) => V[k].n)) : p.by || p.src;
     // country where each outlet is based, shown as a small flag after the date

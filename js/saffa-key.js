@@ -17,7 +17,7 @@
     return new Date(t).toLocaleDateString("en-ZA", old ? { day: "numeric", month: "short", year: "numeric" } : { day: "numeric", month: "short" });
   };
   const ini = (p) => p.n.split(/\s+/).map((w) => w[0]).slice(0, 2).join("");
-  const face = (p, c) => p.img ? `<img class="${c}" src="${esc(p.img)}" alt="" loading="lazy">` : `<i class="${c} sf-ib-ini" aria-hidden="true">${esc(ini(p))}</i>`;
+  const face = (p, c) => p.img ? `<img class="${c}" src="${esc(c === "sf-ib-ph" ? p.img : (window.thumb || String)(p.img))}" alt="" loading="lazy">` : `<i class="${c} sf-ib-ini" aria-hidden="true">${esc(ini(p))}</i>`;
   const CN = { us: "United States", gb: "United Kingdom", es: "Spain", ch: "Switzerland", il: "Israel", za: "South Africa", nl: "Netherlands", de: "Germany", fr: "France", ae: "United Arab Emirates", au: "Australia", ca: "Canada" };
   const flag = (p) => p.cc ? `<img loading="lazy" decoding="async" class="sf-ib-flag" src="assets/flags/${esc(p.cc)}.png" alt="${esc(CN[p.cc] || "")}" title="Lives in ${esc(p.lives)}">` : "";
   const born = (p) => p.born && !/^not confirmed$/i.test(p.born) ? `<i class="sf-kp-born">Born in ${esc(p.born.split(";")[0].trim())}</i>` : "";

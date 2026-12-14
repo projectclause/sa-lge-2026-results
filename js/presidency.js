@@ -18,7 +18,7 @@ const OLOGO_PR = {"702": "702", "The Guardian": "guardian", "Guardian": "guardia
   // "2 hours ago", "yesterday", "3 days ago" for a timestamp
   const agoT = (iso) => { const h = (Date.now() - Date.parse(iso)) / 36e5; return h < 1 ? "under an hour ago" : h < 24 ? `${Math.floor(h)} hour${Math.floor(h) === 1 ? "" : "s"} ago` : ago(iso.slice(0, 10)); };
   const initials = (n) => n.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
-  const face = (x, cls) => (x.img ? `<img${cls ? ` class="${cls}"` : ""}${x.bg ? ` style="background:${esc(x.bg)}"` : ""} src="${esc(x.img)}" alt="${esc(x.n)}" loading="lazy">` : `<i class="pr-ini${cls ? " " + cls : ""}" aria-hidden="true">${initials(x.n)}</i>`);
+  const face = (x, cls) => (x.img ? `<img${cls ? ` class="${cls}"` : ""}${x.bg ? ` style="background:${esc(x.bg)}"` : ""} src="${esc((window.thumb || String)(x.img))}" alt="${esc(x.n)}" loading="lazy">` : `<i class="pr-ini${cls ? " " + cls : ""}" aria-hidden="true">${initials(x.n)}</i>`);
   const scopeOf = () => (location.hash === "#international" ? "intl" : location.hash === "#sa" ? "sa" : "all");
   const keep = (r, s) => s === "all" || (s === "intl") === (r.scope === "International");
 

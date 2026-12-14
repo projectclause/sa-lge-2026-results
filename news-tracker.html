@@ -208,7 +208,7 @@ function signal(daily){
 function renderEnts(){
   const q=document.getElementById("q").value.trim().toLowerCase();
   const f=x=>!q||(x.n+" "+(x.role||"")+" "+(x.o||"")).toLowerCase().includes(q);
-  const img=(src,n)=>src?`<img src="${esc(src)}" alt="" loading="lazy">`:`<span class="ini">${esc(n.split(/\s+/).map(w=>w[0]).slice(0,2).join(""))}</span>`;
+  const img=(src,n)=>src?`<img src="${esc((window.thumb || String)(src))}" alt="" loading="lazy">`:`<span class="ini">${esc(n.split(/\s+/).map(w=>w[0]).slice(0,2).join(""))}</span>`;
   let h="";
   if(TAB==="people") h=M.people.filter(f).map(p=>`<button class="ent" data-person="${esc(p.k)}">${img(p.img,p.n)}<span><b>${esc(p.n)}</b><small>${esc(p.role)}</small></span><span class="c">${p.c}</span></button>`).join("");
   if(TAB==="voices") h=M.voices.filter(f).map(v=>`<button class="ent" data-voice="${esc(v.k)}">${img(v.img,v.n)}<span><b>${esc(v.n)}</b><small>${esc(v.o)}</small></span><span class="c">${v.c}</span></button>`).join("");
