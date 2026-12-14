@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:21:25+02:00",
+  "updated": "2026-12-14T03:51:59+02:00",
   "trackers": {
     "CFR": {
       "company": {
@@ -604,15 +604,15 @@
               "t": "2026-11-23T10:00:00+02:00"
             },
             {
-              "h": "Shoprite buys R3.6bn stake in tech firm as part of Investec banking partnership",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTmhBRnllRGUtbVFaVExSVS1CQTZIcWVTaEhhVTJjSFBMRmlqRERzR3N5RUVwbVRBazFlRzdlS0VPRTFmcGRCMDNObzc4UzVoM0NDQUYzOUJPYUEyZXFqUGhMU25BU2w1WDRpTlVfWC0wOFlPSnFIMGp6cmlZQ0FjQ2huRG5fRHNvSTRpdkJJV2EyM0RROWwweVZ3N0FKYVlJNml5X1dDdkNhRXNTSUtrLXVocF9reDlQaG9tdF9xZ1F0RzNsMmdOVUNlbTY?oc=5",
-              "src": "Moneyweb",
-              "t": "2026-11-23T10:00:00+02:00"
-            },
-            {
               "h": "Shoprite invests R3.6bn in tech company DNI",
               "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQm84U3FRY3liU3FWREJLT0dQNGdiYnpNeWZyRlV3NDJTUDJId2VDQzhaMVZTb0hGUmxDay1vNHlPR1hyMHltRDVjdVdGNWNEUFpEUlRrRU5hOHpwMGszZEVuSExFd29OcmhjREpmVUxNT2hxVm9WRmJzUmlwQlFhd3I1VUZENHRlQmJYS0hMLWNjTkkzSGc?oc=5",
               "src": "ITWeb",
+              "t": "2026-11-23T10:00:00+02:00"
+            },
+            {
+              "h": "Shoprite buys R3.6bn stake in tech firm as part of Investec banking partnership",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTmhBRnllRGUtbVFaVExSVS1CQTZIcWVTaEhhVTJjSFBMRmlqRERzR3N5RUVwbVRBazFlRzdlS0VPRTFmcGRCMDNObzc4UzVoM0NDQUYzOUJPYUEyZXFqUGhMU25BU2w1WDRpTlVfWC0wOFlPSnFIMGp6cmlZQ0FjQ2huRG5fRHNvSTRpdkJJV2EyM0RROWwweVZ3N0FKYVlJNml5X1dDdkNhRXNTSUtrLXVocF9reDlQaG9tdF9xZ1F0RzNsMmdOVUNlbTY?oc=5",
+              "src": "Moneyweb",
               "t": "2026-11-23T10:00:00+02:00"
             },
             {
@@ -3038,19 +3038,13 @@
     },
     "GFI": {
       "company": {
-        "n": 84,
+        "n": 87,
         "items": [
           {
             "h": "Ensuring Sustainability of Community Projects: Gold Fields Ghana Foundation transfers an estimated GHC8.7m for Damang Communities",
             "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUzRTTzJOWER6Rm1va3NoLUs5bzBGYjRvenpCTlJGeEZmMzMwNUhEajFpSG1QVk5MUWhQMTVWNHJFRDZWU2VoY2cwNko5TDJZSDRsZC1FRV8xc3lqNGNyTENCNS0wdG40bklYazVWbXg4Nkd5U0RvNTBJZ0xqYmNIemhHcWI?oc=5",
             "src": "Business & Financial Times",
             "t": "2026-12-11T12:07:32+02:00"
-          },
-          {
-            "h": "Why Has Northern Star Resources (ASX:NST) Turned Down Gold Fields Again?",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHRtamVBclYwMHpUdXhwM1lJM3NtemlZMDhscUlNbDdQNVY4NTQ0MVhST21fQURJMHlyakVWbHVyYjQxR2J0aEhrQWNreTBVbUt2SzdmZm0wajlqSjI2RDBoZ2F4YmI2aWVINlFGOU03OHZiUUlxX2dRRVlwZFRtUmN6bHA0cmRRZ2FYcDYyZFdqTUo3anZhWmlEZnVabURpUTNLeHU1SmJNQlBnQ1pvUmE0VQ?oc=5",
-            "src": "Kalkine",
-            "t": "2026-12-11T04:54:00+02:00"
           },
           {
             "h": "Gold Fields Withdraws Proposal to Acquire Northern Star",
@@ -3159,6 +3153,12 @@
             "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR0xkeFN0Qm03X3FzOGpQZ21SdnBYVzkwZ2pWODlINXFBY3V5b2lodEpMZWNTblVaYnh0NlFCdC1nQ0NLZHBBZkVGdVZoLWgyY3I3MVJOZ2JwTWgyMUd3MkhreVp6OVVnYnJxOUVDdXJKeXp0MXpEbWJ2UlAzS0g3d3RTTGd5aFRPR0FIaXc5Zkx6ekVFWXFNQm9fc3VOZHdsa0owWkFsZEsyZDlFUG9leVNEOVZPTHZvV3VvUVZndlczTGlBNV9BYXBfZ2EwcktPSDlzMnU4eTZ4SUF5OEhlaFhEbEpvM0FZV3NmN0x3?oc=5",
             "src": "The Lufkin Daily News",
             "t": "2026-12-08T18:32:58+02:00"
+          },
+          {
+            "h": "Renewed Gold Fields offer fails to shine",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QZGxHN1FVeWJaX2FoS0twVjhYZXZfNFdMbTAzYlZRVnRvNVJmdVhjQmdyaTFZTjFSTXpTN28taGcyTWwwWjE2QXotY0lUUXoteUJ0cHRHYVBMUUlQZU9BSFNfNm8wMDBpdDljWVdicnpaMUoybHc?oc=5",
+            "src": "eNCA",
+            "t": "2026-12-08T18:22:33+02:00"
           }
         ]
       },
@@ -3185,8 +3185,8 @@
               "t": "2026-12-03T01:49:55+02:00"
             },
             {
-              "h": "Northern Star reportedly unmoved by new Gold Fields takeover proposal",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUThTeFltQl9kdEhiNEx0OHVBSHlZLTZHZUJRRTE1MFREVnp6QVljSzUxS21NWElqQTVPOGJOVFYtMVJNTHhoYWcwRHFGTnRJbXpxMmdWUlhoYjV0Z2lZSHpjZFhoMVQxS2hpdmJHNGxMM0FJWGt6ZG9NNzJGQWJSRGVuV1czSENzcTd3Wkh0SUcyd3BGM21UUDA4QmFkS2s2Sk1VQ2liNzMtbm93Zy1rMFYtcTh6S1A5Ul9sOW1VQmtqVnFEVWxvQW5vTUM?oc=5",
+              "h": "Gold Fields reportedly unmoved by new Northern Star takeover proposal",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTWZ6MUxkUlAxQ2xIbnh2NFdXVmJVZGR3RUtXblZfZng2Tmp6V0RPZ2FxN3pFRmRBRm43NHVOOVhSTWRSaEhjV2pOa1NyNHotT29qcFVudGN1TFh6M1VjdEVYenFkXzN2dENLdWV0SEVlNVJHOWdiYUpHVWQxOUlVWHVaLS1rM1ZuSkVHNDVWQm1KNk5oQzNVekJxc29RdWM0dkxRcXplYWhtdElYVlh1WF9CYS00RmJBQkt6Rk1QelRlQ3VsQXNBRmxYRHA?oc=5",
               "src": "TradingView",
               "t": "2026-12-02T18:42:40+02:00"
             },
@@ -4376,7 +4376,7 @@
     },
     "PRX": {
       "company": {
-        "n": 89,
+        "n": 88,
         "items": [
           {
             "h": "Naspers and Prosus lose R1.32 trillion in market value as Tencent and AI spending weigh",
@@ -4407,12 +4407,6 @@
             "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeml0RjV0WkQycmd0czFYX19hdjVnb2t3NFZPbnZ0czN3VC1oa2hSUklJZmdfWGRuOXFCblk5d2ZmSXJjcDdMc0lSajF2ZkRnOXBRSDdOVzF4VUY4Y2c5bWhYZTlpbjZqYi05bEQ1YkxJYTlYdTViM2tEWHJJUG1DQTQ2anJnNldvR1dHb1FZck8yU0RQUE1iMUV6ek1LMXJiQkxPNnFGc0UxRHROWkFMVmdn?oc=5",
             "src": "Reuters",
             "t": "2026-12-11T05:49:00+02:00"
-          },
-          {
-            "h": "Navi raises $100 mn in Series B funding round led by Elevation Capital, Prosus",
-            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNenBPX0hodU1kRk9SX1NXRXRNZXpyM1RaRTdIeVVZbnQ3b202Y3otcGlLRjM2SmU4M0FOTzh6b3VJVy0wN3FaQkZoVENmRnZFR1hxcjFXeGFlQUE1NDZQMU1CTVB3MVJIazBJT3FmaEpLb251UFpFZzhhbXluUFlYWEpIcEk4dXVYSmo3SEFqV25seGtPb2NuVS0tNnNDRTBIdVRwQk9MbmRkSjhYeDQ5aHp1bjlEMTh3c2JwSXc1Wi1ZXzYtNElvelM2Q0tlVjFFUkR1V0xBVUZwaElCUFROVG1Jb9IB6AFBVV95cUxQOVA2T19Tak94dDBuUlcxV0FpNWxVWmlFTGNsTlR0eDVIcThRT1JYeEpoX0Y2U29oZkxNMXc3YWxoQjdxeWJ6WjZXdmUyanVyRFdSMVBCOE1GM0xEcFNHTjdjTXdQSXQ1cWpzX3A5Y1RyRlBGYkd4OTJTSnhyVkdwNllMX1NITnRtTHBYZFc2a3ItcmtWREg4V1F6UEhlVDk2ZWU4YlVmZmtpT0lWSjZlTzV4aDdDbUp5b3E0MXA2OXdPQmFsenRtSXpxczExRWlpTDRYeDJrc2p6MnEzXzZTbFczZWFjWnpZ?oc=5",
-            "src": "ET Entrepreneur",
-            "t": "2026-12-10T11:04:33+02:00"
           },
           {
             "h": "Prosus: Study Finds Three Indian Hubs Attracted $78.5 Billion for Their Start-ups Over Ten Years",
@@ -4487,16 +4481,22 @@
             "t": "2026-12-08T16:01:20+02:00"
           },
           {
-            "h": "Prosus N.V. : Upgraded to Buy by Goldman Sachs",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVHdpOVpNdVlQdnp3UzdyYXVNWFRUYjJ3ZXdHN3FxOU15M1hDLUtIcWJwSUdKTnZsWHIzaDBsemVpbHB1VGd5OGwzaTZQTTBhTjJMNzhrWm5FQlV4ZzlxczY1NjZLMmpMclBRVUhScjB4YmxSc19TNTk4WHhyR1FsU3JhQ3JCOEp2Tm0yY05Kbld4eHhpOWJuNS1zZGc?oc=5",
-            "src": "www.marketscreener.com",
-            "t": "2026-12-08T15:42:39+02:00"
-          },
-          {
             "h": "Navi raises $100mn from Elevation Capital and Prosus",
             "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSElNeUE5QTlRYURhalFjaVh5XzZMUlB2Mnl0VkxnbTktcjl0LXlRMlAwUkdyQm5jVElHR3N1LUh3MGljUzVoakZVMUJMcUlFY0FTMDRYWGpxclRtNG1IX0p0bVFOdEhxNFVUSVBfajVMVWV2Tml2ell5SDlQa3A2Q0l2b2Q4NVVRVTFmZUktMmM3aFNHUlhvYVA1cmplRmZ6NktQZkY3SkVNOW5PSUh2M0hfNExoSHlTWnVhTDVPd2lVWGgxcVV5QzN0d0JsVWR3OWhj0gHYAUFVX3lxTE5Ub2tjWFduNEJMWUZhV1F6cjFDaHFSV3daaC1NSWtLMEpqYWpPWWxyZE9MSks4YU56V0g2UDJsSUtoMVB3RGdBNHBwcV9xbmhuUGJIMHhMZnhrdTRrS19zMlFrakRYZDZUeThtSFRGUWsxbkQ3VVdKa2tCU2VpbHBlS1VDMVNWd0QtTWRoTHlIVUdsem1QVnJsdnFDbXBDV0dUSC1oeDFJVVNHcXIxc0VNRzBYMGVtbDduV2toaGlaejBJdFVfQXNCMDdCTjgta3BIMkkwWFRIWA?oc=5",
             "src": "The Times of India",
             "t": "2026-12-08T15:32:00+02:00"
+          },
+          {
+            "h": "Navi Raises $100 Mn From Elevation Capital, Prosus Takes Total Investment To $160 Mn",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlJMb3AwQzU4Z043ZmFFT2ZnUlZoOFhuZ1FORVRaMklHYlBGd2NPODJGZVZrQWxfeVNfYUxja09IcWN2WkI3a1dWYzN4WUhnSGRhMm1qMDZaRmYzN0sxaDlIMkgwOVR5al9mejd6T2JscXE5VGNlSm9VYktaaWtUYUNKNTQ2WVVwUUpWS0FOWXZ3LWN5SkJLZWM3aG9jY0doeGJ0THA5LXllV0tFYWlfMkRKbGZjWEJrV0pTdzB4aw?oc=5",
+            "src": "BWDisrupt",
+            "t": "2026-12-08T13:42:46+02:00"
+          },
+          {
+            "h": "Navi raises another $100 mn from Elevation, Prosus",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObThXZjI1WjNNTEpmMl9qbUp3bW1ndmtzUkJhdDFzOEc3TVExNVZ2aWxVQlJiZlFRVXRDRnBwSXV6MkMxaGhRZUZLSi1EX3kyYzZHbVhkcGg4SUpvRkszaXFOY1J2MjVWVEo2VHRYQUM4UjRlWHExT0hxTnI3U2RXaTh6SmdZWkNXcGJQdUM2Vno0NklMRFJBeW1SQk9zbjd5Q2dDSmdLeTlfcmNsa1NwS1pDV0F0Qi1wY1lUUjZxaU5JZE9tT0diSkNhYjZncUXSAdQBQVVfeXFMTW5TSElhTjRWQTZBU1lQTlNmZVl5LXFPTnVmVkxnZllLVDU1Mll2RWlkTUtzS1RPcHkyRTNwTENES3U1SGRyeHZ3VXJWM1FmZHhlXzlyTDZSY29BaTZCVGJxX05pWGp0cGVjQUFPSDRIYUhtYmJYa21nb1hTdTVybjF3QXY3SDFtcldqWERqdERMTXNMdDRrNEhReExKYnZqbC1yY3BxeTVucG1pamdndkNvdGFIWkZVLWh4UVBjaEZLMFBzeUNTMnZMdDd5UTJaOUh0MWE?oc=5",
+            "src": "The Times of India",
+            "t": "2026-12-08T13:06:00+02:00"
           }
         ]
       },
@@ -4582,15 +4582,15 @@
               "t": "2026-11-25T10:00:00+02:00"
             },
             {
-              "h": "Prosus Profit Misses Estimates as Food-Delivery Investment Grows",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1RlcC1UWGVodC1IcjhBcVdzQmp6cXlNMDF2RVpWQndXb1BlX3libDVOV0RIakRhcWdTQlN3T2JHYVBaYnVJYmRmUWM0V2RQbVVZUGs4MGVGei02MWNVWTY5eUZXdHQ5d01yRUZSVlRwZUdoYU41RXlNMk9XcUswVkM5TGdqQnp5ajJXN1JXaTcwMU5LTXlfNGtONGRtMGVSalgxWWFRQnc1dkEyX3AyMnpOaWR1Zw?oc=5",
-              "src": "Bloomberg",
-              "t": "2026-11-25T10:00:00+02:00"
-            },
-            {
               "h": "Prosus is eyeing Delivery Hero markets Uber plans to drop as food bets weigh on profit",
               "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mTk85enN5U2xaM2FPQWVGSUFnVkJZUTEwU0QyVVBRZUo2X2dnbE5mY1FrRnBxUGFKeFdNSFBTRHVpcEl2eGN4ZWdMTkJpSk8xS1BnanVrQ3RzbnFrODBJZDhBTm1vU3JraEI5WDJISQ?oc=5",
               "src": "Quartz",
+              "t": "2026-11-25T10:00:00+02:00"
+            },
+            {
+              "h": "Prosus Profit Misses Estimates as Food-Delivery Investment Grows",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1RlcC1UWGVodC1IcjhBcVdzQmp6cXlNMDF2RVpWQndXb1BlX3libDVOV0RIakRhcWdTQlN3T2JHYVBaYnVJYmRmUWM0V2RQbVVZUGs4MGVGei02MWNVWTY5eUZXdHQ5d01yRUZSVlRwZUdoYU41RXlNMk9XcUswVkM5TGdqQnp5ajJXN1JXaTcwMU5LTXlfNGtONGRtMGVSalgxWWFRQnc1dkEyX3AyMnpOaWR1Zw?oc=5",
+              "src": "Bloomberg",
               "t": "2026-11-25T10:00:00+02:00"
             },
             {
@@ -5153,7 +5153,7 @@
     },
     "SBK": {
       "company": {
-        "n": 73,
+        "n": 72,
         "items": [
           {
             "h": "Standard Bank Of South Africa",
@@ -5228,12 +5228,6 @@
             "t": "2026-12-08T16:22:56+02:00"
           },
           {
-            "h": "Standard Bank Group’s East Africa chief, Dr. Joshua Oigara, makes the case for using customer payment patterns to assess digital exporters with little land to pledge. He also discusses why financing should reflect what a business is building... Watch Oigara’s",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNWFFaFJLbUhQUklHOThnVG1XZHNwa2xOTHRYalJ6RTM5TTdXbFE2ZlJscXppUDM3RG5ZSWphWXVlYnU3R0FVS2NiRFpMeU0xNU1GR0t1MTk3eTF5TE1fTlNZb2dsR0M0MDc2MGF4Zng0LWdwSGIyeXRVWXp4eFZzR0F0Y2tjM3FadGRSZWFFNC1EYlF0dTMwdVhyUDlTOU9DQWlMSms3dzJrOHUwdm5MMEN5Y3ZsUS0zbjdsVWhBZFU0V2syb25BNExyNmw?oc=5",
-            "src": "LinkedIn",
-            "t": "2026-12-08T13:52:48+02:00"
-          },
-          {
             "h": "Who answers for Union Standard Bank's crash: a billion lost, 11 years in court",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOU5rTGZPVU9sdGxNRGpDbk9vWTdyYWJkWVF1LTlqaGNRQWxrX3JrVDluRVh3eGhVQ0hKOWNqOTh0THRzN2ZtVFU4S2U1MFdjM3ZrblhDS1djZzktYUZmN2t5NnQwcm5xNElHTXRRX2FuQmdYTnlpOXRaZTU5UFFOX1o4TmRfbk55VHVNdG9ZbmtGeWoyOE93VHRfNU9pQ3Z4Tno3NzBUVDVUMkhj?oc=5",
             "src": "Spilno",
@@ -5274,6 +5268,12 @@
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcjVlWkJJejZSdVJFc2pBZFp6QXNGeTZncGttcC1oT2p1QlQybXdZbmVsTlE2djV2cTQ4aS02b0VTdGhiTEVNSlNjbGFJdnpDUDdOM2NCVGJBckltaXV2UVVzRUtIdHhLdFBqWEd2RXB6NjBjVkdkMXpfQ0locmxmVFhKUDJ1bkxUV0NMdmRPdnk?oc=5",
             "src": "Windhoek Observer",
             "t": "2026-12-07T05:34:41+02:00"
+          },
+          {
+            "h": "Mhluzi woman loses over R117 000 while on call with Standard Bank",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaHZaODR6cHg2Y2l2bGVPQkpFWU9ZTVVvZV9PcWN4RWpONVcxR25VTk5aR3NNQXo1NjBhLVdvWEZpOE53YlNXRWpOUTlpWVpZeWlFU3J6RXkzbllGZEs1XzRxdGVKTkVoMjAyZGY4SjJNNXhqb1J1RTh4YUxzUjRZOWFZeFlWaEh4dUhlSGhqTmU4NHFXLWg5T0x6TWJndEowV0Z2MUJPTWlNTklTam5UQ3BIeFlpdW5pQ2VrODJDU1ktS1ExVzQ4?oc=5",
+            "src": "The Citizen",
+            "t": "2026-12-06T19:10:21+02:00"
           }
         ]
       },
@@ -6179,7 +6179,7 @@
     },
     "VOD": {
       "company": {
-        "n": 65,
+        "n": 64,
         "items": [
           {
             "h": "Pre-order your Samsung Galaxy S26 smartphone at Vodacom World and get a custom cover worth R1,499",
@@ -6242,6 +6242,12 @@
             "t": "2026-12-09T13:31:45+02:00"
           },
           {
+            "h": "Vodacom to invest more than R1.2 billion in Northern Gauteng network infrastructure",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbUM2S20zckJQNWV3TklOcXdUR1M1cnNLRlp1dnpvYVFIS2EtV1dyUXZYNjdnQzcxRURGUm5uRTA5eGhSRXp3QmxITXV5NzF2NFVUU3RlN0ZLZF9BeDhMU0RGS1VncDJuMG9DdU5RT05ZSENHMzA5UjljemRCT291S2hxLVBocFdSblNBR2c0OU1XMldKMEp6MWNuOTdfeURXcGZZdkdEZjhRT0p4X3hUX2FaMG1MTGdwOUJGay1B?oc=5",
+            "src": "Tech Review Africa",
+            "t": "2026-12-07T19:21:40+02:00"
+          },
+          {
             "h": "Vodacom Marks A Decade As South Africa’s Leading Company For Development Impact",
             "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU2RXU2RyY01UX3libkJSYkU3YVR3SmJhcHB1S2ItUFYteFktNWRfVG1JZ20tYVRxbGdldUZBN09jYWNUTkFVQmgxWUhqQUhEc1BINUIxMTI5TjdVWlkzdWJYUVhUbWJhM2hfQUV3S081Z2ZZRkphZjFlNTVQV2EwWkQ4Z3dIQnM0Ujh3SlVOX3UxbElVcV9FV21OUnRZd1YyREVibmwyWDRIOElGTXFBYnRJckZWemZ3V21n0gHDAUFVX3lxTFBKRS12MFFydzdxYXdSZW9NWEpWVk9UOWcyMy1yUGY0eWlfYlJqbGZDVnhyNW9XWGtlUnU0NFRJTG1selV2cGVnNmx6VkZqc0Vqb21QenpDaG51QThDbndyNzlRUnJ4QUEzbUZuLXZFYVJHWVpId1l5clQ5R1YzNmFDalBoMHFIWlItTnhKa0ZOMjJEeXNuX2tBRUtNcTBLQ0VfYjNFTG80eXFHUkxkVU5IdFl2RXhidWc0Yk51eGprMXJTYw?oc=5",
             "src": "TechFinancials",
@@ -6269,7 +6275,7 @@
             "h": "Kenya court orders 85% call-fee cut in setback for Vodacom’s Safaricom",
             "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc28xbko3R29FdnNGNjZ2ZXl1cXkyLVN3Q0gwaUg2VnpxMWJzYWFxSXFxdEJKc1ZRT0czenBHUWZCYjNvMktXYm1uSGlXMjdkNGtOVW5RdFUzeW9SbUZBX2pXLUhZTWEzYm1pOGZzNHJiRlNKdnF0NHZQbkUybllGWlA0a2tQRDNSUXAySzFPX3pVckFKLTMxQ0k3MkNaV1pvcmtaZXUxRTZEdVhGRDMtb0l1Wm9UMlFqV2ctRnl4T011UQ?oc=5",
             "src": "News24",
-            "t": "2026-12-03T16:28:53+02:00"
+            "t": "2026-12-03T16:27:37+02:00"
           },
           {
             "h": "Vodacom South Africa wins the 2026 MyBroadband Award for Best Voice Network in South Africa",
@@ -6293,12 +6299,6 @@
             "h": "Vodacom South Africa And Absa Join Forces To Integrate Banking And Mobile Connectivity Services",
             "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV0phcElIYzU4NnVtem9kd3JpYnQ2LUdmcEQxSGtmcFZOUWN5WXp1ODVOaTJxaHRvdk9qS2hpa0w3aHZoOGhzTXF2bUhvWGo2SzRQQlEzNC1YTXlOU25GbktVdzBsbDJidUlKbjEtYU0xaXljWFdlcmpmbjM2Q1JhY1RCLVBpa2UtNjlyaVBBejNDR0VKWnlnSnlWd3FOUjhlSXdGZ0o5WjhsdGFweG1EamVFQ1hvS1IxZTBxTU4tUdIBxwFBVV95cUxPd1UxU0Z3T2dHb3FWcHduVG5XVkNVMjZUYmhSNFh5NDk3amVZcjBtZGxVZjRRS1lOMEg1b3pUVy01b3Iwc21YeVljMEdicDRJXzZFY2M2bFROc2RMVTNicUJ1bHdKMlJJRWV6QkhLeFN0alh3VUpzc1ZWVndYQ1g4Zmx4czRLNFFWNU00TnJxMC1DaDhITFIya2c2ZGtuR0JteDVFb0tsNFgza2cwY2lyZ0xKLW5lTVZVS0xmZGw1dEhVUkF1QmVv?oc=5",
             "src": "Trendsnafrica",
-            "t": "2026-11-26T10:00:00+02:00"
-          },
-          {
-            "h": "What the Absa and Vodacom South Africa deal means for customers",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnTWxhUl9vYXdmSHhPSFo1YXJvbndIUlVsUWpheFdCYmVBUFlhaF9KYUd1eFpCa1NPVFlJUHdCeV9tVmdjNWQyS19PWmZFdndhSkk3WGlUTVREdHdFZXg4RnF0ZnRhZWdlM2padGdUdGNOeWxzT1FDUXFpTnU?oc=5",
-            "src": "Techish Kenya",
             "t": "2026-11-26T10:00:00+02:00"
           }
         ]
@@ -6387,9 +6387,14 @@
           ]
         },
         "Matimba Mbungela": {
-          "n": 0,
+          "n": 1,
           "items": [
-
+            {
+              "h": "Vodacom empowers underprivileged youth in Upper Highway",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWN6dHRzUU5VeHI0eWdwNllDSlR3RFR0MGpkVHZmSkZQZ3ZpOFBUZTd1UkUweGtxSzJJMENnbzU1aVNaMGRzWlBBSkw2WGh1OThyOHY3LXVucEljdEROQ0ZWU0IxOE92cHdmbnM0eldJMzlHU2FCaERNRkoxOVJLMHFIeVhldUtQbGVqS2RkeUZ1WWNVNDF3SWRCZ0RDS2ZLekdGUXV5T2ZiZndEdE50MkV5aHdndDYxUWc?oc=5",
+              "src": "The Citizen",
+              "t": "2026-12-01T04:23:54+02:00"
+            }
           ]
         },
         "Anna Isaac": {

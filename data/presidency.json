@@ -1,6 +1,6 @@
 {
   "note": "Presidency Tracker (preview): reporting on President Cyril Ramaphosa from South African and international outlets, grouped into stories. Headlines are each outlet's own; summaries are Preamble's.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "president": {
     "n": "Cyril Ramaphosa",
     "role": "President of South Africa",
@@ -8,6 +8,20 @@
     "k": "cyril"
   },
   "reports": [
+    {
+      "id": "p172",
+      "d": "2026-12-13",
+      "t": "2026-12-13T02:00:00Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "Ramaphosa ready to assist the Madlanga Commission as questions for him grow",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd09qT24wU05oTUxXek5yY3Qyd0lHXzZWbFRoYTBMYjNTNVRxS0dyclVpS1UwdmpoaUhmbW1GLTczM0pRbC10d29aclA1azFyc0Q4REJDbDBuTXpIUWJPcWw5ZDB0RHRpaThHY1lkQU9LMG9OU1JBYUY1b2RSLVJpelJaMmRYeEFYSU5yZ0diYUl4VFNpVTFkUmVIc2FrVVZqMGJFaFN2d0hnY001alA3WFZXdjNHZFlhaGwwRw?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
     {
       "id": "p171",
       "d": "2026-12-11",
@@ -2259,6 +2273,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "ramaphosa-madlanga",
+      "cat": "Presidency",
+      "h": "Ramaphosa ready to assist the Madlanga Commission as questions for him grow",
+      "dek": "President Cyril Ramaphosa is ready to assist the Madlanga Commission as questions for him grow, News24 reports.",
+      "brief": [
+        "News24 reports that President Cyril Ramaphosa is ready to assist the Madlanga Commission.",
+        "According to News24, questions for the President at the commission are growing."
+      ],
+      "auto": true,
+      "r": [
+        "p172"
+      ]
+    },
     {
       "id": "sona-2027",
       "cat": "Parliament",
