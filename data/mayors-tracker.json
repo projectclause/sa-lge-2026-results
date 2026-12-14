@@ -66,6 +66,62 @@
   ],
   "reports": [
     {
+      "id": "m270",
+      "d": "2026-12-13",
+      "t": "2026-12-13T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Water crisis tops new eThekwini mayor's 100-day turnaround plan",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSHlIbVZ0Y2JhY2w3ZmxpdDB6WVd1WnFKQ2hEaVl4ck1rYjdxVWRDOUVIcW5iOGJheV8tZlNKMFpKSHYwM3hVOUdITDZ3aUVweV9QNXFsQm43VHRNYUFqbnZFTlphXzFJNnlta3ptZTdacUYzbXBVWlRYX0hpdU1pLTZPS1VrZ3BXZUZ3WWpjQXU0RE1zUjNKTzFiQnlFQmpV?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m269",
+      "d": "2026-12-14",
+      "t": "2026-12-14T13:08:28Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "Joburg Mayor Herman Mashaba leads law enforcement crackdown",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2lwMkNDNm9nYUdxNjZKQ1dJd0Z2OE1kUzlVUEIxLTJXZDJkLUxMR0U0bGhpdVJQNWpEd0pvcEdUMW45ODhXU0tGNmFBUzh6VHo1dFhNVkVZOTJ6QUNJV0NhdXRqM3dRZkdtTlRET0VfalFXSWZWWElXeWVIMGo3MHo5QWVYMldzOTJFTFVn?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m268",
+      "d": "2026-12-14",
+      "t": "2026-12-14T13:12:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "eThekwini Mayor Phakathi has a chance to restore order on Durban’s roads",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdE15WmNoNnlIbzRVZW9mellKb3RRS3lhZ0FiOGdYNDFIUlljcHVkQ0o0QVVsOTVfbE9UZFNQZVlDcWtxTTZ5VHNoeU5QeV9JU05Qd0Z6QUI1M0hBZDZOVm5IUEVfVnlWV1lRRHdPRG5VaTUyTk4ybFZsanZXcU9ndUs2VEJPLWFCRXNxaEJjR0hodVRnMFBOdk5rTTl5TDlCV290SlNSWWs1aVIzdW5JQTh5Nkw?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m267",
+      "d": "2026-12-14",
+      "t": "2026-12-14T14:00:30Z",
+      "scope": "South Africa",
+      "src": "Briefly News",
+      "logo": "briefly",
+      "h": "City of Tshwane Cuts Water at Thami Ndlala Mall as Municipal Debt Soars to R1.9 Million",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbnFPX3Zfek44RDVrRmhBQW02cWpaWXVwYkNLVjFJX0lEdi1PNWtKeUhZalRVZkh2R3drVG56UUllVnpIWHpDVTF0MDJFaWhHMlJVZ3V0SnRkM3BPeGQ0SEVUeHBJQm94M0ZxUloxRlM0aU9Qa2JzeFIzdElSSDN3OUlVdFVMV3I5clJyT3ZSTEFFa3dvRUdTUHB1WmgzcGZyS0JWdkpudWZiWktnLWJIcFdpT3VPVGlZUW80M21FOTlMcG5DU0YzXw?oc=5",
+      "who": [
+        "tsh"
+      ],
+      "auto": true
+    },
+    {
       "id": "m266",
       "d": "2026-12-14",
       "t": "2026-12-14T11:30:26Z",
@@ -3637,6 +3693,7 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m269",
         "m265",
         "m260",
         "m255",
@@ -3740,6 +3797,7 @@
         "EWN, SABC News, IOL and Jacaranda FM report the EFF has pulled out of the coalition after a week; Business Day reports it was over the ANC’s committee roles"
       ],
       "r": [
+        "m267",
         "m252",
         "m233",
         "m234",
@@ -3886,6 +3944,8 @@
         "IOL reports the city is owed R50 billion as the council debates a new R2 billion loan"
       ],
       "r": [
+        "m270",
+        "m268",
         "m266",
         "m263",
         "m262",

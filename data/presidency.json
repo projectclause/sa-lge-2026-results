@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p177",
+      "d": "2026-12-14",
+      "t": "2026-12-14T13:10:33Z",
+      "scope": "South Africa",
+      "src": "Johannesburg Sunday World",
+      "logo": "sundayworld",
+      "h": "WATCH | Ramaphosa’s legal victories won’t erase Phala Phala trust deficit",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSF9MOGFzbk4xbC1HYmdjVUpxUEY3bTVPMjNPMUstQUxSOU11TTlfejVqT0R3STdOeU1fWk5qZUppS01UQ05hRlB3X2VNcFN6LWx6OE1CajdiZjRTWGJoSjdFSmQ0RHEya0d6X1puaDlXaERrWUhKTTNyUEwzcldxWTZvZGEyTWJsd3VMMjJMeFNkVFdCTEhoaXlZMnZhSFpCVWFJdXFMdHQ?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p176",
       "d": "2026-12-12",
       "t": "2026-12-12T08:51:25Z",
@@ -2746,6 +2760,7 @@
         "EWN reports MK and the UAT have asked the Constitutional Court to let them bypass the Supreme Court of Appeal in challenging the ruling"
       ],
       "r": [
+        "p177",
         "p175",
         "p119",
         "p78",
