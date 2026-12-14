@@ -96,6 +96,35 @@
  ],
  "reports": [
   {
+   "id": "u100",
+   "d": "2026-12-12",
+   "t": "2026-12-12T16:22:39Z",
+   "scope": "South Africa",
+   "src": "Central News South Africa",
+   "logo": null,
+   "h": "Minister Ronald Lamola Says Roelf Meyer Had No Formal Mandate to Offer US a Trade Package",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUXZ4TUI4eWsxajhmSUZodDBGSzZ3RW9yVWNIRmxTWG1pSE1MTjNwMl81akpJZHZDdGlNUWM5LTR2UC1UMnhQUUlaX1l4ZnFYYWNoQVQybkxEOXBUMHFhbkJ5eXVOT0xtYVlydlBHMFRyMnRFQUtueEhIaXpTV3hBQjhuVWZkOXZJUzVKU2N2d25IajJNQkFTQm9rM3B2TGpsUEREWDVGOWQ5dDJxTmlFWHlFNXF2Q2M?oc=5",
+   "who": [
+    "lamola",
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u99",
+   "d": "2026-12-14",
+   "t": "2026-12-14T09:44:23Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Donald Trump has 'no regrets' over excluding SA from Miami G20 Summit",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFAtYmc2M2F4X0lBV0l3VkxESkd4dDc5Vkh2MlltR3RDbklYUTdXWHpMWjJ2SlpFb3Nyd2NxUnRpOXhDdEh6VkNIZ1I5MTBVZmlBdEpmTUFudGRWOUtBS2RQZTdDNk1ZUTlTdno5NjVMVW45cjlYVEk2NllWYnRqa3hkeUNHaXJwOHdpelNZTnZjVDBTc2luckR1bWZlMDltTUE?oc=5",
+   "who": [
+    "trump"
+   ],
+   "auto": true
+  },
+  {
    "id": "u98",
    "d": "2026-12-14",
    "t": "2026-12-14T08:28:00Z",
@@ -1396,6 +1425,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u100",
     "u97",
     "u95",
     "u94",
@@ -1466,6 +1496,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u99",
     "u98",
     "u96",
     "u93",

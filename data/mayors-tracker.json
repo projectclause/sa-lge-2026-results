@@ -66,6 +66,34 @@
   ],
   "reports": [
     {
+      "id": "m266",
+      "d": "2026-12-14",
+      "t": "2026-12-14T11:30:26Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Former eThekwini officials appointed to Mayor Phakathi’s office",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUY5XzFoRTBKdFlDSkczTVB3dHVjVzNvLWRhcUlpTDhDYnhEM2d4X0dId0RvSWs2UllyUk94NzBrcEFQUzFwcUpWZ2t5VXVYSnN3VXRscXhKSG84Ql9WMjhkbHE0bVU2c2NlMkRZUEZvVmJvQUFnZ3lPTUtTWm83UDlJSVpMcllYZC13YndkY2FURFA0YlhEeUxsLUJmMTdOMzktX0l4OEo?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m265",
+      "d": "2026-12-14",
+      "t": "2026-12-14T12:30:08Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Joburg Mayor Herman Mashaba shuts down Balfour Park businesses over R1.5m municipal debt",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTWlyTVo0WkFOU0VLNkV1UTBldnp1WlJ3NlRKcWtMUElfalBQR0pIYWtSdlJYd0pETjZaYVhNWkx6Y2djd1JPUkxPdzNiUktLNHlIOXo3SWQyUmtJNjBjVTNuNzlCdzNsV0ItOXcyTVBTcFVfbHR1VFpXZWpRR1drVC1wblNUUFA1VTNvNVFZNms1d1JQTXg5TG5BT1dWamw5ODc5UmVWVUl1LWk3cXRhdExnbTJpMm5ZZ3BUbWlpX2RKakptWFVsNi1QY0FCaXN4?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
       "id": "m264",
       "d": "2026-12-14",
       "t": "2026-12-14T09:00:00Z",
@@ -3609,6 +3637,7 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m265",
         "m260",
         "m255",
         "m254",
@@ -3857,6 +3886,7 @@
         "IOL reports the city is owed R50 billion as the council debates a new R2 billion loan"
       ],
       "r": [
+        "m266",
         "m263",
         "m262",
         "m261",
