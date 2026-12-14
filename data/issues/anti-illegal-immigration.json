@@ -393,6 +393,7 @@
     "Police say they used minimum force after stones were thrown; March and March denies it organised a march that day, IOL reports"
    ],
    "r": [
+    "m13",
     "m9",
     "i3",
     "i2"
@@ -442,6 +443,18 @@
   }
  ],
  "reports": [
+  {
+   "id": "m13",
+   "d": "2026-12-14",
+   "t": "2026-12-14T18:42:12Z",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "logo": "dailymaverick",
+   "h": "Durban refugee office becomes ‘no-go’ zone for migrants amid anti-immigration encampment",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFEzbGthNXVna202ZnhGdHU0Zl91R3ZWTmtFUHp5OF9YazlWUFo3N0JBVGlhazZySWRIN0ZiTDJ6UnJadTEwbEhmU1dOV3lvT05qbVlFUzF3MjJmRUg1M0UzZVVJUXB5Sk9vM3BvNi1EWDlSTVdMT2lTZXVLUTllUGRrbVR0alZrWFdXQ2RDVFVUaURhZEZZX1kwQ2taRWUyQ3N1NEExbUFaMmF2V1RrZjNmX2t4RzdMa2RzUE16OVdZRkVnWm05aVpsYUh0TTRx?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "m12",
    "d": "2026-12-11",
@@ -712,5 +725,5 @@
    "who": []
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-14"
 }

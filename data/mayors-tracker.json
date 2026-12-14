@@ -66,6 +66,34 @@
   ],
   "reports": [
     {
+      "id": "m272",
+      "d": "2026-12-14",
+      "t": "2026-12-14T02:00:00Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "Buffalo City mayor accused of bypassing council process in director’s appointment",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2Y0cDRGeGw0ZGl1SDZndzJPNkJ1V2x5SGtuTE9TbllmR19QYmRnYVRVUUhmUmtmajZmUDBSYzJrN3MyV01iVEpnanY3a2NUTTRHdmJndkY3Nm5kUmhYbWxtMzB0M3JHWXpGZ2dOTm03anNDT20zNmtSb29BclBQUE9NcV83UjRHaHduMlBSR1RUVm5LMXloMXFqTWNmNE1nV1g1Z19PbEtnZ3kzTklFNXVEazlTdWFETUQ3X3Jxcw?oc=5",
+      "who": [
+        "buf"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m271",
+      "d": "2026-12-14",
+      "t": "2026-12-14T12:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Two former eThekwini officials make comeback under new MK mayor",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnAxaGQyTkNNMDAwc0dHLWxyaTZpX2lQM3dUOHJiQTY1TkJkZUYzeWxBeDc2cUJFNzczOC1udzRGMnlTVlppNndMNlh2X1BCbXZNOFI1M3psTC00V002TkFJWVRnUldmT3A3SVlnUFpXSVY5VFVDZzFtRC1xd3JEMXpVbU1BczBhU0YtR0xkTmUzekhOaXpfMnVLN2FIdmZlTThQX2dTNlFmb3d6?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
+    {
       "id": "m270",
       "d": "2026-12-13",
       "t": "2026-12-13T08:00:00Z",
@@ -3944,6 +3972,7 @@
         "IOL reports the city is owed R50 billion as the council debates a new R2 billion loan"
       ],
       "r": [
+        "m271",
         "m270",
         "m268",
         "m266",
@@ -4052,6 +4081,7 @@
         "News24 reports Kwankwa will return to Parliament"
       ],
       "r": [
+        "m272",
         "m259",
         "m219",
         "m220",
