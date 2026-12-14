@@ -96,6 +96,60 @@
  ],
  "reports": [
   {
+   "id": "u110",
+   "d": "2026-12-14",
+   "t": "2026-12-14T17:44:46Z",
+   "scope": "International",
+   "src": "BBC",
+   "logo": null,
+   "h": "Tinubu in US: Wetin Nigeria and Kenya go discuss for G20 summit and why Trump no invite South Africa",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Sc3QyVEU2ckZROS1uTlN5bGdxOVdHZVZ3T053MXFnSEc0ejVvT2dMakVfOXZZbHpoX0U0Rk4wRHJJaHQ4ZU5PUXExVVhhcWFrR2RvQXNqV1g0XzVwMkHSAWNBVV95cUxPamFhYkEtaVItajJBdTVMLVFNdGNtNVZIOHFFeU1ZN1pGeGF3Ujc0azhTSko3b1gzdmhxR1FKLXBOUlc3bHZHblZxWDVOOHZ4dE1hWWttOXdEZjd6N3JsNDRFQ2M?oc=5",
+   "who": [
+    "trump"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u109",
+   "d": "2026-12-14",
+   "t": "2026-12-14T18:04:01Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Roelf Meyer fallout risks undermining SA-US trade and investment relations",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDJmd1ZVMWg4R3ludnVfSXdFUlFtdlB4NGVGNGdTaGhjMW9kTlRxMjQ2OThTTXNScTJMcXQzTVdEN0l0a0dCeW1nQ0tIcmdGV2VmX3JBRlA3cjFlNkRlMEI3UjJyeFhhT09obF9LcDRkdFRSSjVxcnFzRVJQb3JDbl9lLXRmclBOSG5DSVRsMEtodEwzanQxMTk3Ml9GQXBGTVVwNnh4aGh3MnM?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u108",
+   "d": "2026-12-14",
+   "t": "2026-12-14T18:08:25Z",
+   "scope": "South Africa",
+   "src": "SAPeople",
+   "logo": null,
+   "h": "Brazil’s Lula confronts Trump in Miami over South Africa’s G20 summit barring",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT2FrZVhaaThhdkV6SVA2SnFiTVBjQ3dSa25MODRvSmJZX3p6UkFYQ1Bhazl6MWg5eVJPaW5aWndLX3dvV1NsLUctMGltSTJ4Z01BMEFOa2laelJQVnVPeEpPT3hmdUpyd0RtaW5Qck94SWh1Q1p2RXRtUF9nVEdWUmhYUkZ5YmI3QUV4bjZZandLTGJxU1NrWDZYWjNRQUJja3VFWlQtMFhrZw?oc=5",
+   "who": [
+    "trump"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u107",
+   "d": "2026-12-14",
+   "t": "2026-12-14T18:45:32Z",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "Lula slams US for excluding South Africa from G20 summit, says tariffs weaponise trade",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT3BoTWkwNzlFVjExT1ltWGFzYnZINHA3OThpR3doaGphd2xCdXZ6UTkzSzJ4a2lsRVBUSk5JSUJEYVdUM29aeTJ1ZmhkcVp5b1kwT0xKYUIzNFNweW1lNl9Pa0tNakpORUlTYWFETHg2TTkwZmhQZm1nci1vNE02X01TdGV3d2tDeDdtVUhGay1sNzZwOTBDMWpvTkUwbkt2N29ZNUZRMkRTVzhLdjNaaVc0SGlxaFBtQ0FjOUZBOG03UQ?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
    "id": "u106",
    "d": "2026-12-14",
    "t": "2026-12-14T04:32:35Z",
@@ -1508,6 +1562,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u109",
     "u106",
     "u104",
     "u103",
@@ -1583,6 +1638,9 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u110",
+    "u108",
+    "u107",
     "u105",
     "u102",
     "u99",

@@ -152,6 +152,21 @@
  ],
  "stories": [
   {
+   "id": "leave-to-appeal",
+   "cat": "Appeal",
+   "h": "Application for leave to appeal lodged in Mendelsohn v UCT",
+   "dek": "Politicsweb reports on an application for leave to appeal the Western Cape High Court ruling on UCT’s Gaza resolutions.",
+   "brief": [
+    "Politicsweb published a piece titled “Mendelsohn vs UCT: The application for leave to appeal”.",
+    "The report does not give further details of the application.",
+    "Politicsweb also carried a critical commentary arguing the judgment “traded law for politics”."
+   ],
+   "auto": true,
+   "r": [
+    "u23"
+   ]
+  },
+  {
    "id": "latest",
    "cat": "Latest",
    "h": "High court upholds UCT’s Gaza resolutions, warns against donor influence",
@@ -182,6 +197,7 @@
     "Daily Maverick reports the majority described Israel’s actions in Gaza as “brutal and genocidal”, and that the sharp dissent makes an appeal likely"
    ],
    "r": [
+    "u24",
     "u22",
     "u21",
     "u20",
@@ -244,6 +260,34 @@
   }
  ],
  "reports": [
+  {
+   "id": "u24",
+   "d": "2026-12-14",
+   "t": "2026-12-14T18:52:04Z",
+   "scope": "South Africa",
+   "src": "Politicsweb",
+   "logo": null,
+   "h": "Mendelsohn case: How the UCT judgment traded law for politics",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM01FLU1nUGl6MlowWmxJZGdSTFctbXlxcjlCYU16cWxDdWhWNWRDRlRpdU9aU242U0I1UjJ2NDJwd1lZSmktMFY5cHJVT2Jfb1JCRWtDa0IyMXNva0dRME1SV2JUOHlWUDlsUWF0VmtqamZCMENDOEVBalZOTEVlcVZPeWxnb3JuSmtaR0JiU0pyNzRMcWhJRGRXaw?oc=5",
+   "who": [
+    "mendelsohn"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u23",
+   "d": "2026-12-14",
+   "t": "2026-12-14T19:52:05Z",
+   "scope": "South Africa",
+   "src": "Politicsweb",
+   "logo": null,
+   "h": "Mendelsohn vs UCT: The application for leave to appeal",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQWw1QzE2ODQwNjg5amZsR0pSUUZFakxjbzU5U241dzI2NXlMeFV3Vml3QV9ERHJLWlJsQTZIdVE2SkNzekdsRF9IQngwb3hLVnF1NjY3OTFPT0VIYUZYUVhnRnFfVmNLLTQyLTBVV0lncTdubUJNQkl1MGg2SFVNOEwwMFNEYU91MEktZlFVdkJyZw?oc=5",
+   "who": [
+    "mendelsohn"
+   ],
+   "auto": true
+  },
   {
    "id": "u22",
    "d": "2026-12-10",
@@ -543,5 +587,5 @@
    ]
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }
