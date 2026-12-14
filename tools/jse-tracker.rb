@@ -37,7 +37,7 @@ CFG["trackers"].each_with_index do |(tk, t), i|
   xml = JseNews.get(JseNews.rss("#{q} when:30d"))
   if xml
     ex = (t["x"] || c["x"]) && Regexp.new(t["x"] || c["x"], Regexp::IGNORECASE)
-    names = ([co, c["name"]] + Array(c["match"])).compact.uniq.map(&:downcase)
+    names = ([co, c["name"]] + Array(c["match"]) + Array(t["match"])).compact.uniq.map(&:downcase)
     l = JseNews.items(xml).select { |x| names.any? { |n| x["h"].downcase.include?(n) } && !(ex && ex.match?("#{x["h"]} | #{x["src"]}")) }
     n, keep = pick(l)
     tr["company"] = { "n" => n, "items" => keep }
