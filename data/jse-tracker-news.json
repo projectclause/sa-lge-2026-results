@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:36:38+02:00",
+  "updated": "2026-12-14T23:53:15+02:00",
   "trackers": {
     "CFR": {
       "company": {
@@ -48,12 +48,6 @@
             "t": "2026-12-09T22:02:08+02:00"
           },
           {
-            "h": "Richemont Poised to Quit De Beers Bid",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qM0t1c0VFZXNjam9zTW1lS0U1SmZ0X2xoaV9VN214cGJpZ21ncGNMcE1PNUljUVg2RHBaWGtZcU9ONWJZU29CbTEwN3RKX0plMHI1N2t4RkdNQ3VJTzZxeVFUM1U?oc=5",
-            "src": "IDEX Online",
-            "t": "2026-12-09T18:59:33+02:00"
-          },
-          {
             "h": "Anglo American stock: Richemont exits De Beers bid",
             "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNenNSWVBZTTdwMWNzVllLRG83bVNZUll0RDFocjJReEVud1pQdVlPNkVmc2IyVDFEMVJsdi1mTkJfN2Qxc1MyTVB3T2ktc3J2LXhYN010MWFZUVIzdTZtUThRZ2dhd3p3NldocnNZdC1kQlUtTXFnU0VHZ25XeGFjUWxQNWVmTkRrbUxuRHlaTG9LVGZnRTE2MEF4RGpoYnJYQzYxN2lBRnV5bUZTZ3Y0dXV3?oc=5",
             "src": "ad-hoc-news.de",
@@ -76,6 +70,12 @@
             "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZVpTVktYendKVFhYNjhNQ1lJSkFISXVYZU16UFRpcmlPM2FaemVoWEp0Yjd0STQ3RTRjRW5Idmh4eFNZS1Z6SE5iNDZFWDViYldKcE4xdnpQdmM2ejYwdHlkMlVudFNYOXd1YXBXT29HaDFPR3BoRGpVZ2hGdFh4dnpLR2NjdWdoZzVNRk1XQkUzLUoyQmRCR1ZpbktJLUI5OVoxMl9nQVhvNUs4dHJ1WTZEYXFMT2xiYzdxQ3Q0UXNRTXoydFRxag?oc=5",
             "src": "ad-hoc-news.de",
             "t": "2026-12-09T11:11:12+02:00"
+          },
+          {
+            "h": "Richemont Poised to Quit De Beers Bid",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TQnVCZUZwa0stVnFhN3AzcGhvSDB6akQwdmRkdkRhLXd2MTcxeEpSX3hrc2ZiTVJ5WlNwQktNNmliQUZxcHQ2V2FlU1RKeXR0RFZpeE5hdS1ZUDA?oc=5",
+            "src": "IDEX Online",
+            "t": "2026-12-09T10:39:17+02:00"
           },
           {
             "h": "Richemont Weighs De Beers Role as Anglo American's $1 Billion Year-End Sale Slips",
@@ -1108,7 +1108,7 @@
     },
     "BHG": {
       "company": {
-        "n": 80,
+        "n": 81,
         "items": [
           {
             "h": "Weekly Recap: BHP upgraded to Buy with $90 target and updates Pilbara native title deal",
@@ -1207,6 +1207,12 @@
             "t": "2026-12-11T12:48:54+02:00"
           },
           {
+            "h": "Jefferies ups Rio, BHP and Whitbread, cuts IHG",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRGVrakpjWHViWmhIbEZ2Ynd2YkVmd2h2bEVDcGlMYmEwNDhSVmlLTW1XNW1uM285SV9aY0o4b0VERFQ0ZzRpVjgzc0I4ZV9iUngyX1lHOUpqaGtrQkk4X0lHSVlYLWFlRW1iYjBjQ0pCZVFmS2M2ampHZjNCeWM4dHRJYlhRM2xvWjVuNWR4ZjZva1ZrV0U5U3dvckttUQ?oc=5",
+            "src": "marketscreener.com",
+            "t": "2026-12-11T12:16:17+02:00"
+          },
+          {
             "h": "BHP Group (ASX:BHP): How Did Copper and Iron Ore Weakness Weigh on the Mining Heavyweight?",
             "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbE1qMU55QXBNQzEzbWc3YUo5a1d5QUVCcFA0blVhc3BGcE5SblNtRExxYk1MSmFmTDhtV3NldWVXMU9JNUdIamY2dk5oSU9FcERpVEc2ZVppazg2dU1aWUJNX2Q0MzFvWWpzOXpmSjd2bExjODdBYUR3a1dzYTM5d1dUcGdjUXdNSTNjSFFxUVdIX1dmaWw2Y0h4Yk16U2ltU0FMem51eE1sMVprbnF0NFZ3SmNGOWVKNDdkag?oc=5",
             "src": "Kalkine",
@@ -1223,12 +1229,6 @@
             "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmhuS0hoaW5JVGxzYzRjZVlfamZtaDJlRWtOVGtyUTlfeGtZOFlBU0ZOUzQzRWRhVjRBZXdHTExUV1dVVlZuVmlUY3BOZEFnelUtR2RQX2tDRjNmOVlERThZaWlOb3hMYnVndUFOd05mVFQxWjFTY2ozS29hZnJZNkhGMVdMT3diSEZVRzZkOGVySzRLZDhVOUVKbzJPb2V0dzdxSW9mR0dCT0RyR1o2aWlraHhUSVYxcnhJ?oc=5",
             "src": "Mining Weekly",
             "t": "2026-12-11T09:37:00+02:00"
-          },
-          {
-            "h": "BHP Group Ltd(BHP) Stock Price Today | Quotes & News",
-            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNWHBJZFk0RjNmc3UxTUlUbS05eTcyeGJkWXNWOVIxME9XWDI1bFczckV6RnRXY0xNNnhNSkpQRDk2RnJNUnFzYWJoVXdVRVlPbUdsQTFCb0dvam5fU0dUMFpKN1MtMWE2R2tVU0FISEhfWlRJbjhZeHVEVFVOT3JKelBmS2I4cDZQaS13VTVzMlQ1TU5xVUJoWDRNa25Oa0l1cG1ZaXI5UENxdWdwckk4N2Y1WEJFaGJwYk94YnJzaEZvNHFFTzU0Y0p0TlZYWUNKSlMwRjQ2VEdtY0lmbG1CQ01ZakNLN0dxN0Z3MlY2ZWVjZTZHd3FIemZMampSbFZKSk10VFNQZzk2bnc1MEFET2gyTU1HYUI3bU11ZFF6UVNldWFvNEo1bE5hQQ?oc=5",
-            "src": "Moomoo",
-            "t": "2026-12-11T09:02:09+02:00"
           }
         ]
       },
@@ -2063,7 +2063,7 @@
     },
     "BTI": {
       "company": {
-        "n": 31,
+        "n": 32,
         "items": [
           {
             "h": "BAT Global Travel Retail unveils VELO Alpine Edition, rolls out European airport activations",
@@ -2210,15 +2210,15 @@
               "t": "2026-12-04T15:56:19+02:00"
             },
             {
-              "h": "BAT exits ITC Hotels in Rs 2,340-cr block deal",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzZBaUlfZmtvcElyc3FVQkY1Nml2Z2xwbFREdV8tdmVhdktkdnhWem5HamlvZmh0blZGUEdDVVVDVWV3aUw2X1lGS2RySzZYRW43VUl3TGtyUE9vdEZnOXJjdVJKaDNJWFBYZmNQWUZIVkF2VXFNc3JzRkVaSmkzakw4VVR4WXdJMDgzX2pkLWQwVnBzc2JnNldBWWxNV1RVTVo0Rl92MFXSAa8BQVVfeXFMT2Q0T1RPZXJmMGZlQkw4OTk5N3hKNE1EdjNQMEtaVjduOHBFRDRjcXdza080cjhGQnZoZ3EtZ0htd3Uzb183aFhRd0xlQWVvMFpGSTFMQ1czYjlKZWJDcjNHOVlBZlNiak50TEhuV1ZDY050b0xlVHBxemlSd3JPRTZwWjJnWmljU3NSRGhpTGdqQlc3dG1RRmlaUm82a3VTYTh1ZVBreDlEMnlpUGp4bw?oc=5",
-              "src": "The Financial Express",
-              "t": "2026-11-30T10:00:00+02:00"
-            },
-            {
               "h": "BAT exits ITC Hotels with 6.3% stake sale",
               "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdnd0bEJObTVlang3Qzl6aTRDaHloUTMtR3hrWmYzXzE3U2QxTlNHOVk4eXhOWExJQnhoV1BkOFBoSHh2OU44ZGhGOV9JTjA4RmFCNVJVYk5VT3k1RFZ4MnlNNFgtR2kwQUY5OHh5Z1VLeVRYdTJDY05VOUozYUx1X01OU0NJZVJFNTBuanctSUtCaXc1REdGM2diQUV6R3NlcUowRmlkajkxM292cUZNcmNYWDhhQdIBuwFBVV95cUxQQjRza1NqakF5ajdYdVBZQVo1SUplb3RKRkVCY3hpd3NUaFhydkYzVldBVXJ4VUFodEZBaHRod05wc181emNzMzhxaktseDBOS2ZzWFJZd09GRHJnVG9zOFN0Y0hSRFdQbXpCY3J0X3BWMEdUNUJLaGJKRXExZ0RJalN0dVVHM2ZtNWprYzhoNVpITmdkQmh0REx2SWxsZXpyaWFYQ05tXzd0NlZRemxuSWtNbXJwWWVYS3k4?oc=5",
               "src": "The Times of India",
+              "t": "2026-11-30T10:00:00+02:00"
+            },
+            {
+              "h": "BAT exits ITC Hotels in Rs 2,340-cr block deal",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzZBaUlfZmtvcElyc3FVQkY1Nml2Z2xwbFREdV8tdmVhdktkdnhWem5HamlvZmh0blZGUEdDVVVDVWV3aUw2X1lGS2RySzZYRW43VUl3TGtyUE9vdEZnOXJjdVJKaDNJWFBYZmNQWUZIVkF2VXFNc3JzRkVaSmkzakw4VVR4WXdJMDgzX2pkLWQwVnBzc2JnNldBWWxNV1RVTVo0Rl92MFXSAa8BQVVfeXFMT2Q0T1RPZXJmMGZlQkw4OTk5N3hKNE1EdjNQMEtaVjduOHBFRDRjcXdza080cjhGQnZoZ3EtZ0htd3Uzb183aFhRd0xlQWVvMFpGSTFMQ1czYjlKZWJDcjNHOVlBZlNiak50TEhuV1ZDY050b0xlVHBxemlSd3JPRTZwWjJnWmljU3NSRGhpTGdqQlc3dG1RRmlaUm82a3VTYTh1ZVBreDlEMnlpUGp4bw?oc=5",
+              "src": "The Financial Express",
               "t": "2026-11-30T10:00:00+02:00"
             },
             {
@@ -2841,20 +2841,8 @@
     },
     "FSR": {
       "company": {
-        "n": 10,
+        "n": 9,
         "items": [
-          {
-            "h": "World Bank, FirstRand Support Small Business Lending, Climate Finance",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcnh2dHUtSXhnRkRYbDNyaTNXMjg3WEx5SFkxM0gyU3pRbXk3ZTFiQnlmYTlTajZpYjhmRDFUU09zdDE5bVp4WXFjTUxHMkREcTJ6MmJlNURZUzVXazUzV3VkdERaYnphSjl1Vkk3RG9LY3YwalhpMWxmdDRTbUZuSmdYUWNzX3VMX3lxZTR1MTV4aXp6MlB3RlpFdw?oc=5",
-            "src": "New Telegraph",
-            "t": "2026-12-14T05:21:51+02:00"
-          },
-          {
-            "h": "World Bank Group, FirstRand to boost small business lending, climate finance and jobs across sub-Saharan Africa",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNzFPUkdCZXhuMzB4NGVrRzduYURnYlZ3Y2NCM211eFRvcUJrM1pLQ0k5M2pLeTllcGtmdzZ1YnpET1loNjFYZ1MzaF90UnF4OXhKbjBKNVNXOXl2RzFhREQwLTBxTVluTnFTVHhSdVZLZmRUQWJuRU95M1lJSFUzS1J3QXJKYVprc1JvWnlfMFpXSXVncTdtQzdObTdFOGJLS1FXcC1ZSm9wRVRqZ1NtWXhDWnd6ZGxOcXd5WHZWR1JPTVhucTFVeVdFZDYxME9uMWlROA?oc=5",
-            "src": "MyJoyOnline",
-            "t": "2026-12-10T09:17:14+02:00"
-          },
           {
             "h": "World Bank Group, FirstRand",
             "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaXhkOHRjaktUaXo4V1BxU3laMWoweGlHd3pDRlRsWWZnSGJFeGR3OFdmalBaWEh0UWEybms3b1RxMFViRVVLT05DRFc3V3hLeTBoajk1b3FTWkFkLTc0dEk3a2NpbzB0OGhlOFdOeTI2S09WbW42QlNRTnFKWFhtcTEwV2RuLWJtZmdNZmNMbnhWRnRLZUZpRENSU3JWTTJpSDJxbkExNEJockd0dFRYODJVaVAzWUE?oc=5",
@@ -2866,6 +2854,12 @@
             "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXEwdi0xUzdlSTA2Qlh5b1FuQk9fS3dpSU1Hb19MLVVtUFczc0tQRjFMTE9tTWh0Y0ZWTThYT3NQRFRJVXpuSkhBRW9uM2FaMmVsY0hlbjJYc0FNSWVwOXh6dGRBSHRDTkFYNF9LeEg1ekZGM0ZfVlBrZ2xiS0dpMzBJbjlxNGVLa2FOU0RvOVJhbllzc202Szd6Rm5ZT1JtUmlQSjZJbFlZVUVqYXMtZkFFTQ?oc=5",
             "src": "Namibia Economist",
             "t": "2026-12-09T10:49:52+02:00"
+          },
+          {
+            "h": "World Bank , FirstRand to boost small business lending, climate finance and jobs across sub-Saharan Africa",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWnlvcUtPX3hqaUZWTzdPNy1MeTBIeUJGQl9ndS1VcWJFYmd2OURaaUFEb1M0cHBwdEt0ZXZ4Y3BuUmNSaGJFQVJoVVN2Ym5PUjJVdXBwRFh0anE1bmgxeklTRGpDN0Z6SHhtQ0pWOEd5RmZQYkotaGhqRjA0SVVBSnA3LW1yZzFmQ01nMmhITThHVGhTWFR0VDJoYXJJMXBjVE80eHV6U0t5dGV2Z2p2R3ZmX29jNWtvYjVQc1V6ZTZhVzhBeW9GYnlNVy13V21VblE?oc=5",
+            "src": "Business & Financial Times",
+            "t": "2026-12-09T02:02:27+02:00"
           },
           {
             "h": "FirstRand Oxford Blavatnik School of Government Scholarship 2027: Fully Funded Master's Opportunity for South African Students",
@@ -4098,12 +4092,6 @@
             "t": "2026-11-25T12:27:38+02:00"
           },
           {
-            "h": "Naspers, Prosus says AI saved iFood $67 million as food spending hits profit",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSDU4T0lXV043bC1HZ0xUaTFHM3ozaG1nOC1lWGNUcW9QZWQ5emhHazZVcjZ5aU5sYlZ5bG9HNklLMl9HMGgtTkU1bUpicEptamN0Z0tIYnEtN2gyMkYyOWhiaEJMSUZkcTliSEtKR3dTbFdabk5EVC1RZUk0b2JvRFR1VlYwalhNLTBPVTJ3S2tIN3RaZVVNMHZ6ak5pR1d5NmRuWWJXWlRpZw?oc=5",
-            "src": "Innovation Village",
-            "t": "2026-11-25T10:00:00+02:00"
-          },
-          {
             "h": "Naspers Share Price JSE: NPN Falls to R60 as iFood and JET Spending Drag Earnings Despite Strong Tencent, $5B Prosus Buyback",
             "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNVdvbDRjTm5BVEtuaF9COXRxUGxoNnRKaEw3NVZOaEVkeUhrRGFrbWxlMEZoTTdLR2RBUWNybTB0T3pvYkg2ZkNTOW5tTmlZRVlDWTlGMGxPUTBPUllsanNjY25Wcl9KYkpjM1FSb3RWQnVmSlllRUVqT2RoeXotMnZDWjZmb0xOSFJvM3Z1YXNWSWZGTzAzTXBRcDhTbXV3bEJKN2dyV1JsUkNwUFZGSkwwSnd2cDMtTHZxbWJhS25DRm1zTXUyMTluN3NrU2E4YWY0Z0FyWnFXRTBVakZOQkpMSl9EekdoR3FkWVkwRDVMQjQ5aFI0?oc=5",
             "src": "FXLeaders",
@@ -4113,6 +4101,12 @@
             "h": "Naspers Limited Reports Earnings Results for the Half Year Ended September 30, 2026",
             "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPanR1T1NQcGhKV190aW1lZHJBenpxLXlyUVNKNVhBcVg3WW1PTnJlMTQ2ZGIwSVBhX0FCS1FQYkNuUHhFcmdQV0JVd0phWGk1d3B1Y2pKSUtpcU1hTUVhTl9pY3dtNFVWd0pBVXpBQUc2dW5nY1Axeng4THJWNVF0eGhUTXM3ZlBQc0tZVGk2Mlc0enJSV01HOC1sYVZ2UjdDdzNfczZrc0xtNGdXVWFLRlBkX0g4Z3QzZmIwX0UzWEtIRGRrVU5BQ1Q1RjZyTlNB?oc=5",
             "src": "www.marketscreener.com",
+            "t": "2026-11-25T10:00:00+02:00"
+          },
+          {
+            "h": "Naspers, Prosus says AI saved iFood $67 million as food spending hits profit",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSDU4T0lXV043bC1HZ0xUaTFHM3ozaG1nOC1lWGNUcW9QZWQ5emhHazZVcjZ5aU5sYlZ5bG9HNklLMl9HMGgtTkU1bUpicEptamN0Z0tIYnEtN2gyMkYyOWhiaEJMSUZkcTliSEtKR3dTbFdabk5EVC1RZUk0b2JvRFR1VlYwalhNLTBPVTJ3S2tIN3RaZVVNMHZ6ak5pR1d5NmRuWWJXWlRpZw?oc=5",
+            "src": "Innovation Village",
             "t": "2026-11-25T10:00:00+02:00"
           },
           {
@@ -7002,7 +6996,7 @@
           ]
         },
         "Sitoyo Lopokoiyit": {
-          "n": 9,
+          "n": 8,
           "items": [
             {
               "h": "Absa taps TerraPay to widen cross-border payments",
@@ -7027,12 +7021,6 @@
               "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWnhsWXhPYkxTWTJ2SHBHRE9zMGJYaXMxX0loT1hnaW1WMkZzZWJ0QWNfWGxlZV9LOHlUdWt1MWs3bnNNZFpCYTRtOC1laml6R0g3MksxbW9DTWdJTHJpWXZCak1PdENOb2ZlekZBM1FRRXFBZjZ4M1Bkc1YxY3FJZk9CTEVKY0xYOXJDMlBwSnktWEdwQmxvTTNzaWhNR2lQNTBGSG9jVTRFUkRWbGFMUndmeW1sUQ?oc=5",
               "src": "Sowetan",
               "t": "2026-11-29T10:00:00+02:00"
-            },
-            {
-              "h": "Absa, Vodacom team up to bundle banking with mobile services",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVowLVAtTzFSdE53TGtpTjdnRThQZy1mX21KbUoxMGNGTDlXeXo4QlJxd3pnTnh3dGRKeEowanE4aHFOaGR1VzVWREpqbnhZZFVEWXZPa3VnRk01V3IzbGJ5eDhSR3FDS2Fra3FYZEZ1aG9kREU1Z3FzaU9pa3F6UktwTEJITzRPb29KMmp4VE5XanZ3NEQyOEJ3d1JCckpFSEdQSnViX2ZPZw?oc=5",
-              "src": "Africa Business Communities",
-              "t": "2026-11-26T10:00:00+02:00"
             },
             {
               "h": "How I spend my currency … with Sitoyo Lopokoiyit",
@@ -7808,7 +7796,7 @@
     },
     "HAR": {
       "company": {
-        "n": 33,
+        "n": 34,
         "items": [
           {
             "h": "Harmony Gold Mining Company Limited (HMY) Stock Price and Data",
@@ -7907,12 +7895,6 @@
             "t": "2026-12-01T10:00:00+02:00"
           },
           {
-            "h": "Harmony reports a loss-of-life incident at its Moab Khotsong mine",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWNlb2lTLXZLYTBGRVY4MWlvZzF4dUNiZ1BFQ3ZlN3pkM2JhVjh2UFBDWl91a05oVlpTdmg1RzlDMWhkN2trNEZaODczZUNUUlNxalZhX0d4TmpLbTdCZ3prQ0IwQWUwbnlSNENqUnowVE9IR1UzN3dEa0M4bVhsOXVIQzQ3X2NCSmIxMWtwSUFxZU1BQ2VyVXdTZzVIVDVSd3NpQl9DamdxRXVfY0c0aUdGWQ?oc=5",
-            "src": "Mining Weekly",
-            "t": "2026-11-30T16:16:00+02:00"
-          },
-          {
             "h": "Harmony turns to copper as gold options narrow at home",
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ3pnMkJYZHU4aTRBdTJ6djNHU2N0cVQwMUx1Q0xHOU1odkJiOTBkdkJOZmNGTlc2WUh0U2x3Wkt2U1NxUW5hWkNLNWtNWXktMEhXY01oT0l1SXVXRF9yb3JleTBOaFFuLWp5LU1QT2I5R0hjRGhIV0d6c3RMNXFIZlBCQkVXRkh5S3cxZUd0bll0UUQ1cHBqbjhSV0Zzc0NMTEE?oc=5",
             "src": "The Northern Miner",
@@ -7928,6 +7910,12 @@
             "h": "Harmony Gold Mining Company, Materion, Freeport-McMoRan, Southern Copper, and Nexa Resources stocks trade up, what you need to know",
             "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPYVBkS3FWWDBFU2QxNmtHR0tFZVRpOXA0U2xQY2Z3OWhNd2Vsek1XRW93MzRaWTZRcjFNbGpCNHJzaWNwUlRDZXpuWVZBZm1SN3NfSWV5dHVZUzB0VEwtTEQ5bUp5YlUtb1laUktDOVdtTGoyTE9nRXlJcXF5MmJfcER1ejZsTTBzRGdzQkJpUTRCTE9pbkFtYzVQWXlhbEZIN3VWenZLS0ZrQjkyc255Z1A2bUJWdjlBaHdmQUduZUVkaDFLTDBoWUVwMk5PZFdsWHpWVHE1RnhkdG1GUDJiNzhReXFvbWhIWlBreTZwU1JsckdDZlZIREZxdThjOFBPX3o2dldFamQ3c0YxZ0x1bXduRkUtMGtCeEdZWnBIZkdmTENwZjBxeHBTNG01VHNjVFg5eQ?oc=5",
             "src": "The Globe and Mail",
+            "t": "2026-11-23T10:00:00+02:00"
+          },
+          {
+            "h": "Harmony Gold Mining Co. Ltd. Stock 12‑Month Price Target Cut to ZAC 37,518.62, Implies 60% Upside",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRlY5OTdWZ0I5ZHJ4TTZfNTRTUVc5YVBWRHBOcXpYZzVoWjA5dkc4UlFqOElHNXAzREd0TEZSMWFjMExCc181S044VkFPOXdjN0VwelJPcUpZcXJkUGpmbE5BVFlEUllUY0dzMk8wNk5YS2kwX0hIOTY2Qy00ajdscVhjaXA3YzB1S0dIYlZpYTJXQnQxLThGREpxcU1YTGttSTNuOGlxb3loREtjaWJjd3NST3VMWEpHUi1xWkdHS01QWl9NUTZEOHRoSXA0STA2ZkoyZDhMdjQ2cUk5OUNKSnhCVkRpaGxsUE1v?oc=5",
+            "src": "TradingView",
             "t": "2026-11-23T10:00:00+02:00"
           }
         ]
@@ -8495,7 +8483,7 @@
     },
     "SSW": {
       "company": {
-        "n": 25,
+        "n": 24,
         "items": [
           {
             "h": "Sibanye-Stillwater exits Century",
@@ -8612,10 +8600,10 @@
             "t": "2026-11-24T10:12:00+02:00"
           },
           {
-            "h": "Simbine Classic Expands Impact With Launch Of Sibanye-Stillwater ‘MyGold’ Road Race",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEg1NlpuRGlJU21VLU1lMG9BQTF5OXpzZEd5Z3J1UzJabm5fUVhYeTBTYzZfS0kyX2pGNTIwb3pKcXRaVFdVS21HMzdPQ1ZWOUlaSGdQWHg2YUtkbUlFeXlSRnExTm5TRGtlMXJpMzVsbWM5QTVocElfSDFtZld6ei1ZbkN0ZGlGaVJuc3pVRDZuSy1OdkRUblhKX1Q2LTExRTBXR2NEeWNPNHJNekFuTEl5N0huT2o3WlE?oc=5",
-            "src": "The Bulrushes",
-            "t": "2026-11-21T14:24:53+02:00"
+            "h": "SA top sprinter Akani Simbine joins forces with Sibanye-Stillwater MyGold road race",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeklDTlhZVHkwdm5YaDEzWFhiNkJlVS15c1RNcG9vT2JaaXJsbm0yMWZncHR6Nk4ySGRoQkhlMHFXWDgtQmNBdjMyRTdhQWhITTZITEdiTENiM20wMWRZc2xfZUE2Q3NZMVo2aUowQ09KamNrQ0xQVC1BMHRCZmtSRWQtc3ZUZ3JieW9aUWZJdXZZOXR4N3ZQckJSUW5KY3BGbWU2dlYtN1RUMjA4RXVzUHlfUHMwd05ZdEpmYjdONGk4SzZhUzdQNg?oc=5",
+            "src": "Johannesburg Sunday World",
+            "t": "2026-11-21T10:00:00+02:00"
           }
         ]
       },
@@ -9750,7 +9738,7 @@
     },
     "GLN": {
       "company": {
-        "n": 88,
+        "n": 87,
         "items": [
           {
             "h": "Glencore sells New Caledonia nickel stake for just $1",
@@ -9813,6 +9801,12 @@
             "t": "2026-12-11T16:51:09+02:00"
           },
           {
+            "h": "UBS Trims Glencore PT, Keeps Buy Recommendation",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFlTVTRCbnZWMVRLVllPZDFnckhhdFQ0MkVUVnhOazJMbkptZ3o1R0F1RlN4UUdSMFcyWEZVUGxfdkdza21pUWNaRlJGY1VrREJCQlZFSTRSTnhzSEhnc1NTQmVpbW91YUljaGZFYllLOFFJaXc1R3FJbG5VOEFsYU9kbnRFN3lxZE04Qmk0WjVnbkZtN0MtamxfNG1yYWJk?oc=5",
+            "src": "www.marketscreener.com",
+            "t": "2026-12-11T15:38:40+02:00"
+          },
+          {
             "h": "Glencore plc: 12-Monats-Kursziel auf GBX 680,58 angehoben, Aufwärtspotenzial von 42%",
             "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94Qi03NUdhN1I5UVctWlJyT2hIVjktajVQR2JjVVBHc1RWOUN2eXE2aHRVeFRxbzlJTVBZbmdBdV9HbXFRMmFIMUdUUGFKVEZiT3ZKeWxZNnpJa2FtYkZpXy0yYnQ4SEMzT2VPOUt3?oc=5",
             "src": "TradingView",
@@ -9865,12 +9859,6 @@
             "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSzdwakNoSnY2dEwzZ0VhalR0S2Q3dHBVNFBNWVVvZUVad1dmWTJFQ29raU5OMThTRmUzb25oSnhJWGJRUWo3cnR4TmZJQmVqcXE2U3dQRXRMWWFzTFRHZmsyWDVCYVBHbWRNOTZsaEJQYm52aThtNDFGbWRBdU9JOVduX1lwQVVic2V4WXVSVWhIMnkwSUprQUc3UEo?oc=5",
             "src": "Mining Magazine",
             "t": "2026-12-09T19:45:45+02:00"
-          },
-          {
-            "h": "[SMM Chromium Flash] Glencore Confirms All Ferrochrome Furnaces Have Restarted in South Africa",
-            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM3FydjlyMmVBZ0xqd2tNMVZVWEZWY21xeWlSS0lxT3BibjdzWGV2U3JnUVRzRW5rc0dZVl9obnhmalNJdEN1V0lobThrMUVYMEFYam5ycmJJSjIwQU4zazQxZ1pCQ0NqamdsX2oyVVRvNWNJOE1oN3RDdEFUazNmbFV1SWp3ckxxdlBYUUJxNlY4d2RIT3VjQlZSUW93UFNGTVpTQ1dDTV91aGV2SGNoMXZ3NDlHU3FyQTJLRlBBV1BEU1U3OUVzbk4xS1owVnpFNE5zM2RvNHpfcTZhSDNwUE1EVzdaTzB5WVF4OFVsczN3RzdHSk1YOTJXVQ?oc=5",
-            "src": "Shanghai Metals Market",
-            "t": "2026-12-09T15:05:00+02:00"
           }
         ]
       },
@@ -9927,6 +9915,35 @@
             }
           ]
         },
+        "Xavier Wagner": {
+          "n": 4,
+          "items": [
+            {
+              "h": "[SMM Chromium Flash] Glencore Confirms All Ferrochrome Furnaces Have Restarted in South Africa",
+              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM3FydjlyMmVBZ0xqd2tNMVZVWEZWY21xeWlSS0lxT3BibjdzWGV2U3JnUVRzRW5rc0dZVl9obnhmalNJdEN1V0lobThrMUVYMEFYam5ycmJJSjIwQU4zazQxZ1pCQ0NqamdsX2oyVVRvNWNJOE1oN3RDdEFUazNmbFV1SWp3ckxxdlBYUUJxNlY4d2RIT3VjQlZSUW93UFNGTVpTQ1dDTV91aGV2SGNoMXZ3NDlHU3FyQTJLRlBBV1BEU1U3OUVzbk4xS1owVnpFNE5zM2RvNHpfcTZhSDNwUE1EVzdaTzB5WVF4OFVsczN3RzdHSk1YOTJXVQ?oc=5",
+              "src": "Shanghai Metals Market",
+              "t": "2026-12-09T15:05:00+02:00"
+            },
+            {
+              "h": "Ferrochrome 'back', coal ‘great’, Astron ‘stellar’ – Glencore on business in South Africa",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbXQtQWhCS2R1T2N4b2xaVnRMQXZ5eFNURnFRQnNzMjZzZnVOOFlhVzBCSnRhbXZjSGVSNVg2RHA0LUhDeEc0MEZoejJ5VUtpNEFKNVNTRzEzb1hxVGZyS045dTliUkloN1RxUzF4Q2pNN3RmQktWd1c0MlFQejlmUXJKSUx6TG50N2NPNVdRYWJpSzVqNUxtaHpMRndFaGFLMFlpYm52Umc5dEd1TWhfeEFxdzROcXJWZ3MxRG5oTWxXOWk3?oc=5",
+              "src": "Mining Weekly",
+              "t": "2026-12-08T14:08:00+02:00"
+            },
+            {
+              "h": "Glencore Raises Trading Outlook, Accelerates Copper Projects as Spending Climbs",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZnRIZVlFVU1PMTdIT0FIbjdDTE5TQ3oyUDlnZ1pSNHdWS1RJTEZwSUVHS1RibGl5TXhNaVFXWDJ1cGcwb2pwSFBwOWd1VFBHS2QzdmRVQVZUc19oUjhLeHJqZExHWHBrYnVtSlgxMko5TW9IeHNhNTJVQ1VIMG1oeTRJdFhkMVdkQ1dVSzVfV2EyY0hzTl9SLTUtMXV1OUVaQUFwLUdJLVBSYVdNM3d1S24wZDUzX09uR0w0cVBBYW5hc0FNVldtaUhZODBRcVBJLU12eW93?oc=5",
+              "src": "TradingView",
+              "t": "2026-12-07T17:12:36+02:00"
+            },
+            {
+              "h": "Glencore reportedly hands industrial coal unit to Colin Glasenberg, Bloomberg News says",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcll3ZXQ4dTAtY3gwLWZMQkhNVmg5M0s3Z1Q0MnpaaVpXZWg5VlBaSFNwMzV1N3IzbVgya2RWUHlrQUVxQlBUSjVWMUJjbjBqaWNxOW1pM2pxYzZzLXZVdF9lbS03UktpcjM1YVI4XzZWS2FqcHVpRHltaFhiVUpzSGduSl9pelVZSzNwMU5lM0RGbXZJaGhvMmNDOFlVUU5SVVh3OHlkcjRfZkQ5a2U2ZGln?oc=5",
+              "src": "energynews.pro",
+              "t": "2026-11-26T10:00:00+02:00"
+            }
+          ]
+        },
         "Kalidas Madhavpeddi": {
           "n": 0,
           "items": [
@@ -9973,7 +9990,7 @@
     },
     "NED": {
       "company": {
-        "n": 95,
+        "n": 94,
         "items": [
           {
             "h": "Nedbank gives out tips for shopping safely in December",
@@ -9988,22 +10005,10 @@
             "t": "2026-12-14T11:17:07+02:00"
           },
           {
-            "h": "Riders leave Windhoek on the 22nd Nedbank Desert Dash The 236 solo riders of the 22nd Nedbank Desert Dash rolled out of The Grove Mall in Windhoek at 14:00 today, the first of 1 150 riders heading 401 km through the Namib to Swakopmund. Two-perso",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lYzdRakJMaWh4UVZ5ZVJnVi1xUW5CMUZuVG41Nm9iR2pfTWxNMnhNQTBrTjlJUW0wbzQwMjJkeVlVa0Z0QkpUbEVJS1M1eWk4TmFfTXRB?oc=5",
-            "src": "Instagram",
-            "t": "2026-12-11T15:45:55+02:00"
-          },
-          {
             "h": "Major champions warn of fierce Sun City examination as Nedbank Golf Challenge gets underway",
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWU5aRnFhN3pIbnJWVU5lOV83a0YtTS1GeTZQQVlQMF81LVRwVTdBQmgwRzZYTFJxMzk5SXEyRGY1OHRObkFKbG96R1puaG52ZHQwSzU1NzFFLTNBcEdPUEk2c2VYRWlaZ0QzX3U2ekdUbmVqVkt1LTl4VV9KQlZkU05MWEU5cFlyRTZVbjVEZ1djX2xTb3IyX2pKMlVORGhPSDg0SE9Fd1ROeVZzR0c3X1ZfYUdVcWxRY3hYWG1nODR6SkRVSGFpQ3VOSGU?oc=5",
             "src": "IOL",
             "t": "2026-12-11T13:33:10+02:00"
-          },
-          {
-            "h": "Ookla outage ranking: Microsoft tops 2026 as Nedbank lists",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1bzVhaS1fcXZjaWhVNW4zT2R2T2NmbVNqQlNILTZRbjIyb2llMnVQSTJIR3JXLXJFNS12TUxZZTFYWnpMMW41czJOaVFUSnhZd3FQN1ZrSVJYTHd6LXRsX01UTmNjdw?oc=5",
-            "src": "DNE Africa",
-            "t": "2026-12-10T14:35:00+02:00"
           },
           {
             "h": "Nedbank joins Microsoft and Meta on list of year’s worst outages",
@@ -10040,6 +10045,12 @@
             "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0gyTWw4U2FWZHJha0xjMEJCb1NJb2t4NE5QN2lZYlR0Q1g1QUFEVENZeUZoRFFfNkpKVV9oR2RpS3pBSUVJamtLd3RKMzlhUXdHd04yc1F0cGRPbl9KYm51SFREc1BJVWM4MFpjdjVkUFVDcmlyVEpVREZyWlZrOExsYi1DZmw5UHBVWDV0VHM5aHZmWjJCVGRuRUFoa1o3SnlWWlZxTGhZYUxwcnhJcER1aUs5Y3dFbW9MU3MzR2pTWjJZMnJIeWhiamJTamt2QnJCeGNNVDFtbE1xYjNLRGlJMVNUSUJOaXl1RUlzWDlmUkJaZWVWMThMb1R0UFBscXc?oc=5",
             "src": "DP World Tour",
             "t": "2026-12-07T14:53:59+02:00"
+          },
+          {
+            "h": "How much every golfer earned at the 2026 Nedbank Golf Challenge",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEQzYTlyeW91bFFxSS1LQ0dkZ2F0c0hVY2NhTlpMdkR6Ql9FYzZwdHd6ejlpT0xuYmp0T2hlY2lZS0pUR1AySE91NEFyVVoyUEtjNXczNUlLcGhjcFkwVlBzNTNTdHp6LVQxUEpoTWlQN0NKbVN3a0dFZXpMOU1JaW9VRzRXOFpMNkZ6Z3FKZmZKMTZZODctT0VzUUhTcU5iYkxFeDZxcERidDQ?oc=5",
+            "src": "The South African",
+            "t": "2026-12-07T12:50:53+02:00"
           },
           {
             "h": "How much money the South African players won at the Nedbank Golf Challenge",
@@ -10094,6 +10105,12 @@
             "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUmFUVHc3NUVmSXVmenZlOUczdF9IMDVZbGZ0VVVkdHZBdmxCYTFqV1pFdUR2Mi1oT2tSYklrWXBfbTRsUmJQdEF2VVdlTmNIa1VtUFZjZ2RiR1ItOEpoc2xFcmM1RVR5VGtGMGI4U3o2Y0VCbVdtSGdlWURPQ3NzS2FjV2xRWEtnYUFOaQ?oc=5",
             "src": "Golf Monthly",
             "t": "2026-12-06T18:18:36+02:00"
+          },
+          {
+            "h": "Nedbank Golf Challenge | Day four highlights",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE1iWGxTSGdBd3NhQWhtcUlabEU0VWtlUEN3ZlRDbmtGMUR4Nzg0b0NwOVFfM0lVZUpTVVZCNE9xRVVHRXBRSWpFd0dUbFVTUmVYcTF6QmFBS2xNdF9jQk1MZUhkRV90Z1BuZlhFMjdKd3ZCbDBvS2dlN05PY1pYdFU4Slc1bXQzQXBqM2NoOWg3QQ?oc=5",
+            "src": "Sky Sports",
+            "t": "2026-12-06T18:15:29+02:00"
           }
         ]
       },
@@ -10506,7 +10523,7 @@
     },
     "ANH": {
       "company": {
-        "n": 33,
+        "n": 32,
         "items": [
           {
             "h": "Anheuser-Busch InBev stock: FNC plans USD 14 million expansion",
@@ -10521,14 +10538,14 @@
             "t": "2026-12-11T21:18:53+02:00"
           },
           {
-            "h": "Top Anheuser-Busch InBev SA/NV (BUD) Competitors 2026",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YRzIwZHlROHlxbmczM3M3TUNfc0JwZkxCVF9RMElqNDFxSzJNS3NYMmozeTNkNzRzM1NrWDQ0bDlSVUVJaFR2VW1KcFhPY2d6d294ZHBMTWF2UC1PeEdoSkpxSHgxdGxQa09ORVN1NWYwMmlvVWdTTVEtSTg?oc=5",
+            "h": "Anheuser-Busch InBev SA/NV (BUD) 10K Form and Latest SEC Filings 2026",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEdXRuV0lKMW9pOUJfSU11TENyaTItbDBqNUdFVmd5OWxXX2Y1MjlNYlZleW92MDZQeXU5ZVRJWkVoZDliN2xCa3Y2cmwwdVRHZ2tNNF91TmlZSGhnamI2R3FnWHlDZw?oc=5",
             "src": "MarketBeat",
             "t": "2026-12-11T10:00:00+02:00"
           },
           {
-            "h": "Anheuser-Busch InBev SA/NV (BUD) 10K Form and Latest SEC Filings 2026",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEdXRuV0lKMW9pOUJfSU11TENyaTItbDBqNUdFVmd5OWxXX2Y1MjlNYlZleW92MDZQeXU5ZVRJWkVoZDliN2xCa3Y2cmwwdVRHZ2tNNF91TmlZSGhnamI2R3FnWHlDZw?oc=5",
+            "h": "Top Anheuser-Busch InBev SA/NV (BUD) Competitors 2026",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YRzIwZHlROHlxbmczM3M3TUNfc0JwZkxCVF9RMElqNDFxSzJNS3NYMmozeTNkNzRzM1NrWDQ0bDlSVUVJaFR2VW1KcFhPY2d6d294ZHBMTWF2UC1PeEdoSkpxSHgxdGxQa09ORVN1NWYwMmlvVWdTTVEtSTg?oc=5",
             "src": "MarketBeat",
             "t": "2026-12-11T10:00:00+02:00"
           },
@@ -10555,12 +10572,6 @@
             "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbXkya0dYRXhkdGlMMDE0RjMwd1laR1NiYWpmM1pfQ0h6d1lNSGhSa0Z0dElTZi1rcFRmNFRJSlZTakR4c2pMdHF0VEIyTjBOWlBRcHFBeGFFQndER0RZRmtMQVMzLTQtUExMajZ3eEoxaFNSV0RTLXdVLWpfTWNWbXlR?oc=5",
             "src": "manifest-media.in",
             "t": "2026-12-07T10:28:46+02:00"
-          },
-          {
-            "h": "Anheuser-Busch Inbev SA/NV Npv (LSE:0RJI) Brings current company announcement Into Sharp Focus",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWXpZVHFydE9nc2xySmhGOXg5ZHFmSk8tZFdoM1FBUi02cllYeWxFU0Y4VUMtZm9GVHlneW0yX0dMamZudWtZY245cHRka3dDa293Qmo5UFM2cjIxeENkRm1odTdZNjV3U2pveHBHM0gwcDRfV09SZ2JOcURjeFBPcG9la2duczg4RFM5bTc3ZUdiWmplakEyemc2SWpiUExGbXFpb1VtUnBHT1N2bUppdko5el91aWhIYWRLTkttS1VUSVY0b0pCSko4bUlmYXFD?oc=5",
-            "src": "Kalkine Media",
-            "t": "2026-12-07T08:40:00+02:00"
           },
           {
             "h": "Bratin Roy exits AB InBev India after nearly a decade",
@@ -10590,7 +10601,7 @@
             "h": "Treasury Wine Estates appoints former AB InBev Chair Olivier Goudet to board",
             "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXNSRDRFZ3BFcWRtT01mcUJ0bmk0a1ZkZEd5QWpOTExOdmE2YUpaX2s5VjBtUVA1UHBYa0IyUzZLZHhWclVWZm1aOXhyYUxuMjhRNzh2SlkxTVBkbm4xdlR5WmN4NFVQVlpoMjFGNnFNZC1RNjUtaEE0R3p3c2lHR2pFZ3BpM3Z1cVA4Nk1WSTgyeHBROEJaZ0dBVXg5cWZQTXBRZ1luTkx6LXExaGc?oc=5",
             "src": "Food Business Middle East & Africa",
-            "t": "2026-12-03T10:00:00+02:00"
+            "t": "2026-12-03T14:35:38+02:00"
           },
           {
             "h": "AB InBev to invest again in Michelob Ultra brewing",
@@ -10626,6 +10637,12 @@
             "h": "AB InBev continues to fall amid rumors of an Altria stake sale",
             "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRHRfQWt3MXk1WWZXdTVDc3B2US1yak1EQ2pqTkNjSU1uaTQtaGVseEtSVVNSNWpYNF91eUd6WEtXSUlubFZJdjgzMkh1RjRacnN3VlczWllmM0djaVZLWm5saEZaMFZHVm1MVHowS1kwLS1BTFFNZGF4cVpaQlFGcEFvajJUbjFhTGh6Z05BOTNhOGRWeEJNcEx3M0ZxRTBiVnMtT0IyYno3N3AtWHRyNzlmejc3aHRSRHRMSnZyQW53YjR6N2ZkUi1EMTU5aThjMW91TGV0akdxOWNKakp6ejloNVE5d1V0Wm5B?oc=5",
             "src": "marketscreener.com",
+            "t": "2026-11-27T10:00:00+02:00"
+          },
+          {
+            "h": "Altria’s Interest in Imperial May Affect Its AB InBev Stake",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVzlyMFotVTZfQ2ZQYmk0ZmdhT29SS2xEVHF5Mmlzdzd3TEdqSThXM2R4RjRLMl9wbHdfYXI2TnRFWGVwRUdXRGNndm00Q1h2RU9RVWhrTmprU2VXOWc4REFHT1N5UVdDSTBhMGtWM0tVZmRxazVpNjhfXzBRNTVpdUxULWl1LW9acEkzWS1KR2lxR01tdkdNN1djX0lfUUFLcXo2eUFUZUV6LUl0UVhPV2dzRmpOUQ?oc=5",
+            "src": "Bloomberg",
             "t": "2026-11-27T10:00:00+02:00"
           }
         ]
