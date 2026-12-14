@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:06:40+02:00",
+  "updated": "2026-12-14T23:36:38+02:00",
   "trackers": {
     "CFR": {
       "company": {
@@ -48,6 +48,12 @@
             "t": "2026-12-09T22:02:08+02:00"
           },
           {
+            "h": "Richemont Poised to Quit De Beers Bid",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qM0t1c0VFZXNjam9zTW1lS0U1SmZ0X2xoaV9VN214cGJpZ21ncGNMcE1PNUljUVg2RHBaWGtZcU9ONWJZU29CbTEwN3RKX0plMHI1N2t4RkdNQ3VJTzZxeVFUM1U?oc=5",
+            "src": "IDEX Online",
+            "t": "2026-12-09T18:59:33+02:00"
+          },
+          {
             "h": "Anglo American stock: Richemont exits De Beers bid",
             "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNenNSWVBZTTdwMWNzVllLRG83bVNZUll0RDFocjJReEVud1pQdVlPNkVmc2IyVDFEMVJsdi1mTkJfN2Qxc1MyTVB3T2ktc3J2LXhYN010MWFZUVIzdTZtUThRZ2dhd3p3NldocnNZdC1kQlUtTXFnU0VHZ25XeGFjUWxQNWVmTkRrbUxuRHlaTG9LVGZnRTE2MEF4RGpoYnJYQzYxN2lBRnV5bUZTZ3Y0dXV3?oc=5",
             "src": "ad-hoc-news.de",
@@ -70,12 +76,6 @@
             "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZVpTVktYendKVFhYNjhNQ1lJSkFISXVYZU16UFRpcmlPM2FaemVoWEp0Yjd0STQ3RTRjRW5Idmh4eFNZS1Z6SE5iNDZFWDViYldKcE4xdnpQdmM2ejYwdHlkMlVudFNYOXd1YXBXT29HaDFPR3BoRGpVZ2hGdFh4dnpLR2NjdWdoZzVNRk1XQkUzLUoyQmRCR1ZpbktJLUI5OVoxMl9nQVhvNUs4dHJ1WTZEYXFMT2xiYzdxQ3Q0UXNRTXoydFRxag?oc=5",
             "src": "ad-hoc-news.de",
             "t": "2026-12-09T11:11:12+02:00"
-          },
-          {
-            "h": "Richemont Poised to Quit De Beers Bid",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TQnVCZUZwa0stVnFhN3AzcGhvSDB6akQwdmRkdkRhLXd2MTcxeEpSX3hrc2ZiTVJ5WlNwQktNNmliQUZxcHQ2V2FlU1RKeXR0RFZpeE5hdS1ZUDA?oc=5",
-            "src": "IDEX Online",
-            "t": "2026-12-09T10:39:17+02:00"
           },
           {
             "h": "Richemont Weighs De Beers Role as Anglo American's $1 Billion Year-End Sale Slips",
@@ -1108,8 +1108,14 @@
     },
     "BHG": {
       "company": {
-        "n": 77,
+        "n": 80,
         "items": [
+          {
+            "h": "Weekly Recap: BHP upgraded to Buy with $90 target and updates Pilbara native title deal",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRlI2aEJNTG8zVlBnaEdVZElnYW9MZFhPa25EaXhSYU1nQkFWQThPUW12M2NSd3JvV1FiZGZXcW1BNnRXTm5za1BGSWJwZ0dTR1FPS2w3QnY0U2dFaXhqcGhwOUpGWmRkQWp5cVRNU1BfTHczWktfbXBaOHlUd0hvOEhzeEVDbGRaVklpeENabDkxR09CV3lIb0hCbGxWMGkxaGNTTl9JQUM4TXI4aUFSaWxucGpZc05qR1FXWkdxRks3d3ZwTnRmYkJxLUd1V0UwY1dEdFAyTHh5OTJBd1ExZQ?oc=5",
+            "src": "TradingView",
+            "t": "2026-12-14T23:00:00+02:00"
+          },
           {
             "h": "BHP leverages a copper-AI feedback loop",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT25TWEpXbnJydWxLd3ljVmMwdm51TWZNMGhyV3dEbTVITnZxN3hjbjB6NWxyN295ZEkyN2l3eXREUXZPaHVVMEthME1xcW41clV0Z1FYODNkeTZ2STlsbUNpSGVlN1BLMnh4WWFaTHlVZWlac2xsMTlTWV9HdlEtU1JIX245N00yQUlIN3FaSlBuRFY3WWUxSlphaEZhMXROMzFudkstVndRZWxi?oc=5",
@@ -1133,6 +1139,12 @@
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVEJNZVA4WkFZcm1oN1J5QUhpUHBOM2tuTVR4dXhQUEVhU2R2Ylp2NEVYN0w4ZmtqbUNzbk1jYVpMUWM4aVBEdUtPQm4xR2tQbE5GZmZLbHZOT0lOUGJrNzVqR3ZPYTdadjY2WjdRaURvVnI5anZBMzdXazNMTFNVMWExazVNRG1nX1dmRllHaEoyc3E3S2ZtRlZfWVRpcXlGUDJkV1U1d0tFOVdqeWdhOHNTQ0JhLXhHck9xTmFOMXd6Tlk0ajdpVjV0dnQ?oc=5",
             "src": "Global Mining Review",
             "t": "2026-12-14T14:07:51+02:00"
+          },
+          {
+            "h": "BHP And Banjima Sign MoU To Explore Clean Energy Projects In Western Australia",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVVHcHBXTTRQeU9sbC01U3BFZmh5N2NKWk5zcWFyNHZ6enpxUXNubE9fYldOdE14NmMwMFBvQWg1SC13bDRrUWJfS24xM1dPS0lNYUxtMWRJLU5KbERiS3Y4aU05amVFNDJnVUFqcENWd0NrbXNvR3lQRUI0c01jeWswZFJXclRDdnA4cU9CMnBXTzJDdmk2VTB4S3ZqRUpSajJvS0pRR25tTWlHc012U2Vjd2FHdw?oc=5",
+            "src": "SolarQuarter",
+            "t": "2026-12-14T13:14:44+02:00"
           },
           {
             "h": "Rio Tinto, BHP Get Support From Bottoming Iron Ore Market, Says Jefferies",
@@ -1217,18 +1229,6 @@
             "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNWHBJZFk0RjNmc3UxTUlUbS05eTcyeGJkWXNWOVIxME9XWDI1bFczckV6RnRXY0xNNnhNSkpQRDk2RnJNUnFzYWJoVXdVRVlPbUdsQTFCb0dvam5fU0dUMFpKN1MtMWE2R2tVU0FISEhfWlRJbjhZeHVEVFVOT3JKelBmS2I4cDZQaS13VTVzMlQ1TU5xVUJoWDRNa25Oa0l1cG1ZaXI5UENxdWdwckk4N2Y1WEJFaGJwYk94YnJzaEZvNHFFTzU0Y0p0TlZYWUNKSlMwRjQ2VEdtY0lmbG1CQ01ZakNLN0dxN0Z3MlY2ZWVjZTZHd3FIemZMampSbFZKSk10VFNQZzk2bnc1MEFET2gyTU1HYUI3bU11ZFF6UVNldWFvNEo1bE5hQQ?oc=5",
             "src": "Moomoo",
             "t": "2026-12-11T09:02:09+02:00"
-          },
-          {
-            "h": "BHP contractor loses bus-stop sacking appeal as mine worker keeps reinstatement",
-            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORE9jeUVDX2x6N0JjSkplREY3U1dkR2ZmVXdHYWR0cTVzQmx2US13eFVPRjBlUlVsWGNaaTZkM0FIX2lnTC1GZEZGZ2xhOUZ5TVNDUF96Y2htWE54VHhRRzdxdFg1T1JvQWliRExYeDdwRENPV2JLODY4a2pfUklsNFRQWU5ZNDdFM3RPaU5oN2hQdGVlaEhBSzNDa2ZwOTdKSjVGZ1ItenVxOWVSZXdVLWJiZi1adFM3VTQ5TGhON1NKckMtRy1pVENNNmxYaVFxeUJaNE9TeXgwUQ?oc=5",
-            "src": "Human Resources Director",
-            "t": "2026-12-11T08:32:26+02:00"
-          },
-          {
-            "h": "BHP : How AI is transforming copper mining in Chile",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHkwaWJSZEZPN1VicU5jTk5xOTJIYkZ4bURyTjdsdHY5WWloVG1LQm1wWmd1U0IwM2dYMno3YTBWM25UYzE0SkNkWUtnbktsNUp2ank3QVd5cXNnWkhFM2lMVndxU3kyM3ZxZDUwTGxNLUNTUndOZTYwanowUjZBbzBlMlVfdHlsU3g4XzJLbFpWTjRfS0duWkpfeHFCMk1RanJmQQ?oc=5",
-            "src": "www.marketscreener.com",
-            "t": "2026-12-11T04:19:05+02:00"
           }
         ]
       },
@@ -2063,7 +2063,7 @@
     },
     "BTI": {
       "company": {
-        "n": 32,
+        "n": 31,
         "items": [
           {
             "h": "BAT Global Travel Retail unveils VELO Alpine Edition, rolls out European airport activations",
@@ -2189,7 +2189,7 @@
       },
       "people": {
         "Tadeu Marroco": {
-          "n": 8,
+          "n": 9,
           "items": [
             {
               "h": "Special Report｜BAT's 2026 Trading Update: New Category Revenue Set to Grow Around 15%, With Increased VELO Investment, a Higher Vapour Outlook and Heated Tobacco Loss Reduction From 2027",
@@ -2202,6 +2202,12 @@
               "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYllUQlZuWHotOHVQV09BVW95QmViSW9YNnpTQXlUSkVQQThIU0FrR09sMU43ZEFNdXJsdURKRTBWdWRrbEhRbEg3elY2T01QM3MyNGVlQ0RaYjRoNGRrbmxHdlZlS2dXODVwQWxOWWctc1p3bnBNREJ0VlN5eEdmOHEwdmlKaXZHelFmREtjakh6bUw0c3Z2eTIwVzRwYmtlUllYSTVtMWl1dHp6QnViWDVLS25JdHZuTktueERR?oc=5",
               "src": "Wisbech Standard",
               "t": "2026-12-08T11:52:10+02:00"
+            },
+            {
+              "h": "BAT checks out, ITC Hotels faces real growth test",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQm9acUd1dTRMVFVEYVMzWU16bVVaSXFwc0lmZ1pPZ21lX0dLUlVka1lPQ1pqNWJrYm5HbkdGMkdDVWdiRUM5R202YTJ0dmlZbzljSzE5TnAtb3U1RnRpdXoxa0RxWHBCcG1BOUIxWnk0d0tNZW1NNkZKU01fZDNxU3N5VFpIc01OclBIY3o0clU0RzdYenNXc2trTUNFaU5lU1lQMXVEdHVpMVXSAbIBQVVfeXFMTWZ0cktmMXpYeGZ4eV8wNFV0SV9ZTWprR1ExY1BGVHI2cnFmYnpPSjNTV2s0SzVhX0g3VElicGZvM0E3U1R2VG5aQUlqWkpBZm0yU2E2clNIYTFORTN4U1NGalZEUlhLZjRnazNFNkx2bUtqVS1FSVpWcm93SjZSSmVLS2xtYWg1Q0Q3WW9FdXBlTWVDQUlxOHBhSjNIVDBTaENEVDVOU3BIc3NmUEpQMWotUQ?oc=5",
+              "src": "The Financial Express",
+              "t": "2026-12-04T15:56:19+02:00"
             },
             {
               "h": "BAT exits ITC Hotels in Rs 2,340-cr block deal",
@@ -4110,15 +4116,15 @@
             "t": "2026-11-25T10:00:00+02:00"
           },
           {
-            "h": "Media24 poised for growth and return to profit, says Naspers finance chief",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbzgxUUN5Y3h5UlRMVk5hZjVCdGM4aGFCSFNlUDVaNW5QWkEwZ1l2cXEtbERRTTQwRGI2Umdub1N1U0tuSkhLTkJZSTlBTkplZEt1c2dTVTJfX3lsc1NqOVgyUTd0VzR5WWdtZWU4aEMtOG5ZZmlnSHNqOXFwRHpwdTJ5cTU2ZVpnMks0dHFodmJ5d1pfV0VJYUxISGhRdVk5Mm9vaTRCVWJoWmFHcXI3cW14NzB3MGxXNlE4LTRNS1lTMm8?oc=5",
-            "src": "Business Day",
-            "t": "2026-11-25T10:00:00+02:00"
-          },
-          {
             "h": "Koos Bekker’s Naspers revenue jumps 55%",
             "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQk1OdWZuaWpXU1E1WnI3WkFtSGx6enAzaE14amxJcUpwNXZOby1vRWpnZW5xeGdRZDZhd2ZWMGhiXy1qRVhjczB0QjhxVEtiQURlRl82cGo4VDM2Q1VraldxRTJCcW1vaDU4NU9YSkdFNzN6Nk1RNExFYk16Mzg4VlB6MFdJSGE2dEYwZ0x0ZVJZLU9hVG03WWJBN04zZkU5R3VnU1c4Y1Z5RGdlY1BMaDVuYVQ1ODFuT2VrTUF6YmdUM0gt?oc=5",
             "src": "Billionaires.Africa",
+            "t": "2026-11-25T10:00:00+02:00"
+          },
+          {
+            "h": "Media24 poised for growth and return to profit, says Naspers finance chief",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbzgxUUN5Y3h5UlRMVk5hZjVCdGM4aGFCSFNlUDVaNW5QWkEwZ1l2cXEtbERRTTQwRGI2Umdub1N1U0tuSkhLTkJZSTlBTkplZEt1c2dTVTJfX3lsc1NqOVgyUTd0VzR5WWdtZWU4aEMtOG5ZZmlnSHNqOXFwRHpwdTJ5cTU2ZVpnMks0dHFodmJ5d1pfV0VJYUxISGhRdVk5Mm9vaTRCVWJoWmFHcXI3cW14NzB3MGxXNlE4LTRNS1lTMm8?oc=5",
+            "src": "Business Day",
             "t": "2026-11-25T10:00:00+02:00"
           }
         ]
@@ -5902,8 +5908,14 @@
     },
     "VAL": {
       "company": {
-        "n": 7,
+        "n": 8,
         "items": [
+          {
+            "h": "How Platinum Snapped Higher on Fed Day, and What It Means for Valterra Platinum (LSE:VALT)",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWllBc3g0SUNmNmI5cWJaNnBPWGRLdzY0V1VnYjU3UmVicUdGX1VndElJQzJhRDlLRmtSVmZrcWFxd1FzajBsV05JR1dwUUVNRHJsaFFYdWJBS2E3bExObTBnYzZmVnpPbm5icG1LV3RmUnpVNFBYazhZUjRIRU12SnA4ekJMeHA2QmRld2pGMjFQSGdEZDdPOU1TeXBKV3N3T014Qm9ZTVR0YnhrSDRNLXlNdzdMNWNmRUFUTlJtTUdMekp4?oc=5",
+            "src": "kalkine.co.uk",
+            "t": "2026-12-10T08:12:00+02:00"
+          },
           {
             "h": "Valterra Share Price JSE: VAL Surges 10% as Platinum Earnings Surge and R15bn Dividend Boost Sentiment",
             "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmtoTlg4Rm9lQUxOZURDUWgyZXE3em9BMDRJUDU0N2hvNGc4V1E4WFBicndpR0tKdzRxamp5dUJwajZQUU5WSnpibnBZVHJCRS1wVl9DblNpY0E3aVE0SDk3WUVwbkFGNG1RaFFZMjRQYkVLSzJRU3NxblRGZ0FQWi1OOXZPUkJjZC1KUTFDc0tmcndyLW5Yb2pzOVlXT3NtUm9KY05tTGRpNVktWUIzUGFVSjRrUnFCcElZWE5RNTNRWmVYVUU0ZzZEbmw1TzFzS05zbEViZXFWeUU?oc=5",
@@ -6744,6 +6756,12 @@
         "n": 95,
         "items": [
           {
+            "h": "National Bank of Commerce agrees to buy Absa Bank Tanzania operations",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcVpsejBpaS1nWXEzR1hCZjUxWkloaERCanhGcnAzV3huckxORVJIME1UZHpTX0ozQzlkOTNhY2M4TlY0Zm12RUc1dGotNHZHemg1X0FkNU8xVUZ5a2VnSU5uZndMdWl1YlFHSGZKSE9yX015SWJzUkRHUGZIZ2poUzJlVzN4QQ?oc=5",
+            "src": "Yahoo Finance",
+            "t": "2026-12-14T13:54:35+02:00"
+          },
+          {
             "h": "Absa expands international payment routes with TerraPay",
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVBPSl9HY3pHYl9OT1hxdHcyRW5ERklIc2Vfa1BMNWxienFhaDVvQU03VnhpMXlieXRZZ1kxWmlHNmUxRTZmNWxSWWJocTBpSXVvUW5UUWg1dU5qZ3I2LUt1SVNMcWhXZVpTUEdHVHVzZGczalhmMXNFekIwUW1kZUZnVmJoWDhfMGNXNnp1dTE?oc=5",
             "src": "Yahoo Finance",
@@ -6756,12 +6774,6 @@
             "t": "2026-12-14T08:56:27+02:00"
           },
           {
-            "h": "SA’s Absa moves to build $3.5bn banking giant in East Africa after decade-long negotiations",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRE5hUlA1RjF1NC0yNDg3NjBwRzRSeWxDNnVFODJWNDJJWi1vZjZ1d2dLSzRrOERLcUItV05WNjQ1UFV5dkVWTDJaMG5BUEQ5OVBmdGpDVWk5UW9VTS0yMFk1VFR0U2F4bmZBank5ZE5nb1VwSGdTRmVwZWRyUjRGYlV3OVlYYTkzRExIZTVHekpHblozTVhLdHZDSnYxSUoyTWxsV2lDc0F0endaUUt6SUo0bTRsa1FMVjF6bTVxLUtVd3ZCSy1Yb1hn?oc=5",
-            "src": "African Insider",
-            "t": "2026-12-13T14:45:57+02:00"
-          },
-          {
             "h": "NBC to become Tanzania's third largest bank after acquiring Absa",
             "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFlYSXM3MzZCdmFrM2ZzNkJPTFc4Ui14N1prUVJQRm5MazNkSTM2ZXpMaFFma09YdmJaQW5JNTBPN1J4VW5MVVpoTkswTlloTEotdHpPd0ZzQ2EySnIxcUFvbnVmMUhWUEdMVTJpYTI5bHJIX2lodnpia2pSYXdxcTVuc2JHeDhoRWdaX2Npek9HSHoyWnRGclB5Z1c0Ri1Nc2RWdUVfYnF2WmZCWHpPNllYY3l5OFlKLXcxOU01VE5oZTA?oc=5",
             "src": "The Citizen",
@@ -6772,12 +6784,6 @@
             "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMVRlOTZQZEtKcnVKbEZpZ1lsbEU4Q0oyejdzSmxOUE5vdnlCTEllVkVib1hKMkV4NTlMQWNlUWFrd3JJLVJXbG5jZDRiSlJMUVl4Zkl1cXBIMU1WODdiRlR1THRFQUFkV0Z1cDRGZ1VlZDVkSzNDTE44TDBxZ1c5ZFY2ckwtM0YtTWZmZg?oc=5",
             "src": "Dabafinance",
             "t": "2026-12-13T10:21:00+02:00"
-          },
-          {
-            "h": "Absa brings two Tanzania banks together after a decade of talks",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPenA2Qk5GYUxmeDJxOEE1Q3NOZnFpeWpBek9CZjQ4dy0tbzVYelJoNDJJQTVrQVFXZEZWTl8wbEJGZkV3TzB6bDRGM0xaQU5FOGltSUNTU0lLb2Vfclg5NmRXYTE0UFk0eXlNMlhBeHN0X0pteUc0Q0pIc0paM0o0NG5MWHM1XzM1elo1OGl2Vm56Zw?oc=5",
-            "src": "Townpress Newspaper",
-            "t": "2026-12-12T23:47:29+02:00"
           },
           {
             "h": "NBC signs deal to buy Absa Bank Tanzania business for TSh35bn",
@@ -6850,6 +6856,12 @@
             "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaXdQdV9uVElncHdkN2h1ay15ZWtWamQyWER0eUxUdGlxRjR3QXBtNXZMRHpXaHVUVE0tazlqd0l2SXN1WjhvYTR3dVdhQ1RLb3lYUUxqSy1lamxPbEs1RDZROUltc255SWU5R0lnemlGMENyR2g0SThqazZkbV9ZZ1FmdkZaaUkxT1NGdlRWNk1xZEZScWpuLVZrMUN1R1NpWVAxcjRyRnlnMXRHWXc?oc=5",
             "src": "Business Day",
             "t": "2026-12-11T10:29:18+02:00"
+          },
+          {
+            "h": "National Bank of Commerce to buy Absa Bank Tanzania",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMUxJZFRXS0hldlNpbTdCZ0phRjZ3dkUwazQ1Z1g4a183XzFzLWg2N3VEMGtaSTNkT1BaM2R5WkkzTnoxakJmU2pCOWYzWDBfRzIzdzFGU2hxemx5aFROalY3WE9HbE9RZDZ4WE9kY2ZFdEhzQlJLbXZfY2hpVjJzQnlWWVc1eGE5S3JJSVF5UVluQ0NsNkJJVnFXM2tydnBWWTkzZFUzUQ?oc=5",
+            "src": "www.marketscreener.com",
+            "t": "2026-12-11T09:27:43+02:00"
           },
           {
             "h": "National Bank Of Commerce To Acquire Business Of Absa Bank Tanzania",
@@ -6990,7 +7002,7 @@
           ]
         },
         "Sitoyo Lopokoiyit": {
-          "n": 8,
+          "n": 9,
           "items": [
             {
               "h": "Absa taps TerraPay to widen cross-border payments",
@@ -7015,6 +7027,12 @@
               "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWnhsWXhPYkxTWTJ2SHBHRE9zMGJYaXMxX0loT1hnaW1WMkZzZWJ0QWNfWGxlZV9LOHlUdWt1MWs3bnNNZFpCYTRtOC1laml6R0g3MksxbW9DTWdJTHJpWXZCak1PdENOb2ZlekZBM1FRRXFBZjZ4M1Bkc1YxY3FJZk9CTEVKY0xYOXJDMlBwSnktWEdwQmxvTTNzaWhNR2lQNTBGSG9jVTRFUkRWbGFMUndmeW1sUQ?oc=5",
               "src": "Sowetan",
               "t": "2026-11-29T10:00:00+02:00"
+            },
+            {
+              "h": "Absa, Vodacom team up to bundle banking with mobile services",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVowLVAtTzFSdE53TGtpTjdnRThQZy1mX21KbUoxMGNGTDlXeXo4QlJxd3pnTnh3dGRKeEowanE4aHFOaGR1VzVWREpqbnhZZFVEWXZPa3VnRk01V3IzbGJ5eDhSR3FDS2Fra3FYZEZ1aG9kREU1Z3FzaU9pa3F6UktwTEJITzRPb29KMmp4VE5XanZ3NEQyOEJ3d1JCckpFSEdQSnViX2ZPZw?oc=5",
+              "src": "Africa Business Communities",
+              "t": "2026-11-26T10:00:00+02:00"
             },
             {
               "h": "How I spend my currency … with Sitoyo Lopokoiyit",
@@ -9735,6 +9753,12 @@
         "n": 88,
         "items": [
           {
+            "h": "Glencore sells New Caledonia nickel stake for just $1",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRHN4UVdyOWtvNWEwenIybDZ1U21lS2VIRkhwTVVTMXJDZ0tTRDRyLXB5XzRZbktIU0lKRW44OGtYMGQ3ZWVwZjFUWXRLdUticF9FbWxEVUlzTU13WFBtbVNJLWRMeXk1WmdtbHIyUFEzTkFvU0hSTktZS1JjaVpZMGNPZm15THZlT2stZkJtTHlNYUIyRDYxNnZoXzY?oc=5",
+            "src": "Canadian Mining Journal",
+            "t": "2026-12-14T19:08:57+02:00"
+          },
+          {
             "h": "Glencore DRC copper stake sale to US-backed Orion aims for March 2027",
             "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0o4YzdkdndqZy1hX2hYRnd4OUYwajNJSkNYZXZ5SWh5cjI0YXp3Y1ZBTlhoUE83ejZya3ZUR1pQaXJsXzl2OFAtcE9RRTBRb3pGMlEzSVY5Sms5aUJ4Wmg3MDBzN29mZlRwNWFsYW93ZTNWbm94NTNSbFhWU0FVLUNZWVptdEU?oc=5",
             "src": "Energy News Network",
@@ -9769,12 +9793,6 @@
             "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFpkVjVkMUhxejZvWG91bElxSVRSM3BzNGpLN1A3cXNOWERuamZ4MUhGaTdrZHJKY0JITFVBVUpnREZERUZqUWJxREdBa2M3OWFWVG1TS2lHd25nTFhNbTJUYU9ZTGpydDgtVGUydEtRaXZpN1hEOUZVbkhqSnM3UHh2TnNabGcxeTlfUHVja3ZMdmdPOGpiNnVaRS1mM0tIaXJRYzNkQmZ2TWVub2lObjJQaW9iMEJnbnZzV2xvbTlJSUo0WjR6bQ?oc=5",
             "src": "TradingView",
             "t": "2026-12-12T10:00:00+02:00"
-          },
-          {
-            "h": "Glencore sells New Caledonia nickel stake for just $1",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaVJYTzh2R3BObEhOSk02dnpEeGVmeHVseXZJbzg4YkVabDNCdTdnRjVFZXdvZ1N2UlFFY1FMM1N1eUFHVWF3OUgzY3AwZFZrWGtmMVRjT2FfTjJjMWxWWHkyeUZuaWRvd3RGeFZ4VDBKc1V3bjNPcklkbDRyTGlLb0tn?oc=5",
-            "src": "Mining.com",
-            "t": "2026-12-12T06:13:53+02:00"
           },
           {
             "h": "Glencore Unveils CA$400M Smelter Upgrade to Slash Arsenic Emissions",
@@ -9898,6 +9916,17 @@
             }
           ]
         },
+        "Steven Kalmin": {
+          "n": 1,
+          "items": [
+            {
+              "h": "Glencore Raises Trading Outlook, Accelerates Copper Projects as Spending Climbs",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZnRIZVlFVU1PMTdIT0FIbjdDTE5TQ3oyUDlnZ1pSNHdWS1RJTEZwSUVHS1RibGl5TXhNaVFXWDJ1cGcwb2pwSFBwOWd1VFBHS2QzdmRVQVZUc19oUjhLeHJqZExHWHBrYnVtSlgxMko5TW9IeHNhNTJVQ1VIMG1oeTRJdFhkMVdkQ1dVSzVfV2EyY0hzTl9SLTUtMXV1OUVaQUFwLUdJLVBSYVdNM3d1S24wZDUzX09uR0w0cVBBYW5hc0FNVldtaUhZODBRcVBJLU12eW93?oc=5",
+              "src": "TradingView",
+              "t": "2026-12-07T17:12:36+02:00"
+            }
+          ]
+        },
         "Kalidas Madhavpeddi": {
           "n": 0,
           "items": [
@@ -9944,7 +9973,7 @@
     },
     "NED": {
       "company": {
-        "n": 97,
+        "n": 95,
         "items": [
           {
             "h": "Nedbank gives out tips for shopping safely in December",
@@ -10181,6 +10210,12 @@
           "items": [
 
           ]
+        },
+        "Peter Wharton-Hood": {
+          "n": 0,
+          "items": [
+
+          ]
         }
       }
     },
@@ -10286,6 +10321,18 @@
           "items": [
 
           ]
+        },
+        "Dennis Cooke": {
+          "n": 0,
+          "items": [
+
+          ]
+        },
+        "Mark Connelly": {
+          "n": 0,
+          "items": [
+
+          ]
         }
       }
     },
@@ -10347,6 +10394,17 @@
           "n": 0,
           "items": [
 
+          ]
+        },
+        "Kuseni Dlamini": {
+          "n": 1,
+          "items": [
+            {
+              "h": "Sankofa Health Appoints Kuseni Dlamini As Chairman To Advance Africa’s Role In Global Medical AI",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa05US1pGUU5WNWdIWVltWWktRTZreFBSZXBoWUFnNzVLYVhTWVJXZnk1eTN3R3RXOEVsSTFha1EyS2hPZU5xMzJTX2hBVVBsX3EyX0p0RmNhdjVDbkpDaWlKUzRIZ0VabkhwQjdvUDJqZlE5XzJCUEtJWXZUTDRHN2tfTVRPNlR6ZnNyYTJsZzBYaGlSdk96VF8wMEo4UnFfQlc4M21RSUloSlp6X0hIUWhjdWU0WEhfWHlQVUloZjlqQ0VScWRWcHVRdEpiX0M1eWfSAdoBQVVfeXFMTWhQNmRkQnd4NnNEbkxGOGVYYUdsbnJoRENQZkQ0U2VMcWZuTzZtRm9LakMtNHA4ZkFJVHlzSldGejZZdHBRLXd1VGFfN1JqZ0NINGEyNTJsM0JMbklTZWRiU09pYVY0amRHQlFwY3pjUHRCOEx4NnphbnM5OFdGYjhUU0M4M2I5VXpQOEhta2VRYmwyejRyclk5b1FUNWJlN2hVelhpVHozcTNXX3UySFBjRG1Pb1BEQUdZU1dGWG5vMVRteTRqcG5IMkJxMVR3eVpXeXNkMndYekE?oc=5",
+              "src": "TechFinancials",
+              "t": "2026-12-08T09:01:27+02:00"
+            }
           ]
         },
         "Lorraine Hill": {
@@ -10437,12 +10495,18 @@
           "items": [
 
           ]
+        },
+        "Chris Mortimer": {
+          "n": 0,
+          "items": [
+
+          ]
         }
       }
     },
     "ANH": {
       "company": {
-        "n": 32,
+        "n": 33,
         "items": [
           {
             "h": "Anheuser-Busch InBev stock: FNC plans USD 14 million expansion",
@@ -10493,6 +10557,12 @@
             "t": "2026-12-07T10:28:46+02:00"
           },
           {
+            "h": "Anheuser-Busch Inbev SA/NV Npv (LSE:0RJI) Brings current company announcement Into Sharp Focus",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWXpZVHFydE9nc2xySmhGOXg5ZHFmSk8tZFdoM1FBUi02cllYeWxFU0Y4VUMtZm9GVHlneW0yX0dMamZudWtZY245cHRka3dDa293Qmo5UFM2cjIxeENkRm1odTdZNjV3U2pveHBHM0gwcDRfV09SZ2JOcURjeFBPcG9la2duczg4RFM5bTc3ZUdiWmplakEyemc2SWpiUExGbXFpb1VtUnBHT1N2bUppdko5el91aWhIYWRLTkttS1VUSVY0b0pCSko4bUlmYXFD?oc=5",
+            "src": "Kalkine Media",
+            "t": "2026-12-07T08:40:00+02:00"
+          },
+          {
             "h": "Bratin Roy exits AB InBev India after nearly a decade",
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQnp5NzIzTTZ4SHBTaUYtcnRObWFGLWpjMjBwb2ltY3FNX1ZGOXJIcGZQVlNNV0V3b3VYd1ExbGZPcE9Fa1k3VFlTWUtWOXNNOXg5YzN6VWVaMVdjclV3LU4xM3FQbXR4eUw5bktqaUR6cmZNSWl4SzZXMUF6bDRVSUREbTRsNXdHbUJkZEc2VDJldlMyUDU1SENUMGxaMDdNdWE1NTYxWjI5VkhCY3hhMEozeXl3YmttenMtV1NYbndDZWVpOGd3RkJWYjY?oc=5",
             "src": "Exchange4Media",
@@ -10520,7 +10590,7 @@
             "h": "Treasury Wine Estates appoints former AB InBev Chair Olivier Goudet to board",
             "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXNSRDRFZ3BFcWRtT01mcUJ0bmk0a1ZkZEd5QWpOTExOdmE2YUpaX2s5VjBtUVA1UHBYa0IyUzZLZHhWclVWZm1aOXhyYUxuMjhRNzh2SlkxTVBkbm4xdlR5WmN4NFVQVlpoMjFGNnFNZC1RNjUtaEE0R3p3c2lHR2pFZ3BpM3Z1cVA4Nk1WSTgyeHBROEJaZ0dBVXg5cWZQTXBRZ1luTkx6LXExaGc?oc=5",
             "src": "Food Business Middle East & Africa",
-            "t": "2026-12-03T14:35:38+02:00"
+            "t": "2026-12-03T10:00:00+02:00"
           },
           {
             "h": "AB InBev to invest again in Michelob Ultra brewing",
@@ -10557,12 +10627,6 @@
             "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRHRfQWt3MXk1WWZXdTVDc3B2US1yak1EQ2pqTkNjSU1uaTQtaGVseEtSVVNSNWpYNF91eUd6WEtXSUlubFZJdjgzMkh1RjRacnN3VlczWllmM0djaVZLWm5saEZaMFZHVm1MVHowS1kwLS1BTFFNZGF4cVpaQlFGcEFvajJUbjFhTGh6Z05BOTNhOGRWeEJNcEx3M0ZxRTBiVnMtT0IyYno3N3AtWHRyNzlmejc3aHRSRHRMSnZyQW53YjR6N2ZkUi1EMTU5aThjMW91TGV0akdxOWNKakp6ejloNVE5d1V0Wm5B?oc=5",
             "src": "marketscreener.com",
             "t": "2026-11-27T10:00:00+02:00"
-          },
-          {
-            "h": "Altria’s Interest in Imperial May Affect Its AB InBev Stake",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVzlyMFotVTZfQ2ZQYmk0ZmdhT29SS2xEVHF5Mmlzdzd3TEdqSThXM2R4RjRLMl9wbHdfYXI2TnRFWGVwRUdXRGNndm00Q1h2RU9RVWhrTmprU2VXOWc4REFHT1N5UVdDSTBhMGtWM0tVZmRxazVpNjhfXzBRNTVpdUxULWl1LW9acEkzWS1KR2lxR01tdkdNN1djX0lfUUFLcXo2eUFUZUV6LUl0UVhPV2dzRmpOUQ?oc=5",
-            "src": "Bloomberg",
-            "t": "2026-11-27T10:00:00+02:00"
           }
         ]
       },
@@ -10574,6 +10638,12 @@
           ]
         },
         "Fernando Tennenbaum": {
+          "n": 0,
+          "items": [
+
+          ]
+        },
+        "Martin Barrington": {
           "n": 0,
           "items": [
 
@@ -10619,6 +10689,17 @@
           "n": 0,
           "items": [
 
+          ]
+        },
+        "Brendan Whitworth": {
+          "n": 1,
+          "items": [
+            {
+              "h": "AB InBev pours $1.5m into Cutwater production",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhIYXJiZ0xoa25WcHNYN3NSdkJnOEJEYWpqRkhYcXI4bTBOWmYwRFBTWUtFVHVnVUczQVVUX09QbEctaWU4R29KOWYtVldfQTlNS0RLc29Nc2hDTVZsaUFhVnZJZ3g3WWIzdWY4eDdUamZsWUFKdkdsY1B0V01pc2ZuN1RQOUhSbFRfUURFQWFudw?oc=5",
+              "src": "The Spirits Business",
+              "t": "2026-11-16T10:00:00+02:00"
+            }
           ]
         },
         "Thiago Porto": {
@@ -10678,7 +10759,7 @@
     },
     "INP": {
       "company": {
-        "n": 41,
+        "n": 42,
         "items": [
           {
             "h": "Investec revenue rises to R26.6bn",
@@ -10691,6 +10772,12 @@
             "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPT3JpemlhLXF1QTZMSXFxUmJ5enVXNy0yQUZPYUpRUW4wR2hCRFdIMUlQRVRxdFQtanpQaUVYOEJjLVNaRjFwOXFaSmg3S3gyZWhIZ2hQeUJsMVlLTnZQWWhsOTJMNUtneXg5MTN5Um1xWkw5RTdwNHpwLUVRcC0tQUJLTzBkUVhXTGpybm5UTXFZTXdMUmtQSkZndnRkRGFEQWw2eURYVmRvc1RYN2ZOdWZnVEtZb2k3eTRlbHVZRGJFR0tVS0d6TWJEMkU0ZXBCYzJBTXF2bFY4TTllYkJIb2JyWFFCTFp4T0JnOEV1QlJZc1c3alpoLXZKODBlTVhNd0s1cHM2NEtyWTl2NWRXUXRwLXE4dkowZlFQYmNxYVRiLV9zbHAxOER0OGlQd0had1dGaHd5OTgyRlBGNlY4SEpqTi1ycnZwNDdHNGZkRGZOWjhCZWNGbS01dWtpUnV6?oc=5",
             "src": "www.marketscreener.com",
             "t": "2026-12-11T20:07:52+02:00"
+          },
+          {
+            "h": "Investec Bank Limited Announces Appointment of Pieter Jacobus Grové as Executive Director, Effective December 11, 2026",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOEFYMnJ3YVBkRC1rUlJPc0xwMC14QVdTbUhlZ3hKdHplLVBMSUJnN0VpbG92LUlaSm9XTm9qdWduT2xsbzRHNmxGRGV2NUl3SGVxcjVPckNHNXVWcmd1a0JjcDlsNERDdFJuUzd1a2dMTnlQSDRmYzFZVUg4T3VRN29pdmdfeVlTUXJ0NjBfRjJoN1VSbGhuMzZJNkVKbjkyZnI4WXJDYk5paE8zdkpqX3lOMnFhVjF2MVBCek5OZmp5MnMtYktOUGQweHFOUUdiUGRTSnA5R2QyVWtsWUtEU2hqX2VBejA?oc=5",
+            "src": "www.marketscreener.com",
+            "t": "2026-12-11T20:07:45+02:00"
           },
           {
             "h": "An alchemy of art beckons with 14th Investec Cape Town Art Fair",
@@ -10741,27 +10828,27 @@
             "t": "2026-11-23T20:49:00+02:00"
           },
           {
-            "h": "Shoprite and Investec seal deal to take the fight to Capitec",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN0lQMjZRa2w3QU53UnQwVENHZC11Z0ZkQzg1ZHRneGNQVzhXQ3FnY0RzRi1IbENPeWVwMWEwSldIS0p3bFVfbUdLUEc0Z3NBSzQyVnB5RkFTdnZLYWtrTlVXcjlSQkFxNnIwMkk2V3J1SkZ4RTVoOW9ZR2VtcWxEY0liaVpaRGRiMGk5dHVEMlBUTXJ0MnBKMG04OXFkbVVCWkRwdGFKMGdkSk1KR3hRMGFxcw?oc=5",
-            "src": "Daily Investor",
-            "t": "2026-11-23T10:00:00+02:00"
-          },
-          {
             "h": "Shoprite, Investec Expand Into Fintech via DNI Deal",
             "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZkoxTmRHNXBKbThFQ0xCNjRTQUxPZ1JTdmFUTC1sYTVjYzRkX2VROExLdkxnbldqOHVoSnhjN0FlS3A3ckp6OHoybFF4VTFuS3Q4LTRyaTV1VHhkRGNmeW9QYy1Uc1NhcGVjSVF2dXB6U1FpcHNzRDctOFVhWkhFUkpTUTlGeVBmX0xydnlVbzRUUQ?oc=5",
             "src": "Briefs Finance",
             "t": "2026-11-23T10:00:00+02:00"
           },
           {
-            "h": "Shoprite, Investec Deepen Retail Banking, Mobile Bets With DNI",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUWdZR0pIaVNUV0V5Wm1LUHFEeEFDc01rSEYwdjJVSXlvY0g4MUcxaEk1Z0pZZ010SllEX2d2Q2dYS0JMQ3p5UDFjSG5HTFhoUmpFcU1Uak82T0RRVjEzOEVLMHNOalJuMlhmczJXSEs3V2xQdFhUSDduWU1KNjJCbU9HMWVPM3U2c1dKdFJtbDJwaUYyTzZQUV9NbUJpdEVnTVlzOHlIbnRDU0ZVQ1ROVQ?oc=5",
-            "src": "Bloomberg.com",
+            "h": "Shoprite and Investec seal deal to take the fight to Capitec",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN0lQMjZRa2w3QU53UnQwVENHZC11Z0ZkQzg1ZHRneGNQVzhXQ3FnY0RzRi1IbENPeWVwMWEwSldIS0p3bFVfbUdLUEc0Z3NBSzQyVnB5RkFTdnZLYWtrTlVXcjlSQkFxNnIwMkk2V3J1SkZ4RTVoOW9ZR2VtcWxEY0liaVpaRGRiMGk5dHVEMlBUTXJ0MnBKMG04OXFkbVVCWkRwdGFKMGdkSk1KR3hRMGFxcw?oc=5",
+            "src": "Daily Investor",
             "t": "2026-11-23T10:00:00+02:00"
           },
           {
             "h": "Shoprite to expand financial services through R5.5bn DNI and Investec partnerships",
             "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTWpxWUJlUjZ3OFRtUFBmdHNYTWpiUWZwbjVmT0wwY3BtY2hoQnZxM0ZtWHpxTDU4SGwyUnFkSzNLVnl3ZzZ3dHNmTGNlNjE3RlZQemI3ODFFWmVkX1gtaUN4RTlsaXVjNmRZRGt6MVVhc2hjVjl6VWxaTEVxbVR4eVBPSzNBNE8ySUtpcVJDZGxGQ2tOVlp0cVRaUDJBaHc2ZUhIM1I5UFpUWnN2NmtUQndONER6eU1lSGVOZ0ZWTzB0SzdP?oc=5",
             "src": "Bizcommunity",
+            "t": "2026-11-23T10:00:00+02:00"
+          },
+          {
+            "h": "Shoprite, Investec Deepen Retail Banking, Mobile Bets With DNI",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUWdZR0pIaVNUV0V5Wm1LUHFEeEFDc01rSEYwdjJVSXlvY0g4MUcxaEk1Z0pZZ010SllEX2d2Q2dYS0JMQ3p5UDFjSG5HTFhoUmpFcU1Uak82T0RRVjEzOEVLMHNOalJuMlhmczJXSEs3V2xQdFhUSDduWU1KNjJCbU9HMWVPM3U2c1dKdFJtbDJwaUYyTzZQUV9NbUJpdEVnTVlzOHlIbnRDU0ZVQ1ROVQ?oc=5",
+            "src": "Bloomberg.com",
             "t": "2026-11-23T10:00:00+02:00"
           },
           {
@@ -10783,21 +10870,15 @@
             "t": "2026-11-21T10:00:00+02:00"
           },
           {
-            "h": "Key facts: Investec earnings rise 8.4%; names acting Finance Director",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSEhpcHdTTUVpbk41c1FfR09pc0tpMnVhQWJqZF9wZE5jTEVlWkpqdlcwUWRXNmhXZzl4TVo4NU5sM0hRc2ZkdjRfblRKX19veWJkLUhkMktxdk8zQTVXRTZ5WnRyVEhUdHRFakhtTkZUYzNtZDR5UlpMXzBhbFhIODljdVJ2WXdRLWx3dmxwZHlGNTJSYk9mZG5odDByYjBxRDZ6d1BlMDVya0lYZFA5YjBvR3FjdXJGX29lRWlYWWlmcS1vNV8w?oc=5",
-            "src": "TradingView",
-            "t": "2026-11-20T10:00:00+02:00"
-          },
-          {
             "h": "Investec Eyes UK and EU Expansion Deals",
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjVNZElkTUIyeWs5MG1FMjZfZldYWmkya3lwZkRVSUFlYVZMdXI1cFM0QVRjUndwZDg5eEo3Sm1wX0x0QVdURG81TnNTNDgxaWFRUG5YV3dac201NWdwTTU2clpKTzh6SnZGMXRiU3EtYk9HV3Nzb0d2cXUzcU9mc0tXS3dtQU90dDdqWXItZTc?oc=5",
             "src": "Briefs Finance",
             "t": "2026-11-20T10:00:00+02:00"
           },
           {
-            "h": "Investec earnings rise as higher costs test growth strategy",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYkxYUWJEVTNrdEg4VEF2bjVNVVM3OUlXby1uUjZ5QUNYSnRlb3kxNVBUelQwbGg0eHlYdlZYMTF6SV9RVXU4UjhORTdkREVDOHVGa0JiYUJrd25tb29Zcjl2cnVaRDNRcTU5R2hKNVVwMEhDc05Ra1kyM0RsWkxzaGtiRlVQM2ZVbEVZY052TUFhSEJCR0lMWUFBaHA5UVYwUmtKMEpIb0tTYzJiRXhoZlBoQ1lkR21tMHRKMA?oc=5",
-            "src": "IOL",
+            "h": "Key facts: Investec earnings rise 8.4%; names acting Finance Director",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSEhpcHdTTUVpbk41c1FfR09pc0tpMnVhQWJqZF9wZE5jTEVlWkpqdlcwUWRXNmhXZzl4TVo4NU5sM0hRc2ZkdjRfblRKX19veWJkLUhkMktxdk8zQTVXRTZ5WnRyVEhUdHRFakhtTkZUYzNtZDR5UlpMXzBhbFhIODljdVJ2WXdRLWx3dmxwZHlGNTJSYk9mZG5odDByYjBxRDZ6d1BlMDVya0lYZFA5YjBvR3FjdXJGX29lRWlYWWlmcS1vNV8w?oc=5",
+            "src": "TradingView",
             "t": "2026-11-20T10:00:00+02:00"
           }
         ]
@@ -10920,12 +11001,24 @@
           "items": [
 
           ]
+        },
+        "David Duffy": {
+          "n": 0,
+          "items": [
+
+          ]
+        },
+        "Ingrid Johnson": {
+          "n": 0,
+          "items": [
+
+          ]
         }
       }
     },
     "CPI": {
       "company": {
-        "n": 66,
+        "n": 67,
         "items": [
           {
             "h": "Capitec Bank on it",
@@ -11033,7 +11126,7 @@
             "h": "Capitec and Discovery Bank clients say goodbye to physical bank cards",
             "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNDV0dDJYODNHcF9YZ1Q2aWIzbTN1MGFhZmY3UklPb0kzb0dkN2hsRVdHRUZqb1BqZjVXWnAwR2NmYm45d0VxNkdmZEJpcVl1YWdfREpHeG1Zb256c2x6ek5EVVpWT3VxMTBDQ3dCVWFzczNwa29CeXdCYXZITm1OckNXNFpTUDJKZEpaZXBEb1gzUmNYMnYycjg1dFBzYkRwREtDYWpqNy1sZ3NaZGpJcQ?oc=5",
             "src": "newsday.co.za",
-            "t": "2026-12-05T15:11:56+02:00"
+            "t": "2026-12-05T10:00:00+02:00"
           },
           {
             "h": "New R650 million shopping mall with a Checkers FreshX, SuperSpar, Dis-Chem, Clicks, and Capitec to open its doors next year",
@@ -11050,6 +11143,12 @@
         ]
       },
       "people": {
+        "Graham Lee": {
+          "n": 0,
+          "items": [
+
+          ]
+        },
         "Grant Hardy": {
           "n": 0,
           "items": [
@@ -11069,6 +11168,12 @@
           ]
         },
         "Naidene Ford-Hoon": {
+          "n": 0,
+          "items": [
+
+          ]
+        },
+        "Nadya Bhettay": {
           "n": 0,
           "items": [
 
