@@ -1,6 +1,6 @@
 {
  "note": "Mbalula v Dlamini-Zuma (preview): the defamation case over vote-buying claims at the ANC’s 2022 Nasrec conference. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "page": {
   "key": "mbalula-ndz",
   "title": "Mbalula v Dlamini-Zuma",
@@ -52,6 +52,21 @@
   }
  ],
  "reports": [
+  {
+   "id": "c29",
+   "d": "2026-12-12",
+   "t": "2026-12-12T08:00:00Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "Dlamini-Zuma fears for witnesses after ANC delegate is killed",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHN4OTVqWnhBWWx2emlES21FOHA3N1F3a2ZfOGl3akgteDdNdlRvVXdSNFVtckdSRkJISDVNOC1jcFZwWTRwTnZnVExzTUpvTnFnZWNTQkVPUktlaUNZcm1GVi0tdDl0LU9xU1pSRWV6aXhUVlpyb0toYlV2eWpGeWIxSi1iUlY5RWw4ODFiTzFmd3FaYlQ4Q2gxMXZCaXBFT0E?oc=5",
+   "who": [
+    "ndz",
+    "sibiya"
+   ],
+   "auto": true
+  },
   {
    "id": "c28",
    "d": "2026-12-12",
@@ -482,6 +497,7 @@
     "The Citizen reports Dlamini-Zuma was accused of conspiracy theories after the witness’s death; YFM reports the court ordered her to correct her application, and Inside Politic that the application was postponed"
    ],
    "r": [
+    "c29",
     "c23",
     "c24",
     "c25",
