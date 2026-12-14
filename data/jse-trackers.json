@@ -5768,6 +5768,173 @@
      "img": "assets/business-science/people/apn-david-redfern.webp"
     }
    ]
+  },
+  "ANH": {
+   "company": "AB InBev",
+   "source": "https://www.ab-inbev.com/about-us-our-leaders",
+   "source_checked": "2026-12-14",
+   "note": "People and roles checked on the company's own pages",
+   "people": [
+    {
+     "name": "Michel Doukeris",
+     "role": "Global Chief Executive Officer",
+     "detail": "CEO since 2021",
+     "group": "exec",
+     "short": "CEO",
+     "sur": "Doukeris",
+     "img": "assets/business-science/people/anh-michel-doukeris.webp"
+    },
+    {
+     "name": "Fernando Tennenbaum",
+     "role": "Global Chief Financial Officer",
+     "detail": "CFO since April 2020",
+     "group": "exec",
+     "short": "CFO",
+     "sur": "Tennenbaum",
+     "img": "assets/business-science/people/anh-fernando-tennenbaum.webp"
+    },
+    {
+     "name": "John Blood",
+     "role": "Global Chief Legal & Corporate Affairs Officer and Corporate Secretary",
+     "detail": "Executive Committee",
+     "group": "exec",
+     "short": "Legal",
+     "sur": "Blood",
+     "img": "assets/business-science/people/anh-john-blood.webp"
+    },
+    {
+     "name": "David Almeida",
+     "role": "Global Chief Strategy and Technology Officer",
+     "detail": "Executive Committee · leaves at the end of January 2027",
+     "group": "exec",
+     "short": "Strategy & tech",
+     "sur": "Almeida",
+     "img": "assets/business-science/people/anh-david-almeida.webp"
+    },
+    {
+     "name": "Cassiano De Stefano",
+     "role": "CEO Africa Zone",
+     "detail": "Zone CEO since January 2024",
+     "group": "exec",
+     "short": "CEO Africa",
+     "sur": "Stefano",
+     "img": "assets/business-science/people/anh-cassiano-de-stefano.webp"
+    },
+    {
+     "name": "Carlos Lisboa",
+     "role": "CEO South America Zone",
+     "detail": "Also CEO of Ambev · since January 2025",
+     "group": "exec",
+     "short": "CEO S. America",
+     "sur": "Lisboa",
+     "img": "assets/business-science/people/anh-carlos-lisboa.webp"
+    },
+    {
+     "name": "Jean Jereissati",
+     "role": "CEO Middle America Zone",
+     "detail": "Since January 2025",
+     "group": "exec",
+     "short": "CEO Mid. America",
+     "sur": "Jereissati",
+     "img": "assets/business-science/people/anh-jean-jereissati.webp"
+    },
+    {
+     "name": "Jason Warner",
+     "role": "CEO Europe Zone",
+     "detail": "Since January 2019",
+     "group": "exec",
+     "short": "CEO Europe",
+     "sur": "Warner",
+     "img": "assets/business-science/people/anh-jason-warner.webp"
+    },
+    {
+     "name": "Yanjun Cheng",
+     "role": "CEO Asia Pacific Zone",
+     "detail": "Also CEO and co-chair of Budweiser APAC · since April 2025",
+     "group": "exec",
+     "short": "CEO APAC",
+     "sur": "Cheng",
+     "img": "assets/business-science/people/anh-yanjun-cheng.webp"
+    },
+    {
+     "name": "Thiago Porto",
+     "role": "Global Chief People Officer",
+     "detail": "Since January 2026",
+     "group": "exec",
+     "short": "People",
+     "sur": "Porto",
+     "img": "assets/business-science/people/anh-thiago-porto.webp"
+    },
+    {
+     "name": "Ricardo Tadeu",
+     "role": "Global Chief Growth Officer",
+     "detail": "",
+     "group": "exec",
+     "short": "Growth",
+     "sur": "Tadeu",
+     "img": "assets/business-science/people/anh-ricardo-tadeu.webp"
+    },
+    {
+     "name": "Marcel Marcondes",
+     "role": "Global Chief Marketing Officer",
+     "detail": "Since 2022",
+     "group": "exec",
+     "short": "Marketing",
+     "sur": "Marcondes",
+     "img": "assets/business-science/people/anh-marcel-marcondes.webp"
+    },
+    {
+     "name": "Ricardo Moreira",
+     "role": "Global Chief Supply Officer",
+     "detail": "Since January 2024",
+     "group": "exec",
+     "short": "Supply",
+     "sur": "Moreira",
+     "img": "assets/business-science/people/anh-ricardo-moreira.webp"
+    },
+    {
+     "name": "Nick Caton",
+     "role": "Global Chief B2B Officer",
+     "detail": "",
+     "group": "exec",
+     "short": "B2B",
+     "sur": "Caton",
+     "img": "assets/business-science/people/anh-nick-caton.webp"
+    },
+    {
+     "name": "Lucas Herscovici",
+     "role": "Global Chief Direct-to-Consumer Officer",
+     "detail": "Since April 2022",
+     "group": "exec",
+     "short": "Direct-to-consum",
+     "sur": "Herscovici",
+     "img": "assets/business-science/people/anh-lucas-herscovici.webp"
+    },
+    {
+     "name": "Katherine Barrett",
+     "role": "Global General Counsel",
+     "detail": "",
+     "group": "exec",
+     "short": "General counsel",
+     "sur": "Barrett",
+     "img": "assets/business-science/people/anh-katherine-barrett.webp"
+    },
+    {
+     "name": "Donna Lorenson",
+     "role": "Global Chief Communications Officer",
+     "detail": "",
+     "group": "exec",
+     "short": "Communications",
+     "sur": "Lorenson",
+     "img": "assets/business-science/people/anh-donna-lorenson.webp"
+    }
+   ],
+   "q": "(\"AB InBev\" OR \"Anheuser-Busch InBev\")",
+   "match": [
+    "Anheuser-Busch InBev",
+    "AB InBev",
+    "ABInBev"
+   ]
   }
  }
 }
