@@ -741,7 +741,8 @@
      "name": "Luc Jobin",
      "role": "Chair",
      "detail": "Board since July 2017 · Chair since April 2021 · tenure extended to the 2028 AGM",
-     "group": "ned"
+     "group": "ned",
+     "img": "assets/business-science/people/bti-luc-jobin.webp"
     },
     {
      "name": "Johan Vandermeulen",
@@ -831,46 +832,52 @@
      "name": "Karen Guerra",
      "role": "Senior Independent Director",
      "detail": "Non-executive director since 2020 · Senior Independent Director since the April 2026 AGM",
-     "group": "ned"
+     "group": "ned",
+     "img": "assets/business-science/people/bti-karen-guerra.webp"
     },
     {
      "name": "Kandy Anand",
      "role": "Independent Non-executive Director",
      "detail": "Remuneration Committee chair",
-     "group": "ned"
+     "group": "ned",
+     "img": "assets/business-science/people/bti-kandy-anand.webp"
     },
     {
      "name": "Darrell Thomas",
      "role": "Independent Non-executive Director",
      "detail": "Audit Committee chair",
-     "group": "ned"
+     "group": "ned",
+     "img": "assets/business-science/people/bti-darrell-thomas.webp"
     },
     {
      "name": "Uta Kemmerich-Keil",
      "role": "Independent Non-executive Director",
      "detail": "Board of directors",
-     "group": "ned"
+     "group": "ned",
+     "img": "assets/business-science/people/bti-uta-kemmerich-keil.webp"
     },
     {
      "name": "Véronique Laury",
      "role": "Independent Non-executive Director",
      "detail": "Board of directors",
-     "group": "ned"
+     "group": "ned",
+     "img": "assets/business-science/people/bti-veronique-laury.webp"
     },
     {
      "name": "Serpil Timuray",
      "role": "Independent Non-executive Director",
      "detail": "Board of directors",
-     "group": "ned"
+     "group": "ned",
+     "img": "assets/business-science/people/bti-serpil-timuray.webp"
     },
     {
      "name": "Matthew Wright",
      "role": "Independent Non-executive Director",
      "detail": "Elected at the April 2026 AGM",
-     "group": "ned"
+     "group": "ned",
+     "img": "assets/business-science/people/bti-matthew-wright.webp"
     }
-   ],
-   "draft": true
+   ]
   },
   "BVT": {
    "company": "Bidvest",
@@ -3421,6 +3428,176 @@
      "img": "assets/business-science/people/vod-james-ludlow.webp",
      "short": "Non-executive",
      "sur": "Ludlow"
+    }
+   ]
+  },
+  "ANG": {
+   "company": "AngloGold",
+   "source": "https://www.anglogoldashanti.com/company/leadership/",
+   "source_checked": "2026-12-14",
+   "note": "People and roles from AngloGold Ashanti's Leadership page",
+   "people": [
+    {
+     "name": "Alberto Calderon",
+     "role": "Chief Executive Officer and Executive Director",
+     "detail": "",
+     "group": "exec",
+     "short": "CEO",
+     "sur": "Calderon",
+     "img": "assets/business-science/people/ang-alberto-calderon.webp"
+    },
+    {
+     "name": "Gillian Doran",
+     "role": "Chief Financial Officer and Executive Director",
+     "detail": "",
+     "group": "exec",
+     "short": "CFO",
+     "sur": "Doran",
+     "img": "assets/business-science/people/ang-gillian-doran.webp"
+    },
+    {
+     "name": "Jochen Tilk",
+     "role": "Chair – Independent Non-executive Director",
+     "detail": "",
+     "group": "board",
+     "short": "Chair",
+     "sur": "Tilk",
+     "img": "assets/business-science/people/ang-jochen-tilk.webp"
+    },
+    {
+     "name": "Marcelo Pereira",
+     "role": "Chief Operating Officer",
+     "detail": "",
+     "group": "exec",
+     "short": "COO",
+     "sur": "Pereira",
+     "img": "assets/business-science/people/ang-marcelo-pereira.webp"
+    },
+    {
+     "name": "Lisa Ali",
+     "role": "Chief People Officer",
+     "detail": "",
+     "group": "exec",
+     "short": "People",
+     "sur": "Ali",
+     "img": "assets/business-science/people/ang-lisa-ali.webp"
+    },
+    {
+     "name": "Stewart Bailey",
+     "role": "Chief Sustainability and Corporate Affairs Officer",
+     "detail": "",
+     "group": "exec",
+     "short": "Sustainability",
+     "sur": "Bailey",
+     "img": "assets/business-science/people/ang-stewart-bailey.webp"
+    },
+    {
+     "name": "Terry Briggs",
+     "role": "Chief Development Officer",
+     "detail": "",
+     "group": "exec",
+     "short": "Development",
+     "sur": "Briggs",
+     "img": "assets/business-science/people/ang-terry-briggs.webp"
+    },
+    {
+     "name": "Marcelo Godoy",
+     "role": "Chief Technology Officer",
+     "detail": "",
+     "group": "exec",
+     "short": "Technology",
+     "sur": "Godoy",
+     "img": "assets/business-science/people/ang-marcelo-godoy.webp"
+    },
+    {
+     "name": "Lizelle Marwick",
+     "role": "Chief Legal Officer",
+     "detail": "",
+     "group": "exec",
+     "short": "Legal",
+     "sur": "Marwick",
+     "img": "assets/business-science/people/ang-lizelle-marwick.webp"
+    },
+    {
+     "name": "Alan Ferguson",
+     "role": "Lead Independent Director",
+     "detail": "",
+     "group": "board",
+     "short": "Lead independent",
+     "sur": "Ferguson",
+     "img": "assets/business-science/people/ang-alan-ferguson.webp"
+    },
+    {
+     "name": "Kojo Busia",
+     "role": "Independent Non-executive Director",
+     "detail": "",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Busia",
+     "img": "assets/business-science/people/ang-kojo-busia.webp"
+    },
+    {
+     "name": "Bruce Cleaver",
+     "role": "Independent Non-executive Director",
+     "detail": "",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Cleaver",
+     "img": "assets/business-science/people/ang-bruce-cleaver.webp"
+    },
+    {
+     "name": "Albert Garner",
+     "role": "Independent Non-executive Director",
+     "detail": "",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Garner",
+     "img": "assets/business-science/people/ang-albert-garner.webp"
+    },
+    {
+     "name": "Paul Graves",
+     "role": "Independent Non-executive Director",
+     "detail": "",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Graves",
+     "img": "assets/business-science/people/ang-paul-graves.webp"
+    },
+    {
+     "name": "Jinhee Magie",
+     "role": "Independent Non-executive Director",
+     "detail": "",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Magie",
+     "img": "assets/business-science/people/ang-jinhee-magie.webp"
+    },
+    {
+     "name": "Nicky Newton-King",
+     "role": "Independent Non-executive Director",
+     "detail": "",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Newton-King",
+     "img": "assets/business-science/people/ang-nicky-newton-king.webp"
+    },
+    {
+     "name": "Marcus Randolph",
+     "role": "Independent Non-executive Director",
+     "detail": "",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Randolph",
+     "img": "assets/business-science/people/ang-marcus-randolph.webp"
+    },
+    {
+     "name": "Diana Sands",
+     "role": "Independent Non-executive Director",
+     "detail": "",
+     "group": "board",
+     "short": "Independent",
+     "sur": "Sands",
+     "img": "assets/business-science/people/ang-diana-sands.webp"
     }
    ]
   }
