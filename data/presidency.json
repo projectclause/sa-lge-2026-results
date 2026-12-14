@@ -9,6 +9,34 @@
   },
   "reports": [
     {
+      "id": "p176",
+      "d": "2026-12-12",
+      "t": "2026-12-12T08:51:25Z",
+      "scope": "South Africa",
+      "src": "Pretoria News",
+      "logo": null,
+      "h": "Ntshavheni tells Madlanga Commission of alleged links between politicians and criminal networks",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUi11S0lObmxVMmhHa21aRTBjWUExY093Y3huZ1U0VktxLUFmeE9GNWZfdERiSkV5bTNZZmptNWpETlJxd3pYQ3lETzc5R3kydmliLU90d1NudDZaY2tIQXBaZEstR09iX2ZvdU1EaTlhMDdidmRqMG5URWplY0cyQlhubk9XMEhXV3oxX2V6ZnhocjZlUlZBT2dnYjZjOHhEWkpaNGpnU1dCblpaZnVDek5XUFBtWDZHcDJGTzVaZ2JocS0zRTNDSlFBejNwTzJ2YzRoMW9TelF4THFvblNqcw?oc=5",
+      "who": [
+        "ntshavheni"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p175",
+      "d": "2026-12-14",
+      "t": "2026-12-14T07:10:43Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "ATM snubs court on deciding if there’s enough evidence for Ramaphosa to face impeachment",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONkg3cHhuLU05OURHTy13TmtGS2RSdmdTemM2Zl9vczNmTGhVWDMtQk56MVpQTWh3cGtiVXlmejlUQTN5X3JBbEdweDE5YUJCeEJyWVM1TlpkdXZuOFA3aDNIdXZ3ZGF6bUtqdnlWUEtRZkhZLXJ3TTVDQWJieWw2MnFOejFFX0poTWxXQUhydlowQmVpbGd5RmlmNGlROThoYmtRaFNwTERIZ1FBcnBONg?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p174",
       "d": "2026-12-14",
       "t": "2026-12-14T04:11:28Z",
@@ -2409,13 +2437,15 @@
       "id": "ntshavheni-madlanga",
       "cat": "Cabinet",
       "h": "Ntshavheni tells the Madlanga Commission of allegations linking politicians to the criminal underworld",
-      "dek": "The Minister in the Presidency, Khumbudzo Ntshavheni, has appeared before the Madlanga Commission, IOL reports, and the Sunday Tribune reports she told it of allegations linking politicians to the criminal underworld.",
+      "dek": "The Minister in the Presidency, Khumbudzo Ntshavheni, has appeared before the Madlanga Commission, IOL reports, and told it of alleged links between politicians and criminal networks, the Sunday Tribune and Pretoria News report.",
       "brief": [
-        "Khumbudzo Ntshavheni, the Minister in the Presidency, has appeared before the Madlanga Commission, IOL reports.",
-        "She told the commission of allegations linking politicians to the criminal underworld, the Sunday Tribune reports."
+        "Khumbudzo Ntshavheni, the Minister in the Presidency, testified before the Madlanga Commission, IOL reports.",
+        "She told the commission of allegations linking politicians to the criminal underworld, the Sunday Tribune reports.",
+        "Pretoria News also reports she told the commission of alleged links between politicians and criminal networks."
       ],
       "auto": true,
       "r": [
+        "p176",
         "p173",
         "p147"
       ]
@@ -2716,6 +2746,7 @@
         "EWN reports MK and the UAT have asked the Constitutional Court to let them bypass the Supreme Court of Appeal in challenging the ruling"
       ],
       "r": [
+        "p175",
         "p119",
         "p78",
         "p79",

@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m264",
+      "d": "2026-12-14",
+      "t": "2026-12-14T09:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Cape Town councillors to receive 4% pay rise",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmc3YnJ1aTR6ZTU1UF9kV0xBWmJzMGtrNXB4Vi1uUDVKdHJKNG9zWmhjcGVMSG1EaXJCYXhfSTFVQ3BJZHRDem1nUWl1d2g5WUZlOWNvMFQwX3VONFd2T0o3cm5hZnJQZlJHelpzUjZUbUhydG1CQ2xKNk5vVDRVb0RWZW1QeGM3OHd2SXBKSmcyQQ?oc=5",
+      "who": [
+        "cpt"
+      ],
+      "auto": true
+    },
+    {
       "id": "m263",
       "d": "2026-12-11",
       "t": "2026-12-11T12:47:28Z",
@@ -3804,6 +3818,7 @@
         "Cape Business News reports Cape Town sets its sights on doubling job gains as James Vos returns to the economic growth portfolio"
       ],
       "r": [
+        "m264",
         "m250",
         "m244",
         "m237",
