@@ -96,6 +96,44 @@
  ],
  "reports": [
   {
+   "id": "u94",
+   "d": "2026-12-11",
+   "t": "2026-12-11T16:55:00Z",
+   "scope": "South Africa",
+   "src": "CNBC Africa",
+   "logo": "cnbcafrica",
+   "h": "South Africa offers US minerals deal, LNG buys to reset ties, FT reports",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWkJ3bVFETnY0cTZrODZuWWJhTlVoQUJJV1FJXzFPMmV0M3Q2Q0NGY2JhRHUxYnFBR1R2c2hMNVJ4U3l5NHNteXdGR2RnNGc3ZDlyUXdTM2xwUXlGZkwzY1hRLXlnT01tS1JHbExyX3BoeXJxT3BlMFVNRzVwNVkxdW5FR0lvLVA4Q2R6WGJhUXBTX2VYMXh1Vm5zOTNZRkU0UTV4RA?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u93",
+   "d": "2026-12-14",
+   "t": "2026-12-14T08:04:38Z",
+   "scope": "South Africa",
+   "src": "SAPeople",
+   "logo": null,
+   "h": "WATCH: Donald Trump responds to ‘regrets’ over barring South Africa from G20",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaE9CVmNxWW9GUW9nLXBORGcyNlhReUliQnQ0RzJESDhjRzFKVmdBRWZGLXFJYzhlMnk4Sk9KY0trRDFqaUtFVEdfVVNTZ0tWVWk1TUxuZDdYQmxhSTRqa3FwUEEyT3UxejJZREQySnhGckZBdVFhVGdHRFFOd3c5RTVrV0xFc2c1UDEySWRLaGRXNjdRa09nQ3Y0TV9Fblo3ZGNrNEdUTko?oc=5",
+   "who": [
+    "trump"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u92",
+   "d": "2026-12-14",
+   "t": "2026-12-14T08:24:50Z",
+   "scope": "South Africa",
+   "src": "KAYA 959",
+   "logo": null,
+   "h": "South Africa looks ahead to 2027 G20 summit in UK after US exclusion",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOEpSYW5DTXRjQkpPejFmbU0xMlRGTG5meWFOV3JOeTE1Q1FJNGhKal8yZkNGQWx0Qm15RWx3R2lDYjU3X2YtRVpjaDRCZEJlVEYtMTRjUDBxV216bTdyUE1OTENkMjBybjhOaGdIN1FCUHFfcFJJWGMwRFEzVlJHaTNIa3FMdzgwa2lwTVFVY0ZTYlRLOUt5bGlvS2syNEdFY0E?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
    "id": "u91",
    "d": "2026-12-13",
    "t": "2026-12-13T13:56:17Z",
@@ -1304,6 +1342,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u94",
     "u88",
     "u87",
     "u86",
@@ -1371,6 +1410,8 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u93",
+    "u92",
     "u91",
     "u90",
     "u89",
