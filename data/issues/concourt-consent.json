@@ -46,10 +46,35 @@
    "k": "masango",
    "n": "Themba Masango",
    "role": "President, NotInMyName International",
-   "short": "NotInMyName"
+   "short": "NotInMyName",
+   "img": "assets/issues/themba-masango.webp"
   }
  ],
  "voices": [
+  {
+   "k": "tmasango",
+   "n": "Themba Masango",
+   "o": "NotInMyName International",
+   "role": "President, NotInMyName International",
+   "scope": "South Africa",
+   "arts": [
+    {
+     "h": "‘Consent is not silence’: NotInMyName welcomes landmark ConCourt ruling on rape laws",
+     "src": "IOL",
+     "t": "2026-12-15T13:25:00Z",
+     "url": "https://iol.co.za/news/crime-and-courts/2026-12-15-consent-is-not-silence-notinmyname-welcomes-landmark-concourt-ruling-on-rape-laws/"
+    },
+    {
+     "h": "South Africa's top court strikes down rape law in landmark ruling on consent",
+     "src": "BBC",
+     "t": "2026-12-15T10:27:00Z",
+     "url": "https://www.bbc.com/news/articles/ck792p1rv0xyo"
+    }
+   ],
+   "last": "2026-12-15T13:25:00Z",
+   "n7": 2,
+   "img": "assets/journalists/themba-masango.jpg"
+  },
   {
    "k": "tbroughton",
    "n": "Tania Broughton",
