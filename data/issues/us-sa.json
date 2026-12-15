@@ -96,6 +96,68 @@
  ],
  "reports": [
   {
+   "id": "u116",
+   "d": "2026-12-14",
+   "t": "2026-12-14T13:05:44Z",
+   "scope": "South Africa",
+   "src": "Moneyweb",
+   "logo": null,
+   "h": "SA risks giving away too much in pursuit of US trade deal",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQREVya0p4Q3JRaVgwOUh1LUdLNDBTM0I1bFNnNFBqVVpRaFY1eVdyNHhHTkJral9JVDRMaWl4WF9FWERVYU9vMkdEb0lVSjJOZWlRRjFVUVM3aXhVeDJUQ0JHNmVUSThjeFgxVm5velA5TlZFbzNuMms4MVJ3RHQ0b1V5eWRhR2EtWWtBOUhVdnNvTVV4X29CVDdRcXRVakpFT3hMZGVmUGpCRTRGTDlxeUlLZWt6ZnA5ZUtZ?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u115",
+   "d": "2026-12-14",
+   "t": "2026-12-14T19:34:22Z",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "Brazilian President challenges US over SA’s G20 exclusion",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vSmRSX3ZoWjNGb3FMWjdsOG9NTERTOGZWLTVmeTA3TXRiTjhZYXNtblYzTlRNU0FmVVdYdEd0d2FVNUpsdGJEdlliVDlyRXdGZktHLVhEOA?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u114",
+   "d": "2026-12-14",
+   "t": "2026-12-14T20:31:46Z",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "SA’s G20 exclusion ‘disgraceful’, says US Congressman Troy Carter",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWTVqbFpva2N1aExKTVY5bVJBZEZzQmlNdEo4blo4UW84ZzR2c2JTSTdVdkR5WTJET2ptc0JnUm9Mc21JVHFsNldhczlTNmlzMDV6N2FjOTNmUG8yX0p1b09qUUk2WFBXV2hic1dGaXV3S3BDdzVqTS1VTkhmWWRqX3dsdkhXclhkVnFxcTJYZkRDYzBkYWRlVWI0MFdvUEI3N1JTYV9HOA?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u113",
+   "d": "2026-12-15",
+   "t": "2026-12-14T23:57:36Z",
+   "scope": "South Africa",
+   "src": "Central News South Africa",
+   "logo": null,
+   "h": "Roelf Meyer Should Have Sought Guidance Before Engaging US Government, Says Dr Kingsley Makhubela",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQlBWdnRXck50NWFOblZRSUYtLUpjZGpad3pOaFpRTHM5UnRpVEt3amFIM0xIbDh5U2ljeVNlT1lpUXpjTU1oaVBKSUN2emtueEpPbFkzMDJuc2E1MEpmQl9yNFItYTdYdXRSRmFneW9MMkEtaHl0cVJ0OTFZX29fZTBhZDJhNngwLUNEUmNaUjRqRW1aWEQxWjh3ZW9CQ3ZnVnN1VHRnQ2lFLTBTbVYtek5OV041SWQyOE5aYUlyaF8?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u112",
+   "d": "2026-12-15",
+   "t": "2026-12-15T03:50:33Z",
+   "scope": "South Africa",
+   "src": "eNCA",
+   "logo": "enca",
+   "h": "African Union 'regrets' South Africa G20 absence in Miami",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1dpTEE4Q0JUSUVObW9kbzRNc3VxcnB4cjc3VGpnT0ZXa0ZraXMtVjhiUHFzaFJ4Nll4cHZwMXBlZk1TT3AyOGhuY1pnTUkwbDJveEJXczczamRmN1BidDQ0YVlBc2I1TWU5WVBlbnZvbkY2TWlIazVFaFo4Q2x3SVhPMnZXVmpZT2RtMEprWnpDcUxr?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
    "id": "u111",
    "d": "2026-12-14",
    "t": "2026-12-14T18:52:04Z",
@@ -1574,6 +1636,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u113",
     "u109",
     "u106",
     "u104",
@@ -1650,6 +1713,9 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u115",
+    "u114",
+    "u112",
     "u111",
     "u110",
     "u108",
@@ -1700,6 +1766,7 @@
     "In November, Ramaphosa said he was “not really holding any hope” of saving AGOA and that South Africa is turning to new markets, News24 reported"
    ],
    "r": [
+    "u116",
     "u75",
     "u59",
     "u47",
