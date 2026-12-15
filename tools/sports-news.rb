@@ -112,6 +112,8 @@ PEOPLE = [
   { "k" => "wandiledube", "n" => "Wandile Dube", "club" => "SUN", "role" => "Defender", "img" => "assets/sports/players/mamelodi-sundowns/wandile-dube.jpg", "re" => /\bWandile\s+Dube\b/ },
   { "k" => "bennetmokoena", "n" => "Bennet Mokoena", "club" => "SUN", "role" => "Forward", "img" => "assets/sports/players/mamelodi-sundowns/bennet-mokoena.jpg", "re" => /\bBennet\s+Mokoena\b/ },
   { "k" => "lazolamaku", "n" => "Lazola Maku", "club" => "SUN", "role" => "Midfielder", "img" => "assets/sports/players/mamelodi-sundowns/lazola-maku.jpg", "re" => /\bLazola\s+Maku\b/ },
+  { "k" => "eliasmokwana", "n" => "Elias Mokwana", "club" => "KAI", "role" => "Forward", "img" => "assets/sports/players/kaizer-chiefs/elias-mokwana.jpg", "re" => /\bElias\s+Mokwana\b/ },
+  { "k" => "nduduzomoli", "n" => "Nduduzo Moli", "club" => "ARR", "role" => "Midfielder", "img" => "assets/sports/players/golden-arrows/nduduzo-moli.jpg", "re" => /\bNduduzo\s+Moli\b/ },
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/orlando-pirates/nkosikhona-ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },

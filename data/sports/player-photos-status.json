@@ -60,18 +60,6 @@
  },
  "still_need_photo": [
   {
-   "name": "Elias Mokwana",
-   "club": "Kaizer Chiefs",
-   "no": 14,
-   "position": "Forward"
-  },
-  {
-   "name": "Nduduzo Moli",
-   "club": "Golden Arrows",
-   "no": 11,
-   "position": "Midfielder"
-  },
-  {
    "name": "Melusi Buthelezi",
    "club": "Sekhukhune United",
    "no": 30,
@@ -956,6 +944,11 @@
     "team": "Golden Arrows",
     "no": 34
    },
+   "Elias Mokwana": {
+    "img": "assets/sports/players/kaizer-chiefs/elias-mokwana.jpg",
+    "team": "Kaizer Chiefs",
+    "from": "Archive.zip, 15 Dec 2026"
+   },
    "Eroine Agnikoi": {
     "img": "assets/sports/players/golden-arrows/eroine-agnikoi.jpg",
     "team": "Golden Arrows",
@@ -1164,6 +1157,11 @@
     "img": "assets/sports/players/mamelodi-sundowns/mothobi-mvala.jpg",
     "team": "Mamelodi Sundowns",
     "no": 40
+   },
+   "Nduduzo Moli": {
+    "img": "assets/sports/players/golden-arrows/nduduzo-moli.jpg",
+    "team": "Golden Arrows",
+    "from": "Archive.zip, 15 Dec 2026"
    },
    "Nhlanhla Gasa": {
     "img": "assets/sports/players/golden-arrows/nhlanhla-gasa.jpg",
