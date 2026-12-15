@@ -1,6 +1,6 @@
 {
   "note": "Mayors Tracker (preview): reports on the eight metro mayors. Headlines are each outlet’s own; summaries Preamble’s.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "mayors": [
     {
       "k": "jhb",
@@ -65,6 +65,34 @@
     }
   ],
   "reports": [
+    {
+      "id": "m282",
+      "d": "2026-12-14",
+      "t": "2026-12-14T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "WATCH | Kagiso Lerutla presides over Ekurhuleni’s inaugural council meeting",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNel9MTFp2UTFTS09udkJzdWdiOWRIZloxTWRDeTVqLXNRc0VBNVRPdERQSGRwMVloeGZOZzNLdjZfSm9WYmloVDF4N2pvNGR0SnROVHZ5MXV0NGZkeFlQWHJzdzBfeFVIMHVtZFJUZVo4LVUzRUlhUFpMRXJidEZqbFAwdjB2TWlvcWJQX0FaUEhDVmZocjRTN01VOElJQXg5aGlUeG9HcmJaalo1?oc=5",
+      "who": [
+        "eku"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m281",
+      "d": "2026-12-15",
+      "t": "2026-12-15T18:09:33Z",
+      "scope": "South Africa",
+      "src": "Daily Maverick",
+      "logo": "dailymaverick",
+      "h": "Police confident of breakthrough in murders of Gqeberha UDM councillor and his wife",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbkZiTlVEbzRfaVJyNXB3ZGZkS3FiNWkzaTZ5RVYzX1BvcEVvd0dMT0ZvRnJfOWhhdDlRRnFyYzFVdzdJeGxiN082WC0tdGQtVXRqcDdBMlRZUUFxUFZ2M2xUcjhVUWxMc0hwcE5scE5Td1QyZ2VfWk0xZ1k0TzctZ1pQejFhakZJME1HdEtmekFxQ0NWbnZlZ2tMMnVFOUZPal9XTTBETG1HYUxFTXhKQTNXRjNqdlM4a0pORkpVQ2FVS00zLVdlNnE4QQ?oc=5",
+      "who": [
+        "nma"
+      ],
+      "auto": true
+    },
     {
       "id": "m280",
       "d": "2026-12-14",
@@ -4007,6 +4035,7 @@
         "Central News reports he promised 30, 60 and 100-day performance updates"
       ],
       "r": [
+        "m282",
         "m277",
         "m249",
         "m246",
@@ -4153,6 +4182,7 @@
         "HeraldLIVE reports the metro secured a R7.2bn investment amid severe job losses, and eNCA that a “jobs bloodbath” looms in Gqeberha"
       ],
       "r": [
+        "m281",
         "m257",
         "m256",
         "m239",

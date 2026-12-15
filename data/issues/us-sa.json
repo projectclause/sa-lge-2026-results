@@ -1,6 +1,6 @@
 {
  "note": "US–SA Relations (preview): reporting on relations between the United States and South Africa. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "page": {
   "key": "us-sa",
   "title": "US–SA Relations",
@@ -95,6 +95,46 @@
   }
  ],
  "reports": [
+  {
+   "id": "u126",
+   "d": "2026-12-15",
+   "t": "2026-12-15T18:09:47Z",
+   "scope": "South Africa",
+   "src": "Central News South Africa",
+   "logo": null,
+   "h": "Brazil’s Lula Questions US Decision to Exclude South Africa from G20 Summit",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejdIbDNLTjBGcEJaX2RJbklybnVOamNnLVFlNFBNNEZxQ0NSSzJzUmVNV2hicG8wWGdrVE5kOTJ1SG5qcXJqQlJobG8tUGJheWRqRTh2WDlJU3JmN1dhLVJGUmJqN2FBN0trQUdaT1Z0Sm9WcGJQeVRLNXNXTWs5MGU4LUJDSWtabWVjR1Z4ZjF5MlZkLUhuRGpZM3pBTHg1MDM0?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u125",
+   "d": "2026-12-15",
+   "t": "2026-12-15T18:37:02Z",
+   "scope": "South Africa",
+   "src": "Central News South Africa",
+   "logo": null,
+   "h": "Roelf Meyer Denies Offering US Trade Deal Amid G20 Summit Exclusion Controversy",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1pPLXBfb1BmY1o2RDQ2RGhyeWdjeUhSVUotQnRLS3JTenFaeE0xMUpoalN5VnpHellmeWxXaFc1OFNtQlFDQm1HTDRVM2JYdUc2X0xienFlVHNLYUZaMGFxSGE4ZHdLZDhDQkV3NmlKdlhYb1RWcEpUWHJpM04ydnpJVEpHeFh4Q3V3bE52QXNJTVpxMWVDY05BTEJpYTREUWF0eXFwWTNXZw?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u124",
+   "d": "2026-12-15",
+   "t": "2026-12-15T18:58:58Z",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "logo": "dailymaverick",
+   "h": "G20 members call for SA to be reinstated, but Trump holds firm",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONEFHcTFWdExsQ25vMHJpQlVVeFdhSFpnYVNTb0Z4VnFSNEpCRXhPVnJjdlZmdHIwbjJ2aTVBNXU0VEdVRFdibndOejVDcDkzTFZKTkJ4dzR5a01RNUVDNnY4OVd6VnRZX0ExcnpSMkhzRk5od2VQVWh5d3NPLWpsSjJGdHZjSVduWWRtN0ZNaWE3ZDBYd2xOZXdoaW05V3dXbFJxVXo1R244aklwSmRvMUN0T1VjMmtTNkF3?oc=5",
+   "who": [
+    "trump"
+   ],
+   "auto": true
+  },
   {
    "id": "u123",
    "d": "2026-12-15",
@@ -1726,6 +1766,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u125",
     "u122",
     "u113",
     "u109",
@@ -1804,6 +1845,8 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u126",
+    "u124",
     "u123",
     "u121",
     "u120",
