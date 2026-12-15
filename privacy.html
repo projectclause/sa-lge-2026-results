@@ -45,7 +45,7 @@
 
       <section class="pl-body">
         <h2>Cookies and trackers</h2>
-        <p>This site does not set any cookies. We don’t use Google Analytics, advertising pixels, heatmaps or any other tracking tools, so there is no cookie banner to click through.</p>
+        <p>This site does not set any cookies of its own. If you choose to sign in with Google, Google’s sign-in window sets its own cookies on Google’s and Firebase’s web addresses (see <a href="#sign-in">Signing in with Google</a>). We don’t use Google Analytics, advertising pixels, heatmaps or any other tracking tools, so there is no cookie banner to click through.</p>
       </section>
 
       <section class="pl-body">
@@ -53,6 +53,7 @@
         <p>To remember your settings, the site saves a few small items in your own browser’s storage (“local storage” and “session storage”). They stay on your device and are not sent to us.</p>
         <ul>
           <li><code>pre-saved</code>: the Coalitions Tracker stories you’ve saved.</li>
+          <li><code>pre-auth</code>: that you signed in with Google, so the site can restore your sign-in when you come back. Your sign-in itself is kept by Firebase in your browser’s storage (IndexedDB) until you sign out.</li>
           <li><code>pre-signed</code>: that you’ve signed up, so we don’t ask again.</li>
           <li><code>pre-me</code>: your email address, and your name and surname if you gave them, so the sign-up form isn’t shown to you again.</li>
           <li><code>pre-signup-later</code>: when you closed the sign-up box, so it waits a week before asking again.</li>
@@ -75,6 +76,19 @@
         <p>To unsubscribe, or to see, correct or delete what we hold about you, email <a href="mailto:preamblehq@gmail.com">preamblehq@gmail.com</a>.</p>
       </section>
 
+      <section class="pl-body" id="sign-in">
+        <h2>Signing in with Google</h2>
+        <p>Signing in is optional; every page works without it. If you sign in with Google, Google tells us your:</p>
+        <ul>
+          <li>name;</li>
+          <li>email address;</li>
+          <li>profile photo;</li>
+          <li>a Google account ID, so we can recognise you next time.</li>
+        </ul>
+        <p>We never see or receive your Google password. Sign-in is run by Google’s Firebase Authentication (<code>identitytoolkit.googleapis.com</code>, <code>securetoken.googleapis.com</code>, <code>apis.google.com</code> and <code>preamble-8789e.firebaseapp.com</code>), so Google stores your account for us, possibly on servers outside South Africa. We use it only to show that you’re signed in, and for features you choose to use while signed in.</p>
+        <p>To sign out, tap your photo at the top of the page and choose <b>Sign out</b>. To have your Preamble account deleted, email <a href="mailto:preamblehq@gmail.com">preamblehq@gmail.com</a> from the same address. You can also remove Preamble’s access from your Google account under <a href="https://myaccount.google.com/connections" rel="noopener">Third-party apps and services</a>.</p>
+      </section>
+
       <section class="pl-body">
         <h2>Other services your browser contacts</h2>
         <p>Like any website, loading these pages means your browser connects to the servers below. They see your IP address and basic browser details as part of a normal web request.</p>
@@ -84,6 +98,7 @@
           <li><b>cdnjs (Cloudflare)</b> provides the code library that draws the charts and maps on the results and map pages (<code>cdnjs.cloudflare.com</code>).</li>
           <li><b>OpenStreetMap</b>: only if you search for an address on the ward map, what you typed is sent to OpenStreetMap’s search service (<code>nominatim.openstreetmap.org</code>) to find the place.</li>
           <li><b>Google Apps Script</b>: only when you sign up (see above).</li>
+          <li><b>Google Firebase Authentication</b>: only when you sign in with Google, or come back after signing in (see above).</li>
         </ul>
         <p>The share buttons only open WhatsApp, Facebook, X and the other services when you tap them, and links to news reports take you to those publishers’ own sites, which have their own privacy policies.</p>
       </section>
