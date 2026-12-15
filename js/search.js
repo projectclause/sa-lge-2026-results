@@ -65,10 +65,10 @@
     const r = Object.entries(a.agg).sort((x, y) => y[1] - x[1]);
     return `${name}: the ${PNAME[r[0][0]] || r[0][0]} won the most ward votes, ${(r[0][1] / a.tot * 100).toFixed(1)}%, ahead of the ${PNAME[r[1][0]] || r[1][0]} on ${(r[1][1] / a.tot * 100).toFixed(1)}%.`;
   }
-  function goCouncil(code) { if (onHome && window.RS) window.RS.council(code); else location.href = "index.html#" + code; }
+  function goCouncil(code) { if (onHome && window.RS) window.RS.council(code); else location.href = "elections.html#" + code; }
   function goProv(code) {
     if (window.DMSET) { window.DMSET({ lvl: "prov", prov: code }); const m = document.querySelector(".dm-levels") || document.getElementById("dm"); m && m.scrollIntoView({ behavior: "smooth", block: "start" }); }
-    else location.href = "index.html#prov-" + code;
+    else location.href = "elections.html#prov-" + code;
   }
 
   // Coalitions Tracker answers: what a person said, or the story on a coalition topic
@@ -112,10 +112,10 @@
     const wantsMayor = /\bmayor/.test(raw);
     // a party on its own: national share
     const pk = ALIAS[q] || ALIAS[(Object.keys(ALIAS).find((a) => new RegExp("(^| )" + a + "( |$)").test(q) && q.replace(a, "").trim().split(" ").every((w) => /^(do|did|go|went|perform|performed|get|got|national|nationally)$/.test(w))) || "")];
-    if (pk && PARTY[pk]) return { text: `${pk === "ASA" ? "" : "The "}${PARTY[pk][0]} won ${PARTY[pk][1].toFixed(2)}% of the national PR vote in the 2026 local elections.`, act: ["See national results", () => { if (onHome && window.RS) window.RS.national(); else location.href = "index.html"; }] };
+    if (pk && PARTY[pk]) return { text: `${pk === "ASA" ? "" : "The "}${PARTY[pk][0]} won ${PARTY[pk][1].toFixed(2)}% of the national PR vote in the 2026 local elections.`, act: ["See national results", () => { if (onHome && window.RS) window.RS.national(); else location.href = "elections.html"; }] };
     const tr = trackerAnswer(raw, q.replace(/\b(has|have|been|are|were|do|doing)\b/g, " ").replace(/\s+/g, " ").trim());
     if (tr) return tr;
-    if (/^(national|south africa|overall|sa)$/.test(q) || (!q && /who won/.test(raw))) return { text: "Nationally, the ANC won 30.76% of the PR vote and the DA 24.64%, followed by MK on 9.77%. No party won a national majority; councils are decided one by one.", act: ["See national results", () => { if (onHome && window.RS) window.RS.national(); else location.href = "index.html"; }] };
+    if (/^(national|south africa|overall|sa)$/.test(q) || (!q && /who won/.test(raw))) return { text: "Nationally, the ANC won 30.76% of the PR vote and the DA 24.64%, followed by MK on 9.77%. No party won a national majority; councils are decided one by one.", act: ["See national results", () => { if (onHome && window.RS) window.RS.national(); else location.href = "elections.html"; }] };
     if (!q) return { text: "Ask about a municipality, province, party, mayor or the coalition talks, for example “Who won Polokwane?” or “What did Clement Manyathela say?”." };
     if (wantsMayor) {
       const city = find(q, ["Metro"])[0];

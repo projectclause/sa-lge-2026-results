@@ -7,12 +7,12 @@
   const SPORTS_SOON = true; // the sports page is "Coming soon": leave its stories out of search until it opens
   const DARK = !!(me && me.dataset.theme === "dark"); // pages with their own dark design (Business Science) get the navy glass
   const SECTIONS = [
-    { k: "news", name: "News", url: "beta.html" },
+    { k: "news", name: "News", url: "index.html" },
     { k: "biz", name: "Business", url: "business-science.html" },
     { k: "sport", name: "Sports", url: "samples/sports.html" },
   ];
   const DATA_PAGES = [
-    { h: "2026 LGE Results", s: "Every ward and metro", url: "index.html?full=1", w: "results election lge 2026 wards metros seats anc da eff mk" },
+    { h: "2026 LGE Results", s: "Every ward and metro", url: "elections.html", w: "results election lge 2026 wards metros seats anc da eff mk" },
     { h: "Build Your Coalition", s: "Pick parties and see who can govern", url: "build-your-coalition.html", w: "coalition build govern parties seats" },
     { h: "Detailed Map", s: "Results ward by ward", url: "map.html", w: "map wards results" },
     { h: "Polling", s: "The latest polls, tracked", url: "polling.html", w: "polls polling survey" },

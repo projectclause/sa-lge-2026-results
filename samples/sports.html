@@ -374,7 +374,7 @@
     <span class="sp-brand"><span class="sep"></span></span>
     <a class="sp-lg" href="samples/sports.html#/"><img class="mtn8-img sm" src="assets/sports/mtn8.png" alt="">MTN 8</a>
     <nav class="sp-nav" id="dnav"></nav>
-    <a class="sp-search" href="beta.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a>
+    <a class="sp-search" href="index.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a>
   </div></header>
   <div class="sp-sub"></div>
   <div class="sp-strip-w"><div class="sp-strip"><button class="sp-sbtn" type="button" data-sc="-1" aria-label="Earlier">‹</button><div class="sp-scroll" id="strip"></div><button class="sp-sbtn" type="button" data-sc="1" aria-label="Later">›</button></div></div>
@@ -987,7 +987,7 @@
     let html = "", mh = "", dn = "", cur = "home";
     const lnav = [["teams", "Clubs"], ["fixtures", "Results & Fixtures"], ["bracket", "Bracket"]];
     const top = (sel) => lnav.map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("");
-    const lgHead = (sel) => `<div class="sp-mh-row"><a class="sp-circ" href="beta.html" aria-label="Back">‹</a><span class="sp-mh-brand">South African Sports Data</span><button class="sp-circ" type="button" aria-label="More">•••</button></div><div class="sp-mh-mid">${LOGO}<b>MTN 8</b><small>2026 · Winners: ${esc(T[champ].n)}</small></div>
+    const lgHead = (sel) => `<div class="sp-mh-row"><a class="sp-circ" href="index.html" aria-label="Back">‹</a><span class="sp-mh-brand">South African Sports Data</span><button class="sp-circ" type="button" aria-label="More">•••</button></div><div class="sp-mh-mid">${LOGO}<b>MTN 8</b><small>2026 · Winners: ${esc(T[champ].n)}</small></div>
       <nav class="sp-mtabs">${[["", "Home"], ["fixtures", "Results"], ["bracket", "Bracket"], ["teams", "Clubs"]].map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
     if (page === "team" && T[a]) {
       const t = T[a], tab = b || "";
@@ -1019,6 +1019,6 @@
 })();
 </script>
   <script src="js/beta-data.js?v=20261213s2"></script>
-  <script src="js/glide-search.js?v=20261213d1" data-section="sport"></script>
+  <script src="js/glide-search.js?v=20261215home" data-section="sport"></script>
 </body>
 </html>
