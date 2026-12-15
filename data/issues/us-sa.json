@@ -96,6 +96,32 @@
  ],
  "reports": [
   {
+   "id": "u120",
+   "d": "2026-12-14",
+   "t": "2026-12-14T02:55:47Z",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "Donald Trump has no regrets after brutally axing South Africa from G20 summit",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQVFtVzgyMDhsVTRHc3ZQYzdJdThTb21NWjFSU2l5NkNDc04zVjg0ZFI3VDc5QWNmYU4zWmMzOTF0SWFaUGhGczhRbXFDWVBLR0Z6N2xsSWJPa1k1dGVlazdONTdnOHp6X1lCMktGVnlvdk9RYWdvTzZfVGJFQXVSSHZveDBkX1BfM3JZZi1LOWEwTnBSWWJKVXRBbzhyQURBcHp1c0laTXU4cnVTSlVTSEVEVlBIaUk4YXdLQlZYSVhBbmttc0Z2YW9ManpnbmM4YmpDRV9sMGxFV1JDQ1Vya3BHcjhJZ0NlZEVCck9LZG5OSGJt0gH6AUFVX3lxTFBVZFBXRGVaWTA0RWRwY0JScDhqTTJMSVRkTHM1NERraE0xRW91N0pUU3pYbXlQb0MtVmpMZkpiSWRPMVpZS2MxOEZ4S0puQWx0aGtLWWVqQlNYOUdETEZsU2NaTHJtY3BULVFKTnRBSDBBaWRaYWRyMGN2Tk5vbmlpSHI1blFpMHpTSGRLMklMWHJhdnkydXhncW53cmxnRXpEZWpfdEp5Zkt4aU9pMkVFRUtFZzZTNzNodTBlRHVzUmloNTNESTQzbFVlMzRhSXBOb3VLby1MWnE1TGY3dWVMMUpZdmVQcFBvUm5HNndGUG9XSDBkN0VQSmc?oc=5",
+   "who": [
+    "trump"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u119",
+   "d": "2026-12-15",
+   "t": "2026-12-15T08:07:46Z",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "logo": "briefly",
+   "h": "G20 exclusion sparks debate: African Union defends South Africa at Miami summit",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUNWU3JBQkljQWJYMmdsZkd3X0EzVTExT3h0ZFEtOG5MZzMxSWRrX1ZVeFJMVWlUbkZrM2h4U2oyLXE2dnpkUmhVeG1TQlRZSm4ya0owOTJVS2xVVDk4dWRkRng5T0Mtc3hZdXBIUmk2UnpUMEdWRFoyV0FNWFpmYUs5Z0tpVDdiNS1zTUh6MHZTSkZ5VG9HZERnaFN6OHh2aUw3OFhrWkxDUDRrYjhQQW1lcTRNR1JFWXpLRWtyUnlFR3AtcXRSTDVvbw?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
    "id": "u118",
    "d": "2026-12-15",
    "t": "2026-12-15T06:27:06Z",
@@ -1737,6 +1763,8 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u120",
+    "u119",
     "u118",
     "u117",
     "u115",

@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m275",
+      "d": "2026-12-15",
+      "t": "2026-12-15T07:12:15Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "Mashaba turns up the heat but mayor’s success will depend on delivery more than raids",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2E5Y0lWaFJ2djlOZlU3S0lvUktxM2tDME5YdU5oNGMwRjF1ZzFzNHRocFZJUXpxWmRpLWNEY3M0Ykx1dDVEbVV6ZV9nNjNXdzk0bVljMDVLNUpIT3NLbmRNbmRTdl9MTXkzblZGN2F6Zld0TEIxN2lWOGRpRjNReXdHbC1RWThV?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
       "id": "m274",
       "d": "2026-12-15",
       "t": "2026-12-15T05:35:29Z",
@@ -3749,6 +3763,7 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m275",
         "m274",
         "m273",
         "m269",
