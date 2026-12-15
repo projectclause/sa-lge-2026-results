@@ -96,6 +96,30 @@
  ],
  "reports": [
   {
+   "id": "u118",
+   "d": "2026-12-15",
+   "t": "2026-12-15T06:27:06Z",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "logo": "briefly",
+   "h": "G20 Summit: French President says South Africa belongs at the table",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTRMbk92UFV3SWtidnB0cUJRSnJMZzJTbW9DQVpZQjFmdmRUTkFla2lDcUtVZlRWWGpaUFRhS1Z5Zk5rdkpGUHBfYVRheUNEb2JSU2lkWUx5RHNvb3dNVko4MVFVMy1TSk1ZYWliMDQ4cnhYQUpIUTdsT3FXajl6NjI5bmN5U1BnX1A4OGxoR1lVeUFUV0ptVUVEX19DaGpfRFNkRWJxcEtXSTUwY1p1LW0tcU12RUE?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u117",
+   "d": "2026-12-15",
+   "t": "2026-12-15T06:56:46Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "Miami G20 proceeds without South Africa as trade deals are signed and tensions linger",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMnotRDJfb0J3VG05MEpQS2tWWEpzNTRvaHNkbWZPM2UzMmdRMjRvWmFJS0ZSbXAzWlFYRm1PNUJVeG9kRnI0S0V0SC1Ec1lyMXZzZmNfMWp1ZzdRSXlrNkNMSDkxeXBaYkpFOGNNdUdQZGoyazU4ck9nOWZaXzNrbk1jMWY5VHY2OThfZE1NMlIwR2pqUWc5emhKZW1sd1JINllfRnEtX0tUeEdOR0tjekR5dnB2MlVOUWRpd3RrSVdxS0RNN0hyNFpzdmk?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
    "id": "u116",
    "d": "2026-12-14",
    "t": "2026-12-14T13:05:44Z",
@@ -1713,6 +1737,8 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u118",
+    "u117",
     "u115",
     "u114",
     "u112",

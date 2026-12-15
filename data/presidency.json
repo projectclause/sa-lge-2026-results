@@ -1,6 +1,6 @@
 {
   "note": "Presidency Tracker (preview): reporting on President Cyril Ramaphosa from South African and international outlets, grouped into stories. Headlines are each outlet's own; summaries are Preamble's.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "president": {
     "n": "Cyril Ramaphosa",
     "role": "President of South Africa",
@@ -8,6 +8,20 @@
     "k": "cyril"
   },
   "reports": [
+    {
+      "id": "p178",
+      "d": "2026-12-15",
+      "t": "2026-12-15T06:44:40Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Reconciliation Day: Mashatile to Address South Africans on National Unity and Social Cohesion",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDBEQWpJSWs5ZTJ1MkU1OFdaS1R3Sjg2SlUxZXp1WldYcmpUdGlOTlVBb3o1eklDMmh6T2NZeWg0MXNVNy1xNXp3d0RBTS1fY1FjRWtPQ2V5QXpwV3d6SXhOWFZGTmREanBtZ1ZMVjVmamFsRmM3TXMzM05jMmJKNnVHQzNOVTgyN1QxdVdFZFRINVAwNmZkQXRwaFZFU0t2ZThMUlkzcTlhVDRXWmJhNkZVcTFSZFh0UFY0?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
     {
       "id": "p177",
       "d": "2026-12-14",
@@ -2343,6 +2357,20 @@
     }
   ],
   "stories": [
+    {
+      "id": "mashatile-reconciliation-day",
+      "cat": "Deputy President",
+      "h": "Mashatile to address South Africans on Reconciliation Day",
+      "dek": "Deputy President Paul Mashatile is to address South Africans on national unity and social cohesion on Reconciliation Day, Central News South Africa reports.",
+      "brief": [
+        "Deputy President Paul Mashatile will deliver a Reconciliation Day address, Central News South Africa reports.",
+        "The address is to focus on national unity and social cohesion."
+      ],
+      "auto": true,
+      "r": [
+        "p178"
+      ]
+    },
     {
       "id": "ramaphosa-nephew",
       "cat": "Presidency",
