@@ -96,6 +96,34 @@
  ],
  "reports": [
   {
+   "id": "u122",
+   "d": "2026-12-13",
+   "t": "2026-12-13T04:22:24Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "Lamola says reported US minerals and LNG proposal lacked government approval",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYnhObl9BOHFpdkROOVpvUlRsUlNQNElWWVNzamhPSUlGNXBGc0NfU09vMTlMNHdYTkNva0VpcGxkUVBsRWw5MjA3VXBObFJzbDB2aGxkVnB3V0NvOTkycDUxWTJhZVpWLXg0b1F2Z1JwMXhmWVB2TWd0QzBRcDcxZFpWMnoxVTNhTlNiaGduQVZrM1VIWHNsemsyT1Q5QjkyaHQ1VUk2cVREY0xOZjZjOXFXRUk?oc=5",
+   "who": [
+    "lamola"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u121",
+   "d": "2026-12-15",
+   "t": "2026-12-15T10:27:27Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "'South Africa belongs here': World leaders challenge Trump over G20 snub",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMUloUzhFWmFwSUJKS3ZLb2U3cUJzU3JtY3BBTGZRU0hFM1U3MFItcjk5VTdjTzRRLUl3Skd5WUhTYjFSejY3Ujd1cnZVWV9tS05YM0xZeEkxbWpwYVBGLU1xeDF3ZU03SWZWUFJYZ0Vsa0V2ekZHbFhmT212WEVEY0h4WGl3V3h4bWpTQnVrRFFmdUQ1akNHLURzSzVaenY1R3I5Sg?oc=5",
+   "who": [
+    "trump"
+   ],
+   "auto": true
+  },
+  {
    "id": "u120",
    "d": "2026-12-14",
    "t": "2026-12-14T02:55:47Z",
@@ -1686,6 +1714,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u122",
     "u113",
     "u109",
     "u106",
@@ -1763,6 +1792,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u121",
     "u120",
     "u119",
     "u118",

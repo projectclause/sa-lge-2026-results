@@ -66,6 +66,48 @@
   ],
   "reports": [
     {
+      "id": "m278",
+      "d": "2026-12-14",
+      "t": "2026-12-14T14:05:19Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "City of Johannesburg collects over R200 million in outstanding debt in one week",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNThGWC1PYWlLM1JUeVV5U2hScVVpM0xHelh2TDZMQ2xMb0ZPdzV1QjRxdk9BSjhTSm1zaDZxMFhZcVhUTXV1eXVhdUdxUWZlcXNRN2tBTHBtRkJDUnR3cHlaN19jZDVWd3dhLUtMUW5XbS1iVFo3WUZ6ckhHOUhTb1htMUpWYlFXNEwtSXBGZzVscWhYOUl5eW90cHBFZDhDQWp1N001Z1RFS25Xb29VMFVB?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m277",
+      "d": "2026-12-15",
+      "t": "2026-12-15T10:48:00Z",
+      "scope": "South Africa",
+      "src": "Jacaranda FM",
+      "logo": "jacarandafm",
+      "h": "Ekurhuleni pays Eskom R1.5bn amid mounting municipal debt",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMkUtOU9IOHBCOVVVVWhFUUlDYmM5ZS1oS21Ed05DT1JQTlVlZU5LQ3lnQ1JYUVdmbEdFalFsRXUxQS1maXFKY1R5RHhHNl8ySzVFNVFiZ3FMUUNUWjhWbGZQWW9mc0tMRmctN0VaQ0xMM29JN2ZpTnByc2JHRW5RM2Nra1JFR0duYlEzeXhacDVWNUhZRk5F?oc=5",
+      "who": [
+        "eku"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m276",
+      "d": "2026-12-15",
+      "t": "2026-12-15T11:08:57Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "WATCH | ‘This is not a PR stunt’: eThekwini mayor promises continued community operations",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTkdvT3RPaExsYk8tWlhJaUpkYVFrVDdtWW9rVzhaUERIXzVpcHM3SU40S2RIM3JRcXA0X2sta3BDaFRCVXk2ZUlvMjZlTmp6ZmI1aDRvLVZaNEJYS0p5WHpfaUlkX0hVTy1QT3NVSWxtUG1vUk5aSzljUnFua0tqczZoYWJaclFBdDUtR3NpY0Z2NVNnMmV6N05DaWRkZk9Vb1JLYkpDeXhHYzFZalVycHdSdXFtNGxVeTBFU04wYUdqbDJjVGc?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
+    {
       "id": "m275",
       "d": "2026-12-15",
       "t": "2026-12-15T07:12:15Z",
@@ -3763,6 +3805,7 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m278",
         "m275",
         "m274",
         "m273",
@@ -3934,6 +3977,7 @@
         "Central News reports he promised 30, 60 and 100-day performance updates"
       ],
       "r": [
+        "m277",
         "m249",
         "m246",
         "m216",
@@ -4017,6 +4061,7 @@
         "IOL reports the city is owed R50 billion as the council debates a new R2 billion loan"
       ],
       "r": [
+        "m276",
         "m271",
         "m270",
         "m268",

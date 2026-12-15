@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-15",
-    "time": "12:06"
+    "time": "13:46"
   },
   "items": [
     {
@@ -5451,6 +5451,30 @@
       "src": "IOL",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkVjaUp5NFdqdzdBdnZXT3ZENU9XWVd1RW9jT0VaelhORFBwSjU3aUhPZklpbDVQUnBYdm52c1hzNE5fM3ZWZnp5VzFfZlNQcFF6bmdnVWYzWGRRd0pMWmZVZ0hCUHNnUDNDSWhCZG8zVm5iQVR6OEtfMkctZ1lVWkJwRkVFMzZTSUxieXN6Mnd2b0kxTXJjQWxsb0pwME10bElPQVpaQ3VxYTk4TXJ0a1QtTUJ3MEZNZ0NSdURwY0RsRzhka1FoV1piS0lHYlNU?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-8e221c8cb1",
+      "j": "phakathi",
+      "d": "2026-12-15",
+      "kind": "Video",
+      "place": "eThekwini",
+      "h": "WATCH | ‘This is not a PR stunt’: eThekwini mayor promises continued community operations",
+      "s": "In an IOL video, the eThekwini mayor says 'this is not a PR stunt' and promises continued community operations.",
+      "src": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTkdvT3RPaExsYk8tWlhJaUpkYVFrVDdtWW9rVzhaUERIXzVpcHM3SU40S2RIM3JRcXA0X2sta3BDaFRCVXk2ZUlvMjZlTmp6ZmI1aDRvLVZaNEJYS0p5WHpfaUlkX0hVTy1QT3NVSWxtUG1vUk5aSzljUnFua0tqczZoYWJaclFBdDUtR3NpY0Z2NVNnMmV6N05DaWRkZk9Vb1JLYkpDeXhHYzFZalVycHdSdXFtNGxVeTBFU04wYUdqbDJjVGc?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-dba87a134c",
+      "j": "herman",
+      "d": "2026-12-15",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "\"That money is already in our bank\": Mashaba hits Joburg's debt target",
+      "s": "Briefly News reports Mashaba says Johannesburg has hit its debt collection target, saying 'that money is already in our bank'.",
+      "src": "Briefly News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFE1eU8yVWI5OV9wR2NVRG9DZmdwYkwycWo0Q0Zzd29IREtGazFfazFwbl9XZklzbFBFYXhWRFlsNFFUazlMNXB6SnZyN2x4TU5SMVhST2k4ZW83WkY3OFNmcjI0bkZBdDJiYk5sOTk4c2NmR1c0ZS1QelpsVU0ybkxwSkNhMmdXSkRPQ00zSG1lcXJUSWtXdThoYUQ3UFM4QnVqLUx3bFZvUFEwazI3Vi1HdTRfS3hoNWtJ?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -8745,7 +8769,8 @@
         "a-2ef7989a21",
         "a-083396ba89",
         "a-9d8191c78c",
-        "a-49eacdb6bc"
+        "a-49eacdb6bc",
+        "a-8e221c8cb1"
       ],
       "coverage": [
         {
@@ -10337,6 +10362,12 @@
           "h": "WATCH: Seven Umlazi businesses closed during eThekwini compliance operation",
           "d": "2026-12-15",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jRm1sSlFWVVB1VG1TV2ZFNFpsNFZWMmJRRVdFQXItS2h5OTluVXc2d3pRUHdoMklXZm1ZNTdEYmFfcXBHdjV1d3h1bF9lSVd4RjJBY3Q0V3lWSUhwNV9r?oc=5"
+        },
+        {
+          "src": "DailyNews.co.za",
+          "h": "Cogta questions eThekwini appointment of corporate services director",
+          "d": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM0FTRXNWaW9pTGoybkFzNlBRVWFxTjBZaHpCWk1XZmJwa2VPWVVrSjAyNS1XYjdIal9fVi1BcThMekdvVENvakhuS3JncHAzdlE4NGZPYUFTYmMwOHM4U0tnMHBEckxONk1RQlU0aWk2bWNraXhkc0pvUGJtTEFUS1Z6U0tmYVRpV0QtZDRkMUhfbVlIT3lGWDdxMmVmSTZuSXpvME5rX2E4VFRDWTZLVGpFcDFsUQ?oc=5"
         }
       ],
       "sec": [
@@ -13837,7 +13868,8 @@
         "a-e0e0085368",
         "a-3afb60ef1d",
         "a-65c230c5ad",
-        "a-7b7730bd93"
+        "a-7b7730bd93",
+        "a-dba87a134c"
       ],
       "coverage": [
         {
@@ -16901,6 +16933,12 @@
           "h": "Joburg set for fresh blitz targeting illegal structures, unpaid bills",
           "d": "2026-12-15",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVzNtb2dmSEpGQzR5YmJmaG5MM2R6TnU3ZF9RWE9QSlgxcnVQYVRIa2lsX3BXSzhGTXM5cmxYbEl2dzM3dGV2VGZVZkVLSVhsdzlmTDB4a1BSWUZJV3FfN1VNd0MzTHpoeXdsR1dQRENRam1Cci1ZOHVDMUpLOG1QRVFDYVNYdlh5dzV3eF9MUkhGY3A4bWFoZjh6MTdFc0JqNlB6ZUZR?oc=5"
+        },
+        {
+          "src": "The Citizen",
+          "h": "Mayor Herman Mashaba leads Buya Mthetho raid in Blairgowrie",
+          "d": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaVQ1azJXZmRqZGJOX1Q4V3kyWjlkQUlKU1RrdzZ4cG5naC1jRkJkOHZFRkdMOGNPQloyb01xT0JqcTVHWHJ1T3RQQ1hWamxURlFHQVlrVjB4bDhQX2xLd1loRzVST1cxejBheFBzajdvaGV1RGJyajhJVmQyZG5pTnpKVWo5RjlBTnZJNlBoelh5bl91V0FnQ282NXBKcm0zNXl6MVhUMS0wOTUtVlBjeERuSVhDYjVpcVo1aU83N3M4ZVk3d2xmS20wMVl6cTFESlE?oc=5"
         }
       ],
       "sec": [
@@ -19930,6 +19968,12 @@
     "6fa11ee85ee0",
     "5abbd5889781",
     "c102a81e9351",
-    "8db2ca999773"
+    "8db2ca999773",
+    "8e221c8cb13f",
+    "0ceaa00baddf",
+    "ea3f280c09b5",
+    "a571ed659835",
+    "dba87a134c49",
+    "24ffbca64bfd"
   ]
 }
