@@ -8,6 +8,7 @@
   // q: words quoted by the outlet, verbatim. r: reported, not a quote.
   const M = [
     { sys: '14 Dec · Doral, Florida · South Africa and Zelenskiy not invited', one: true },
+    { who: 'ndayishimiye', q: 'Mr. President, the <mark>credibility and legitimacy of the G20</mark> rest on the full participation of all its members… the African Union <mark>deeply regrets the absence of South Africa</mark>, a founding member of the G20.', note: 'Addressing Trump at the summit', src: 'Africanews / AFP' },
     { who: 'burnham', q: 'There is one person who could end the killing now and bring about a permanent ceasefire, and that is <mark>President Putin</mark>.', src: 'Reuters' },
     { sys: 'Merz, Macron, Meloni and Carney also called on Putin to end the war · Reuters' },
     { sys: 'Vladimir Putin joined by video' },
@@ -18,7 +19,6 @@
     { who: 'trump', r: 'Announced a <mark>trade deal with India</mark> he said was worth more than $500 billion, including Boeing planes.', src: 'AP' },
     { who: 'lula', r: '<mark>Confronted Trump</mark> over South Africa’s exclusion and said tariffs weaponise trade.', src: 'News24' },
     { who: 'trump', q: 'Well, <mark>the African Union is here</mark>.', note: 'On having no regrets about excluding South Africa', src: 'EWN' },
-    { who: 'ndayishimiye', q: 'Mr. President, the <mark>credibility and legitimacy of the G20</mark> rest on the full participation of all its members… the African Union <mark>deeply regrets the absence of South Africa</mark>, a founding member of the G20.', note: 'Addressing Trump at the summit', src: 'Africanews / AFP' },
   ];
   let prev = null;
   const row = (m) => {
