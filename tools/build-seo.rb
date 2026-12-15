@@ -97,7 +97,7 @@ foot = head[/<footer class="footer">.*?<\/footer>/m]
 
 FileUtils.mkdir_p(File.join(ROOT, "coalitions"))
 # the footer’s privacy link is relative: the story and profile pages sit one folder down
-foot = foot.gsub('href="privacy.html"', 'href="../privacy.html"').gsub('src="assets/', 'src="../assets/')
+foot = foot.gsub('href="privacy.html"', 'href="../privacy.html"').gsub('href="terms.html"', 'href="../terms.html"').gsub('src="assets/', 'src="../assets/')
 Dir[File.join(ROOT, "coalitions/*.html")].each { |f| File.delete(f) }
 STORIES.each do |s|
   url = "#{SITE}/coalitions/#{s[:id]}.html"
@@ -360,6 +360,7 @@ urls << ["#{SITE}/presidential-brief.html", "2026-11-27", "monthly", "0.6"]
 urls << ["#{SITE}/build-your-coalition.html", "2026-11-27", "weekly", "0.7"]
 urls << ["#{SITE}/editorial-standards.html", "2026-11-27", "monthly", "0.3"]
 urls << ["#{SITE}/privacy.html", "2026-11-25", "yearly", "0.3"]
+urls << ["#{SITE}/terms.html", "2026-12-15", "yearly", "0.3"]
 File.write(File.join(ROOT, "sitemap.xml"), %(<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n#{urls.map { |u, d, f, p| "  <url><loc>#{u}</loc><lastmod>#{d}</lastmod><changefreq>#{f}</changefreq><priority>#{p}</priority></url>" }.join("\n")}\n</urlset>\n))
 
 # ---------- llms.txt ----------

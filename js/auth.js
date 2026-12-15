@@ -72,7 +72,7 @@
       <p>Use your Google account. We only receive your name, email address and profile photo.</p>
       <button class="si-g" type="button">${G}Continue with Google</button>
       <p class="si-e" role="alert"></p>
-      <p class="si-f">By continuing you agree to our <a href="privacy.html#sign-in">privacy policy</a>.</p>`);
+      <p class="si-f">By continuing you agree to our <a href="terms.html">terms</a> and <a href="privacy.html#sign-in">privacy policy</a>.</p>`);
     m.setAttribute("aria-labelledby", "si-h");
     const g = m.querySelector(".si-g"), err = m.querySelector(".si-e"); g.focus();
     load().catch(() => {}); // start downloading as soon as the sheet opens
