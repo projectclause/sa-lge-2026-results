@@ -16,9 +16,9 @@
   @media (max-width:700px){.si-b{width:36px;padding:0;justify-content:center;margin-left:8px}.si-b span{display:none}}
   .si-m{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:rgba(10,14,20,.45);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);font-family:"DM Sans",system-ui,sans-serif;animation:sif .2s ease}
   @keyframes sif{from{opacity:0}}
-  .si-c{position:relative;width:min(400px,calc(100vw - 32px));box-sizing:border-box;padding:30px 28px 22px;border-radius:22px;background:#fff;color:#111;box-shadow:0 30px 80px rgba(0,0,0,.25)}
+  .si-c{position:relative;text-align:center;width:min(400px,calc(100vw - 32px));box-sizing:border-box;padding:30px 28px 22px;border-radius:22px;background:#fff;color:#111;box-shadow:0 30px 80px rgba(0,0,0,.25)}
   .si-x{position:absolute;top:12px;right:12px;width:36px;height:36px;border:0;border-radius:50%;background:#f1f1ee;font-size:20px;line-height:1;cursor:pointer;color:#111}
-  .si-c h2{margin:0 0 8px;font:700 24px/1.2 "DM Sans",sans-serif;letter-spacing:-.01em}
+  .si-c h2{margin:4px 0 10px;padding:0 6px;font:700 21px/1.25 "DM Sans",sans-serif;letter-spacing:-.01em}
   .si-c p{margin:0 0 20px;font-size:15px;line-height:1.5;color:#555}
   .si-g{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:48px;border:1px solid #dadce0;border-radius:999px;background:#fff;color:#1f1f1f;font:600 15.5px "DM Sans",sans-serif;cursor:pointer}
   .si-ms{margin-top:10px}.si-g:hover{background:#f8f9fa}.si-g[disabled]{opacity:.6;cursor:wait}
@@ -30,7 +30,7 @@
   .si-u b{display:block;font-size:16.5px}.si-u small{font-size:13.5px;color:#777}
   .si-my{display:flex;flex-direction:column;gap:2px;margin:0 0 12px;padding:14px 16px;border:1px solid #e6e6e2;border-radius:14px;color:#111;text-decoration:none;font-weight:700;font-size:15.5px}.si-my small{font-weight:400;font-size:13px;color:#777}.si-my:hover{background:#f6f6f3}
   .si-o{width:100%;height:46px;border:0;border-radius:999px;background:#0c1724;color:#fff;font:600 15px "DM Sans";cursor:pointer}
-  @media (max-width:700px){.si-m{place-items:end center}.si-c{width:100%;border-radius:22px 22px 0 0;padding:28px 22px calc(22px + env(safe-area-inset-bottom))}}`;
+  @media (max-width:700px){.si-c{padding:28px 20px 20px}}@media (max-width:380px){.si-c h2{font-size:19px;padding:0}}`;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
 
   const MS = `<svg viewBox="0 0 21 21" aria-hidden="true"><path fill="#f25022" d="M1 1h9v9H1z"/><path fill="#7fba00" d="M11 1h9v9h-9z"/><path fill="#00a4ef" d="M1 11h9v9H1z"/><path fill="#ffb900" d="M11 11h9v9h-9z"/></svg>`;
@@ -83,7 +83,7 @@
   };
 
   const openIn = (o = {}) => new Promise((done) => {
-    const { m, close: shut } = modal(`<h2 id="si-h">${esc(o.title || "Sign in to Preamble")}</h2>
+    const { m, close: shut } = modal(`<h2 id="si-h">${o.title ? esc(o.title) : "Thanks for reading Preamble.<br>Log in to continue."}</h2>
       <p>${esc(o.note || "Use your Google or Microsoft account. We only receive your name, email address and profile photo.")}</p>
       <button class="si-g" type="button" data-p="google">${G}Continue with Google</button>
       <button class="si-g si-ms" type="button" data-p="microsoft">${MS}Continue with Microsoft</button>
