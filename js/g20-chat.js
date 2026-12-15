@@ -74,7 +74,7 @@
   .gc-cr{display:block;margin-top:6px;font-size:10.5px;line-height:1.45;color:#a0a09a}.gc-cr a{color:inherit}
   #g20chat{max-width:680px;margin:0 auto 28px}#g20chat .gc{margin:0;max-width:none;border-radius:22px}
   @media (min-width:1240px){#g20chat{position:relative;left:-60px}}
-  @media (max-width:700px){#g20chat{margin:0 0 22px}}
+  @media (max-width:700px){#g20chat{margin:0 0 22px}main.wrap{display:flex;flex-direction:column}main.wrap>#cols{display:contents}main.wrap>#cols>*{order:3;margin-bottom:20px}main.wrap>#cols>:first-child{order:1}main.wrap>#g20chat{order:2}}
   .gc mark{background:#c9f078;color:#111;padding:0 2px}
   .gc-s{margin:5px 0 0;font:600 11.5px "DM Sans";color:#999;text-align:right}.gc-m.me .gc-s{color:#7f93a8}
   .gc-ft{margin:0;padding:12px 20px 16px;font-size:12px;color:#888;background:#f4f4f1}
