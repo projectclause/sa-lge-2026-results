@@ -2,9 +2,9 @@
   /* G20 Leaders' Summit (Without South Africa): what the leaders said, as reported. Shown until the summit ends. */
   if (Date.now() > Date.parse('2026-12-16T00:00:00+02:00')) return;
   const slot = document.getElementById('g20chat'); if (!slot) return;
-  const IMG = { 'united-states': 'trump', 'united-kingdom': 'burnham', russia: 'putin', japan: 'takaichi', canada: 'carney', brazil: 'lula' };
+  const IMG = { 'united-states': 'trump', 'united-kingdom': 'burnham', russia: 'putin', japan: 'takaichi', canada: 'carney', brazil: 'lula', au: 'au' };
   const F = (k) => `assets/g20/${IMG[k]}.webp`;
-  const L = { trump: ['Donald Trump', 'united-states', 'US · host'], burnham: ['Andy Burnham', 'united-kingdom', 'UK'], putin: ['Vladimir Putin', 'russia', 'Russia · by video'], takaichi: ['Sanae Takaichi', 'japan', 'Japan'], carney: ['Mark Carney', 'canada', 'Canada'], lula: ['Lula da Silva', 'brazil', 'Brazil'] };
+  const L = { trump: ['Donald Trump', 'united-states', 'US · host'], burnham: ['Andy Burnham', 'united-kingdom', 'UK'], putin: ['Vladimir Putin', 'russia', 'Russia · by video'], takaichi: ['Sanae Takaichi', 'japan', 'Japan'], carney: ['Mark Carney', 'canada', 'Canada'], lula: ['Lula da Silva', 'brazil', 'Brazil'], ndayishimiye: ['Évariste Ndayishimiye', 'au', 'African Union chair · Burundi'] };
   // q: words quoted by the outlet, verbatim. r: reported, not a quote.
   const M = [
     { sys: '14 Dec · Doral, Florida · South Africa and Zelenskiy not invited', one: true },
@@ -18,6 +18,7 @@
     { who: 'trump', r: 'Announced a <mark>trade deal with India</mark> he said was worth more than $500 billion, including Boeing planes.', src: 'AP' },
     { who: 'lula', r: '<mark>Confronted Trump</mark> over South Africa’s exclusion and said tariffs weaponise trade.', src: 'News24' },
     { who: 'trump', q: 'Well, <mark>the African Union is here</mark>.', note: 'On having no regrets about excluding South Africa', src: 'EWN' },
+    { who: 'ndayishimiye', q: 'Mr. President, the <mark>credibility and legitimacy of the G20</mark> rest on the full participation of all its members… the African Union <mark>deeply regrets the absence of South Africa</mark>, a founding member of the G20.', note: 'Addressing Trump at the summit', src: 'Africanews / AFP' },
   ];
   let prev = null;
   const row = (m) => {
