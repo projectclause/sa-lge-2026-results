@@ -16,21 +16,21 @@
   @media (max-width:700px){.si-b{width:36px;padding:0;justify-content:center;margin-left:8px}.si-b span{display:none}}
   .si-m{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:rgba(10,14,20,.45);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);font-family:"DM Sans",system-ui,sans-serif;animation:sif .2s ease}
   @keyframes sif{from{opacity:0}}
-  .si-c{position:relative;text-align:center;width:min(400px,calc(100vw - 32px));box-sizing:border-box;padding:30px 28px 22px;border-radius:22px;background:#fff;color:#111;box-shadow:0 30px 80px rgba(0,0,0,.25)}
+  .si-c{position:relative;text-align:center;width:min(420px,calc(100vw - 24px));box-sizing:border-box;padding:34px 24px 22px;border-radius:16px;background:#fff;color:#111;box-shadow:0 30px 80px rgba(0,0,0,.25)}
   .si-x{position:absolute;top:12px;right:12px;width:36px;height:36px;border:0;border-radius:50%;background:#f1f1ee;font-size:20px;line-height:1;cursor:pointer;color:#111}
-  .si-c h2{margin:4px 0 10px;padding:0 6px;font:700 21px/1.25 "DM Sans",sans-serif;letter-spacing:-.01em}
-  .si-c p{margin:0 0 20px;font-size:15px;line-height:1.5;color:#555}
-  .si-g{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:48px;border:1px solid #dadce0;border-radius:999px;background:#fff;color:#1f1f1f;font:600 15.5px "DM Sans",sans-serif;cursor:pointer}
+  .si-c h2{margin:4px 0 6px;padding:0;font:700 clamp(18px,5.6vw,24px)/1.2 "DM Sans",sans-serif;letter-spacing:-.015em;color:#111}
+  .si-c p{margin:0 0 24px;font-size:16px;line-height:1.45;color:#333}
+  .si-g{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:50px;border:1.5px solid #111;border-radius:8px;background:#fff;color:#111;font:600 16px "DM Sans",sans-serif;cursor:pointer}
   .si-ms{margin-top:10px}.si-g:hover{background:#f8f9fa}.si-g[disabled]{opacity:.6;cursor:wait}
   .si-g svg{width:20px;height:20px}
   .si-e{min-height:18px;margin:12px 0 0;font-size:13.5px;color:#b3261e}
-  .si-f{margin:10px 0 0;font-size:12.5px;color:#888}.si-f a{color:inherit}
+  .si-f{margin:8px 0 0;font-size:13.5px;line-height:1.5;color:#333}.si-f a{color:#2a5db0;text-decoration:underline;text-underline-offset:2px}
   .si-u{display:flex;align-items:center;gap:14px;margin:0 0 18px}
   .si-av{width:52px;height:52px;border-radius:50%;overflow:hidden;background:#0c1724;color:#fff;display:grid;place-items:center;font:700 20px "DM Sans";flex:none}.si-av img{width:100%;height:100%;object-fit:cover}
   .si-u b{display:block;font-size:16.5px}.si-u small{font-size:13.5px;color:#777}
   .si-my{display:flex;flex-direction:column;gap:2px;margin:0 0 12px;padding:14px 16px;border:1px solid #e6e6e2;border-radius:14px;color:#111;text-decoration:none;font-weight:700;font-size:15.5px}.si-my small{font-weight:400;font-size:13px;color:#777}.si-my:hover{background:#f6f6f3}
-  .si-o{width:100%;height:46px;border:0;border-radius:999px;background:#0c1724;color:#fff;font:600 15px "DM Sans";cursor:pointer}
-  @media (max-width:700px){.si-c{padding:28px 20px 20px}}@media (max-width:380px){.si-c h2{font-size:19px;padding:0}}`;
+  .si-o{width:100%;height:48px;border:0;border-radius:8px;background:#0c1724;color:#fff;font:600 15px "DM Sans";cursor:pointer}
+  @media (max-width:700px){.si-c{padding:34px 18px 20px}}`;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
 
   const MS = `<svg viewBox="0 0 21 21" aria-hidden="true"><path fill="#f25022" d="M1 1h9v9H1z"/><path fill="#7fba00" d="M11 1h9v9h-9z"/><path fill="#00a4ef" d="M1 11h9v9H1z"/><path fill="#ffb900" d="M11 11h9v9h-9z"/></svg>`;
@@ -83,12 +83,12 @@
   };
 
   const openIn = (o = {}) => new Promise((done) => {
-    const { m, close: shut } = modal(`<h2 id="si-h">${o.title ? esc(o.title) : "Thanks for reading Preamble.<br>Log in to continue."}</h2>
-      <p>${esc(o.note || "Use your Google or Microsoft account. We only receive your name, email address and profile photo.")}</p>
+    const { m, close: shut } = modal(`<h2 id="si-h">${esc(o.title || "Thanks for reading Preamble.")}</h2>
+      <p>${esc(o.note || "Log in to continue.")}</p>
       <button class="si-g" type="button" data-p="google">${G}Continue with Google</button>
       <button class="si-g si-ms" type="button" data-p="microsoft">${MS}Continue with Microsoft</button>
       <p class="si-e" role="alert"></p>
-      <p class="si-f">By continuing you agree to our <a href="terms.html">terms</a> and <a href="privacy.html#sign-in">privacy policy</a>.</p>`);
+      <p class="si-f">By continuing, you agree to the <a href="terms.html">Terms of Service</a> and <a href="privacy.html#sign-in">Privacy Policy</a>.</p>`);
     m.setAttribute("aria-labelledby", "si-h");
     const bs = [...m.querySelectorAll(".si-g")], err = m.querySelector(".si-e"); bs[0].focus();
     load().catch(() => {}); // start downloading as soon as the sheet opens
