@@ -2,8 +2,9 @@
    The 38 KB sign-in library (js/firebase-auth.bundle.js) loads only when a reader taps Sign in,
    or quietly after the page has loaded for a reader who signed in before. */
 (() => {
-  const KEY = "pre-auth", LIB = "js/firebase-auth.bundle.js?v=2";
-  const tools = document.querySelector(".mh-tools"); if (!tools) return;
+  const KEY = "pre-auth", PK = "pre-prefs", LIB = "js/firebase-auth.bundle.js?v=3";
+  if (window.PreMe) return;
+  const tools = document.querySelector(".mh-tools"); // the header Sign in button goes here; pages without it still get window.PreMe
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
   const css = `
@@ -27,6 +28,7 @@
   .si-u{display:flex;align-items:center;gap:14px;margin:0 0 18px}
   .si-av{width:52px;height:52px;border-radius:50%;overflow:hidden;background:#0c1724;color:#fff;display:grid;place-items:center;font:700 20px "DM Sans";flex:none}.si-av img{width:100%;height:100%;object-fit:cover}
   .si-u b{display:block;font-size:16.5px}.si-u small{font-size:13.5px;color:#777}
+  .si-my{display:flex;flex-direction:column;gap:2px;margin:0 0 12px;padding:14px 16px;border:1px solid #e6e6e2;border-radius:14px;color:#111;text-decoration:none;font-weight:700;font-size:15.5px}.si-my small{font-weight:400;font-size:13px;color:#777}.si-my:hover{background:#f6f6f3}
   .si-o{width:100%;height:46px;border:0;border-radius:999px;background:#0c1724;color:#fff;font:600 15px "DM Sans";cursor:pointer}
   @media (max-width:700px){.si-m{place-items:end center}.si-c{width:100%;border-radius:22px 22px 0 0;padding:28px 22px calc(22px + env(safe-area-inset-bottom))}}`;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
@@ -40,16 +42,27 @@
   const face = (u) => u.photoURL ? `<img src="${esc(u.photoURL)}" alt="" referrerpolicy="no-referrer">` : esc((u.displayName || u.email || "?").trim()[0].toUpperCase());
   const showIn = (u) => { btn.className = "si-b me"; btn.innerHTML = face(u); btn.setAttribute("aria-label", `Signed in as ${u.displayName || u.email}`); };
   showOut();
-  const place = () => tools.appendChild(btn); // after the search and the light/dark switch
+  const place = () => tools && tools.appendChild(btn); // after the search and the light/dark switch
   place(); setTimeout(place, 0); addEventListener("load", place);
 
-  let user = null, loading = null;
+  let user = null, loading = null, known = false;
+  // the reader's follows and saves, kept here and in this browser so buttons paint at once; Firestore is the record
+  let prefs = (() => { try { const c = JSON.parse(localStorage.getItem(PK) || "null"); return c && localStorage.getItem(KEY) === "1" ? c.data || {} : {}; } catch (e) { return {}; } })();
+  const keep = () => { try { user ? localStorage.setItem(PK, JSON.stringify({ uid: user.uid, data: prefs })) : localStorage.removeItem(PK); } catch (e) {} };
+  const emit = () => document.dispatchEvent(new CustomEvent("preme:change", { detail: { user, prefs } }));
+  const merge = (o, p) => { const r = { ...o }; for (const [k, v] of Object.entries(p)) { if (v === null) delete r[k]; else if (v && typeof v === "object" && !Array.isArray(v)) r[k] = merge(r[k] && typeof r[k] === "object" ? r[k] : {}, v); else r[k] = v; } return r; };
   const load = () => loading || (loading = new Promise((ok, no) => {
     if (window.PreAuth) return ok(window.PreAuth);
     document.addEventListener("preauth:ready", () => ok(window.PreAuth), { once: true });
     const s = document.createElement("script"); s.src = LIB; s.async = true; s.onerror = () => { loading = null; no(new Error("load")); };
     document.head.appendChild(s);
-  }).then((A) => { A.onChange((u) => { user = u; if (u) { localStorage.setItem(KEY, "1"); showIn(u); } else { localStorage.removeItem(KEY); showOut(); } }); return A; }));
+  }).then((A) => { A.onChange(async (u) => {
+      user = u; known = true;
+      if (u) { localStorage.setItem(KEY, "1"); showIn(u); emit(); try { prefs = (await A.prefs.get()) || {}; keep(); } catch (e) {} }
+      else { localStorage.removeItem(KEY); prefs = {}; keep(); showOut(); }
+      emit(); waiters.splice(0).forEach((f) => f(u));
+    }); return A; }));
+  const waiters = [];
 
   const why = (e) => ({
     "auth/unauthorized-domain": "Sign-in isn’t switched on for this web address yet. Please try again soon.",
@@ -67,9 +80,9 @@
     return { m, close };
   };
 
-  const openIn = () => {
-    const { m, close } = modal(`<h2 id="si-h">Sign in to Preamble</h2>
-      <p>Use your Google account. We only receive your name, email address and profile photo.</p>
+  const openIn = (o = {}) => new Promise((done) => {
+    const { m, close: shut } = modal(`<h2 id="si-h">${esc(o.title || "Sign in to Preamble")}</h2>
+      <p>${esc(o.note || "Use your Google account. We only receive your name, email address and profile photo.")}</p>
       <button class="si-g" type="button">${G}Continue with Google</button>
       <p class="si-e" role="alert"></p>
       <p class="si-f">By continuing you agree to our <a href="terms.html">terms</a> and <a href="privacy.html#sign-in">privacy policy</a>.</p>`);
@@ -78,21 +91,36 @@
     load().catch(() => {}); // start downloading as soon as the sheet opens
     g.onclick = async () => {
       g.disabled = true; err.textContent = "";
-      try { const A = await load(); await A.google(); close(); }
+      try { const A = await load(); const r = await A.google(); close(r && r.user); }
       catch (e) { if (!(e && (e.code === "auth/popup-closed-by-user" || e.code === "auth/cancelled-popup-request"))) err.textContent = e && e.message === "load" ? "Couldn’t reach the sign-in service. Please try again." : why(e); }
       finally { g.disabled = false; }
     };
-  };
+    let fin = false; const close = (u) => { if (fin) return; fin = true; shut(); done(u || null); };
+    new MutationObserver((_, ob) => { if (!m.isConnected) { ob.disconnect(); if (!fin) { fin = true; done(null); } } }).observe(document.body, { childList: true });
+  });
 
   const openMe = () => {
     const u = user; if (!u) return openIn();
     const { m, close } = modal(`<div class="si-u"><span class="si-av">${face(u)}</span><div><b>${esc(u.displayName || "Signed in")}</b><small>${esc(u.email || "")}</small></div></div>
+      <a class="si-my" href="my-preamble.html">My Preamble<small>Stories you follow and save</small></a>
       <button class="si-o" type="button">Sign out</button>
       <p class="si-f">Signed in with Google. <a href="privacy.html#sign-in">How we use your details</a>.</p>`);
     m.querySelector(".si-o").onclick = async () => { try { await (await load()).signOut(); } catch (e) {} close(); };
   };
 
   btn.addEventListener("click", () => (user ? openMe() : openIn()));
+
+  // for the rest of the site (js/follow.js): who is signed in, their follows and saves, and a way to ask them to sign in
+  window.PreMe = {
+    user: () => user,
+    prefs: () => prefs,
+    known: () => known || localStorage.getItem(KEY) !== "1",
+    // resolves with the user, or null if the reader closes the sheet
+    signIn: (o) => (user ? Promise.resolve(user) : openIn(o)),
+    whenKnown: () => (known || localStorage.getItem(KEY) !== "1" ? Promise.resolve(user) : new Promise((f) => { waiters.push(f); load().catch(() => f(null)); })),
+    signOut: async () => { try { await (await load()).signOut(); } catch (e) {} },
+    set: async (patch) => { if (!user) throw new Error("signed-out"); prefs = merge(prefs, patch); keep(); emit(); await (await load()).prefs.set(patch); },
+  };
   // a reader who signed in before: restore their session once the page is quiet
   if (localStorage.getItem(KEY) === "1") {
     const go = () => load().catch(() => {});
