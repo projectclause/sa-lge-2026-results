@@ -1,6 +1,6 @@
 import { initializeApp } from "firebase/app";
 import { initializeAuth, indexedDBLocalPersistence, browserLocalPersistence, browserPopupRedirectResolver,
-  GoogleAuthProvider, signInWithPopup, signInWithRedirect, signOut, onAuthStateChanged } from "firebase/auth";
+  GoogleAuthProvider, OAuthProvider, signInWithPopup, signInWithRedirect, signOut, onAuthStateChanged } from "firebase/auth";
 import { getFirestore, doc, getDoc, setDoc, deleteField } from "firebase/firestore/lite";
 const app = initializeApp({
   apiKey: "AIzaSyDaUK7ZvFLDnMX-L29zH4arTE3NuFwm7I0",
@@ -11,12 +11,15 @@ const app = initializeApp({
 const auth = initializeAuth(app, { persistence: [indexedDBLocalPersistence, browserLocalPersistence], popupRedirectResolver: browserPopupRedirectResolver });
 const db = getFirestore(app);
 const google = new GoogleAuthProvider(); google.setCustomParameters({ prompt: "select_account" });
+const microsoft = new OAuthProvider("microsoft.com"); microsoft.setCustomParameters({ prompt: "select_account" });
+const via = async (p) => {
+  try { return await signInWithPopup(auth, p); }
+  catch (e) { if (e && (e.code === "auth/popup-blocked" || e.code === "auth/operation-not-supported-in-this-environment")) return signInWithRedirect(auth, p); throw e; }
+};
 window.PreAuth = {
   onChange: (fn) => onAuthStateChanged(auth, fn),
-  google: async () => {
-    try { return await signInWithPopup(auth, google); }
-    catch (e) { if (e && (e.code === "auth/popup-blocked" || e.code === "auth/operation-not-supported-in-this-environment")) return signInWithRedirect(auth, google); throw e; }
-  },
+  google: () => via(google),
+  microsoft: () => via(microsoft),
   signOut: () => signOut(auth),
   // each reader's follows and saves: one private document, users/{uid} (Firestore rules allow only its owner)
   prefs: {

@@ -2,7 +2,7 @@
    The 38 KB sign-in library (js/firebase-auth.bundle.js) loads only when a reader taps Sign in,
    or quietly after the page has loaded for a reader who signed in before. */
 (() => {
-  const KEY = "pre-auth", PK = "pre-prefs", LIB = "js/firebase-auth.bundle.js?v=3";
+  const KEY = "pre-auth", PK = "pre-prefs", LIB = "js/firebase-auth.bundle.js?v=4";
   if (window.PreMe) return;
   const tools = document.querySelector(".mh-tools"); // the header Sign in button goes here; pages without it still get window.PreMe
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -21,7 +21,7 @@
   .si-c h2{margin:0 0 8px;font:700 24px/1.2 "DM Sans",sans-serif;letter-spacing:-.01em}
   .si-c p{margin:0 0 20px;font-size:15px;line-height:1.5;color:#555}
   .si-g{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:48px;border:1px solid #dadce0;border-radius:999px;background:#fff;color:#1f1f1f;font:600 15.5px "DM Sans",sans-serif;cursor:pointer}
-  .si-g:hover{background:#f8f9fa}.si-g[disabled]{opacity:.6;cursor:wait}
+  .si-ms{margin-top:10px}.si-g:hover{background:#f8f9fa}.si-g[disabled]{opacity:.6;cursor:wait}
   .si-g svg{width:20px;height:20px}
   .si-e{min-height:18px;margin:12px 0 0;font-size:13.5px;color:#b3261e}
   .si-f{margin:10px 0 0;font-size:12.5px;color:#888}.si-f a{color:inherit}
@@ -33,6 +33,7 @@
   @media (max-width:700px){.si-m{place-items:end center}.si-c{width:100%;border-radius:22px 22px 0 0;padding:28px 22px calc(22px + env(safe-area-inset-bottom))}}`;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
 
+  const MS = `<svg viewBox="0 0 21 21" aria-hidden="true"><path fill="#f25022" d="M1 1h9v9H1z"/><path fill="#7fba00" d="M11 1h9v9h-9z"/><path fill="#00a4ef" d="M1 11h9v9H1z"/><path fill="#ffb900" d="M11 11h9v9h-9z"/></svg>`;
   const G = `<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>`;
   const PERSON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>`;
 
@@ -67,6 +68,7 @@
   const why = (e) => ({
     "auth/unauthorized-domain": "Sign-in isn’t switched on for this web address yet. Please try again soon.",
     "auth/network-request-failed": "No connection. Check your internet and try again.",
+    "auth/account-exists-with-different-credential": "This email already signs in with your other account. Please use that button instead.",
     "auth/too-many-requests": "Too many attempts. Please wait a minute and try again.",
   })[e && e.code] || "Sign-in didn’t work. Please try again.";
 
@@ -82,19 +84,20 @@
 
   const openIn = (o = {}) => new Promise((done) => {
     const { m, close: shut } = modal(`<h2 id="si-h">${esc(o.title || "Sign in to Preamble")}</h2>
-      <p>${esc(o.note || "Use your Google account. We only receive your name, email address and profile photo.")}</p>
-      <button class="si-g" type="button">${G}Continue with Google</button>
+      <p>${esc(o.note || "Use your Google or Microsoft account. We only receive your name, email address and profile photo.")}</p>
+      <button class="si-g" type="button" data-p="google">${G}Continue with Google</button>
+      <button class="si-g si-ms" type="button" data-p="microsoft">${MS}Continue with Microsoft</button>
       <p class="si-e" role="alert"></p>
       <p class="si-f">By continuing you agree to our <a href="terms.html">terms</a> and <a href="privacy.html#sign-in">privacy policy</a>.</p>`);
     m.setAttribute("aria-labelledby", "si-h");
-    const g = m.querySelector(".si-g"), err = m.querySelector(".si-e"); g.focus();
+    const bs = [...m.querySelectorAll(".si-g")], err = m.querySelector(".si-e"); bs[0].focus();
     load().catch(() => {}); // start downloading as soon as the sheet opens
-    g.onclick = async () => {
-      g.disabled = true; err.textContent = "";
-      try { const A = await load(); const r = await A.google(); close(r && r.user); }
+    bs.forEach((g) => g.onclick = async () => {
+      bs.forEach((b) => b.disabled = true); err.textContent = "";
+      try { const A = await load(); const r = await A[g.dataset.p](); close(r && r.user); }
       catch (e) { if (!(e && (e.code === "auth/popup-closed-by-user" || e.code === "auth/cancelled-popup-request"))) err.textContent = e && e.message === "load" ? "Couldn’t reach the sign-in service. Please try again." : why(e); }
-      finally { g.disabled = false; }
-    };
+      finally { bs.forEach((b) => b.disabled = false); }
+    });
     let fin = false; const close = (u) => { if (fin) return; fin = true; shut(); done(u || null); };
     new MutationObserver((_, ob) => { if (!m.isConnected) { ob.disconnect(); if (!fin) { fin = true; done(null); } } }).observe(document.body, { childList: true });
   });
@@ -104,7 +107,7 @@
     const { m, close } = modal(`<div class="si-u"><span class="si-av">${face(u)}</span><div><b>${esc(u.displayName || "Signed in")}</b><small>${esc(u.email || "")}</small></div></div>
       <a class="si-my" href="my-preamble.html">My Preamble<small>Stories you follow and save</small></a>
       <button class="si-o" type="button">Sign out</button>
-      <p class="si-f">Signed in with Google. <a href="privacy.html#sign-in">How we use your details</a>.</p>`);
+      <p class="si-f">Signed in with ${u.providerData && u.providerData[0] && u.providerData[0].providerId === "microsoft.com" ? "Microsoft" : "Google"}. <a href="privacy.html#sign-in">How we use your details</a>.</p>`);
     m.querySelector(".si-o").onclick = async () => { try { await (await load()).signOut(); } catch (e) {} close(); };
   };
 

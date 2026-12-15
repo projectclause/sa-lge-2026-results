@@ -16,7 +16,7 @@
     const u = M.user();
     if (!M.known()) { box.innerHTML = `<p class="my-sub">Loading…</p>`; return; }
     if (!u) {
-      box.innerHTML = `<div class="my-in"><p>Sign in with Google to follow trackers and save stories. Your list stays with your account, so it’s there on any phone or computer you sign in on.</p><button type="button" class="my-go">Continue with Google</button></div>`;
+      box.innerHTML = `<div class="my-in"><p>Sign in with Google or Microsoft to follow trackers and save stories. Your list stays with your account, so it’s there on any phone or computer you sign in on.</p><button type="button" class="my-go">Sign in</button></div>`;
       box.querySelector(".my-go").onclick = () => M.signIn();
       return;
     }
