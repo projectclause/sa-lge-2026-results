@@ -90,6 +90,17 @@
       ],
       "must": "Motha"
     },
+    "concourt-consent": {
+      "file": "data/issues/concourt-consent.json",
+      "prefix": "k",
+      "queries": [
+        "Constitutional Court rape consent ruling",
+        "Embrace Project Constitutional Court",
+        "Sexual Offences Act consent unreasonable belief",
+        "Holzträger"
+      ],
+      "must": "consent|Embrace Project|Holzträger|Holztrager|Sexual Offences Act|rape law"
+    },
     "concourt-asylum": {
       "file": "data/issues/concourt-asylum.json",
       "prefix": "c",

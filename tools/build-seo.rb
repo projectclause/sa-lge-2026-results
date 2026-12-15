@@ -306,6 +306,7 @@ pages = {
   "us-sa-relations.html" => { "@type" => "WebPage", "name" => "US–SA Relations tracker", "description" => "What South African and international outlets report about relations between the United States and South Africa: the G20 exclusion, AGOA, the envoys and the ICJ case, with links to every original report." },
   "mbalula-v-dlamini-zuma.html" => { "@type" => "WebPage", "name" => "Mbalula v Dlamini-Zuma case tracker", "description" => "What South African outlets report about Fikile Mbalula’s defamation case against Nkosazana Dlamini-Zuma over vote-buying claims at the ANC’s 2022 Nasrec conference, with links to every original report." },
   "judge-motha.html" => { "@type" => "WebPage", "name" => "Judge Motha tracker", "description" => "What South African outlets report about Judge Mandlenkosi Motha: the Judicial Conduct Committee ruling against him, his resignation and the reaction." },
+  "concourt-consent.html" => { "@type" => "WebPage", "name" => "ConCourt consent ruling tracker", "description" => "What South African and international outlets report about the Constitutional Court ruling that an unreasonable belief in consent can no longer excuse rape." },
   "concourt-asylum.html" => { "@type" => "WebPage", "name" => "ConCourt asylum costs tracker", "description" => "What South African outlets report about the Constitutional Court ruling that set aside a personal costs order against two asylum seekers’ lawyers and ordered Home Affairs and the NDPP to pay their appeal costs." },
   "anti-illegal-immigration.html" => { "@type" => "WebPage", "name" => "Anti-illegal immigration tracker", "description" => "What South African and international outlets report about South Africa’s anti-illegal immigration movement, including March and March’s protests, court orders, and the government’s response." },
   "uct-gaza.html" => { "@type" => "WebPage", "name" => "UCT Gaza ruling tracker", "description" => "What South African and international outlets report about the Western Cape High Court ruling that dismissed Professor Adam Mendelsohn’s challenge to UCT Council’s 2024 Gaza resolutions." },
@@ -347,6 +348,7 @@ urls << ["#{SITE}/gnu.html", "2026-12-09", "daily", "0.6"]
 urls << ["#{SITE}/us-sa-relations.html", "2026-12-09", "daily", "0.6"]
 urls << ["#{SITE}/mbalula-v-dlamini-zuma.html", "2026-12-09", "daily", "0.6"]
 urls << ["#{SITE}/judge-motha.html", "2026-12-09", "daily", "0.6"]
+urls << ["#{SITE}/concourt-consent.html", "2026-12-15", "daily", "0.7"]
 urls << ["#{SITE}/concourt-asylum.html", "2026-12-10", "daily", "0.6"]
 urls << ["#{SITE}/uct-gaza.html", "2026-12-10", "daily", "0.6"]
 urls << ["#{SITE}/anti-illegal-immigration.html", "2026-12-10", "daily", "0.6"]

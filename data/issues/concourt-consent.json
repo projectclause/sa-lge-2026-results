@@ -1,0 +1,359 @@
+{
+ "page": {
+  "key": "concourt-consent",
+  "title": "ConCourt consent ruling",
+  "peopleTitle": "Key players",
+  "info": "Preamble’s tracker gathers reporting on the Constitutional Court’s ruling in The Embrace Project v Minister of Justice, which found that the Sexual Offences Act lets an accused escape a rape conviction by relying on an unreasonable belief in consent. It groups reports on the same event into one story, writes a short summary, and links back to every original article. None of these journalists write for Preamble."
+ },
+ "people": [
+  {
+   "k": "baqwa",
+   "n": "Selby Baqwa",
+   "role": "Pretoria High Court judge who first struck down the provisions in 2024",
+   "short": "High Court judge",
+   "img": "assets/issues/selby-baqwa.webp",
+   "pin": true
+  },
+  {
+   "k": "theron",
+   "n": "Leona Theron",
+   "role": "Constitutional Court justice; wrote the majority judgment",
+   "short": "ConCourt justice"
+  },
+  {
+   "k": "kollapen",
+   "n": "Jody Kollapen",
+   "role": "Constitutional Court justice; wrote the minority judgment",
+   "short": "ConCourt justice",
+   "img": "assets/issues/jody-kollapen.webp"
+  },
+  {
+   "k": "holztrager",
+   "n": "Inge Holzträger",
+   "role": "Rape survivor who brought the case with the Embrace Project",
+   "short": "Applicant"
+  },
+  {
+   "k": "germanos",
+   "n": "Le-Anne Germanos Manuel",
+   "role": "Co-founder and director, the Embrace Project",
+   "short": "Embrace Project"
+  },
+  {
+   "k": "masango",
+   "n": "Themba Masango",
+   "role": "President, NotInMyName International",
+   "short": "NotInMyName"
+  }
+ ],
+ "voices": [
+  {
+   "k": "tbroughton",
+   "n": "Tania Broughton",
+   "o": "GroundUp",
+   "role": "Journalist, GroundUp",
+   "scope": "South Africa",
+   "arts": [
+    {
+     "h": "ConCourt declares rape law loophole unconstitutional",
+     "src": "GroundUp",
+     "t": "2026-12-15T11:46:00Z",
+     "url": "https://groundup.org.za/article/concourt-declares-rape-law-loophole-unconstitutional/"
+    }
+   ],
+   "last": "2026-12-15T11:46:00Z",
+   "n7": 1
+  },
+  {
+   "k": "lwilliams",
+   "n": "Lynn Williams",
+   "o": "News24",
+   "role": "Journalist, News24",
+   "scope": "South Africa",
+   "arts": [
+    {
+     "h": "ConCourt rules SA’s rape law unconstitutional over consent loophole",
+     "src": "News24",
+     "t": "2026-12-15T09:29:00Z",
+     "url": "https://www.news24.com/southafrica/crime-and-courts/concourt-rules-sas-rape-law-unconstitutional-over-consent-loophole-20261215/"
+    }
+   ],
+   "last": "2026-12-15T09:29:00Z",
+   "n7": 1
+  },
+  {
+   "k": "smajadibodu",
+   "n": "Simon Majadibodu",
+   "o": "IOL",
+   "role": "Journalist, IOL",
+   "scope": "South Africa",
+   "arts": [
+    {
+     "h": "ConCourt rules unreasonable belief in consent cannot excuse rape",
+     "src": "IOL",
+     "t": "2026-12-15T09:10:00Z",
+     "url": "https://iol.co.za/news/crime-and-courts/2026-12-15-concourt-rules-unreasonable-belief-in-consent-cannot-excuse-rape/"
+    }
+   ],
+   "last": "2026-12-15T09:10:00Z",
+   "n7": 1
+  },
+  {
+   "k": "wdondolo",
+   "n": "Wendy Dondolo",
+   "o": "IOL",
+   "role": "Journalist, IOL",
+   "scope": "South Africa",
+   "arts": [
+    {
+     "h": "‘Consent is not silence’: NotInMyName welcomes landmark ConCourt ruling on rape laws",
+     "src": "IOL",
+     "t": "2026-12-15T13:25:00Z",
+     "url": "https://iol.co.za/news/crime-and-courts/2026-12-15-consent-is-not-silence-notinmyname-welcomes-landmark-concourt-ruling-on-rape-laws/"
+    }
+   ],
+   "last": "2026-12-15T13:25:00Z",
+   "n7": 1
+  },
+  {
+   "k": "dleshoro",
+   "n": "Dimakatso Leshoro",
+   "o": "EWN",
+   "role": "Journalist, EWN",
+   "scope": "South Africa",
+   "arts": [
+    {
+     "h": "ConCourt weighs protections for rape survivors against fair-trial rights of accused",
+     "src": "EWN",
+     "t": "2026-12-15T13:59:00Z",
+     "url": "https://www.ewn.co.za/2026/12/15/concourt-weighs-protections-for-rape-survivors-against-fair-trial-rights-of-accused"
+    },
+    {
+     "h": "Constitutional Court set to deliver landmark ruling on consent test in South African rape cases",
+     "src": "EWN",
+     "t": "2026-12-14T12:02:00Z",
+     "url": "https://www.ewn.co.za/constitutional-court-set-to-deliver-landmark-ruling-on-consent-test-in-south-african-rape-cases/"
+    }
+   ],
+   "last": "2026-12-15T13:59:00Z",
+   "n7": 2
+  },
+  {
+   "k": "achetty",
+   "n": "Allisha Chetty",
+   "o": "SABC News",
+   "role": "Journalist, SABC News",
+   "scope": "South Africa",
+   "arts": [
+    {
+     "h": "Embrace Project hails ConCourt Sexual Offences Act ruling as historic",
+     "src": "SABC News",
+     "t": "2026-12-15T12:27:00Z",
+     "url": "https://www.sabcnews.com/sabcnews/embrace-project-hails-concourt-sexual-offences-act-ruling-as-historic/"
+    }
+   ],
+   "last": "2026-12-15T12:27:00Z",
+   "n7": 1
+  },
+  {
+   "k": "wmuia",
+   "n": "Wycliffe Muia",
+   "o": "BBC",
+   "role": "Journalist, BBC",
+   "scope": "International",
+   "arts": [
+    {
+     "h": "South Africa sexual consent: Top court strikes down rape law in landmark ruling",
+     "src": "BBC",
+     "t": "2026-12-15T10:27:00Z",
+     "url": "https://www.bbc.com/news/articles/ck792p1rv0xyo"
+    }
+   ],
+   "last": "2026-12-15T10:27:00Z",
+   "n7": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "ruling",
+   "cat": "Ruling",
+   "h": "ConCourt rules an unreasonable belief in consent can no longer excuse rape, and gives Parliament 24 months to fix the law",
+   "dek": "The Constitutional Court confirmed, by majority, that the Sexual Offences Act is unconstitutional because it lets an accused escape a rape conviction by claiming a genuine but unreasonable belief that the complainant consented, IOL and GroundUp report. The law stays as it is until Parliament amends it.",
+   "brief": [
+    "Justice Leona Theron wrote the majority judgment and said the law had a “residual gap”, News24 reports",
+    "The court confirmed Judge Selby Baqwa’s 2024 Pretoria High Court order only for rape and compelled rape, not for other sexual offences such as sexual assault, GroundUp reports",
+    "The declaration of invalidity is suspended for 24 months so Parliament can amend the law, IOL reports",
+    "The case was brought by the Embrace Project and Inge Holzträger, whose alleged attacker was acquitted after she froze during the assault, IOL reports"
+   ],
+   "r": [
+    "k3",
+    "k4",
+    "k6",
+    "k5",
+    "k2",
+    "k1"
+   ]
+  },
+  {
+   "id": "minority",
+   "cat": "Judgment",
+   "h": "Justice Kollapen’s minority judgment says rape should be defined by coercion, not by the absence of consent",
+   "dek": "The majority dismissed the Centre for Applied Legal Studies’ appeal to redefine rape around coercion. Justice Jody Kollapen would have upheld it, GroundUp and EWN report.",
+   "brief": [
+    "Kollapen said a consent-based definition puts the complainant’s conduct under scrutiny and fails to examine coercion and power imbalances, EWN reports",
+    "He would have read in that the offence occurred under coercive circumstances, GroundUp reports",
+    "The court issued three separate judgments, EWN reports"
+   ],
+   "r": [
+    "k6",
+    "k9"
+   ]
+  },
+  {
+   "id": "reaction",
+   "cat": "Reaction",
+   "h": "The Embrace Project and NotInMyName welcome the ruling as a win for rape survivors",
+   "dek": "The Embrace Project says rape victims will no longer be “on trial” in their own cases, SABC News and EWN report. NotInMyName International says consent cannot be assumed from silence or submission, IOL reports.",
+   "brief": [
+    "Le-Anne Germanos Manuel of the Embrace Project says victims will no longer be asked what they did to show they were not consenting, SABC News reports",
+    "She says more rape cases could reach court because prosecutors will have greater confidence, EWN reports",
+    "Themba Masango of NotInMyName International called on Parliament, the NPA and police to turn the judgment into real change, IOL reports"
+   ],
+   "r": [
+    "k7",
+    "k9",
+    "k8",
+    "k5"
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "id": "k1",
+   "d": "2026-12-14",
+   "t": "2026-12-14T12:02:00Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Constitutional Court set to deliver landmark ruling on consent test in South African rape cases",
+   "url": "https://www.ewn.co.za/constitutional-court-set-to-deliver-landmark-ruling-on-consent-test-in-south-african-rape-cases/",
+   "who": [
+    "germanos"
+   ]
+  },
+  {
+   "id": "k2",
+   "d": "2026-12-15",
+   "t": "2026-12-15T08:30:00Z",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "ConCourt rules on SA's sexual offences consent Act",
+   "url": "https://www.sabcnews.com/sabcnews/concourt-rules-on-sas-sexual-offences-consent-act/",
+   "who": []
+  },
+  {
+   "id": "k3",
+   "d": "2026-12-15",
+   "t": "2026-12-15T09:10:00Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "ConCourt rules unreasonable belief in consent cannot excuse rape",
+   "url": "https://iol.co.za/news/crime-and-courts/2026-12-15-concourt-rules-unreasonable-belief-in-consent-cannot-excuse-rape/",
+   "who": [
+    "theron",
+    "baqwa",
+    "holztrager"
+   ]
+  },
+  {
+   "id": "k4",
+   "d": "2026-12-15",
+   "t": "2026-12-15T09:29:00Z",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "ConCourt rules SA’s rape law unconstitutional over consent loophole",
+   "url": "https://www.news24.com/southafrica/crime-and-courts/concourt-rules-sas-rape-law-unconstitutional-over-consent-loophole-20261215/",
+   "who": [
+    "theron"
+   ]
+  },
+  {
+   "id": "k5",
+   "d": "2026-12-15",
+   "t": "2026-12-15T10:27:00Z",
+   "scope": "International",
+   "src": "BBC",
+   "logo": "bbc",
+   "h": "South Africa sexual consent: Top court strikes down rape law in landmark ruling",
+   "url": "https://www.bbc.com/news/articles/ck792p1rv0xyo",
+   "who": [
+    "theron",
+    "masango",
+    "germanos"
+   ]
+  },
+  {
+   "id": "k6",
+   "d": "2026-12-15",
+   "t": "2026-12-15T11:46:00Z",
+   "scope": "South Africa",
+   "src": "GroundUp",
+   "logo": "groundup",
+   "h": "ConCourt declares rape law loophole unconstitutional",
+   "url": "https://groundup.org.za/article/concourt-declares-rape-law-loophole-unconstitutional/",
+   "who": [
+    "theron",
+    "kollapen",
+    "baqwa",
+    "holztrager"
+   ]
+  },
+  {
+   "id": "k7",
+   "d": "2026-12-15",
+   "t": "2026-12-15T12:27:00Z",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "Embrace Project hails ConCourt Sexual Offences Act ruling as historic",
+   "url": "https://www.sabcnews.com/sabcnews/embrace-project-hails-concourt-sexual-offences-act-ruling-as-historic/",
+   "who": [
+    "germanos"
+   ]
+  },
+  {
+   "id": "k8",
+   "d": "2026-12-15",
+   "t": "2026-12-15T13:25:00Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "‘Consent is not silence’: NotInMyName welcomes landmark ConCourt ruling on rape laws",
+   "url": "https://iol.co.za/news/crime-and-courts/2026-12-15-consent-is-not-silence-notinmyname-welcomes-landmark-concourt-ruling-on-rape-laws/",
+   "who": [
+    "masango",
+    "holztrager"
+   ]
+  },
+  {
+   "id": "k9",
+   "d": "2026-12-15",
+   "t": "2026-12-15T13:59:00Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "ConCourt weighs protections for rape survivors against fair-trial rights of accused",
+   "url": "https://www.ewn.co.za/2026/12/15/concourt-weighs-protections-for-rape-survivors-against-fair-trial-rights-of-accused",
+   "who": [
+    "theron",
+    "kollapen",
+    "germanos",
+    "holztrager"
+   ]
+  }
+ ],
+ "updated": "2026-12-15"
+}

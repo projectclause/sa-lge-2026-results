@@ -157,7 +157,7 @@ body{overflow-x:hidden}
 "use strict";
 const TRK={presidency:["data/presidency.json","Presidency","presidency.html"],gnu:["data/gnu.json","GNU","gnu.html"],mayors:["data/mayors-tracker.json","Mayors Tracker","mayors-tracker.html"],
   "us-sa":["data/issues/us-sa.json","US–SA Relations","us-sa-relations.html"],"mbalula-ndz":["data/issues/mbalula-ndz.json","Mbalula v Dlamini-Zuma","mbalula-v-dlamini-zuma.html"],
-  "judge-motha":["data/issues/judge-motha.json","Judge Motha","judge-motha.html"],"concourt-asylum":["data/issues/concourt-asylum.json","ConCourt asylum costs","concourt-asylum.html"],
+  "judge-motha":["data/issues/judge-motha.json","Judge Motha","judge-motha.html"],"concourt-consent":["data/issues/concourt-consent.json","ConCourt consent ruling","concourt-consent.html"],"concourt-asylum":["data/issues/concourt-asylum.json","ConCourt asylum costs","concourt-asylum.html"],
   "anti-illegal-immigration":["data/issues/anti-illegal-immigration.json","Anti-illegal immigration","anti-illegal-immigration.html"],"uct-gaza":["data/issues/uct-gaza.json","UCT Gaza ruling","uct-gaza.html"]};
 const QS=new URLSearchParams(location.search), TID=(QS.get("t")||"").replace(/[^a-z0-9-]/g,"");
 if(!TRK[TID]){location.replace("news-tracker-classic.html"+location.search+location.hash);return}
