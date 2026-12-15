@@ -17,6 +17,7 @@
   .fl-b.sm{height:28px;padding:0 11px;font-size:12.5px}
   .fl-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:10px 0 0}.fl-row .sg-wrap{margin:0}.fl-row .fl-b{height:34px}
   .c-head .fl-b{margin-left:auto;margin-right:10px}
+  @media (min-width:721px){.c-head .fl-b{order:3;margin-left:14px;margin-right:0}}
   html.dark .fl-b{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff}
   html.dark .fl-b[aria-pressed="true"]{background:#fff;color:#0c1724;border-color:#fff}
   .sv-btn[aria-pressed="true"] svg path{fill:currentColor}
