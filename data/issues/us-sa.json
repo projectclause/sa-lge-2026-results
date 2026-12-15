@@ -96,6 +96,18 @@
  ],
  "reports": [
   {
+   "id": "u123",
+   "d": "2026-12-15",
+   "t": "2026-12-15T06:53:19Z",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "Criticism mounts in US Congress over South Africa’s G20 exclusion",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXgxOXBLc1lVd0pEVE0zd3NraXdaMnBlZzhLQy1fOXN6a0Z3MDVmamlQMWcxWkdIbjVWSzFBYW1PMzlJRldDLWlrUFZYNTdweUNfNWdiMU1PQzBxT083YlV5ODl5dE5ONEc4ejVEcTZwVDlZU1FNSXFxZGIxbGVCSVhUWTIxSVpNVUpTNnhKeHlET1ZmNGVjVUtaTGg2ZHNE?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
    "id": "u122",
    "d": "2026-12-13",
    "t": "2026-12-13T04:22:24Z",
@@ -1792,6 +1804,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u123",
     "u121",
     "u120",
     "u119",

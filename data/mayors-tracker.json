@@ -66,6 +66,34 @@
   ],
   "reports": [
     {
+      "id": "m280",
+      "d": "2026-12-14",
+      "t": "2026-12-14T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "LIVE | Mashaba set for Joburg mayoral return as council reconvenes to elect new mayor",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEVOb0JKUWJpYUY4RGtzMFp1cFNuTUs2V2ctc2RiRWpEMmVOZ1RBVWZ5ZjF6WThPV1ZPYTlmT0ZWUWpYTUk1ZDk1aGdxSXdPNkwwcl9uR2xnYmZnVzctSHBZVzZSMkdXLVM2emtyQlNuQVBUYnVpQ1NNSHMwcXhINW1JYUJTMDFWeXJfNFBDOUt0aktqcGFaYnJKYkxyN3JOMVN4QkJxNS1aQ2gyOXpqT253SQ?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m279",
+      "d": "2026-12-14",
+      "t": "2026-12-14T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Mayor of Johannesburg: Five things to know about Herman Mashaba",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcm83cktXMl9RQUVtaDBtTHUzM0V5akJFZzQ1dWY0amowZGs2UW9RSUlXT3NtZksxelh4dkZ3VDZhMHZLWkpRNE10akJXUDRVUkRlV1l2RzRVZUFlaGpydnNzM09zNkxsUXpCcnpIcXZEMnFWX1hJSE11c2tuSUplSTN0WVRHWXZsdWZGRjR1UW9LNXhtZERCVTA0N0JjZG9rMnYzdV9GZGJhZw?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
       "id": "m278",
       "d": "2026-12-14",
       "t": "2026-12-14T14:05:19Z",
@@ -3805,6 +3833,8 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m280",
+        "m279",
         "m278",
         "m275",
         "m274",
