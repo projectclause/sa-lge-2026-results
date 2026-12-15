@@ -3,7 +3,7 @@ import { initializeAuth, indexedDBLocalPersistence, browserLocalPersistence, bro
   GoogleAuthProvider, signInWithPopup, signInWithRedirect, signOut, onAuthStateChanged } from "firebase/auth";
 const app = initializeApp({
   apiKey: "AIzaSyDaUK7ZvFLDnMX-L29zH4arTE3NuFwm7I0",
-  authDomain: "preamble-8789e.firebaseapp.com",
+  authDomain: "auth.preamble.co.za",
   projectId: "preamble-8789e",
   appId: "1:1085764631994:web:fecbec478e3464ea9bf183",
 });

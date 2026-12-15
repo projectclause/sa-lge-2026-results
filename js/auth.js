@@ -2,7 +2,7 @@
    The 38 KB sign-in library (js/firebase-auth.bundle.js) loads only when a reader taps Sign in,
    or quietly after the page has loaded for a reader who signed in before. */
 (() => {
-  const KEY = "pre-auth", LIB = "js/firebase-auth.bundle.js?v=1";
+  const KEY = "pre-auth", LIB = "js/firebase-auth.bundle.js?v=2";
   const tools = document.querySelector(".mh-tools"); if (!tools) return;
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
