@@ -96,6 +96,34 @@
  ],
  "reports": [
   {
+   "id": "u136",
+   "d": "2026-12-16",
+   "t": "2026-12-15T22:24:24Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "DA slams urgent closed-door parliamentary meeting on Roelf Meyer's US trade offer",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGZrQU9lejZGbmhzdXFuVDFCakpCZ2UwOEZmd0E4TmNOWmhPU0h0bFZnX0pYeFJuTGQtWTRQZDVlamlCU3RPbTdnYUN2ZU5FRGM4bGJjT3RZbTl2b0p1SkptYlJZd05XZ0FtMFJqaXkzc0FhT2NodVBvc2tFOE1RUFFpZ2FMU1NMcDVjMElnWEE1eGhHV0tydENuNDRSMEUxUDEwaWln?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u135",
+   "d": "2026-12-16",
+   "t": "2026-12-16T15:06:09Z",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "logo": "briefly",
+   "h": "DA Defends Roelf Meyer Over US Proposal, Party Slams Parliamentary Meeting on Ambassador",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOanBWNG5hRklna1JpaXNZeDZ4ZG5oNWY3U3lPbDUxNjNpN0l6V0xqaUVpdXZiWjdGaVhGaVdVYlJlcndVbjBsV2pNa01NaVNCdm1BTERaXzNENk9WQ0JzSGxiWTYwMVZuMVRBTG1jOVNra09UeEhfR3R1NFM1ODZGQkQ2TWRod1p5d05EX1BfQm9GS2x3akZUUnNmMGlIT1M4TnNHOWtkNy14UHN4VWdTMTY4X0xpQW56TnQ4?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
    "id": "u134",
    "d": "2026-12-14",
    "t": "2026-12-14T05:06:16Z",
@@ -1886,6 +1914,8 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u136",
+    "u135",
     "u134",
     "u133",
     "u131",

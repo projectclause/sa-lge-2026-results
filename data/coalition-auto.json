@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-16",
-    "time": "16:55"
+    "time": "19:42"
   },
   "items": [
     {
@@ -17103,6 +17103,41 @@
       "voices": {
       },
       "first": "2026-12-14"
+    },
+    {
+      "cat": "MK Party",
+      "place": "National",
+      "h": "MK defends its coalitions with the ANC as Zuma calls for unity at the party's third anniversary",
+      "dek": "Inside Politic reports the MK Party has defended its coalitions with the ANC as Jacob Zuma called for unity at the party's anniversary rally. IOL reports Zuma called for black political unity as the MK Party embraces ANC coalitions.",
+      "brief": [
+        "Inside Politic reports the MK Party defended its coalitions with the ANC at its anniversary rally, where Jacob Zuma called for unity.",
+        "IOL reports Zuma called for black political unity as the MK Party embraces coalitions with the ANC."
+      ],
+      "auto": true,
+      "id": "mk-anniversary-coalitions",
+      "items": [
+
+      ],
+      "coverage": [
+        {
+          "src": "Inside Politic",
+          "h": "MKP defends ANC coalitions as Zuma calls for unity at anniversary rally",
+          "d": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3djd3IxQTFFVnc2QmdPalkwTEpsYTdkM1dFWUxrV2hEcGZrRS1xQVhRTnB3ZHNYbDdsYm5lOEpnX1FUcnd5TnVWc05EQ3ZGYk9BbDBPb2NiMXpKNXd3Z3p0S1ViTzkxNEdPN0ZILVBocXFYWUVDSDNWMk1sdjBnd1NGenhfdGxNSG14NkpER2xSYnk4d3ZWRVZhMUltSXozMHc?oc=5"
+        },
+        {
+          "src": "IOL",
+          "h": "Jacob Zuma calls for black political unity as MK Party embraces ANC coalitions",
+          "d": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc21EY1U1Q0xFcGRfYXZHZ2dxbHJmbWdnYkRxeWd6SFh5ZW5HQkVtN0p6aERuYndLOThaVk5yNzVDYnM0b3pTcThiSjlWOU0yNzViaVY1RFVKVUhfaGNvLXNkVVFJWF9YSE9tZE42c2otbmpGM3Y3YWpQNy1oYjNBb2gtYWRRMWY2Q1RwQzZnWl9yZno2eUJXU1RqMzNlaE53OU1ud0YwVlpRNVpvUHdJMlBPY3F1c3VYM0lnQmZ3VQ?oc=5"
+        }
+      ],
+      "sec": [
+
+      ],
+      "voices": {
+      },
+      "first": "2026-12-16"
     }
   ],
   "channels": {
@@ -20190,6 +20225,12 @@
     "a4b5beb941b5",
     "b3a1a9f17f6d",
     "7157fb8cd7a2",
-    "565246d8298f"
+    "565246d8298f",
+    "e1db278a5914",
+    "1dc0fae8f41c",
+    "49d4320195c1",
+    "0d2ae1d89651",
+    "d9e454f92d73",
+    "058006994c83"
   ]
 }

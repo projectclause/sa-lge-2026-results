@@ -9,6 +9,48 @@
   },
   "reports": [
     {
+      "id": "p200",
+      "d": "2026-12-15",
+      "t": "2026-12-15T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Ramaphosa rejects blame for ANC’s electoral decline",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbGRrVlNFVUxzeUdWbF9CWnJaLWh1SGF0cjR3Y3MwdzhVVzZ0bWZ0LUM4RHYwODV1V1M4cC1vWVFfT3ZWWnhQWHN5ek4ybUxPM183NHVGV2NyN2NZbkNhY29JV2VhTm5ENDNsQ1o3aXFaLXdvZUxwSkg0YXFXcDZsRFB4TVptX3k2RE1zNnV1S2xidjlDWWJiUQ?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p199",
+      "d": "2026-12-16",
+      "t": "2026-12-16T15:33:50Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Mashatile called on South Africans to turn reconciliation into a lived reality",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVTFUb1V4bEd0RUVBZFFBbmQ5b2F5UWhDbUQ4TnVSc0JMd3J4ZXl0cm1xNFVaRVZzX092UEpIam1CNGRkMkFtVWxDR1d6YzR5NHJKT1plbWhPMkROTEVOTWhxZ2VGSTVkUnpEYVpyRGtkOXYxUVRocmZuSkVLdGp3bVlHYnBfUXJuUXltNXBpdnVnVmZnekg2ZGRpYi15a0llZGdzV0o2eVY4dTN6ell1ag?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p198",
+      "d": "2026-12-16",
+      "t": "2026-12-16T16:00:00Z",
+      "scope": "South Africa",
+      "src": "Daily Sun",
+      "logo": "dailysun",
+      "h": "Ramaphosa pays tributes to Poetry Giant Wally Serote!",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSG9JTWlmTzVkbjlRbWtqc0VZZUpOMWthTkNJb1Ziamt0ZU1jQTY3bjZ1a3NoNS1JYVU1SHFsdks2OUduVWNqYWpZek8yVF90ZXl1c2swMlZ3bV9raGpRNFNFdUxfaFM1LWRvb2w4eF9QeXlFWnJKNVhkdzZKQ0xMWGoxcWFwc1R0Ui1UVUtxWk1hZm8?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p197",
       "d": "2026-12-16",
       "t": "2026-12-16T14:36:22Z",
@@ -2625,6 +2667,19 @@
   ],
   "stories": [
     {
+      "id": "anc-decline-blame",
+      "cat": "ANC",
+      "h": "Ramaphosa rejects blame for the ANC’s electoral decline",
+      "dek": "President Cyril Ramaphosa has rejected blame for the ANC’s electoral decline, IOL reports.",
+      "brief": [
+        "President Cyril Ramaphosa has rejected blame for the ANC’s falling electoral support, IOL reports."
+      ],
+      "auto": true,
+      "r": [
+        "p200"
+      ]
+    },
+    {
       "id": "bills-awaiting-signature",
       "cat": "Government",
       "h": "Two new laws await Ramaphosa’s signature",
@@ -2677,6 +2732,7 @@
       ],
       "auto": true,
       "r": [
+        "p198",
         "p191",
         "p187",
         "p186",
@@ -2695,6 +2751,7 @@
       ],
       "auto": true,
       "r": [
+        "p199",
         "p197",
         "p196",
         "p195",
