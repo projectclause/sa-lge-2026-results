@@ -51,6 +51,35 @@
     .sp-gm .r .s { margin-left: auto; font-weight: 700; }
     .sp-gm .r.lose { color: var(--sp-ink3); }
     /* match page */
+    a.sqr-go { color: inherit; text-decoration: none; } a.mt-lead { color: inherit; text-decoration: none; }
+    /* player page: the bar stays put and the page fades softly beneath it, like the reference */
+    .sp-mhead:has(.pl-hh) { background: linear-gradient(#fff 0%, rgba(255,255,255,.92) 70%, rgba(255,255,255,0) 100%); color: var(--sp-ink); box-shadow: none; -webkit-backdrop-filter: blur(1.5px); backdrop-filter: blur(1.5px); -webkit-mask-image: linear-gradient(#000 75%, transparent); mask-image: linear-gradient(#000 75%, transparent); }
+    .sp-mhead:has(.pl-hh) .sp-circ { background: #fff; color: var(--sp-ink); box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+    .sp-mhead:has(.pl-hh) .sp-mh-row .sp-mh-brand.mt-title { color: var(--sp-ink); }
+    .sp-mhead .pl-hh { height: 14px; }
+    .pl-head { display: grid; grid-template-columns: 108px 1fr; gap: 20px; align-items: center; padding: 18px 16px 20px; border-bottom: 1px solid var(--sp-line); }
+    .pl-ph { position: relative; width: 108px; height: 108px; border-radius: 50%; background: #eee; }
+    .pl-ph img { width: 108px; height: 108px; border-radius: 50%; object-fit: cover; }
+    .pl-crest { position: absolute; right: -6px; bottom: -2px; width: 40px; height: 40px; border-radius: 50%; background: #f4f4f4; display: grid; place-items: center; box-shadow: 0 0 0 3px #fff; }
+    .pl-crest .bdg { width: 28px; height: 28px; }
+    .pl-head h1 { font: 600 27px/1.12 var(--font); margin: 0 0 8px; }
+    .pl-head small { font: 600 13.5px/1 var(--font); color: var(--sp-ink2); }
+    .pl-stats { padding: 16px 16px 14px; border-bottom: 1px solid var(--sp-line); text-align: center; }
+    .pl-stats h2 { font: 700 14px/1 var(--font); margin: 0 0 14px; }
+    .pl-st { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .pl-st small { display: block; font: 600 12.5px/1 var(--font); color: var(--sp-ink2); margin-bottom: 8px; }
+    .pl-st b { font: 800 28px/1 var(--font); } .pl-st b.sm { font-size: 15px; line-height: 28px; text-transform: capitalize; }
+    .pl-note { margin: 12px 0 0; font: 400 12px/1.4 var(--font); color: var(--sp-ink3); }
+    .pl-sec { padding: 16px; border-bottom: 1px solid var(--sp-line); }
+    .pl-sec h2 { font: 700 15px/1 var(--font); margin: 0 0 10px; }
+    .pl-goal { display: grid; grid-template-columns: 1fr auto 70px 12px; gap: 8px; align-items: center; padding: 10px 0; border-top: 1px solid var(--sp-line); color: var(--sp-ink); text-decoration: none; font: 400 14px/1.2 var(--font); }
+    .pl-goal .o { display: flex; align-items: center; gap: 6px; } .pl-goal .bdg { width: 22px; height: 22px; } .pl-goal b { text-align: right; } .pl-goal i { font-style: normal; color: var(--sp-ink2); }
+    .pl-bio { display: grid; grid-template-columns: auto 1fr; gap: 14px 16px; margin: 0; font: 400 14.5px/1.3 var(--font); }
+    .pl-bio dt { color: var(--sp-ink); } .pl-bio dd { margin: 0; text-align: right; font-weight: 600; }
+    .pl-story { display: grid; gap: 8px; padding: 14px 0; border-top: 1px solid var(--sp-line); color: var(--sp-ink); text-decoration: none; }
+    .pl-end { border-top: 8px solid #f1f1f1; padding: 26px 16px 34px; text-align: center; font: 400 14px/1.4 var(--font); color: var(--sp-ink2); }
+    .pl-end button { border: 0; background: none; padding: 0 0 0 4px; font: 700 14px/1.4 var(--font); color: var(--sp-ink); cursor: pointer; }
+    .pl-story b { font: 600 18px/1.25 var(--font); } .pl-story small { font: 400 13px/1 var(--font); color: var(--sp-ink2); }
     .sp-mhead:has(.mt-head) { background: #fff; color: var(--sp-ink); box-shadow: 0 1px 0 var(--sp-line); }
     .sp-mhead:has(.mt-head) .sp-circ { background: #fff; color: var(--sp-ink); box-shadow: 0 4px 16px rgba(0,0,0,.08); }
     .sp-mhead:has(.mt-head) .sp-mh-row .sp-mh-brand.mt-title { color: var(--sp-ink); }
@@ -82,7 +111,8 @@
     .mt-goals h3 { font: 600 13px/1 var(--font); color: var(--sp-ink2); margin: 0 0 8px; }
     .mt-goals ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font: 500 14.5px/1.3 var(--font); }
     .mt-goals li.none { color: var(--sp-ink3); }
-    .mt-seg { margin: 0 0 6px; }
+    .sp-seg.mt-seg { margin: 0 0 6px; max-width: none; width: 100%; box-sizing: border-box; }
+    .sp-seg.mt-seg button { padding: 12px 8px; font-size: 14.5px; }
     .mt-rrow { display: grid; grid-template-columns: 1fr 1fr auto 26px 14px; align-items: center; gap: 8px; padding: 13px 0; border-bottom: 1px solid var(--sp-line); color: var(--sp-ink); text-decoration: none; font: 400 14px/1 var(--font); }
     .mt-rrow .o { display: flex; align-items: center; gap: 8px; } .mt-rrow .bdg { width: 22px; height: 22px; }
     .mt-rrow .s { font-weight: 600; } .mt-rrow b { text-align: center; } .mt-rrow i { font-style: normal; color: var(--sp-ink2); font-size: 18px; }
@@ -951,7 +981,7 @@
     const n = list.reduce((a, t) => a + t.reports.length, 0), outs = new Set(list.flatMap((t) => t.outlets)).size;
     const more = by[cur].filter((t) => t.written_by === "rules");
     return `<section class="nw-wrap" aria-label="MTN 8 news" data-club="${club || ""}">
-      <div class="nw-head"><h2>MTN 8 news</h2><p>${list.filter((t) => t.written_by !== "rules").length} stories from ${n} reports by ${outs} outlets. Each summary uses only what the linked reports say.</p></div>
+      <h2 class="sp-h1">MTN 8 news</h2>
       <div class="nw-rounds" role="tablist" aria-label="Round">${rounds.map((r) => `<button type="button" role="tab" data-round="${r}" aria-selected="${r === cur}">${r}<span>${main(r).length || by[r].length}</span></button>`).join("")}</div>
       <div class="nw-grid">${main(cur).map((t) => topicH(t, NEWS.indexOf(t))).join("")}</div>
       ${more.length ? `<div class="nw-more"><h3>More ${cur.toLowerCase()} coverage</h3>${more.map((t) => { const r0 = t.reports.find((r) => !isPSL(r.url)); return `${r0 ? `<a class="nw-mrow" href="${esc(r0.url)}" target="_blank" rel="noopener">` : '<div class="nw-mrow">'}<b>${esc(t.h)}</b><small>${esc(t.outlets.slice(0, 3).join(" · "))}${t.outlets.length > 3 ? ` +${t.outlets.length - 3}` : ""} · ${esc(fmtN(t.date))}</small>${r0 ? "</a>" : "</div>"}`; }).join("")}</div>` : ""}
@@ -1050,6 +1080,33 @@
   const SCORER_FULL = { SUN: { Mokoena: "Teboho Mokoena" } };
   const findPlayer = (club, name) => { const R = REAL_SQUAD[club]; if (!R) return null; name = (SCORER_FULL[club] || {})[name] || name; const last = name.replace(/^[A-Z]\.\s*/, "").toLowerCase(); const all = [...(R.players || []), ...(R.loan || []), ...(R.gone || [])]; const hit = all.filter((p) => p.n.toLowerCase().endsWith(last)); return hit.length === 1 ? hit[0] : null; };
   const resultFor = (m, id) => { const w = winner2(m); return m.round === "sf" ? (m.hs === m.as ? "D" : ((m.h === id) === (m.hs > m.as) ? "W" : "L")) : w === id ? "W" : "L"; };
+  // Player page: photo, number and position, MTN 8 goals from the match reports, bio from the club, and the MTN 8 stories that name him.
+  const pslug = (n) => n.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "");
+  const allPlayers = (club) => { const R = REAL_SQUAD[club]; return R ? [...(R.players || []), ...(R.loan || []), ...(R.gone || [])] : []; };
+  const pBio = (club, p) => { const BI = BIO[club] || {}; return Object.assign({}, p, BI[p.n] || BI[p.n.replace(" van ", " Van ")] || {}); };
+  const pAge = (dob) => { if (!dob) return null; const [y, mo, d] = dob.split("-").map(Number), n = new Date(); let a = n.getFullYear() - y; if (n.getMonth() + 1 < mo || (n.getMonth() + 1 === mo && n.getDate() < d)) a--; return a; };
+  const playerV = (club, slug) => {
+    const p0 = allPlayers(club).find((x) => pslug(x.n) === slug); if (!p0) return `<p class="sp-empty">Player not found.</p>`;
+    const p = pBio(club, p0), AB = { Goalkeeper: "GK", Defender: "D", Midfielder: "M", Forward: "F" };
+    const mine = M.map((x, j) => [x, j]).filter(([x]) => x.h === club || x.a === club);
+    const goals = [];
+    mine.forEach(([x, j]) => scorers(x)[club].forEach((g) => { const f = findPlayer(club, scorerName(g)); if (f && f.n === p.n) goals.push([x, j, g]); }));
+    const stories = NEWS.filter((t) => (t.people || []).some((q) => q.n === p.n));
+    const age = pAge(p.dob), rows = [];
+    if (p.ht || p.wt) rows.push(["Height/Weight", [p.ht ? (p.ht / 100).toFixed(2) + " m" : "", p.wt ? p.wt + " kg" : ""].filter(Boolean).join(", ")]);
+    if (age != null) rows.push(["Age", age]);
+    if (p.dob) rows.push(["Born", p.dob]);
+    if (p.nat) rows.push(["Nationality", p.nat]);
+    rows.push(["Club", T[club].n]);
+    const gl = goals.map(([x, j, g]) => { const o = x.h === club ? x.a : x.h; return `<a class="pl-goal" href="samples/sports.html#/match/${j}"><span>${esc(rname(x))}</span><span class="o">v ${bdg(o, "b22")}${o}</span><b>${esc(g.replace(/^[^\d]*/, ""))}</b><i>›</i></a>`; }).join("");
+    return `<div class="pl-head"><span class="pl-ph">${p.img ? `<img src="${esc(p.img)}" alt="">` : ""}<span class="pl-crest">${bdg(club, "b28")}</span></span><div><h1>${esc(p.n)}</h1><small>${p.no ? `#${p.no}` : "No number"}${AB[p.pos] ? `, ${AB[p.pos]}` : ""}${p.cap ? ` · ${p.cap === "C" ? "Captain" : "Vice-captain"}` : ""}</small></div></div>
+      <div class="pl-stats"><h2>MTN 8</h2><div class="pl-st"><div><small>G</small><b>${goals.length}</b></div><div><small>Club games</small><b>${mine.length}</b></div><div><small>Club reached</small><b class="sm">${esc(STAGE_L[STAGE[club]].replace("MTN 8 ", ""))}</b></div></div>
+        <p class="pl-note">Goals from the match reports. Appearances and minutes aren’t in our data yet.</p></div>
+      ${goals.length ? `<section class="pl-sec"><h2>MTN 8 goals</h2>${gl}</section>` : ""}
+      <section class="pl-sec"><h2>Player bio</h2><dl class="pl-bio">${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></section>
+      ${stories.length ? `<section class="pl-sec"><h2>In the news</h2>${stories.map((t) => { const r0 = (t.reports || []).find((r) => !isPSL(r.url)); const inner = `<b>${esc(t.h)}</b><small>${esc((t.outlets || []).slice(0, 3).join(" · "))}${(t.outlets || []).length > 3 ? ` +${t.outlets.length - 3}` : ""} · ${esc(fmtN(t.date))}</small>`; return r0 ? `<a class="pl-story" href="${esc(r0.url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="pl-story">${inner}</div>`; }).join("")}</section>` : ""}
+      <div class="pl-end">You’ve reached the end of the list. <button type="button" data-top>Back to top</button></div>`;
+  };
   let MATCH_HEAD = "";
   const matchV = (i) => {
     const m = M[i]; if (!m) return `<p class="sp-empty">Match not found.</p>`;
@@ -1060,7 +1117,7 @@
     const goalsCol = (id) => sc[id].length ? sc[id].map((g) => `<li>${esc(g)}</li>`).join("") : `<li class="none">No goals</li>`;
     const recent = (id) => run(id).map(([x, j]) => { const home = x.h === id, o = home ? x.a : x.h, us = home ? x.hs : x.as, them = home ? x.as : x.hs, r = resultFor(x, id); return `<a class="mt-rrow" href="samples/sports.html#/match/${j}"><span>${esc(fmtD(x.d))}</span><span class="o">${bdg(o, "b22")}${o}</span><span class="s">${x.hs} - ${x.as}</span><b class="r-${r}">${r}</b><i>›</i></a>`; }).join("");
     const tally = (id) => { const c = {}; M.forEach((x) => { if (x.h !== id && x.a !== id) return; scorers(x)[id].forEach((g) => { const n = scorerName(g); c[n] = (c[n] || 0) + 1; }); }); const all = Object.entries(c).sort((a, b) => b[1] - a[1]); return all.filter((x) => all.length && x[1] === all[0][1]); };
-    const leader = (id) => { const ts = tally(id); if (!ts.length) return `<div class="mt-lead"><span class="ph"></span><div><b>No MTN 8 goals</b><small>${esc(T[id].n)}</small></div></div>`; return ts.map((t) => { const p = findPlayer(id, t[0]); return `<div class="mt-lead">${p && p.img ? `<img src="${esc(p.img)}" alt="">` : `<span class="ph"></span>`}<div><b>${esc(p ? p.n : t[0])}</b><small>${esc(id)}${p && p.no ? `, #${p.no}` : ""}</small></div><span class="v"><b>${run(id).length}</b><small>GP</small></span><span class="v"><b>${t[1]}</b><small>G</small></span></div>`; }).join(""); };
+    const leader = (id) => { const ts = tally(id); if (!ts.length) return `<div class="mt-lead"><span class="ph"></span><div><b>No MTN 8 goals</b><small>${esc(T[id].n)}</small></div></div>`; return ts.map((t) => { const p = findPlayer(id, t[0]); return `<${p ? `a href="samples/sports.html#/player/${id}/${pslug(p.n)}"` : "div"} class="mt-lead">${p && p.img ? `<img src="${esc(p.img)}" alt="">` : `<span class="ph"></span>`}<div><b>${esc(p ? p.n : t[0])}</b><small>${esc(id)}${p && p.no ? `, #${p.no}` : ""}</small></div><span class="v"><b>${run(id).length}</b><small>GP</small></span><span class="v"><b>${t[1]}</b><small>G</small></span></${p ? "a" : "div"}>`; }).join(""); };
     const rank = (f, low) => { const v = TEAMS.map((t) => f(REC[t.id])).sort((a, b) => low ? a - b : b - a); return (x) => ordinal(v.indexOf(x) + 1); };
     const cs = (id) => run(id).filter(([x]) => (x.h === id ? x.as : x.hs) === 0).length;
     const csAll = Object.fromEntries(TEAMS.map((t) => [t.id, cs(t.id)]));
@@ -1110,7 +1167,7 @@
       const dmy = (dob) => dob ? dob.split("-").reverse().join("-") : "";
       const face = (p) => p.img ? `<span class="av sqr-av"><img src="${esc(p.img)}" alt=""></span>` : `<span class="av sqr-av sqr-none" aria-hidden="true"></span>`;
       const cell = (v, txt) => v == null || v === "" ? `<td data-v="" class="sqr-na">–</td>` : `<td data-v="${v}">${txt}</td>`;
-      const row = (q) => { const p = bio(q), age = ageOf(p.dob); return `<tr><td data-v="${esc(p.n)}"><span class="pl">${face(p)}<span class="nm"><i class="sqr-full">${esc(p.n)}</i><i class="sqr-short">${esc(shortN(p.n))}</i><span>${p.no ? `#${p.no}` : "No number"}${p.cap ? ` · <b class="sqr-cap">${p.cap === "C" ? "Captain" : "Vice-captain"}</b>` : ""}${p.to ? ` · on loan at ${esc(p.to.replace(/ F\.C\.$/, ""))}` : ""}${p.from ? ` · on loan from ${esc(p.from)}` : ""}</span></span></span></td><td data-v="${esc(AB[p.pos] || "")}">${esc(AB[p.pos] || "–")}</td>${cell(p.ht, p.ht ? (p.ht / 100).toFixed(2) + " m" : "")}${cell(p.wt, p.wt ? p.wt + " kg" : "")}${cell(p.dob, dmy(p.dob))}${cell(age, age)}</tr>`; };
+      const row = (q) => { const p = bio(q), age = ageOf(p.dob); return `<tr><td data-v="${esc(p.n)}"><a class="pl sqr-go" href="samples/sports.html#/player/${id}/${pslug(p.n)}">${face(p)}<span class="nm"><i class="sqr-full">${esc(p.n)}</i><i class="sqr-short">${esc(shortN(p.n))}</i><span>${p.no ? `#${p.no}` : "No number"}${p.cap ? ` · <b class="sqr-cap">${p.cap === "C" ? "Captain" : "Vice-captain"}</b>` : ""}${p.to ? ` · on loan at ${esc(p.to.replace(/ F\.C\.$/, ""))}` : ""}${p.from ? ` · on loan from ${esc(p.from)}` : ""}</span></span></a></td><td data-v="${esc(AB[p.pos] || "")}">${esc(AB[p.pos] || "–")}</td>${cell(p.ht, p.ht ? (p.ht / 100).toFixed(2) + " m" : "")}${cell(p.wt, p.wt ? p.wt + " kg" : "")}${cell(p.dob, dmy(p.dob))}${cell(age, age)}</tr>`; };
       const sqTh = `<thead><tr><th class="sort">Name</th><th class="sort">Pos</th><th class="sort">Ht</th><th class="sort">Wt</th><th class="sort">DOB</th><th class="sort">Age</th></tr></thead>`;
       const tbl = (ps) => `<div class="sp-tbl-w"><table class="sp-tbl sqr" style="--sqr:${esc(T[id].c2)}">${sqTh}<tbody>${ps.map(row).join("")}</tbody></table></div>`;
       const grp = (pos, title) => { const ps = R.players.filter((p) => p.pos === pos); return ps.length ? `<h2 class="sp-h2">${title}</h2>${tbl(ps)}` : ""; };
@@ -1156,7 +1213,9 @@
 
   // ---------------- router ----------------
   const TTABS = [["", "Home"], ["results", "Results"], ["bracket", "Bracket"], ["stats", "Stats"], ["squad", "Squad"]];
+  let renders = 0;
   const render = () => {
+    try { if (renders++) sessionStorage.setItem("sp-inapp", "1"); } catch (e) {}
     newsRound = null; // each page opens on its latest round
     const [page, a, b] = (location.hash.replace(/^#\/?/, "") || "").split("/");
     let html = "", mh = "", dn = "", cur = "home";
@@ -1174,13 +1233,15 @@
       dn = top(""); cur = "teams";
     } else {
       document.documentElement.style.setProperty("--mh", "#161616");
-      if (page === "match" && M[+a]) { const mm = M[+a]; html = `<div class="mt-desk">${(matchV(+a), MATCH_HEAD)}</div>` + matchV(+a); cur = "fixtures";
-        mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/fixtures/${mm.d}" aria-label="Back">‹</a><span class="sp-mh-brand mt-title">${mm.h} v ${mm.a}</span><button class="sp-circ" type="button" aria-label="Share" data-share><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m0 0-4 4m4-4 4 4"/><path d="M5 11v9h14v-9"/></svg></button></div>${MATCH_HEAD}`; document.documentElement.style.setProperty("--mh", "#fff"); }
+      if (page === "player" && T[a]) { html = playerV(a, b); cur = "teams";
+        mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/team/${a}/squad" aria-label="Back" data-back>‹</a><span class="sp-mh-brand mt-title">Player</span><span class="sp-circ" style="visibility:hidden"></span></div><div class="pl-hh"></div>`; document.documentElement.style.setProperty("--mh", "#fff"); }
+      else if (page === "match" && M[+a]) { const mm = M[+a]; html = `<div class="mt-desk">${(matchV(+a), MATCH_HEAD)}</div>` + matchV(+a); cur = "fixtures";
+        mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/fixtures/${mm.d}" aria-label="Back" data-back>‹</a><span class="sp-mh-brand mt-title">${mm.h} v ${mm.a}</span><button class="sp-circ" type="button" aria-label="Share" data-share><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m0 0-4 4m4-4 4 4"/><path d="M5 11v9h14v-9"/></svg></button></div>${MATCH_HEAD}`; document.documentElement.style.setProperty("--mh", "#fff"); }
       else if (page === "bracket") { html = `<h1 class="sp-h1">MTN 8 bracket</h1>${bracketH(null)}${recordH(null)}`; cur = "bracket"; }
       else if (page === "fixtures") { html = fixturesV(a); cur = "fixtures"; }
       else if (page === "teams") { html = teamsV(); cur = "teams"; }
       else { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
-      if (page !== "match") mh = lgHead(cur === "home" ? "" : cur); dn = top(cur);
+      if (page !== "match" && page !== "player") mh = lgHead(cur === "home" ? "" : cur); dn = top(cur);
     }
     view.innerHTML = html; mhead.innerHTML = mh; document.getElementById("dnav").innerHTML = dn;
     { const wk = view.querySelector(".sc-weeks"), on = wk && wk.querySelector("[aria-current]"); if (on) wk.scrollLeft = on.offsetLeft - (wk.clientWidth - on.offsetWidth) / 2; }
@@ -1188,6 +1249,8 @@
     document.querySelectorAll("#tabbar a").forEach((x) => x.toggleAttribute("aria-current", x.dataset.t === cur));
     sortable(view);
     view.querySelectorAll("[data-seg]").forEach((x) => x.addEventListener("click", () => { view.querySelectorAll("[data-seg]").forEach((y) => y.setAttribute("aria-pressed", y === x)); view.querySelectorAll("[data-pane]").forEach((p) => (p.hidden = p.dataset.pane !== x.dataset.seg)); }));
+    view.querySelectorAll("[data-top]").forEach((x) => x.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" })));
+    mhead.querySelectorAll("[data-back]").forEach((x) => x.addEventListener("click", (e) => { if (sessionStorage.getItem("sp-inapp") && history.length > 1) { e.preventDefault(); history.back(); } }));
     mhead.querySelectorAll("[data-share]").forEach((x) => x.addEventListener("click", () => { const u = location.href; if (navigator.share) navigator.share({ title: document.title, url: u }).catch(() => {}); else if (navigator.clipboard) navigator.clipboard.writeText(u); }));
     document.querySelectorAll(".sp-follow").forEach((x) => x.addEventListener("click", () => x.setAttribute("aria-pressed", x.getAttribute("aria-pressed") !== "true")));
     const cm = mhead.querySelector(".sp-mtabs [aria-current]"); if (cm) cm.scrollIntoView({ inline: "center", block: "nearest" });
