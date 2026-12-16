@@ -8,12 +8,9 @@
   <title>Preamble | South African Sports Data</title>
   <script src="/js/speed.js?v=1"></script>
   <link rel="stylesheet" href="css/style.css?v=20261212hd">
-  <link rel="preload" href="assets/fonts/DMSans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
   <style>
     :root { --sp-ink: #121212; --sp-ink2: #5a5a5a; --sp-ink3: #8a8a8a; --sp-line: #e6e6e6; --sp-zebra: #f6f6f6; --sp-bar: #121212; --sp-bar2: #2a2a2a; --sp-win: #2e7d4f; --sp-loss: #c8102e; --sp-draw: #9a9a9a; }
     /* DM Sans across the whole page, headlines included (self-hosted, SIL Open Font License) */
-    @font-face { font-family: "DM Sans"; font-style: normal; font-weight: 100 1000; font-display: swap; src: url("assets/fonts/DMSans-latin-wght.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-    @font-face { font-family: "DM Sans"; font-style: normal; font-weight: 100 1000; font-display: swap; src: url("assets/fonts/DMSans-latinext-wght.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
     body.sp { --font: "DM Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; --serif: var(--font); }
     body.sp { margin: 0; background: #fff; color: var(--sp-ink); font-family: var(--font); }
     .sp a { color: inherit; text-decoration: none; }
@@ -564,7 +561,7 @@
     <button class="sp-burger" type="button" aria-label="Sections"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
     <a class="sp-brand" href="samples/sports.html#/">PREAMBLE</a>
     <span class="sp-brand"><span class="sep"></span></span>
-    <a class="sp-lg" href="samples/sports.html#/mtn8"><img class="mtn8-img sm" src="assets/sports/mtn8.png" alt="">MTN 8</a>
+    <a class="sp-lg" href="samples/sports.html#/mtn8"><img class="mtn8-img sm" src="assets/sports/mtn8.webp" alt="">MTN 8</a>
     <nav class="sp-nav" id="dnav"></nav>
     <a class="sp-search" href="index.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a>
   </div></header>
@@ -958,14 +955,14 @@
   // player photos sit on the club's header colour, like the Athletic: cut-outs are .webp beside each .jpg (the .jpg is the fallback)
   // the header colour, unless it is black (Pirates, Chiefs, Polokwane): then the club's other colour, so faces stand out
   const clubCol = (id) => { const t = T[id]; if (!t) return "#ddd"; const h = t.ink === "#111" ? t.c2 : t.c1, o = h === t.c1 ? t.c2 : t.c1; return h === "#111111" && o !== "#ffffff" ? o : h; };
-  const cutImg = (src) => `<img src="${esc(src.replace(/\.jpg$/, ".webp"))}" alt="" onerror="this.onerror=null;this.src='${esc(src)}'">`;
-  const bdg = (id, cls = "") => { const t = T[id]; if (CREST.has(id)) return `<img class="bdg crest ${cls}" src="assets/sports/${id}.png" alt="" aria-hidden="true">`; return `<span class="bdg ${cls}" style="background:${t.c1};color:${t.ink};box-shadow:inset 0 0 0 2px ${t.c2}" aria-hidden="true">${t.id}</span>`; };
+  const cutImg = (src) => `<img src="${esc(src.replace(/\.jpg$/, ".webp"))}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${esc(src)}'">`;
+  const bdg = (id, cls = "") => { const t = T[id]; if (CREST.has(id)) return `<img class="bdg crest ${cls}" src="assets/sports/${id}.webp" alt="" aria-hidden="true">`; return `<span class="bdg ${cls}" style="background:${t.c1};color:${t.ink};box-shadow:inset 0 0 0 2px ${t.c2}" aria-hidden="true">${t.id}</span>`; };
   const fmtD = (d) => new Date(d + "T12:00:00").toLocaleDateString("en-ZA", { weekday: "short", day: "numeric", month: "short" });
   const av = `<span class="av"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4.5-9 10-9s10 3 10 9z"/></svg></span>`;
   const rname = (m) => ({ qf: "Quarter-final", sf: `Semi-final, leg ${m.leg}`, f: "Final" })[m.round];
   const pensT = (m) => m.pens ? ` (${m.pens[0]}–${m.pens[1]} pens)` : m.aet ? " (after extra time)" : m.away ? " (through on away goals)" : "";
   const view = document.getElementById("view"), mhead = document.getElementById("mhead");
-  const LOGO = `<img class="mtn8-img" src="assets/sports/mtn8.png" alt="MTN 8">`;
+  const LOGO = `<img class="mtn8-img" src="assets/sports/mtn8.webp" alt="MTN 8">`;
   // We host our own data: never send readers to the PSL website. PSL sources are named but not linked.
   const isPSL = (u) => { try { return /(^|\.)psl\.co\.za$/i.test(new URL(u).hostname); } catch (e) { return false; } };
 
@@ -1005,7 +1002,7 @@
   const sur = (n) => { const w = String(n).split(" "); return w.length > 2 ? w.slice(1).join(" ") : w[w.length - 1]; }; // "Da Cruz", "van Wyk"
   const oInit = (o) => String(o).replace(/^The /, "").replace(/\.(com|co\.za)$/i, "").split(/[\s.]+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
   const pbdg = (p) => p.club ? bdg(p.club, "b16") : ""; // police and other officials have no club badge
-  const pring = (p, max) => { const t = T[p.club] || { c1: "#5a6573", ink: "#fff" }; return `<span class="nw-ring" style="--p:${Math.max(8, Math.round(p.reports / max * 100))}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i style="background:${t.c1};color:${t.ink}">${esc(ini(p.n))}</i>`}<span class="n">${p.reports}</span></span>`; };
+  const pring = (p, max) => { const t = T[p.club] || { c1: "#5a6573", ink: "#fff" }; return `<span class="nw-ring" style="--p:${Math.max(8, Math.round(p.reports / max * 100))}%">${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy" decoding="async">` : `<i style="background:${t.c1};color:${t.ink}">${esc(ini(p.n))}</i>`}<span class="n">${p.reports}</span></span>`; };
   const repA = (r) => `${isPSL(r.url) ? '<div class="nw-rep">' : `<a class="nw-rep" href="${esc(r.url)}" target="_blank" rel="noopener">`}<span class="nw-sc${r.scope === "International" ? " intl" : ""}">${r.scope === "International" ? "International" : "South Africa"} · ${esc(r.src)}</span><b>${esc(r.h)}</b><small>${esc(fmtN(r.d))}</small>${isPSL(r.url) ? "</div>" : "</a>"}`;
   // the two latest reports: one South African and one international (as on the beta); without an international one, the two latest local ones
   // who covered it: reporters named on the reports (like the beta's voices), then outlets whose reports name no reporter
@@ -1057,7 +1054,7 @@
   // and a heading, like a sports app home. Only MTN 8 for now; each new competition adds its own sections.
   // pill = logo inside + a short name; long league names use an abbreviation (the heading keeps the full name).
   // Planned: Betway Premiership → "Premiership", Carling Knockout → "Carling KO", Nedbank Cup → "Nedbank Cup".
-  const COMPS = [{ id: "mtn8", name: "MTN 8", short: "MTN 8", logo: "assets/sports/mtn8.png", href: "samples/sports.html#/mtn8", news: () => NEWS }];
+  const COMPS = [{ id: "mtn8", name: "MTN 8", short: "MTN 8", logo: "assets/sports/mtn8.webp", href: "samples/sports.html#/mtn8", news: () => NEWS }];
   const homeNewsH = () => COMPS.map((c) => { const list = c.news(); return ROUND_ORDER.map((r) => { const ts = list.filter((t) => roundOf(t) === r && t.written_by !== "rules"); if (!ts.length) return "";
     return `<section class="hm-sec"><a class="hm-pill" href="${c.href}" aria-label="${esc(c.name)}"><img src="${esc(c.logo)}" alt="">${esc(c.short || c.name)}</a><h2 class="sp-h1">${esc(c.name)} ${esc(r)}</h2>
       <div class="nw-grid">${ts.slice(0, 3).map((t) => topicH(t, NEWS.indexOf(t))).join("")}</div>
@@ -1193,7 +1190,7 @@
     const goalsCol = (id) => sc[id].length ? sc[id].map((g) => `<li>${esc(g)}</li>`).join("") : `<li class="none">No goals</li>`;
     const recent = (id) => run(id).map(([x, j]) => { const home = x.h === id, o = home ? x.a : x.h, us = home ? x.hs : x.as, them = home ? x.as : x.hs, r = resultFor(x, id); return `<a class="mt-rrow" href="samples/sports.html#/match/${j}"><span>${esc(fmtD(x.d))}</span><span class="o">${bdg(o, "b22")}${o}</span><span class="s">${x.hs} - ${x.as}</span><b class="r-${r}">${r}</b><i>›</i></a>`; }).join("");
     const tally = (id) => { const c = {}; M.forEach((x) => { if (x.h !== id && x.a !== id) return; scorers(x)[id].forEach((g) => { const n = scorerName(g); c[n] = (c[n] || 0) + 1; }); }); const all = Object.entries(c).sort((a, b) => b[1] - a[1]); return all.filter((x) => all.length && x[1] === all[0][1]); };
-    const leader = (id) => { const ts = tally(id); if (!ts.length) return `<div class="mt-lead"><span class="ph"></span><div><b>No MTN 8 goals</b><small>${esc(T[id].n)}</small></div></div>`; return ts.map((t) => { const p = findPlayer(id, t[0]); return `<${p ? `a href="samples/sports.html#/player/${id}/${pslug(p.n)}"` : "div"} class="mt-lead">${p && p.img ? `<img src="${esc(p.img)}" alt="">` : `<span class="ph"></span>`}<div><b>${esc(p ? p.n : t[0])}</b><small>${esc(id)}${p && p.no ? `, #${p.no}` : ""}</small></div><span class="v"><b>${run(id).length}</b><small>GP</small></span><span class="v"><b>${t[1]}</b><small>G</small></span></${p ? "a" : "div"}>`; }).join(""); };
+    const leader = (id) => { const ts = tally(id); if (!ts.length) return `<div class="mt-lead"><span class="ph"></span><div><b>No MTN 8 goals</b><small>${esc(T[id].n)}</small></div></div>`; return ts.map((t) => { const p = findPlayer(id, t[0]); return `<${p ? `a href="samples/sports.html#/player/${id}/${pslug(p.n)}"` : "div"} class="mt-lead">${p && p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy" decoding="async">` : `<span class="ph"></span>`}<div><b>${esc(p ? p.n : t[0])}</b><small>${esc(id)}${p && p.no ? `, #${p.no}` : ""}</small></div><span class="v"><b>${run(id).length}</b><small>GP</small></span><span class="v"><b>${t[1]}</b><small>G</small></span></${p ? "a" : "div"}>`; }).join(""); };
     const rank = (f, low) => { const v = TEAMS.map((t) => f(REC[t.id])).sort((a, b) => low ? a - b : b - a); return (x) => ordinal(v.indexOf(x) + 1); };
     const cs = (id) => run(id).filter(([x]) => (x.h === id ? x.as : x.hs) === 0).length;
     const csAll = Object.fromEntries(TEAMS.map((t) => [t.id, cs(t.id)]));
@@ -1229,7 +1226,7 @@
   };
   const EDIT_ICO = `<svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round"><path d="M3 7h11M3 17h5"/><circle cx="17.5" cy="7" r="3"/><circle cx="11.5" cy="17" r="3"/><path d="M15 17h6"/></svg>`;
   const circsH = () => { const rest = TEAMS.map((t) => t.id).filter((id) => id !== "ORL" && id !== "KAI"); for (let i = rest.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [rest[i], rest[j]] = [rest[j], rest[i]]; }
-    return `<nav class="sp-circs" aria-label="Your shortcuts"><button type="button" data-edit-circs><span class="ci">${EDIT_ICO}</span><b>Edit</b></button><a href="samples/sports.html#/mtn8"><span class="ci"><img src="assets/sports/mtn8.png" alt=""></span><b>MTN 8</b></a>${["ORL", "KAI", ...rest].map((id) => `<a href="samples/sports.html#/team/${id}"><span class="ci" style="background:${T[id].c1}">${bdg(id, "b40")}</span><b>${id}</b></a>`).join("")}</nav>`; };
+    return `<nav class="sp-circs" aria-label="Your shortcuts"><button type="button" data-edit-circs><span class="ci">${EDIT_ICO}</span><b>Edit</b></button><a href="samples/sports.html#/mtn8"><span class="ci"><img src="assets/sports/mtn8.webp" alt=""></span><b>MTN 8</b></a>${["ORL", "KAI", ...rest].map((id) => `<a href="samples/sports.html#/team/${id}"><span class="ci" style="background:${T[id].c1}">${bdg(id, "b40")}</span><b>${id}</b></a>`).join("")}</nav>`; };
   // Edit: choosing your own circles is for Preamble subscribers (free), using the site's sign-up box
   document.addEventListener("click", async (e) => { const b = e.target.closest && e.target.closest("[data-edit-circs]"); if (!b) return;
     const me = window.PRE ? PRE.me() : {};
@@ -1415,7 +1412,7 @@
   strip(); addEventListener("hashchange", render); render();
 })();
 </script>
-  <script src="js/beta-data.js?v=20261215cc"></script>
+  <script src="js/beta-data.js?v=20261215cc" data-lazy></script>
   <script src="js/signup.js?v=20261212rs"></script>
   <script src="js/glide-search.js?v=20261216spo" data-section="sport"></script>
 </body>
