@@ -50,6 +50,32 @@
     .sp-gm .r .f { margin-left: auto; font: 500 11.5px/1 var(--font); letter-spacing: .04em; color: var(--sp-ink2); }
     .sp-gm .r .s { margin-left: auto; font-weight: 700; }
     .sp-gm .r.lose { color: var(--sp-ink3); }
+    /* schedule */
+    .sc-weeks { display: flex; gap: 0; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--sp-line); margin: 0 0 8px; scroll-snap-type: x proximity; }
+    .sc-weeks::-webkit-scrollbar { display: none; }
+    .sc-weeks a { flex: none; display: grid; justify-items: center; gap: 4px; padding: 12px 18px 11px; color: var(--sp-ink3); text-decoration: none; scroll-snap-align: center; border-bottom: 2px solid transparent; }
+    .sc-weeks a { min-width: 52px; }
+    .sc-weeks a b { font: 700 14px/1 var(--font); letter-spacing: .03em; text-transform: uppercase; }
+    .sc-weeks a small { text-transform: uppercase; }
+    .sc-weeks a small { font: 400 12.5px/1 var(--font); }
+    .sc-weeks a[aria-current] { color: var(--sp-ink); border-bottom-color: var(--sp-ink); }
+    .sc-list { display: none; }
+    .sc-card { padding: 14px 16px 12px; border-bottom: 1px solid var(--sp-line); }
+    .sc-lbl { font: 400 13px/1.3 var(--font); color: var(--sp-ink2); margin-bottom: 8px; }
+    .sc-main { display: grid; grid-template-columns: 1fr auto; align-items: center; }
+    .sc-rows { display: grid; gap: 8px; padding-right: 14px; border-right: 1px solid var(--sp-line); }
+    .sc-r { display: flex; align-items: center; gap: 12px; color: var(--sp-ink); text-decoration: none; font: 600 16px/1.2 var(--font); }
+    .sc-r .n { flex: 1; }
+    .sc-r b { font-weight: 700; min-width: 14px; text-align: right; }
+    .sc-r.lose { color: var(--sp-ink3); }
+    .sc-r i { font: 400 13px/1 var(--font); font-style: normal; color: var(--sp-ink2); white-space: nowrap; }
+    .sc-live { color: #c8102e; }
+    .sc-when { display: grid; gap: 6px; padding-left: 14px; font: 600 13px/1.2 var(--font); color: var(--sp-ink); min-width: 74px; }
+    .sc-when b { font-weight: 500; color: var(--sp-ink2); }
+    .sc-goals, .sc-agg { margin: 8px 0 0; font: 400 13px/1.4 var(--font); color: var(--sp-ink2); }
+    .sc-agg { margin-top: 4px; color: var(--sp-ink); font-weight: 600; }
+    .sc-card .sc-src { display: inline-block; margin-top: 8px; font: 400 13px/1.2 var(--font); color: var(--sp-ink2); }
+    .sc-card a.sc-src { display: inline-block; margin-top: 8px; font: 600 13px/1.2 var(--font); color: #0a58ca; text-decoration: none; }
     /* score strip cards: badge, short code and score side by side; date and FT stacked on the right */
     .sp-gm.sc { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 14px; padding: 10px 14px; }
     .sp-gm.sc .rs { display: grid; gap: 6px; }
@@ -71,7 +97,9 @@
 
     /* ---------- page ---------- */
     .sp-main { max-width: 1280px; margin: 0 auto; padding: 0 24px 120px; }
-    .sp-h1 { font: 800 44px/1.1 var(--serif); margin: 34px 0 26px; letter-spacing: -.01em; }
+    /* page titles (Schedule, Bracket, Clubs) are kept for screen readers but not shown: the header and tabs already say where you are */
+    .sp-h1 { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    .sp-h1 + * { margin-top: 24px; }
     .sp-h2 { font: 800 24px/1.2 var(--serif); margin: 30px 0 18px; }
     .sp-lhead { display: flex; align-items: center; gap: 18px; margin: 30px 0 26px; }
     .sp-lhead h1 { font: 800 40px/1.1 var(--serif); margin: 0; }
@@ -185,7 +213,7 @@
       .sp-mtabs a[aria-current] { color: #fff; }
       .sp-mtabs a[aria-current]::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 0; height: 3px; background: #fff; border-radius: 2px; }
       .sp-pad { padding: 0 16px; }
-      .sp-h1 { font-size: 28px; margin: 22px 16px 12px; }
+      .sp-h1 + * { margin-top: 12px; }
       .sp-h2 { font-size: 22px; margin: 26px 16px 12px; }
       .sp-stories { display: block; padding-top: 0; }
       .sp-lead .ph { aspect-ratio: 16 / 9; }
@@ -219,6 +247,12 @@
       .sp-mstrip .sp-gm { width: 168px; border-radius: 0; }
       .sp-mstrip .sp-day { width: 64px; font-size: 12px; text-align: center; padding: 0 4px; border-radius: 0; }
       .sp-mstrip > :first-child { margin-left: 8px; }
+      .sc-list { display: block; }
+      /* seven match days across the screen, like a weekly schedule */
+      .sc-weeks a { flex: 0 0 calc(100% / 7); min-width: 0; padding: 11px 0 10px; }
+      .sc-weeks a b { font-size: 12.5px; }
+      .sc-weeks a small { font-size: 11px; white-space: nowrap; }
+      .sc-weeks { margin: 0 -0px 0; }
       /* phone: score boxes the same size as the home page's results boxes (136 x 72, 4px gaps) */
       .sp-mstrip .sp-gm.sc { width: 136px; height: 72px; box-sizing: border-box; column-gap: 6px; padding: 7px 8px; }
       .sp-mstrip .sp-gm.sc .rs { gap: 6px; }
@@ -400,7 +434,7 @@
 
   <nav class="sp-tabbar" id="tabbar" aria-label="South African Sports Data">
     <a href="samples/sports.html#/" data-t="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11 12 4l8 7v9H4z"/></svg>Home</a>
-    <a href="samples/sports.html#/fixtures" data-t="fixtures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="7" height="14" rx="1"/><path d="M14 9l3-3v13"/></svg>Results</a>
+    <a href="samples/sports.html#/fixtures" data-t="fixtures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="7" height="14" rx="1"/><path d="M14 9l3-3v13"/></svg>Schedule</a>
     <a href="samples/sports.html#/bracket" data-t="bracket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5h5v5H3M3 14h5v5H3M8 7.5h3v9H8M11 12h4M15 9h6v6h-6"/></svg>Bracket</a>
     <a href="samples/sports.html#/teams" data-t="teams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/></svg>Clubs</a>
   </nav>
@@ -789,6 +823,8 @@
   const pensT = (m) => m.pens ? ` (${m.pens[0]}–${m.pens[1]} pens)` : m.aet ? " (after extra time)" : m.away ? " (through on away goals)" : "";
   const view = document.getElementById("view"), mhead = document.getElementById("mhead");
   const LOGO = `<img class="mtn8-img" src="assets/sports/mtn8.png" alt="MTN 8">`;
+  // We host our own data: never send readers to the PSL website. PSL sources are named but not linked.
+  const isPSL = (u) => { try { return /(^|\.)psl\.co\.za$/i.test(new URL(u).hostname); } catch (e) { return false; } };
 
   // score strip (desktop): every MTN 8 match, newest last
   let STRIP = "";
@@ -826,7 +862,7 @@
   const oInit = (o) => String(o).replace(/^The /, "").replace(/\.(com|co\.za)$/i, "").split(/[\s.]+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
   const pbdg = (p) => p.club ? bdg(p.club, "b16") : ""; // police and other officials have no club badge
   const pring = (p, max) => { const t = T[p.club] || { c1: "#5a6573", ink: "#fff" }; return `<span class="nw-ring" style="--p:${Math.max(8, Math.round(p.reports / max * 100))}%">${p.img ? `<img src="${esc(p.img)}" alt="">` : `<i style="background:${t.c1};color:${t.ink}">${esc(ini(p.n))}</i>`}<span class="n">${p.reports}</span></span>`; };
-  const repA = (r) => `<a class="nw-rep" href="${esc(r.url)}" target="_blank" rel="noopener"><span class="nw-sc${r.scope === "International" ? " intl" : ""}">${r.scope === "International" ? "International" : "South Africa"} · ${esc(r.src)}</span><b>${esc(r.h)}</b><small>${esc(fmtN(r.d))}</small></a>`;
+  const repA = (r) => `${isPSL(r.url) ? '<div class="nw-rep">' : `<a class="nw-rep" href="${esc(r.url)}" target="_blank" rel="noopener">`}<span class="nw-sc${r.scope === "International" ? " intl" : ""}">${r.scope === "International" ? "International" : "South Africa"} · ${esc(r.src)}</span><b>${esc(r.h)}</b><small>${esc(fmtN(r.d))}</small>${isPSL(r.url) ? "</div>" : "</a>"}`;
   // the two latest reports: one South African and one international (as on the beta); without an international one, the two latest local ones
   // who covered it: reporters named on the reports (like the beta's voices), then outlets whose reports name no reporter
   const coverH = (t) => {
@@ -870,7 +906,7 @@
       <div class="nw-head"><h2>MTN 8 news</h2><p>${list.filter((t) => t.written_by !== "rules").length} stories from ${n} reports by ${outs} outlets. Each summary uses only what the linked reports say.</p></div>
       <div class="nw-rounds" role="tablist" aria-label="Round">${rounds.map((r) => `<button type="button" role="tab" data-round="${r}" aria-selected="${r === cur}">${r}<span>${main(r).length || by[r].length}</span></button>`).join("")}</div>
       <div class="nw-grid">${main(cur).map((t) => topicH(t, NEWS.indexOf(t))).join("")}</div>
-      ${more.length ? `<div class="nw-more"><h3>More ${cur.toLowerCase()} coverage</h3>${more.map((t) => `<a class="nw-mrow" href="${esc(t.reports[0].url)}" target="_blank" rel="noopener"><b>${esc(t.h)}</b><small>${esc(t.outlets.slice(0, 3).join(" · "))}${t.outlets.length > 3 ? ` +${t.outlets.length - 3}` : ""} · ${esc(fmtN(t.date))}</small></a>`).join("")}</div>` : ""}
+      ${more.length ? `<div class="nw-more"><h3>More ${cur.toLowerCase()} coverage</h3>${more.map((t) => { const r0 = t.reports.find((r) => !isPSL(r.url)); return `${r0 ? `<a class="nw-mrow" href="${esc(r0.url)}" target="_blank" rel="noopener">` : '<div class="nw-mrow">'}<b>${esc(t.h)}</b><small>${esc(t.outlets.slice(0, 3).join(" · "))}${t.outlets.length > 3 ? ` +${t.outlets.length - 3}` : ""} · ${esc(fmtN(t.date))}</small>${r0 ? "</a>" : "</div>"}`; }).join("")}</div>` : ""}
     </section>`;
   };
   document.addEventListener("click", (e) => {
@@ -914,14 +950,46 @@
     const side = (id, s, lose) => `<div class="tm${lose ? " lose" : ""}">${bdg(id, "b36")} ${esc(T[id].s)}<span class="sc2">${s}</span></div>`;
     return `<div class="sp-match"><div class="lbl">MTN 8 ${esc(rname(m))}${pensT(m)}</div><div>${side(m.h, m.hs, m.round !== "sf" && !hw)}${side(m.a, m.as, m.round !== "sf" && hw)}</div><div class="when">FT<small>${esc(fmtD(m.d))}</small></div></div>`;
   };
-  const fixturesV = (rd) => {
-    rd = ROUNDS.some((r) => r[0] === rd) ? rd : "f";
-    const list = M.filter((m) => m.round === rd);
-    return `<h1 class="sp-h1">MTN 8 results &amp; fixtures</h1>
-      <div class="sp-dates">${ROUNDS.map(([k, l]) => `<button type="button" data-rd="${k}"${k === rd ? ' aria-current="true"' : ""}>${l}</button>`).join("")}</div>
-      <div class="sp-fix-d sp-tbl-w"><table class="sp-tbl"><thead><tr><th>Date</th><th>Home</th><th>Result</th><th>Away</th><th>Location</th></tr></thead><tbody>
-      ${list.map((m) => `<tr><td>${esc(fmtD(m.d))}${m.leg ? ` · Leg ${m.leg}` : ""}</td><td><a class="sp-team" href="samples/sports.html#/team/${m.h}">${bdg(m.h, "b28")} ${esc(T[m.h].n)}</a></td><td><b>${m.hs} – ${m.as}</b>${pensT(m)}</td><td><a class="sp-team" href="samples/sports.html#/team/${m.a}">${bdg(m.a, "b28")} ${esc(T[m.a].n)}</a></td><td>${esc(m.venue || T[m.h].ground)}</td></tr>`).join("")}
-      </tbody></table></div><div class="sp-mlist">${list.map(matchM).join("")}</div>`;
+  // Schedule: one tab per match day; opens on today (SAST), else the next match day, else the latest.
+  // Every competition feeds it the same match format (see data/sports/SCHEDULE-API.md), so a live league
+  // only has to supply its fixtures from our own API. The MTN 8 is built from the results above.
+  const todaySA = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Johannesburg" }).format(new Date());
+  const SCHED = M.map((m) => {
+    const f1 = m.round === "sf" && m.leg === 2 ? M.find((x) => x.round === "sf" && x.leg === 1 && x.h === m.a && x.a === m.h) : null;
+    return { date: m.d, ko: m.ko || null, label: rname(m), home: m.h, away: m.a, hs: m.hs, as: m.as,
+      status: "ft", result: m.pens ? "Pens" : m.aet ? "AET" : "FT", venue: m.venue, goals: m.goals, report: m.src,
+      grey: m.round !== "sf", agg: f1 ? [m.hs + f1.as, m.as + f1.hs, !!m.away] : null };
+  });
+  const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
+  const dD = (d) => new Date(d + "T12:00:00");
+  const ordinal = (n) => n + (["th", "st", "nd", "rd"][(n % 100 - 20) % 10] || ["th", "st", "nd", "rd"][n % 100] || "th");
+  const pickDay = (days, want) => {
+    if (days.includes(want)) return want;
+    const t = todaySA();
+    return days.includes(t) ? t : days.find((d) => d > t) || days[days.length - 1];
+  };
+  const schedCard = (m) => {
+    const played = m.status === "ft" || m.status === "live";
+    const w = played && m.hs !== m.as ? (m.hs > m.as ? m.home : m.away) : null;
+    const row = (id, sc, pos) => `<a class="sc-r${m.grey && w && w !== id ? " lose" : ""}" href="samples/sports.html#/team/${id}">${bdg(id, "b28")}<span class="n">${esc(T[id] ? T[id].n : id)}</span>${played ? `<b>${sc}</b>` : pos ? `<i>${ordinal(pos)} in ${esc(m.league || "league")}</i>` : ""}</a>`;
+    const x = dD(m.date), day = `${x.toLocaleDateString("en-GB", { weekday: "short" })}, ${x.getDate()}/${x.getMonth() + 1}`;
+    const right = m.status === "live" ? `<b class="sc-live">Live</b>` : played ? `<b>${esc(m.result || "FT")}</b>` : m.ko ? `<b>${esc(m.ko)}</b>` : "";
+    const agg = m.agg ? `Aggregate ${esc(T[m.home].s)} ${m.agg[0]}–${m.agg[1]} ${esc(T[m.away].s)}${m.agg[2] ? " · away goals" : ""}` : "";
+    const rep = m.report ? (isPSL(m.report) ? `<span class="sc-src">Source: PSL match report</span>` : `<a class="sc-src" href="${esc(m.report)}" target="_blank" rel="noopener">Match report · ${esc(host(m.report))} ↗</a>`) : "";
+    return `<article class="sc-card"><div class="sc-lbl">${esc(m.label)}${m.venue ? ` · ${esc(m.venue)}` : ""}</div>
+      <div class="sc-main"><div class="sc-rows">${row(m.home, m.hs, m.hpos)}${row(m.away, m.as, m.apos)}</div><div class="sc-when"><span>${esc(day)}</span>${right}</div></div>
+      ${m.goals ? `<p class="sc-goals">${esc(m.goals)}</p>` : ""}${agg ? `<p class="sc-agg">${agg}</p>` : ""}${rep}</article>`;
+  };
+  const fixturesV = (want) => {
+    const days = [...new Set(SCHED.map((m) => m.date))].sort();
+    const day = pickDay(days, want), list = SCHED.filter((m) => m.date === day);
+    const tab = (d) => { const x = dD(d); return `<a href="samples/sports.html#/fixtures/${d}"${d === day ? ' aria-current="true"' : ""}><b>${x.toLocaleDateString("en-GB", { weekday: "short" })}</b><small>${x.getDate()} ${x.toLocaleDateString("en-GB", { month: "short" })}</small></a>`; };
+    const repCell = (m) => !m.report ? "" : isPSL(m.report) ? "PSL" : `<a href="${esc(m.report)}" target="_blank" rel="noopener">${esc(host(m.report))} ↗</a>`;
+    return `<h1 class="sp-h1">MTN 8 schedule &amp; results</h1>
+      <nav class="sc-weeks" aria-label="Match days">${days.map(tab).join("")}</nav>
+      <div class="sp-fix-d sp-tbl-w"><table class="sp-tbl"><thead><tr><th>Round</th><th>Home</th><th>Result</th><th>Away</th><th>Location</th><th>Report</th></tr></thead><tbody>
+      ${list.map((m) => `<tr><td>${esc(m.label)}</td><td><a class="sp-team" href="samples/sports.html#/team/${m.home}">${bdg(m.home, "b28")} ${esc(T[m.home].n)}</a></td><td><b>${m.hs} – ${m.as}</b>${m.result && m.result !== "FT" ? ` (${esc(m.result)})` : ""}</td><td><a class="sp-team" href="samples/sports.html#/team/${m.away}">${bdg(m.away, "b28")} ${esc(T[m.away].n)}</a></td><td>${esc(m.venue || "")}</td><td>${repCell(m)}</td></tr>`).join("")}
+      </tbody></table></div><div class="sc-list">${list.map(schedCard).join("")}</div>`;
   };
   const teamsV = () => `<h1 class="sp-h1">MTN 8 clubs</h1><div class="sp-teams">${TEAMS.slice().sort((a, b) => a.n.localeCompare(b.n)).map((t) => `<a href="samples/sports.html#/team/${t.id}">${bdg(t.id, "b36")} ${esc(t.n)}</a>`).join("")}</div>`;
 
@@ -954,7 +1022,7 @@
       const sqTh = `<thead><tr><th class="sort">Name</th><th class="sort">Pos</th><th class="sort">Ht</th><th class="sort">Wt</th><th class="sort">DOB</th><th class="sort">Age</th></tr></thead>`;
       const tbl = (ps) => `<div class="sp-tbl-w"><table class="sp-tbl sqr" style="--sqr:${esc(T[id].c2)}">${sqTh}<tbody>${ps.map(row).join("")}</tbody></table></div>`;
       const grp = (pos, title) => { const ps = R.players.filter((p) => p.pos === pos); return ps.length ? `<h2 class="sp-h2">${title}</h2>${tbl(ps)}` : ""; };
-      const lnk = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+      const lnk = (u, t) => isPSL(u) ? esc(t) : `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
       const note = R.numSrc ? `Real squad from ${lnk(R.src, R.srcName)}; shirt numbers from ${lnk(R.numSrc, "the club’s 2026/27 numbers list")} (30 July 2026); height, weight and date of birth from each player’s page on the club site. A dash means the club doesn’t give it.`
         : esc(R.note).replace(/\{(\d)\}/g, (_, i) => lnk(R.links[i][0], R.links[i][1])); // {0}, {1}… are links from R.links
       return `<p class="sqr-src">${note}</p>
@@ -1000,10 +1068,10 @@
     newsRound = null; // each page opens on its latest round
     const [page, a, b] = (location.hash.replace(/^#\/?/, "") || "").split("/");
     let html = "", mh = "", dn = "", cur = "home";
-    const lnav = [["teams", "Clubs"], ["fixtures", "Results & Fixtures"], ["bracket", "Bracket"]];
+    const lnav = [["teams", "Clubs"], ["fixtures", "Schedule"], ["bracket", "Bracket"]];
     const top = (sel) => lnav.map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("");
     const lgHead = (sel) => `<div class="sp-mh-row"><a class="sp-circ" href="index.html" aria-label="Back">‹</a><span class="sp-mh-brand">South African Sports Data</span><button class="sp-circ" type="button" aria-label="More">•••</button></div><div class="sp-mh-mid">${LOGO}<b>MTN 8</b><small>2026 · Winners: ${esc(T[champ].n)}</small></div>
-      <nav class="sp-mtabs">${[["", "Home"], ["fixtures", "Results"], ["bracket", "Bracket"], ["teams", "Clubs"]].map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
+      <nav class="sp-mtabs">${[["", "Home"], ["fixtures", "Schedule"], ["bracket", "Bracket"], ["teams", "Clubs"]].map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
     if (page === "team" && T[a]) {
       const t = T[a], tab = b || "";
       document.documentElement.style.setProperty("--mh", t.ink === "#111" ? t.c2 : t.c1);
@@ -1021,10 +1089,10 @@
       mh = lgHead(cur === "home" ? "" : cur); dn = top(cur);
     }
     view.innerHTML = html; mhead.innerHTML = mh; document.getElementById("dnav").innerHTML = dn;
+    { const wk = view.querySelector(".sc-weeks"), on = wk && wk.querySelector("[aria-current]"); if (on) wk.scrollLeft = on.offsetLeft - (wk.clientWidth - on.offsetWidth) / 2; }
     const ms = document.getElementById("mstrip"); if (ms) ms.scrollLeft = ms.scrollWidth; // open on the latest match, like the desktop strip
     document.querySelectorAll("#tabbar a").forEach((x) => x.toggleAttribute("aria-current", x.dataset.t === cur));
     sortable(view);
-    view.querySelectorAll("[data-rd]").forEach((x) => x.addEventListener("click", () => { location.hash = "#/fixtures/" + x.dataset.rd; }));
     view.querySelectorAll("[data-seg]").forEach((x) => x.addEventListener("click", () => { view.querySelectorAll("[data-seg]").forEach((y) => y.setAttribute("aria-pressed", y === x)); view.querySelectorAll("[data-pane]").forEach((p) => (p.hidden = p.dataset.pane !== x.dataset.seg)); }));
     document.querySelectorAll(".sp-follow").forEach((x) => x.addEventListener("click", () => x.setAttribute("aria-pressed", x.getAttribute("aria-pressed") !== "true")));
     const cm = mhead.querySelector(".sp-mtabs [aria-current]"); if (cm) cm.scrollIntoView({ inline: "center", block: "nearest" });
