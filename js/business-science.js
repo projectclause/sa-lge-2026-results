@@ -33,12 +33,18 @@
     Event: '<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' };
   const ic = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k] || ICON.News}</svg>`;
 
-  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), Promise.resolve({ companies: [] }), fetch("data/jse-ceos.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ ceos: [] })), fetch("data/jse-prices.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ prices: {} })), fetch("data/jse-trackers.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ trackers: {} })), Promise.resolve(null), fetch("data/webcasts.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ webcasts: {} }))])
-    .then(([top, news, docs, fin, hist, ceos, prices, trk, trkNews, wc]) => render(top, news, docs, fin, hist, ceos, prices, trk, trkNews, wc))
+  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-ceos.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ ceos: [] })), fetch("data/jse-prices.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ prices: {} })), fetch("data/jse-trackers.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ trackers: {} })), fetch("data/webcasts.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ webcasts: {} }))])
+    .then(([top, news, docs, fin, ceos, prices, trk, wc]) => render(top, news, docs, fin, { companies: [] }, ceos, prices, trk, null, wc))
     .catch((e) => { console.error(e); root.innerHTML = '<p class="bs-note">The JSE Top 40 could not be loaded. Please refresh the page.</p>'; });
 
   function render(top, news, docs, fin, hist, ceos, prices, trk, trkNews, wc) {
-    const HIST = Object.fromEntries((hist.companies || []).map((x) => [x.ticker, x]));
+    let HIST = Object.fromEntries((hist.companies || []).map((x) => [x.ticker, x]));
+    // the five-year history (55 KB) and the tracker news (the biggest file) load after the page is drawn, so a slow phone
+    // sees the page without waiting for them; each fills in its part when it arrives
+    fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).then((d) => {
+      HIST = Object.fromEntries((d.companies || []).map((x) => [x.ticker, x]));
+      const [t, tab] = location.hash.slice(1).split("/"); if ((tab || "") === "financials" && t) openCo(t.toUpperCase(), "financials");
+    }).catch(() => {});
     const fst = { kind: "annual" };
     const DOCS = docs.companies || {};
     const FIN = Object.fromEntries((fin.companies || []).map((x) => [x.ticker, x]));
@@ -96,14 +102,9 @@
     // every board member; each shows the stories of the last 30 days naming them with the company, refreshed hourly.
     // a tracker marked draft (e.g. still waiting for photos) is kept off the page
     const TRK = Object.fromEntries(Object.entries((trk && trk.trackers) || {}).filter(([, v]) => !v.draft));
-    let TRKN = (trkNews && trkNews.trackers) || {};
-    // speed: the two big files (tracker news ~660 KB, price history ~420 KB) are not needed for the first screen,
-    // so the page is drawn first and they are filled in when they arrive
-    let trknReady = !!trkNews;
-    fetch("data/jse-tracker-news.json?v=" + Date.now()).then((r) => r.json()).then((d) => { TRKN = d.trackers || {}; }).catch(() => {}).finally(() => { trknReady = true; drawTrk(); loadHist(); });
-    // price history is only shown when a company is opened, so it loads last (or straight away on the first open)
-    let histP = null;
-    const loadHist = () => histP || (histP = fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).then((h) => { (h.companies || []).forEach((x) => { HIST[x.ticker] = x; }); if (typeof window.__bsHistReady === "function") window.__bsHistReady(); }).catch(() => {}));
+    let TRKN = (trkNews && trkNews.trackers) || {}, trknReady = !!trkNews;
+    fetch("data/jse-tracker-news.json?v=" + Date.now()).then((r) => r.json()).then((d) => { TRKN = d.trackers || {}; }).catch(() => {})
+      .then(() => { trknReady = true; drawTrk(); });
     // the LIVE line, as on the home page: "Last updated" is the last check, and every 60 seconds the tracker's news file is
     // checked again; if it has changed, the new stories are loaded and the card redrawn in place (the picked person stays)
     const live = { at: new Date(), n: 60, sig: null };
@@ -135,7 +136,7 @@
     function drawTrk() {
       const el = $("#bs-trk"); const T = TRK[tst.tk]; const c = BY[tst.tk];
       if (!T || !c) { el.hidden = true; return; }
-      const N = TRKN[tst.tk] || { company: {}, people: {} };
+      const N = TRKN[tst.tk] || { company: {}, people: {} }, rdy = trknReady;
       const co = T.company || c.short;
       const ppl = [{ co: true, name: c.name, sur: co, role: "Company", n: (N.company || {}).n || 0, items: (N.company || {}).items || [] }]
         .concat((T.people || []).map((p) => { const x = (N.people || {})[p.name] || {}; return { ...p, sur: p.sur || p.name.split(" ").slice(1).join(" "), short: p.short || SHORT[p.role] || shortRole(p.role), n: x.n || 0, items: x.items || [] }; }));
@@ -143,11 +144,11 @@
       ppl.filter((q) => !q.co && ppl.filter((r) => !r.co && r.sur === q.sur).length > 1).forEach((q) => { q.sur = q.name[0] + ". " + q.sur; });
       const max = Math.max(1, ...ppl.map((p) => p.n));
       const i = Math.min(tst.sel || 0, ppl.length - 1), p = ppl[i];
-      const ring = (q, cnt) => `<span class="trk-ring${q.co ? " co" : ""}" style="--p:${Math.round(q.n / max * 100)}%">${q.co ? logo(c) : q.img ? `<img alt="" loading="lazy" src="${esc(q.img)}">` : `<i class="trk-ini">${esc(q.name.split(" ").map((w) => w[0]).join("").slice(0, 2))}</i>`}${cnt ? `<span class="n">${q.n}</span>` : ""}</span>`;
+      const ring = (q, cnt) => `<span class="trk-ring${q.co ? " co" : ""}" style="--p:${Math.round(q.n / max * 100)}%">${q.co ? logo(c) : q.img ? `<img alt="" loading="lazy" src="${esc(q.img)}">` : `<i class="trk-ini">${esc(q.name.split(" ").map((w) => w[0]).join("").slice(0, 2))}</i>`}${cnt && rdy ? `<span class="n">${q.n}</span>` : ""}</span>`;
       const newest = ppl.flatMap((q) => q.items).map((x) => x.t).filter(Boolean).sort().pop();
       const its = p.items, shown = tst.all ? its : its.slice(0, 2);
-      const list = its.length ? shown.map((x) => `<a class="trk-r" href="${esc(x.url)}" target="_blank" rel="noopener"><span>${esc(x.src)} · ${esc(ago(x.t))}</span>${esc(x.h)}</a>`).join("")
-        : !trknReady ? `<p class="trk-empty">Loading the latest stories…</p>` : `<p class="trk-empty">No stories in the last 30 days name ${esc(p.co ? co : p.name)}${p.co ? "" : " with " + esc(co)}.</p>`;
+      const list = !rdy ? `<p class="trk-empty">Loading reports…</p>` : its.length ? shown.map((x) => `<a class="trk-r" href="${esc(x.url)}" target="_blank" rel="noopener"><span>${esc(x.src)} · ${esc(ago(x.t))}</span>${esc(x.h)}</a>`).join("")
+        : `<p class="trk-empty">No stories in the last 30 days name ${esc(p.co ? co : p.name)}${p.co ? "" : " with " + esc(co)}.</p>`;
       const more = its.length > 2 ? `<button class="trk-all" type="button"><span class="sar">${tst.all ? "Show fewer" : `See all ${its.length} reports`} <i aria-hidden="true">${tst.all ? "↑" : "→"}</i></span></button>` : "";
       const today = new Date().toLocaleDateString("en-ZA", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Africa/Johannesburg" });
       const nxt = (BY[tst.tk].events || []).filter((x) => dnum(x.date) >= 0).sort((a, b) => a.date.localeCompare(b.date))[0];
@@ -157,7 +158,7 @@
         <div class="trk-chead"><b>${esc(co)} tracker</b>${nxt ? `<em class="trk-next">${esc(nxt.type)} · ${esc(whenTxt(nxt.date))}</em>` : ""}${newest ? `<span class="${Date.now() - Date.parse(newest) < 864e5 ? "fresh" : ""}">${esc(sinceTxt(newest))}</span>` : ""}</div>
         <div class="trk-pad"><p class="trk-lbl">Important people at ${esc(co)}</p>
           <div class="trk-players">${ppl.map((q, k) => `<button class="trk-pl" type="button" data-p="${k}" aria-pressed="${k === i}">${ring(q, true)}<b>${esc(q.sur)}</b><small>${esc(q.co ? "JSE: " + c.ticker : q.short)}</small></button>`).join("")}</div>
-          <div class="trk-pick"><div class="trk-who">${ring(p)}<div><b>${esc(p.co ? c.name : p.name)}</b><small>${esc(p.co ? (c.sector || "") : p.role)} · ${p.n} report${p.n === 1 ? "" : "s"}</small></div></div>${list}${more}</div></div>
+          <div class="trk-pick"><div class="trk-who">${ring(p)}<div><b>${esc(p.co ? c.name : p.name)}</b><small>${esc(p.co ? (c.sector || "") : p.role)}${rdy ? ` · ${p.n} report${p.n === 1 ? "" : "s"}` : ""}</small></div></div>${list}${more}</div></div>
         <p class="trk-foot">People from <a href="${esc(T.source)}" target="_blank" rel="noopener">${esc(host(T.source))} ↗</a> · 30 days of Google News · <button class="trk-co" type="button" data-t="${esc(c.ticker)}">${esc(c.short)} company page ›</button></p></article>`;
     }
     $("#bs-trk").addEventListener("click", (e) => { const sb = e.target.closest(".trk-sw button"); if (sb) { e.stopPropagation(); tst.tk = sb.dataset.tk; tst.sel = 0; tst.all = false; drawTrk(); return; }
@@ -382,7 +383,6 @@
     }
     function openCo(t, tab) {
       const c = BY[t]; if (!c) return;
-      loadHist();
       tab = TABS.some(([k]) => k === tab) ? tab : "overview";
       show(`<div class="bs-pg-top"><button class="bs-round bs-back" data-close="1" aria-label="Back">${back}</button><span class="bs-pg-t">${esc(c.short)}</span>${followBtn(t)}</div>
         <div class="bs-hero">${logo(c)}<div><h2 id="bs-sh-n">${esc(c.short)}</h2><p><span class="flag" aria-label="South Africa">🇿🇦</span> ${esc(c.ticker)}</p></div></div>
@@ -392,8 +392,6 @@
       history.replaceState(null, "", "#" + t + (tab === "overview" ? "" : "/" + tab));
       mountTV();
     }
-    // price history arrived after the page was drawn: refresh an open Financials tab so its figures appear
-    window.__bsHistReady = () => { const sh = $("#bs-sheet"); const on = sh && !sh.hidden && sh.querySelector('.bs-tabs3 [data-tab="financials"][aria-selected="true"]'); if (on) { const p = sh.querySelector(".bs-tabp"); if (p) p.innerHTML = coBody(on.dataset.co, "financials"); } };
     function openEv(t, i) {
       const c = BY[t], p = periodsOf(t)[i]; if (!c || !p) return openCo(t);
       const web = has(p, "Webcast"), tr = has(p, "Transcript"), sl = has(p, "Presentation"), rep = has(p, "Results announcement");
