@@ -64,6 +64,19 @@
   .gb-tx small{display:block;font:400 12px "DM Sans",sans-serif;color:#666;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .gb-r mark{background:#fbd56b;color:inherit;border-radius:2px;padding:0 1px}
   .gb-none{padding:14px 16px;font:400 14px "DM Sans",sans-serif;color:#666}
+  .gb-ans{padding:6px 16px 14px;margin-bottom:4px;border-bottom:1px solid rgba(0,0,0,.08)}
+  .gb-ans-h{display:flex;align-items:center;gap:7px;padding:4px 0 6px;font:600 10.5px "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#6b6b6b}
+  .gb-ans-h i{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#7aa2ff,#6ee0cf)}
+  .gb-ans-tx{margin:0;font:400 15px/1.5 "DM Sans",sans-serif;color:#1c1c1c;min-height:1.5em}
+  .gb-ans-tx b{font-weight:700}
+  .gb-caret{display:inline-block;width:7px;height:1.05em;margin-left:2px;vertical-align:-.17em;border-radius:1px;background:currentColor;animation:gbblink 1s steps(1) infinite}
+  .gb-dots i{display:inline-block;width:6px;height:6px;margin:0 4px 0 0;border-radius:50%;background:currentColor;opacity:.3;animation:gbdot 1s ease-in-out infinite}
+  .gb-dots i:nth-child(2){animation-delay:.15s}.gb-dots i:nth-child(3){animation-delay:.3s}
+  .gb-ans-go{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:7px 13px;border-radius:999px;background:#0c1724;color:#fff;font:600 13px "DM Sans",sans-serif;text-decoration:none;animation:gbin .3s ease-out}
+  .gb-ans-src{display:block;margin-top:8px;font:400 11.5px/1.35 "DM Sans",sans-serif;color:#8a8a8a;animation:gbin .3s ease-out}
+  @keyframes gbblink{50%{opacity:0}} @keyframes gbdot{30%{opacity:1;transform:translateY(-2px)}} @keyframes gbin{from{opacity:0;transform:translateY(3px)}}
+  :is(html.dark,.gb-dk) .gb-ans{border-color:rgba(255,255,255,.1)} :is(html.dark,.gb-dk) .gb-ans-tx{color:#e8edf3} :is(html.dark,.gb-dk) .gb-ans-h{color:#aab4c2}
+  :is(html.dark,.gb-dk) .gb-ans-go{background:#e8edf3;color:#0c1724} :is(html.dark,.gb-dk) .gb-ans-src{color:#8b97a6}
   @media (min-width:701px){.gb,.gb-r{display:none!important}}
   @media (prefers-reduced-motion:reduce){.gb-th,.gb-s,.gb-gl,.gb-r,.gb-in{transition:none}}
   .gb-dk.gb-glass,.gb-dk .gb-glass,html.dark .gb-glass{background:linear-gradient(180deg,rgba(18,32,47,.86),rgba(12,23,36,.74));border-color:rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 12px 32px rgba(0,0,0,.5)}
@@ -188,11 +201,61 @@
       html += `<div class="gb-l"><i style="background:${DOTS[sec]}"></i>${ws.length ? NAMES[sec] : sec === "news" ? "Latest in News" : sec === "biz" ? "JSE Top 40" : "MTN8"}</div>`;
       g.forEach((d) => { hits.push(d); html += `<a class="gb-row" role="option" href="${esc(d.url)}"${d.ext ? ' target="_blank" rel="noopener"' : ""}>${icon(d)}<span class="gb-tx"><b>${mark(d.h, ws)}</b><small>${esc(d.s)}</small></span></a>`; });
     });
-    if (!hits.length) html += `<p class="gb-none">Nothing matches “${esc(input.value.trim())}”${filter === "all" ? "" : " in " + NAMES[filter]}.</p>`;
+    const A = ws.length ? askAns(input.value) : null;
+    if (!hits.length && !A) html += `<p class="gb-none">Nothing matches “${esc(input.value.trim())}”${filter === "all" ? "" : " in " + NAMES[filter]}.</p>`;
     res.innerHTML = html;
+    placeAns(A);
     sel = 0; mark0();
   };
+  // ---- Business: a written answer above the results (js/biz-answer.js), typed out like a chat reply
+  const BIZ = ACTIVE === "biz", RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let ansEl = null, ansKey = "", ansA = null, ansTimer = 0, ansRaf = 0, ansState = 0; // 0 none, 1 thinking, 2 typing, 3 done
+  const loadAns = () => {
+    if (!BIZ || loadAns.on) return; loadAns.on = 1;
+    const sc = document.createElement("script"); sc.src = new URL("biz-answer.js?v=20261216c", me.src).href;
+    sc.onload = () => window.BizAnswer && BizAnswer.load().then(() => { if (input.value.trim()) update(); });
+    document.head.append(sc);
+  };
+  const stopAns = () => { clearTimeout(ansTimer); cancelAnimationFrame(ansRaf); ansKey = ""; ansA = null; ansState = 0; };
+  const askAns = (q) => (BIZ && window.BizAnswer && (filter === "all" || filter === "biz") ? BizAnswer.answer(q) : null);
+  const placeAns = (A) => {
+    if (!A) { stopAns(); return; }
+    if (!ansEl) { ansEl = document.createElement("div"); ansEl.className = "gb-ans"; ansEl.setAttribute("aria-live", "polite"); }
+    const ch = res.querySelector(".gb-ch"); ch ? ch.after(ansEl) : res.prepend(ansEl);
+    if (A.key === ansKey) return; // the same answer: carry on where it was
+    stopAns(); ansKey = A.key; ansA = A; ansState = 1;
+    ansEl.innerHTML = `<div class="gb-ans-h"><i></i>Answer</div><p class="gb-ans-tx"><span class="gb-dots" aria-label="Thinking"><i></i><i></i><i></i></span></p>`;
+    ansTimer = setTimeout(() => typeAns(A), 700); // wait for the reader to finish typing, like sending a message
+  };
+  const typeAns = (A, now) => {
+    clearTimeout(ansTimer); if (A !== ansA) return;
+    const p = ansEl.querySelector(".gb-ans-tx"), segs = A.segs.filter((x) => x[0]);
+    const finish = () => {
+      ansState = 3; const c = p.querySelector(".gb-caret"); if (c) c.remove();
+      if (A.link) { const a = document.createElement("a"); a.className = "gb-ans-go"; a.href = A.link; a.textContent = A.cta + " →"; ansEl.append(a); }
+      if (A.src) { const s2 = document.createElement("small"); s2.className = "gb-ans-src"; s2.textContent = "Source: " + A.src; ansEl.append(s2); }
+    };
+    p.innerHTML = "";
+    if (RM || now) { segs.forEach(([t, b]) => { const n = b ? document.createElement("b") : document.createTextNode(""); n.textContent = t; p.append(n); }); finish(); return; }
+    ansState = 2;
+    const caret = document.createElement("i"); caret.className = "gb-caret"; p.append(caret);
+    let si = 0, ci = 0, node = null;
+    const step = () => {
+      if (A !== ansA) return;
+      if (ansState === 3) return;
+      for (let n = 0; n < 3 && si < segs.length; n++) {
+        if (!node) { node = segs[si][1] ? document.createElement("b") : document.createTextNode(""); p.insertBefore(node, caret); }
+        node.textContent += segs[si][0][ci++];
+        if (ci >= segs[si][0].length) { si++; ci = 0; node = null; }
+      }
+      if (si < segs.length && !typeAns.skip) ansRaf = requestAnimationFrame(step);
+      else if (typeAns.skip) { typeAns.skip = 0; typeAns(A, 1); }
+      else finish();
+    };
+    ansRaf = requestAnimationFrame(step);
+  };
   const mark0 = () => res.querySelectorAll("a.gb-row").forEach((a, i) => a.classList.toggle("sel", i === sel && !!input.value.trim()));
+  res.addEventListener("click", (e) => { const a = e.target.closest("a[href]"); if (a && BIZ && /business-science\.html#/.test(a.getAttribute("href"))) setTimeout(close, 0); });
   res.addEventListener("click", (e) => { const b = e.target.closest("[data-f]"); if (b) { e.stopPropagation(); filter = b.dataset.f; render(); input.focus(); } });
 
   const open = () => {
@@ -200,9 +263,10 @@
     bar.classList.add("open"); input.tabIndex = 0;
     setTimeout(() => input.focus(), 60);
     load(); // warm the index; nothing shows until the reader types
+    loadAns();
   };
   const update = () => { if (!input.value.trim()) { res.classList.remove("on"); return; } render().then(() => { if (input.value.trim()) res.classList.add("on"); }); };
-  const close = () => { bar.classList.remove("open"); res.classList.remove("on"); input.value = ""; input.tabIndex = -1; filter = "all"; box.focus && box.blur(); };
+  const close = () => { stopAns(); bar.classList.remove("open"); res.classList.remove("on"); input.value = ""; input.tabIndex = -1; filter = "all"; box.focus && box.blur(); };
   box.addEventListener("click", (e) => { if (e.target === xb) return; open(); });
   box.tabIndex = 0; box.setAttribute("aria-label", "Search");
   box.addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target === box) { e.preventDefault(); open(); } });
@@ -212,6 +276,19 @@
     const as = [...res.querySelectorAll("a.gb-row")];
     if (e.key === "Escape") { close(); return; }
     if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(0, Math.min(as.length - 1, sel + (e.key === "ArrowDown" ? 1 : -1))); as.forEach((a, i) => a.classList.toggle("sel", i === sel)); as[sel] && as[sel].scrollIntoView({ block: "nearest" }); }
+    // Business: Enter sends the question (the answer starts typing now), a second Enter shows it all, a third opens it
+    if (e.key === "Enter" && BIZ && input.value.trim()) {
+      e.preventDefault(); clearTimeout(tmr);
+      const st = ansState, fresh = !ansA;
+      (fresh ? render().then(() => res.classList.add("on")) : Promise.resolve()).then(() => {
+        const rows = [...res.querySelectorAll("a.gb-row")];
+        if (ansA && (fresh || st === 1)) return typeAns(ansA);
+        if (ansA && st === 2) { typeAns.skip = 1; return; }
+        const go = res.querySelector(".gb-ans-go"); if (ansA && go) return go.click();
+        if (rows[sel]) rows[sel].click();
+      });
+      return;
+    }
     if (e.key === "Enter" && as[sel]) { e.preventDefault(); as[sel].click(); }
   });
   document.addEventListener("click", (e) => { if (bar.classList.contains("open") && !bar.contains(e.target) && !res.contains(e.target)) close(); });

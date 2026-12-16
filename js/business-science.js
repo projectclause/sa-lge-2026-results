@@ -566,7 +566,9 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#bs-sheet").hidden) closeCo(); });
 
     drawAll();
-    const [h, ht, hi] = decodeURIComponent(location.hash.slice(1)).split("/");
-    if (BY[(h || "").toUpperCase()]) { if (ht === "e") openEv(h.toUpperCase(), +hi || 0); else if (ht === "listen") openCast(h.toUpperCase()); else openCo(h.toUpperCase(), ht); }
+    const route = () => { const [h, ht, hi] = decodeURIComponent(location.hash.slice(1)).split("/");
+      if (BY[(h || "").toUpperCase()]) { if (ht === "e") openEv(h.toUpperCase(), +hi || 0); else if (ht === "listen") openCast(h.toUpperCase()); else openCo(h.toUpperCase(), ht); } };
+    route();
+    addEventListener("hashchange", route); // links to a company from search, on this same page
   }
 })();
