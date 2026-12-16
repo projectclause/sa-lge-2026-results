@@ -18,6 +18,8 @@
 
   let follow = []; try { follow = JSON.parse(localStorage.getItem("bs-follow") || "[]"); } catch (e) { /* private mode */ }
   const saveFollow = () => { try { localStorage.setItem("bs-follow", JSON.stringify(follow)); } catch (e) { /* ignore */ } };
+  // signed-in readers: a company they follow here also shows in My Preamble (js/auth.js, window.PreMe)
+  const syncFollow = (t, name, on) => { const M = window.PreMe; if (!M || !M.user || !M.user()) return; const n = new Date().toISOString(); M.set({ follows: { [`business-science.html#${t}`]: on ? { n: name, at: n, seen: n } : null } }).catch(() => {}); };
   const isF = (t) => follow.includes(t);
 
   // a steady colour per company for its monogram
@@ -414,6 +416,9 @@
       save() { if (this.t) try { localStorage.setItem("bs-cast", JSON.stringify({ t: this.t, at: Math.round(au.currentTime || 0) })); } catch (e) { /* private mode */ } } };
     const pauseI = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h3v12H8zM13 6h3v12h-3z" fill="currentColor"/></svg>';
     const skipI = (d) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="${d < 0 ? "M9 9a10 10 0 1 1-3 8" : "M23 9a10 10 0 1 0 3 8"}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="${d < 0 ? "M9 3v6h6" : "M23 3v6h-6"}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="16" y="21" text-anchor="middle" font-size="9" font-weight="700" fill="currentColor">15</text></svg>`;
+    const BMK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.2-6 4.2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+    function toggleCo(t) { follow = isF(t) ? follow.filter((x) => x !== t) : [...follow, t]; saveFollow(); syncFollow(t, (BY[t] || {}).short || t, isF(t)); drawAll(); }
+    const flSv = (t, fol) => { const c = BY[t], w = WC[t] || {}; return `${fol ? followBtn(t, "bs-fp-fol") : ""}<button type="button" class="sv-g bs-sv" data-id="wc-${esc(t)}" data-h="${esc(c.short)} · ${esc(w.label || "Results webcast")}" data-cat="Webcast" data-href="business-science.html#${esc(t)}/listen" aria-label="Save">${BMK}</button>`; };
     async function openCast(t, at) {
       const c = BY[t], w = WC[t]; if (!c || !w) return openCo(t);
       if (cast.t !== t) {
@@ -426,7 +431,7 @@
       const tabA = (u, l) => u ? `<a href="${esc(u.url)}" target="_blank" rel="noopener">${l}</a>` : `<span class="off" title="Not available for this event">${l}</span>`;
       show(`<div class="bs-ch"><button class="bs-round bs-back" data-close="1" aria-label="Close transcript">${back}</button>${logo(c)}
           <div class="bs-ch-t"><b><button class="bs-linkbtn" data-t="${esc(t)}">${esc(c.short)}</button></b><span><i>›</i> ${esc(shortLabel(w.label))}${p && p.date ? ` · ${esc(fmtDay(p.date))}` : ""}</span></div>
-          <div class="bs-ch-a"><button class="bs-round" data-pc="share" aria-label="Copy link to this transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${followBtn(t, "dark")}</div></div>
+          <div class="bs-ch-a">${flSv(t)}<button class="bs-round" data-pc="share" aria-label="Copy link to this transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${followBtn(t, "dark")}</div></div>
         <nav class="bs-ctabs" aria-label="Event">${pi >= 0 ? `<button data-ev="${esc(t)}" data-i="${pi}">Overview</button>` : ""}<button class="on" aria-current="page" id="bs-sh-n">Transcript</button>${tabA(sl, "Slides")}${tabA(rep, "Report")}
           <span class="sep" aria-hidden="true"></span>${AB ? `<button class="bs-playaud" data-pc="play" ${AB ? "" : "disabled"}><span class="bs-cplay">${playI}</span><b>${AB ? "Play audio" : "Audio coming soon"}</b><small>${fmtT(w.approx_dur)}</small></button>` : `<span class="bs-soonaud" aria-label="Listening coming soon"><span class="bs-soonaud-in" aria-hidden="true"><span class="bs-cplay">${playI}</span><i></i></span><b>Soon</b></span>`}${w.qa != null ? `<button class="bs-qa" data-pc="qa" aria-label="Jump to the Q&A, at ${fmtT(w.qa)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Q&amp;A</b></button>` : ""}</nav>
         <div class="bs-txbar"><button class="bs-pc" data-pc="copy" aria-label="Copy transcript" title="Copy transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button class="bs-pc" data-pc="dl" aria-label="Download transcript" title="Download transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="bs-pc" data-pc="follow" aria-pressed="${cast.follow}" aria-label="Follow along with the audio" title="Follow along with the audio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -527,6 +532,7 @@
           else if (b.dataset.f === "chs") { fp.chOpen = !fp.chOpen; drawFull(true); }
           else if (b.dataset.ch != null) au.currentTime = +b.dataset.ch;
           else if (b.dataset.pc) castCtl(b);
+          else if (b.classList.contains("bs-fp-fol")) { const t = b.dataset.f; toggleCo(t); b.classList.toggle("on", isF(t)); b.textContent = isF(t) ? "Following" : "Follow"; }
           drawFull(true);
         });
         document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && fp.el && fp.el.classList.contains("open")) closeFull(); });
@@ -534,7 +540,7 @@
       const c = BY[cast.t], w = WC[cast.t];
       fp.el.style.setProperty("--tint", c.logo_bg || "#1a2b3d");
       fp.el.innerHTML = `<div class="bs-fp-in"><div class="bs-fp-bar"><button class="bs-fp-r" data-f="down" aria-label="Close player"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <button class="bs-fp-r bs-fp-sh" data-pc="share" aria-label="Share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+          <span class="bs-fp-act">${flSv(cast.t, 1)}</span><button class="bs-fp-r bs-fp-sh" data-pc="share" aria-label="Share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
         <div class="bs-fp-art">${logo(c)}</div>
         <div class="bs-fp-meta"><div><h2>${esc(shortLabel(w.label))}</h2><p>${esc(c.short)}</p></div>${w.qa != null ? `<button class="bs-fp-qa" data-pc="qa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Q&amp;A</button>` : ""}</div>
         <div class="bs-fp-prog"><div class="bs-fp-segs" data-seekbar="1" role="slider" aria-label="Position in the webcast" tabindex="0"></div><div class="bs-fp-tl"><span class="bs-fp-now"></span><em class="bs-fp-dur"></em></div></div>
@@ -614,7 +620,7 @@
       if (el.dataset.ev) return openEv(el.dataset.ev, +el.dataset.i);
       if (el.dataset.tab) return openCo(el.dataset.co, el.dataset.tab);
       if (el.dataset.fk) { fst.kind = el.dataset.fk; const t = (location.hash.slice(1).split("/")[0] || "").toUpperCase(); return openCo(t, "financials"); }
-      if (el.dataset.f) { const t = el.dataset.f; follow = isF(t) ? follow.filter((x) => x !== t) : [...follow, t]; saveFollow(); drawAll(); $("#bs-sheet").querySelectorAll(`[data-f="${t}"]`).forEach((b) => { b.classList.toggle("on", isF(t)); b.textContent = isF(t) ? "Following" : "Follow"; }); return; }
+      if (el.dataset.f) { const t = el.dataset.f; toggleCo(t); $("#bs-sheet").querySelectorAll(`[data-f="${t}"]`).forEach((b) => { b.classList.toggle("on", isF(t)); b.textContent = isF(t) ? "Following" : "Follow"; }); return; }
       if (el.dataset.t) return openCo(el.dataset.t);
       if (el.dataset.s) { st.scope = el.dataset.s; st.day = null; return drawAll(); }
       if (el.dataset.k) { st.kind = el.dataset.k; return drawAct(); }
