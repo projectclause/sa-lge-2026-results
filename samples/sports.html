@@ -486,11 +486,12 @@
     }
     .sqr-cap { color: inherit; font-weight: 700; }
     /* squad: the club's own app layout - photo on a club-colour circle, POS / HT / WT / DOB / AGE */
-    .sqr .sqr-av { background: #f1f1f1; overflow: hidden; }
+    .sqr .sqr-av { background: var(--av, #f1f1f1); overflow: hidden; }
     .sqr .sqr-av img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
     .sqr .sqr-none { position: relative; }
-    .sqr .sqr-none::before { content: ""; position: absolute; left: 50%; top: 22%; width: 34%; height: 34%; transform: translateX(-50%); border-radius: 50%; background: #cfcfcf; }
-    .sqr .sqr-none::after { content: ""; position: absolute; left: 50%; bottom: -18%; width: 70%; height: 46%; transform: translateX(-50%); border-radius: 50% 50% 0 0; background: #cfcfcf; }
+    .sp-lrow .sqr-av { background: var(--av, #f1f1f1); overflow: hidden; } .sp-lrow .sqr-av img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
+    .sqr .sqr-none::before { content: ""; position: absolute; left: 50%; top: 22%; width: 34%; height: 34%; transform: translateX(-50%); border-radius: 50%; background: rgba(255,255,255,.55); }
+    .sqr .sqr-none::after { content: ""; position: absolute; left: 50%; bottom: -18%; width: 70%; height: 46%; transform: translateX(-50%); border-radius: 50% 50% 0 0; background: rgba(255,255,255,.55); }
     .sqr td:not(:first-child), .sqr th:not(:first-child) { text-align: center; white-space: nowrap; }
     .sqr .sqr-na { color: #b5b5b5; }
     @media (min-width: 761px) { .sqr { table-layout: fixed; } .sqr th:first-child { width: 40%; } }
@@ -923,6 +924,10 @@
   // ---------------- helpers ----------------
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   const CREST = new Set(["DUR", "SEK", "SUN", "ORL", "KAI", "AMA", "POL", "ARR"]); // clubs whose crest file is in assets/sports
+  // player photos sit on the club's header colour, like the Athletic: cut-outs are .webp beside each .jpg (the .jpg is the fallback)
+  // the header colour, unless it is black (Pirates, Chiefs, Polokwane): then the club's other colour, so faces stand out
+  const clubCol = (id) => { const t = T[id]; if (!t) return "#ddd"; const h = t.ink === "#111" ? t.c2 : t.c1, o = h === t.c1 ? t.c2 : t.c1; return h === "#111111" && o !== "#ffffff" ? o : h; };
+  const cutImg = (src) => `<img src="${esc(src.replace(/\.jpg$/, ".webp"))}" alt="" onerror="this.onerror=null;this.src='${esc(src)}'">`;
   const bdg = (id, cls = "") => { const t = T[id]; if (CREST.has(id)) return `<img class="bdg crest ${cls}" src="assets/sports/${id}.png" alt="" aria-hidden="true">`; return `<span class="bdg ${cls}" style="background:${t.c1};color:${t.ink};box-shadow:inset 0 0 0 2px ${t.c2}" aria-hidden="true">${t.id}</span>`; };
   const fmtD = (d) => new Date(d + "T12:00:00").toLocaleDateString("en-ZA", { weekday: "short", day: "numeric", month: "short" });
   const av = `<span class="av"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4.5-9 10-9s10 3 10 9z"/></svg></span>`;
@@ -1129,7 +1134,7 @@
     if (p.nat) rows.push(["Nationality", p.nat]);
     rows.push(["Club", T[club].n]);
     const gl = goals.map(([x, j, g]) => { const o = x.h === club ? x.a : x.h; return `<a class="pl-goal" href="samples/sports.html#/match/${j}"><span>${esc(rname(x))}</span><span class="o">v ${bdg(o, "b22")}${o}</span><b>${esc(g.replace(/^[^\d]*/, ""))}</b><i>›</i></a>`; }).join("");
-    return `<div class="pl-head"><span class="pl-ph">${p.img ? `<img src="${esc(p.img)}" alt="">` : ""}<span class="pl-crest">${bdg(club, "b28")}</span></span><div><h1>${esc(p.n)}</h1><small>${p.no ? `#${p.no}` : "No number"}${AB[p.pos] ? `, ${AB[p.pos]}` : ""}${p.cap ? ` · ${p.cap === "C" ? "Captain" : "Vice-captain"}` : ""}</small></div></div>
+    return `<div class="pl-head"><span class="pl-ph" style="background:${clubCol(club)}">${p.img ? cutImg(p.img) : ""}<span class="pl-crest">${bdg(club, "b28")}</span></span><div><h1>${esc(p.n)}</h1><small>${p.no ? `#${p.no}` : "No number"}${AB[p.pos] ? `, ${AB[p.pos]}` : ""}${p.cap ? ` · ${p.cap === "C" ? "Captain" : "Vice-captain"}` : ""}</small></div></div>
       <div class="pl-stats"><h2>MTN 8</h2><div class="pl-st"><div><small>G</small><b>${goals.length}</b></div><div><small>Club games</small><b>${mine.length}</b></div><div><small>Club reached</small><b class="sm">${esc(STAGE_L[STAGE[club]].replace("MTN 8 ", ""))}</b></div></div>
         <p class="pl-note">Goals from the match reports. Appearances and minutes aren’t in our data yet.</p></div>
       ${goals.length ? `<section class="pl-sec"><h2>MTN 8 goals</h2>${gl}</section>` : ""}
@@ -1222,7 +1227,7 @@
       const AB = { Goalkeeper: "GK", Defender: "D", Midfielder: "M", Forward: "F" };
       const ageOf = (dob) => { if (!dob) return null; const [y, m, d] = dob.split("-").map(Number), n = new Date(); let a = n.getFullYear() - y; if (n.getMonth() + 1 < m || (n.getMonth() + 1 === m && n.getDate() < d)) a--; return a; };
       const dmy = (dob) => dob ? dob.split("-").reverse().join("-") : "";
-      const face = (p) => p.img ? `<span class="av sqr-av"><img src="${esc(p.img)}" alt=""></span>` : `<span class="av sqr-av sqr-none" aria-hidden="true"></span>`;
+      const face = (p) => p.img ? `<span class="av sqr-av">${cutImg(p.img)}</span>` : `<span class="av sqr-av sqr-none" aria-hidden="true"></span>`;
       const cell = (v, txt) => v == null || v === "" ? `<td data-v="" class="sqr-na">–</td>` : `<td data-v="${v}">${txt}</td>`;
       const row = (q) => { const p = bio(q), age = ageOf(p.dob); return `<tr><td data-v="${esc(p.n)}"><a class="pl sqr-go" href="samples/sports.html#/player/${id}/${pslug(p.n)}">${face(p)}<span class="nm"><i class="sqr-full">${esc(p.n)}</i><i class="sqr-short">${esc(shortN(p.n))}</i><span>${p.no ? `#${p.no}` : "No number"}${p.cap ? ` · <b class="sqr-cap">${p.cap === "C" ? "Captain" : "Vice-captain"}</b>` : ""}${p.to ? ` · on loan at ${esc(p.to.replace(/ F\.C\.$/, ""))}` : ""}${p.from ? ` · on loan from ${esc(p.from)}` : ""}</span></span></a></td><td data-v="${esc(AB[p.pos] || "")}">${esc(AB[p.pos] || "–")}</td>${cell(p.ht, p.ht ? (p.ht / 100).toFixed(2) + " m" : "")}${cell(p.wt, p.wt ? p.wt + " kg" : "")}${cell(p.dob, dmy(p.dob))}${cell(age, age)}</tr>`; };
       const sqTh = `<thead><tr><th class="sort">Name</th><th class="sort">Pos</th><th class="sort">Ht</th><th class="sort">Wt</th><th class="sort">DOB</th><th class="sort">Age</th></tr></thead>`;
@@ -1255,7 +1260,7 @@
       const squad = allPlayers(id).map((q) => pBio(id, q));
       const byN = Object.fromEntries(squad.map((q) => [q.n, q]));
       const AB = { Goalkeeper: "GK", Defender: "D", Midfielder: "M", Forward: "F" };
-      const face = (q) => q && q.img ? `<span class="av sqr-av"><img src="${esc(q.img)}" alt=""></span>` : `<span class="av sqr-av sqr-none" aria-hidden="true"></span>`;
+      const face = (q) => q && q.img ? `<span class="av sqr-av">${cutImg(q.img)}</span>` : `<span class="av sqr-av sqr-none" aria-hidden="true"></span>`;
       const who = (n) => { const q = byN[n]; return q ? `<a class="pl sqr-go" href="samples/sports.html#/player/${id}/${pslug(q.n)}">${face(q)}${esc(q.n)}</a>` : `<span class="pl">${face(null)}${esc(n)}</span>`; };
       const scorersL = Object.entries(G).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
       const lr = (n, v, k) => { const q = byN[n]; return `<div class="sp-lrow">${who(n)}${q ? ` <span style="color:var(--sp-ink2)">${AB[q.pos] || ""}</span>` : ""}<span class="v">${v}<small>${k}</small></span></div>`; };
@@ -1300,6 +1305,7 @@
     if (page === "team" && T[a]) {
       const t = T[a], tab = b || "";
       document.documentElement.style.setProperty("--mh", t.ink === "#111" ? t.c2 : t.c1);
+      document.documentElement.style.setProperty("--av", clubCol(a));
       const tabs = TTABS.map(([k, l]) => `<a href="samples/sports.html#/team/${a}${k ? "/" + k : ""}"${k === tab ? ' aria-current="page"' : ""}>${l}</a>`).join("");
       mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/teams" aria-label="Back">‹</a>${tab ? `<span class="sp-mh-id">${bdg(a, "b40")}<b>${esc(t.n)}</b><small>${STAGE_L[STAGE[a]]}</small></span>` : ""}<button class="sp-circ" type="button" aria-label="More">•••</button></div>
         ${tab ? "" : `<div class="sp-mh-mid">${bdg(a, "b64")}<b>${esc(t.n)}</b><small>${STAGE_L[STAGE[a]]}</small></div>`}<nav class="sp-mtabs">${tabs}</nav>`;
