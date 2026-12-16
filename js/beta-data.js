@@ -6,6 +6,7 @@
   const TRACKERS = [
     { k: "presidency", name: "Presidency", url: "presidency.html", src: "data/presidency.json" },
     { k: "gnu", name: "Government of National Unity", short: "GNU", url: "gnu.html", src: "data/gnu.json" },
+    { k: "concourt-consent", name: "ConCourt consent ruling", short: "Consent ruling", url: "concourt-consent.html", src: "data/issues/concourt-consent.json", top: 2 },
     { k: "us-sa", name: "US–SA Relations", url: "us-sa-relations.html", src: "data/issues/us-sa.json", top: 1 },
     { k: "mayors", name: "Mayors Tracker", short: "Mayors", url: "mayors-tracker.html", src: "data/mayors-tracker.json" },
     { k: "coalitions", name: "Coalitions Tracker", short: "Coalitions", url: "coalitions.html", src: "data/coalition-auto.json" },

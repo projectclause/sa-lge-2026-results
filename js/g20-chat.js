@@ -2,12 +2,13 @@
   /* G20 Leaders' Summit (Without South Africa): what the leaders said, as reported. Shown until the summit ends. */
   if (Date.now() > Date.parse('2026-12-16T00:00:00+02:00')) return;
   const slot = document.getElementById('g20chat'); if (!slot) return;
-  const IMG = { 'united-states': 'trump', 'united-kingdom': 'burnham', russia: 'putin', japan: 'takaichi', canada: 'carney', brazil: 'lula' };
+  const IMG = { 'united-states': 'trump', 'united-kingdom': 'burnham', russia: 'putin', japan: 'takaichi', canada: 'carney', brazil: 'lula', au: 'ndayishimiye' };
   const F = (k) => `assets/g20/${IMG[k]}.webp`;
-  const L = { trump: ['Donald Trump', 'united-states', 'US · host'], burnham: ['Andy Burnham', 'united-kingdom', 'UK'], putin: ['Vladimir Putin', 'russia', 'Russia · by video'], takaichi: ['Sanae Takaichi', 'japan', 'Japan'], carney: ['Mark Carney', 'canada', 'Canada'], lula: ['Lula da Silva', 'brazil', 'Brazil'] };
+  const L = { trump: ['Donald Trump', 'united-states', 'US · host'], burnham: ['Andy Burnham', 'united-kingdom', 'UK'], putin: ['Vladimir Putin', 'russia', 'Russia · by video'], takaichi: ['Sanae Takaichi', 'japan', 'Japan'], carney: ['Mark Carney', 'canada', 'Canada'], lula: ['Lula da Silva', 'brazil', 'Brazil'], ndayishimiye: ['Évariste Ndayishimiye', 'au', 'African Union chair · Burundi'] };
   // q: words quoted by the outlet, verbatim. r: reported, not a quote.
   const M = [
     { sys: '14 Dec · Doral, Florida · South Africa and Zelenskiy not invited', one: true },
+    { who: 'ndayishimiye', q: 'Mr. President, the <mark>credibility and legitimacy of the G20</mark> rest on the full participation of all its members… the African Union <mark>deeply regrets the absence of South Africa</mark>, a founding member of the G20.', note: 'Addressing Trump at the summit', src: 'Africanews / AFP' },
     { who: 'burnham', q: 'There is one person who could end the killing now and bring about a permanent ceasefire, and that is <mark>President Putin</mark>.', src: 'Reuters' },
     { sys: 'Merz, Macron, Meloni and Carney also called on Putin to end the war · Reuters' },
     { sys: 'Vladimir Putin joined by video' },
@@ -39,7 +40,7 @@
       const more = M.slice(k + 1).filter((m) => m.who); const fs = [...new Set(more.map((m) => L[m.who][1]))];
       return out.slice(0, k + 1).join('') + `<div class="gc-more" hidden>${rest.join('')}</div>
         <button class="gc-x" aria-expanded="false"><span class="gc-xf">${fs.map((f) => `<i><img src="${F(f)}" alt=""></i>`).join('')}</span><span class="gc-xt">Show ${more.length} more messages</span><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>`; })()}</div>
-    <p class="gc-ft">Quotation marks show words an outlet quoted directly. “Reported” shows what an outlet said a leader said or did. Preamble does not write the words.<br><span class="gc-cr">Photos, cut out and made black and white by Preamble: Trump, Daniel Torok / White House (public domain); Burnham, Prime Minister’s Office (<a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="noopener">OGL 3</a>); Putin, Presidential Press Service of Russia (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>); Takaichi, Cabinet Public Affairs Office of Japan (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>); Carney, Bryan Berlin (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>); Lula, Palácio do Planalto (<a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a>). All via Wikimedia Commons.</span></p></section>`;
+    <p class="gc-ft">Quotation marks show words an outlet quoted directly. “Reported” shows what an outlet said a leader said or did. Preamble does not write the words.<br><span class="gc-cr">Photos, cut out and made black and white by Preamble: Trump, Daniel Torok / White House (public domain); Burnham, Prime Minister’s Office (<a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="noopener">OGL 3</a>); Putin, Presidential Press Service of Russia (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>); Takaichi, Cabinet Public Affairs Office of Japan (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>); Carney, Bryan Berlin (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>); Lula, Palácio do Planalto (<a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a>). All via Wikimedia Commons, except Ndayishimiye, an official portrait.</span></p></section>`;
   const css = `<style id="gccss">
   .gc{margin:8px 0 28px;font-family:"DM Sans",sans-serif;border:1px solid #e6e6e2;border-radius:20px;overflow:hidden;background:#fff;max-width:720px}
   .gc-hd{display:flex;align-items:center;gap:14px;padding:16px 20px;border-bottom:1px solid #eee;background:#fff}
@@ -73,7 +74,7 @@
   .gc-cr{display:block;margin-top:6px;font-size:10.5px;line-height:1.45;color:#a0a09a}.gc-cr a{color:inherit}
   #g20chat{max-width:680px;margin:0 auto 28px}#g20chat .gc{margin:0;max-width:none;border-radius:22px}
   @media (min-width:1240px){#g20chat{position:relative;left:-60px}}
-  @media (max-width:700px){#g20chat{margin:0 0 22px}}
+  @media (max-width:700px){#g20chat{margin:0 0 22px}main.wrap{display:flex;flex-direction:column}main.wrap>#cols{display:contents}main.wrap>#cols>*{order:3;margin-bottom:20px}main.wrap>#cols>:first-child{order:1}main.wrap>#g20chat{order:2}}
   .gc mark{background:#c9f078;color:#111;padding:0 2px}
   .gc-s{margin:5px 0 0;font:600 11.5px "DM Sans";color:#999;text-align:right}.gc-m.me .gc-s{color:#7f93a8}
   .gc-ft{margin:0;padding:12px 20px 16px;font-size:12px;color:#888;background:#f4f4f1}

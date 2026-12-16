@@ -1,6 +1,6 @@
 {
   "note": "Presidency Tracker (preview): reporting on President Cyril Ramaphosa from South African and international outlets, grouped into stories. Headlines are each outlet's own; summaries are Preamble's.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "president": {
     "n": "Cyril Ramaphosa",
     "role": "President of South Africa",
@@ -8,6 +8,34 @@
     "k": "cyril"
   },
   "reports": [
+    {
+      "id": "p179",
+      "d": "2026-12-14",
+      "t": "2026-12-14T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Pakistan PM sends condolences to Ramaphosa over deaths of two South Africans",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdnRmQ1owSWVGUFdMN0otR3FFcmlKQkdxWjBYdF93czdjT0NsWkxIOHAxRlJUNjNvQWpiWnAtVldoSjVibV82b0xkQVI0endQRXZockpFY3AtV1F5aVZmOTRjOURDZHRPV0Ftb29vdXdWLVRoSnlIaVFRaGRrOFpnY2Exdzhabzl4ZVNQUVJJSDQ1T2tLbTRYTHFiNzJ4dlBCUWEyVU9feEZfYV9xQWZ5Zm1kR0NKVzNmeWN2Ng?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p178",
+      "d": "2026-12-15",
+      "t": "2026-12-15T06:44:40Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Reconciliation Day: Mashatile to Address South Africans on National Unity and Social Cohesion",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDBEQWpJSWs5ZTJ1MkU1OFdaS1R3Sjg2SlUxZXp1WldYcmpUdGlOTlVBb3o1eklDMmh6T2NZeWg0MXNVNy1xNXp3d0RBTS1fY1FjRWtPQ2V5QXpwV3d6SXhOWFZGTmREanBtZ1ZMVjVmamFsRmM3TXMzM05jMmJKNnVHQzNOVTgyN1QxdVdFZFRINVAwNmZkQXRwaFZFU0t2ZThMUlkzcTlhVDRXWmJhNkZVcTFSZFh0UFY0?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
     {
       "id": "p177",
       "d": "2026-12-14",
@@ -2344,6 +2372,20 @@
   ],
   "stories": [
     {
+      "id": "mashatile-reconciliation-day",
+      "cat": "Deputy President",
+      "h": "Mashatile to address South Africans on Reconciliation Day",
+      "dek": "Deputy President Paul Mashatile is to address South Africans on national unity and social cohesion on Reconciliation Day, Central News South Africa reports.",
+      "brief": [
+        "Deputy President Paul Mashatile will deliver a Reconciliation Day address, Central News South Africa reports.",
+        "The address is to focus on national unity and social cohesion."
+      ],
+      "auto": true,
+      "r": [
+        "p178"
+      ]
+    },
+    {
       "id": "ramaphosa-nephew",
       "cat": "Presidency",
       "h": "MK Party wants the full might of the law brought against Ramaphosa’s nephew",
@@ -2657,6 +2699,7 @@
         "SABC News reports DIRCO is working to repatriate the bodies of the two South Africans, and the Daily Excelsior that Pakistan’s prime minister told Ramaphosa the attackers will be brought to justice"
       ],
       "r": [
+        "p179",
         "p92",
         "p93",
         "p94",

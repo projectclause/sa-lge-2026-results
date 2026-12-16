@@ -97,7 +97,7 @@ foot = head[/<footer class="footer">.*?<\/footer>/m]
 
 FileUtils.mkdir_p(File.join(ROOT, "coalitions"))
 # the footer’s privacy link is relative: the story and profile pages sit one folder down
-foot = foot.gsub('href="privacy.html"', 'href="../privacy.html"').gsub('src="assets/', 'src="../assets/')
+foot = foot.gsub('href="privacy.html"', 'href="../privacy.html"').gsub('href="terms.html"', 'href="../terms.html"').gsub('src="assets/', 'src="../assets/')
 Dir[File.join(ROOT, "coalitions/*.html")].each { |f| File.delete(f) }
 STORIES.each do |s|
   url = "#{SITE}/coalitions/#{s[:id]}.html"
@@ -295,7 +295,8 @@ site_ld = { "@context" => "https://schema.org", "@graph" => [
   { "@type" => "WebSite", "@id" => "#{SITE}/#website", "name" => "PREAMBLE", "url" => "#{SITE}/", "inLanguage" => "en-ZA", "publisher" => { "@id" => "#{SITE}/#org" } },
   PUBLISHER.merge("@id" => "#{SITE}/#org") ] }
 pages = {
-  "index.html" => { "@type" => "WebPage", "name" => "South Africa 2026 local election results", "description" => "Live results of South Africa’s 4 November 2026 local government elections: the national vote, a ward map and who won each metro." },
+  "index.html" => { "@type" => "WebPage", "name" => "Preamble: South African business, political and sports data", "description" => "Live trackers on South Africa’s biggest stories in politics, business and sport: the key players, the latest reports and the journalists covering them." },
+  "elections.html" => { "@type" => "WebPage", "name" => "South Africa 2026 local election results", "description" => "Live results of South Africa’s 4 November 2026 local government elections: the national vote, a ward map and who won each metro." },
   "mayors.html" => { "@type" => "WebPage", "name" => "Mayors of South Africa’s metros after the 2026 elections", "description" => "Who leads each of South Africa’s eight metros after the 2026 local elections, and who is tipped where talks continue." },
   "polling.html" => { "@type" => "WebPage", "name" => "Polling: how the polls called South Africa’s 2026 local elections", "description" => "Every published voting-intention poll for South Africa’s 2026 local elections and the next general election, the polls over time, and how the final polls compared with the result." },
   "mayors-tracker.html" => { "@type" => "WebPage", "name" => "Mayors Tracker", "description" => "What South African outlets report about the mayors of the eight metros elected after the 2026 local elections, grouped into one story per metro with links to every original report." },
@@ -305,6 +306,7 @@ pages = {
   "us-sa-relations.html" => { "@type" => "WebPage", "name" => "US–SA Relations tracker", "description" => "What South African and international outlets report about relations between the United States and South Africa: the G20 exclusion, AGOA, the envoys and the ICJ case, with links to every original report." },
   "mbalula-v-dlamini-zuma.html" => { "@type" => "WebPage", "name" => "Mbalula v Dlamini-Zuma case tracker", "description" => "What South African outlets report about Fikile Mbalula’s defamation case against Nkosazana Dlamini-Zuma over vote-buying claims at the ANC’s 2022 Nasrec conference, with links to every original report." },
   "judge-motha.html" => { "@type" => "WebPage", "name" => "Judge Motha tracker", "description" => "What South African outlets report about Judge Mandlenkosi Motha: the Judicial Conduct Committee ruling against him, his resignation and the reaction." },
+  "concourt-consent.html" => { "@type" => "WebPage", "name" => "ConCourt consent ruling tracker", "description" => "What South African and international outlets report about the Constitutional Court ruling that an unreasonable belief in consent can no longer excuse rape." },
   "concourt-asylum.html" => { "@type" => "WebPage", "name" => "ConCourt asylum costs tracker", "description" => "What South African outlets report about the Constitutional Court ruling that set aside a personal costs order against two asylum seekers’ lawyers and ordered Home Affairs and the NDPP to pay their appeal costs." },
   "anti-illegal-immigration.html" => { "@type" => "WebPage", "name" => "Anti-illegal immigration tracker", "description" => "What South African and international outlets report about South Africa’s anti-illegal immigration movement, including March and March’s protests, court orders, and the government’s response." },
   "uct-gaza.html" => { "@type" => "WebPage", "name" => "UCT Gaza ruling tracker", "description" => "What South African and international outlets report about the Western Cape High Court ruling that dismissed Professor Adam Mendelsohn’s challenge to UCT Council’s 2024 Gaza resolutions." },
@@ -331,6 +333,7 @@ end
 today = ed["date"]
 urls = [["#{SITE}/", today, "hourly", "1.0"], ["#{SITE}/coalitions.html", today, "hourly", "0.9"], ["#{SITE}/mayors.html", today, "daily", "0.8"], ["#{SITE}/map.html", today, "weekly", "0.7"]]
 urls += STORIES.map { |s| ["#{SITE}/coalitions/#{s[:id]}.html", s[:upd], "daily", "0.7"] }
+urls << ["#{SITE}/elections.html", today, "weekly", "0.8"]
 urls << ["#{SITE}/people/", today, "daily", "0.7"]
 urls += PEOPLE.map { |q| ["#{SITE}/people/#{q[:slug]}.html", q[:upd], "daily", "0.6"] }
 urls << ["#{SITE}/news-tracker.html", today, "hourly", "0.7"]
@@ -345,6 +348,7 @@ urls << ["#{SITE}/gnu.html", "2026-12-09", "daily", "0.6"]
 urls << ["#{SITE}/us-sa-relations.html", "2026-12-09", "daily", "0.6"]
 urls << ["#{SITE}/mbalula-v-dlamini-zuma.html", "2026-12-09", "daily", "0.6"]
 urls << ["#{SITE}/judge-motha.html", "2026-12-09", "daily", "0.6"]
+urls << ["#{SITE}/concourt-consent.html", "2026-12-15", "daily", "0.7"]
 urls << ["#{SITE}/concourt-asylum.html", "2026-12-10", "daily", "0.6"]
 urls << ["#{SITE}/uct-gaza.html", "2026-12-10", "daily", "0.6"]
 urls << ["#{SITE}/anti-illegal-immigration.html", "2026-12-10", "daily", "0.6"]
@@ -358,12 +362,13 @@ urls << ["#{SITE}/presidential-brief.html", "2026-11-27", "monthly", "0.6"]
 urls << ["#{SITE}/build-your-coalition.html", "2026-11-27", "weekly", "0.7"]
 urls << ["#{SITE}/editorial-standards.html", "2026-11-27", "monthly", "0.3"]
 urls << ["#{SITE}/privacy.html", "2026-11-25", "yearly", "0.3"]
+urls << ["#{SITE}/terms.html", "2026-12-15", "yearly", "0.3"]
 File.write(File.join(ROOT, "sitemap.xml"), %(<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n#{urls.map { |u, d, f, p| "  <url><loc>#{u}</loc><lastmod>#{d}</lastmod><changefreq>#{f}</changefreq><priority>#{p}</priority></url>" }.join("\n")}\n</urlset>\n))
 
 # ---------- llms.txt ----------
 llms = +"# PREAMBLE\n\n> South Africa’s global and local data. Live results of the 4 November 2026 local government elections, a ward-by-ward map, the mayors of the eight metros, and a Coalitions Tracker that groups reporting on the coalition talks into stories with summaries and links to every original article. Updated #{day(ed["date"])}, #{ed["time"]} SAST.\n\n"
 llms << "Data: Independent Electoral Commission (IEC). Summaries are written by Preamble with AI from published reporting; the journalists and politicians quoted do not write for Preamble.\n\n"
-llms << "## Main pages\n\n- [2026 election results](#{SITE}/): national vote, ward map and who won each metro\n- [Coalitions Tracker](#{SITE}/coalitions.html): every story on the coalition talks, in South Africa and abroad\n- [Build your coalition](#{SITE}/build-your-coalition.html): pick a metro, add parties until they hold a majority, and see who would become mayor\n- [Polling](#{SITE}/polling.html): every published poll for the 2026 local elections, the polls over time, and how the final polls compared with the result\n- [Mayors Tracker](#{SITE}/mayors-tracker.html): what South African outlets report about the mayors of the eight metros elected after the 2026 local elections, one story per metro with links to every original report\n- [Presidency Tracker](#{SITE}/presidency.html): what South African and international outlets report about President Cyril Ramaphosa, Deputy President Paul Mashatile and the Minister in the Presidency, Khumbudzo Ntshavheni, grouped into stories with links to every original report\n- [Mayors](#{SITE}/mayors.html): who leads each metro, and who is tipped where talks continue\n- [Ward map](#{SITE}/map.html): results for every ward, searchable by address\n- [News Tracker (beta)](#{SITE}/news-tracker.html): an animated map of how the coalition stories spread across outlets and voices, day by day\n- [SAFFA (beta)](#{SITE}/saffa.html): a globe of where South Africans live abroad and of South Africa's embassies, high commissions and consulates\n- [Business Science: JSE Top 40](#{SITE}/business-science.html): results dates, the latest company news and investor-relations links for the 40 biggest companies on the JSE\n- [Presidential Brief: Heads of State of South Africa](#{SITE}/presidential-brief.html): every monarch, Governor-General, State President and President since 1910, with portraits\n- [Editorial standards](#{SITE}/editorial-standards.html): how Preamble reports, corrects mistakes and uses automation\n\n"
+llms << "## Main pages\n\n- [Home](#{SITE}/): live trackers on South Africa’s biggest stories, with the key players and the journalists covering them\n- [2026 election results](#{SITE}/elections.html): national vote, ward map and who won each metro\n- [Coalitions Tracker](#{SITE}/coalitions.html): every story on the coalition talks, in South Africa and abroad\n- [Build your coalition](#{SITE}/build-your-coalition.html): pick a metro, add parties until they hold a majority, and see who would become mayor\n- [Polling](#{SITE}/polling.html): every published poll for the 2026 local elections, the polls over time, and how the final polls compared with the result\n- [Mayors Tracker](#{SITE}/mayors-tracker.html): what South African outlets report about the mayors of the eight metros elected after the 2026 local elections, one story per metro with links to every original report\n- [Presidency Tracker](#{SITE}/presidency.html): what South African and international outlets report about President Cyril Ramaphosa, Deputy President Paul Mashatile and the Minister in the Presidency, Khumbudzo Ntshavheni, grouped into stories with links to every original report\n- [Mayors](#{SITE}/mayors.html): who leads each metro, and who is tipped where talks continue\n- [Ward map](#{SITE}/map.html): results for every ward, searchable by address\n- [News Tracker (beta)](#{SITE}/news-tracker.html): an animated map of how the coalition stories spread across outlets and voices, day by day\n- [SAFFA (beta)](#{SITE}/saffa.html): a globe of where South Africans live abroad and of South Africa's embassies, high commissions and consulates\n- [Business Science: JSE Top 40](#{SITE}/business-science.html): results dates, the latest company news and investor-relations links for the 40 biggest companies on the JSE\n- [Presidential Brief: Heads of State of South Africa](#{SITE}/presidential-brief.html): every monarch, Governor-General, State President and President since 1910, with portraits\n- [Editorial standards](#{SITE}/editorial-standards.html): how Preamble reports, corrects mistakes and uses automation\n\n"
 llms << "## Coalition stories (newest first)\n\n"
 STORIES.each { |s| llms << "- [#{s[:h]}](#{SITE}/coalitions/#{s[:id]}.html) (#{s[:scope]}, updated #{day(s[:upd])}): #{s[:dek]}\n" }
 llms << "\n## People (profiles: who they are, what they said, every piece tracked)\n\n"

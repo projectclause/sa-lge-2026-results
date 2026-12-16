@@ -1147,9 +1147,51 @@
       "group": "voice",
       "org": "5FM",
       "beat": "analysis"
+    },
+    "ndlozi": {
+      "n": "Mbuyiseni Ndlozi",
+      "o": "Thabo Mbeki Foundation",
+      "img": "assets/journalists/mbuyiseni-ndlozi.jpg",
+      "role": "Senior fellow, Thabo Mbeki Foundation; former EFF MP",
+      "group": "voice",
+      "org": "Thabo Mbeki Foundation",
+      "beat": "analysis"
     }
   },
   "items": [
+    {
+      "j": "ndlozi",
+      "d": "2026-12-10",
+      "kind": "Interview",
+      "place": "Johannesburg",
+      "h": "“More political parties than tribal chiefs in 1912”: Ndlozi on a crowded political field",
+      "s": "On Kaya Breakfast, Ndlozi said he has made peace with leaving the EFF and will not return to party politics, joking that “the only number more than politicians right now is DJs” and adding: “Nobody wants to serve.”",
+      "src": "Kaya 959",
+      "url": "https://www.kaya959.co.za/lineup/kaya-breakfast/watch-podcast-dr-mbuyiseni-ndlozi-joins-dj-fresh-and-thato-on-kaya-959-to-launch-public-school-alumni-league/",
+      "id": "c-ndlozi-1210"
+    },
+    {
+      "j": "ndlozi",
+      "d": "2026-11-14",
+      "kind": "Interview",
+      "place": "Johannesburg",
+      "h": "Ndlozi presses Frans Cronje on the GNU and ANC–DA cooperation",
+      "s": "Interviewing Cronje for the Thabo Mbeki Foundation, Ndlozi challenged him on backing ANC–DA cooperation while criticising the GNU built on it, and argued that decisive leadership need not come at the expense of the 1994 constitutional settlement.",
+      "src": "The Common Sense",
+      "url": "https://www.thecommonsense.co.za/politics/frans-cronje-thabo-mbeki-foundation-future-south-africa",
+      "id": "c-ndlozi-1114"
+    },
+    {
+      "j": "ndlozi",
+      "d": "2026-11-06",
+      "kind": "Interview",
+      "place": "Johannesburg",
+      "h": "Why Ndlozi didn’t vote: nearly 600 parties, and coalitions that “cannot work together”",
+      "s": "On SABC1’s Daily Thetha, Ndlozi said he abstained because black voters are being divided among nearly 600 parties, and that coalition governments are making South Africa worse “because they cannot work together… Everyone wants to be a leader; nobody wants to serve.”",
+      "src": "TimesLIVE",
+      "url": "https://www.timeslive.co.za/politics/elections-2026/2026-11-06-ex-mp-ndlozi-explains-why-he-didnt-vote-in-local-government-elections/",
+      "id": "c-ndlozi-1106"
+    },
     {
       "j": "tbaloyi",
       "d": "2026-11-26",
@@ -5575,6 +5617,7 @@
         ]
       ],
       "items": [
+        "c-ndlozi-1106",
         "c-tbaloyi-1126",
         "s-idea",
         "a-gnu2",
@@ -6262,6 +6305,7 @@
         ]
       ],
       "items": [
+        "c-ndlozi-1114",
         "a-4scen",
         "a-gnu2",
         "a-bloodbath",

@@ -7,12 +7,12 @@
   const SPORTS_SOON = true; // the sports page is "Coming soon": leave its stories out of search until it opens
   const DARK = !!(me && me.dataset.theme === "dark"); // pages with their own dark design (Business Science) get the navy glass
   const SECTIONS = [
-    { k: "news", name: "News", url: "beta.html" },
+    { k: "news", name: "News", url: "index.html" },
     { k: "biz", name: "Business", url: "business-science.html" },
     { k: "sport", name: "Sports", url: "samples/sports.html" },
   ];
   const DATA_PAGES = [
-    { h: "2026 LGE Results", s: "Every ward and metro", url: "index.html?full=1", w: "results election lge 2026 wards metros seats anc da eff mk" },
+    { h: "2026 LGE Results", s: "Every ward and metro", url: "elections.html", w: "results election lge 2026 wards metros seats anc da eff mk" },
     { h: "Build Your Coalition", s: "Pick parties and see who can govern", url: "build-your-coalition.html", w: "coalition build govern parties seats" },
     { h: "Detailed Map", s: "Results ward by ward", url: "map.html", w: "map wards results" },
     { h: "Polling", s: "The latest polls, tracked", url: "polling.html", w: "polls polling survey" },
@@ -32,6 +32,8 @@
   .gb-gl a{position:relative;z-index:1;flex:1;display:grid;place-items:center;font:600 13px "DM Sans",sans-serif;color:#2b2b2b;text-decoration:none;white-space:nowrap;border-radius:999px;transition:color .25s}
   
   .gb-gl a[aria-current="page"]{color:#fff}
+  .gb-beta{display:none;position:absolute;top:1px;right:3px;padding:2px 5px;border-radius:999px;background:#f2c94c;color:#0c1724;font:800 8px/1 "DM Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;font-style:normal;pointer-events:none}
+  @media (max-width:720px){.gb-beta{display:block}}
   .gb-gl a:focus-visible{outline:2px solid #2f5fd0;outline-offset:-2px}
   .gb-th{position:absolute;top:4px;bottom:4px;border-radius:999px;background:#121212;box-shadow:0 4px 12px rgba(0,0,0,.25);transition:left .38s cubic-bezier(.2,.8,.2,1),width .38s cubic-bezier(.2,.8,.2,1)}
   .gb-s{position:relative;height:52px;width:52px;flex:none;border-radius:999px;display:flex;align-items:center;gap:10px;padding:0 15px;overflow:hidden;cursor:pointer;margin-left:auto;transition:width .4s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
@@ -74,13 +76,27 @@
   :is(html.dark,.gb-dk) .gb-ch button{color:#d6dde6;border-color:rgba(255,255,255,.18)}
   :is(html.dark,.gb-dk) .gb-ch button[aria-pressed="true"]{background:#e8edf3;color:#0c1724;border-color:#e8edf3}
   :is(html.dark,.gb-dk) .gb-r a.gb-row:hover,:is(html.dark,.gb-dk) .gb-r a.gb-row.sel{background:rgba(255,255,255,.07)}
+  /* animated gradient orb on the closed search button (CSS only) */
+  .gb:not(.open) .gb-s>svg{opacity:0}
+  .gb-orb{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;pointer-events:none;transition:opacity .2s}
+  .gb.open .gb-orb{opacity:0}
+  .gb-orb i{position:absolute;inset:0;border-radius:50%;background:linear-gradient(160deg,#7b9cf0 0%,#8fd3f3 50%,#f1f4a6 100%);box-shadow:inset 0 2px 4px rgba(255,255,255,.35),0 3px 10px rgba(123,156,240,.3);animation:orbB 3.3s ease-in-out infinite}
+  .gb-orb i:nth-child(2){opacity:.6;mix-blend-mode:normal;background:linear-gradient(210deg,#a9bff6,#bfe6f8 50%,transparent 85%);animation:orbW 3.3s ease-in-out infinite}
+  .gb-orb i:nth-child(3){inset:3px;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.55),rgba(255,255,255,0) 45%);box-shadow:none;animation:orbS 6.6s linear infinite}
+  @keyframes orbB{0%{transform:scale(.1,.02)}12%{transform:scale(.8,.55) rotate(-8deg)}24%{transform:scale(1.02,.9) rotate(6deg)}38%,70%{transform:scale(1)}85%{transform:scale(.82)}100%{transform:scale(.1,.02)}}
+  @keyframes orbW{0%,100%{transform:scale(.1,.02)}15%{transform:translate(3px,-1px) scale(.9,.6) rotate(25deg)}30%{transform:translate(-2px,1px) scale(1.05,.92) rotate(-20deg)}45%,70%{transform:scale(1) rotate(0)}85%{transform:scale(.8)}}
+  @keyframes orbS{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){.gb-orb i{animation:none}}
+  .gb:not(.open) .gb-s.gb-glass{background:none;box-shadow:none;border-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+  .gb:not(.open) .gb-orb{width:46px;height:46px;margin:-23px 0 0 -23px}
+  .gb:not(.open) .gb-orb i:first-child{box-shadow:inset 0 2px 5px rgba(255,255,255,.4),0 6px 18px rgba(143,211,243,.45)}
   `;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
 
   const bar = document.createElement("div");
   bar.className = "gb";
-  bar.innerHTML = `<nav class="gb-gl gb-glass" aria-label="Preamble sections"><span class="gb-th" aria-hidden="true"></span>${SECTIONS.map((s) => `<a href="${s.url}" data-k="${s.k}"${s.k === ACTIVE ? ' aria-current="page"' : ""}>${s.name}</a>`).join("")}</nav>
-    <div class="gb-s gb-glass" role="search">${SV}<input class="gb-in" type="search" placeholder="Search news, business, sports" aria-label="Search news, business and sports" tabindex="-1" autocomplete="off"><button type="button" class="gb-x" aria-label="Close search">×</button></div>`;
+  bar.innerHTML = `<nav class="gb-gl gb-glass" aria-label="Preamble sections"><span class="gb-th" aria-hidden="true"></span>${SECTIONS.map((s) => `<a href="${s.url}" data-k="${s.k}"${s.k === ACTIVE ? ' aria-current="page"' : ""}>${s.name}${s.k === "biz" ? '<i class="gb-beta" aria-label="(beta)">Beta</i>' : ""}</a>`).join("")}</nav>
+    <div class="gb-s gb-glass" role="search"><span class="gb-orb" aria-hidden="true"><i></i><i></i><i></i></span>${SV}<input class="gb-in" type="search" placeholder="Search news, business, sports" aria-label="Search news, business and sports" tabindex="-1" autocomplete="off"><button type="button" class="gb-x" aria-label="Close search">×</button></div>`;
   const res = document.createElement("div");
   res.className = "gb-r gb-glass";
   res.setAttribute("role", "listbox");

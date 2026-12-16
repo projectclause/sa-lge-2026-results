@@ -13,7 +13,7 @@
   const LOGO = { ANC: "anc", DA: "da", MK: "mk", EFF: "eff", ASA: "asa", IFP: "ifp", FFP: "ffp", SACP: "sacp", PA: "pa", UDM: "udm", ATM: "atm" };
   const PNAME = { ASA: "ActionSA", FFP: "VF Plus" };
   const onHome = !!document.querySelector(".rs-grid");
-  const go = (fn, arg) => { if (onHome && window.RS) window.RS[fn](arg); else location.href = "index.html" + (arg ? "#" + arg : ""); };
+  const go = (fn, arg) => { if (onHome && window.RS) window.RS[fn](arg); else location.href = "elections.html" + (arg ? "#" + arg : ""); };
   const CHECK = '<i class="tk-ck" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="#121212" stroke-width="2.4" stroke-linecap="square"/></svg></i>';
   const CHEV = '<svg class="tk-ch" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
 

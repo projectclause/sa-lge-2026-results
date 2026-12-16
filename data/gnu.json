@@ -1,6 +1,6 @@
 {
  "note": "GNU: reporting on South Africa’s Government of National Unity. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "page": {
   "key": "gnu",
   "title": "Government of National Unity",
@@ -311,6 +311,18 @@
   }
  ],
  "reports": [
+  {
+   "id": "g58",
+   "d": "2026-12-15",
+   "t": "2026-12-15T07:13:15Z",
+   "scope": "South Africa",
+   "src": "Business Day",
+   "logo": "businessday",
+   "h": "ANC 2027 conference may reshape GNU",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVEJYa0xYMUk5c1NFZXl5aFlLaWFKdmJnSlE5QXFZMWpMbE5iNUZ5MXpVWkFDRS0zaVVLV2dGcEZsUGFOQ1hVQ1pycDBQZjdYTUtwSFFYMnBoOEh5REd0czUtLXZJbDNWRUlSM1pncVBNTVNFREZqMUl3Z1dNMjZlYzcxcngwZmtZM0ljUmlNaw?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "g57",
    "d": "2026-12-09",
@@ -915,6 +927,19 @@
   }
  ],
  "stories": [
+  {
+   "id": "anc-2027",
+   "cat": "ANC",
+   "h": "ANC’s 2027 conference may reshape the GNU",
+   "dek": "The ANC’s 2027 national conference may reshape the Government of National Unity, Business Day reports.",
+   "brief": [
+    "Business Day reports that the ANC’s 2027 conference may reshape the GNU."
+   ],
+   "auto": true,
+   "r": [
+    "g58"
+   ]
+  },
   {
    "id": "latest",
    "cat": "Latest",
