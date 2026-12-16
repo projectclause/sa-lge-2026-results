@@ -114,18 +114,6 @@
    "position": "Forward"
   },
   {
-   "name": "Siyabonga Msomi",
-   "club": "Durban City",
-   "no": 27,
-   "position": "Defender"
-  },
-  {
-   "name": "Bongani Mthembu",
-   "club": "Durban City",
-   "no": 3,
-   "position": "Midfielder"
-  },
-  {
    "name": "Mxolisi Bhengu",
    "club": "Durban City",
    "no": 25,
@@ -1007,6 +995,7 @@
   "players": [
    "Aden Dreyer",
    "Alou Doumbia",
+   "Bongani Mthembu",
    "Ethan Brooks",
    "Fezile Gcaba",
    "Fredrick Asare",
@@ -1020,6 +1009,7 @@
    "Salim Magoola",
    "Saziso Magawana",
    "Seth Green",
+   "Siyabonga Msomi",
    "Trevor Mokwena",
    "Tylo Sanger"
   ]
@@ -1092,6 +1082,8 @@
   "Neo Mokoena": "Owner-supplied portrait (16 Dec), background removed.",
   "Siphelele Zulu": "Owner-supplied portrait (16 Dec), background removed.",
   "Zouzou Landry": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
-  "Kabelo Mofokeng": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found."
+  "Kabelo Mofokeng": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Siyabonga Msomi": "Owner-supplied photo (16 Dec), national-team kit, background removed.",
+  "Bongani Mthembu": "Owner-supplied portrait (16 Dec), background removed."
  }
 }
