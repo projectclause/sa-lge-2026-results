@@ -290,6 +290,7 @@
     .hm-sec { padding: 22px 0 8px; border-top: 1px solid var(--sp-line); } .hm-sec:first-child { border-top: 0; }
     .hm-pill { display: inline-flex; align-items: center; gap: 9px; padding: 7px 16px 7px 10px; border: 1.5px solid #9a9a9a; border-radius: 999px; font: 700 15px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; color: #333; text-decoration: none; background: #fff; }
     .hm-pill img { height: 18px; width: auto; }
+    .hm-sec .hm-pill { margin-bottom: 16px; }
     .hm-h { font: 800 30px/1.1 var(--font); letter-spacing: -.01em; margin: 16px 0 16px; color: var(--sp-ink); }
     .hm-more { display: inline-block; margin: 6px 0 6px; font: 600 15.5px/1.3 var(--font); color: var(--sp-ink); text-decoration: underline; text-underline-offset: 3px; }
     @media (max-width: 760px) { .hm-sec { padding: 22px 16px 8px; } .hm-h { font-size: 26px; } .hm-sec .nw-grid { margin-left: -16px; margin-right: -16px; } }
@@ -1058,7 +1059,7 @@
   // Planned: Betway Premiership → "Premiership", Carling Knockout → "Carling KO", Nedbank Cup → "Nedbank Cup".
   const COMPS = [{ id: "mtn8", name: "MTN 8", short: "MTN 8", logo: "assets/sports/mtn8.png", href: "samples/sports.html#/mtn8", news: () => NEWS }];
   const homeNewsH = () => COMPS.map((c) => { const list = c.news(); return ROUND_ORDER.map((r) => { const ts = list.filter((t) => roundOf(t) === r && t.written_by !== "rules"); if (!ts.length) return "";
-    return `<section class="hm-sec"><a class="hm-pill" href="${c.href}" aria-label="${esc(c.name)}"><img src="${esc(c.logo)}" alt="">${esc(c.short || c.name)}</a><h2 class="hm-h">${esc(c.name)} ${esc(r)}</h2>
+    return `<section class="hm-sec"><a class="hm-pill" href="${c.href}" aria-label="${esc(c.name)}"><img src="${esc(c.logo)}" alt="">${esc(c.short || c.name)}</a><h2 class="sp-h1">${esc(c.name)} ${esc(r)}</h2>
       <div class="nw-grid">${ts.slice(0, 3).map((t) => topicH(t, NEWS.indexOf(t))).join("")}</div>
       <a class="hm-more" href="${c.href}">${ts.length > 3 ? `All ${ts.length} ${esc(c.name)} ${esc(r.toLowerCase())} stories` : `More from the ${esc(c.name)}`} ›</a></section>`; }).join(""); }).join("");
   document.addEventListener("click", (e) => {
