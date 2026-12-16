@@ -4,7 +4,7 @@
 (() => {
   const me = document.currentScript;
   const ACTIVE = (me && me.dataset.section) || "news";
-  const SPORTS_SOON = true; // the sports page is "Coming soon": leave its stories out of search until it opens
+  const SPORTS_SOON = false; // Sports is open (beta): its stories are searchable and the Sports filter shows
   const DARK = !!(me && me.dataset.theme === "dark"); // pages with their own dark design (Business Science) get the navy glass
   const SECTIONS = [
     { k: "news", name: "News", url: "index.html" },
