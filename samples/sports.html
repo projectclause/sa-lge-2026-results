@@ -212,9 +212,17 @@
       .sp-mnext .sp-gm { width: 210px; }
       .sp-mstrip { gap: 2px; padding: 8px 0; scroll-padding: 0 8px; }
       .sp-mstrip .sp-gm { width: 168px; border-radius: 4px; }
-      .sp-mstrip .sp-gm.sc { width: 196px; }
       .sp-mstrip .sp-day { width: 64px; font-size: 12px; text-align: center; padding: 0 4px; border-radius: 4px; }
       .sp-mstrip > :first-child { margin-left: 8px; }
+      /* phone: three match cards fill the screen, like a league scores bar */
+      .sp-mstrip .sp-gm.sc { width: max(122px, calc((100vw - 40px) / 3)); column-gap: 4px; padding: 9px 7px; }
+      .sp-mstrip .sp-gm.sc .rs { gap: 4px; }
+      .sp-mstrip .sp-gm.sc .r { height: 24px; gap: 5px; font-size: 13px; }
+      .sp-mstrip .sp-gm.sc .r .bdg, .sp-mstrip .sp-gm.sc .r img { width: 19px; height: 19px; }
+      .sp-mstrip .sp-gm.sc .r .c { width: 30px; }
+      .sp-mstrip .sp-gm.sc .r .s { min-width: 8px; }
+      .sp-mstrip .sp-gm.sc .w { font-size: 11px; gap: 4px; }
+      .sp-mstrip .sp-day { width: 20px; padding: 0; font-size: 10px; writing-mode: vertical-rl; transform: rotate(180deg); letter-spacing: .04em; }
       .sp-mstrip > :last-child { margin-right: 8px; }
       .sp-match { display: grid; grid-template-columns: 1fr auto; margin: 0 16px; padding: 14px 0; border-bottom: 1px solid var(--sp-line); }
       .sp-match .lbl { grid-column: 1 / -1; font: 400 14px/1 var(--font); color: var(--sp-ink2); margin-bottom: 10px; }
