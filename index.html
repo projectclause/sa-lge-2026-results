@@ -613,6 +613,9 @@
 
     html.dark { --red:#8cc4e4; }
     html.dark .ring { background:conic-gradient(#8fa6ba var(--p), #2a3d50 0) !important; }
+    /* coverage rings: one blue-sky-yellow gradient, turned a different way for each person (--ga, fixed per name) */
+    html:not(.dark) .ring[style*="--ga"]:not(.former) { background: conic-gradient(transparent var(--p), #e4e4e4 0), linear-gradient(var(--ga), #1d4ed8, #22a7e0 50%, #e9ec4a); }
+    html.dark .ring[style*="--ga"]:not(.former) { background: conic-gradient(transparent var(--p), #2a3d50 0), linear-gradient(var(--ga), #1d4ed8, #22a7e0 50%, #e9ec4a) !important; }
     html.dark .c-head .when-t.fresh { color:#aab4c2 !important; }
     html.dark .card .live { color:#ff7b7f; }
     html.dark :is(.sc-ndz .sc-c, .sc-motha .sc-c, .vw a .vw-ph) { background:#2a3a4c !important; }
@@ -723,7 +726,7 @@
     const CNAME = { us: "United States", za: "South Africa", il: "Israel" };
     const mark = (p, k) => { if (k !== "us-sa") return plog(p); const c = CTRY[p.n]; return c ? `<img loading="lazy" decoding="async" class="plogo flag" src="assets/flags/${c}.png" alt="${CNAME[c]}" title="${CNAME[c]}">` : ""; };
     const plog = (p) => { const pt = p.party || PARTY[p.n]; return pt && PFILE[pt] ? `<img loading="lazy" decoding="async" class="plogo" src="assets/logos-sm/${PFILE[pt]}.png" alt="${esc(pt)}" title="${esc(pt)}">` : ""; };
-    const ring = (p, max, cls = "", count) => `<span class="ring${p.former ? " former" : ""} ${cls}" style="--p:${Math.round(p.rs.length / max * 100)}%">${p.img ? `<img loading="lazy" decoding="async" src="${esc(thumb(p.img))}" alt="">` : `<i>${ini(p.n)}</i>`}${count ? `<span class="n"${p.former ? ' style="background:#8a8a8a"' : ""}>${p.rs.length}</span>` : ""}</span>`;
+    const ring = (p, max, cls = "", count) => `<span class="ring${p.former ? " former" : ""} ${cls}" style="--p:${Math.round(p.rs.length / max * 100)}%;--ga:${[...String(p.n || "")].reduce((h, c) => (h * 131 + c.charCodeAt(0)) >>> 0, 7) % 360}deg">${p.img ? `<img loading="lazy" decoding="async" src="${esc(thumb(p.img))}" alt="">` : `<i>${ini(p.n)}</i>`}${count ? `<span class="n"${p.former ? ' style="background:#8a8a8a"' : ""}>${p.rs.length}</span>` : ""}</span>`;
     const creamImg = (u) => "assets/journalists-cream/" + String(u).split("/").pop().replace(/\.[a-z]+$/i, "") + ".jpg";
     // journalists on a cream tile: cream-background copies (assets/journalists-cream) where the person stays black and white
     // and only the backdrop is cream; if a copy is missing, the black-and-white photo is blended onto the cream instead
