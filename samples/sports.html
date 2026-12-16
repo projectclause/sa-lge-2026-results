@@ -161,7 +161,7 @@
     .sp-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
 
     /* mobile chrome (hidden on desktop) */
-    .sp-mhead, .sp-tabbar, .sp-mnext { display: none; }
+    .sp-mhead, .sp-tabbar, .sp-mnext, .sp-circs { display: none; }
     @media (max-width: 760px) {
       .sp-top, .sp-sub, .sp-strip-w, .sp-thead, .sp-lhead { display: none; }
       .sp-main { padding: 0 0 130px; }
@@ -214,6 +214,15 @@
       .sp-mstrip .sp-gm { width: 168px; border-radius: 4px; }
       .sp-mstrip .sp-day { width: 64px; font-size: 12px; text-align: center; padding: 0 4px; border-radius: 4px; }
       .sp-mstrip > :first-child { margin-left: 8px; }
+      /* phone: shortcut circles (MTN 8 and the eight clubs) above the scores, like a sports app home */
+      .sp-circs { display: flex; gap: 14px; overflow-x: auto; scrollbar-width: none; padding: 14px 16px 12px; background: #fff; }
+      .sp-circs::-webkit-scrollbar { display: none; }
+      .sp-circs a { flex: none; display: grid; justify-items: center; gap: 7px; width: 62px; color: var(--sp-ink); text-decoration: none; }
+      .sp-circs .ci { width: 62px; height: 62px; border-radius: 50%; display: grid; place-items: center; overflow: hidden; }
+      .sp-circs .ci img { width: 38px; height: 38px; object-fit: contain; }
+      .sp-circs a:first-child .ci img { width: 50px; height: auto; }
+      .sp-circs .ci .bdg { width: 40px; height: 40px; box-shadow: none; }
+      .sp-circs b { font: 500 13px/1 var(--font); letter-spacing: .02em; }
       /* phone: three match cards fill the screen, like a league scores bar */
       .sp-mstrip .sp-gm.sc { width: max(122px, calc((100vw - 40px) / 3)); column-gap: 4px; padding: 9px 7px; }
       .sp-mstrip .sp-gm.sc .rs { gap: 4px; }
@@ -1011,7 +1020,7 @@
       if (page === "bracket") { html = `<h1 class="sp-h1">MTN 8 bracket</h1>${bracketH(null)}${recordH(null)}`; cur = "bracket"; }
       else if (page === "fixtures") { html = fixturesV(a); cur = "fixtures"; }
       else if (page === "teams") { html = teamsV(); cur = "teams"; }
-      else { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
+      else { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><nav class="sp-circs" aria-label="MTN 8 and its clubs"><a href="samples/sports.html#/" aria-current="page"><span class="ci" style="background:#f2f2f2"><img src="assets/sports/mtn8.png" alt=""></span><b>MTN 8</b></a>${TEAMS.map((t) => `<a href="samples/sports.html#/team/${t.id}"><span class="ci" style="background:${t.c1}">${bdg(t.id, "b40")}</span><b>${t.id}</b></a>`).join("")}</nav><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
       mh = lgHead(cur === "home" ? "" : cur); dn = top(cur);
     }
     view.innerHTML = html; mhead.innerHTML = mh; document.getElementById("dnav").innerHTML = dn;
