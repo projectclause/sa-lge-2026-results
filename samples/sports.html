@@ -1293,8 +1293,13 @@
   // ---------------- router ----------------
   const TTABS = [["", "Home"], ["results", "Schedule"], ["table", "Table"], ["bracket", "Bracket"], ["stats", "Stats"], ["squad", "Squad"]];
   let renders = 0;
+  // Back returns you to where you were: same Team/Player toggle and the same scroll position
+  const SCROLL = {}, SEG = {}; let shownHash = null, forwardNav = false;
+  document.addEventListener("click", (e) => { const l = e.target.closest && e.target.closest('a[href*="#/"]'); if (l && !l.hasAttribute("data-back")) forwardNav = true; }, true);
   const render = () => {
     try { if (renders++) sessionStorage.setItem("sp-inapp", "1"); } catch (e) {}
+    if (shownHash !== null) SCROLL[shownHash] = scrollY;
+    const goingBack = !forwardNav && renders > 1; forwardNav = false; shownHash = location.hash;
     newsRound = null; // each page opens on its latest round
     const [page, a, b, c] = (location.hash.replace(/^#\/?/, "") || "").split("/");
     let html = "", mh = "", dn = "", cur = "home";
@@ -1328,13 +1333,14 @@
     const ms = document.getElementById("mstrip"); if (ms) ms.scrollLeft = ms.scrollWidth; // open on the latest match, like the desktop strip
     document.querySelectorAll("#tabbar a").forEach((x) => x.toggleAttribute("aria-current", x.dataset.t === cur));
     sortable(view);
-    view.querySelectorAll("[data-seg]").forEach((x) => x.addEventListener("click", () => { view.querySelectorAll("[data-seg]").forEach((y) => y.setAttribute("aria-pressed", y === x)); view.querySelectorAll("[data-pane]").forEach((p) => (p.hidden = p.dataset.pane !== x.dataset.seg)); }));
+    view.querySelectorAll("[data-seg]").forEach((x) => x.addEventListener("click", () => { view.querySelectorAll("[data-seg]").forEach((y) => y.setAttribute("aria-pressed", y === x)); view.querySelectorAll("[data-pane]").forEach((p) => (p.hidden = p.dataset.pane !== x.dataset.seg)); SEG[location.hash] = x.dataset.seg; }));
+    if (goingBack && SEG[location.hash]) { const x = view.querySelector(`[data-seg="${SEG[location.hash]}"]`); if (x) x.click(); }
     view.querySelectorAll("[data-top]").forEach((x) => x.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" })));
     mhead.querySelectorAll("[data-back]").forEach((x) => x.addEventListener("click", (e) => { if (sessionStorage.getItem("sp-inapp") && history.length > 1) { e.preventDefault(); history.back(); } }));
     mhead.querySelectorAll("[data-share]").forEach((x) => x.addEventListener("click", () => { const u = location.href; if (navigator.share) navigator.share({ title: document.title, url: u }).catch(() => {}); else if (navigator.clipboard) navigator.clipboard.writeText(u); }));
     document.querySelectorAll(".sp-follow").forEach((x) => x.addEventListener("click", () => x.setAttribute("aria-pressed", x.getAttribute("aria-pressed") !== "true")));
     const cm = mhead.querySelector(".sp-mtabs [aria-current]"); if (cm) cm.scrollIntoView({ inline: "center", block: "nearest" });
-    window.scrollTo(0, 0);
+    window.scrollTo(0, goingBack && SCROLL[location.hash] ? SCROLL[location.hash] : 0);
   };
   strip(); addEventListener("hashchange", render); render();
 })();
