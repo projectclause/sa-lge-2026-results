@@ -23,7 +23,7 @@
     .sp-top { background: var(--sp-bar); color: #fff; }
     .sp-top-in { max-width: 1280px; margin: 0 auto; display: flex; align-items: center; gap: 22px; height: 60px; padding: 0 24px; }
     .sp-burger { width: 26px; height: 26px; display: grid; place-items: center; color: #fff; background: none; border: 0; padding: 0; cursor: pointer; }
-    .sp-brand { display: flex; align-items: center; gap: 12px; font: 800 22px/1 var(--serif); letter-spacing: .01em; white-space: nowrap; }
+    .sp-brand { display: flex; align-items: center; gap: 12px; font: 400 22px/1 var(--font); letter-spacing: .02em; white-space: nowrap; }
     .sp-brand small { font: 600 13px/1 var(--font); letter-spacing: .14em; text-transform: uppercase; color: #39ff14; }
     .sp-brand .sep { width: 1px; height: 26px; background: #555; }
     @media (min-width: 761px) and (max-width: 1100px) { .sp-brand:not(:has(.sep)) { flex-direction: column; align-items: flex-start; gap: 5px; font-size: 19px; } .sp-brand small { font-size: 10px; } }
@@ -285,6 +285,14 @@
     .sp-teams { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 26px; padding: 10px 0 20px; }
     .sp-teams a { display: flex; align-items: center; gap: 14px; padding: 12px 0; font: 500 18px/1.2 var(--font); }
     .sp-teams a:hover { text-decoration: underline; }
+    /* Sports home feed sections: competition pill, heading, top stories */
+    .hm-feed { padding: 8px 0 10px; }
+    .hm-sec { padding: 22px 0 8px; border-top: 1px solid var(--sp-line); } .hm-sec:first-child { border-top: 0; }
+    .hm-pill { display: inline-flex; align-items: center; gap: 9px; padding: 7px 16px 7px 10px; border: 1.5px solid #9a9a9a; border-radius: 999px; font: 700 15px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; color: #333; text-decoration: none; background: #fff; }
+    .hm-pill img { height: 18px; width: auto; }
+    .hm-h { font: 800 30px/1.1 var(--font); letter-spacing: -.01em; margin: 16px 0 16px; color: var(--sp-ink); }
+    .hm-more { display: inline-block; margin: 6px 0 6px; font: 600 15.5px/1.3 var(--font); color: var(--sp-ink); text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 760px) { .hm-sec { padding: 22px 16px 8px; } .hm-h { font-size: 26px; } .hm-sec .nw-grid { margin-left: -16px; margin-right: -16px; } }
     .sp-clist { width: 100%; border-collapse: collapse; margin: 10px 0 0; font: 400 16px/1.25 var(--font); }
     .sp-clist th { text-align: left; font: 500 13px/1 var(--font); letter-spacing: .04em; text-transform: uppercase; color: var(--sp-ink2); padding: 12px 10px; border-bottom: 1px solid var(--sp-line); }
     .sp-clist td { padding: 12px 10px; border-bottom: 1px solid var(--sp-line); vertical-align: middle; color: var(--sp-ink2); }
@@ -313,7 +321,7 @@
     @media (max-width: 760px) {
       /* Preamble Sports home: white header with the wordmark, no MTN 8 bar at the bottom */
       .sp-hh { display: flex; align-items: center; justify-content: space-between; padding: 18px 16px 10px; color: #111; }
-      .sp-hbrand { font: 500 22px/1 var(--font); color: #111; text-decoration: none; letter-spacing: .01em; } .sp-hbrand b { font-weight: 800; letter-spacing: .08em; }
+      .sp-hbrand { font: 400 22px/1 var(--font); color: #111; text-decoration: none; letter-spacing: .02em; }
       .sp-hico { color: #111; display: grid; place-items: center; width: 40px; height: 40px; }
       body.sp-shome .sp-tabbar { display: none !important; }
       body.sp-shome .sp-circs { border-top: 1px solid var(--sp-line); }
@@ -336,7 +344,7 @@
       .sp-mh-mid b { display: block; font: 800 22px/1.15 var(--serif); }
       .sp-mh-mid small { display: block; font: 400 14.5px/1.3 var(--font); opacity: .9; margin-top: 6px; }
       .sp-mh-brand { font: 600 11px/1.2 var(--font); letter-spacing: .12em; text-transform: uppercase; color: #39ff14; text-align: center; padding: 0 8px; }
-      .sp-mh-brand.sp-mh-pre { font: 500 15px/1.2 var(--font); letter-spacing: .02em; text-transform: none; color: #fff; } .sp-mh-pre b { font-weight: 800; letter-spacing: .1em; }
+      .sp-mh-brand.sp-mh-pre { font: 400 18px/1.2 var(--font); letter-spacing: .02em; text-transform: none; color: #fff; }
       .sp-mh-row .sp-mh-t { font: 800 20px/1.1 var(--serif); }
       .sp-mtabs { display: flex; gap: 0; overflow-x: auto; scrollbar-width: none; }
       .sp-mtabs::-webkit-scrollbar { display: none; }
@@ -553,7 +561,7 @@
   <!-- desktop chrome -->
   <header class="sp-top"><div class="sp-top-in">
     <button class="sp-burger" type="button" aria-label="Sections"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
-    <a class="sp-brand" href="samples/sports.html#/">PREAMBLE <small>Sports</small></a>
+    <a class="sp-brand" href="samples/sports.html#/">PREAMBLE</a>
     <span class="sp-brand"><span class="sep"></span></span>
     <a class="sp-lg" href="samples/sports.html#/mtn8"><img class="mtn8-img sm" src="assets/sports/mtn8.png" alt="">MTN 8</a>
     <nav class="sp-nav" id="dnav"></nav>
@@ -1050,6 +1058,15 @@
       ${more.length ? `<div class="nw-more"><h3>More ${cur.toLowerCase()} coverage</h3>${more.map((t) => { const r0 = t.reports.find((r) => !isPSL(r.url)); return `${r0 ? `<a class="nw-mrow" href="${esc(r0.url)}" target="_blank" rel="noopener">` : '<div class="nw-mrow">'}<b>${esc(t.h)}</b><small>${esc(t.outlets.slice(0, 3).join(" · "))}${t.outlets.length > 3 ? ` +${t.outlets.length - 3}` : ""} · ${esc(fmtN(t.date))}</small>${r0 ? "</a>" : "</div>"}`; }).join("")}</div>` : ""}
     </section>`;
   };
+  // Sports home feed: one section per competition and round (newest first), each with a competition pill
+  // and a heading, like a sports app home. Only MTN 8 for now; each new competition adds its own sections.
+  // pill = logo inside + a short name; long league names use an abbreviation (the heading keeps the full name).
+  // Planned: Betway Premiership → "Premiership", Carling Knockout → "Carling KO", Nedbank Cup → "Nedbank Cup".
+  const COMPS = [{ id: "mtn8", name: "MTN 8", short: "MTN 8", logo: "assets/sports/mtn8.png", href: "samples/sports.html#/mtn8", news: () => NEWS }];
+  const homeNewsH = () => COMPS.map((c) => { const list = c.news(); return ROUND_ORDER.map((r) => { const ts = list.filter((t) => roundOf(t) === r && t.written_by !== "rules"); if (!ts.length) return "";
+    return `<section class="hm-sec"><a class="hm-pill" href="${c.href}" aria-label="${esc(c.name)}"><img src="${esc(c.logo)}" alt="">${esc(c.short || c.name)}</a><h2 class="hm-h">${esc(c.name)} ${esc(r)}</h2>
+      <div class="nw-grid">${ts.slice(0, 3).map((t) => topicH(t, NEWS.indexOf(t))).join("")}</div>
+      <a class="hm-more" href="${c.href}">${ts.length > 3 ? `All ${ts.length} ${esc(c.name)} ${esc(r.toLowerCase())} stories` : `More from the ${esc(c.name)}`} ›</a></section>`; }).join(""); }).join("");
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".nw-rounds button"); if (!b) return;
     newsRound = b.dataset.round;
@@ -1071,13 +1088,14 @@
     slot.innerHTML = `<div class="nw-pc"><div class="nw-pc-h">${pring(p, p.reports)}<span><b>${esc(p.n)} ${pbdg(p)}</b><small>${esc(p.role)}${p.club ? `, ${esc(T[p.club].n)}` : ""} · ${p.reports} ${p.reports === 1 ? "report" : "reports"}</small></span></div>${rs.map(repA).join("")}</div>`;
   });
   // bracket: QF → SF (aggregate) → Final
-  const tie = (a, b, sa, sb, wid, note, me) => `<div class="bk-tie">${[[a, sa], [b, sb]].map(([id, s]) => `<a class="bk-t${id === wid ? " win" : ""}${id === me ? " me" : ""}" href="samples/sports.html#/team/${id}">${bdg(id, "b28")}<span>${esc(T[id].s)}</span><b>${s}</b></a>`).join("")}${note ? `<small>${esc(note)}</small>` : ""}</div>`;
+  // the winner always on top
+  const tie = (a, b, sa, sb, wid, note, me) => `<div class="bk-tie">${(wid === b ? [[b, sb], [a, sa]] : [[a, sa], [b, sb]]).map(([id, s]) => `<a class="bk-t${id === wid ? " win" : ""}${id === me ? " me" : ""}" href="samples/sports.html#/team/${id}">${bdg(id, "b28")}<span>${esc(T[id].s)}</span><b>${s}</b></a>`).join("")}${note ? `<small>${esc(note)}</small>` : ""}</div>`;
   const bracketH = (me) => {
     const q = M.filter((m) => m.round === "qf"), s = M.filter((m) => m.round === "sf");
-    const sfTie = (h, a) => { const l1 = s.find((m) => m.h === h && m.a === a), l2 = s.find((m) => m.h === a && m.a === h); const ah = l1.hs + l2.as, aa = l1.as + l2.hs; const w = [s1, s2].includes(h) ? h : a; return tie(h, a, ah, aa, w, `Agg. ${l1.hs}–${l1.as}, ${l2.as}–${l2.hs}${pensT(l2)}`, me); };
+    const sfTie = (h, a) => { const l1 = s.find((m) => m.h === h && m.a === a), l2 = s.find((m) => m.h === a && m.a === h); const ah = l1.hs + l2.as, aa = l1.as + l2.hs; const w = [s1, s2].includes(h) ? h : a; const legs = [l1, l2].sort((x, y) => x.d.localeCompare(y.d)).map((m) => m.h === w ? `${m.hs}–${m.as}` : `${m.as}–${m.hs}`); const wa = w === h ? ah : aa, la = w === h ? aa : ah; return tie(h, a, ah, aa, w, wa === la && l2.away ? `${T[w].s} through on away goals, ${wa}–${la} on aggregate (${legs.join(", ")})` : `${T[w].s} won ${wa}–${la} on aggregate (${legs.join(", ")})${pensT(l2)}`, me); };
     const sfPairs = [[qw[0], qw[1]], [qw[2], qw[3]]];
     return `<div class="bk">
-      <div class="bk-col"><h3>Quarter-finals</h3>${q.map((m) => tie(m.h, m.a, m.hs, m.as, winner2(m), `${fmtD(m.d)}${pensT(m)}`, me)).join("")}</div>
+      <div class="bk-col"><h3>Quarter-finals</h3>${sfPairs.flatMap(([x, y]) => ([s1, s2].includes(y) ? [y, x] : [x, y])).map((id) => q.find((m) => winner2(m) === id)).map((m) => tie(m.h, m.a, m.hs, m.as, winner2(m), `${fmtD(m.d)}${pensT(m)}`, me)).join("")}</div>
       <div class="bk-col"><h3>Semi-finals</h3>${sfPairs.map(([h, a]) => sfTie(h, a)).join("")}</div>
       <div class="bk-col"><h3>Final</h3>${tie(fin.h, fin.a, fin.hs, fin.as, champ, `${fmtD(fin.d)}${pensT(fin)}`, me)}<div class="bk-champ">${bdg(champ, "b36")}<span><small>Winners</small>${esc(T[champ].n)}</span></div></div>
     </div>`;
@@ -1357,7 +1375,7 @@
     let html = "", mh = "", dn = "", cur = "home";
     const lnav = [["teams", "Clubs"], ["fixtures", "Schedule"], ["bracket", "Bracket"]];
     const top = (sel) => lnav.map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("");
-    const lgHead = (sel) => `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/" aria-label="Back to Preamble Sports">‹</a><span class="sp-mh-brand sp-mh-pre"><b>PREAMBLE</b> Sports</span><button class="sp-circ" type="button" aria-label="More">•••</button></div><div class="sp-mh-mid">${LOGO}<b>MTN 8</b><small>2026 · Winners: ${esc(T[champ].n)}</small></div>
+    const lgHead = (sel) => `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/" aria-label="Back to Preamble Sports">‹</a><span class="sp-mh-brand sp-mh-pre">PREAMBLE</span><button class="sp-circ" type="button" aria-label="More">•••</button></div><div class="sp-mh-mid">${LOGO}<b>MTN 8</b><small>2026 · Winners: ${esc(T[champ].n)}</small></div>
       <nav class="sp-mtabs">${[["mtn8", "Home"], ["fixtures", "Schedule"], ["bracket", "Bracket"], ["teams", "Clubs"]].map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
     if (page === "team" && T[a]) {
       const t = T[a], tab = b || "";
@@ -1379,8 +1397,8 @@
       else if (page === "teams") { html = teamsV(); cur = "teams"; }
       else if (page === "mtn8") { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
       else { // Preamble Sports home: shortcuts, latest scores and stories. MTN 8 for now; other competitions join when our data feed has them.
-        html = `<h1 class="sp-h1">Preamble Sports</h1>${circsH()}<div class="sp-mnext sp-mstrip" id="mstrip" aria-label="Latest scores">${STRIP}</div>${newsH()}`; cur = "shome";
-        mh = `<div class="sp-mh-row sp-hh"><a class="sp-hbrand" href="samples/sports.html#/"><b>PREAMBLE</b> Sports</a><a class="sp-hico" href="index.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a></div>`;
+        html = `<h1 class="sp-h1">Preamble Sports</h1>${circsH()}<div class="sp-mnext sp-mstrip" id="mstrip" aria-label="Latest scores">${STRIP}</div><div class="hm-feed">${homeNewsH()}</div>`; cur = "shome";
+        mh = `<div class="sp-mh-row sp-hh"><a class="sp-hbrand" href="samples/sports.html#/">PREAMBLE</a><a class="sp-hico" href="index.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a></div>`;
         document.documentElement.style.setProperty("--mh", "#fff"); }
       if (page !== "match" && page !== "player" && cur !== "shome") mh = lgHead(cur === "home" ? "mtn8" : cur); dn = top(cur);
     }
