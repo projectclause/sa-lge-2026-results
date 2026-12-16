@@ -5,7 +5,7 @@
   <base href="../">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
-  <title>South African Sports Data · Preamble (preview)</title>
+  <title>Preamble | South African Sports Data</title>
   <script src="/js/speed.js?v=1"></script>
   <link rel="stylesheet" href="css/style.css?v=20261212hd">
   <link rel="preload" href="assets/fonts/DMSans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
@@ -307,8 +307,25 @@
     .sp-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
 
     /* mobile chrome (hidden on desktop) */
-    .sp-mhead, .sp-tabbar, .sp-mnext { display: none; }
+    .sp-mhead, .sp-tabbar, .sp-mnext, .sp-circs { display: none; }
+    .sp-toast { position: fixed; left: 50%; top: 18px; transform: translate(-50%, -20px); max-width: min(360px, calc(100vw - 32px)); background: #121212; color: #fff; padding: 12px 16px; border-radius: 10px; font: 500 14.5px/1.35 var(--font); z-index: 100; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; }
+    .sp-toast.on { opacity: 1; transform: translate(-50%, 0); }
     @media (max-width: 760px) {
+      /* Preamble Sports home: white header with the wordmark, no MTN 8 bar at the bottom */
+      .sp-hh { display: flex; align-items: center; justify-content: space-between; padding: 18px 16px 10px; color: #111; }
+      .sp-hbrand { font: 500 22px/1 var(--font); color: #111; text-decoration: none; letter-spacing: .01em; } .sp-hbrand b { font-weight: 800; letter-spacing: .08em; }
+      .sp-hico { color: #111; display: grid; place-items: center; width: 40px; height: 40px; }
+      body.sp-shome .sp-tabbar { display: none !important; }
+      body.sp-shome .sp-circs { border-top: 1px solid var(--sp-line); }
+      /* phone: shortcut circles like a sports app home: Edit, MTN 8, Pirates, Chiefs, then the other clubs in random order. About 7 fit across. */
+      .sp-circs { display: flex; gap: calc((100vw - 16px) / 7.25 * .27); overflow-x: auto; scrollbar-width: none; padding: 14px 16px 14px; background: #fff; border-bottom: 1px solid var(--sp-line); }
+      .sp-circs::-webkit-scrollbar { display: none; }
+      .sp-circs a, .sp-circs button { flex: none; display: grid; justify-items: center; gap: 7px; width: calc((100vw - 16px) / 7.25 * .73); color: var(--sp-ink); text-decoration: none; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; }
+      .sp-circs .ci { width: 100%; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; overflow: hidden; background: #efefef; }
+      .sp-circs .ci img { width: 72%; height: 72%; object-fit: contain; }
+      .sp-circs .ci .bdg { width: 66%; height: 66%; box-shadow: none; }
+      .sp-circs .ci svg { width: 52%; height: 52%; }
+      .sp-circs b { font: 500 12.5px/1 var(--font); letter-spacing: .02em; white-space: nowrap; }
       .sp-top, .sp-sub, .sp-strip-w, .sp-thead, .sp-lhead { display: none; }
       .sp-main { padding: 0 0 160px; }
       .sp-mhead { display: block; background: var(--mh, #262626); color: #fff; position: sticky; top: 0; z-index: 20; }
@@ -319,6 +336,7 @@
       .sp-mh-mid b { display: block; font: 800 22px/1.15 var(--serif); }
       .sp-mh-mid small { display: block; font: 400 14.5px/1.3 var(--font); opacity: .9; margin-top: 6px; }
       .sp-mh-brand { font: 600 11px/1.2 var(--font); letter-spacing: .12em; text-transform: uppercase; color: #39ff14; text-align: center; padding: 0 8px; }
+      .sp-mh-brand.sp-mh-pre { font: 500 15px/1.2 var(--font); letter-spacing: .02em; text-transform: none; color: #fff; } .sp-mh-pre b { font-weight: 800; letter-spacing: .1em; }
       .sp-mh-row .sp-mh-t { font: 800 20px/1.1 var(--serif); }
       .sp-mtabs { display: flex; gap: 0; overflow-x: auto; scrollbar-width: none; }
       .sp-mtabs::-webkit-scrollbar { display: none; }
@@ -535,9 +553,9 @@
   <!-- desktop chrome -->
   <header class="sp-top"><div class="sp-top-in">
     <button class="sp-burger" type="button" aria-label="Sections"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
-    <a class="sp-brand" href="samples/sports.html#/">PREAMBLE <small>South African Sports Data</small></a>
+    <a class="sp-brand" href="samples/sports.html#/">PREAMBLE <small>Sports</small></a>
     <span class="sp-brand"><span class="sep"></span></span>
-    <a class="sp-lg" href="samples/sports.html#/"><img class="mtn8-img sm" src="assets/sports/mtn8.png" alt="">MTN 8</a>
+    <a class="sp-lg" href="samples/sports.html#/mtn8"><img class="mtn8-img sm" src="assets/sports/mtn8.png" alt="">MTN 8</a>
     <nav class="sp-nav" id="dnav"></nav>
     <a class="sp-search" href="index.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a>
   </div></header>
@@ -551,7 +569,7 @@
   <script src="data/sports/mtn8-news.js"></script>
 
   <nav class="sp-tabbar" id="tabbar" aria-label="South African Sports Data">
-    <a href="samples/sports.html#/" data-t="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11 12 4l8 7v9H4z"/></svg>Home</a>
+    <a href="samples/sports.html#/mtn8" data-t="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11 12 4l8 7v9H4z"/></svg>Home</a>
     <a href="samples/sports.html#/fixtures" data-t="fixtures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="7" height="14" rx="1"/><path d="M14 9l3-3v13"/></svg>Schedule</a>
     <a href="samples/sports.html#/bracket" data-t="bracket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5h5v5H3M3 14h5v5H3M8 7.5h3v9H8M11 12h4M15 9h6v6h-6"/></svg>Bracket</a>
     <a href="samples/sports.html#/teams" data-t="teams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/></svg>Clubs</a>
@@ -1196,6 +1214,18 @@
     POL: { est: "2012", hq: "Polokwane" },
     SEK: { est: "2019", hq: "Burgersfort, Limpopo" },
   };
+  const EDIT_ICO = `<svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round"><path d="M3 7h11M3 17h5"/><circle cx="17.5" cy="7" r="3"/><circle cx="11.5" cy="17" r="3"/><path d="M15 17h6"/></svg>`;
+  const circsH = () => { const rest = TEAMS.map((t) => t.id).filter((id) => id !== "ORL" && id !== "KAI"); for (let i = rest.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [rest[i], rest[j]] = [rest[j], rest[i]]; }
+    return `<nav class="sp-circs" aria-label="Your shortcuts"><button type="button" data-edit-circs><span class="ci">${EDIT_ICO}</span><b>Edit</b></button><a href="samples/sports.html#/mtn8"><span class="ci"><img src="assets/sports/mtn8.png" alt=""></span><b>MTN 8</b></a>${["ORL", "KAI", ...rest].map((id) => `<a href="samples/sports.html#/team/${id}"><span class="ci" style="background:${T[id].c1}">${bdg(id, "b40")}</span><b>${id}</b></a>`).join("")}</nav>`; };
+  // Edit: choosing your own circles is for Preamble subscribers (free), using the site's sign-up box
+  document.addEventListener("click", async (e) => { const b = e.target.closest && e.target.closest("[data-edit-circs]"); if (!b) return;
+    const me = window.PRE ? PRE.me() : {};
+    if (me.email) { let t = document.querySelector(".sp-toast"); if (!t) { t = document.createElement("div"); t.className = "sp-toast"; t.setAttribute("role", "status"); document.body.appendChild(t); } t.textContent = "You’re subscribed. Picking your own clubs for this row is coming soon."; t.classList.add("on"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("on"), 3200); return; }
+    if (!window.PRE) return;
+    const v = await PRE.ask({ title: "Subscribe to pick your clubs", note: "Choose which clubs and competitions sit in this row. It’s for Preamble subscribers, and it’s free.", fields: [{ name: "email", label: "Email address", type: "email", auto: "email" }], button: "Subscribe" });
+    if (!v) return;
+    PRE.send({ email: v.email, page: location.pathname + "#edit-circles" }).catch(() => {}); PRE.remember({ email: v.email }); try { localStorage.setItem("pre-signed", "1"); } catch (err) {}
+  });
   const teamsV = () => `<h1 class="sp-h1">MTN 8 clubs</h1><table class="sp-clist"><thead><tr><th>Club</th><th>Est.</th><th>Home</th></tr></thead><tbody>${TEAMS.slice().sort((a, b) => a.n.localeCompare(b.n)).map((t) => { const i = CLUB_INFO[t.id] || {}; return `<tr><td><a href="samples/sports.html#/team/${t.id}">${bdg(t.id, "b36")}<span>${esc(t.n)}${i.note ? `<small>${esc(i.note)}</small>` : ""}</span></a></td><td>${esc(i.est || "–")}</td><td>${esc(i.hq || "–")}</td></tr>`; }).join("")}</tbody></table>
     <p class="sqr-src sqr-foot">Year founded and home base from each club’s Wikipedia page and its own website. Sekhukhune play home games at Peter Mokaba Stadium in Polokwane.</p>`;
 
@@ -1327,8 +1357,8 @@
     let html = "", mh = "", dn = "", cur = "home";
     const lnav = [["teams", "Clubs"], ["fixtures", "Schedule"], ["bracket", "Bracket"]];
     const top = (sel) => lnav.map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("");
-    const lgHead = (sel) => `<div class="sp-mh-row"><a class="sp-circ" href="index.html" aria-label="Back">‹</a><span class="sp-mh-brand">South African Sports Data</span><button class="sp-circ" type="button" aria-label="More">•••</button></div><div class="sp-mh-mid">${LOGO}<b>MTN 8</b><small>2026 · Winners: ${esc(T[champ].n)}</small></div>
-      <nav class="sp-mtabs">${[["", "Home"], ["fixtures", "Schedule"], ["bracket", "Bracket"], ["teams", "Clubs"]].map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
+    const lgHead = (sel) => `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/" aria-label="Back to Preamble Sports">‹</a><span class="sp-mh-brand sp-mh-pre"><b>PREAMBLE</b> Sports</span><button class="sp-circ" type="button" aria-label="More">•••</button></div><div class="sp-mh-mid">${LOGO}<b>MTN 8</b><small>2026 · Winners: ${esc(T[champ].n)}</small></div>
+      <nav class="sp-mtabs">${[["mtn8", "Home"], ["fixtures", "Schedule"], ["bracket", "Bracket"], ["teams", "Clubs"]].map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
     if (page === "team" && T[a]) {
       const t = T[a], tab = b || "";
       document.documentElement.style.setProperty("--mh", t.ink === "#111" ? t.c2 : t.c1);
@@ -1347,9 +1377,14 @@
       else if (page === "bracket") { html = `<h1 class="sp-h1">MTN 8 bracket</h1>${bracketH(null)}${recordH(null)}`; cur = "bracket"; }
       else if (page === "fixtures") { html = fixturesV(a); cur = "fixtures"; }
       else if (page === "teams") { html = teamsV(); cur = "teams"; }
-      else { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
-      if (page !== "match" && page !== "player") mh = lgHead(cur === "home" ? "" : cur); dn = top(cur);
+      else if (page === "mtn8") { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
+      else { // Preamble Sports home: shortcuts, latest scores and stories. MTN 8 for now; other competitions join when our data feed has them.
+        html = `<h1 class="sp-h1">Preamble Sports</h1>${circsH()}<div class="sp-mnext sp-mstrip" id="mstrip" aria-label="Latest scores">${STRIP}</div>${newsH()}`; cur = "shome";
+        mh = `<div class="sp-mh-row sp-hh"><a class="sp-hbrand" href="samples/sports.html#/"><b>PREAMBLE</b> Sports</a><a class="sp-hico" href="index.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a></div>`;
+        document.documentElement.style.setProperty("--mh", "#fff"); }
+      if (page !== "match" && page !== "player" && cur !== "shome") mh = lgHead(cur === "home" ? "mtn8" : cur); dn = top(cur);
     }
+    document.body.classList.toggle("sp-shome", cur === "shome");
     view.innerHTML = html; mhead.innerHTML = mh; document.getElementById("dnav").innerHTML = dn;
     { const wk = view.querySelector(".sc-weeks"), on = wk && wk.querySelector("[aria-current]"); if (on) wk.scrollLeft = on.offsetLeft - (wk.clientWidth - on.offsetWidth) / 2; }
     const ms = document.getElementById("mstrip"); if (ms) ms.scrollLeft = ms.scrollWidth; // open on the latest match, like the desktop strip
@@ -1368,6 +1403,7 @@
 })();
 </script>
   <script src="js/beta-data.js?v=20261215cc"></script>
+  <script src="js/signup.js?v=20261212rs"></script>
   <script src="js/glide-search.js?v=20261216spo" data-section="sport"></script>
 </body>
 </html>
