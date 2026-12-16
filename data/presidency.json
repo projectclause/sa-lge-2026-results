@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p197",
+      "d": "2026-12-16",
+      "t": "2026-12-16T14:36:22Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "We can not speak reconciliation while liberation heroes are dishonoured - Mashatile",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmtVSHBEam91VzZNcmx4TlY2UjJWQk9hZmxJalZoR2tqMEJVOFloWGdRY01ycXFRTUFOby1iMC1TUFVFTHAzNkxkeEtVZ2w0TGRJaXE2ODJ2WkhhYTh0SXk4dVhBOFhycWt6SG1jTkEteFdWZXpJNHM4ZmpYSVRPVERnNjBaVlg5SjQ4S3JyczJhekhZMkpGenN0UHFEcHgxTzNyOGFBUG41QU1LY2VpaktQWWZtN1EwTlJv?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
       "id": "p196",
       "d": "2026-12-16",
       "t": "2026-12-16T11:24:23Z",
@@ -2673,15 +2687,15 @@
       "id": "mashatile-reconciliation-day",
       "cat": "Deputy President",
       "h": "Mashatile leads the national Reconciliation Day commemoration in Robert Sobukwe Town",
-      "dek": "Deputy President Paul Mashatile has led the 2026 national Reconciliation Day commemoration at Robert Sobukwe Town in the Eastern Cape, calling for unity, EWN and Central News South Africa report. IOL, TimesLIVE and the South African Government News Agency report he said reconciliation cannot replace justice and that economic justice is key.",
+      "dek": "Deputy President Paul Mashatile has led the 2026 national Reconciliation Day commemoration at Robert Sobukwe Town in the Eastern Cape, calling for unity, EWN and Central News South Africa report. IOL, TimesLIVE and the South African Government News Agency report he said reconciliation cannot replace justice, and eNCA reports he said reconciliation cannot be spoken of while liberation heroes are dishonoured.",
       "brief": [
-        "Mashatile led the national Reconciliation Day event at Robert Sobukwe Town in the Eastern Cape, EWN reports.",
-        "He said reconciliation must not come at the expense of justice, IOL and the South African Government News Agency report.",
-        "He called economic justice key to meaningful reconciliation, the South African Government News Agency reports.",
-        "The Citizen reports he urged politicians not to exploit South Africa’s racial and cultural differences."
+        "Mashatile led the national Reconciliation Day event at Robert Sobukwe Town in the Eastern Cape, EWN and Central News South Africa report.",
+        "He said reconciliation cannot replace justice and that economic justice is key, IOL, TimesLIVE and the South African Government News Agency report.",
+        "He said “we can not speak reconciliation while liberation heroes are dishonoured”, eNCA reports."
       ],
       "auto": true,
       "r": [
+        "p197",
         "p196",
         "p195",
         "p194",
