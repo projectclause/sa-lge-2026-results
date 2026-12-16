@@ -1080,8 +1080,8 @@
       else if (page === "teams") { html = teamsV(); cur = "teams"; }
       else if (page === "mtn8") { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
       else { // Preamble Sports home: shortcuts, latest scores and stories. MTN 8 for now; other competitions join when our data feed has them.
-        html = `<h1 class="sp-h1">Preamble Sports</h1>${circsH()}<div class="sp-mnext sp-mstrip" id="mstrip" aria-label="Latest scores">${STRIP}</div><div class="hm-feed">${window.MTN8_NEWS ? homeNewsH() : `<p class="nw-empty">Loading stories…</p>`}</div>`; cur = "shome";
-        mh = `<div class="sp-mh-row sp-hh"><a class="sp-hbrand" href="samples/sports.html#/">PREAMBLE</a><a class="sp-hico" href="index.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a></div>`;
+        html = `<h1 class="sp-h1">Preamble Sports</h1><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="Latest scores">${STRIP}</div><div class="hm-feed">${window.MTN8_NEWS ? homeNewsH() : `<p class="nw-empty">Loading stories…</p>`}</div>`; cur = "shome";
+        mh = `<div class="sp-mh-row sp-hh"><a class="sp-hbrand" href="samples/sports.html#/">PREAMBLE</a><a class="sp-hico" href="index.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a></div>${circsH()}`;
         document.documentElement.style.setProperty("--mh", "#fff"); }
       if (page !== "match" && page !== "player" && cur !== "shome") mh = lgHead(cur === "home" ? "mtn8" : cur); dn = top(cur);
     }
