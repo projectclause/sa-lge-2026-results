@@ -981,7 +981,7 @@
     const n = list.reduce((a, t) => a + t.reports.length, 0), outs = new Set(list.flatMap((t) => t.outlets)).size;
     const more = by[cur].filter((t) => t.written_by === "rules");
     return `<section class="nw-wrap" aria-label="MTN 8 news" data-club="${club || ""}">
-      <div class="nw-head"><h2>MTN 8 news</h2><p>${list.filter((t) => t.written_by !== "rules").length} stories from ${n} reports by ${outs} outlets. Each summary uses only what the linked reports say.</p></div>
+      <h2 class="sp-h1">MTN 8 news</h2>
       <div class="nw-rounds" role="tablist" aria-label="Round">${rounds.map((r) => `<button type="button" role="tab" data-round="${r}" aria-selected="${r === cur}">${r}<span>${main(r).length || by[r].length}</span></button>`).join("")}</div>
       <div class="nw-grid">${main(cur).map((t) => topicH(t, NEWS.indexOf(t))).join("")}</div>
       ${more.length ? `<div class="nw-more"><h3>More ${cur.toLowerCase()} coverage</h3>${more.map((t) => { const r0 = t.reports.find((r) => !isPSL(r.url)); return `${r0 ? `<a class="nw-mrow" href="${esc(r0.url)}" target="_blank" rel="noopener">` : '<div class="nw-mrow">'}<b>${esc(t.h)}</b><small>${esc(t.outlets.slice(0, 3).join(" · "))}${t.outlets.length > 3 ? ` +${t.outlets.length - 3}` : ""} · ${esc(fmtN(t.date))}</small>${r0 ? "</a>" : "</div>"}`; }).join("")}</div>` : ""}
