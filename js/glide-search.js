@@ -74,13 +74,27 @@
   :is(html.dark,.gb-dk) .gb-ch button{color:#d6dde6;border-color:rgba(255,255,255,.18)}
   :is(html.dark,.gb-dk) .gb-ch button[aria-pressed="true"]{background:#e8edf3;color:#0c1724;border-color:#e8edf3}
   :is(html.dark,.gb-dk) .gb-r a.gb-row:hover,:is(html.dark,.gb-dk) .gb-r a.gb-row.sel{background:rgba(255,255,255,.07)}
+  /* animated gradient orb on the closed search button (CSS only) */
+  .gb:not(.open) .gb-s>svg{opacity:0}
+  .gb-orb{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;pointer-events:none;transition:opacity .2s}
+  .gb.open .gb-orb{opacity:0}
+  .gb-orb i{position:absolute;inset:0;border-radius:50%;background:linear-gradient(160deg,#2b2bd8 0%,#5b5be6 38%,#a9b4cf 82%,#c7d3cf 100%);box-shadow:inset 0 2px 4px rgba(255,255,255,.35),0 3px 10px rgba(43,43,216,.35);animation:orbB 3.3s ease-in-out infinite}
+  .gb-orb i:nth-child(2){opacity:.55;mix-blend-mode:multiply;background:linear-gradient(200deg,#3030e0,#8f9ad8 55%,transparent 80%);animation:orbW 3.3s ease-in-out infinite}
+  .gb-orb i:nth-child(3){inset:3px;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.55),rgba(255,255,255,0) 45%);box-shadow:none;animation:orbS 6.6s linear infinite}
+  @keyframes orbB{0%{transform:scale(.1,.02)}12%{transform:scale(.8,.55) rotate(-8deg)}24%{transform:scale(1.02,.9) rotate(6deg)}38%,70%{transform:scale(1)}85%{transform:scale(.82)}100%{transform:scale(.1,.02)}}
+  @keyframes orbW{0%,100%{transform:scale(.1,.02)}15%{transform:translate(3px,-1px) scale(.9,.6) rotate(25deg)}30%{transform:translate(-2px,1px) scale(1.05,.92) rotate(-20deg)}45%,70%{transform:scale(1) rotate(0)}85%{transform:scale(.8)}}
+  @keyframes orbS{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){.gb-orb i{animation:none}}
+  .gb:not(.open) .gb-s.gb-glass{background:none;box-shadow:none;border-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+  .gb:not(.open) .gb-orb{width:46px;height:46px;margin:-23px 0 0 -23px}
+  .gb:not(.open) .gb-orb i:first-child{box-shadow:inset 0 2px 5px rgba(255,255,255,.4),0 6px 18px rgba(43,43,216,.4)}
   `;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
 
   const bar = document.createElement("div");
   bar.className = "gb";
   bar.innerHTML = `<nav class="gb-gl gb-glass" aria-label="Preamble sections"><span class="gb-th" aria-hidden="true"></span>${SECTIONS.map((s) => `<a href="${s.url}" data-k="${s.k}"${s.k === ACTIVE ? ' aria-current="page"' : ""}>${s.name}</a>`).join("")}</nav>
-    <div class="gb-s gb-glass" role="search">${SV}<input class="gb-in" type="search" placeholder="Search news, business, sports" aria-label="Search news, business and sports" tabindex="-1" autocomplete="off"><button type="button" class="gb-x" aria-label="Close search">×</button></div>`;
+    <div class="gb-s gb-glass" role="search"><span class="gb-orb" aria-hidden="true"><i></i><i></i><i></i></span>${SV}<input class="gb-in" type="search" placeholder="Search news, business, sports" aria-label="Search news, business and sports" tabindex="-1" autocomplete="off"><button type="button" class="gb-x" aria-label="Close search">×</button></div>`;
   const res = document.createElement("div");
   res.className = "gb-r gb-glass";
   res.setAttribute("role", "listbox");
