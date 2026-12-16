@@ -74,8 +74,7 @@
     .sc-when b { font-weight: 500; color: var(--sp-ink2); }
     .sc-goals, .sc-agg { margin: 8px 0 0; font: 400 13px/1.4 var(--font); color: var(--sp-ink2); }
     .sc-agg { margin-top: 4px; color: var(--sp-ink); font-weight: 600; }
-    .sc-card .sc-src { display: inline-block; color: var(--sp-ink2);
-    }
+    .sc-card .sc-src { display: inline-block; margin-top: 8px; font: 400 13px/1.2 var(--font); color: var(--sp-ink2); }
     .sc-card a.sc-src { display: inline-block; margin-top: 8px; font: 600 13px/1.2 var(--font); color: #0a58ca; text-decoration: none; }
     /* score strip cards: badge, short code and score side by side; date and FT stacked on the right */
     .sp-gm.sc { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 14px; padding: 10px 14px; }
@@ -98,7 +97,9 @@
 
     /* ---------- page ---------- */
     .sp-main { max-width: 1280px; margin: 0 auto; padding: 0 24px 120px; }
-    .sp-h1 { font: 800 44px/1.1 var(--serif); margin: 34px 0 26px; letter-spacing: -.01em; }
+    /* page titles (Schedule, Bracket, Clubs) are kept for screen readers but not shown: the header and tabs already say where you are */
+    .sp-h1 { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    .sp-h1 + * { margin-top: 24px; }
     .sp-h2 { font: 800 24px/1.2 var(--serif); margin: 30px 0 18px; }
     .sp-lhead { display: flex; align-items: center; gap: 18px; margin: 30px 0 26px; }
     .sp-lhead h1 { font: 800 40px/1.1 var(--serif); margin: 0; }
@@ -212,7 +213,7 @@
       .sp-mtabs a[aria-current] { color: #fff; }
       .sp-mtabs a[aria-current]::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 0; height: 3px; background: #fff; border-radius: 2px; }
       .sp-pad { padding: 0 16px; }
-      .sp-h1 { font-size: 28px; margin: 22px 16px 12px; }
+      .sp-h1 + * { margin-top: 12px; }
       .sp-h2 { font-size: 22px; margin: 26px 16px 12px; }
       .sp-stories { display: block; padding-top: 0; }
       .sp-lead .ph { aspect-ratio: 16 / 9; }
