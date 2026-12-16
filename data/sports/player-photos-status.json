@@ -642,21 +642,9 @@
    "position": "Goalkeeper"
   },
   {
-   "name": "Bandile Shandu",
-   "club": "Durban City",
-   "no": 2,
-   "position": "Defender"
-  },
-  {
    "name": "Fezile Gcaba",
    "club": "Durban City",
    "no": 4,
-   "position": "Defender"
-  },
-  {
-   "name": "Siphamandla Ncanana",
-   "club": "Durban City",
-   "no": 5,
    "position": "Defender"
   },
   {
@@ -714,12 +702,6 @@
    "position": "Midfielder"
   },
   {
-   "name": "Gastón Sirino",
-   "club": "Durban City",
-   "no": 8,
-   "position": "Midfielder"
-  },
-  {
    "name": "Lifa Makua",
    "club": "Durban City",
    "no": 16,
@@ -756,22 +738,10 @@
    "position": "Midfielder"
   },
   {
-   "name": "Luphumlo Sifumba",
-   "club": "Durban City",
-   "no": 35,
-   "position": "Midfielder"
-  },
-  {
    "name": "Junior Papier",
    "club": "Durban City",
    "no": 40,
    "position": "Midfielder"
-  },
-  {
-   "name": "Tashreeq Morris",
-   "club": "Durban City",
-   "no": 9,
-   "position": "Forward"
   },
   {
    "name": "Samkelo Maseko",
@@ -789,12 +759,6 @@
    "name": "Seth Green",
    "club": "Durban City",
    "no": 13,
-   "position": "Forward"
-  },
-  {
-   "name": "Letsie Koapeng",
-   "club": "Durban City",
-   "no": 14,
    "position": "Forward"
   },
   {
@@ -869,6 +833,11 @@
     "img": "assets/sports/players/golden-arrows/ayanda-jiyane.jpg",
     "team": "Golden Arrows",
     "no": 4
+   },
+   "Bandile Shandu": {
+    "img": "assets/sports/players/durban-city/bandile-shandu.jpg",
+    "team": "Durban City",
+    "from": "Archive.zip, 16 Dec 2026 (sent by the user; look AI-enhanced)"
    },
    "Bathusi Aubaas": {
     "img": "assets/sports/players/mamelodi-sundowns/bathusi-aubaas.jpg",
@@ -978,6 +947,11 @@
     "img": "assets/sports/players/kaizer-chiefs/flavio-silva.jpg",
     "team": "Kaizer Chiefs",
     "no": 77
+   },
+   "Gastón Sirino": {
+    "img": "assets/sports/players/durban-city/leandro-gaston-sirino-rodriguez.jpg",
+    "team": "Durban City",
+    "from": "Archive.zip, 16 Dec 2026 (sent by the user; look AI-enhanced)"
    },
    "Gcina Nkosi": {
     "img": "assets/sports/players/golden-arrows/gcina-nkosi.jpg",
@@ -1107,6 +1081,11 @@
     "team": "Kaizer Chiefs",
     "no": 6
    },
+   "Letsie Koapeng": {
+    "img": "assets/sports/players/durban-city/letsie-koapeng.jpg",
+    "team": "Durban City",
+    "from": "Archive.zip, 16 Dec 2026 (sent by the user; look AI-enhanced)"
+   },
    "Linda Mntambo": {
     "img": "assets/sports/players/sekhukhune-united/linda-mntambo.jpg",
     "team": "Sekhukhune United",
@@ -1122,6 +1101,11 @@
     "img": "assets/sports/players/golden-arrows/lungelo-nguse.jpg",
     "team": "Golden Arrows",
     "no": 40
+   },
+   "Luphumlo Sifumba": {
+    "img": "assets/sports/players/durban-city/luphumlo-sifumba.jpg",
+    "team": "Durban City",
+    "from": "Archive.zip, 16 Dec 2026 (sent by the user; look AI-enhanced)"
    },
    "Malibongwe Khoza": {
     "img": "assets/sports/players/mamelodi-sundowns/malibongwe-khoza.jpg",
@@ -1300,6 +1284,11 @@
     "no": 14,
     "note": "Sekhukhune’s squad page looks several seasons out of date, so check he is still at the club"
    },
+   "Siphamandla Ncanana": {
+    "img": "assets/sports/players/durban-city/siphamandla-ncanana.jpg",
+    "team": "Durban City",
+    "from": "Archive.zip, 16 Dec 2026 (sent by the user; look AI-enhanced)"
+   },
    "Siphesihle Buthelezi": {
     "img": "assets/sports/players/golden-arrows/siphesihle-buthelezi.jpg",
     "team": "Golden Arrows",
@@ -1341,6 +1330,11 @@
     "img": "assets/sports/players/mamelodi-sundowns/tashreeq-matthews.jpg",
     "team": "Mamelodi Sundowns",
     "no": 17
+   },
+   "Tashreeq Morris": {
+    "img": "assets/sports/players/durban-city/tashreeq-morris.jpg",
+    "team": "Durban City",
+    "from": "Corrected 16 Dec: the user confirmed this photo (the earlier unnamed Gemini file) is Tashreeq Morris; the first one sent under his name was wrong"
    },
    "Teboho Mokoena": {
     "img": "assets/sports/players/mamelodi-sundowns/teboho-mokoena.jpg",
@@ -1477,7 +1471,8 @@
    "Sekhukhune-United/16-renaldo-leaner (also Kaizer-Chiefs/16-renaldo-leaner)"
   ],
   "Renaldo Leaner": "Sent for both Chiefs and Sekhukhune; the sheet has him at Chiefs (#16), so the Chiefs photo is used",
-  "AmaZulu (no_bg.zip)": "The 4 AmaZulu files (Maqokolo, Lekoloane, Zikhali, Zouzou Landry) are again half-face promo graphics; none used"
+  "AmaZulu (no_bg.zip)": "The 4 AmaZulu files (Maqokolo, Lekoloane, Zikhali, Zouzou Landry) are again half-face promo graphics; none used",
+  "Durban City (16 Dec)": "Haashim Domingo sent twice as two different-looking faces, so neither is used until the user picks one. The unnamed Gemini file was later confirmed by the user as Tashreeq Morris and replaced the first Morris photo."
  },
  "still_need_photo_note": "Rebuilt 13 Dec 2026: exactly the players on the real Squad tabs (Sundowns, Chiefs, Arrows, Sekhukhune, AmaZulu, Polokwane City, Durban City) who have no photo yet; every Pirates player has one. Names, numbers and positions as on the Squad tab. Players who have left these clubs are no longer listed.",
  "photos_not_used_left_club": {
@@ -1575,6 +1570,14 @@
    "img": "assets/sports/players/sekhukhune-united/tresor-yamba-yamba.jpg",
    "team": "Sekhukhune United",
    "why": "Photo from no_bg.zip, but he is not in the current 2026/27 squad (left the club or never joined), so it is not shown"
+  },
+  "Nkanyiso Madonsela": {
+   "team": "Durban City",
+   "why": "Photo sent 16 Dec, but he is not in the current Durban City squad; not saved"
+  },
+  "Siyavuya Nelson Ndlovu": {
+   "team": "Durban City",
+   "why": "Photo sent 16 Dec, but he is not in the current Durban City squad; not saved"
   }
  }
 }
