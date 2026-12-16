@@ -33,7 +33,7 @@
     Event: '<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' };
   const ic = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k] || ICON.News}</svg>`;
 
-  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), fetch("data/jse-ceos.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ ceos: [] })), fetch("data/jse-prices.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ prices: {} })), fetch("data/jse-trackers.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ trackers: {} })), fetch("data/jse-tracker-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ trackers: {} })), fetch("data/webcasts.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ webcasts: {} }))])
+  Promise.all([fetch("data/jse-top40.json?v=" + Date.now()).then((r) => r.json()), fetch("data/jse-news.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-docs.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: {} })), fetch("data/jse-financials.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ companies: [] })), Promise.resolve({ companies: [] }), fetch("data/jse-ceos.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ ceos: [] })), fetch("data/jse-prices.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ prices: {} })), fetch("data/jse-trackers.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ trackers: {} })), Promise.resolve(null), fetch("data/webcasts.json?v=" + Date.now()).then((r) => r.json()).catch(() => ({ webcasts: {} }))])
     .then(([top, news, docs, fin, hist, ceos, prices, trk, trkNews, wc]) => render(top, news, docs, fin, hist, ceos, prices, trk, trkNews, wc))
     .catch((e) => { console.error(e); root.innerHTML = '<p class="bs-note">The JSE Top 40 could not be loaded. Please refresh the page.</p>'; });
 
@@ -97,6 +97,13 @@
     // a tracker marked draft (e.g. still waiting for photos) is kept off the page
     const TRK = Object.fromEntries(Object.entries((trk && trk.trackers) || {}).filter(([, v]) => !v.draft));
     let TRKN = (trkNews && trkNews.trackers) || {};
+    // speed: the two big files (tracker news ~660 KB, price history ~420 KB) are not needed for the first screen,
+    // so the page is drawn first and they are filled in when they arrive
+    let trknReady = !!trkNews;
+    fetch("data/jse-tracker-news.json?v=" + Date.now()).then((r) => r.json()).then((d) => { TRKN = d.trackers || {}; }).catch(() => {}).finally(() => { trknReady = true; drawTrk(); loadHist(); });
+    // price history is only shown when a company is opened, so it loads last (or straight away on the first open)
+    let histP = null;
+    const loadHist = () => histP || (histP = fetch("data/jse-history.json?v=" + Date.now()).then((r) => r.json()).then((h) => { (h.companies || []).forEach((x) => { HIST[x.ticker] = x; }); if (typeof window.__bsHistReady === "function") window.__bsHistReady(); }).catch(() => {}));
     // the LIVE line, as on the home page: "Last updated" is the last check, and every 60 seconds the tracker's news file is
     // checked again; if it has changed, the new stories are loaded and the card redrawn in place (the picked person stays)
     const live = { at: new Date(), n: 60, sig: null };
@@ -140,7 +147,7 @@
       const newest = ppl.flatMap((q) => q.items).map((x) => x.t).filter(Boolean).sort().pop();
       const its = p.items, shown = tst.all ? its : its.slice(0, 2);
       const list = its.length ? shown.map((x) => `<a class="trk-r" href="${esc(x.url)}" target="_blank" rel="noopener"><span>${esc(x.src)} · ${esc(ago(x.t))}</span>${esc(x.h)}</a>`).join("")
-        : `<p class="trk-empty">No stories in the last 30 days name ${esc(p.co ? co : p.name)}${p.co ? "" : " with " + esc(co)}.</p>`;
+        : !trknReady ? `<p class="trk-empty">Loading the latest stories…</p>` : `<p class="trk-empty">No stories in the last 30 days name ${esc(p.co ? co : p.name)}${p.co ? "" : " with " + esc(co)}.</p>`;
       const more = its.length > 2 ? `<button class="trk-all" type="button"><span class="sar">${tst.all ? "Show fewer" : `See all ${its.length} reports`} <i aria-hidden="true">${tst.all ? "↑" : "→"}</i></span></button>` : "";
       const today = new Date().toLocaleDateString("en-ZA", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Africa/Johannesburg" });
       const nxt = (BY[tst.tk].events || []).filter((x) => dnum(x.date) >= 0).sort((a, b) => a.date.localeCompare(b.date))[0];
@@ -375,6 +382,7 @@
     }
     function openCo(t, tab) {
       const c = BY[t]; if (!c) return;
+      loadHist();
       tab = TABS.some(([k]) => k === tab) ? tab : "overview";
       show(`<div class="bs-pg-top"><button class="bs-round bs-back" data-close="1" aria-label="Back">${back}</button><span class="bs-pg-t">${esc(c.short)}</span>${followBtn(t)}</div>
         <div class="bs-hero">${logo(c)}<div><h2 id="bs-sh-n">${esc(c.short)}</h2><p><span class="flag" aria-label="South Africa">🇿🇦</span> ${esc(c.ticker)}</p></div></div>
@@ -384,6 +392,8 @@
       history.replaceState(null, "", "#" + t + (tab === "overview" ? "" : "/" + tab));
       mountTV();
     }
+    // price history arrived after the page was drawn: refresh an open Financials tab so its figures appear
+    window.__bsHistReady = () => { const sh = $("#bs-sheet"); const on = sh && !sh.hidden && sh.querySelector('.bs-tabs3 [data-tab="financials"][aria-selected="true"]'); if (on) { const p = sh.querySelector(".bs-tabp"); if (p) p.innerHTML = coBody(on.dataset.co, "financials"); } };
     function openEv(t, i) {
       const c = BY[t], p = periodsOf(t)[i]; if (!c || !p) return openCo(t);
       const web = has(p, "Webcast"), tr = has(p, "Transcript"), sl = has(p, "Presentation"), rep = has(p, "Results announcement");
