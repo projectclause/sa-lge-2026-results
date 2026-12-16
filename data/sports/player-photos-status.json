@@ -60,34 +60,10 @@
  },
  "still_need_photo": [
   {
-   "name": "Melusi Buthelezi",
-   "club": "Sekhukhune United",
-   "no": 30,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Manuel Sapunga",
-   "club": "Sekhukhune United",
-   "no": 23,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Toaster Nsabata",
-   "club": "Sekhukhune United",
-   "no": 16,
-   "position": "Goalkeeper"
-  },
-  {
    "name": "Khumoetsile Rathokolo",
    "club": "Sekhukhune United",
    "no": 1,
    "position": "Goalkeeper"
-  },
-  {
-   "name": "Nyiko Mobbie",
-   "club": "Sekhukhune United",
-   "no": 2,
-   "position": "Defender"
   },
   {
    "name": "Tsepo Matsimbi",
@@ -96,123 +72,9 @@
    "position": "Defender"
   },
   {
-   "name": "Samba O'Neil",
-   "club": "Sekhukhune United",
-   "no": 14,
-   "position": "Defender"
-  },
-  {
-   "name": "Athenkosi Mcaba",
-   "club": "Sekhukhune United",
-   "no": 26,
-   "position": "Defender"
-  },
-  {
-   "name": "D'Angelo Kazeem",
-   "club": "Sekhukhune United",
-   "no": 29,
-   "position": "Defender"
-  },
-  {
-   "name": "Bright Ndlovu",
-   "club": "Sekhukhune United",
-   "no": 3,
-   "position": "Defender"
-  },
-  {
-   "name": "Medupi Thokolo",
-   "club": "Sekhukhune United",
-   "no": 19,
-   "position": "Defender"
-  },
-  {
-   "name": "Mpho Rammala",
-   "club": "Sekhukhune United",
-   "no": 11,
-   "position": "Defender"
-  },
-  {
-   "name": "Givemore Khuphe",
-   "club": "Sekhukhune United",
-   "no": 33,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Thato Khiba",
-   "club": "Sekhukhune United",
-   "no": 12,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Karabo Tlaka",
-   "club": "Sekhukhune United",
-   "no": 45,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Sydney Malivha",
-   "club": "Sekhukhune United",
-   "no": 24,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Siphesihle Sangweni",
-   "club": "Sekhukhune United",
-   "no": 35,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Tshepo Mokoane",
-   "club": "Sekhukhune United",
-   "no": 31,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Thabang Makubo",
-   "club": "Sekhukhune United",
-   "no": 27,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Oageng Phiri",
-   "club": "Sekhukhune United",
-   "no": 8,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Mokibelo Ramabu",
-   "club": "Sekhukhune United",
-   "no": 7,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Thabo Nkwana",
-   "club": "Sekhukhune United",
-   "no": 5,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Mcedi Vandala",
-   "club": "Sekhukhune United",
-   "no": 13,
-   "position": "Midfielder"
-  },
-  {
    "name": "Gomolemo Khoto",
    "club": "Sekhukhune United",
    "no": 42,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Olerato Mandi",
-   "club": "Sekhukhune United",
-   "no": 22,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Malekgene Mampuru",
-   "club": "Sekhukhune United",
-   "no": 20,
    "position": "Midfielder"
   },
   {
@@ -220,24 +82,6 @@
    "club": "Sekhukhune United",
    "no": null,
    "position": "Midfielder"
-  },
-  {
-   "name": "Lehlohonolo Mojela",
-   "club": "Sekhukhune United",
-   "no": 21,
-   "position": "Forward"
-  },
-  {
-   "name": "Bethuel Muzeu",
-   "club": "Sekhukhune United",
-   "no": 41,
-   "position": "Forward"
-  },
-  {
-   "name": "Thabang Mahlangu",
-   "club": "Sekhukhune United",
-   "no": 9,
-   "position": "Forward"
   },
   {
    "name": "Siphelele Zulu",
@@ -1370,6 +1214,37 @@
    "Saziso Magawana",
    "Seth Green",
    "Tylo Sanger"
+  ]
+ },
+ "photos_added_16dec_sekhukhune": {
+  "note": "Sekhukhune cut-outs sent by the owner, cropped on white",
+  "players": [
+   "Athenkosi Mcaba",
+   "Bethuel Muzeu",
+   "Bright Ndlovu",
+   "D'Angelo Kazeem",
+   "Givemore Khuphe",
+   "Karabo Tlaka",
+   "Lehlohonolo Mojela",
+   "Malekgene Mampuru",
+   "Manuel Sapunga",
+   "Mcedi Vandala",
+   "Medupi Thokolo",
+   "Melusi Buthelezi",
+   "Mokibelo Ramabu",
+   "Mpho Rammala",
+   "Nyiko Mobbie",
+   "Oageng Phiri",
+   "Olerato Mandi",
+   "Samba O'Neil",
+   "Siphesihle Sangweni",
+   "Sydney Malivha",
+   "Thabang Mahlangu",
+   "Thabang Makubo",
+   "Thabo Nkwana",
+   "Thato Khiba",
+   "Toaster Nsabata",
+   "Tshepo Mokoane"
   ]
  }
 }
