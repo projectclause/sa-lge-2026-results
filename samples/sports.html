@@ -51,6 +51,12 @@
     .sp-gm .r .s { margin-left: auto; font-weight: 700; }
     .sp-gm .r.lose { color: var(--sp-ink3); }
     /* match page */
+    .sp-mhead:has(.mt-head) { background: #fff; color: var(--sp-ink); box-shadow: 0 1px 0 var(--sp-line); }
+    .sp-mhead:has(.mt-head) .sp-circ { background: #fff; color: var(--sp-ink); box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+    .sp-mhead:has(.mt-head) .sp-mh-row .sp-mh-brand.mt-title { color: var(--sp-ink); }
+    .sp-mhead .mt-head { padding: 6px 16px 12px; }
+    .mt-desk { display: block; } 
+    .mt-form i:nth-last-child(5) { opacity: .4; } .mt-form i:nth-last-child(4) { opacity: .55; } .mt-form i:nth-last-child(3) { opacity: .7; } .mt-form i:nth-last-child(2) { opacity: .85; }
     a.sc-card { display: block; color: inherit; text-decoration: none; }
     .sc-more { display: inline-block; margin-top: 8px; font: 600 13px/1.2 var(--font); color: var(--sp-ink2); }
     .sp-mh-row .sp-mh-brand.mt-title { font: 800 20px/1 var(--font); letter-spacing: 0; text-transform: none; color: #fff; }
@@ -289,6 +295,7 @@
       .sp-mstrip .sp-day { width: 64px; font-size: 12px; text-align: center; padding: 0 4px; border-radius: 0; }
       .sp-mstrip > :first-child { margin-left: 8px; }
       .sc-list { display: block; }
+      .mt-desk { display: none; }
       /* seven match days across the screen, like a weekly schedule */
       .sc-weeks a { flex: 0 0 calc(100% / 7); min-width: 0; padding: 11px 0 10px; }
       .sc-weeks a b { font-size: 12.5px; }
@@ -1043,6 +1050,7 @@
   const SCORER_FULL = { SUN: { Mokoena: "Teboho Mokoena" } };
   const findPlayer = (club, name) => { const R = REAL_SQUAD[club]; if (!R) return null; name = (SCORER_FULL[club] || {})[name] || name; const last = name.replace(/^[A-Z]\.\s*/, "").toLowerCase(); const all = [...(R.players || []), ...(R.loan || []), ...(R.gone || [])]; const hit = all.filter((p) => p.n.toLowerCase().endsWith(last)); return hit.length === 1 ? hit[0] : null; };
   const resultFor = (m, id) => { const w = winner2(m); return m.round === "sf" ? (m.hs === m.as ? "D" : ((m.h === id) === (m.hs > m.as) ? "W" : "L")) : w === id ? "W" : "L"; };
+  let MATCH_HEAD = "";
   const matchV = (i) => {
     const m = M[i]; if (!m) return `<p class="sp-empty">Match not found.</p>`;
     const S = SCHED[i], sc = scorers(m);
@@ -1059,9 +1067,10 @@
     const statRow = (label, f, low, fmt) => { const r = rank((rr) => f(rr.t.id, rr), low); const cell = (id) => { const v = f(id, REC[id]); return `<td><b>${fmt ? fmt(v) : v}</b> <small>${r(v)}</small></td>`; }; return `<tr><th>${label}</th>${cell(m.h)}${cell(m.a)}</tr>`; };
     const rep = m.src ? (isPSL(m.src) ? `<span>PSL match report</span>` : `<a href="${esc(m.src)}" target="_blank" rel="noopener">${esc(host(m.src))} ↗</a>`) : "";
     const x = dD(m.d);
-    return `<div class="mt-head"><div class="mt-comp">MTN 8, ${esc(S.label.split(" · ").slice(0, 2).join(" · "))}</div>
-      <div class="mt-score">${side(m.h)}<div class="mt-mid"><small>${esc(x.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }))}</small><b>${m.hs} – ${m.as}</b><span>${esc(S.result)}${m.pens ? ` · pens ${m.pens[0]}–${m.pens[1]}` : ""}</span></div>${side(m.a)}</div></div>
-      ${S.agg ? `<p class="mt-agg">Aggregate ${esc(T[m.h].s)} ${S.agg[0]}–${S.agg[1]} ${esc(T[m.a].s)}${S.agg[2] ? " · through on away goals" : ""}</p>` : ""}
+    const headH = `<div class="mt-head"><div class="mt-comp">MTN 8, ${esc(S.label.split(" · ").slice(0, 2).join(" · "))}</div>
+      <div class="mt-score">${side(m.h)}<div class="mt-mid"><small>${esc(x.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }))}</small><b>${m.hs} – ${m.as}</b><span>${esc(S.result)}${m.pens ? ` · pens ${m.pens[0]}–${m.pens[1]}` : ""}</span></div>${side(m.a)}</div></div>`;
+    MATCH_HEAD = headH;
+    return `${S.agg ? `<p class="mt-agg">Aggregate ${esc(T[m.h].s)} ${S.agg[0]}–${S.agg[1]} ${esc(T[m.a].s)}${S.agg[2] ? " · through on away goals" : ""}</p>` : ""}
       <section class="mt-sec"><h2>Goals</h2><div class="mt-goals"><div><h3>${esc(T[m.h].s)}</h3><ul>${goalsCol(m.h)}</ul></div><div><h3>${esc(T[m.a].s)}</h3><ul>${goalsCol(m.a)}</ul></div></div></section>
       <section class="mt-sec"><h2>Recent matches</h2><small class="mt-sub">MTN 8</small>
         <div class="sp-seg mt-seg" role="group"><button type="button" data-seg="h" aria-pressed="true">${esc(T[m.h].s)}</button><button type="button" data-seg="a" aria-pressed="false">${esc(T[m.a].s)}</button></div>
@@ -1165,8 +1174,8 @@
       dn = top(""); cur = "teams";
     } else {
       document.documentElement.style.setProperty("--mh", "#161616");
-      if (page === "match" && M[+a]) { const mm = M[+a]; html = matchV(+a); cur = "fixtures";
-        mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/fixtures/${mm.d}" aria-label="Back">‹</a><span class="sp-mh-brand mt-title">${mm.h} v ${mm.a}</span><button class="sp-circ" type="button" aria-label="Share" data-share><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m0 0-4 4m4-4 4 4"/><path d="M5 11v9h14v-9"/></svg></button></div>`; }
+      if (page === "match" && M[+a]) { const mm = M[+a]; html = `<div class="mt-desk">${(matchV(+a), MATCH_HEAD)}</div>` + matchV(+a); cur = "fixtures";
+        mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/fixtures/${mm.d}" aria-label="Back">‹</a><span class="sp-mh-brand mt-title">${mm.h} v ${mm.a}</span><button class="sp-circ" type="button" aria-label="Share" data-share><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m0 0-4 4m4-4 4 4"/><path d="M5 11v9h14v-9"/></svg></button></div>${MATCH_HEAD}`; document.documentElement.style.setProperty("--mh", "#fff"); }
       else if (page === "bracket") { html = `<h1 class="sp-h1">MTN 8 bracket</h1>${bracketH(null)}${recordH(null)}`; cur = "bracket"; }
       else if (page === "fixtures") { html = fixturesV(a); cur = "fixtures"; }
       else if (page === "teams") { html = teamsV(); cur = "teams"; }
