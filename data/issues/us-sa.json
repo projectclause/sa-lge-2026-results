@@ -96,6 +96,62 @@
  ],
  "reports": [
   {
+   "id": "u134",
+   "d": "2026-12-14",
+   "t": "2026-12-14T05:06:16Z",
+   "scope": "South Africa",
+   "src": "allAfrica.com",
+   "logo": null,
+   "h": "South Africa: Ambassador Roelf Meyer's 'Non-Paper' Sparks Controversy, Confusion",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwQVpDai1jZmJtTERKaFkzbWRHTVJLdG1zMUFKNnJjMHlkcDJGSDFYODJOVXgwN1hBaE44ZHZjaXlMTkRtVjRDODVhYXUtdW4teG1Ld2hUbkwya1E?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u133",
+   "d": "2026-12-14",
+   "t": "2026-12-14T16:01:10Z",
+   "scope": "South Africa",
+   "src": "News24",
+   "logo": "news24",
+   "h": "Roelf Meyer debacle: Can SA really offer the US first dibs on its minerals?",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdlpobEU5d3Nlc3FBNjZndlpoUFk0MU1YT0NJS2RtLW9QcEdmalJ1VV9Kd2ctb1ZWQUdjaDhqakxHaFRkVXd4WEJPc3NVczh1QVQ4UnlIZVpWcHdwekxoZFhkbG1SQUsyUnNFVXh4YnhaRUtGZ25UekdBenNzaU5Oa2lJZWU2cVQ3elNCQkNaaU1WcW90VWdFT1VWakg1RVRxQ1dnV3hubktnTlFMLU5Ub3JpcVVrRy1uMXpsMDZoQnUxYUE?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u132",
+   "d": "2026-12-15",
+   "t": "2026-12-15T09:14:32Z",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "Lamola fires back at Rubio over G20 snub: ‘No single member can exclude South Africa’",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZERkb0JYSjRqVVlUbDh3WjU3SDlocjVLWGx0MWRaaVRTckZDVUhxdTNXYktfblhtOV9HOHV4WW9QWVJKVk94YmtyaEE5N3dxU1J1ZWdpWVZUX2p3cU82a0FJaW9qSE5WY0NFU0FpQm1tektsSzh0Y0FTT3VXby05Z1JkZXFKLTVZb1hUV1NDT013QzRqYWg1MWVsYU94SlJ2bFROTC1NTy1OS0xBRzdaMEhiSDRiSXhwREIw?oc=5",
+   "who": [
+    "lamola"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u131",
+   "d": "2026-12-16",
+   "t": "2026-12-16T10:26:26Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "DA defends South Africa's ambassador to the US Roelf Meyer",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQndjMUhvTFlSSWllb0dLenhxeUhJV21IU1QxVHdZek1ZN0VqZEYyOWFMcDFQZUwtWmNoNjRCOUlTaFpwT0E1emcxT0tBMWVLaHhzWHZXX2dvUEd3VklTbDMzamFfRmM5NnA4V1pkRGtya3preEYxRkZwamZKTmQxWHlQOHUwbEc0VmRxQ3Fwc1hKblhf?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
    "id": "u130",
    "d": "2026-12-14",
    "t": "2026-12-14T14:28:00Z",
@@ -1830,6 +1886,9 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u134",
+    "u133",
+    "u131",
     "u125",
     "u122",
     "u113",
@@ -1909,6 +1968,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u132",
     "u130",
     "u129",
     "u128",

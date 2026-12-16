@@ -9,6 +9,76 @@
   },
   "reports": [
     {
+      "id": "p196",
+      "d": "2026-12-16",
+      "t": "2026-12-16T11:24:23Z",
+      "scope": "South Africa",
+      "src": "South African Government News Agency",
+      "logo": null,
+      "h": "Reconciliation must not come at expense of justice – Mashatile",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXRpbHltY3d3cmswc01hdWNOd0JQbTlnYWR3RWdOSTY0bmE1SFhuSmtzb0t6V2NVSUlRRVlEZ3NyTWIxV29jRl9mcmZ1YnFYdlVVZE5odzF4TlJkZHFLSTRySk1TTFhCS1ozeWxwY01QWHpQYzk2Nl84YnlMbnR1NW55eUxKZGo5MXhkb1RiSDN5d3RsM1o5cA?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p195",
+      "d": "2026-12-16",
+      "t": "2026-12-16T11:27:59Z",
+      "scope": "South Africa",
+      "src": "South African Government News Agency",
+      "logo": null,
+      "h": "Mashatile says economic justice key to meaningful reconciliation",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSmJBenFxZC1pd0h1bV9GNXlJcnk4bmhLZjlTM29PMkJTMkd0UlMyTUxOelNpd0hsTEVJdmRNRzNvZThJcXR5TC1OUnM3UU1mWF9SSzdOSnNGcmtVU2hJWFIwLS0tRWZMcm9ENXlJZTVUTmQ5Vl9vS21fOXRsdHZvZGpxVDFHazlGQURtT3pfbnlVN01YdEt3X21UYkpzNGtvSGc?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p194",
+      "d": "2026-12-16",
+      "t": "2026-12-16T11:32:36Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Mashatile calls for unity as SA marks Reconciliation Day",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT1kxeUJCbXpSTDQzNTRJejNNcGNuWGRqeWNqekNnYi13LUEzU2xoM2VSNF9sb1ZWeTdYNFh2SXUtaEtoVFBwRXllVHlsVzlTc084czdlNzB5eHRpWUNDeWVjOFNEbVRWLUN0SnVWXzNJT1kwaWw3b0V6M2x1X0NvcDN4a05kVl9MMTFtdm1BOVg0Vnc?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p193",
+      "d": "2026-12-16",
+      "t": "2026-12-16T12:26:17Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "‘Reconciliation cannot replace justice’: Mashatile confronts South Africa's painful past and present inequalities",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRVhXcVlSRkJPNmRHMWFDQ2VhUzNnajNPcEt4UVp0X3BCS1AzR2tTRFZPOVBGUFh3bUdVLUM1VDgyaW1mQ2RoRkxZQWpzU0cwNUdEZ2dCbXp6X0hLcE8yVE9HMW1JaGdGdE91OG9FZS1FUWxIT0J0aUViTWp2T09FUGtKclFpZWlrSlBkZ3NkOGp1VmdxdTJ6YjVCTlNvYWFPWTJXcU5Dc1plN20wM0dlWV96OGphcDVQdWprSXV4bV9ZN2VydGRnenF3QW5zNHhQMExMM1BxSWZlV2c2UnljdDBGRmhhT0lx?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p192",
+      "d": "2026-12-16",
+      "t": "2026-12-16T12:40:03Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "Mashatile urges politicians not to exploit South Africa’s racial and cultural differences",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMXNiZkpVQkg4TmhjUGNJUEJyY0lweUpkWjdWYnBPd3NPY0Iwd2tNcXZyTEtXRjVMRHNERmNmcnlVR1ZzMUFmZldwUy03bkpsS3EyYkg0aHZsZGYxY3JtYVhCX1lxU0dJdmFCbTNqTmlJdzRwMWhPRXNDUEdja3NBa2hmWlJSYjQ5NTBiQzNGTFAzdENjMFdYWG9rbEdPQ2FpQnNSUjJhWE1LclNPTHJ3RVhyaEV4eGd6bDN3bU01RmVST3poZDJvalpWVFdaeTk0cFZ6YTZ2U0tLQQ?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
       "id": "p191",
       "d": "2026-12-16",
       "t": "2026-12-16T04:20:49Z",
@@ -2603,13 +2673,20 @@
       "id": "mashatile-reconciliation-day",
       "cat": "Deputy President",
       "h": "Mashatile leads the national Reconciliation Day commemoration in Robert Sobukwe Town",
-      "dek": "Deputy President Paul Mashatile has led the 2026 national Reconciliation Day commemoration at Robert Sobukwe Town in the Eastern Cape, EWN and Central News South Africa report. TimesLIVE reports he called for accountability and economic justice to strengthen reconciliation.",
+      "dek": "Deputy President Paul Mashatile has led the 2026 national Reconciliation Day commemoration at Robert Sobukwe Town in the Eastern Cape, calling for unity, EWN and Central News South Africa report. IOL, TimesLIVE and the South African Government News Agency report he said reconciliation cannot replace justice and that economic justice is key.",
       "brief": [
-        "Mashatile led the national Reconciliation Day commemoration at Robert Sobukwe Town in the Eastern Cape, EWN and Central News South Africa report.",
-        "He called for accountability and economic justice to strengthen reconciliation, TimesLIVE reports."
+        "Mashatile led the national Reconciliation Day event at Robert Sobukwe Town in the Eastern Cape, EWN reports.",
+        "He said reconciliation must not come at the expense of justice, IOL and the South African Government News Agency report.",
+        "He called economic justice key to meaningful reconciliation, the South African Government News Agency reports.",
+        "The Citizen reports he urged politicians not to exploit South Africa’s racial and cultural differences."
       ],
       "auto": true,
       "r": [
+        "p196",
+        "p195",
+        "p194",
+        "p193",
+        "p192",
         "p188",
         "p185",
         "p184",
