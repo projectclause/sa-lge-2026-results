@@ -45,6 +45,15 @@
     .sp-gm .r .f { margin-left: auto; font: 500 11.5px/1 var(--font); letter-spacing: .04em; color: var(--sp-ink2); }
     .sp-gm .r .s { margin-left: auto; font-weight: 700; }
     .sp-gm .r.lose { color: var(--sp-ink3); }
+    /* score strip cards: badge, short code and score side by side; date and FT stacked on the right */
+    .sp-gm.sc { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 14px; padding: 10px 14px; }
+    .sp-gm.sc .rs { display: grid; gap: 6px; }
+    .sp-gm.sc .r { height: 28px; gap: 10px; font-weight: 500; font-size: 15px; color: var(--sp-ink); }
+    .sp-gm.sc .r .bdg, .sp-gm.sc .r img { width: 24px; height: 24px; }
+    .sp-gm.sc .r .c { width: 40px; letter-spacing: .01em; }
+    .sp-gm.sc .r .s { margin-left: 0; min-width: 14px; text-align: right; font-weight: 600; }
+    .sp-gm.sc .r.lose { color: var(--sp-ink3); }
+    .sp-gm.sc .w { display: grid; gap: 6px; justify-items: end; align-self: stretch; align-content: space-around; font: 400 13px/1 var(--font); color: var(--sp-ink2); white-space: nowrap; }
 
     /* ---------- badges ---------- */
     .bdg { flex: none; display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; font: 800 8.5px/1 var(--font); letter-spacing: -.02em; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.55); }
@@ -203,6 +212,7 @@
       .sp-mnext .sp-gm { width: 210px; }
       .sp-mstrip { gap: 2px; padding: 8px 0; scroll-padding: 0 8px; }
       .sp-mstrip .sp-gm { width: 168px; border-radius: 4px; }
+      .sp-mstrip .sp-gm.sc { width: 196px; }
       .sp-mstrip .sp-day { width: 64px; font-size: 12px; text-align: center; padding: 0 4px; border-radius: 4px; }
       .sp-mstrip > :first-child { margin-left: 8px; }
       .sp-mstrip > :last-child { margin-right: 8px; }
@@ -772,9 +782,11 @@
     let last = "";
     STRIP = M.map((m) => {
       const day = m.round !== last ? `<div class="sp-day">${esc(ROUNDS.find((r) => r[0] === m.round)[1])}</div>` : ""; last = m.round;
-      const hw = m.hs > m.as || (m.pens && m.pens[0] > m.pens[1]), aw = !hw;
-      const side = (id, s, lose) => `<div class="r${lose ? " lose" : ""}">${bdg(id)} ${id}<span class="s">${s}</span></div>`;
-      return `${day}<a class="sp-gm" href="samples/sports.html#/team/${m.h}"><div class="t">${m.aet ? "AET" : "FT"}, ${esc(fmtD(m.d))}</div>${side(m.h, m.hs, aw)}${side(m.a, m.as, hw)}</a>`;
+      const draw = m.hs === m.as && !m.pens, hw = m.hs > m.as || (m.pens && m.pens[0] > m.pens[1]);
+      const side = (id, sc, lose) => `<div class="r${lose ? " lose" : ""}">${bdg(id)}<span class="c">${id}</span><span class="s">${sc}</span></div>`;
+      const st = m.pens ? "Pens" : m.aet ? "AET" : "FT";
+      const dt = new Date(m.d + "T12:00:00"), dd = `${dt.getDate()} ${dt.toLocaleDateString("en-GB", { month: "short" })}`;
+      return `${day}<a class="sp-gm sc" href="samples/sports.html#/team/${m.h}"><div class="rs">${side(m.h, m.hs, !draw && !hw)}${side(m.a, m.as, !draw && hw)}</div><div class="w"><span>${esc(dd)}</span><span>${st}</span></div></a>`;
     }).join("");
     document.getElementById("strip").innerHTML = STRIP;
   };
