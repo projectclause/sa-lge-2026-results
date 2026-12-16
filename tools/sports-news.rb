@@ -120,6 +120,8 @@ PEOPLE = [
   { "k" => "sifumba", "n" => "Luphumlo Sifumba", "club" => "DUR", "role" => "Midfielder", "img" => "assets/sports/players/durban-city/luphumlo-sifumba.jpg", "re" => /\bLuphumlo\s+Sifumba\b/ },
   { "k" => "ncanana", "n" => "Siphamandla Ncanana", "club" => "DUR", "role" => "Defender", "img" => "assets/sports/players/durban-city/siphamandla-ncanana.jpg", "re" => /\bSiphamandla\s+Ncanana\b/ },
   { "k" => "morris", "n" => "Tashreeq Morris", "club" => "DUR", "role" => "Forward", "img" => "assets/sports/players/durban-city/tashreeq-morris.jpg", "re" => /\bTashreeq\s+Morris\b/ },
+  { "k" => "domingo", "n" => "Haashim Domingo", "club" => "DUR", "role" => "Midfielder", "img" => "assets/sports/players/durban-city/haashim-domingo.jpg", "re" => /\bHaashim\s+Domingo\b/ },
+  { "k" => "nodada", "n" => "Thabo Nodada", "club" => "DUR", "role" => "Midfielder", "img" => "assets/sports/players/durban-city/thabo-nodada.jpg", "re" => /\bThabo\s+Nodada\b/ },
   { "k" => "ndaba", "n" => "Nkosikhona Ndaba", "club" => "ORL", "role" => "Player", "img" => "assets/sports/players/orlando-pirates/nkosikhona-ndaba.jpg", "re" => /\bNdaba\b/ },
   { "k" => "dladla", "n" => "Pitso Dladla", "club" => "ARR", "role" => "Coach", "re" => /\bDladla\b/ },
   { "k" => "dion", "n" => "Junior Dion", "club" => "ARR", "role" => "Striker", "re" => /\bJunior Dion\b|\bDion\b/ },

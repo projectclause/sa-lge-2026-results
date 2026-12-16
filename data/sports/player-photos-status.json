@@ -696,21 +696,9 @@
    "position": "Midfielder"
   },
   {
-   "name": "Haashim Domingo",
-   "club": "Durban City",
-   "no": 7,
-   "position": "Midfielder"
-  },
-  {
    "name": "Lifa Makua",
    "club": "Durban City",
    "no": 16,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Brooklyn Poggenpoel",
-   "club": "Durban City",
-   "no": 18,
    "position": "Midfielder"
   },
   {
@@ -723,12 +711,6 @@
    "name": "Mxolisi Bhengu",
    "club": "Durban City",
    "no": 25,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Thabo Nodada",
-   "club": "Durban City",
-   "no": 26,
    "position": "Midfielder"
   },
   {
@@ -865,6 +847,11 @@
     "team": "Mamelodi Sundowns",
     "no": 12
    },
+   "Brooklyn Poggenpoel": {
+    "img": "assets/sports/players/durban-city/brooklyn-poggenpoel.jpg",
+    "team": "Durban City",
+    "from": "saved-pages.zip 16 Dec: user’s upscaled cut-out, checked against SuperSport’s own 96px photo (same face)"
+   },
    "Bruce Bvuma": {
     "img": "assets/sports/players/kaizer-chiefs/bruce-bvuma.jpg",
     "team": "Kaizer Chiefs",
@@ -967,6 +954,11 @@
     "img": "assets/sports/players/mamelodi-sundowns/grant-kekana.jpg",
     "team": "Mamelodi Sundowns",
     "no": 20
+   },
+   "Haashim Domingo": {
+    "img": "assets/sports/players/durban-city/haashim-domingo.jpg",
+    "team": "Durban City",
+    "from": "saved-pages.zip 16 Dec: user’s upscaled cut-out, checked against SuperSport’s own 96px photo (same face)"
    },
    "Hlumelo Mandla": {
     "img": "assets/sports/players/golden-arrows/hlumelo-mandla.jpg",
@@ -1369,6 +1361,11 @@
     "team": "Kaizer Chiefs",
     "no": 42
    },
+   "Thabo Nodada": {
+    "img": "assets/sports/players/durban-city/thabo-nodada.jpg",
+    "team": "Durban City",
+    "from": "saved-pages.zip 16 Dec: user’s upscaled cut-out, checked against SuperSport’s own 96px photo (same face)"
+   },
    "Thakasani Mbanjwa": {
     "img": "assets/sports/players/golden-arrows/thakasani-mbanjwa.jpg",
     "team": "Golden Arrows",
@@ -1472,7 +1469,7 @@
   ],
   "Renaldo Leaner": "Sent for both Chiefs and Sekhukhune; the sheet has him at Chiefs (#16), so the Chiefs photo is used",
   "AmaZulu (no_bg.zip)": "The 4 AmaZulu files (Maqokolo, Lekoloane, Zikhali, Zouzou Landry) are again half-face promo graphics; none used",
-  "Durban City (16 Dec)": "Haashim Domingo sent twice as two different-looking faces, so neither is used until the user picks one. The unnamed Gemini file was later confirmed by the user as Tashreeq Morris and replaced the first Morris photo."
+  "Durban City (16 Dec)": "Resolved: SuperSport’s own photo shows Haashim Domingo bearded, so the clean-shaven file was the wrong person. Tashreeq Morris’s corrected photo matches SuperSport."
  },
  "still_need_photo_note": "Rebuilt 13 Dec 2026: exactly the players on the real Squad tabs (Sundowns, Chiefs, Arrows, Sekhukhune, AmaZulu, Polokwane City, Durban City) who have no photo yet; every Pirates player has one. Names, numbers and positions as on the Squad tab. Players who have left these clubs are no longer listed.",
  "photos_not_used_left_club": {
