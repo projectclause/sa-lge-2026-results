@@ -240,70 +240,10 @@
    "position": "Forward"
   },
   {
-   "name": "Olwethu Mzimela",
-   "club": "AmaZulu",
-   "no": 1,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Darren Johnson",
-   "club": "AmaZulu",
-   "no": 16,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Faveur Kouassi",
-   "club": "AmaZulu",
-   "no": 24,
-   "position": "Goalkeeper"
-  },
-  {
    "name": "Siphelele Zulu",
    "club": "AmaZulu",
    "no": 31,
    "position": "Goalkeeper"
-  },
-  {
-   "name": "Keegan Allan",
-   "club": "AmaZulu",
-   "no": 5,
-   "position": "Defender"
-  },
-  {
-   "name": "Riaan Hanamub",
-   "club": "AmaZulu",
-   "no": 4,
-   "position": "Defender"
-  },
-  {
-   "name": "Omega Mdaka",
-   "club": "AmaZulu",
-   "no": 3,
-   "position": "Defender"
-  },
-  {
-   "name": "Taariq Fielies",
-   "club": "AmaZulu",
-   "no": 12,
-   "position": "Defender"
-  },
-  {
-   "name": "Nkosikhona Radebe",
-   "club": "AmaZulu",
-   "no": 14,
-   "position": "Defender"
-  },
-  {
-   "name": "Mlondi Mbanjwa",
-   "club": "AmaZulu",
-   "no": 15,
-   "position": "Defender"
-  },
-  {
-   "name": "Keenan Phillips",
-   "club": "AmaZulu",
-   "no": 33,
-   "position": "Defender"
   },
   {
    "name": "Zouzou Landry",
@@ -312,63 +252,9 @@
    "position": "Defender"
   },
   {
-   "name": "Asanda Mzobe",
-   "club": "AmaZulu",
-   "no": 35,
-   "position": "Defender"
-  },
-  {
-   "name": "Minenhle Ngcobo",
-   "club": "AmaZulu",
-   "no": 36,
-   "position": "Defender"
-  },
-  {
-   "name": "Sandile Mthethwa",
-   "club": "AmaZulu",
-   "no": 42,
-   "position": "Defender"
-  },
-  {
-   "name": "Athini Maqokolo",
-   "club": "AmaZulu",
-   "no": 2,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Siyanda Hlangabeza",
-   "club": "AmaZulu",
-   "no": 6,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Kgomotjo Lekoloane",
-   "club": "AmaZulu",
-   "no": 8,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Liam Bern",
-   "club": "AmaZulu",
-   "no": 17,
-   "position": "Midfielder"
-  },
-  {
    "name": "Neo Mokoena",
    "club": "AmaZulu",
    "no": 18,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Sphamandla Zikhali",
-   "club": "AmaZulu",
-   "no": 19,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Tebogo Mashigo",
-   "club": "AmaZulu",
-   "no": 20,
    "position": "Midfielder"
   },
   {
@@ -376,60 +262,6 @@
    "club": "AmaZulu",
    "no": 22,
    "position": "Midfielder"
-  },
-  {
-   "name": "Hendrick Ekstein",
-   "club": "AmaZulu",
-   "no": 27,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Gape Moralo",
-   "club": "AmaZulu",
-   "no": 38,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Luyolo Slatsha",
-   "club": "AmaZulu",
-   "no": 44,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Langelihle Mhlongo",
-   "club": "AmaZulu",
-   "no": 50,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Siphesihle Maduna",
-   "club": "AmaZulu",
-   "no": 10,
-   "position": "Forward"
-  },
-  {
-   "name": "Andiswa Sithole",
-   "club": "AmaZulu",
-   "no": 11,
-   "position": "Forward"
-  },
-  {
-   "name": "Thandolwenkosi Ngwenya",
-   "club": "AmaZulu",
-   "no": 23,
-   "position": "Forward"
-  },
-  {
-   "name": "Moses Shumah",
-   "club": "AmaZulu",
-   "no": 45,
-   "position": "Forward"
-  },
-  {
-   "name": "Thapelo Matlhoko",
-   "club": "AmaZulu",
-   "no": 21,
-   "position": "Forward"
   },
   {
    "name": "Oscarine Masuluke",
@@ -1576,5 +1408,38 @@
    "team": "Durban City",
    "why": "Photo sent 16 Dec, but he is not in the current Durban City squad; not saved"
   }
+ },
+ "photos_added_16dec_amazulu": {
+  "note": "AmaZulu cut-outs sent by the owner (transparent PNG), cropped on white",
+  "players": [
+   "Andiswa Sithole",
+   "Asanda Mzobe",
+   "Athini Maqokolo",
+   "Darren Johnson",
+   "Faveur Kouassi",
+   "Gape Moralo",
+   "Hendrick Ekstein",
+   "Keegan Allan",
+   "Keenan Phillips",
+   "Kgomotjo Lekoloane",
+   "Langelihle Mhlongo",
+   "Liam Bern",
+   "Luyolo Slatsha",
+   "Minenhle Ngcobo",
+   "Mlondi Mbanjwa",
+   "Moses Shumah",
+   "Nkosikhona Radebe",
+   "Olwethu Mzimela",
+   "Omega Mdaka",
+   "Riaan Hanamub",
+   "Sandile Mthethwa",
+   "Siphesihle Maduna",
+   "Siyanda Hlangabeza",
+   "Sphamandla Zikhali",
+   "Taariq Fielies",
+   "Tebogo Mashigo",
+   "Thandolwenkosi Ngwenya",
+   "Thapelo Matlhoko"
+  ]
  }
 }
