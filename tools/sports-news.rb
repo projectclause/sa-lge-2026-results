@@ -138,7 +138,7 @@ PEOPLE = [
   { "k" => "mokoane", "n" => "Tshepo Mokoane", "club" => "SEK", "role" => "Player", "re" => /\bMokoane\b/ },
   { "k" => "ngwenya", "n" => "Thandolwenkosi Ngwenya", "club" => "AMA", "role" => "Forward", "img" => "assets/sports/players/amazulu/thandolwenkosi-ngwenya.jpg", "re" => /\bNgwenya\b/ },
   { "k" => "fielies", "n" => "Taariq Fielies", "club" => "AMA", "role" => "Defender", "img" => "assets/sports/players/amazulu/taariq-fielies.jpg", "re" => /\bFielies\b/ },
-  { "k" => "lwamba", "n" => "Jean Lwamba", "club" => "DUR", "role" => "Player", "re" => /\bLwamba\b/ },
+  { "k" => "lwamba", "n" => "Jean Lwamba", "club" => "DUR", "role" => "Player", "img" => "assets/sports/players/durban-city/jean-lwamba.jpg", "re" => /\bLwamba\b/ },
   { "k" => "poggenpoel", "n" => "Brooklyn Poggenpoel", "club" => "DUR", "role" => "Midfielder", "re" => /\bPoggenpoel\b/ },
   { "k" => "benyoussef", "n" => "Khalil Ben Youssef", "club" => "DUR", "role" => "Coach", "re" => /\bBen Youssef\b/ },
   { "k" => "bdlamini", "n" => "Bonginkosi Dlamini", "club" => "POL", "role" => "Player", "re" => /\bBonginkosi Dlamini\b/ },
