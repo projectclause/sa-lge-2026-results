@@ -1071,13 +1071,14 @@
     slot.innerHTML = `<div class="nw-pc"><div class="nw-pc-h">${pring(p, p.reports)}<span><b>${esc(p.n)} ${pbdg(p)}</b><small>${esc(p.role)}${p.club ? `, ${esc(T[p.club].n)}` : ""} · ${p.reports} ${p.reports === 1 ? "report" : "reports"}</small></span></div>${rs.map(repA).join("")}</div>`;
   });
   // bracket: QF → SF (aggregate) → Final
-  const tie = (a, b, sa, sb, wid, note, me) => `<div class="bk-tie">${[[a, sa], [b, sb]].map(([id, s]) => `<a class="bk-t${id === wid ? " win" : ""}${id === me ? " me" : ""}" href="samples/sports.html#/team/${id}">${bdg(id, "b28")}<span>${esc(T[id].s)}</span><b>${s}</b></a>`).join("")}${note ? `<small>${esc(note)}</small>` : ""}</div>`;
+  // the winner always on top
+  const tie = (a, b, sa, sb, wid, note, me) => `<div class="bk-tie">${(wid === b ? [[b, sb], [a, sa]] : [[a, sa], [b, sb]]).map(([id, s]) => `<a class="bk-t${id === wid ? " win" : ""}${id === me ? " me" : ""}" href="samples/sports.html#/team/${id}">${bdg(id, "b28")}<span>${esc(T[id].s)}</span><b>${s}</b></a>`).join("")}${note ? `<small>${esc(note)}</small>` : ""}</div>`;
   const bracketH = (me) => {
     const q = M.filter((m) => m.round === "qf"), s = M.filter((m) => m.round === "sf");
-    const sfTie = (h, a) => { const l1 = s.find((m) => m.h === h && m.a === a), l2 = s.find((m) => m.h === a && m.a === h); const ah = l1.hs + l2.as, aa = l1.as + l2.hs; const w = [s1, s2].includes(h) ? h : a; return tie(h, a, ah, aa, w, `Agg. ${l1.hs}–${l1.as}, ${l2.as}–${l2.hs}${pensT(l2)}`, me); };
+    const sfTie = (h, a) => { const l1 = s.find((m) => m.h === h && m.a === a), l2 = s.find((m) => m.h === a && m.a === h); const ah = l1.hs + l2.as, aa = l1.as + l2.hs; const w = [s1, s2].includes(h) ? h : a; const legs = [l1, l2].sort((x, y) => x.d.localeCompare(y.d)).map((m) => m.h === w ? `${m.hs}–${m.as}` : `${m.as}–${m.hs}`); const wa = w === h ? ah : aa, la = w === h ? aa : ah; return tie(h, a, ah, aa, w, wa === la && l2.away ? `${T[w].s} through on away goals, ${wa}–${la} on aggregate (${legs.join(", ")})` : `${T[w].s} won ${wa}–${la} on aggregate (${legs.join(", ")})${pensT(l2)}`, me); };
     const sfPairs = [[qw[0], qw[1]], [qw[2], qw[3]]];
     return `<div class="bk">
-      <div class="bk-col"><h3>Quarter-finals</h3>${q.map((m) => tie(m.h, m.a, m.hs, m.as, winner2(m), `${fmtD(m.d)}${pensT(m)}`, me)).join("")}</div>
+      <div class="bk-col"><h3>Quarter-finals</h3>${sfPairs.flatMap(([x, y]) => ([s1, s2].includes(y) ? [y, x] : [x, y])).map((id) => q.find((m) => winner2(m) === id)).map((m) => tie(m.h, m.a, m.hs, m.as, winner2(m), `${fmtD(m.d)}${pensT(m)}`, me)).join("")}</div>
       <div class="bk-col"><h3>Semi-finals</h3>${sfPairs.map(([h, a]) => sfTie(h, a)).join("")}</div>
       <div class="bk-col"><h3>Final</h3>${tie(fin.h, fin.a, fin.hs, fin.as, champ, `${fmtD(fin.d)}${pensT(fin)}`, me)}<div class="bk-champ">${bdg(champ, "b36")}<span><small>Winners</small>${esc(T[champ].n)}</span></div></div>
     </div>`;
