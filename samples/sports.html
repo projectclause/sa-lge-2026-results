@@ -52,7 +52,11 @@
     .sp-gm .r.lose { color: var(--sp-ink3); }
     /* match page */
     a.sqr-go { color: inherit; text-decoration: none; } a.mt-lead { color: inherit; text-decoration: none; }
-    .sp-mhead .pl-hh { padding: 0 0 6px; }
+    /* player page: the bar stays put and the page fades softly beneath it, like the reference */
+    .sp-mhead:has(.pl-hh) { background: linear-gradient(#fff 0%, rgba(255,255,255,.92) 70%, rgba(255,255,255,0) 100%); color: var(--sp-ink); box-shadow: none; -webkit-backdrop-filter: blur(1.5px); backdrop-filter: blur(1.5px); -webkit-mask-image: linear-gradient(#000 75%, transparent); mask-image: linear-gradient(#000 75%, transparent); }
+    .sp-mhead:has(.pl-hh) .sp-circ { background: #fff; color: var(--sp-ink); box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+    .sp-mhead:has(.pl-hh) .sp-mh-row .sp-mh-brand.mt-title { color: var(--sp-ink); }
+    .sp-mhead .pl-hh { height: 14px; }
     .pl-head { display: grid; grid-template-columns: 108px 1fr; gap: 20px; align-items: center; padding: 18px 16px 20px; border-bottom: 1px solid var(--sp-line); }
     .pl-ph { position: relative; width: 108px; height: 108px; border-radius: 50%; background: #eee; }
     .pl-ph img { width: 108px; height: 108px; border-radius: 50%; object-fit: cover; }
@@ -1227,7 +1231,7 @@
     } else {
       document.documentElement.style.setProperty("--mh", "#161616");
       if (page === "player" && T[a]) { html = playerV(a, b); cur = "teams";
-        mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/team/${a}/squad" aria-label="Back" data-back>‹</a><span class="sp-mh-brand mt-title">Player</span><span class="sp-circ" style="visibility:hidden"></span></div><div class="mt-head pl-hh"></div>`; document.documentElement.style.setProperty("--mh", "#fff"); }
+        mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/team/${a}/squad" aria-label="Back" data-back>‹</a><span class="sp-mh-brand mt-title">Player</span><span class="sp-circ" style="visibility:hidden"></span></div><div class="pl-hh"></div>`; document.documentElement.style.setProperty("--mh", "#fff"); }
       else if (page === "match" && M[+a]) { const mm = M[+a]; html = `<div class="mt-desk">${(matchV(+a), MATCH_HEAD)}</div>` + matchV(+a); cur = "fixtures";
         mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/fixtures/${mm.d}" aria-label="Back" data-back>‹</a><span class="sp-mh-brand mt-title">${mm.h} v ${mm.a}</span><button class="sp-circ" type="button" aria-label="Share" data-share><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m0 0-4 4m4-4 4 4"/><path d="M5 11v9h14v-9"/></svg></button></div>${MATCH_HEAD}`; document.documentElement.style.setProperty("--mh", "#fff"); }
       else if (page === "bracket") { html = `<h1 class="sp-h1">MTN 8 bracket</h1>${bracketH(null)}${recordH(null)}`; cur = "bracket"; }
