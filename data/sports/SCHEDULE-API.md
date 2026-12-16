@@ -59,3 +59,29 @@ One JSON file per competition and season, for example:
 * Before kick-off a match shows the clubs' log positions and the kick-off time; during the match "Live" and
   the score; afterwards the score, `FT`/`AET`/`Pens`, the scorers and the report.
 * Nothing is shown that the API does not supply: no invented times, positions or scores.
+
+## League table (log)
+
+For a league, a second file per competition and season:
+
+    data/sports/betway-premiership-2026-27/table.json
+
+```json
+{
+  "competition": "Betway Premiership",
+  "updated": "2026-12-16T21:30:00+02:00",
+  "rows": [
+    { "pos": 1, "club": "SUN", "gp": 12, "w": 10, "d": 2, "l": 0, "gf": 35, "ga": 10, "pts": 32, "form": ["W", "W", "D", "W", "W"], "zone": "caf-cl" }
+  ]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `pos` | Log position. Also used for "5th in Betway Prem" on the Schedule. |
+| `gp`, `w`, `d`, `l`, `gf`, `ga`, `pts` | Games, wins, draws, losses, goals for and against, points. |
+| `form` | Last five results, oldest first. |
+| `zone` | Optional colour band on the left of the row (e.g. `caf-cl`, `caf-cc`, `relegation`). |
+
+Each club's Table tab shows the whole log with that club's row highlighted. A cup (MTN 8) has no log, so the page
+orders clubs by how far they got, then goal difference.

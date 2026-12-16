@@ -51,6 +51,23 @@
     .sp-gm .r .s { margin-left: auto; font-weight: 700; }
     .sp-gm .r.lose { color: var(--sp-ink3); }
     /* match page */
+    /* club Table tab */
+    .lg-wrap { padding: 6px 0 10px; }
+    .lg-h { font: 800 22px/1.1 var(--font); margin: 18px 16px 12px; }
+    .lg-scroll { overflow-x: auto; scrollbar-width: none; }
+    .lg-scroll::-webkit-scrollbar { display: none; }
+    .lg { border-collapse: collapse; min-width: 100%; font: 400 15px/1 var(--font); }
+    .lg th { font: 400 13.5px/1 var(--font); color: var(--sp-ink2); padding: 12px 10px; text-align: center; white-space: nowrap; border-bottom: 1px solid var(--sp-line); }
+    .lg td { padding: 0 10px; height: 52px; text-align: center; border-bottom: 1px solid var(--sp-line); white-space: nowrap; }
+    .lg th.tm, .lg td.tm { text-align: left; position: sticky; left: 34px; background: #fff; z-index: 1; padding-left: 4px; }
+    .lg td.pos, .lg th:first-child { position: sticky; left: 0; background: #fff; z-index: 1; width: 34px; min-width: 34px; padding: 0 0 0 10px; color: var(--sp-ink2); text-align: left; }
+    .lg td.tm a { display: flex; align-items: center; gap: 10px; color: var(--sp-ink); text-decoration: none; padding-right: 14px; }
+    .lg td.tm .bdg { width: 26px; height: 26px; } .lg td.tm b { font-weight: 700; }
+    .lg td.rc { font-size: 13.5px; color: var(--sp-ink2); }
+    .lg tr.me td { background: #f0f0f0; } .lg tr.me td.pos { box-shadow: inset 5px 0 0 var(--me, #888); }
+    .lg .gd-p { color: #1e6b35; } .lg .gd-n { color: #c0392b; }
+    .lg td.fm { text-align: left; } .lg td.fm .mt-form { margin: 0; }
+    .lg-note { margin: 12px 16px 0; font: 400 12.5px/1.45 var(--font); color: var(--sp-ink3); }
     .sc-c .sc-lbl { font-size: 13px; margin-bottom: 10px; }
     .sc-c .sc-r { font-size: 17px; font-weight: 500; }
     .sc-c .sc-r b { font-size: 18px; }
@@ -1153,6 +1170,15 @@
 
   // Club schedule: one tab per month with its game count, opening on this month (else the next month with games,
   // else the latest); compact cards with the winner marked, like a club schedule in a sports app.
+  // Club Table tab: every MTN 8 club with this club highlighted. A cup has no points, so clubs are ordered by how far
+  // they got, then goal difference. A league fed by our API would show its real log with points in the same table.
+  const tableH = (me) => {
+    const reached = ["", "QF", "SF", "Final", "Winners"];
+    const form = (id) => M.filter((x) => x.h === id || x.a === id).slice(-5).map((x) => { const r = resultFor(x, id); return `<i class="f-${r}">${r}</i>`; }).join("");
+    const rows = ORDER.map((r, i) => { const id = r.t.id, gd = r.gf - r.ga; return `<tr class="${id === me ? "me" : ""}" style="${id === me ? `--me:${T[id].c1 === "#111111" ? T[id].c2 : T[id].c1}` : ""}"><td class="pos">${i + 1}</td><td class="tm"><a href="samples/sports.html#/team/${id}/table">${bdg(id, "b28")}<b>${id}</b></a></td><td>${r.gp}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf}</td><td>${r.ga}</td><td class="${gd > 0 ? "gd-p" : gd < 0 ? "gd-n" : ""}">${gd > 0 ? "+" : ""}${gd}</td><td class="rc">${reached[STAGE[id]]}</td><td class="fm"><span class="mt-form">${form(id)}</span></td></tr>`; }).join("");
+    return `<div class="lg-wrap"><h2 class="lg-h">MTN 8 2026</h2><div class="lg-scroll"><table class="lg"><thead><tr><th></th><th class="tm">Team</th><th>GP</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Reached</th><th class="fm">Form</th></tr></thead><tbody>${rows}</tbody></table></div>
+      <p class="lg-note">A cup has no points table, so clubs are ordered by how far they got, then goal difference. Scores include extra time.</p></div>`;
+  };
   const clubSched = (id, want) => {
     const games = SCHED.filter((m) => m.home === id || m.away === id);
     const months = [...new Set(games.map((m) => m.date.slice(0, 7)))].sort();
@@ -1181,6 +1207,7 @@
         ${clubSched(id, month)}`;
     }
     if (tab === "bracket") return `<h2 class="sp-h2">MTN 8 bracket</h2>${bracketH(id)}`;
+    if (tab === "table") return tableH(id);
     if (tab === "squad" && REAL_SQUAD[id]) {
       // a real squad: the club's own squad page, with shirt numbers from the club's 2026/27 numbers list
       const R = REAL_SQUAD[id];
@@ -1238,7 +1265,7 @@
   };
 
   // ---------------- router ----------------
-  const TTABS = [["", "Home"], ["results", "Schedule"], ["bracket", "Bracket"], ["stats", "Stats"], ["squad", "Squad"]];
+  const TTABS = [["", "Home"], ["results", "Schedule"], ["table", "Table"], ["bracket", "Bracket"], ["stats", "Stats"], ["squad", "Squad"]];
   let renders = 0;
   const render = () => {
     try { if (renders++) sessionStorage.setItem("sp-inapp", "1"); } catch (e) {}
