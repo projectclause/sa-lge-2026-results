@@ -51,6 +51,14 @@
     .sp-gm .r .s { margin-left: auto; font-weight: 700; }
     .sp-gm .r.lose { color: var(--sp-ink3); }
     /* match page */
+    .sc-c .sc-lbl { font-size: 13px; margin-bottom: 10px; }
+    .sc-c .sc-r { font-size: 17px; font-weight: 500; }
+    .sc-c .sc-r b { font-size: 18px; }
+    .sc-c .sc-r .sc-win { width: 10px; font-style: normal; font-size: 9px; color: var(--sp-ink); margin-left: -4px; }
+    .sc-c .sc-r.lose .bdg { opacity: .35; }
+    .sc-c .sc-when { gap: 4px; font: 400 13px/1.25 var(--font); color: var(--sp-ink2); }
+    .sc-c .sc-when b { font-weight: 700; color: var(--sp-ink); }
+    .sc-months a b { letter-spacing: .02em; }
     a.sqr-go { color: inherit; text-decoration: none; } a.mt-lead { color: inherit; text-decoration: none; }
     /* player page: the bar stays put and the page fades softly beneath it, like the reference */
     .sp-mhead:has(.pl-hh) { background: linear-gradient(#fff 0%, rgba(255,255,255,.92) 70%, rgba(255,255,255,0) 100%); color: var(--sp-ink); box-shadow: none; -webkit-backdrop-filter: blur(1.5px); backdrop-filter: blur(1.5px); -webkit-mask-image: linear-gradient(#000 75%, transparent); mask-image: linear-gradient(#000 75%, transparent); }
@@ -330,6 +338,7 @@
       .sc-weeks a { flex: 0 0 calc(100% / 7); min-width: 0; padding: 11px 0 10px; }
       .sc-weeks a b { font-size: 12.5px; }
       .sc-weeks a small { font-size: 11px; white-space: nowrap; }
+      .sc-months a { flex: 0 0 auto; min-width: 74px; padding: 11px 14px 10px; }
       .sc-weeks { margin: 0 -0px 0; }
       /* phone: score boxes the same size as the home page's results boxes (136 x 72, 4px gaps) */
       .sp-mstrip .sp-gm.sc { width: 136px; height: 72px; box-sizing: border-box; column-gap: 6px; padding: 7px 8px; }
@@ -1142,7 +1151,24 @@
   };
   const teamsV = () => `<h1 class="sp-h1">MTN 8 clubs</h1><div class="sp-teams">${TEAMS.slice().sort((a, b) => a.n.localeCompare(b.n)).map((t) => `<a href="samples/sports.html#/team/${t.id}">${bdg(t.id, "b36")} ${esc(t.n)}</a>`).join("")}</div>`;
 
-  const teamV = (id, tab) => {
+  // Club schedule: one tab per month with its game count, opening on this month (else the next month with games,
+  // else the latest); compact cards with the winner marked, like a club schedule in a sports app.
+  const clubSched = (id, want) => {
+    const games = SCHED.filter((m) => m.home === id || m.away === id);
+    const months = [...new Set(games.map((m) => m.date.slice(0, 7)))].sort();
+    if (!months.length) return "";
+    const now = todaySA().slice(0, 7), mo = months.includes(want) ? want : months.includes(now) ? now : months.find((x) => x > now) || months[months.length - 1];
+    const label = (ym) => { const d = new Date(ym + "-15T12:00:00"), yr = d.getFullYear() !== new Date(todaySA()).getFullYear() ? ` ’${String(d.getFullYear()).slice(2)}` : ""; return d.toLocaleDateString("en-GB", { month: "short" }).toUpperCase() + yr; };
+    const tabs = months.map((ym) => { const n = games.filter((m) => m.date.startsWith(ym)).length; return `<a href="samples/sports.html#/team/${id}/results/${ym}"${ym === mo ? ' aria-current="true"' : ""}><b>${label(ym)}</b><small>${n} ${n === 1 ? "GAME" : "GAMES"}</small></a>`; }).join("");
+    const card = (m) => {
+      const played = m.status === "ft" || m.status === "live", w = played ? winner2(M[m.idx]) : null;
+      const row = (tid, sc) => `<span class="sc-r${w && w !== tid ? " lose" : ""}">${bdg(tid, "b28")}<span class="n">${esc(T[tid].n)}</span>${played ? `<b>${sc}</b><em class="sc-win">${w === tid ? "◀" : ""}</em>` : ""}</span>`;
+      const x = dD(m.date), day = `${x.toLocaleDateString("en-GB", { weekday: "short" })}, ${x.getDate()}/${x.getMonth() + 1}`;
+      return `<a class="sc-card sc-c" href="samples/sports.html#/match/${m.idx}"><div class="sc-lbl">Matchweek ${m.week}</div><div class="sc-main"><div class="sc-rows">${row(m.home, m.hs)}${row(m.away, m.as)}</div><div class="sc-when">${played ? `<b>${esc(m.result || "FT")}</b><span>${esc(day)}</span>` : `<span>${esc(day)}</span>${m.ko ? `<b>${esc(m.ko)}</b>` : ""}`}</div></div></a>`;
+    };
+    return `<nav class="sc-weeks sc-months" aria-label="Months">${tabs}</nav><div class="sc-list sc-clist">${games.filter((m) => m.date.startsWith(mo)).map(card).join("")}</div>`;
+  };
+  const teamV = (id, tab, month) => {
     const t = T[id], P = squad(id), gk = P.filter((p) => p.p === "GK"), out = P.filter((p) => p.p !== "GK");
     const mine = M.filter((m) => m.h === id || m.a === id);
     const nm = (p) => `<td data-v="${esc(p.n)}"><span class="pl">${av}<span class="nm">${esc(p.n)}<span>#${p.no}</span></span></span></td>`;
@@ -1152,7 +1178,7 @@
         <div class="sp-fix-d sp-tbl-w"><table class="sp-tbl"><thead><tr><th>Date</th><th>Opponent</th><th>Result</th><th>Round</th><th>Location</th></tr></thead><tbody>
         ${mine.map((m) => { const home = m.h === id, o = home ? m.a : m.h, us = home ? m.hs : m.as, them = home ? m.as : m.hs, res = m.round === "sf" ? (us > them ? "W" : us < them ? "L" : "D") : (winner2(m) === id ? "W" : "L"); return `<tr><td>${esc(fmtD(m.d))}</td><td><a class="sp-team" href="samples/sports.html#/team/${o}">(${home ? "H" : "A"}) ${bdg(o)} ${esc(T[o].s)}</a></td><td><span class="res ${res}">${res}</span> <span class="sc">${home ? `<b>${us}</b> - <span class="dim">${them}</span>` : `<span class="dim">${them}</span> - <b>${us}</b>`}</span>${pensT(m)}</td><td>${esc(rname(m))}</td><td>${esc(m.venue || T[m.h].ground)}</td></tr>`; }).join("")}
         </tbody></table></div>
-        <div class="sc-list">${SCHED.filter((m) => m.home === id || m.away === id).map(schedCard).join("")}</div>`;
+        ${clubSched(id, month)}`;
     }
     if (tab === "bracket") return `<h2 class="sp-h2">MTN 8 bracket</h2>${bracketH(id)}`;
     if (tab === "squad" && REAL_SQUAD[id]) {
@@ -1217,7 +1243,7 @@
   const render = () => {
     try { if (renders++) sessionStorage.setItem("sp-inapp", "1"); } catch (e) {}
     newsRound = null; // each page opens on its latest round
-    const [page, a, b] = (location.hash.replace(/^#\/?/, "") || "").split("/");
+    const [page, a, b, c] = (location.hash.replace(/^#\/?/, "") || "").split("/");
     let html = "", mh = "", dn = "", cur = "home";
     const lnav = [["teams", "Clubs"], ["fixtures", "Schedule"], ["bracket", "Bracket"]];
     const top = (sel) => lnav.map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("");
@@ -1229,7 +1255,7 @@
       const tabs = TTABS.map(([k, l]) => `<a href="samples/sports.html#/team/${a}${k ? "/" + k : ""}"${k === tab ? ' aria-current="page"' : ""}>${l}</a>`).join("");
       mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/teams" aria-label="Back">‹</a>${tab ? `<span class="sp-mh-id">${bdg(a, "b40")}<b>${esc(t.n)}</b><small>${STAGE_L[STAGE[a]]}</small></span>` : ""}<button class="sp-circ" type="button" aria-label="More">•••</button></div>
         ${tab ? "" : `<div class="sp-mh-mid">${bdg(a, "b64")}<b>${esc(t.n)}</b><small>${STAGE_L[STAGE[a]]}</small></div>`}<nav class="sp-mtabs">${tabs}</nav>`;
-      html = `<div class="sp-thead"><div class="sp-tid">${bdg(a, "b64")}<div><b>${esc(t.n)}</b><small>${STAGE_L[STAGE[a]]}</small></div></div><nav class="sp-ttabs">${tabs}</nav><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow ${esc(t.s)}</button></div>${teamV(a, tab)}`;
+      html = `<div class="sp-thead"><div class="sp-tid">${bdg(a, "b64")}<div><b>${esc(t.n)}</b><small>${STAGE_L[STAGE[a]]}</small></div></div><nav class="sp-ttabs">${tabs}</nav><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow ${esc(t.s)}</button></div>${teamV(a, tab, c)}`;
       dn = top(""); cur = "teams";
     } else {
       document.documentElement.style.setProperty("--mh", "#161616");
