@@ -956,7 +956,9 @@
   const todaySA = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Johannesburg" }).format(new Date());
   const SCHED = M.map((m) => {
     const f1 = m.round === "sf" && m.leg === 2 ? M.find((x) => x.round === "sf" && x.leg === 1 && x.h === m.a && x.a === m.h) : null;
-    return { date: m.d, ko: m.ko || null, label: rname(m), home: m.h, away: m.a, hs: m.hs, as: m.as,
+    // MTN 8 match weeks: four weekends (quarter-finals, semi-final first legs, second legs, final)
+    const wk = m.round === "qf" ? 1 : m.round === "sf" ? 1 + m.leg : 4;
+    return { date: m.d, ko: m.ko || null, week: wk, label: `Matchweek ${wk} · ${rname(m)}`, home: m.h, away: m.a, hs: m.hs, as: m.as,
       status: "ft", result: m.pens ? "Pens" : m.aet ? "AET" : "FT", venue: m.venue, goals: m.goals, report: m.src,
       grey: m.round !== "sf", agg: f1 ? [m.hs + f1.as, m.as + f1.hs, !!m.away] : null };
   });
@@ -987,7 +989,7 @@
     const repCell = (m) => !m.report ? "" : isPSL(m.report) ? "PSL" : `<a href="${esc(m.report)}" target="_blank" rel="noopener">${esc(host(m.report))} ↗</a>`;
     return `<h1 class="sp-h1">MTN 8 schedule &amp; results</h1>
       <nav class="sc-weeks" aria-label="Match days">${days.map(tab).join("")}</nav>
-      <div class="sp-fix-d sp-tbl-w"><table class="sp-tbl"><thead><tr><th>Round</th><th>Home</th><th>Result</th><th>Away</th><th>Location</th><th>Report</th></tr></thead><tbody>
+      <div class="sp-fix-d sp-tbl-w"><table class="sp-tbl"><thead><tr><th>Matchweek</th><th>Home</th><th>Result</th><th>Away</th><th>Location</th><th>Report</th></tr></thead><tbody>
       ${list.map((m) => `<tr><td>${esc(m.label)}</td><td><a class="sp-team" href="samples/sports.html#/team/${m.home}">${bdg(m.home, "b28")} ${esc(T[m.home].n)}</a></td><td><b>${m.hs} – ${m.as}</b>${m.result && m.result !== "FT" ? ` (${esc(m.result)})` : ""}</td><td><a class="sp-team" href="samples/sports.html#/team/${m.away}">${bdg(m.away, "b28")} ${esc(T[m.away].n)}</a></td><td>${esc(m.venue || "")}</td><td>${repCell(m)}</td></tr>`).join("")}
       </tbody></table></div><div class="sc-list">${list.map(schedCard).join("")}</div>`;
   };
