@@ -36,6 +36,10 @@
   .gb-th{position:absolute;top:4px;bottom:4px;border-radius:999px;background:#121212;box-shadow:0 4px 12px rgba(0,0,0,.25);transition:left .38s cubic-bezier(.2,.8,.2,1),width .38s cubic-bezier(.2,.8,.2,1)}
   .gb-s{position:relative;height:52px;width:52px;flex:none;border-radius:999px;display:flex;align-items:center;gap:10px;padding:0 15px;overflow:hidden;cursor:pointer;margin-left:auto;transition:width .4s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
   .gb-s>svg{width:20px;height:20px;flex:none;color:#121212}
+  .gb-orb{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;pointer-events:none;transition:opacity .2s}
+  .gb:not(.open) .gb-s{background:#000;border-color:transparent;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+  .gb:not(.open) .gb-s>svg{opacity:0}
+  .gb.open .gb-orb{opacity:0}
   .gb-in{flex:1;min-width:0;border:0;background:transparent;font:500 16px "DM Sans",sans-serif;color:#121212;outline:0;opacity:0;pointer-events:none;transition:opacity .2s .15s}
   .gb-in::placeholder{color:#8a8a8a}
   .gb-in::-webkit-search-cancel-button,.gb-in::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
@@ -89,6 +93,55 @@
   else document.body.append(res, bar);
 
   const gl = bar.querySelector(".gb-gl"), th = bar.querySelector(".gb-th"), box = bar.querySelector(".gb-s"), input = bar.querySelector(".gb-in"), xb = bar.querySelector(".gb-x");
+
+  // The closed search button is a glass sphere: light streaks split into colour, drawn on a small canvas and gently moving.
+  // It starts only after the page has loaded, runs at 30 frames a second, pauses when off screen or in a hidden tab, and holds still
+  // for readers who ask for reduced motion. Opening the search hides it and shows the normal search field.
+  // the light is drawn once into three layers (streaks, glare, rim); each frame only moves and fades those layers
+  const sphereLayers = (W) => {
+    const R = W / 2 * 0.985, c = W / 2, u = R / 100, D = Math.PI / 180;
+    const mk = () => { const k = document.createElement("canvas"); k.width = k.height = W; const x = k.getContext("2d"); x.globalCompositeOperation = "lighter"; return [k, x]; };
+    const streak = (ctx, ox, oy, rx, ry, a0, a1, width, blur, bands, alpha) => {
+      ctx.save(); ctx.filter = `blur(${blur * u}px)`; ctx.lineCap = "round";
+      bands.forEach(([col, off, w]) => { ctx.beginPath(); ctx.ellipse(c + ox * u, c + oy * u, (rx + off) * u, (ry + off) * u, 0, a0, a1); ctx.strokeStyle = col; ctx.globalAlpha = alpha; ctx.lineWidth = (w || width) * u; ctx.stroke(); });
+      ctx.restore();
+    };
+    const [A, a] = mk(), [G, g] = mk(), [M, m] = mk();
+    streak(a, 6, 118, 236, 204, 222 * D, 282 * D, 5, 3, [["#8fb6ff", 3], ["#ffffff", 0], ["#bcd3ff", -2.5]], 0.55);
+    streak(a, -6, 150, 262, 206, 203 * D, 334 * D, 2.4, 0.8, [["#ff2a1a", 3.4, 1.6], ["#ff7a00", 2.5, 1.6], ["#ffd400", 1.7, 1.5], ["#3ee05a", 0.8, 1.5], ["#15a8ff", 0, 1.5], ["#2a4dff", -0.9, 1.6], ["#3b1cff", -1.8, 1.8]], 0.8);
+    streak(a, -6, 150, 262, 206, 206 * D, 330 * D, 7, 6, [["#1626a8", -9]], 0.5);
+    a.save(); a.filter = `blur(${10 * u}px)`; a.globalAlpha = 0.22; a.fillStyle = "#d8dce6"; a.beginPath(); a.ellipse(c + 60 * u, c - 16 * u, 34 * u, 11 * u, -0.18, 0, Math.PI * 2); a.fill(); a.restore();
+    streak(a, 10, 300, 280, 226, 215 * D, 335 * D, 8, 6, [["#ffffff", 0], ["#ffae40", -4]], 0.18);
+    streak(g, -6, 262, 300, 216, 206 * D, 334 * D, 8, 3.6, [["#1a2fd0", 12, 8], ["#5aa8ff", 7, 5], ["#eaf6ff", 2.5, 6], ["#ffffff", 0, 7]], 0.9);
+    streak(g, -40, 262, 300, 216, 206 * D, 262 * D, 12, 5, [["#ffffff", 1]], 0.55);
+    streak(g, -6, 262, 300, 216, 212 * D, 330 * D, 2.8, 1.3, [["#ffe14d", -5.2], ["#ffa31a", -7.0], ["#ff5d14", -8.6]], 0.95);
+    const rim = m.createRadialGradient(c, c, R * 0.86, c, c, R); rim.addColorStop(0, "rgba(0,0,0,0)"); rim.addColorStop(0.8, "rgba(120,140,190,.05)"); rim.addColorStop(1, "rgba(200,215,255,.26)");
+    m.fillStyle = rim; m.beginPath(); m.arc(c, c, R, 0, Math.PI * 2); m.fill();
+    m.filter = `blur(${9 * u}px)`; m.globalAlpha = 0.35; m.fillStyle = "#fff"; m.beginPath(); m.ellipse(c - 84 * u, c + 40 * u, 12 * u, 20 * u, 0.4, 0, Math.PI * 2); m.fill();
+    m.globalAlpha = 0.25; m.fillStyle = "#ffb347"; m.beginPath(); m.ellipse(c - 40 * u, c + 78 * u, 26 * u, 7 * u, 0.2, 0, Math.PI * 2); m.fill();
+    return { A, G, M, R, c, u };
+  };
+  let L = null;
+  const sphere = (cv, t) => {
+    const W = cv.width; if (!L || L.A.width !== W) L = sphereLayers(W);
+    const ctx = cv.getContext("2d"), { R, c, u } = L;
+    const sway = Math.sin(t * 1.0) * 0.07, lift = Math.sin(t * 0.75) * 2.2 * u, pulse = 0.82 + 0.18 * Math.sin(t * 1.9);
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalCompositeOperation = "source-over"; ctx.globalAlpha = 1; ctx.clearRect(0, 0, W, W);
+    ctx.save(); ctx.beginPath(); ctx.arc(c, c, R, 0, Math.PI * 2); ctx.clip(); ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, W);
+    ctx.globalCompositeOperation = "lighter";
+    ctx.save(); ctx.translate(c, c); ctx.rotate(sway); ctx.translate(-c, -c + lift); ctx.drawImage(L.A, 0, 0); ctx.globalAlpha = pulse; ctx.drawImage(L.G, 0, 0); ctx.restore();
+    ctx.globalAlpha = 0.65 + 0.35 * pulse; ctx.drawImage(L.M, 0, 0); ctx.restore();
+  };
+  (() => {
+    const cv = document.createElement("canvas"); cv.className = "gb-orb"; cv.setAttribute("aria-hidden", "true");
+    const px = Math.round(52 * Math.min(devicePixelRatio || 1, 3)); cv.width = cv.height = px; box.prepend(cv);
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let on = true, raf = 0, last = 0; const t0 = performance.now();
+    const frame = (n) => { raf = 0; if (!on || document.hidden || bar.classList.contains("open")) return; if (n - last >= 33) { last = n; sphere(cv, (n - t0) / 1000); } raf = requestAnimationFrame(frame); };
+    const go = () => { if (!raf && !still) raf = requestAnimationFrame(frame); };
+    const start = () => { sphere(cv, 1.2); if (still) return; new IntersectionObserver((e) => { on = e[0].isIntersecting; if (on) go(); }).observe(box); document.addEventListener("visibilitychange", go); new MutationObserver(go).observe(bar, { attributes: true, attributeFilter: ["class"] }); go(); };
+    if (document.readyState === "complete") setTimeout(start, 200); else addEventListener("load", () => setTimeout(start, 200), { once: true });
+  })();
   const links = [...gl.querySelectorAll("a")];
   const place = (a) => { th.style.left = a.offsetLeft + "px"; th.style.width = a.offsetWidth + "px"; };
   const current = () => links.find((a) => a.getAttribute("aria-current")) || links[0];
