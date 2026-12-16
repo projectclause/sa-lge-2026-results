@@ -1060,9 +1060,11 @@
   };
   // Sports home feed: one section per competition and round (newest first), each with a competition pill
   // and a heading, like a sports app home. Only MTN 8 for now; each new competition adds its own sections.
-  const COMPS = [{ id: "mtn8", name: "MTN 8", logo: "assets/sports/mtn8.png", href: "samples/sports.html#/mtn8", news: () => NEWS }];
+  // pill = logo inside + a short name; long league names use an abbreviation (the heading keeps the full name).
+  // Planned: Betway Premiership → "Premiership", Carling Knockout → "Carling KO", Nedbank Cup → "Nedbank Cup".
+  const COMPS = [{ id: "mtn8", name: "MTN 8", short: "MTN 8", logo: "assets/sports/mtn8.png", href: "samples/sports.html#/mtn8", news: () => NEWS }];
   const homeNewsH = () => COMPS.map((c) => { const list = c.news(); return ROUND_ORDER.map((r) => { const ts = list.filter((t) => roundOf(t) === r && t.written_by !== "rules"); if (!ts.length) return "";
-    return `<section class="hm-sec"><a class="hm-pill" href="${c.href}"><img src="${esc(c.logo)}" alt="">${esc(c.name)}</a><h2 class="hm-h">${esc(c.name)} ${esc(r)}</h2>
+    return `<section class="hm-sec"><a class="hm-pill" href="${c.href}" aria-label="${esc(c.name)}"><img src="${esc(c.logo)}" alt="">${esc(c.short || c.name)}</a><h2 class="hm-h">${esc(c.name)} ${esc(r)}</h2>
       <div class="nw-grid">${ts.slice(0, 3).map((t) => topicH(t, NEWS.indexOf(t))).join("")}</div>
       <a class="hm-more" href="${c.href}">${ts.length > 3 ? `All ${ts.length} ${esc(c.name)} ${esc(r.toLowerCase())} stories` : `More from the ${esc(c.name)}`} ›</a></section>`; }).join(""); }).join("");
   document.addEventListener("click", (e) => {
