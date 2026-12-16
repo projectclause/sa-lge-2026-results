@@ -77,6 +77,8 @@
     .pl-bio { display: grid; grid-template-columns: auto 1fr; gap: 14px 16px; margin: 0; font: 400 14.5px/1.3 var(--font); }
     .pl-bio dt { color: var(--sp-ink); } .pl-bio dd { margin: 0; text-align: right; font-weight: 600; }
     .pl-story { display: grid; gap: 8px; padding: 14px 0; border-top: 1px solid var(--sp-line); color: var(--sp-ink); text-decoration: none; }
+    .pl-end { border-top: 8px solid #f1f1f1; padding: 26px 16px 34px; text-align: center; font: 400 14px/1.4 var(--font); color: var(--sp-ink2); }
+    .pl-end button { border: 0; background: none; padding: 0 0 0 4px; font: 700 14px/1.4 var(--font); color: var(--sp-ink); cursor: pointer; }
     .pl-story b { font: 600 18px/1.25 var(--font); } .pl-story small { font: 400 13px/1 var(--font); color: var(--sp-ink2); }
     .sp-mhead:has(.mt-head) { background: #fff; color: var(--sp-ink); box-shadow: 0 1px 0 var(--sp-line); }
     .sp-mhead:has(.mt-head) .sp-circ { background: #fff; color: var(--sp-ink); box-shadow: 0 4px 16px rgba(0,0,0,.08); }
@@ -1102,7 +1104,8 @@
         <p class="pl-note">Goals from the match reports. Appearances and minutes aren’t in our data yet.</p></div>
       ${goals.length ? `<section class="pl-sec"><h2>MTN 8 goals</h2>${gl}</section>` : ""}
       <section class="pl-sec"><h2>Player bio</h2><dl class="pl-bio">${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></section>
-      ${stories.length ? `<section class="pl-sec"><h2>In the news</h2>${stories.map((t) => { const r0 = (t.reports || []).find((r) => !isPSL(r.url)); const inner = `<b>${esc(t.h)}</b><small>${esc((t.outlets || []).slice(0, 3).join(" · "))}${(t.outlets || []).length > 3 ? ` +${t.outlets.length - 3}` : ""} · ${esc(fmtN(t.date))}</small>`; return r0 ? `<a class="pl-story" href="${esc(r0.url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="pl-story">${inner}</div>`; }).join("")}</section>` : ""}`;
+      ${stories.length ? `<section class="pl-sec"><h2>In the news</h2>${stories.map((t) => { const r0 = (t.reports || []).find((r) => !isPSL(r.url)); const inner = `<b>${esc(t.h)}</b><small>${esc((t.outlets || []).slice(0, 3).join(" · "))}${(t.outlets || []).length > 3 ? ` +${t.outlets.length - 3}` : ""} · ${esc(fmtN(t.date))}</small>`; return r0 ? `<a class="pl-story" href="${esc(r0.url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="pl-story">${inner}</div>`; }).join("")}</section>` : ""}
+      <div class="pl-end">You’ve reached the end of the list. <button type="button" data-top>Back to top</button></div>`;
   };
   let MATCH_HEAD = "";
   const matchV = (i) => {
@@ -1246,6 +1249,7 @@
     document.querySelectorAll("#tabbar a").forEach((x) => x.toggleAttribute("aria-current", x.dataset.t === cur));
     sortable(view);
     view.querySelectorAll("[data-seg]").forEach((x) => x.addEventListener("click", () => { view.querySelectorAll("[data-seg]").forEach((y) => y.setAttribute("aria-pressed", y === x)); view.querySelectorAll("[data-pane]").forEach((p) => (p.hidden = p.dataset.pane !== x.dataset.seg)); }));
+    view.querySelectorAll("[data-top]").forEach((x) => x.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" })));
     mhead.querySelectorAll("[data-back]").forEach((x) => x.addEventListener("click", (e) => { if (sessionStorage.getItem("sp-inapp") && history.length > 1) { e.preventDefault(); history.back(); } }));
     mhead.querySelectorAll("[data-share]").forEach((x) => x.addEventListener("click", () => { const u = location.href; if (navigator.share) navigator.share({ title: document.title, url: u }).catch(() => {}); else if (navigator.clipboard) navigator.clipboard.writeText(u); }));
     document.querySelectorAll(".sp-follow").forEach((x) => x.addEventListener("click", () => x.setAttribute("aria-pressed", x.getAttribute("aria-pressed") !== "true")));
