@@ -1,6 +1,6 @@
 {
   "note": "Presidency Tracker (preview): reporting on President Cyril Ramaphosa from South African and international outlets, grouped into stories. Headlines are each outlet's own; summaries are Preamble's.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "president": {
     "n": "Cyril Ramaphosa",
     "role": "President of South Africa",
@@ -8,6 +8,34 @@
     "k": "cyril"
   },
   "reports": [
+    {
+      "id": "p181",
+      "d": "2026-12-16",
+      "t": "2026-12-16T07:45:35Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "Mashatile to deliver keynote Reconciliation speech in Robert Sobukwe Town",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVk1KNkxXb3JpS0NZbmFvc1ZRZEp1V1NZTHI5OGF3dzZOUDQ1ODFhcEttR3JpMkEwYk80c2ljMTBYeGk5VUt6Z1NqU0V1OEIzaDdBTDlZMHliRnFwM2l5X3JUdFAyU05jVElKRHRXQkxxckdPZzEtYlJsaWJ4eFp2Mkt5TDdaVjl3dTQzTVl2ZDI1ZE1DX3JycWg3bjAyd054T2JoSVU2QnpzMjR6MGRTemtB?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p180",
+      "d": "2026-12-16",
+      "t": "2026-12-16T07:52:51Z",
+      "scope": "South Africa",
+      "src": "Johannesburg Sunday World",
+      "logo": "sundayworld",
+      "h": "Ramaphosa leads Reconciliation Day tributes to late poet laureate Wally Serote",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGJYRGxiSXFsX3F1TWN2eFdzVFZtYXFWeU5NY1JJbEJ3aTRaOFpPQkFZOEhJT3VxR1RMZkI2bXNfZ3dDZWpBOXU0SE9yWUZDbmV5MkkyVE02eDE5cEVNRXhSaWZVS2pKWHZMcE5jY3FZcHR2Q3otdldfUWp2ZGRoaFlwOEtCRTJEQjEydEpacFU2dHN3QXVjNjJWeXc4MXVLdVRnSWV2ejBOT1U5ZWUw?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
     {
       "id": "p179",
       "d": "2026-12-14",
@@ -2372,16 +2400,31 @@
   ],
   "stories": [
     {
-      "id": "mashatile-reconciliation-day",
-      "cat": "Deputy President",
-      "h": "Mashatile to address South Africans on Reconciliation Day",
-      "dek": "Deputy President Paul Mashatile is to address South Africans on national unity and social cohesion on Reconciliation Day, Central News South Africa reports.",
+      "id": "serote-tributes",
+      "cat": "Heritage",
+      "h": "Ramaphosa leads Reconciliation Day tributes to the late poet laureate Wally Serote",
+      "dek": "President Cyril Ramaphosa has led Reconciliation Day tributes to the late poet laureate Wally Serote, Sunday World reports.",
       "brief": [
-        "Deputy President Paul Mashatile will deliver a Reconciliation Day address, Central News South Africa reports.",
-        "The address is to focus on national unity and social cohesion."
+        "Sunday World reports that Ramaphosa led tributes to Wally Serote on Reconciliation Day, 16 December.",
+        "Serote was South Africa’s poet laureate."
       ],
       "auto": true,
       "r": [
+        "p180"
+      ]
+    },
+    {
+      "id": "mashatile-reconciliation-day",
+      "cat": "Deputy President",
+      "h": "Mashatile to deliver the keynote Reconciliation Day address in Robert Sobukwe Town",
+      "dek": "Deputy President Paul Mashatile is to deliver the keynote Reconciliation Day address in Robert Sobukwe Town, eNCA reports, speaking on national unity and social cohesion, Central News South Africa reports.",
+      "brief": [
+        "eNCA reports that Mashatile will deliver the keynote Reconciliation Day speech in Robert Sobukwe Town on 16 December.",
+        "Central News South Africa reports that his address will focus on national unity and social cohesion."
+      ],
+      "auto": true,
+      "r": [
+        "p181",
         "p178"
       ]
     },
