@@ -66,6 +66,34 @@
   ],
   "reports": [
     {
+      "id": "m285",
+      "d": "2026-12-14",
+      "t": "2026-12-14T06:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Mashaba rejects Zille’s claim of sexist bullying over council name dispute",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOGt0eVpzZXJYYVp3c2dEZGlmR0lZblN5WU9ZNGs0VXJIeFoxTExyTUFQSVJabEFtRFdEbEpsMHg1Y1Z0MlVlZ3BDaHhmMnJmMTFTVkZRcFZKR2hHcXNxcWE1RGZITTZMV2lUbGFYdVZ3Y2ctM2NwSWRwSlQ2YV9nUGUwdGlpTkNLaWJtOTExa0pJa2Ztc0xsWFJZLWNiZmNlODVaeW9GWWUyVW9icmhLVUxZTmtQVWxuVmpaYkdBTnc?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m284",
+      "d": "2026-12-16",
+      "t": "2026-12-16T09:14:58Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Cape Town Moves Closer to Taking Over Passenger Rail as Mayor Welcomes Draft National Rail Bill",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYjJ2VmNvbkM5clAtTnlWUjUzaDZPd0pOdVgweFE1NXk2SXNiU0F2emFSOVpHNDhXSVJIaklqQlI4WnNlakpleHdpWTQ0dk5sUUM2d3UwdG55TXUyTFhGdHZPRkoyVWE4NHFod1NnYmJRTW9JN1Izck9FZFJGNUNMdl9malNSYXpaVzlwc0J6Zi11dlE0ZURSSm54T0tDTXcyOWc4NzJnRUw0UXN5RjhHamUwTjVGZ2NSbk5BRkE0Zw?oc=5",
+      "who": [
+        "cpt"
+      ],
+      "auto": true
+    },
+    {
       "id": "m283",
       "d": "2026-12-16",
       "t": "2026-12-16T07:22:55Z",
@@ -3875,6 +3903,7 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m285",
         "m280",
         "m279",
         "m278",
@@ -4095,6 +4124,7 @@
         "Cape Business News reports Cape Town sets its sights on doubling job gains as James Vos returns to the economic growth portfolio"
       ],
       "r": [
+        "m284",
         "m264",
         "m250",
         "m244",

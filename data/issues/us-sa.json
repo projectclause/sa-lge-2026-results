@@ -96,6 +96,45 @@
  ],
  "reports": [
   {
+   "id": "u130",
+   "d": "2026-12-14",
+   "t": "2026-12-14T14:28:00Z",
+   "scope": "International",
+   "src": "Semafor",
+   "logo": "semafor",
+   "h": "Kenya and Nigeria: African leaders court the US at G20 without South Africa",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLWRZODg4Nno1SGJVYUdSdkRxZlZVRHByNXBiV1FtWWNnN2g2a0xTbVNhQWpiVjBDZVF3RkFIcVo1TlkwYWxhdUx5YmFhdEZhcXM2LVl5NC1YMmZKNWpTVjR6cmlvelVIYXlHMzRRcHhsRG1OZ2JLUFcya0tqanZqTmN2VTBHS2xPV1BzOU5hSjRJV0pqMlBleXk5MGY2bndWUzJid0hMT2JiRmlEOExZ?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u129",
+   "d": "2026-12-14",
+   "t": "2026-12-14T20:13:24Z",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "SA ready to rejoin G20 meetings under UK presidency",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamJQT3J6TXVPMWhJdzgwQ0RvSWlJUmRfeE5qdl85ZkpPNXAySzJ4NkdhYldVRGNpU0R4SWNhNDdtd29kUUJQU0RJNjIwU0M3dDNUNjYwc2pfQUpZTjZKbnNKX0NWN2doZG53dElCRmJHSF93N1lHblFuZUJBMjJ2eTVNTEJVSkJfVjZidjJKbw?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u128",
+   "d": "2026-12-16",
+   "t": "2026-12-16T09:56:20Z",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "logo": "briefly",
+   "h": "G20 Summit snub: Lamola tells CNN Trump targeted SA over foreign policy",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRDlJTWNXU1VzT2hndmdvT1Q0T1ZySFdsNHd3MWUySTdLZTh6OUdTMFRTUHl1Qm9tcE84R0YwWUJYSlEyN2szVGFhNU83T1hINGJia05sREdiN2lhRnVYME1Ma3FsaVBveWpCX2xCZm9rdG1ENUcwcVkwV0k1ZlpYdGo2aEZkazJneUIyMWVVZk5Jb0R0MEd0NEgwcTVqLUlpN2s0TU9sV1pVeFBGMGdUQjhWTUNnMHQ2MGc?oc=5",
+   "who": [
+    "lamola",
+    "trump"
+   ],
+   "auto": true
+  },
+  {
    "id": "u127",
    "d": "2026-12-15",
    "t": "2026-12-15T07:07:50Z",
@@ -1870,6 +1909,9 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u130",
+    "u129",
+    "u128",
     "ug1",
     "u127",
     "u126",
