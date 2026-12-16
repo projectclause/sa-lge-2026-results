@@ -1,6 +1,6 @@
 import { initializeApp } from "firebase/app";
 import { initializeAuth, indexedDBLocalPersistence, browserLocalPersistence, browserPopupRedirectResolver,
-  GoogleAuthProvider, OAuthProvider, signInWithPopup, signInWithRedirect, signOut, onAuthStateChanged } from "firebase/auth";
+  GoogleAuthProvider, OAuthProvider, signInWithPopup, signInWithRedirect, signInWithCustomToken, signOut, onAuthStateChanged } from "firebase/auth";
 import { getFirestore, doc, getDoc, setDoc, deleteField } from "firebase/firestore/lite";
 const app = initializeApp({
   apiKey: "AIzaSyDaUK7ZvFLDnMX-L29zH4arTE3NuFwm7I0",
@@ -20,6 +20,8 @@ window.PreAuth = {
   onChange: (fn) => onAuthStateChanged(auth, fn),
   google: () => via(google),
   microsoft: () => via(microsoft),
+  // WhatsApp: our Cloud Function checks the code and hands back a token for this reader's account
+  whatsapp: (token) => signInWithCustomToken(auth, token),
   signOut: () => signOut(auth),
   // each reader's follows and saves: one private document, users/{uid} (Firestore rules allow only its owner)
   prefs: {

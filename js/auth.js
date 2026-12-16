@@ -2,7 +2,10 @@
    The 38 KB sign-in library (js/firebase-auth.bundle.js) loads only when a reader taps Sign in,
    or quietly after the page has loaded for a reader who signed in before. */
 (() => {
-  const KEY = "pre-auth", PK = "pre-prefs", LIB = "js/firebase-auth.bundle.js?v=4";
+  const KEY = "pre-auth", PK = "pre-prefs", LIB = "js/firebase-auth.bundle.js?v=5";
+  // WhatsApp sign-in: off until the two Cloud Functions are deployed (firebase/functions); ?wa=1 shows it for testing
+  const WA = false || /[?&]wa=1\b/.test(location.search), FN = "https://europe-west1-preamble-8789e.cloudfunctions.net/";
+  const WAI = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#fff" d="M17.4 14.5c-.3-.1-1.7-.8-1.9-.9s-.4-.1-.6.1-.7.9-.9 1.1-.3.2-.6.1a7.6 7.6 0 0 1-3.8-3.3c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>`;
   if (window.PreMe) return;
   const tools = document.querySelector(".mh-tools"); // the header Sign in button goes here; pages without it still get window.PreMe
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -21,7 +24,7 @@
   .si-c h2{margin:4px 0 6px;padding:0;font:700 clamp(18px,5.6vw,24px)/1.2 "DM Sans",sans-serif;letter-spacing:-.015em;color:#111}
   .si-c p{margin:0 0 24px;font-size:16px;line-height:1.45;color:#333}
   .si-g{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:50px;border:1.5px solid #111;border-radius:8px;background:#fff;color:#111;font:600 16px "DM Sans",sans-serif;cursor:pointer}
-  .si-ms{margin-top:10px}.si-g:hover{background:#f8f9fa}.si-g[disabled]{opacity:.6;cursor:wait}
+  .si-ms,.si-wa{margin-top:10px}.si-wa[hidden]{display:none}.si-wf{margin-top:12px;text-align:left}.si-wf label{display:block;font-size:13px;font-weight:600;margin:0 0 6px;color:#333}.si-wf input{box-sizing:border-box;width:100%;height:46px;border:1px solid #c9ccd1;border-radius:10px;padding:0 14px;font-family:inherit;font-size:16px;font-weight:500;letter-spacing:.02em}.si-wf input:focus{outline:none;border-color:#0c1724}.si-wf .si-go{margin-top:10px;width:100%;height:46px;border:0;border-radius:10px;background:#0c1724;color:#fff;font-family:inherit;font-size:15px;font-weight:600;cursor:pointer}.si-wf .si-go[disabled]{opacity:.6;cursor:wait}.si-wf .si-lk{margin:10px 0 0;font-size:13px;color:#555}.si-wf .si-lk button{border:0;background:none;padding:0;color:#2a5db0;text-decoration:underline;font:inherit;cursor:pointer}.si-g:hover{background:#f8f9fa}.si-g[disabled]{opacity:.6;cursor:wait}
   .si-g svg{width:20px;height:20px}
   .si-e{min-height:18px;margin:12px 0 0;font-size:13.5px;color:#b3261e}
   .si-f{margin:8px 0 0;font-size:13.5px;line-height:1.5;color:#333}.si-f a{color:#2a5db0;text-decoration:underline;text-underline-offset:2px}
@@ -40,7 +43,7 @@
   const btn = document.createElement("button");
   btn.className = "si-b"; btn.type = "button";
   const showOut = () => { btn.className = "si-b"; btn.innerHTML = `${PERSON}<span>Sign in</span>`; btn.setAttribute("aria-label", "Sign in"); };
-  const face = (u) => u.photoURL ? `<img src="${esc(u.photoURL)}" alt="" referrerpolicy="no-referrer">` : esc((u.displayName || u.email || "?").trim()[0].toUpperCase());
+  const face = (u) => u.photoURL ? `<img src="${esc(u.photoURL)}" alt="" referrerpolicy="no-referrer">` : !u.displayName && !u.email && u.phoneNumber ? WAI : esc((u.displayName || u.email || "?").trim()[0].toUpperCase());
   const showIn = (u) => { btn.className = "si-b me"; btn.innerHTML = face(u); btn.setAttribute("aria-label", `Signed in as ${u.displayName || u.email}`); };
   showOut();
   const place = () => tools && tools.appendChild(btn); // after the search and the light/dark switch
@@ -87,10 +90,34 @@
       <p>${esc(o.note || "Log in to continue.")}</p>
       <button class="si-g" type="button" data-p="google">${G}Continue with Google</button>
       <button class="si-g si-ms" type="button" data-p="microsoft">${MS}Continue with Microsoft</button>
+      ${WA ? `<button class="si-g si-wa" type="button" data-w="1">${WAI}Continue with WhatsApp</button><div class="si-wf" hidden></div>` : ""}
       <p class="si-e" role="alert"></p>
       <p class="si-f">By continuing, you agree to the <a href="terms.html">Terms of Service</a> and <a href="privacy.html#sign-in">Privacy Policy</a>.</p>`);
     m.setAttribute("aria-labelledby", "si-h");
-    const bs = [...m.querySelectorAll(".si-g")], err = m.querySelector(".si-e"); bs[0].focus();
+    const bs = [...m.querySelectorAll(".si-g[data-p]")], err = m.querySelector(".si-e"); bs[0].focus();
+    // WhatsApp: number -> a 6-digit code on WhatsApp -> type it in -> signed in
+    const wb = m.querySelector(".si-wa"), wf = m.querySelector(".si-wf");
+    if (wb) {
+      const post = (fn, body) => fetch(FN + fn, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
+        .then(async (r) => { const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || "net"); return j; });
+      const WHY = { "bad-number": "Enter a South African cellphone number, like 082 123 4567.", "too-many": "Too many tries. Please wait an hour and try again.",
+        "send-failed": "We couldn’t send the WhatsApp message. Check the number is on WhatsApp.", "wrong-code": "That code isn’t right. Check the WhatsApp message.",
+        expired: "That code has expired. Send a new one.", net: "Couldn’t reach the sign-in service. Please try again." };
+      let phone = "";
+      const step1 = () => { wf.innerHTML = `<label for="si-ph">Your WhatsApp number</label><input id="si-ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="082 123 4567" value="${esc(phone)}"><button class="si-go" type="button">Send code</button>`;
+        const i = wf.querySelector("input"), b = wf.querySelector(".si-go"); i.focus();
+        const send = async () => { err.textContent = ""; b.disabled = true; phone = i.value.trim();
+          try { await post("waStart", { phone }); step2(); } catch (e) { err.textContent = WHY[e.message] || WHY.net; } finally { b.disabled = false; } };
+        b.onclick = send; i.onkeydown = (e) => { if (e.key === "Enter") send(); }; };
+      const step2 = () => { wf.innerHTML = `<label for="si-cd">Enter the 6-digit code we sent on WhatsApp</label><input id="si-cd" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456"><button class="si-go" type="button">Sign in</button><p class="si-lk">Sent to ${esc(phone)} · <button type="button" data-again="1">Change number or send again</button></p>`;
+        const i = wf.querySelector("input"), b = wf.querySelector(".si-go"); i.focus();
+        const check = async () => { err.textContent = ""; b.disabled = true;
+          try { const [A, j] = await Promise.all([load(), post("waVerify", { phone, code: i.value })]); const r = await A.whatsapp(j.token); close(r && r.user); }
+          catch (e) { err.textContent = WHY[e.message] || why(e); } finally { b.disabled = false; } };
+        b.onclick = check; i.oninput = () => { i.value = i.value.replace(/\D/g, "").slice(0, 6); if (i.value.length === 6) check(); };
+        wf.querySelector("[data-again]").onclick = step1; };
+      wb.onclick = () => { wb.hidden = true; wf.hidden = false; err.textContent = ""; load().catch(() => {}); step1(); };
+    }
     load().catch(() => {}); // start downloading as soon as the sheet opens
     bs.forEach((g) => g.onclick = async () => {
       bs.forEach((b) => b.disabled = true); err.textContent = "";
@@ -104,10 +131,10 @@
 
   const openMe = () => {
     const u = user; if (!u) return openIn();
-    const { m, close } = modal(`<div class="si-u"><span class="si-av">${face(u)}</span><div><b>${esc(u.displayName || "Signed in")}</b><small>${esc(u.email || "")}</small></div></div>
+    const { m, close } = modal(`<div class="si-u"><span class="si-av">${face(u)}</span><div><b>${esc(u.displayName || u.phoneNumber || "Signed in")}</b><small>${esc(u.email || (u.displayName ? u.phoneNumber || "" : ""))}</small></div></div>
       <a class="si-my" href="my-preamble.html">My Preamble<small>Stories you follow and save</small></a>
       <button class="si-o" type="button">Sign out</button>
-      <p class="si-f">Signed in with ${u.providerData && u.providerData[0] && u.providerData[0].providerId === "microsoft.com" ? "Microsoft" : "Google"}. <a href="privacy.html#sign-in">How we use your details</a>.</p>`);
+      <p class="si-f">Signed in with ${!(u.providerData || []).length || (u.providerData[0] || {}).providerId === "phone" ? "WhatsApp" : u.providerData[0].providerId === "microsoft.com" ? "Microsoft" : "Google"}. <a href="privacy.html#sign-in">How we use your details</a>.</p>`);
     m.querySelector(".si-o").onclick = async () => { try { await (await load()).signOut(); } catch (e) {} close(); };
   };
 
