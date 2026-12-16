@@ -60,72 +60,6 @@
  },
  "still_need_photo": [
   {
-   "name": "Ricardo Goss",
-   "club": "Mamelodi Sundowns",
-   "no": 31,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Thabang Matuludi",
-   "club": "Mamelodi Sundowns",
-   "no": 22,
-   "position": "Defender"
-  },
-  {
-   "name": "Wandile Dube",
-   "club": "Mamelodi Sundowns",
-   "no": 45,
-   "position": "Defender"
-  },
-  {
-   "name": "Thabo Cele",
-   "club": "Mamelodi Sundowns",
-   "no": 19,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Lazola Maku",
-   "club": "Mamelodi Sundowns",
-   "no": 47,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Antonio van Wyk",
-   "club": "Mamelodi Sundowns",
-   "no": 29,
-   "position": "Forward"
-  },
-  {
-   "name": "Cassius Mailula",
-   "club": "Mamelodi Sundowns",
-   "no": 33,
-   "position": "Forward"
-  },
-  {
-   "name": "Siyanda Ndlovu",
-   "club": "Mamelodi Sundowns",
-   "no": 38,
-   "position": "Forward"
-  },
-  {
-   "name": "Bennet Mokoena",
-   "club": "Mamelodi Sundowns",
-   "no": 46,
-   "position": "Forward"
-  },
-  {
-   "name": "Elias Mokwana",
-   "club": "Kaizer Chiefs",
-   "no": 14,
-   "position": "Forward"
-  },
-  {
-   "name": "Nduduzo Moli",
-   "club": "Golden Arrows",
-   "no": 11,
-   "position": "Midfielder"
-  },
-  {
    "name": "Melusi Buthelezi",
    "club": "Sekhukhune United",
    "no": 30,
@@ -900,6 +834,12 @@
     "team": "Golden Arrows",
     "no": 14
    },
+   "Antonio van Wyk": {
+    "img": "assets/sports/players/mamelodi-sundowns/antonio-van-wyk.jpg",
+    "team": "Mamelodi Sundowns",
+    "no": 29,
+    "from": "Archive.zip, 15 Dec 2026"
+   },
    "Arthur Sales": {
     "img": "assets/sports/players/mamelodi-sundowns/arthur-sales.jpg",
     "team": "Mamelodi Sundowns",
@@ -935,6 +875,12 @@
     "team": "Mamelodi Sundowns",
     "no": 15
    },
+   "Bennet Mokoena": {
+    "img": "assets/sports/players/mamelodi-sundowns/bennet-mokoena.jpg",
+    "team": "Mamelodi Sundowns",
+    "no": 46,
+    "from": "Archive.zip, 15 Dec 2026"
+   },
    "Bradley Cross": {
     "img": "assets/sports/players/kaizer-chiefs/bradley-cross.jpg",
     "team": "Kaizer Chiefs",
@@ -954,6 +900,12 @@
     "img": "assets/sports/players/kaizer-chiefs/bruce-bvuma.jpg",
     "team": "Kaizer Chiefs",
     "no": 44
+   },
+   "Cassius Mailula": {
+    "img": "assets/sports/players/mamelodi-sundowns/cassius-mailula.jpg",
+    "team": "Mamelodi Sundowns",
+    "no": 33,
+    "from": "Archive.zip, 15 Dec 2026"
    },
    "Chibuike Ohizu": {
     "img": "assets/sports/players/sekhukhune-united/chibuike-ohizu.jpg",
@@ -991,6 +943,11 @@
     "img": "assets/sports/players/golden-arrows/edward-maova.jpg",
     "team": "Golden Arrows",
     "no": 34
+   },
+   "Elias Mokwana": {
+    "img": "assets/sports/players/kaizer-chiefs/elias-mokwana.jpg",
+    "team": "Kaizer Chiefs",
+    "from": "Archive.zip, 15 Dec 2026"
    },
    "Eroine Agnikoi": {
     "img": "assets/sports/players/golden-arrows/eroine-agnikoi.jpg",
@@ -1134,6 +1091,12 @@
     "team": "Kaizer Chiefs",
     "no": 70
    },
+   "Lazola Maku": {
+    "img": "assets/sports/players/mamelodi-sundowns/lazola-maku.jpg",
+    "team": "Mamelodi Sundowns",
+    "no": 47,
+    "from": "Archive.zip, 15 Dec 2026"
+   },
    "Lebo Mothiba": {
     "img": "assets/sports/players/mamelodi-sundowns/lebo-mothiba.jpg",
     "team": "Mamelodi Sundowns",
@@ -1194,6 +1157,11 @@
     "img": "assets/sports/players/mamelodi-sundowns/mothobi-mvala.jpg",
     "team": "Mamelodi Sundowns",
     "no": 40
+   },
+   "Nduduzo Moli": {
+    "img": "assets/sports/players/golden-arrows/nduduzo-moli.jpg",
+    "team": "Golden Arrows",
+    "from": "Archive.zip, 15 Dec 2026"
    },
    "Nhlanhla Gasa": {
     "img": "assets/sports/players/golden-arrows/nhlanhla-gasa.jpg",
@@ -1275,6 +1243,12 @@
     "team": "Mamelodi Sundowns",
     "no": 26
    },
+   "Ricardo Goss": {
+    "img": "assets/sports/players/mamelodi-sundowns/ricardo-goss.jpg",
+    "team": "Mamelodi Sundowns",
+    "no": 31,
+    "from": "Archive.zip, 15 Dec 2026"
+   },
    "Ronaldo van Neel": {
     "img": "assets/sports/players/golden-arrows/ronaldo-van-neel.jpg",
     "team": "Golden Arrows",
@@ -1347,6 +1321,12 @@
     "team": "Kaizer Chiefs",
     "no": 8
    },
+   "Siyanda Ndlovu": {
+    "img": "assets/sports/players/mamelodi-sundowns/siyanda-ndlovu.jpg",
+    "team": "Mamelodi Sundowns",
+    "no": 38,
+    "from": "Archive.zip, 15 Dec 2026"
+   },
    "Sphelele Mkhulise": {
     "img": "assets/sports/players/mamelodi-sundowns/sphelele-mkhulise.jpg",
     "team": "Mamelodi Sundowns",
@@ -1367,6 +1347,12 @@
     "team": "Mamelodi Sundowns",
     "no": 4
    },
+   "Thabang Matuludi": {
+    "img": "assets/sports/players/mamelodi-sundowns/thabang-matuludi.jpg",
+    "team": "Mamelodi Sundowns",
+    "no": 22,
+    "from": "Archive.zip, 15 Dec 2026"
+   },
    "Thabang Monare": {
     "img": "assets/sports/players/sekhukhune-united/thabang-monare.jpg",
     "team": "Sekhukhune United",
@@ -1377,6 +1363,12 @@
     "img": "assets/sports/players/kaizer-chiefs/thabiso-monyane.jpg",
     "team": "Kaizer Chiefs",
     "no": 2
+   },
+   "Thabo Cele": {
+    "img": "assets/sports/players/mamelodi-sundowns/thabo-cele.jpg",
+    "team": "Mamelodi Sundowns",
+    "no": 19,
+    "from": "Archive.zip, 15 Dec 2026"
    },
    "Thabo Moloisane": {
     "img": "assets/sports/players/kaizer-chiefs/thabo-moloisane.jpg",
@@ -1450,6 +1442,12 @@
     "img": "assets/sports/players/kaizer-chiefs/wandile-duba.jpg",
     "team": "Kaizer Chiefs",
     "no": 47
+   },
+   "Wandile Dube": {
+    "img": "assets/sports/players/mamelodi-sundowns/wandile-dube.jpg",
+    "team": "Mamelodi Sundowns",
+    "no": 45,
+    "from": "Archive.zip, 15 Dec 2026"
    },
    "Xolani Ngcobo": {
     "img": "assets/sports/players/golden-arrows/xolani-ngcobo.jpg",
