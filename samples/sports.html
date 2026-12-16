@@ -215,19 +215,19 @@
       .sp-dates button { flex: none; padding: 14px 18px; font-size: 16px; }
       .sp-mnext { display: flex; gap: 8px; background: #f1f1f1; padding: 8px 0 8px 8px; overflow-x: auto; scrollbar-width: none; }
       .sp-mnext .sp-gm { width: 210px; }
-      .sp-mstrip { gap: 6px; padding: 8px 0; scroll-padding: 0 8px; }
+      .sp-mstrip { gap: 4px; padding: 6px 0; scroll-padding: 0 8px; }
       .sp-mstrip .sp-gm { width: 168px; border-radius: 0; }
       .sp-mstrip .sp-day { width: 64px; font-size: 12px; text-align: center; padding: 0 4px; border-radius: 0; }
       .sp-mstrip > :first-child { margin-left: 8px; }
-      /* phone: three match cards fill the screen, like a league scores bar */
-      .sp-mstrip .sp-gm.sc { width: max(120px, calc((100vw - 52px) / 3)); column-gap: 4px; padding: 9px 7px; }
-      .sp-mstrip .sp-gm.sc .rs { gap: 4px; }
-      .sp-mstrip .sp-gm.sc .r { height: 24px; gap: 5px; font-size: 13px; }
-      .sp-mstrip .sp-gm.sc .r .bdg, .sp-mstrip .sp-gm.sc .r img { width: 19px; height: 19px; }
-      .sp-mstrip .sp-gm.sc .r .c { width: 30px; }
-      .sp-mstrip .sp-gm.sc .r .s { min-width: 8px; }
+      /* phone: score boxes the same size as the home page's results boxes (136 x 72, 4px gaps) */
+      .sp-mstrip .sp-gm.sc { width: 136px; height: 72px; box-sizing: border-box; column-gap: 6px; padding: 7px 8px; }
+      .sp-mstrip .sp-gm.sc .rs { gap: 6px; }
+      .sp-mstrip .sp-gm.sc .r { height: 22px; gap: 6px; font-size: 13px; font-weight: 600; }
+      .sp-mstrip .sp-gm.sc .r .bdg, .sp-mstrip .sp-gm.sc .r img { width: 20px; height: 20px; }
+      .sp-mstrip .sp-gm.sc .r .c { width: 31px; }
+      .sp-mstrip .sp-gm.sc .r .s { min-width: 9px; font-weight: 700; }
       .sp-mstrip .sp-gm.sc .w { font-size: 11px; gap: 4px; }
-      .sp-mstrip .sp-day { width: 20px; padding: 0; font-size: 10px; writing-mode: vertical-rl; transform: rotate(180deg); letter-spacing: .04em; }
+      .sp-mstrip .sp-day { width: 20px; height: 72px; padding: 0; font-size: 10px; writing-mode: vertical-rl; transform: rotate(180deg); letter-spacing: .04em; }
       .sp-mstrip > :last-child { margin-right: 8px; }
       .sp-match { display: grid; grid-template-columns: 1fr auto; margin: 0 16px; padding: 14px 0; border-bottom: 1px solid var(--sp-line); }
       .sp-match .lbl { grid-column: 1 / -1; font: 400 14px/1 var(--font); color: var(--sp-ink2); margin-bottom: 10px; }
