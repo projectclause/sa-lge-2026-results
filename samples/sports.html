@@ -516,7 +516,7 @@
 
 </head>
 <body class="sp">
-  <div class="sp-sample"><b>Beta.</b> News, scores, the bracket and all eight clubs’ squads are real, with sources linked. The Stats tab on each club still shows <b>sample numbers</b> for layout.</div>
+  <div class="sp-sample"><b>Beta.</b> News, scores, the bracket and all eight clubs’ squads are real, with sources linked. Player stats are goals from match reports; more detail arrives with our own data feed.</div>
 
   <!-- desktop chrome -->
   <header class="sp-top"><div class="sp-top-in">
@@ -1104,7 +1104,7 @@
   const scorerName = (g) => g.replace(/\s*\d.*$/, "").trim();
   // scorers the reports name by surname only, where the squad has two players with that surname
   const SCORER_FULL = { SUN: { Mokoena: "Teboho Mokoena" } };
-  const findPlayer = (club, name) => { const R = REAL_SQUAD[club]; if (!R) return null; name = (SCORER_FULL[club] || {})[name] || name; const last = name.replace(/^[A-Z]\.\s*/, "").toLowerCase(); const all = [...(R.players || []), ...(R.loan || []), ...(R.gone || [])]; const hit = all.filter((p) => p.n.toLowerCase().endsWith(last)); return hit.length === 1 ? hit[0] : null; };
+  const findPlayer = (club, name) => { const R = REAL_SQUAD[club]; if (!R) return null; name = (SCORER_FULL[club] || {})[name] || name; const last = name.replace(/^[A-Z]\.\s*/, "").toLowerCase(); const all = [...(R.players || []), ...(R.loan || []), ...(R.gone || [])]; const ini = (name.match(/^([A-Z])\.\s/) || [])[1]; const hit = all.filter((p) => p.n.toLowerCase().endsWith(last) && (!ini || p.n[0] === ini)); return hit.length === 1 ? hit[0] : null; };
   const resultFor = (m, id) => { const w = winner2(m); return m.round === "sf" ? (m.hs === m.as ? "D" : ((m.h === id) === (m.hs > m.as) ? "W" : "L")) : w === id ? "W" : "L"; };
   // Player page: photo, number and position, MTN 8 goals from the match reports, bio from the club, and the MTN 8 stories that name him.
   const pslug = (n) => n.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "");
@@ -1241,22 +1241,39 @@
         <h2 class="sp-h2">Outfield players</h2><div class="sp-tbl-w"><table class="sp-tbl sq">${th(cols)}<tbody>${out.map(row).join("")}</tbody></table></div>`;
     }
     if (tab === "stats") {
-      const top = (k) => out.slice().sort((a, b) => b[k] - a[k])[0];
-      const g = top("g"), a = top("a"), tk = top("tkl"), it = top("int");
+      // Only what the match reports give us: goals and who scored them. Appearances, assists, saves and the rest come with our own API.
       const r = REC[id], all = Object.values(REC);
-      const lr = (p, v, k) => `<div class="sp-lrow"><span class="pl">${av}</span>${esc(p.n)} <span style="color:var(--sp-ink2)">${p.p}</span><span class="v">${v}<small>${k}</small></span></div>`;
       const rank = (f, low) => ord(1 + all.filter((x) => (low ? f(x) < f(r) : f(x) > f(r))).length);
-      const team = `<div class="sp-2col"><div><h2 class="sp-h2">Team leaders</h2><div class="sp-lead-h">Attack</div>${lr(g, g.g, "Goals")}${lr(a, a.a, "Assists")}<div class="sp-lead-h">Defence</div>${lr(tk, tk.tkl, "Tackles won")}${lr(it, it.int, "Interceptions")}</div>
+      const cs = (c) => M.filter((m) => (m.h === c && m.as === 0) || (m.a === c && m.hs === 0)).length;
+      // goals per player: "Ngwenya 14’, 56’" is two goals; a token starting with a number belongs to the name before it
+      const G = {}, PEN = {};
+      M.filter((m) => m.h === id || m.a === id).forEach((m) => { let last = null; scorers(m)[id].forEach((t) => { if (/^[A-Za-z]/.test(t)) last = scorerName(t); if (!last) return; const pl = findPlayer(id, last), k = pl ? pl.n : last; G[k] = (G[k] || 0) + 1; if (/pen/.test(t)) PEN[k] = (PEN[k] || 0) + 1; }); });
+      const squad = allPlayers(id).map((q) => pBio(id, q));
+      const byN = Object.fromEntries(squad.map((q) => [q.n, q]));
+      const AB = { Goalkeeper: "GK", Defender: "D", Midfielder: "M", Forward: "F" };
+      const face = (q) => q && q.img ? `<span class="av sqr-av"><img src="${esc(q.img)}" alt=""></span>` : `<span class="av sqr-av sqr-none" aria-hidden="true"></span>`;
+      const who = (n) => { const q = byN[n]; return q ? `<a class="pl sqr-go" href="samples/sports.html#/player/${id}/${pslug(q.n)}">${face(q)}${esc(q.n)}</a>` : `<span class="pl">${face(null)}${esc(n)}</span>`; };
+      const scorersL = Object.entries(G).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+      const lr = (n, v, k) => { const q = byN[n]; return `<div class="sp-lrow">${who(n)}${q ? ` <span style="color:var(--sp-ink2)">${AB[q.pos] || ""}</span>` : ""}<span class="v">${v}<small>${k}</small></span></div>`; };
+      const best = scorersL.length ? scorersL.filter((x) => x[1] === scorersL[0][1]) : [];
+      const team = `<div class="sp-2col"><div><h2 class="sp-h2">Team leaders</h2><div class="sp-lead-h">Attack</div>
+        ${best.length ? best.map(([n, g]) => lr(n, g, g === 1 ? "Goal" : "Goals")).join("") : `<p class="sqr-src">No ${esc(T[id].s)} player scored in the MTN 8.</p>`}
+        <div class="sp-lead-h">Defence</div><div class="sp-lrow"><span class="pl">${bdg(id)}${esc(T[id].s)}</span><span class="v">${cs(id)}<small>Clean sheets</small></span></div></div>
         <div><h2 class="sp-h2">MTN 8 stats</h2>
         <div class="sp-srow">Goals scored per game<b>${(r.gf / r.gp).toFixed(2)}</b><small>${rank((x) => x.gf / x.gp)}</small></div>
         <div class="sp-srow">Goals conceded per game<b>${(r.ga / r.gp).toFixed(2)}</b><small>${rank((x) => x.ga / x.gp, true)}</small></div>
-        <div class="sp-srow">Games played<b>${r.gp}</b><small>${rank((x) => x.gp)}</small></div>
-        <div class="sp-srow">Wins<b>${r.w}</b><small>${rank((x) => x.w)}</small></div></div></div>`;
-      const gcols = ["POS", "GP", "GS", "CS", "SV", "GA", "FC", "FA", "YC", "RC"], ocols = ["POS", "GP", "GS", "G", "A", "SH", "SOT", "TklW", "INT", "FC", "FA", "YC", "RC"];
-      const gr = (p) => `<tr>${nm(p)}<td>${p.p}</td><td class="on">${p.gp}</td><td>${p.gs}</td><td>${p.cs}</td><td>${p.sv}</td><td>${p.ga}</td><td>${p.fc}</td><td>${p.fa}</td><td>${p.yc}</td><td>${p.rc}</td></tr>`;
-      const orow = (p) => `<tr>${nm(p)}<td>${p.p}</td><td class="on">${p.gp}</td><td>${p.gs}</td><td>${p.g}</td><td>${p.a}</td><td>${p.sh}</td><td>${p.sot}</td><td>${p.tkl}</td><td>${p.int}</td><td>${p.fc}</td><td>${p.fa}</td><td>${p.yc}</td><td>${p.rc}</td></tr>`;
-      const player = `<h2 class="sp-h2">Goalkeepers</h2><div class="sp-tbl-w"><table class="sp-tbl">${th(gcols, 1)}<tbody>${gk.slice().sort((x, y) => y.gp - x.gp).map(gr).join("")}</tbody></table></div>
-        <h2 class="sp-h2">Outfield players</h2><div class="sp-tbl-w"><table class="sp-tbl">${th(ocols, 1)}<tbody>${out.slice().sort((x, y) => y.gp - x.gp).map(orow).join("")}</tbody></table></div>`;
+        <div class="sp-srow">Clean sheets<b>${cs(id)}</b><small>${rank((x) => cs(x.t.id))}</small></div>
+        <div class="sp-srow">Goals scored<b>${r.gf}</b><small>${rank((x) => x.gf)}</small></div>
+        <div class="sp-srow">Wins<b>${r.w}</b><small>${rank((x) => x.w)}</small></div>
+        <div class="sp-srow">Games played<b>${r.gp}</b><small></small></div></div></div>
+        <p class="sqr-src">From the ${r.gp} MTN 8 ${r.gp === 1 ? "match" : "matches"} ${esc(T[id].s)} played. Ranks are out of the 8 clubs. Possession, shots and tackles will show once our own data feed supplies them.</p>`;
+      const prow = (q) => `<tr><td data-v="${esc(q.n)}"><a class="pl sqr-go" href="samples/sports.html#/player/${id}/${pslug(q.n)}">${face(q)}<span class="nm">${esc(q.n)}<span>${q.no ? `#${q.no}` : "No number"}</span></span></a></td><td data-v="${esc(AB[q.pos] || "")}">${esc(AB[q.pos] || "–")}</td><td class="on" data-v="${G[q.n] || 0}">${G[q.n] || 0}</td><td data-v="${PEN[q.n] || 0}">${PEN[q.n] || 0}</td></tr>`;
+      const pth = `<thead><tr><th class="sort">Name</th><th class="sort">Pos</th><th class="sort on desc">G</th><th class="sort">Pen</th></tr></thead>`;
+      const ord2 = (a, b) => (G[b.n] || 0) - (G[a.n] || 0) || (a.no || 99) - (b.no || 99);
+      const gks = squad.filter((q) => q.pos === "Goalkeeper" && !q.to).sort(ord2), outs = squad.filter((q) => q.pos !== "Goalkeeper" && !q.to).sort(ord2);
+      const player = `<h2 class="sp-h2">Goalkeepers</h2><div class="sp-tbl-w"><table class="sp-tbl sqr">${pth}<tbody>${gks.map(prow).join("")}</tbody></table></div>
+        <h2 class="sp-h2">Outfield players</h2><div class="sp-tbl-w"><table class="sp-tbl sqr">${pth}<tbody>${outs.map(prow).join("")}</tbody></table></div>
+        <p class="sqr-src">G = MTN 8 goals and Pen = penalties scored, from the match reports. Games played, assists, saves and the rest aren’t in the reports, so they’ll show once our own data feed supplies them.</p>`;
       return `<div class="sp-seg" role="group"><button type="button" data-seg="team" aria-pressed="true">Team</button><button type="button" data-seg="player" aria-pressed="false">Player</button></div><div data-pane="team">${team}</div><div data-pane="player" hidden>${player}</div>`;
     }
     // team home: its last two MTN 8 matches (phone) + stories
