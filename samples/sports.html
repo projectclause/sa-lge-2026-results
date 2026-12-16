@@ -241,8 +241,8 @@
       .sp-2col { display: block; }
       .sp-seg, .sp-lead-h, .sp-lrow, .sp-srow { margin-left: 16px; margin-right: 16px; }
       .sp-legend { margin: 14px 16px; }
-      /* same size as the site's News / Business / Sports pill (52px tall, lined up with it, search button excluded), just above it */
-      .sp-tabbar { display: flex; position: fixed; left: calc(50% - min(380px, calc(100vw - 28px)) / 2); width: calc(min(380px, calc(100vw - 28px)) - 62px); height: 52px; box-sizing: border-box; bottom: calc(78px + env(safe-area-inset-bottom)); z-index: 96; background: rgba(255,255,255,.9); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-radius: 999px; box-shadow: 0 6px 24px rgba(0,0,0,.16); padding: 4px; }
+      /* same height as the site's News / Business / Sports bar and as wide as the whole bar, search button included, just above it */
+      .sp-tabbar { display: flex; position: fixed; left: calc(50% - min(380px, calc(100vw - 28px)) / 2); width: min(380px, calc(100vw - 28px)); height: 52px; box-sizing: border-box; bottom: calc(78px + env(safe-area-inset-bottom)); z-index: 96; background: rgba(255,255,255,.9); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-radius: 999px; box-shadow: 0 6px 24px rgba(0,0,0,.16); padding: 4px; }
       .sp-tabbar a { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 0; height: 44px; border-radius: 999px; font: 600 11px/1 var(--font); color: #222; }
       .sp-tabbar a[aria-current] { background: #ececec; }
       .sp-tabbar svg { width: 18px; height: 18px; }
