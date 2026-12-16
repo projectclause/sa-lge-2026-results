@@ -4,7 +4,7 @@
 //  - Pages: always asked from the network first, so a published change shows straight away; the device copy is
 //    used only when the network is down or takes more than 4 seconds.
 //  - Data files (data/*.json) are never touched here: they always come fresh from the server.
-const V = "pre-1";
+const V = "pre-2"; // bump to clear every device copy
 const STATIC = V + "-static", PAGES = V + "-pages";
 
 self.addEventListener("install", () => self.skipWaiting());
@@ -32,7 +32,7 @@ const kept = async (req) => { // cache first
 };
 const page = async (req) => { // network first, device copy as a fallback
   const c = await caches.open(PAGES);
-  const net = fetch(req).then((r) => { if (r.ok) c.put(req, r.clone()).then(() => trim(PAGES, 60)); return r; });
+  const net = fetch(req.url, { cache: "no-cache", credentials: "same-origin" }).then((r) => { if (r.ok) c.put(req, r.clone()).then(() => trim(PAGES, 60)); return r; }); // always check the server, never a stale browser copy
   try {
     return await Promise.race([net, new Promise((_, no) => setTimeout(() => no(new Error("slow")), 4000))]);
   } catch (e) {
