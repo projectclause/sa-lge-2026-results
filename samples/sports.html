@@ -1148,11 +1148,11 @@
     const nm = (p) => `<td data-v="${esc(p.n)}"><span class="pl">${av}<span class="nm">${esc(p.n)}<span>#${p.no}</span></span></span></td>`;
     const th = (cols, on) => `<thead><tr><th class="sort">Name</th>${cols.map((c) => `<th class="sort${on && c === "GP" ? " on desc" : ""}">${c}</th>`).join("")}</tr></thead>`;
     if (tab === "results") {
-      return `<h2 class="sp-h2">${esc(t.n)} in the MTN 8</h2>
+      return `<h2 class="sp-h1">${esc(t.n)} schedule</h2>
         <div class="sp-fix-d sp-tbl-w"><table class="sp-tbl"><thead><tr><th>Date</th><th>Opponent</th><th>Result</th><th>Round</th><th>Location</th></tr></thead><tbody>
         ${mine.map((m) => { const home = m.h === id, o = home ? m.a : m.h, us = home ? m.hs : m.as, them = home ? m.as : m.hs, res = m.round === "sf" ? (us > them ? "W" : us < them ? "L" : "D") : (winner2(m) === id ? "W" : "L"); return `<tr><td>${esc(fmtD(m.d))}</td><td><a class="sp-team" href="samples/sports.html#/team/${o}">(${home ? "H" : "A"}) ${bdg(o)} ${esc(T[o].s)}</a></td><td><span class="res ${res}">${res}</span> <span class="sc">${home ? `<b>${us}</b> - <span class="dim">${them}</span>` : `<span class="dim">${them}</span> - <b>${us}</b>`}</span>${pensT(m)}</td><td>${esc(rname(m))}</td><td>${esc(m.venue || T[m.h].ground)}</td></tr>`; }).join("")}
         </tbody></table></div>
-        <div class="sp-mlist">${mine.map(matchM).join("")}</div>`;
+        <div class="sc-list">${SCHED.filter((m) => m.home === id || m.away === id).map(schedCard).join("")}</div>`;
     }
     if (tab === "bracket") return `<h2 class="sp-h2">MTN 8 bracket</h2>${bracketH(id)}`;
     if (tab === "squad" && REAL_SQUAD[id]) {
@@ -1212,7 +1212,7 @@
   };
 
   // ---------------- router ----------------
-  const TTABS = [["", "Home"], ["results", "Results"], ["bracket", "Bracket"], ["stats", "Stats"], ["squad", "Squad"]];
+  const TTABS = [["", "Home"], ["results", "Schedule"], ["bracket", "Bracket"], ["stats", "Stats"], ["squad", "Squad"]];
   let renders = 0;
   const render = () => {
     try { if (renders++) sessionStorage.setItem("sp-inapp", "1"); } catch (e) {}
