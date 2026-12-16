@@ -135,7 +135,7 @@ PEOPLE = [
   { "k" => "letlapa", "n" => "Vuyo Letlapa", "club" => "SEK", "role" => "Player", "img" => "assets/sports/players/sekhukhune-united/vuyo-letlapa.jpg", "re" => /\bLetlapa\b/ },
   { "k" => "khupe", "n" => "Givemore Khupe", "club" => "SEK", "role" => "Player", "re" => /\bKhupe\b/ },
   { "k" => "rammala", "n" => "Ellis Rammala", "club" => "SEK", "role" => "Winger", "re" => /\bRammala\b/ },
-  { "k" => "mokoane", "n" => "Tshepo Mokoane", "club" => "SEK", "role" => "Player", "re" => /\bMokoane\b/ },
+  { "k" => "mokoane", "n" => "Tshepo Mokoane", "club" => "SEK", "role" => "Player", "img" => "assets/sports/players/sekhukhune-united/tshepo-mokoane.jpg", "re" => /\bMokoane\b/ },
   { "k" => "ngwenya", "n" => "Thandolwenkosi Ngwenya", "club" => "AMA", "role" => "Forward", "img" => "assets/sports/players/amazulu/thandolwenkosi-ngwenya.jpg", "re" => /\bNgwenya\b/ },
   { "k" => "fielies", "n" => "Taariq Fielies", "club" => "AMA", "role" => "Defender", "img" => "assets/sports/players/amazulu/taariq-fielies.jpg", "re" => /\bFielies\b/ },
   { "k" => "lwamba", "n" => "Jean Lwamba", "club" => "DUR", "role" => "Player", "img" => "assets/sports/players/durban-city/jean-lwamba.jpg", "re" => /\bLwamba\b/ },
