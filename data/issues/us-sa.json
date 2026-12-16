@@ -1762,6 +1762,19 @@
     "meyer",
     "lamola"
    ]
+  },
+  {
+   "id": "ug1",
+   "d": "2026-12-16",
+   "t": "2026-12-16T09:56:20Z",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "logo": "briefly",
+   "h": "Ronald Lamola Tells CNN Why Donald Trump Excluded South Africa From the G20 Summit in Miami",
+   "url": "https://briefly.co.za/south-africa/262059-ronald-lamola-tells-cnn-donald-trump-excluded-south-africa-g20-summit-miami/",
+   "who": [
+    "lamola"
+   ]
   }
  ],
  "stories": [
@@ -1857,6 +1870,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "ug1",
     "u127",
     "u126",
     "u124",
@@ -2588,6 +2602,30 @@
    },
    "logo": "mailguardian",
    "img": "assets/journalists/hasina-kathrada.jpg"
+  },
+  {
+   "k": "giokos",
+   "n": "Eleni Giokos",
+   "o": "CNN",
+   "role": "Anchor and correspondent, CNN",
+   "scope": "International",
+   "n7": 1,
+   "last": "2026-12-16T09:56:20Z",
+   "arts": [
+    {
+     "h": "Ronald Lamola Tells CNN Why Donald Trump Excluded South Africa From the G20 Summit in Miami",
+     "src": "Briefly News",
+     "t": "2026-12-16T09:56:20Z",
+     "url": "https://briefly.co.za/south-africa/262059-ronald-lamola-tells-cnn-donald-trump-excluded-south-africa-g20-summit-miami/"
+    }
+   ],
+   "latest": {
+    "h": "Ronald Lamola Tells CNN Why Donald Trump Excluded South Africa From the G20 Summit in Miami",
+    "src": "Briefly News",
+    "t": "2026-12-16T09:56:20Z",
+    "url": "https://briefly.co.za/south-africa/262059-ronald-lamola-tells-cnn-donald-trump-excluded-south-africa-g20-summit-miami/"
+   },
+   "img": "assets/journalists/eleni-giokos.jpg"
   }
  ],
  "voices_note": "Journalists and writers whose own articles on US–South Africa relations we found, newest first."
