@@ -215,7 +215,7 @@
       const list = Object.keys(WC).filter((t) => BY[t] && WC[t].audio && (AB || WC[t].paras)).sort((a, b) => ((last && b === last.t) - (last && a === last.t)) || (WC[b].approx_dur > 300) - (WC[a].approx_dur > 300) || BY[a].short.localeCompare(BY[b].short));
       $("#bs-listen").innerHTML = list.length ? `<h2 class="bs-h bs-pad">${last && WC[last.t] ? "Continue listening" : "Results webcasts"}</h2><p class="bs-hs bs-pad">${AB ? "Listen to results calls right here, with live transcripts" : "Read the transcripts now · listening coming soon"}</p>
         <div class="bs-list bs-casts">${list.slice(0, st.allCasts ? 99 : 4).map((t) => { const w = WC[t], pos = last && last.t === t ? last.at : 0; return `<button class="bs-cast" data-cast="${esc(t)}">${logo(BY[t])}<span class="tx"><b>${esc(BY[t].short)}</b><small><i>T</i> ${esc(shortLabel(w.label))} · ${fmtT(w.approx_dur)}</small>${pos ? `<span class="bs-cprog"><i style="width:${Math.min(100, pos / w.approx_dur * 100).toFixed(1)}%"></i></span>` : ""}</span>${AB ? `<span class="bs-cplay">${playI}</span>` : SOONP()}</button>`; }).join("")}</div>
-        ${list.length > 4 ? `<button class="bs-more bs-pad" id="bs-allcasts">${st.allCasts ? "Show fewer" : `All ${list.length} webcasts`}</button>` : ""}${soonCasts(list)}` : "";
+        ${list.length > 4 ? `<button class="bs-more bs-pad${st.allCasts ? " op" : ""}" id="bs-allcasts" aria-expanded="${st.allCasts ? "true" : "false"}">${st.allCasts ? "Show fewer" : `All ${list.length} webcasts`}</button>` : ""}${soonCasts(list)}` : "";
     }
 
     function drawGrid() {
