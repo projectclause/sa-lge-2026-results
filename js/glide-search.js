@@ -122,11 +122,12 @@
   let idx = null;
   const load = async () => {
     if (idx) return idx;
-    const [home, top, news, sport] = await Promise.all([
+    const [home, top, news, sport, trk] = await Promise.all([
       (window.HomeData ? window.HomeData() : Promise.resolve(null)).catch(() => null),
       fetch("data/jse-top40.json").then((r) => r.json()).catch(() => null),
       fetch("data/jse-news.json").then((r) => r.json()).catch(() => null),
       fetch("data/sports/mtn8-news.json").then((r) => r.json()).catch(() => null),
+      fetch("data/jse-trackers.json").then((r) => r.json()).catch(() => null),
     ]);
     const out = [];
     if (home) {
@@ -135,8 +136,19 @@
       (home.reports || []).slice(0, 400).forEach((r) => out.push({ sec: "news", h: r.h, s: `${r.src || ""}${r.tracker ? " · " + r.tracker.name : ""}`, url: r.url, ext: 1, t: `${r.h} ${r.src || ""}`, w: 1 }));
     }
     const cos = (top && top.companies) || [];
-    cos.forEach((c) => out.push({ sec: "biz", h: c.short || c.name, s: `${c.sector} · ${c.ticker}`, url: `business-science.html#${c.ticker}`, t: `${c.name} ${c.short || ""} ${c.ticker} ${c.sector}`, w: 5, logo: c.logo, bg: c.logo_bg }));
+    cos.forEach((c) => out.push({ sec: "biz", h: c.short || c.name, s: `${c.sector} · ${c.ticker}`, url: `business-science.html#${c.ticker}`, t: `${c.name} ${c.short || ""} ${c.ticker} ${c.sector} results earnings financials webcast share price`, w: 5, logo: c.logo, bg: c.logo_bg }));
     const byT = Object.fromEntries(cos.map((c) => [c.ticker, c]));
+    // the executives and board of each Top 40 company, so "Who is the CEO of MTN?" finds Ralph Mupita
+    const ROLE = [[/\bceo\b|chief executive/i, "ceo chief executive boss head"], [/\bcfo\b|chief financial|finance director|financial director/i, "cfo chief financial officer finance director"], [/\bcoo\b|chief operating/i, "coo chief operating officer"], [/\bchair/i, "chair chairman chairperson chairwoman"], [/lead independent|senior independent/i, "lead independent director"], [/secretary/i, "company secretary"]];
+    Object.entries((trk && trk.trackers) || {}).forEach(([tk, T]) => {
+      if (T.draft) return;
+      const c = byT[tk] || {}, co = c.short || T.company || tk;
+      (T.people || []).forEach((p) => {
+        const role = p.role || "", top = /^(CEO|CFO|Chair)$/i.test(p.short || "");
+        const syn = ROLE.filter(([r]) => r.test(role) || r.test(p.short || "")).map(([, w]) => w).join(" ");
+        out.push({ sec: "biz", h: p.name, s: `${role} · ${co}`, url: `business-science.html#${tk}`, t: `${p.name} ${role} ${p.short || ""} ${syn} ${co} ${c.name || T.company || ""} ${tk}`, w: top ? 4.5 : 2, img: p.img || "" });
+      });
+    });
     const nc = (news && news.companies) || {};
     Object.keys(nc).forEach((tk) => (nc[tk] || []).slice(0, 6).forEach((n) => { const c = byT[tk] || {}; out.push({ sec: "biz", h: n.h, s: `${n.src || ""}${c.short ? " · " + c.short : ""}`, url: n.url, ext: 1, t: `${n.h} ${c.name || ""} ${c.short || ""} ${tk}`, w: 2, logo: c.logo, bg: c.logo_bg }); }));
     DATA_PAGES.forEach((d) => out.push({ sec: "news", h: d.h, s: d.s, url: d.url, t: `${d.h} ${d.s} ${d.w}`, w: 2, doc: 1 }));
@@ -145,6 +157,8 @@
   };
 
   let filter = "all", hits = [], sel = 0;
+  const ALIAS = { runs: "ceo", run: "ceo", running: "ceo", leads: "ceo", lead: "ceo", leader: "ceo", heads: "ceo", boss: "ceo", chairs: "chair", chaired: "chair", chairman: "chair", chairperson: "chair", chairwoman: "chair" };
+  const STOP = new Set("who whos what whats which where when how is are was were the a an of for in on at to and or by with about me tell show find does do did has have of's company companies current currently now".split(" "));
   const NAMES = { news: "News", biz: "Business", sport: "Sports" }, DOTS = { news: "#1e40af", biz: "#15803d", sport: "#d97706" };
   const rx = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const word = (w) => new RegExp("(^|[^\\p{L}\\p{N}])" + rx(w), "iu"); // match at the start of a word, so "ANC" doesn't hit "finance"
@@ -152,9 +166,18 @@
   const icon = (d) => d.logo ? `<span class="gb-ic lg" style="background:${esc(d.bg || "#f0f3fb")}"><img loading="lazy" decoding="async" src="${esc(d.logo)}" alt=""></span>` : d.img ? `<span class="gb-ic"><img loading="lazy" decoding="async" src="${esc((window.thumb || String)(d.img || ""))}" alt=""></span>` : `<span class="gb-ic" style="background:${d.doc ? "#eef2f7" : d.sec === "sport" ? "#fdf0dc" : "#e8eefb"}">${d.doc ? DOC.replace("#b45309", "#475569") : d.sec === "sport" ? BALL : NEWSI}</span>`;
   const render = async () => {
     const all = await load();
-    const q = input.value.trim().toLowerCase(), ws = q.split(/\s+/).filter(Boolean);
+    // questions work too: "Who is the CEO of MTN?" searches for "ceo mtn"
+    const q = input.value.trim().toLowerCase(), raw = q.replace(/[’']s\b/g, "").replace(/[^\p{L}\p{N}&\s-]/gu, " ").split(/\s+/).filter(Boolean);
+    const kept = raw.filter((w) => !STOP.has(w)).map((w) => ALIAS[w] || w), ws = kept.length ? kept : raw;
     let pool = all.filter((d) => filter === "all" || d.sec === filter);
-    if (ws.length) { const res_ = ws.map(word); pool = pool.filter((d) => res_.every((r) => r.test(d.t))).sort((a, b) => b.w - a.w); }
+    if (ws.length) {
+      let res_ = ws.map(word), m = pool.filter((d) => res_.every((r) => r.test(d.t)));
+      // nothing for every word: leave out words found nowhere ("Who runs MTN?" still finds MTN)
+      // no result has every word ("Sasol results"): show those with the most of them
+      // (rarer words count for more, so "Sasol results" puts Sasol first)
+      if (!m.length) { const df = res_.map((r) => pool.filter((d) => r.test(d.t)).length), sc = pool.map((d) => [d, res_.reduce((a, r, i) => a + (r.test(d.t) ? 1 / df[i] : 0), 0)]), best = Math.max(0, ...sc.map((x) => x[1])); if (best) m = sc.filter((x) => x[1] >= best * 0.999).map((x) => x[0]); }
+      pool = m.sort((a, b) => b.w - a.w);
+    }
     else pool = pool.filter((d) => d.w >= 3);
     const per = filter === "all" ? 3 : 8;
     hits = [];

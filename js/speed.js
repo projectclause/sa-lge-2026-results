@@ -21,7 +21,7 @@
   if (raw) window.fetch = function (input, init) {
     try {
       if (typeof input === "string" && (!init || !init.method || init.method === "GET") && !(init && init.body)) {
-        var u = new URL(input, location.href);
+        var u = new URL(input, d.baseURI || location.href);
         if (u.origin === location.origin && /\/data\/.+\.(json|geojson)$/.test(u.pathname)) {
           u.searchParams.delete("v");
           var key = u.pathname + u.search, hit = memo[key], now = Date.now();
