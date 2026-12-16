@@ -244,6 +244,9 @@
     .sp-tbl th.on.desc::after { content: " ▼"; color: #121212; }
     .sp-tbl td { padding: 13px 10px; border-bottom: 1px solid #f0f0f0; white-space: nowrap; }
     .sp-tbl td.on { background: #f3f3f3; }
+    /* the name column stays put while the numbers scroll sideways */
+    .sp-tbl th:first-child, .sp-tbl td:first-child { position: sticky; left: 0; z-index: 1; background: #fff; }
+    .sp-tbl-w.scrolled th:first-child, .sp-tbl-w.scrolled td:first-child { box-shadow: 6px 0 8px -6px rgba(0,0,0,.25); }
     .sp-tbl tbody tr:nth-child(even) td { background: var(--sp-zebra); }
     .sp-tbl tbody tr:nth-child(even) td.on { background: #ebebeb; }
     .sp-tbl tr.me td { background: #ededed !important; font-weight: 700; }
@@ -947,6 +950,7 @@
   document.querySelectorAll("[data-sc]").forEach((b) => b.addEventListener("click", () => { document.getElementById("strip").scrollLeft += +b.dataset.sc * 600; }));
 
   // sortable tables
+  document.addEventListener("scroll", (e) => { const w = e.target; if (w.classList && w.classList.contains("sp-tbl-w")) w.classList.toggle("scrolled", w.scrollLeft > 2); }, true);
   const sortable = (root) => root.querySelectorAll("table.sp-tbl").forEach((tb) => {
     tb.querySelectorAll("th.sort").forEach((th, _, all) => th.addEventListener("click", () => {
       const i = [...th.parentNode.children].indexOf(th), asc = th.classList.contains("on") && th.classList.contains("desc");
