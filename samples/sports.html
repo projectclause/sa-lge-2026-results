@@ -311,6 +311,12 @@
     .sp-toast { position: fixed; left: 50%; top: 18px; transform: translate(-50%, -20px); max-width: min(360px, calc(100vw - 32px)); background: #121212; color: #fff; padding: 12px 16px; border-radius: 10px; font: 500 14.5px/1.35 var(--font); z-index: 100; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; }
     .sp-toast.on { opacity: 1; transform: translate(-50%, 0); }
     @media (max-width: 760px) {
+      /* Preamble Sports home: white header with the wordmark, no MTN 8 bar at the bottom */
+      .sp-hh { display: flex; align-items: center; justify-content: space-between; padding: 18px 16px 10px; color: #111; }
+      .sp-hbrand { font: 500 22px/1 var(--font); color: #111; text-decoration: none; letter-spacing: .01em; } .sp-hbrand b { font-weight: 800; letter-spacing: .08em; }
+      .sp-hico { color: #111; display: grid; place-items: center; width: 40px; height: 40px; }
+      body.sp-shome .sp-tabbar { display: none !important; }
+      body.sp-shome .sp-circs { border-top: 1px solid var(--sp-line); }
       /* phone: shortcut circles like a sports app home: Edit, MTN 8, Pirates, Chiefs, then the other clubs in random order. About 7 fit across. */
       .sp-circs { display: flex; gap: calc((100vw - 16px) / 7.25 * .27); overflow-x: auto; scrollbar-width: none; padding: 14px 16px 14px; background: #fff; border-bottom: 1px solid var(--sp-line); }
       .sp-circs::-webkit-scrollbar { display: none; }
@@ -549,7 +555,7 @@
     <button class="sp-burger" type="button" aria-label="Sections"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
     <a class="sp-brand" href="samples/sports.html#/">PREAMBLE <small>Sports</small></a>
     <span class="sp-brand"><span class="sep"></span></span>
-    <a class="sp-lg" href="samples/sports.html#/"><img class="mtn8-img sm" src="assets/sports/mtn8.png" alt="">MTN 8</a>
+    <a class="sp-lg" href="samples/sports.html#/mtn8"><img class="mtn8-img sm" src="assets/sports/mtn8.png" alt="">MTN 8</a>
     <nav class="sp-nav" id="dnav"></nav>
     <a class="sp-search" href="index.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a>
   </div></header>
@@ -563,7 +569,7 @@
   <script src="data/sports/mtn8-news.js"></script>
 
   <nav class="sp-tabbar" id="tabbar" aria-label="South African Sports Data">
-    <a href="samples/sports.html#/" data-t="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11 12 4l8 7v9H4z"/></svg>Home</a>
+    <a href="samples/sports.html#/mtn8" data-t="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11 12 4l8 7v9H4z"/></svg>Home</a>
     <a href="samples/sports.html#/fixtures" data-t="fixtures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="7" height="14" rx="1"/><path d="M14 9l3-3v13"/></svg>Schedule</a>
     <a href="samples/sports.html#/bracket" data-t="bracket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5h5v5H3M3 14h5v5H3M8 7.5h3v9H8M11 12h4M15 9h6v6h-6"/></svg>Bracket</a>
     <a href="samples/sports.html#/teams" data-t="teams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/></svg>Clubs</a>
@@ -1210,7 +1216,7 @@
   };
   const EDIT_ICO = `<svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round"><path d="M3 7h11M3 17h5"/><circle cx="17.5" cy="7" r="3"/><circle cx="11.5" cy="17" r="3"/><path d="M15 17h6"/></svg>`;
   const circsH = () => { const rest = TEAMS.map((t) => t.id).filter((id) => id !== "ORL" && id !== "KAI"); for (let i = rest.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [rest[i], rest[j]] = [rest[j], rest[i]]; }
-    return `<nav class="sp-circs" aria-label="Your shortcuts"><button type="button" data-edit-circs><span class="ci">${EDIT_ICO}</span><b>Edit</b></button><a href="samples/sports.html#/" aria-current="page"><span class="ci"><img src="assets/sports/mtn8.png" alt=""></span><b>MTN 8</b></a>${["ORL", "KAI", ...rest].map((id) => `<a href="samples/sports.html#/team/${id}"><span class="ci" style="background:${T[id].c1}">${bdg(id, "b40")}</span><b>${id}</b></a>`).join("")}</nav>`; };
+    return `<nav class="sp-circs" aria-label="Your shortcuts"><button type="button" data-edit-circs><span class="ci">${EDIT_ICO}</span><b>Edit</b></button><a href="samples/sports.html#/mtn8"><span class="ci"><img src="assets/sports/mtn8.png" alt=""></span><b>MTN 8</b></a>${["ORL", "KAI", ...rest].map((id) => `<a href="samples/sports.html#/team/${id}"><span class="ci" style="background:${T[id].c1}">${bdg(id, "b40")}</span><b>${id}</b></a>`).join("")}</nav>`; };
   // Edit: choosing your own circles is for Preamble subscribers (free), using the site's sign-up box
   document.addEventListener("click", async (e) => { const b = e.target.closest && e.target.closest("[data-edit-circs]"); if (!b) return;
     const me = window.PRE ? PRE.me() : {};
@@ -1351,8 +1357,8 @@
     let html = "", mh = "", dn = "", cur = "home";
     const lnav = [["teams", "Clubs"], ["fixtures", "Schedule"], ["bracket", "Bracket"]];
     const top = (sel) => lnav.map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("");
-    const lgHead = (sel) => `<div class="sp-mh-row"><a class="sp-circ" href="index.html" aria-label="Back">‹</a><span class="sp-mh-brand sp-mh-pre"><b>PREAMBLE</b> Sports</span><button class="sp-circ" type="button" aria-label="More">•••</button></div><div class="sp-mh-mid">${LOGO}<b>MTN 8</b><small>2026 · Winners: ${esc(T[champ].n)}</small></div>
-      <nav class="sp-mtabs">${[["", "Home"], ["fixtures", "Schedule"], ["bracket", "Bracket"], ["teams", "Clubs"]].map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
+    const lgHead = (sel) => `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/" aria-label="Back to Preamble Sports">‹</a><span class="sp-mh-brand sp-mh-pre"><b>PREAMBLE</b> Sports</span><button class="sp-circ" type="button" aria-label="More">•••</button></div><div class="sp-mh-mid">${LOGO}<b>MTN 8</b><small>2026 · Winners: ${esc(T[champ].n)}</small></div>
+      <nav class="sp-mtabs">${[["mtn8", "Home"], ["fixtures", "Schedule"], ["bracket", "Bracket"], ["teams", "Clubs"]].map(([k, l]) => `<a href="samples/sports.html#/${k}"${k === sel ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
     if (page === "team" && T[a]) {
       const t = T[a], tab = b || "";
       document.documentElement.style.setProperty("--mh", t.ink === "#111" ? t.c2 : t.c1);
@@ -1371,9 +1377,14 @@
       else if (page === "bracket") { html = `<h1 class="sp-h1">MTN 8 bracket</h1>${bracketH(null)}${recordH(null)}`; cur = "bracket"; }
       else if (page === "fixtures") { html = fixturesV(a); cur = "fixtures"; }
       else if (page === "teams") { html = teamsV(); cur = "teams"; }
-      else { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div>${circsH()}<div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
-      if (page !== "match" && page !== "player") mh = lgHead(cur === "home" ? "" : cur); dn = top(cur);
+      else if (page === "mtn8") { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
+      else { // Preamble Sports home: shortcuts, latest scores and stories. MTN 8 for now; other competitions join when our data feed has them.
+        html = `<h1 class="sp-h1">Preamble Sports</h1>${circsH()}<div class="sp-mnext sp-mstrip" id="mstrip" aria-label="Latest scores">${STRIP}</div>${newsH()}`; cur = "shome";
+        mh = `<div class="sp-mh-row sp-hh"><a class="sp-hbrand" href="samples/sports.html#/"><b>PREAMBLE</b> Sports</a><a class="sp-hico" href="index.html#ask" aria-label="Search"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg></a></div>`;
+        document.documentElement.style.setProperty("--mh", "#fff"); }
+      if (page !== "match" && page !== "player" && cur !== "shome") mh = lgHead(cur === "home" ? "mtn8" : cur); dn = top(cur);
     }
+    document.body.classList.toggle("sp-shome", cur === "shome");
     view.innerHTML = html; mhead.innerHTML = mh; document.getElementById("dnav").innerHTML = dn;
     { const wk = view.querySelector(".sc-weeks"), on = wk && wk.querySelector("[aria-current]"); if (on) wk.scrollLeft = on.offsetLeft - (wk.clientWidth - on.offsetWidth) / 2; }
     const ms = document.getElementById("mstrip"); if (ms) ms.scrollLeft = ms.scrollWidth; // open on the latest match, like the desktop strip
