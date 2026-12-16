@@ -575,6 +575,49 @@
     @media (prefers-reduced-motion: reduce) { .sk { animation: none; } }
   </style>
   <!-- JSONLD:START --><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://preamble.co.za/#website","name":"PREAMBLE","url":"https://preamble.co.za/","inLanguage":"en-ZA","publisher":{"@id":"https://preamble.co.za/#org"}},{"@type":"NewsMediaOrganization","name":"Preamble","url":"https://preamble.co.za/","logo":{"@type":"ImageObject","url":"https://preamble.co.za/assets/share-card.png"},"sameAs":["https://www.instagram.com/preamblehqdotcom/","https://youtube.com/preambleyt","https://preamble.substack.com/"],"@id":"https://preamble.co.za/#org"},{"@type":"WebPage","name":"Preamble: South African business, political and sports data","description":"Live trackers on South Africa’s biggest stories in politics, business and sport: the key players, the latest reports and the journalists covering them.","url":"https://preamble.co.za/","isPartOf":{"@id":"https://preamble.co.za/#website"},"dateModified":"2026-12-16"}]}</script><!-- JSONLD:END -->
+  <style id="home-colours">
+    /* Home colours, Dec 2026: navy header, blue links and tags, grey around every portrait, red only for what is live. */
+    html:not(.dark) { --red:#2251ff; --text:#051c2c; --muted:#4a5b6a; --muted2:#5b6b79; --rule:#d9e1e8; --rule2:#c5d0da; }
+    html:not(.dark) body { background:#f0f4f8; color:#051c2c; }
+    html:not(.dark) .sample-tag { background:#d6e4ff; color:#051c2c; } html:not(.dark) .sample-tag a { color:#051c2c; } html:not(.dark) .sample-tag b { color:#0b2a8a; }
+    /* header: navy with white text; the ☰ menu sheet and the beta tooltip keep their own light colours */
+    html:not(.dark) .mh { background:#051c2c; border-color:#051c2c; }
+    html:not(.dark) .mh :not(.tg, .tg *, svg *, .secsheet, .secsheet *, .beta-tip) { color:#fff !important; background-color:transparent !important; border-color:rgba(255,255,255,.28) !important; }
+    html:not(.dark) .mh .secsheet { color:#051c2c; }
+    html:not(.dark) .mh .mh-nav a:hover { color:#9fc3ff !important; }
+    html:not(.dark) .mh kbd { color:#c9d6e2 !important; }
+    html:not(.dark) .mh .tg { background:rgba(255,255,255,.14); border-color:rgba(255,255,255,.28); } html:not(.dark) .mh .tg i { background:#fff; } html:not(.dark) .mh .tg .sun { color:#051c2c; } html:not(.dark) .mh .tg .moon { color:#c9d6e2; }
+    html:not(.dark) .metros { background:#dfe7ee; } html:not(.dark) :is(.mt-lbl, .mt-more) { color:#051c2c; }
+    html:not(.dark) .hm-links { background:#dfe7ee; } html:not(.dark) .hm-links::after { background:linear-gradient(to right, rgba(223,231,238,0), #dfe7ee 85%); }
+    html:not(.dark) .card .live-c { color:#5b6b79; }
+    html:not(.dark) .c-head .when-t.fresh { color:#4a5b6a; }
+    html:not(.dark) .ring { background:conic-gradient(#7f93a5 var(--p), #dde4ea 0); } html:not(.dark) .ring .n { background:#051c2c; }
+    html:not(.dark) :is(.sc-ndz .sc-c, .sc-motha .sc-c, .vw a .vw-ph, .hl-sq) { background:#e4e7ea !important; }
+    html:not(.dark) .sc[aria-pressed="true"] .sc-c { box-shadow:0 0 0 2px #fff, 0 0 0 4px #2251ff; }
+    html:not(.dark) .card .sar { background:#051c2c !important; color:#fff !important; }
+    html:not(.dark) .gb-th { background:#051c2c !important; }
+    html:not(.dark) :is(.upc-hd a, .hl-hd a) { color:#2251ff; }
+    html:not(.dark) .upc { color:#051c2c; } html:not(.dark) .upc :is(.upc-key, .upc-g, small) { color:#5b6b79; } html:not(.dark) .upc-d i { color:#2251ff; } html:not(.dark) .upc-l li.ext .upc-d i { color:#5b6b79; }
+    html:not(.dark) .upc-l li::after, html:not(.dark) .upc-key .k1::before { border-color:#2251ff; }
+    html:not(.dark) .upc-l li.ext::after, html:not(.dark) .upc-key .k2::before { background:#9fb0bf; border-color:#9fb0bf; }
+    html:not(.dark) .upc-l li.now::after { background:#051c2c; border-color:#051c2c; } html:not(.dark) .upc-l li.now .upc-d i { color:#051c2c; }
+
+    /* both modes: story tags run pale to strong, the live dot is red, journalists' portraits sit on grey */
+    .hl-pill.hl-emerging { background:#d6e4ff; color:#0b2a8a; } .hl-pill.hl-developing { background:#00a9f4; color:#051c2c; } .hl-pill.hl-trending { background:#2251ff; color:#fff; }
+    .hl-ph .hl-row:has(.hl-pill.hl-emerging)::before { background:#d6e4ff !important; color:#0b2a8a !important; }
+    .hl-ph .hl-row:has(.hl-pill.hl-developing)::before { background:#00a9f4 !important; color:#051c2c !important; }
+    .hl-ph .hl-row:has(.hl-pill.hl-trending)::before { background:#2251ff !important; color:#fff !important; }
+    .hm-links .hm-live { background:#c0272d !important; box-shadow:inset 0 0 0 8px #c0272d, 0 0 0 2px rgba(192,39,45,.3); }
+    :is(.sqc img, .sq.cream) { filter:grayscale(1) brightness(.97) !important; }
+    .sqc { filter:grayscale(1); }
+
+    html.dark { --red:#8cc4e4; }
+    html.dark .ring { background:conic-gradient(#8fa6ba var(--p), #2a3d50 0) !important; }
+    html.dark .c-head .when-t.fresh { color:#aab4c2 !important; }
+    html.dark .card .live { color:#ff7b7f; }
+    html.dark :is(.sc-ndz .sc-c, .sc-motha .sc-c, .vw a .vw-ph) { background:#2a3a4c !important; }
+    html.dark .upc-l li.now::after { background:#fff; border-color:#fff; } html.dark .upc-l li.now .upc-d i { color:#fff; }
+  </style>
 </head>
 <body>
   <div class="sample-tag"><b>BETA</b> · We’re testing a new home page built around the people in each story. <a href="mailto:preamblehq@gmail.com?subject=Preamble%20Beta" style="text-decoration:underline">Tell us what you think</a></div>
@@ -1039,7 +1082,7 @@
     (() => {
       const t = document.getElementById("tg"), root = document.documentElement;
       const meta = document.querySelector('meta[name="theme-color"]') || document.head.appendChild(Object.assign(document.createElement("meta"), { name: "theme-color" }));
-      const sync = () => { const d = root.classList.contains("dark"); t.setAttribute("aria-pressed", d); t.setAttribute("aria-label", d ? "Switch to light mode" : "Switch to navy mode"); meta.content = d ? "#0c1724" : "#ffffff"; };
+      const sync = () => { const d = root.classList.contains("dark"); t.setAttribute("aria-pressed", d); t.setAttribute("aria-label", d ? "Switch to light mode" : "Switch to navy mode"); meta.content = d ? "#0c1724" : "#051c2c"; };
       t.addEventListener("click", () => { window.preTheme.choose(root.classList.contains("dark") ? "light" : "dark"); sync(); });
       sync();
     })();
