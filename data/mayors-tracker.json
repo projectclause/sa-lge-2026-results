@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m288",
+      "d": "2026-12-15",
+      "t": "2026-12-15T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "EFF’s Nthabiseng Tshivhenga re-elected as Ekurhuleni council speaker",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWlRPY1hzVEFuVk5sTzdDYjlPUXZJTkdGMF9hSHZvcFhkWlcxN1JXZjBiNXVuTzJVd3RBOV9FRWR6Mlo0MGhJWWlrbHBldFRfLXFFbWNqS2ptWFdNWkpzLWxZOEhZeWN2ajFhSFdpY0cyb3VrSzZWMlNPd21ZMFZCOURTdzBTalFzLXBVR0NlaThhMHhpdlZvNFlFVlFJQzc0RUE?oc=5",
+      "who": [
+        "eku"
+      ],
+      "auto": true
+    },
+    {
       "id": "m287",
       "d": "2026-12-15",
       "t": "2026-12-15T11:47:38Z",
@@ -4107,6 +4121,7 @@
         "Central News reports he promised 30, 60 and 100-day performance updates"
       ],
       "r": [
+        "m288",
         "m282",
         "m277",
         "m249",

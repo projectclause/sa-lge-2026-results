@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:44:58+02:00",
+  "updated": "2026-12-16T19:58:07+02:00",
   "companies": {
     "ABG": [
       {
@@ -32,9 +32,9 @@
       },
       {
         "h": "National Bank of Commerce agrees to buy Absa Bank Tanzania operations",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVc0a0ctaEN5Skd5bk1kR3NjajJVdk8zd3l3eXVMdmdCT2pyWW5sdXNJaU82ejdhbGlTRFE1M0kzSmFzQXp6bG9OQ1pPSW0zdmYxY2dud2NVLXkxczdPam9MLUVjeVNnczlwamZXV0tucG9IV0VSTUJmOWxwVUtPa3dzX1lmUlJyMWE5UWYtczZ5b05pbV9zR0dWN3FiVUU?oc=5",
-        "src": "Retail Banker International",
-        "t": "2026-12-14T14:02:34+02:00",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcVpsejBpaS1nWXEzR1hCZjUxWkloaERCanhGcnAzV3huckxORVJIME1UZHpTX0ozQzlkOTNhY2M4TlY0Zm12RUc1dGotNHZHemg1X0FkNU8xVUZ5a2VnSU5uZndMdWl1YlFHSGZKSE9yX015SWJzUkRHUGZIZ2poUzJlVzN4QQ?oc=5",
+        "src": "Yahoo Finance",
+        "t": "2026-12-14T13:54:35+02:00",
         "k": "Deal"
       }
     ],
@@ -44,6 +44,13 @@
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZU13Wjh4bmFXTUYzRHVXQXR2RWVFV3FDSllMUS1FbHdPWndLeWJCWmpYM3VtTnJQSGpLN0szWGI1Ny1rX3pQMHZydVh0eHpVZkZBbUxobE8zT1lIVXRvLS1FOUlZdXMtLXNUejRiR051eWpNUHBwV1g2LWRZanFIOU1ubm0?oc=5",
         "src": "MiningMX",
         "t": "2026-12-16T17:31:37+02:00",
+        "k": "News"
+      },
+      {
+        "h": "Anglo American PLC (NGL0.SG) analyst ratings, estimates and forecasts",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWS2Nzcm5qWFdLa3dYM3o5N3NLQTkyOFZ0dGFvY1JELUV0WTAyNXRzaTNCLTZMOVAtaWthODFwWkpacWFzRVh0OE1oeEZJamEzVGdrUXdvYnNQOEI5TERjN0xn?oc=5",
+        "src": "Yahoo Finance UK",
+        "t": "2026-12-16T07:54:30+02:00",
         "k": "News"
       },
       {
@@ -65,13 +72,6 @@
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPak1IZHlzX0RVOWJHdF9nVjJ2VEJXaklpa2RtVFZJcUVsMkZwdVoxV1dnMktyZk1ST3ljY2MtYWZGdjlLYTN5YmZIM3p5dWJMZlhDU3ZhNHJseEhPQ2hsdVBqaUJtM3lPaEhySjk4X1NGNkpoRWx5ODE0SUI2WF9KYzhyNDZLU2tTNHBvSldzS3oySURBVmRRMzBXa3lDVGNoOXREeGd6Ni1vbVU1V2NHU2d6ME9qaXZQU2RnUGZTVmFCUy1LMllCVHVsREE1Mmp1RDVGNWlrcnhPUQ?oc=5",
         "src": "Nature World News",
         "t": "2026-12-15T03:06:18+02:00",
-        "k": "News"
-      },
-      {
-        "h": "Anglo American slides Monday, underperforms market",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa1d0djNVMEd3NlBIOVJNb2RyZ0xjZHJmR0lxNnczWkN2X1FudDhhV1lzdy1LMkh1S1FYMFdDXzBLZ2VQRFRGWGFfdmtLS2xGYmRJUy1BQjdlcnpQZWV1OWFsSDR3aEpQTklMbnktdWFwUk5LSkZLdFhhTS1fVmFFUWRmbWh5eVdjTWVfbHJoSTNGRWFLYmZvYUZKeDdyeVlsWHhwZ3ZJYWV4RlB5VXFGbndtZFhtTlFsOC1LMWdoTy1qWGJhZkE?oc=5",
-        "src": "MarketWatch",
-        "t": "2026-12-14T19:05:00+02:00",
         "k": "News"
       }
     ],
@@ -181,17 +181,17 @@
         "k": "News"
       },
       {
-        "h": "Mercedes-AMG GLC 53 Electric unveiled with 680 bhp, 621 km range",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWlRjRV8yZHVDdVVJSllxWFRyU3E1Y2c0M3l1el92a0JaYXh3b3FpTlNJdkVyeGRLWFZhbjlLTmRyRzhBc3gyeGNtRVZIMEN3cjNGZkVzR08wOWI1Q0ltTU5XLS01Uzd0RjRGT2tFXzNfS2h5R0IzM0V2VGhDR1k5cUtiSnZ6NDdFemFXdHJXMFBaOE1aRnRMTF9TNnlmYUJRS3RmOFZUS0plOEN2QzRpYUo0UEp0T2ctb2V5cXBjcVpneDJBY1dMbUdVcUtycW01SGdJ0gHYAUFVX3lxTE45dzFPaURVY09JLXNwamFnNGd6ZWpmX3pRTVdvY0xXRVJmemRWaUdhUF9VX19hMHpLTkJ4U09BaVV6amZQNW9LaC01M0lVQ1BWWElubEhYdVpYRDZKMUo4cTVsdnF3QnhfdmJBb2lyWU5VbU5sQTU5RFdrVDd2YXNaR1Fwbmc4N0kzSWZhUC1Xd3JCeEpyZm04d3MzM1NYbTZFZS1HMDVjMElaUG0zeUxIWDFoZVdELTRkM2Y4dGhwWHFiTGYzTlVmcjJaNmdaZV82OV80MUJlUQ?oc=5",
-        "src": "HT Auto",
-        "t": "2026-12-16T08:06:31+02:00",
-        "k": "News"
-      },
-      {
         "h": "Largest copper mine in the world guide covers six listed owners from BHP to Zijin Mining",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Vc0RpZ3BqeDN6SlVjMjRGdGoxU2ZIdGp0UUxrMFAtMlNSbm5kM25lRHFTODl6M3ZiTXR3eTR3dmNYOVlpVmJPdmN3UWkzVWxOelE2RWh3U1NkT01YX2tvbFEyQ0pCV2M?oc=5",
         "src": "Mugglehead Investment Magazine",
         "t": "2026-12-15T14:07:07+02:00",
+        "k": "News"
+      },
+      {
+        "h": "The sums are adding up for BHP’s copper expansion",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdlo3TWE3M2NFY3lDbC1ZNzNfam1Yd2hLdjBwY1BlQVp0aFVpSGN3a1JnNzB6REN2dmR0U3h4VHJpS1ZlZ2FFVHhuN1MwSU5sbXhEVG5ERjF2NUVuZEFSdUFtVWZnTS00Sk5qOGF2ZDBwejliOGxzN1cyczFTbVozTXpjSGpxVFk5?oc=5",
+        "src": "Investors' Chronicle",
+        "t": "2026-12-15T10:03:37+02:00",
         "k": "News"
       }
     ],
@@ -401,10 +401,10 @@
         "k": "News"
       },
       {
-        "h": "FirstRand Namibia Foundation donates N$1 million to subsidize 7,000 pairs of school shoes.",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXEwdi0xUzdlSTA2Qlh5b1FuQk9fS3dpSU1Hb19MLVVtUFczc0tQRjFMTE9tTWh0Y0ZWTThYT3NQRFRJVXpuSkhBRW9uM2FaMmVsY0hlbjJYc0FNSWVwOXh6dGRBSHRDTkFYNF9LeEg1ekZGM0ZfVlBrZ2xiS0dpMzBJbjlxNGVLa2FOU0RvOVJhbllzc202Szd6Rm5ZT1JtUmlQSjZJbFlZVUVqYXMtZkFFTQ?oc=5",
-        "src": "Namibia Economist",
-        "t": "2026-12-09T10:49:52+02:00",
+        "h": "MIGA guarantee to free FirstRand capital for Ghana SME loans",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Dc0lXTko4YTNJZG5PVGp1UHNRaW1sem9RNkZES1JjdGtfcHFKYmFiSHplTEY4Q1VkNDlzcHNPUTBycE5KVGRVbXlmRDM2UkxPSUlFYk0xR01TQzc1X0hLaERBcVRma2l2ejE5d3o1NVVJbmJFOTVpMTlyV2tKanM?oc=5",
+        "src": "NewsGhana",
+        "t": "2026-12-09T16:45:00+02:00",
         "k": "News"
       }
     ],
@@ -417,6 +417,13 @@
         "k": "News"
       },
       {
+        "h": "Gold Fields lease uncertainty could undermine mining investment confidence – Chamber of Mines",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSlhHeWpMdHlVazJPMWg2Y2ZvMDRhQ1I3OE5aZEZQeklGa1RLcjJpbFhhdUg2VXJkVlJGdDNwZm5WZ0djcENkYUl6OTNBelI5NExYZUdmbkw4TzRJWmpoNUx0eXV4MmhEZDlkbnBOZS1WM1U0VFhCTzFFTEZPQS1rMTdOUmlpUlhnUTJRLVpsMFpLQUZVN0haMWtPcjZaMmlPaEp1ME4yd3h2a242a2VCS1doRDc4WjZINzBXYlVHbEVELXhha1dqVA?oc=5",
+        "src": "CitiNewsroom.com",
+        "t": "2026-12-16T10:42:06+02:00",
+        "k": "News"
+      },
+      {
         "h": "Weekly Recap: Northern Star bid withdrawn and Gold Fields target cut",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaW5ucVkxYWJOVFNMbHZTQzZhZ2tFYm5TUFNXLUxWWk1vUk5BY2pHYjNvTF90ZGxtUkxpa3RwQ0hMa1ExRTFQQkw2SVF4aDAtLTRYNUI4X2drU2Y0UklSZ3MtQ3FfczVIMTRvWndQSnZPYnM5OGZBWG1abzBZeWEzWFhOU3ZCN0lKc0ExYXVrTzFadFV4Rk8wZjJMeUNQQTItazBILWdxUEJ4M2doYThwS1ZkQkNLRlJ5dkQzVTRQVzVudnczODJDcA?oc=5",
         "src": "TradingView",
@@ -424,25 +431,18 @@
         "k": "Deal"
       },
       {
+        "h": "Why Has Northern Star Resources (ASX:NST) Turned Down Gold Fields Again?",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHRtamVBclYwMHpUdXhwM1lJM3NtemlZMDhscUlNbDdQNVY4NTQ0MVhST21fQURJMHlyakVWbHVyYjQxR2J0aEhrQWNreTBVbUt2SzdmZm0wajlqSjI2RDBoZ2F4YmI2aWVINlFGOU03OHZiUUlxX2dRRVlwZFRtUmN6bHA0cmRRZ2FYcDYyZFdqTUo3anZhWmlEZnVabURpUTNLeHU1SmJNQlBnQ1pvUmE0VQ?oc=5",
+        "src": "Kalkine",
+        "t": "2026-12-11T04:54:00+02:00",
+        "k": "News"
+      },
+      {
         "h": "Gold Fields Withdraws Proposal to Acquire Northern Star",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUExmVTVqZkpJQkN3NncwZ3JZWnRBRUhHVWZUSWd1VmUxV0F3NXA2U2MwY1R4VU90MVVxQXR4MEZFSWhYTVg1SGJPWFU1Rkd1UTVpSmhtanhFemNBSjlrcVE1RXRvVUJVWjR3Q1RVemNSaXdYeVk1N2hZNk1tbUNDZzFleXVFUGFycmlZTWwxbmtpWDhIR2c?oc=5",
         "src": "E & MJ",
         "t": "2026-12-11T00:57:17+02:00",
         "k": "Deal"
-      },
-      {
-        "h": "Gold Fields withdraws northern star bid amid global expansion plans",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1hHRGtsRHRtV1JzdzFEb1dPQ09tYzA0VVJjNEd3NmF6dzR3MUVodzhSbG02YndrZHBWbEZ6QjBjQXpQRmFNNG1FcmJwV295dnF6SGl3QllrVDNlNFo4Vmp5LWtyVURZNUM4OVZpa2hMbG9UdzZWTUhGVWN3MnVNTllHVXotSjJnY0JQSGt4OWpZaG1tcklCaF9vRmFLNWQtWTNhTXc0VUVtNGdBSkVmQw?oc=5",
-        "src": "African Mining Online",
-        "t": "2026-12-10T09:35:33+02:00",
-        "k": "Deal"
-      },
-      {
-        "h": "Reverting to Northern Star's Stand-Alone Fair Value After Gold Fields Withdraws its Revised Proposal",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVFhHTmJ3NFpleFdpamNLdUI2X2JpQno4RmRrbE1SdkpjejIxVGJKaFNFQVF4UkZCak5KZnRXNzNjX3NXUE9WUWMwUTQyTWxSaEJJNGtxQ1JMQi1qQVlSWjhMcklUWko1MGVLdTR0cG9oWmpHUkxadXZjYXhwQmFJMHNjTTFXWEZ5eWJWUzJSajJlYUEwZ3piRXlNN1VmeXBDMUVsSGJlVHJnWmEyMnIxMjdDT1FjNEhIcDV5MjQyaUtXd2kwMmpfSTB1ZHNNMVA4Y3Nza1lPeU9GUFA2SnBkX1dsNy1BZw?oc=5",
-        "src": "Morningstar",
-        "t": "2026-12-10T08:41:26+02:00",
-        "k": "News"
       }
     ],
     "GLN": [
@@ -549,10 +549,10 @@
         "k": "News"
       },
       {
-        "h": "Harmony Gold Mining Shares Fall 7% as Precious-Metal Miners Weaken",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yaWVxcnFLa3NmcEFROTdmVzg3d2RKZmhlOU40Y1JHYk1BOXNZemx3NTlSSEM0aC1YU2N6dm5qR3kyOUsxRUlYZEZvQkQzXy1VQkJSQXNRR3F6QQ?oc=5",
-        "src": "www.tokenpost.com",
-        "t": "2026-12-10T19:24:54+02:00",
+        "h": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Harmony Gold Mining Company Limited - HMY",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQ1lhZzdNVEVhcEtwbU5QZVVQWWsydlRYZURJWEl6XzdmMWtoV3hjMGl5RFljT3otbTJuT2JMQ1k5b0duOWpqam8tRHNpbC1lYWZRdUVXRGhseHNqTnZZWGhDaXlmWWNEVnpDalZycEZOZXp5STFlVDQ2Y1FFbFlqQUdvd2JsYjFnTktJU09CdEhfcEZyTkttcXRUdjJLbHhIa1BKVE9ld3g4Yzg0ekdkRi02WnZ1aDBHV2MyaTE1TEFLeTdUTHZGYkFBRnhLcmZ2NmdyT1Q1SG82M1V2dy1mZmxSU3dCamFvVU9pazVjNXZWT0lfSmRVTEdwalVOdlhzaWFUSTdURVo?oc=5",
+        "src": "PR Newswire",
+        "t": "2026-12-10T17:00:00+02:00",
         "k": "News"
       }
     ],
@@ -563,13 +563,6 @@
         "src": "newsnote",
         "t": "2026-12-11T14:58:28+02:00",
         "k": "Dividend"
-      },
-      {
-        "h": "Dloti set to know his fate on Friday as Sibanye, Harmony, Implats wield axe",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3dzU2tYY3VsVTBUUWNRbmNaM0pLWEs1dWRMUHRSVHozcm5CQWVvMldWWF9jWWtQdTR4RHl1d1pTSTFPTnlpazJDb2d5bUxLSVlOeDJsSllCcEF0d3A5ZjExRjRJaHFCZmg2RnFmOGQ0dkVPODAzbG5wTF9wd1gteC1NeFYwZGxqQ0pKcmlIY0NlY0hickVydHpQLXFiMElobVdud0dXRzJJU1dEdnc?oc=5",
-        "src": "sundayworld.co.za",
-        "t": "2026-12-06T14:35:35+02:00",
-        "k": "News"
       }
     ],
     "INP": [
@@ -595,18 +588,18 @@
         "k": "Results"
       },
       {
-        "h": "Investec Bank Limited Announces Appointment of Pieter Jacobus Grové as Executive Director, Effective December 11, 2026",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOEFYMnJ3YVBkRC1rUlJPc0xwMC14QVdTbUhlZ3hKdHplLVBMSUJnN0VpbG92LUlaSm9XTm9qdWduT2xsbzRHNmxGRGV2NUl3SGVxcjVPckNHNXVWcmd1a0JjcDlsNERDdFJuUzd1a2dMTnlQSDRmYzFZVUg4T3VRN29pdmdfeVlTUXJ0NjBfRjJoN1VSbGhuMzZJNkVKbjkyZnI4WXJDYk5paE8zdkpqX3lOMnFhVjF2MVBCek5OZmp5MnMtYktOUGQweHFOUUdiUGRTSnA5R2QyVWtsWUtEU2hqX2VBejA?oc=5",
-        "src": "www.marketscreener.com",
-        "t": "2026-12-11T20:07:45+02:00",
-        "k": "Leadership"
-      },
-      {
         "h": "Investec, IG Prime Launch White Label Offering",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOVNGdGRkMENmZFdfX250OUQxRFJaQWk0MXpvNnJtSENOQTJCN2NmLW9mcHFMcnktOEFaVW9PQjVFOFpkOW92MmpiSVpDV2VtNFgyMDNyUWl2VVJoMTNwdXdzOWQ1dFA5NWp5MTlOWi16YXB5b3ViSTU4Q180TTZFag?oc=5",
         "src": "Markets Media",
         "t": "2026-12-10T10:00:00+02:00",
         "k": "News"
+      },
+      {
+        "h": "Shoprite in R3.6bn Banking Deal with Investec, Coris Bank Ivory Coast to List on BRVM",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZElZSUNjendqS1dMdFl3cmxEaHJWamJFa1N2c0JOVWpUdnEta0ZaTWpfNUlnR1NWb09FM3FyaGh2eFo2enZtRTQ3cVJSeE9VUUFBWVVVOWJJNGtQbWZQX0hWbkppc296YWNwNXFlOE0zVjJWVkREWktNMW5ITmVNSVNYU3FGVlNZczlScjh3?oc=5",
+        "src": "Frontier Africa Reports",
+        "t": "2026-12-03T15:10:27+02:00",
+        "k": "Deal"
       }
     ],
     "MRP": [
@@ -671,11 +664,18 @@
     ],
     "NED": [
       {
-        "h": "Dean Burmester hungry to be next South African winner of Nedbank Golf Challenge",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRmNLd1ZmOUF0RnJqbXVwbmI2d3E4VHVqLVJNN2hHSGJ5SXJWTF85elYwR2xKUV8wWENUSUpkMGZUM2V0dmZaeUMwc1BHYnBjYTZHWUpDb2RybVQ2VVRGLW8xY0FoUG5UeXdRT01zY05sNlhkYjBtRWdibHBaNEhkRDN2WjZOcHhrVGhaRGpwSlI1QTdsRUZLT0JBSGxHU1oxS3U2TVJRSDY2WWd4WGhDWU1WNDZvS3I5SENsUVJadUhpUnVrZkRseQ?oc=5",
+        "h": "Gary Player hits ceremonial opening tee shot at Nedbank Golf Challenge",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaGxGMVF6RC1zNFR0MjJSRUJpWEw2ZDB0cTlnMlhWM2lpUmY5Mms1bFBKMXZzS0sxcFRJRWtjbElWeFVVUVg4YTBfcjB2cEVnQUFTUHQ4S2RlaFNBYTdMR0FlRHpoYXpQbEVCZlF0VFZORzhRcWF5Ujl3TkcwX3JjWGtLOHgyUWE4Mk1jSVp2S1l6eWxxWjROcnFWOEZETHpjZGRBQ0EwT1gtUDZjNU9zTV9lTi1IekJaSlE?oc=5",
         "src": "www.europeantour.com",
-        "t": "2026-12-16T02:52:31+02:00",
+        "t": "2026-12-16T05:54:27+02:00",
         "k": "News"
+      },
+      {
+        "h": "Nedbank appoints MSC as its new sponsorship marketing agency",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYl9qMjZYaTFJbGlOTzZabkdLX0k1b2ZEOGx1T0NkTTVqQ2xZdUstWjkxX1JwOThDcGE2Q2o4Vzh4Rl9kbHhrRlpXeXV4QjBkRVo0MlN1MXBjQ1VNWFlOQTE3UlpobzZMZE1kZkV3U3YzWWF4ZlVKTDFWd2tfYTJvQ2ZvZndaMXhZUzJoUnN1emVRTnp0Nk1CSnppQ05JcjV4T0FMLXJpZWQwazMycHNUckcwMldEN1pZRmlVQ1ZGb1o?oc=5",
+        "src": "Lifestyle & Tech",
+        "t": "2026-12-15T22:55:36+02:00",
+        "k": "Leadership"
       },
       {
         "h": "Nedbank Appoints MSC as New Sponsorship Marketing Agency",
@@ -689,13 +689,6 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU0FNcEllYy1jZ21tc09kUUJLN0cta09mVmhNdVV3dWRjUnNYYWFVUUhVcU1tSjZabEtZMUFZV1hKd19GeEcyUkRLWTd0STc4Y0hIM2RGY2Z3OWYzel93Y01WV3VNY2dxcHZXckEyajY0M3NJWW1KdlJUNjVKaFRjajFxNTVBUlBQYVE?oc=5",
         "src": "htxt.africa",
         "t": "2026-12-14T11:32:10+02:00",
-        "k": "News"
-      },
-      {
-        "h": "Riders leave Windhoek on the 22nd Nedbank Desert Dash The 236 solo riders of the 22nd Nedbank Desert Dash rolled out of The Grove Mall in Windhoek at 14:00 today, the first of 1 150 riders heading 401 km through the Namib to Swakopmund. Two-perso",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lYzdRakJMaWh4UVZ5ZVJnVi1xUW5CMUZuVG41Nm9iR2pfTWxNMnhNQTBrTjlJUW0wbzQwMjJkeVlVa0Z0QkpUbEVJS1M1eWk4TmFfTXRB?oc=5",
-        "src": "Instagram",
-        "t": "2026-12-11T15:45:55+02:00",
         "k": "News"
       },
       {
@@ -731,6 +724,20 @@
         "k": "News"
       },
       {
+        "h": "Naspers: a success story of one of the largest technology investors in Africa and the world",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPclZVVi03bHliTzdmRU9LT1pUc3JYTS12eDZFLWZQdTd2NXEwN243ZERLbmpKX2FHQTJfbHRLQ2FnRlc1WHBjQmlJbUNGOW43eGpqbnVpNFJnOVkzZFdrOWdUMzkzN2JwZ2ZQc1phQ3J6Z2FHMzliWVZYQTNnWkc1NDFuRnRkSW5DWkowcmg3THlLbjVWTzNKVW44U1VhVFlaWTlHZHhUT3lCd1FrV2VBZlphTXZUdXhfZHI5SDM3WEt3VUdP?oc=5",
+        "src": "IntelliNews",
+        "t": "2026-12-12T13:36:02+02:00",
+        "k": "News"
+      },
+      {
+        "h": "Naspers Stock Price Forecast. Should You Buy NPSNY?",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zN1VtVUN2Wm1uRjNqbUZfVlBjTk5TR3Vpa2FWdXR4QXduRDhTX05hbU9rRlRBTFRuZndOUnIwWHJBT2hvQVpqcE1R?oc=5",
+        "src": "StockInvest.us",
+        "t": "2026-12-10T10:00:00+02:00",
+        "k": "Deal"
+      },
+      {
         "h": "Has Naspers (JSE:NPN) Fallen Far Enough To Be A Bargain?",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRzdwSmhSSDdPb2RhTm13R2U4dmZwdVRFdGF6V2dobno2Zmg5Y0FKQ1lBMk5SZzZlYWlEMTF0Unp4S0pBSVRqTEVHX1UzRmNIeWc1SW1iUC0yM0hkb19TVFBPVWJtbXN3VnM4TFNGOTY1bmRNcGphMWN0eXR1YzZjZlE5VHpsbWRtT0xkUDZxbUQ4SnhrakdGamN5M0hlaFo5ajNNTFUwT0dXbVhIZTN5TVV1eGQ1bkY5SG5B0gHAAUFVX3lxTE93QlpKVDZka0pNWGs5NklYVWZmSmNrZ21UY2xaLUkzamRCU2pELU12SlZidG5waGE3RWN6ZFlZRzZTdXJmN3dMbkF6WmktaWQwMnJ5QUk2VnVDT0ZMZFNBbUxvdE1jeURkVkNQTVAwUkxkWVlwLVNiS3JtcjFVS0dVb2lSMW5VR2VXdXRjMGxiLWlWNmtUZjZxeW1sa1ZzOUh6ejBJNHZoMFE5TTYtZ2lTeDlFaDhWY0RfcmhQNTZ1cg?oc=5",
         "src": "Simply Wall St",
@@ -743,13 +750,6 @@
         "src": "businessnewssouthafrica.co.za",
         "t": "2026-12-04T10:00:00+02:00",
         "k": "Results"
-      },
-      {
-        "h": "Own Naspers? Tencent’s cash test just got harder",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdDU0NnFVTjlYZVZuUWYtNWwzUndFMThOM3U4a0dpdkRsZEEyYnRILVZzQ1NWMlhuOHFXSGNyU29RXzFGcHZzekV0azctYlNHdkxuUTdpa00tMWYzM0w4U2ZfaWN1c3YtWklzbDhDd0Z6WTBjcGZIZFI4WGFqakk2QmJaNUl2ZHg3OV9QaTlBSndiT0lWbnJTc3VLRlR3TVk?oc=5",
-        "src": "Moneyweb",
-        "t": "2026-12-04T10:00:00+02:00",
-        "k": "News"
       }
     ],
     "NRP": [
@@ -1209,10 +1209,10 @@
         "k": "News"
       },
       {
-        "h": "Vodacom prepares KZN network for 1.67 million festive visitors",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVhkcS1nZEI3b3RBVl9rSVB2endmWEpIVXBabkNRV0U5WUZJYWZsNHQ2OW5kQVRuZEtCc2p1VG9Kd2ZWSjhoTWJPbFZkY0E1V0V1eHlEclQ3WjlyQVNRZUdPSmFZSnM0ejBTUnJ3QWZSTVZnWHNNQmNZcW5NbkE0c0x3djVZOWpWcFZ2TGNTU0VCWTdCZDZkcjhVeDNwTW1nQjJmWEV3?oc=5",
-        "src": "African Insider",
-        "t": "2026-12-15T10:44:17+02:00",
+        "h": "Get more this Summer with Vodacom: 20GB on VodaPay for only R129 #LetsDoSummer",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEFkMFUwWnRjSWV1S0RZbk43elZyRV8xWFdSOTlkRllQTzd5SDhPU0k0aFRxMXFzRVhQemYwLVZYUUMtQ216Rzd4OG1qd0xISmVjUmFvR0l1VVhoS29WZjR3eU9vb2d1dFhOZmxaWUF2clpPMFRPRFZ4QVIyWE55bGdIdHBJMXZUTkFmd1dKbzFmNzluaUU0RjZxSmE4Y1ZWRkZXTHlmdGhRbVE3YnhFTlRhRjBTQVAwOHVnQQ?oc=5",
+        "src": "IOL",
+        "t": "2026-12-15T10:00:00+02:00",
         "k": "News"
       }
     ]
@@ -1223,7 +1223,7 @@
       "ceo": 8
     },
     "AGL": {
-      "co": 61,
+      "co": 63,
       "ceo": 8
     },
     "ANG": {
@@ -1239,7 +1239,7 @@
       "ceo": 2
     },
     "BHG": {
-      "co": 76,
+      "co": 74,
       "ceo": 10
     },
     "BID": {
@@ -1247,15 +1247,15 @@
       "ceo": 0
     },
     "BTI": {
-      "co": 84,
-      "ceo": 9
+      "co": 79,
+      "ceo": 10
     },
     "BVT": {
-      "co": 5,
+      "co": 6,
       "ceo": 2
     },
     "CFR": {
-      "co": 45,
+      "co": 43,
       "ceo": 9
     },
     "CLS": {
@@ -1263,7 +1263,7 @@
       "ceo": 9
     },
     "CPI": {
-      "co": 76,
+      "co": 77,
       "ceo": 0
     },
     "DSY": {
@@ -1271,7 +1271,7 @@
       "ceo": 11
     },
     "FSR": {
-      "co": 12,
+      "co": 13,
       "ceo": 3
     },
     "GFI": {
@@ -1279,23 +1279,23 @@
       "ceo": 12
     },
     "GLN": {
-      "co": 84,
-      "ceo": 7
+      "co": 83,
+      "ceo": 8
     },
     "GRT": {
       "co": 31,
       "ceo": 6
     },
     "HAR": {
-      "co": 22,
+      "co": 21,
       "ceo": 9
     },
     "IMP": {
-      "co": 2,
+      "co": 1,
       "ceo": 0
     },
     "INP": {
-      "co": 42,
+      "co": 41,
       "ceo": 10
     },
     "MRP": {
@@ -1303,11 +1303,11 @@
       "ceo": 7
     },
     "MTN": {
-      "co": 95,
+      "co": 97,
       "ceo": 11
     },
     "NED": {
-      "co": 95,
+      "co": 96,
       "ceo": 1
     },
     "NPH": {
@@ -1315,7 +1315,7 @@
       "ceo": 0
     },
     "NPN": {
-      "co": 34,
+      "co": 36,
       "ceo": 10
     },
     "NRP": {
@@ -1323,8 +1323,8 @@
       "ceo": 5
     },
     "OMU": {
-      "co": 61,
-      "ceo": 6
+      "co": 60,
+      "ceo": 5
     },
     "OUT": {
       "co": 2,
@@ -1335,12 +1335,12 @@
       "ceo": 1
     },
     "PPH": {
-      "co": 37,
+      "co": 35,
       "ceo": 8
     },
     "PRX": {
       "co": 83,
-      "ceo": 9
+      "ceo": 10
     },
     "REM": {
       "co": 13,
@@ -1355,19 +1355,19 @@
       "ceo": 9
     },
     "SHP": {
-      "co": 55,
+      "co": 54,
       "ceo": 10
     },
     "SLM": {
-      "co": 38,
+      "co": 37,
       "ceo": 9
     },
     "SOL": {
-      "co": 48,
+      "co": 50,
       "ceo": 8
     },
     "SSW": {
-      "co": 25,
+      "co": 24,
       "ceo": 8
     },
     "VAL": {
