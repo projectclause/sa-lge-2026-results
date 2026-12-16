@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:05:58Z",
+  "updated": "2026-12-16T12:01:41Z",
   "competition": "MTN 8",
   "season": 2026,
   "note": "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
@@ -41,6 +41,21 @@
           "scope": "South Africa",
           "clubs": [
 
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "MTN8 Final: Five takeaways from Mamelodi Sundowns victory over Orlando Pirates",
+          "src": "Vodacom Soccer",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVlSTWhrVGFtZDZxMWpDZGlhQ0lYU2xNZjVaemNmd2htWlZ6bi16enNtLVg4VmVjanN1YTI1aEhTMnlnRlh0Y0VFcTktdWlhYmlaeTFObzExR1VPdGxJQXFwTmR6eUJXd1lnRDgyVW9HWld2NVVad2FnOEc3QVhXeUVwZjBWZ25qUU5KZkdMcVdTRkRrMXgtYjduTEdpQnJLRFM4QVJzYjY3Wi00ZFlvWA?oc=5",
+          "d": "2026-10-11T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN",
+            "ORL"
           ],
           "who": [
 
@@ -162,21 +177,6 @@
           "result": false
         },
         {
-          "h": "BREAKING: Sundowns Silence Bucs In MTN8 Final",
-          "src": "Soccer Laduma",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1F5TW1SWnFpYUVGMjBIR0x1OTdWMXVTeWNpUmRQMFdUUW95Qy1GdHhLSXlCMnNUb1MyZm9EaDN4cGVPNG9zT1lYRmk3TVlZbE5iWHpTNEdsUGdCa3ZNdm1XR0p1MEF2cmZaVUYxbklzc3lRcWNVd2dlQWxVaGV0aFBKVXBsNnhCY0ZfV3o5YjNzbWtmTXJQN1RWUlRRYVpKSThNcVV2RU9GRHQ0WGc?oc=5",
-          "d": "2026-10-10T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "SUN",
-            "ORL"
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
           "h": "Wasteful Orlando Pirates punished as Sundowns end MTN8 hoo-doo - Afrik-Foot",
           "src": "Afrik-Foot",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15YTFFUGNnTnVGZklaOUVQNGhfVktlTFlqdHYzMy1qam5UWTlwemJIN25iRk5BSFNUc3JoR2doQnZKZEQzTklKSU1yTjdUa0ZPVkpLTXlPWmR1TlBHaEZnNEFTZi02RlZTNFlCbVpPNUxpNmdnNEdZ?oc=5",
@@ -192,6 +192,36 @@
           "result": true
         },
         {
+          "h": "Seven key takeaways as Sundowns dethrone Pirates to claim MTN8 crown",
+          "src": "FARPost ZA",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMk94S2dmcnpVcWtKME1ITTFqWkJrV2owOE1hRFZDbDVtMnFXYmxDQWFqWm9XbXdqU0ZZR2VEdkswalBIbXo5SzVwV1p2bWYyXzJlbGtubC1JbWlyQlhmSG5VbE1tQVR1VjQ4TVh1dmYxeVVrUk81TjQ3alBTNzFRTTNRczJIZw?oc=5",
+          "d": "2026-10-10T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN",
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "BREAKING: Sundowns Silence Bucs In MTN8 Final",
+          "src": "Soccer Laduma",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1F5TW1SWnFpYUVGMjBIR0x1OTdWMXVTeWNpUmRQMFdUUW95Qy1GdHhLSXlCMnNUb1MyZm9EaDN4cGVPNG9zT1lYRmk3TVlZbE5iWHpTNEdsUGdCa3ZNdm1XR0p1MEF2cmZaVUYxbklzc3lRcWNVd2dlQWxVaGV0aFBKVXBsNnhCY0ZfV3o5YjNzbWtmTXJQN1RWUlRRYVpKSThNcVV2RU9GRHQ0WGc?oc=5",
+          "d": "2026-10-10T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN",
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
           "h": "Williams heroics and Mokoena strike end Pirates' reign as Sundowns claim MTN8 crown",
           "src": "IOL",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObGdyYV9mak9iNmFxa3kxdWdqZmlzdHdIX1J0UUJCTjJtdldySFdTTHNxaGd5NTlGNHp6cHZHdk5YWS02N1ZMUWFUS2QtZnFlY29SMEx1ay1GdGMxNFRUSHVpX2J1OHZmWmR6VlZwbl9kVmx2djFoZWU1Z1haQzBucGg1bzgyUk1QanY0VmlvX2c3WUxjc3FsLUNYRmExN092YVNNNlNmNnFOdGpCT0lwSlJmZDR2elRoTUl3MV9jVS1HTWlnUmlyRA?oc=5",
@@ -205,20 +235,6 @@
 
           ],
           "result": true
-        },
-        {
-          "h": "Teboho Mokoena overcomes personal tragedy to fire Mamelodi Sundowns to MTN8 glory",
-          "src": "IOL",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbUw2X1VEVHV6cDIzZXJ4R0FLQUVZVzZaYUtlQkk2RlIxemJwaDNneEI2ZDJodTRaU2RhV0Z0UUxUMk1RSGZ1UEg5X2RRMTVGZDFxMzBjRnhlb1JvbThmcjJyUGVjenB3WERSTG1PV25jZ01wVy1aN3ZlMUhkaXowN1d4TDU2T0x4WExoR2tSQUF4dTFLN3FQb0JqMXNCeGJZcWx6YU1EVlgtZXVsdjBFTnR3VTQ4dHVEb3JQMTREMlN1RzM5cUZ3?oc=5",
-          "d": "2026-10-10T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "SUN"
-          ],
-          "who": [
-            "mokoena"
-          ],
-          "result": false
         },
         {
           "h": "LIVE | Mamelodi crowned MTN8 champions after 2-0 win over Orlando Pirates",
@@ -339,14 +355,16 @@
       "outlets": [
         "Mamelodi Sundowns",
         "OFM News",
+        "Vodacom Soccer",
         "SuperSport",
         "Orlando Pirates FC",
         "The Citizen",
         "Daily Dispatch",
         "SABC Sport",
         "KickOff",
-        "Soccer Laduma",
         "Afrik-Foot",
+        "FARPost ZA",
+        "Soccer Laduma",
         "IOL",
         "PSL.co.za",
         "SABC News",
@@ -361,20 +379,20 @@
       ],
       "people": [
         {
-          "k": "mokoena",
-          "n": "Teboho Mokoena",
-          "club": "SUN",
-          "role": "Midfielder",
-          "img": "assets/sports/players/mamelodi-sundowns/teboho-mokoena.jpg",
-          "reports": 9
-        },
-        {
           "k": "rayners",
           "n": "Iqraam Rayners",
           "club": "SUN",
           "role": "Player",
           "img": "assets/sports/players/mamelodi-sundowns/iqraam-rayners.jpg",
           "reports": 9
+        },
+        {
+          "k": "mokoena",
+          "n": "Teboho Mokoena",
+          "club": "SUN",
+          "role": "Midfielder",
+          "img": "assets/sports/players/mamelodi-sundowns/teboho-mokoena.jpg",
+          "reports": 8
         },
         {
           "k": "cardoso",
@@ -506,45 +524,15 @@
       ]
     },
     {
-      "id": "final-sundowns-quick-turnaround",
-      "round": "Final",
-      "h": "Sundowns back to work soon after the final",
-      "dek": "Sundowns kept celebrations short and returned to training quickly, with Richards Bay next.",
+      "id": "sundowns-turn-to-richards-bay",
+      "round": "Other",
+      "h": "Sundowns turn to Richards Bay after the final",
+      "dek": "After winning the MTN8, Sundowns shifted focus to their next match against Richards Bay.",
       "brief": [
-        "Ricardo Goss said the team returned to training immediately (Goal.com)",
-        "Cardoso explained how celebrations were managed before the turnaround (IOL)",
+        "Sundowns were to face Richards Bay FC after the MTN8 triumph (SABC News)",
         "Sundowns shifted focus to Richards Bay (EWN)"
       ],
       "reports": [
-        {
-          "h": "Cardoso reveals how Sundowns managed MTN8 celebrations before rapid turnaround",
-          "src": "IOL",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSUtqVkdVQ1VBelRnX0dJTV9qRzFOYXMteHZtUGlWX1AxTGNWMjdZQWQ5N2FjT0xkTU9hMnZ2Q2xqT2U0NFJFU3JZVWlXT3JuNzdSel9QM0FBSHlpVnYyQWhaZG1oLXR4VEgtZERqTlN3dmw0eGNsMV9jcUdPU1o5SHhPZlhpZ0RiaHVkdW5sQUd6bU1qMnlnRkZKOWlzUnFfUjBaeGFKR2RLT1gtMFVXeUpKSmNSS21iNlZXUWVxMmxLbTBXeHpz?oc=5",
-          "d": "2026-10-14T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "SUN"
-          ],
-          "who": [
-            "cardoso"
-          ],
-          "result": false
-        },
-        {
-          "h": "Ricardo Goss reveals immediate return to training after Mamelodi Sundowns' MTN8 final victory over Orlando Pirates - 'That's the life at Sundowns'",
-          "src": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNOW5HSzRiLV9SdjVVRVB0V29WTFROc29kdnd4TW4ydzJETWZZcGw1bDRWOG9zVU9udnBoNVRMeW9ZRFlmT3RiU0dvaldxekJBUVdfd1R3OUFDU0x4Wmk3bFpzZmxjZjAwbTNMS24wRVFpVno3T2t4NHZlWFozeko4Q1VyWXZwbU0tdVJmMmp0S1hqdGJURXdSb2lyemhKcTlRNEYwYVlTOVZLM1NzQU5OVWoxUWdQbEVrX01ZWlB3NDFyb0RoMFpINFlMXzZaaE9QenlVUXJkQ0lGczRaSFlkOXZjdmc2LVhnTmNVeXNzWmtscEFhbDdza1NiS0ptYmh5bE5BSG1PN3FFUDlBTDlOVTBSVXM3cUxZQUd5c3BR?oc=5",
-          "d": "2026-10-14T07:00:00Z",
-          "scope": "International",
-          "clubs": [
-            "SUN",
-            "ORL"
-          ],
-          "who": [
-            "ricardogoss"
-          ],
-          "result": false
-        },
         {
           "h": "Sundowns shift focus to Richards Bay after MTN8 triumph",
           "src": "EWN",
@@ -576,46 +564,30 @@
       ],
       "written_by": "claude",
       "outlets": [
-        "IOL",
-        "Goal.com",
         "EWN",
         "SABC News"
       ],
-      "date": "2026-10-14T07:00:00Z",
+      "date": "2026-10-13T07:00:00Z",
       "first": "2026-10-09T07:00:00Z",
       "clubs": [
-        "SUN",
-        "ORL"
+        "SUN"
       ],
       "people": [
-        {
-          "k": "cardoso",
-          "n": "Miguel Cardoso",
-          "club": "SUN",
-          "role": "Coach",
-          "reports": 1
-        },
-        {
-          "k": "ricardogoss",
-          "n": "Ricardo Goss",
-          "club": "SUN",
-          "role": "Goalkeeper",
-          "img": "assets/sports/players/mamelodi-sundowns/ricardo-goss.jpg",
-          "reports": 1
-        }
+
       ],
       "voices": [
 
       ]
     },
     {
-      "id": "final-mokoena-pain",
+      "id": "mokoena-plays-through-pain",
       "round": "Final",
-      "h": "Cardoso on Mokoena playing through pain",
-      "dek": "Sundowns coach Miguel Cardoso described Teboho Mokoena playing through pain in the final.",
+      "h": "Mokoena played through pain to win the final",
+      "dek": "Teboho Mokoena overcame personal tragedy and played through pain to help Sundowns win the MTN8, Cardoso says.",
       "brief": [
+        "Mokoena overcame personal tragedy to fire Sundowns to MTN8 glory (IOL)",
         "Cardoso described Mokoena's pain in the final (iDiski Times)",
-        "Cardoso said Mokoena \"had to play with support in the pain\" (Goal.com)"
+        "Cardoso says Mokoena 'had to play with support in the pain' (Goal.com)"
       ],
       "reports": [
         {
@@ -646,15 +618,30 @@
             "cardoso"
           ],
           "result": false
+        },
+        {
+          "h": "Teboho Mokoena overcomes personal tragedy to fire Mamelodi Sundowns to MTN8 glory",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbUw2X1VEVHV6cDIzZXJ4R0FLQUVZVzZaYUtlQkk2RlIxemJwaDNneEI2ZDJodTRaU2RhV0Z0UUxUMk1RSGZ1UEg5X2RRMTVGZDFxMzBjRnhlb1JvbThmcjJyUGVjenB3WERSTG1PV25jZ01wVy1aN3ZlMUhkaXowN1d4TDU2T0x4WExoR2tSQUF4dTFLN3FQb0JqMXNCeGJZcWx6YU1EVlgtZXVsdjBFTnR3VTQ4dHVEb3JQMTREMlN1RzM5cUZ3?oc=5",
+          "d": "2026-10-10T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN"
+          ],
+          "who": [
+            "mokoena"
+          ],
+          "result": false
         }
       ],
       "written_by": "claude",
       "outlets": [
         "Goal.com",
-        "iDiski Times"
+        "iDiski Times",
+        "IOL"
       ],
       "date": "2026-10-13T07:00:00Z",
-      "first": "2026-10-12T07:00:00Z",
+      "first": "2026-10-10T07:00:00Z",
       "clubs": [
         "SUN"
       ],
@@ -672,7 +659,7 @@
           "club": "SUN",
           "role": "Midfielder",
           "img": "assets/sports/players/mamelodi-sundowns/teboho-mokoena.jpg",
-          "reports": 1
+          "reports": 2
         }
       ],
       "voices": [
@@ -680,72 +667,14 @@
       ]
     },
     {
-      "id": "final-where-pirates-fell-short",
+      "id": "final-penalty-debate",
       "round": "Final",
-      "h": "Where Pirates fell short in the final",
-      "dek": "Analysts assessed what went wrong for Pirates against Sundowns.",
+      "h": "Pundits weigh in on the final's penalty calls",
+      "dek": "Former referees and pundits gave their views on the penalty incidents and officiating in the MTN8 final.",
       "brief": [
-        "Makola pinpointed where Pirates came short (KickOff)",
-        "A pundit said Pirates \"could have done better\" (Goal.com)"
-      ],
-      "reports": [
-        {
-          "h": "Where Orlando Pirates went wrong against Mamelodi Sundowns in the MTN8 final - 'They could have done better...'",
-          "src": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcGM3R3FJc1BYOTI2ZnhYUjhObFpBM25oNVJxYzF5RDBVU19mWms1NTFOeUc2OVk3Vi01LVlJUkxIT3BoZHJGSUJ4RVJIQ1QtNXd6dUFpYW15RnRmdnc4Y0VrQS1oYVpqZTg3azZ4ZjQ0YzRxZWhPcWRlM3dnRlNZd0Fsdk5CVVhKVkhsSTB6amRSQkhsTXRpVVJYTjdNNlhKV1NCMnh0aHBVUDdRcldpN3RIRFY3ZHNnSTlvSWxER3I3QmtZbU5LYWRWMGVHZFp6MEZ2aUlHY2xHdGRDX2NuR0M5ZkhJWHFtSGYyT2NB?oc=5",
-          "d": "2026-10-13T07:00:00Z",
-          "scope": "International",
-          "clubs": [
-            "SUN",
-            "ORL"
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
-          "h": "Makola pinpoints where Bucs came short in MTN8 Final defeat",
-          "src": "KickOff",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeTNaNTVlWEtrS2xSOUhYS1NrMlcxQUM2QlBMcU9oVGxTbm1JUmZSVnVueGR3RGptaHExc05JODFjVDBLUC1EYlpyb1VwaERHTGo4ajhJV2ZBSzVVOHV5YjdIY2dicTZ0WTJzNk11dlpZUTF0Tmp0cGtaOTd3bVc4SHB2djZtZnljbHE1RWNiVklweE1WNzZpQURseTFsN3NtNE5ycS0zbzlUQQ?oc=5",
-          "d": "2026-10-12T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-
-          ],
-          "result": false
-        }
-      ],
-      "written_by": "claude",
-      "outlets": [
-        "Goal.com",
-        "KickOff"
-      ],
-      "date": "2026-10-13T07:00:00Z",
-      "first": "2026-10-12T07:00:00Z",
-      "clubs": [
-        "SUN",
-        "ORL"
-      ],
-      "people": [
-
-      ],
-      "voices": [
-
-      ]
-    },
-    {
-      "id": "final-penalty-calls-debate",
-      "round": "Final",
-      "h": "Penalty calls in the final questioned",
-      "dek": "Pundits and a former referee weighed in on the penalty incidents in the final, with officials criticised.",
-      "brief": [
-        "Junior questioned referee Tom's penalty calls (iDiski Times)",
-        "An ex-PSL referee gave his view on the penalty incidents (KickOff)",
-        "Officials were slammed, with one critic saying \"Referees sometimes ruin a game\" (Goal.com)"
+        "An ex-PSL referee gave his ruling on the final's penalty incidents (KickOff)",
+        "Hlungwani shared his verdict on the penalties (iDiski Times)",
+        "Officials were slammed, with one critic saying 'Referees sometimes ruin a game' (Goal.com)"
       ],
       "reports": [
         {
@@ -790,20 +719,6 @@
 
           ],
           "result": false
-        },
-        {
-          "h": "Junior Questions Tom’s Penalty Calls In MTN8 Final",
-          "src": "iDiski Times",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSmxuUzNjZWZXOWRyWFlMd3VnQ1ZMNk5IbmdZc1B1SkJEblVRa3h6NVQ5VEw1Nk1WZ2pFMVRiYUUwN1g1VEotQVFNTjBRTkh5eXdTS3hwQmI1NzJ6YmpSMVZuRjBJb25sTFFvWUJKMFNNeWxHSW41NWdzdUdXN3FjbkpqLVRDc3RYOFRmNjR3?oc=5",
-          "d": "2026-10-11T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-
-          ],
-          "who": [
-
-          ],
-          "result": false
         }
       ],
       "written_by": "claude",
@@ -813,7 +728,7 @@
         "KickOff"
       ],
       "date": "2026-10-13T07:00:00Z",
-      "first": "2026-10-11T07:00:00Z",
+      "first": "2026-10-12T07:00:00Z",
       "clubs": [
         "SUN",
         "ORL"
@@ -826,14 +741,14 @@
       ]
     },
     {
-      "id": "final-lungu-penalty-miss",
+      "id": "lungu-penalty-miss",
       "round": "Final",
-      "h": "Lungu speaks after his penalty miss",
-      "dek": "Gamphani Lungu missed a penalty in the final, which Ouaddou rued; Lungu later spoke about the miss.",
+      "h": "Lungu reflects on his missed penalty",
+      "dek": "Pirates' Gamphani Lungu missed a penalty in the MTN8 final and later spoke about it, while Ouaddou rued the miss.",
       "brief": [
-        "Ouaddou rued Lungu's missed penalty (SABC Sport)",
+        "Ouaddou rued Lungu's missed penalty in the defeat (SABC Sport)",
         "Lungu broke his silence after the miss (KickOff)",
-        "Lungu said \"We did our best\" (Goal.com)"
+        "Lungu said 'We did our best' (Goal.com)"
       ],
       "reports": [
         {
@@ -928,81 +843,29 @@
       ]
     },
     {
-      "id": "final-sibisi-reaction",
-      "round": "Final",
-      "h": "Sibisi says Pirates must move on",
-      "dek": "Pirates captain Nkosinathi Sibisi addressed the final defeat.",
+      "id": "pirates-turn-to-galaxy",
+      "round": "Other",
+      "h": "Pirates turn focus to TS Galaxy",
+      "dek": "After losing the final, Pirates targeted an immediate response in their next match against TS Galaxy.",
       "brief": [
-        "Sibisi made an admission after the defeat (iDiski Times)",
-        "Sibisi said \"We have to move on\" (Goal.com)"
+        "Ouaddou turned focus to Galaxy after the final loss (Soccer Laduma)",
+        "Pirates targeted an immediate response against TS Galaxy (Vodacom Soccer)"
       ],
       "reports": [
         {
-          "h": "Orlando Pirates captain Nkosinathi Sibisi addresses MTN8 final disappointment after Mamelodi Sundowns dethrone Bucs - 'We have to move on'",
-          "src": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPV1JyWktUem8yTVVwN29mamdjUFlVUGlxTTB2bUt0cWVsYVBJX3BBNHNCNjNadmdVM2FIM2R5Z29WQ1VnU01ZYXNmY2ZxMUdwTjNiNDh2X0IwSEJKdVdSY05NbkJfRlpkZkZfQ1B3cWNFR0Y1ckNvSVdONlJjY2lvTjBNbFBobnNpSE9nV2lPNTdYQ3BReVpyRGZ3WEZ5Zkw2WV9qM0Q3cWJnOHh2RHFidmdweHFmSlctV2FrMG1paGhPQXpPY3RwSE5SazdXSDd5amhpRXhZM3NPX3hPUEF6cm5rWkVZT3ZfMmk5MEQ4RGNFQk1xbVFHN19KenlsR0pGYmdGTExBX2FWb19seV9xYmQ3MlI?oc=5",
+          "h": "Orlando Pirates target immediate response to MTN8 final defeat against TS Galaxy",
+          "src": "Vodacom Soccer",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWFIzdFg4dXVLVXVBMEE0S0lNYS1hejctU0kxbVVqN1R4a2pKNklPLWZHcUtTU2NlMFcxQzR1clJka1haQ0RRNS0tRk9MYzBpTVJZVHliaTNleC1ta1VyUG9tUi16SnYyWk4tU0dUeTZneXphYTJ4SnF0am9mRnJfWEk3eW81YkFVMWc1Y3lvMWVBUm0wS1RkZzRsSElISVFXYXN1M3VzOWE2U0RmOS1ROXBFYXc?oc=5",
           "d": "2026-10-12T07:00:00Z",
-          "scope": "International",
-          "clubs": [
-            "SUN",
-            "ORL"
-          ],
-          "who": [
-            "sibisi"
-          ],
-          "result": false
-        },
-        {
-          "h": "Sibisi Makes Admission After Pirates’ MTN8 Final Defeat",
-          "src": "iDiski Times",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTFRNNVBxZGNUSlJJd3VPT3hOLURxbEd1c3ZnZDdqR18zTWdjOUpqOWZHTkswUmNOVWFIeUw4ckNIOF9sZW5IdzRKek5aaGRoeF80UlhEbThaUXQ0N1lTemJMUTBsUkF6ZVdqaVVMRF9mb3EyVWlsa1JDV2dzb09rTTdZdGJPVjFQbTlVMmRLME9sOThG?oc=5",
-          "d": "2026-10-11T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
             "ORL"
           ],
           "who": [
-            "sibisi"
+
           ],
           "result": false
-        }
-      ],
-      "written_by": "claude",
-      "outlets": [
-        "Goal.com",
-        "iDiski Times"
-      ],
-      "date": "2026-10-12T07:00:00Z",
-      "first": "2026-10-11T07:00:00Z",
-      "clubs": [
-        "SUN",
-        "ORL"
-      ],
-      "people": [
-        {
-          "k": "sibisi",
-          "n": "Nkosinathi Sibisi",
-          "club": "ORL",
-          "role": "Captain",
-          "img": "assets/sports/players/orlando-pirates/nkosinathi-sibisi.jpg",
-          "reports": 2
-        }
-      ],
-      "voices": [
-
-      ]
-    },
-    {
-      "id": "final-ouaddou-reaction",
-      "round": "Final",
-      "h": "Ouaddou proud of Pirates and turns focus to Galaxy",
-      "dek": "After the loss Ouaddou said he was proud of his side, warned against excessive aggression and shifted focus to TS Galaxy.",
-      "brief": [
-        "Ouaddou said he was proud of Pirates despite the defeat (EWN)",
-        "He warned Pirates against excessive aggression (Sowetan)",
-        "He turned focus to TS Galaxy (Soccer Laduma)"
-      ],
-      "reports": [
+        },
         {
           "h": "Ouaddou Reacts To Pirates’ MTN8 Final Loss, Turns Focus To Galaxy",
           "src": "Soccer Laduma",
@@ -1016,48 +879,17 @@
             "ouaddou"
           ],
           "result": false
-        },
-        {
-          "h": "Ouaddou warns Bucs against excessive aggression after MTN8 final loss",
-          "src": "Sowetan",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQUlHbGdLcERsVmF2MDBIR3JIRlpYbWtEQklia2stT2hEaEZoaEduMUdWYkNrbUNvUUFta0stUXNoMllxQWJnbmR4VkJLVk1VU3ZweE9zWVFULTBOUmpUeUdjYWJrSG9VZkhpNkhRazEzZWtoVDNHOEhYQXZBR1VEWlM2cDhmVlRmMXdIOHVXek1peFF2Z2diRExaRUdoZUd3Q01jUzRuaTJ5TXNWSjBjN1hZUQ?oc=5",
-          "d": "2026-10-11T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-            "ouaddou"
-          ],
-          "result": false
-        },
-        {
-          "h": "Ouaddou proud of Pirates despite MTN8 final defeat to Sundowns",
-          "src": "EWN",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU2ZPdEZjU2VwV3o2MkJ0SUZ5QzhwR3ZvazU2aXZjSm5waE9IV092Yll2RUEwOVF4R2FSLUNieU9xM29yWnd6ZzdTRVVnYTA1eVhSM0xUNkFiVDk0dS01VnBFMk5nbklyRmtJUzJhRWJEOE85SU55eEFkVmwxWG5pSzJSRG9yVWpoTmw4VVJqMmt6QndqVS1hbk1IRQ?oc=5",
-          "d": "2026-10-11T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "SUN",
-            "ORL"
-          ],
-          "who": [
-            "ouaddou"
-          ],
-          "result": false
         }
       ],
       "written_by": "claude",
       "outlets": [
-        "Soccer Laduma",
-        "Sowetan",
-        "EWN"
+        "Vodacom Soccer",
+        "Soccer Laduma"
       ],
       "date": "2026-10-12T07:00:00Z",
-      "first": "2026-10-11T07:00:00Z",
+      "first": "2026-10-12T07:00:00Z",
       "clubs": [
-        "ORL",
-        "SUN"
+        "ORL"
       ],
       "people": [
         {
@@ -1065,7 +897,7 @@
           "n": "Abdeslam Ouaddou",
           "club": "ORL",
           "role": "Coach",
-          "reports": 3
+          "reports": 1
         }
       ],
       "voices": [
@@ -1073,13 +905,13 @@
       ]
     },
     {
-      "id": "final-ouaddou-referee",
+      "id": "ouaddou-referee",
       "round": "Final",
-      "h": "Ouaddou refuses to blame the referee",
-      "dek": "Pirates coach Abdeslam Ouaddou declined to blame the referee for the final defeat to Sundowns.",
+      "h": "Ouaddou will not blame the referee",
+      "dek": "Pirates coach Abdeslam Ouaddou refused to blame the referee after the MTN8 final defeat to Sundowns.",
       "brief": [
-        "Ouaddou refused to blame the referee after the defeat (IOL)",
-        "Ouaddou said blaming the referee is \"not my job\" (Goal.com)"
+        "Ouaddou refused to blame the referee after the loss (IOL)",
+        "Ouaddou said blaming the referee is 'not my job' (Goal.com)"
       ],
       "reports": [
         {
@@ -1254,14 +1086,28 @@
           "by": "Anelisa Kubheka"
         },
         {
-          "h": "Calm around Moses Mabhida Stadium ahead of MTN8 final between Pirates and Sundowns",
-          "src": "TimesLIVE",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWm4yallRampRWXRiNTd6OU0wOWRxbkFVd3AtbE1fS2lSMmxZdXlxVzctNl91eDhTT2xxZVJQRE9fTUNPdU9HQ2JDUDZPWVZjR1h0NjJqUU1LYU5vTmpvUFMzQVB3SHBjYmZrNjVERnBWZnY5RHpPWVRLUXJ2S0dZa0Utd293MEFhRnh5ZVdoUE9kWUo3b2VIUzhPSVN4Tk10RDFoUGExLW1GQ2xqTllORktKWTZZVTBucF9tWWUxM2tubkFzOXE0R0pzQVpBcW5GcndWMw?oc=5",
+          "h": "Durban protesters threaten to disrupt Sundowns vs Pirates MTN8 final",
+          "src": "FARPost ZA",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa0RnY29tOXo2czJXRVpuOWF0eGttQ3BmWnhqallmaFEycElveTFsNTI4by01RTJFa3dXTTVObm5QU1RmdktVUFU5Q1RMaS00cmt5TTVwRkk4VjFid1B4UjlNWXBTMVhSQTJkeU5mZEo0NnhJTWQxRUUxWEJncHJmcVoxSGJXaFRMYzdLOTZLTGFXNzF5Q2NLLXZR?oc=5",
           "d": "2026-10-10T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
             "SUN",
             "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "Security stepped up in Durban amid anti-illegal immigration protests and MTN8 final",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcUpmaHZvU3dJUkRIbHI4Rl9nSVJfZk5UamtnSE1kMS13cFN3NFBXVFJaaENQdm4zemJmNVVWMzRDeE5MZHh5Z2xabzFsbGVlTGhTN1VwNUtjdS1lUnM0bXNva2dscUpuV1RDd0tGUElZcHBwR1dXM21VN2FPWkY4cE5NSHl0ZUQ4Wk5WMGlZV1Q1VXJEVWhHdGxTVlVFdkNpMWhma19YLUhZUkd6bEc5b29CNGtva3AtbnZSUk1IbTZWYjdMUnFDVnRPUUpCcmFfNFVwSHhOOXdRSEhiNGc?oc=5",
+          "d": "2026-10-10T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
           ],
           "who": [
 
@@ -1283,13 +1129,58 @@
           "result": true
         },
         {
-          "h": "MTN8 final to get postponed? Protesters threaten stadium shutdown",
-          "src": "The South African",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNV9TX3hGcVJsOEN0c1pqc1dzTktNcXFzWTJQOWJybDhFSXdjakQ0THdkWEUyUlhtNUpkbUxUYUhCTEZXVjNaaFd2QmZkOXhILU40X1pjNDc2amN4Y2diXzNNNDczZHdaOW9rY05pSHFCWEVsQzdPekEwazhIeFRZUFIweVlBd0pDS29tS2FNalYyQXNwdUtOZXhTQmZYN1kxeFpxeGc0LU1KY05nbFFCZmp2RDR4VXh2UjBHZU5aTjFGdDJXd0E?oc=5",
+          "h": "March and March protestors threaten to stop MTN8 final between Pirates and Sundowns",
+          "src": "Johannesburg Sunday World",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS1BnRzhROEVJenZMTDlQUHdYeUl4NENOdDMxcFg1YkFCMVFBeE1tYnRuXzZKZkJ0alhrd1NjU2ZmbHBqUmVYZXNfWkkyNkdFS3I5Qy15X1ZmdkZHVGY5MEFMR0JrN0tFTzlfSTVEOWN5TlU1WVdqcDFNZFkzRTl1akcwQVNIUEdsVTVjVEFHVTBfLU5TLU10cjNtaGItYzhkN2RyRl8teTczVXJQZFk0VHM3YXRab2x2MVNpNDJsVTdqUQ?oc=5",
+          "d": "2026-10-10T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN",
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": true
+        },
+        {
+          "h": "Police outline security measures ahead of Orlando Pirates-Sundowns MTN8 final",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUpuVzFSU3J4MFRmcGVhbVEzVlo0cl8ySThLV3JLUlN4VWtpUHR6ZDVPY0hpVnVCSTAyZWY3cEZReU5aYXI3Z01CVXlZY3pHTnJfejRvdzRkcC1RTXJzYTQweTc5bDdCZHFLaGJKQ0FNZDdTd2Z0ZE5XVFRQaWtqcGxFTnFNeWMwdS15bGJrakxiS3JrWS1DSHE5UmIwNFNWNUU1QWJGODYwMzdPTnZsOTRhSG1vVjA?oc=5",
+          "d": "2026-10-10T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN",
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "Police arrest man accused of threatening to disrupt MTN8 final",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOV9qa05CSUthdDM5U3FIclBPRzFjV0p6anhKdXhLQjhWRWk1WnNUc3pqa0VXWVZmQXRMSzJrdEJuZXoxckRHU3kwbkM0WTAzNHdMQXM0cE9kOUs3RXlGS3F2aF8ybUFCVG42QjlvbG9BQWFHSEJrZG5sVUdUWVZkRnpDbUM0Z3Z0alp4cHcwdzV0czR5YVZtd1JraGVkaVc1Vnln?oc=5",
           "d": "2026-10-10T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
 
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "Calm around Moses Mabhida Stadium ahead of MTN8 final between Pirates and Sundowns",
+          "src": "TimesLIVE",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWm4yallRampRWXRiNTd6OU0wOWRxbkFVd3AtbE1fS2lSMmxZdXlxVzctNl91eDhTT2xxZVJQRE9fTUNPdU9HQ2JDUDZPWVZjR1h0NjJqUU1LYU5vTmpvUFMzQVB3SHBjYmZrNjVERnBWZnY5RHpPWVRLUXJ2S0dZa0Utd293MEFhRnh5ZVdoUE9kWUo3b2VIUzhPSVN4Tk10RDFoUGExLW1GQ2xqTllORktKWTZZVTBucF9tWWUxM2tubkFzOXE0R0pzQVpBcW5GcndWMw?oc=5",
+          "d": "2026-10-10T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN",
+            "ORL"
           ],
           "who": [
 
@@ -1312,38 +1203,9 @@
           "result": false
         },
         {
-          "h": "Police outline security measures ahead of Orlando Pirates-Sundowns MTN8 final",
-          "src": "IOL",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUpuVzFSU3J4MFRmcGVhbVEzVlo0cl8ySThLV3JLUlN4VWtpUHR6ZDVPY0hpVnVCSTAyZWY3cEZReU5aYXI3Z01CVXlZY3pHTnJfejRvdzRkcC1RTXJzYTQweTc5bDdCZHFLaGJKQ0FNZDdTd2Z0ZE5XVFRQaWtqcGxFTnFNeWMwdS15bGJrakxiS3JrWS1DSHE5UmIwNFNWNUU1QWJGODYwMzdPTnZsOTRhSG1vVjA?oc=5",
-          "d": "2026-10-10T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "SUN",
-            "ORL"
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
           "h": "KZN police assure fans of safety ahead of MTN8 final in Durban",
           "src": "Jacaranda FM",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXZyQ1lrT1dnZVk1YS1QVHVCYWZiQ2RyYzY0dUNOb0hqb3ptd2dyWDMyWG1aVERDM1hXdlJQWWpMWkdTZF9oT1M2WGJlRWd4blhod0ljSEZiaG9CU0JmZkdmcEd4OEFnZVBSQ0dlWU4yYm45aXdudE80bjRHUXNvNE41SWFveExSVXpMUTlrMDBEd0E?oc=5",
-          "d": "2026-10-10T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
-          "h": "Police arrest man accused of threatening to disrupt MTN8 final",
-          "src": "IOL",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOV9qa05CSUthdDM5U3FIclBPRzFjV0p6anhKdXhLQjhWRWk1WnNUc3pqa0VXWVZmQXRMSzJrdEJuZXoxckRHU3kwbkM0WTAzNHdMQXM0cE9kOUs3RXlGS3F2aF8ybUFCVG42QjlvbG9BQWFHSEJrZG5sVUdUWVZkRnpDbUM0Z3Z0alp4cHcwdzV0czR5YVZtd1JraGVkaVc1Vnln?oc=5",
           "d": "2026-10-10T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
@@ -1399,6 +1261,34 @@
           "result": false
         },
         {
+          "h": "March and March activists threaten to disrupt MTN8 final in Durban",
+          "src": "DailyNews.co.za",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTnVHM1N3eGtBOUk3NkliQnVoalVZaDdJVU5lY2RxbDhFVTQ4LTlOSzZxUU95LURvQU91ZmoxUDFPdUNGeDdSdThfMWtLb3lZbHpLQkR0U0JQbjRnN3RBYzgyMWJJRFFqWTRkMFZiMmlOdWN3emhnRmRMejZIRFBkbG1kdm9MeGEydnc5bUx2WHRyUmVNQ054UDJZbWtBbVE1SVN5SEs3Uk5uVFNqQlZidg?oc=5",
+          "d": "2026-10-09T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
+          ],
+          "who": [
+
+          ],
+          "result": true
+        },
+        {
+          "h": "Public cautioned ahead of MTN 8 Final",
+          "src": "The Citizen",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXp3SThPbVpYc1Vha0Faalp6VFFJOGdIY0VYZktMUldialBLcWFoZnREQkJRM0JVblNWM2lLMmc4SXJQdWxQdkY2YXF3a2dwY0FXVkdkV3NacjZudW9yRGk0ZGdKNHNETmtWeDVyMlRSckpxX2MxLVoxYWRqQVQ5UGROQk1oZzRFa1dza1lndDVvaHpaaGl2OVR1aUcxWEtBZkJF?oc=5",
+          "d": "2026-10-09T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
           "h": "eThekwini vows safe MTN8 final despite anti-immigration protests in Durban",
           "src": "TimesLIVE",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ00yblNPeEZONmFVTndHTTQ3Rjh1dXhFeFpUdlpaU0t4STFNZzk4bXR5SHdDdlBTdEhaNTFYamJoWHhiSXhrM29pblJ6Z0hpbnh2emJuNDFoM3pDYjNROFByaDlMZkgxR0JzX3FsbmpCV2xsU2xJT0VPd1lSQjhkUTNFV2JNUGFoc3RqNW1pLTB5VHZzLW1xdkpOUlhYT3hJc0xETmR3ZEhUSXdEYzh6TXl2RHhtN1BMYS1WNy1FRUdzTTAxbEE?oc=5",
@@ -1435,12 +1325,14 @@
         "SABC News",
         "SAnews",
         "The Citizen",
-        "TimesLIVE",
-        "The South African",
-        "newsnote",
+        "FARPost ZA",
         "IOL",
+        "Johannesburg Sunday World",
+        "TimesLIVE",
+        "newsnote",
         "Jacaranda FM",
-        "Goal.com"
+        "Goal.com",
+        "DailyNews.co.za"
       ],
       "date": "2026-10-12T07:00:00Z",
       "first": "2026-10-09T07:00:00Z",
@@ -1488,24 +1380,24 @@
       ]
     },
     {
-      "id": "final-appollis-benched",
+      "id": "appollis-benched",
       "round": "Final",
-      "h": "Ouaddou explains benching Appollis",
-      "dek": "Ouaddou explained why Oswin Appollis started the final on the bench.",
+      "h": "Ouaddou explains benching Appollis in the final",
+      "dek": "Pirates coach Abdeslam Ouaddou explained why Oswin Appollis started on the bench in the MTN8 final defeat to Sundowns.",
       "brief": [
-        "Ouaddou explained his decision to bench Oswin Appollis in the final defeat (IOL)",
-        "Appollis was left out of the starting line-up (The Citizen)",
-        "Appollis started on the bench (FARPost ZA)"
+        "Ouaddou explained the decision to bench Oswin Appollis in the final defeat (IOL)",
+        "Appollis started the final on the bench (FARPost ZA)",
+        "Ouaddou also spoke about an injury blow in the final (Goal.com)"
       ],
       "reports": [
         {
-          "h": "Abdeslam Ouaddou explains why Oswin Appollis started on bench in MTN8 final",
-          "src": "FARPost ZA",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVF6NzlSb3p5b0tjcEVsVlBfdHYwek41ZWVOX01XNFRxanVvR0tSd3RXQmdKNFk1QXZIcVVId29HeER6bGlmYk5DUTFvU0c5bk9KQnhLWmJhNTdTamVRRmNnMDViYk15NnhKQ016cy1fajN0VzNQd1NXTkhJUGxWLXJfc2ppTGQxVi1xcmQwSEJidnRsOFAyY3lR?oc=5",
+          "h": "Orlando Pirates coach Abdeslam Ouaddou on MTN 8 final heartbreak, injury blow and why Oswin Appollis was benched",
+          "src": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUDdDakZKcElzT2xtOUNrazRKX2FiM3ZTUTF5QWZrakhwX1d5dnF5QzJaUWpKeFRWbXVGd3FESVhFZF9qdTRsbVVIU2xyT2ZKN1o1S2tHeUY3SmZhei1yQ3VQaHVIRUZvaW5LZFNDVXJqcFhMZzVKRXRRcU9mNDVJd0ZIakNBcy1YMnMxX3VNSDRueE1BVkpGQkJ4VUo2WVYyVWtlN0daSElINC1DVzR4dkNjLUhTRExpSWgtbVVBU2laQ1IxdlBvWVB0S0xDbVFUcHR5UjdUVHhfSlRVUmZmUWZ3N3lVUWRQNEh1QVVEMklGcWtnQXZv?oc=5",
           "d": "2026-10-11T07:00:00Z",
-          "scope": "South Africa",
+          "scope": "International",
           "clubs": [
-
+            "ORL"
           ],
           "who": [
             "ouaddou",
@@ -1521,6 +1413,21 @@
           "scope": "South Africa",
           "clubs": [
             "ORL"
+          ],
+          "who": [
+            "ouaddou",
+            "appollis"
+          ],
+          "result": false
+        },
+        {
+          "h": "Abdeslam Ouaddou explains why Oswin Appollis started on bench in MTN8 final",
+          "src": "FARPost ZA",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVF6NzlSb3p5b0tjcEVsVlBfdHYwek41ZWVOX01XNFRxanVvR0tSd3RXQmdKNFk1QXZIcVVId29HeER6bGlmYk5DUTFvU0c5bk9KQnhLWmJhNTdTamVRRmNnMDViYk15NnhKQ016cy1fajN0VzNQd1NXTkhJUGxWLXJfc2ppTGQxVi1xcmQwSEJidnRsOFAyY3lR?oc=5",
+          "d": "2026-10-11T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
           ],
           "who": [
             "ouaddou",
@@ -1546,8 +1453,9 @@
       ],
       "written_by": "claude",
       "outlets": [
-        "FARPost ZA",
+        "Goal.com",
         "The Citizen",
+        "FARPost ZA",
         "IOL"
       ],
       "date": "2026-10-11T07:00:00Z",
@@ -1562,14 +1470,14 @@
           "club": "ORL",
           "role": "Midfielder",
           "img": "assets/sports/players/orlando-pirates/oswin-appollis.jpg",
-          "reports": 3
+          "reports": 4
         },
         {
           "k": "ouaddou",
           "n": "Abdeslam Ouaddou",
           "club": "ORL",
           "role": "Coach",
-          "reports": 3
+          "reports": 4
         }
       ],
       "voices": [
@@ -1577,13 +1485,76 @@
       ]
     },
     {
-      "id": "final-mokwena-torn",
+      "id": "matthews-after-bafana",
       "round": "Final",
-      "h": "Mokwena torn between old clubs",
-      "dek": "Rulani Mokwena, a former coach of both finalists, said he found it hard to choose a side.",
+      "h": "Matthews eyes silverware after Bafana debut",
+      "dek": "Sundowns' Tashreeq Matthews looked forward to the final after making his Bafana Bafana debut.",
+      "brief": [
+        "Matthews was relishing the final after his Bafana debut (EWN)",
+        "Matthews was focused on winning silverware with Sundowns (Pretoria News)"
+      ],
+      "reports": [
+        {
+          "h": "MTN8 Final: Resilient Tashreeq Matthews focused on winning silverware with Sundowns after Bafana taste",
+          "src": "Pretoria News",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbHIydl96LUc0UF9CSGdZUF9hbW5MdTVzM1ljVEllYU9kQTRFMnBhQXZpSm9ySl94czUtcTNwbDNPZTR1QWdDVm5HU0gtaVRRY3ZYaGthZk81c21FSVctN3FjWjBTLTh0YUJYb2FQbzNNNTg2TmtFR25IQ1FSMkNRb25rcHBUcUNDdm1OcGlDS2M2MVM5aEZJajJWZnJqczUzYWRMTkd1MVVIVU50aC1oY3hjNzJfVHRlX3BjakxoRmpjRDlNZ2NRTUpJTUxXcjlSQWcwdzBjbWNkVXQtN1kw?oc=5",
+          "d": "2026-10-10T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN"
+          ],
+          "who": [
+            "matthews"
+          ],
+          "result": false
+        },
+        {
+          "h": "Tashreeq Matthews relishing MTN8 final after Bafana debut 9",
+          "src": "EWN",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjNUc1VVNnE5ZEVFYnB4M1FNWFhyejdhaWl2S1pZZm01NDVwUVNvUTRWWDRMM0V5V1lwVDBpUTVTV1hURjRta21PR3Q3MFFXb1Y2dDlTc3FCQ01Udk9MZFJ3S2ZVRVNfa21qbDlJZ2h5clhOVEJibXJ4YXNGMU1faWJ1bUlTV3FRWkE?oc=5",
+          "d": "2026-10-08T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
+          ],
+          "who": [
+            "matthews"
+          ],
+          "result": false
+        }
+      ],
+      "written_by": "claude",
+      "outlets": [
+        "Pretoria News",
+        "EWN"
+      ],
+      "date": "2026-10-10T07:00:00Z",
+      "first": "2026-10-08T07:00:00Z",
+      "clubs": [
+        "SUN"
+      ],
+      "people": [
+        {
+          "k": "matthews",
+          "n": "Tashreeq Matthews",
+          "club": "SUN",
+          "role": "Winger",
+          "img": "assets/sports/players/mamelodi-sundowns/tashreeq-matthews.jpg",
+          "reports": 2
+        }
+      ],
+      "voices": [
+
+      ]
+    },
+    {
+      "id": "mokwena-torn",
+      "round": "Final",
+      "h": "Mokwena torn between his old clubs",
+      "dek": "Rulani Mokwena, who coached both Sundowns and Pirates, said he found it hard to pick a side for the final.",
       "brief": [
         "Mokwena revealed an allegiance dilemma before the final (FARPost ZA)",
-        "He said \"It's very difficult for me to decide\" (Goal.com)"
+        "Mokwena said 'It's very difficult for me to decide' (Goal.com)"
       ],
       "reports": [
         {
@@ -1651,159 +1622,130 @@
       ]
     },
     {
-      "id": "final-matthews-bafana",
+      "id": "durban-matchday-plans",
       "round": "Final",
-      "h": "Matthews eyes silverware after Bafana debut",
-      "dek": "Sundowns' Tashreeq Matthews said he was relishing the final after his Bafana Bafana debut.",
+      "h": "Durban plans fan park and trains for the final",
+      "dek": "Durban set up a free public viewing area and entertainment, and PRASA planned trains for spectators at the final.",
       "brief": [
-        "Matthews is relishing the final after his Bafana debut (EWN)",
-        "Matthews is focused on winning silverware with Sundowns (Pretoria News)"
+        "Durban's Bay of Plenty was to host a free public viewing of the final (IOL)",
+        "PRASA was to run trains for final spectators (South African Government News Agency)",
+        "The city unveiled matchday entertainment plans (Soccer Laduma)"
       ],
       "reports": [
         {
-          "h": "MTN8 Final: Resilient Tashreeq Matthews focused on winning silverware with Sundowns after Bafana taste",
-          "src": "Pretoria News",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbHIydl96LUc0UF9CSGdZUF9hbW5MdTVzM1ljVEllYU9kQTRFMnBhQXZpSm9ySl94czUtcTNwbDNPZTR1QWdDVm5HU0gtaVRRY3ZYaGthZk81c21FSVctN3FjWjBTLTh0YUJYb2FQbzNNNTg2TmtFR25IQ1FSMkNRb25rcHBUcUNDdm1OcGlDS2M2MVM5aEZJajJWZnJqczUzYWRMTkd1MVVIVU50aC1oY3hjNzJfVHRlX3BjakxoRmpjRDlNZ2NRTUpJTUxXcjlSQWcwdzBjbWNkVXQtN1kw?oc=5",
+          "h": "Durban gears up for MTN8 Final: What fans need to know before heading to the city",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ3RsNWZTcmt3WkdvT21lWTZ6S0poWXFOWFh5LVppQVJxNlN3aHQyQWJFV0hzZ2x5S1AwQjhuYng5dFh3cjZOY0FVQnd0TURfNTdLZTJRSnZxOEh2Nzc3UE1tc1lmcHlHbndqV2tzZVZvVnRFUDIyV1BjODEzVXhvdzdfYzN3SlRWSWNQY3hqUWw4MjYxMGtTM3Z5aDJtZUNPTVg4by1QVHRKMERFZDFNMVFPRHYteUlGbWV3Y0c0QTI1V1FVRDNF?oc=5",
           "d": "2026-10-10T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
-            "SUN"
+
           ],
           "who": [
-            "matthews"
+
           ],
           "result": false
         },
         {
-          "h": "Tashreeq Matthews relishing MTN8 final after Bafana debut 9",
-          "src": "EWN",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjNUc1VVNnE5ZEVFYnB4M1FNWFhyejdhaWl2S1pZZm01NDVwUVNvUTRWWDRMM0V5V1lwVDBpUTVTV1hURjRta21PR3Q3MFFXb1Y2dDlTc3FCQ01Udk9MZFJ3S2ZVRVNfa21qbDlJZ2h5clhOVEJibXJ4YXNGMU1faWJ1bUlTV3FRWkE?oc=5",
+          "h": "Extra trains and fan park planned as Durban prepares for sold-out MTN8 final",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVU80NkNuMUotNjNJSmM2dDAyS3Q1UVdxTXpxSjV1dkxrUWNOaG1qR0ZBem5wZlNhMmVobldHTEdtUHY3RDNIQVl2YW50R0FTNzJUUm1yeW95bW1JanFjQ3U0WkpxMnMwWUpYZVctVkdKam55OHlmN2NULWotb01lMkhtNDZVYm1DY1duR0F4aEUzOEtTVHZ1enFLX2pyZk5kOUUtb2UyXy1zTW9ncWV2MDh5d2RqSUNkZ2Zn?oc=5",
+          "d": "2026-10-09T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "Durban’s Bay of Plenty to host free MTN8 Final public viewing",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWVFGLWZZejN1VDV6eGZtVEU0SE1HOUZHanNKc0hFd1RQNFdyLTNQcVVIVk5lMnJyTU9PajVZVnVrbDZQa1djaEpVOGdYQnFCNkx5RXhZeTRwRlFKdXUzMDh1VWljV25TRnBjdzZkN3lnMEFRdWcwVi1CR2htVTlyNm5HckhManFZNmlYNGl3clRTNjNVRF9yY2FSb3BSdDdxXzJiZ2k4X0J1SWNzTWRB?oc=5",
           "d": "2026-10-08T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
 
           ],
           "who": [
-            "matthews"
-          ],
-          "result": false
-        }
-      ],
-      "written_by": "claude",
-      "outlets": [
-        "Pretoria News",
-        "EWN"
-      ],
-      "date": "2026-10-10T07:00:00Z",
-      "first": "2026-10-08T07:00:00Z",
-      "clubs": [
-        "SUN"
-      ],
-      "people": [
-        {
-          "k": "matthews",
-          "n": "Tashreeq Matthews",
-          "club": "SUN",
-          "role": "Winger",
-          "img": "assets/sports/players/mamelodi-sundowns/tashreeq-matthews.jpg",
-          "reports": 2
-        }
-      ],
-      "voices": [
 
-      ]
-    },
-    {
-      "id": "final-mbatha-return",
-      "round": "Final",
-      "h": "Mbatha back and confident before the final",
-      "dek": "Pirates midfielder Thalente Mbatha returned from injury and said he was confident of beating Sundowns.",
-      "brief": [
-        "Mbatha eyed a comeback in the final (Daily Sun)",
-        "Mbatha spoke on his injury recovery and 'lucky charm' status (Goal.com)",
-        "Mbatha pointed out Pirates had conceded only one league goal (Goal.com)",
-        "Mbatha shrugged off record talk (iDiski Times)"
-      ],
-      "reports": [
-        {
-          "h": "Mbatha Shrugs Off Record Talk as Pirates Prepare for MTN8 Final",
-          "src": "iDiski Times",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZmQtbFNVdC0zVXF4ZV9uTUVERXdMNlB3aVJQRXgyak1GS01TaTNOSzkxRDVHQXl1SXpzNENlMHpUMm9aaGtaZDZ0VURTTzFoNWpwNE0tV25NLVc5blZUSl8wd1czRm1sdDZHUXFXbldkU2lZdVBzMVEwc3o3azlpcXJ2SGk5bDR4UzItemxpdmh0NlJka0Q1ajFvdnRZOG9j?oc=5",
-          "d": "2026-10-10T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-            "mbatha"
           ],
           "result": false
         },
         {
-          "h": "Orlando Pirates star Thalente Mbatha confident of beating Mamelodi Sundowns in the MTN8 final - 'We have only conceded one goal in the league'",
-          "src": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZnBRaGVQT3cySGZHdHNVME9PTTNNUGJfOVRiUnpfQ05hd1N0OTBka1hSdG9XenAwbHF0bXpucnBqcEZrYVd3eUFWOWh2enFSTnFmdGF4ZEU1WHhQcERDTGJnWmtRRFc5WGp5VzNDVGVvOGVuM2NjRkUzNVBxRVdUWkJLWkVOR0trWDE5WlgzcFU1NGxnZUNPUEp2aGs5MmhqeU1VRVliaWs3OWVVWDcwVm4tNlRnYlhfVXVyWGV0akJaX0VwNkhvd2taWEs3NU9xWXNYU29vYlFrUnVsamFNcElXTDJTOFpaT184Q1hnSE9ZbmVFUUVvWEIyU1F2SDAwVDJma043TFdQRi1XTkVsdnY3d2xDSkRWWmE0?oc=5",
-          "d": "2026-10-10T07:00:00Z",
-          "scope": "International",
+          "h": "PRASA to run trains for MTN8 Final spectators",
+          "src": "South African Government News Agency",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHpsNkhLWjNkN2EwQTYzc0tyM1VLakZ2Y2xlMy0tdEthcHd4ZUdJQTZveDFINGJvcWJSZUJEbTRFWENoSzJFVDZMTHA1T1hwSWp1NXFjR0V3aTRtX3M0TzZISE9oc2tQckU3elg1M3c3RVMwaUxrSFdlaVN1bHVjUE9ZQQ?oc=5",
+          "d": "2026-10-08T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "MTN8 Final: Durban's Finest To Light Up Pirates Vs Downs Wafa Wafa Humdinger",
+          "src": "Soccer Laduma",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYWE2WDlKQzhJWkRzRlozQjl2M2lIWUNUeldBbDZvM3RGUENRTWRydlFaMW5sMHJrQ3B2UERBNGNGLVhPbGoxTEgwVTUxd0JFQ1dkei1XMF9JQlllWXhmcnJrUzlXQ2cwaDRKTERXZGI0UGk0Q01tbjZYdFEtTGZ4UG5UMFRGbHhlSUZ1cm9ESkxUdHc4UHI0SnZfX2JvSmtoVzEwRkVqdGpTNktRaTRBSG1wTHhYMlhvN2lN?oc=5",
+          "d": "2026-10-08T07:00:00Z",
+          "scope": "South Africa",
           "clubs": [
             "SUN",
             "ORL"
           ],
           "who": [
-            "mbatha"
+
           ],
           "result": false
         },
         {
-          "h": "Orlando Pirates star Thalente Mbatha opens up on injury recovery, MTN8 final and 'lucky charm' status",
-          "src": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdnN1TTRoQTlIRmZHM3VBLVdKNmNUbm5DMWNtRFhNR1FFUkk4R1BaRWJZR1FOa2FTM1ZhLTY1Y21jdlNBSVI4LXhZZDNTVmprNm9BSmd5TVg1YWU0N29MWFNjeGFIaEc3TWU4U2tsZDFTbGNaQUF1RG9xSWIxd3FUaTJCTnhHY0pVTlJkOWFLUzNYWmRGS0xjN1lndzJ6cG5YMWxWU2hNYmtSaldXUTdBZm16X1FLblBGeEdnM01yWXBJQkVCV194cFRzNkVBTXFVdTVBd0J4Vm04U0lyMmh4MEw5RjEwZw?oc=5",
+          "h": "Durban Ready For MTN8 Final As City Unveils Big Matchday Entertainment Plans",
+          "src": "Soccer Laduma",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlpDQkllMlI3eUlyMDNhMEhNZmYybWJ4eXg0TEpMSVN1ZElvWkpnY1JqX2hVTVFpM1dqX0ZhR1pxYldEMHNZMUZlWEJCX0p4aGRIdUVYRWFXNWNtUEZFOW40UG1WWUowaTBCVjhxbFNqSkdzUXBqaW9YeVhnX3A1NXc3bTFKSmtUcVNNb2F0WDI2aVZvTkRtWGVSazc?oc=5",
           "d": "2026-10-08T07:00:00Z",
-          "scope": "International",
+          "scope": "South Africa",
           "clubs": [
-            "ORL"
+
           ],
           "who": [
-            "mbatha"
+
           ],
           "result": false
         },
         {
-          "h": "WATCH | Mbatha eyes MTN8 final comeback!",
-          "src": "Daily Sun",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50SnNrdHA5Zk5PZW5ZQ1VCeUhxNGM2S2JDaDJaUWV6MmVVOVp0TTd4SDN2V28xbHZVNGtBUzRzdFJGTWpIeVM0WGgxWmFnZTFqa3FmTmlvdlJKLUNENWhUS2VoZmVrcWgxME5JbUs4bkdmc2syQWtKeDNB?oc=5",
+          "h": "No Tickets? Join The Official MTN8 Final Public Viewing Area",
+          "src": "Soccer Laduma",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEJFT2hPaVNaQi1xT1QxSG40cms4VFNjU3o0RHZ2U21zUEhTQmtVOW5vWFZvajhQZUQ2YkJwaFg3WkFua2xENktIbmR2SXV5VV9XakFoM1NXSnNjVktRem9lZVJjTmtJYVMxenZQMndoREJzanNhc1oyYk9Vd3kzYzU4VkpsZWlqcDNSdi1Ca3lDR3U3LW9VQk9jLTBMUU1tbHJaVTVFTHdRbGJQWG9hbEJndWJVUTZUdWNZN1Yzdw?oc=5",
           "d": "2026-10-06T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
 
           ],
           "who": [
-            "mbatha"
+
           ],
           "result": false
         }
       ],
       "written_by": "claude",
       "outlets": [
-        "iDiski Times",
-        "Goal.com",
-        "Daily Sun"
+        "IOL",
+        "South African Government News Agency",
+        "Soccer Laduma"
       ],
       "date": "2026-10-10T07:00:00Z",
       "first": "2026-10-06T07:00:00Z",
       "clubs": [
-        "ORL",
-        "SUN"
+        "SUN",
+        "ORL"
       ],
       "people": [
-        {
-          "k": "mbatha",
-          "n": "Thalente Mbatha",
-          "club": "ORL",
-          "role": "Midfielder",
-          "img": "assets/sports/players/orlando-pirates/thalente-mbatha.jpg",
-          "reports": 4
-        }
+
       ],
       "voices": [
 
@@ -1822,9 +1764,53 @@
       ],
       "reports": [
         {
+          "h": "Sold Out: No Tickets at the Gate for Pirates vs Sundowns MTN8 Final",
+          "src": "Central News South Africa",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2pKck15aElmaVFQVnBNU3BiY1ExY0c2WDM3cWs0MzNaWVpLVjdRNTByOUo5QTViam1fMjdSS21tQWUycDRRYmM2cm4tSEZJamlBZzY3aHo2YkpISFdVNkpHVEFTY1ZLQlBPcjBEWlJnLW9KLTJybjNTTThaUUZDdmhHVjhGSHI4bVdZeml6Y3dOQkZRb3JBcA?oc=5",
+          "d": "2026-10-10T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN",
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
           "h": "Stakes high as Pirates take on Sundowns in blockbuster MTN8 final in Durban",
           "src": "TimesLIVE",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbHRPWjNxcjB5a1hhSVpqWGJaelgxVmd6Zlg4c2hRNmtRX1hEQVhyOUxKVE1YR1g4Z1RaWWdhbXhzNTRyNnctVXNMYmVnT0RGc184RWFkWTY1OW1qZEtVUnhtcFdrWXNjemtBMUotcVJyNjFHQ3J0cXhKYUZGOXQtVjBlSktDRHhjaExCa3V2cTEtNE50MDhmY2JvSGhNRTNVQkZkcHpxdHk3U1hkS1ZJM1lhbDdFME5tQXE1OXc2aFBNRVJaWk1z?oc=5",
+          "d": "2026-10-10T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN",
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "Sold-out MTN8 Final draws thousands to Moses Mabhida Stadium",
+          "src": "SABC News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1ZGRkwxU3pHUXhwWDRwaElsQTNVdklFOTY3ZWNpanoxYUg4bFJkQWxLZk1pZ3RZS0RPUExJUDA5R2syVmgzbDNEZGJXQ08wNUhWVUNSM3hGbV84NU1UWHpvNGROWEhpc3lfYmxqYmhsV2t4TWxvMnNRbG5iN1F3bkNiSWFsaTROc0lpdGRQNGtidWNNbWR6S3k0VQ?oc=5",
+          "d": "2026-10-10T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "MTN8 Final: Pirates vs Sundowns 10 October 2026 at 18:00",
+          "src": "YoMzansi",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkaWY1VE5uMlAyVWs3dEZsNV9BdXpwRzhyODJ5MFh0STVlWnJfbDJ5czRlUGlhM19SVlBtc0hsQXNweTJ0TVNsck1YQVBaSDBOUnprWHhvU0lvSy1uNk9oaFpwQjEwZFFVQllFNkd2Vm5zb3pCWWo1Mw?oc=5",
           "d": "2026-10-10T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
@@ -2072,7 +2058,10 @@
       ],
       "written_by": "editor",
       "outlets": [
+        "Central News South Africa",
         "TimesLIVE",
+        "SABC News",
+        "YoMzansi",
         "IOL",
         "Vodacom Soccer",
         "Orlando Pirates FC",
@@ -2081,7 +2070,6 @@
         "Sowetan",
         "EWN",
         "Goal.com",
-        "SABC News",
         "Soccer Laduma",
         "KickOff"
       ],
@@ -2120,12 +2108,12 @@
       ]
     },
     {
-      "id": "final-majoro-backs-pirates",
+      "id": "majoro-backs-pirates",
       "round": "Final",
       "h": "Majoro backs Pirates and Mbuthuma",
-      "dek": "Former players including Lehlohonolo Majoro backed Pirates, with Majoro tipping Yanela Mbuthuma to shine.",
+      "dek": "Former striker Lehlohonolo Majoro backed Pirates in the final and tipped Yanela Mbuthuma to outshine Sundowns' strikers.",
       "brief": [
-        "Linda Mntambo and Majoro backed Pirates in the final (HeraldLIVE)",
+        "Mntambo and Majoro backed Pirates in the final (HeraldLIVE)",
         "Majoro previewed the final in Durban (Soccer Laduma)",
         "Majoro backed Mbuthuma to outshine Sundowns' strikers (IOL)"
       ],
@@ -2201,13 +2189,13 @@
       ]
     },
     {
-      "id": "final-saleng-returns",
+      "id": "saleng-returns",
       "round": "Final",
       "h": "Saleng returns for Sundowns before the final",
-      "dek": "Monnapule Saleng, described as an MTN8 specialist, returned to boost Sundowns before the final against Pirates.",
+      "dek": "Monnapule Saleng, described as an MTN8 specialist, returned to boost Sundowns ahead of the final against Pirates.",
       "brief": [
-        "Saleng returned to boost Sundowns for the final (sundayindependent.co.za)",
-        "Saleng was in focus as the final approached (KickOff)"
+        "Saleng returned to boost Sundowns for the final against Pirates (sundayindependent.co.za)",
+        "Attention was on Saleng in the final countdown (KickOff)"
       ],
       "reports": [
         {
@@ -2282,112 +2270,75 @@
       ]
     },
     {
-      "id": "final-durban-fan-plans",
+      "id": "mbatha-comeback",
       "round": "Final",
-      "h": "Durban lays on trains and free public viewing for the final",
-      "dek": "Durban prepared extra trains, a free public viewing area and matchday entertainment for fans of the sold-out final.",
+      "h": "Mbatha eyes return for the final",
+      "dek": "Pirates' Thalente Mbatha spoke about recovering from injury and aiming to play in the MTN8 final.",
       "brief": [
-        "PRASA will run trains for final spectators (South African Government News Agency)",
-        "Durban's Bay of Plenty will host free public viewing (IOL)",
-        "The city unveiled big matchday entertainment plans (Soccer Laduma)"
+        "Mbatha eyed a comeback for the final (Daily Sun)",
+        "Mbatha opened up on his injury recovery and 'lucky charm' status (Goal.com)"
       ],
       "reports": [
         {
-          "h": "Extra trains and fan park planned as Durban prepares for sold-out MTN8 final",
-          "src": "IOL",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVU80NkNuMUotNjNJSmM2dDAyS3Q1UVdxTXpxSjV1dkxrUWNOaG1qR0ZBem5wZlNhMmVobldHTEdtUHY3RDNIQVl2YW50R0FTNzJUUm1yeW95bW1JanFjQ3U0WkpxMnMwWUpYZVctVkdKam55OHlmN2NULWotb01lMkhtNDZVYm1DY1duR0F4aEUzOEtTVHZ1enFLX2pyZk5kOUUtb2UyXy1zTW9ncWV2MDh5d2RqSUNkZ2Zn?oc=5",
-          "d": "2026-10-09T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
-          "h": "Durban’s Bay of Plenty to host free MTN8 Final public viewing",
-          "src": "IOL",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWVFGLWZZejN1VDV6eGZtVEU0SE1HOUZHanNKc0hFd1RQNFdyLTNQcVVIVk5lMnJyTU9PajVZVnVrbDZQa1djaEpVOGdYQnFCNkx5RXhZeTRwRlFKdXUzMDh1VWljV25TRnBjdzZkN3lnMEFRdWcwVi1CR2htVTlyNm5HckhManFZNmlYNGl3clRTNjNVRF9yY2FSb3BSdDdxXzJiZ2k4X0J1SWNzTWRB?oc=5",
+          "h": "Orlando Pirates star Thalente Mbatha opens up on injury recovery, MTN8 final and 'lucky charm' status",
+          "src": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdnN1TTRoQTlIRmZHM3VBLVdKNmNUbm5DMWNtRFhNR1FFUkk4R1BaRWJZR1FOa2FTM1ZhLTY1Y21jdlNBSVI4LXhZZDNTVmprNm9BSmd5TVg1YWU0N29MWFNjeGFIaEc3TWU4U2tsZDFTbGNaQUF1RG9xSWIxd3FUaTJCTnhHY0pVTlJkOWFLUzNYWmRGS0xjN1lndzJ6cG5YMWxWU2hNYmtSaldXUTdBZm16X1FLblBGeEdnM01yWXBJQkVCV194cFRzNkVBTXFVdTVBd0J4Vm04U0lyMmh4MEw5RjEwZw?oc=5",
           "d": "2026-10-08T07:00:00Z",
-          "scope": "South Africa",
+          "scope": "International",
           "clubs": [
-
+            "ORL"
           ],
           "who": [
-
+            "mbatha"
           ],
           "result": false
         },
         {
-          "h": "PRASA to run trains for MTN8 Final spectators",
-          "src": "South African Government News Agency",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHpsNkhLWjNkN2EwQTYzc0tyM1VLakZ2Y2xlMy0tdEthcHd4ZUdJQTZveDFINGJvcWJSZUJEbTRFWENoSzJFVDZMTHA1T1hwSWp1NXFjR0V3aTRtX3M0TzZISE9oc2tQckU3elg1M3c3RVMwaUxrSFdlaVN1bHVjUE9ZQQ?oc=5",
-          "d": "2026-10-08T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
-          "h": "Durban Ready For MTN8 Final As City Unveils Big Matchday Entertainment Plans",
-          "src": "Soccer Laduma",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlpDQkllMlI3eUlyMDNhMEhNZmYybWJ4eXg0TEpMSVN1ZElvWkpnY1JqX2hVTVFpM1dqX0ZhR1pxYldEMHNZMUZlWEJCX0p4aGRIdUVYRWFXNWNtUEZFOW40UG1WWUowaTBCVjhxbFNqSkdzUXBqaW9YeVhnX3A1NXc3bTFKSmtUcVNNb2F0WDI2aVZvTkRtWGVSazc?oc=5",
-          "d": "2026-10-08T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
-          "h": "No Tickets? Join The Official MTN8 Final Public Viewing Area",
-          "src": "Soccer Laduma",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEJFT2hPaVNaQi1xT1QxSG40cms4VFNjU3o0RHZ2U21zUEhTQmtVOW5vWFZvajhQZUQ2YkJwaFg3WkFua2xENktIbmR2SXV5VV9XakFoM1NXSnNjVktRem9lZVJjTmtJYVMxenZQMndoREJzanNhc1oyYk9Vd3kzYzU4VkpsZWlqcDNSdi1Ca3lDR3U3LW9VQk9jLTBMUU1tbHJaVTVFTHdRbGJQWG9hbEJndWJVUTZUdWNZN1Yzdw?oc=5",
+          "h": "WATCH | Mbatha eyes MTN8 final comeback!",
+          "src": "Daily Sun",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50SnNrdHA5Zk5PZW5ZQ1VCeUhxNGM2S2JDaDJaUWV6MmVVOVp0TTd4SDN2V28xbHZVNGtBUzRzdFJGTWpIeVM0WGgxWmFnZTFqa3FmTmlvdlJKLUNENWhUS2VoZmVrcWgxME5JbUs4bkdmc2syQWtKeDNB?oc=5",
           "d": "2026-10-06T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
 
           ],
           "who": [
-
+            "mbatha"
           ],
           "result": false
         }
       ],
       "written_by": "claude",
       "outlets": [
-        "IOL",
-        "South African Government News Agency",
-        "Soccer Laduma"
+        "Goal.com",
+        "Daily Sun"
       ],
-      "date": "2026-10-09T07:00:00Z",
+      "date": "2026-10-08T07:00:00Z",
       "first": "2026-10-06T07:00:00Z",
       "clubs": [
-
+        "ORL"
       ],
       "people": [
-
+        {
+          "k": "mbatha",
+          "n": "Thalente Mbatha",
+          "club": "ORL",
+          "role": "Midfielder",
+          "img": "assets/sports/players/orlando-pirates/thalente-mbatha.jpg",
+          "reports": 2
+        }
       ],
       "voices": [
 
       ]
     },
     {
-      "id": "final-ticket-sales-row",
+      "id": "final-ticket-row",
       "round": "Final",
-      "h": "Ticket sales for the final spark a row",
-      "dek": "Questions over how tickets for the MTN8 final were sold drew responses from Durban officials, stadium management and the ticketing company.",
+      "h": "Row over ticket sales for the final",
+      "dek": "Allegations about ticket sales for the MTN8 final drew responses from Durban officials, stadium management and the ticketing company.",
       "brief": [
-        "Durban officials dismissed allegations about ticket sales (Vodacom Soccer)",
+        "Durban officials dismissed ticket sales allegations (Vodacom Soccer)",
         "Stadium management SA responded to the final drama (KickOff)",
         "The Open Ticket CEO said 60% of tickets were sold to KZN (KickOff)"
       ],
@@ -2453,6 +2404,91 @@
       ]
     },
     {
+      "id": "sundowns-bafana-trio",
+      "round": "Final",
+      "h": "Sundowns sweat over Bafana trio",
+      "dek": "Sundowns monitored the fitness of their Bafana Bafana players, including Mokoena, Modiba and Aubaas, before the final.",
+      "brief": [
+        "Sundowns were to monitor their Bafana stars ahead of the final (Soccer Laduma)",
+        "There was an update on Mokoena, Modiba and Aubaas (Soccer Laduma)",
+        "Cardoso faced last-minute selection calls over the Bafana trio (HeraldLIVE)"
+      ],
+      "reports": [
+        {
+          "h": "Sundowns Sweat Over Bafana Trio as Cardoso Faces Last-Minute MTN8 Final Calls",
+          "src": "HeraldLIVE",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNXNKTkF2dkhROHBTVzF4cHF1YWhjaUhUcFBlV3FsZ2FuSldfYTBDLUxmSFN5bUJ2SWl5Q05WQmJvVW5IX1BUVkpsMHM2X0t1TDlMMzg0a1RqOTlLYnAxM3JFUzNSTWVtM3hWSTlpWUk4dG5zM1IzbVppc3RNUjVsdXcwSGJZUndtdThhNEctdmNETjRXdk9pdEFrTlFTWk1ZejNRZk9yUmNORUhyODJKM00waXduaEViTkhpRw?oc=5",
+          "d": "2026-10-07T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN"
+          ],
+          "who": [
+            "cardoso"
+          ],
+          "result": false
+        },
+        {
+          "h": "MTN8 Final: Crucial Update On Mokoena, Modiba & Aubaas",
+          "src": "Soccer Laduma",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUndqVThVaF9Cd2MtVXVoeG9Sbl9XNGEzTG5RV3l4ZTJuR2J2blF2c1B5TmdKaW0zQndOVkgxVzZQZmtLanBwVVo2SnkzZ2xKMXl5LS02RVp2dE1XdS1EMG5vb2xDbzI0ZHRqQnBZMTFleTVERTRmZVljM25rV2lQQkxaT09MdGp3VTgtUlpOdE1LSV9PbHdjN0FnX0FPd0pFU3AyTFhpaEEtTEZiTTF1Tm1BQXRiUjFBSXZDek51T1E0aWRFMlljSmtIeG5IZ09STUlJWGtYNVo5UHhmXzdoOA?oc=5",
+          "d": "2026-10-07T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
+          ],
+          "who": [
+            "modiba"
+          ],
+          "result": false
+        },
+        {
+          "h": "Downs To Monitor Bafana Stars Ahead Of MTN8 Final",
+          "src": "Soccer Laduma",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNWpCQlNEdUh2ZEtfQ0hfSWxrMVp0R1FOUnY1RzFQRWNkNk84VUNRZ3lxNUxVQWlvam1YejUwanJEbUtQRlNxSGRBN0NhcHVpY3BhVHM1aGdKZVlhM1ZRem5GZkRYUDhWR0x3MjZuUFpuTVRvM0RHaEdFX2RBeE5lRWstTmpPWGpadm9pWUlUZWJkcVJkU0EwcExRNDF1QmlFUmlHZUFDODJkQ1hQREE3UU15Yy1GTG5WUGtkZW1fODZoRlhCTlpMRV8yRzFaSVlNU1BCWUhWVzl4U3l5T2RyS1FqallTc0U?oc=5",
+          "d": "2026-10-06T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        }
+      ],
+      "written_by": "claude",
+      "outlets": [
+        "HeraldLIVE",
+        "Soccer Laduma"
+      ],
+      "date": "2026-10-07T07:00:00Z",
+      "first": "2026-10-06T07:00:00Z",
+      "clubs": [
+        "SUN"
+      ],
+      "people": [
+        {
+          "k": "cardoso",
+          "n": "Miguel Cardoso",
+          "club": "SUN",
+          "role": "Coach",
+          "reports": 1
+        },
+        {
+          "k": "modiba",
+          "n": "Aubrey Modiba",
+          "club": "SUN",
+          "role": "Defender",
+          "img": "assets/sports/players/mamelodi-sundowns/aubrey-modiba.jpg",
+          "reports": 1
+        }
+      ],
+      "voices": [
+
+      ]
+    },
+    {
       "id": "final-venue",
       "round": "Final",
       "h": "Moses Mabhida to host a record 10th MTN8 final",
@@ -2496,20 +2532,6 @@
           "src": "Durban University of Technology",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTW1udjZ4YkJBTzhUc25yTVk3LUM2S3N0WDJtZWNXcUJ6OXFxZGZDOGVFRDVEVjJlb0tlWUVsRVVHdzlEWTU4MktLRHR2VjRLVTFyQk8ta2F1TEZBODZuc1dhUnd6ZVVkc2g3VXB4NTlmaE9aT0FtbGJFeDFWeEdBVWRHREJOcGl1V0ZlWHBNZEs5T3l1WHI4OWlwMWpsUdIBngFBVV95cUxOTW1udjZ4YkJBTzhUc25yTVk3LUM2S3N0WDJtZWNXcUJ6OXFxZGZDOGVFRDVEVjJlb0tlWUVsRVVHdzlEWTU4MktLRHR2VjRLVTFyQk8ta2F1TEZBODZuc1dhUnd6ZVVkc2g3VXB4NTlmaE9aT0FtbGJFeDFWeEdBVWRHREJOcGl1V0ZlWHBNZEs5T3l1WHI4OWlwMWpsUQ?oc=5",
           "d": "2026-09-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
-          "h": "PSL make announcement on MTN8 final",
-          "src": "The South African",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmFncWlUVkExaHY1WGt0LTJRNzMyS05UejFvTjZOa2llaEhINnRiVGNkTDZWTFRoYXpGVlhWQnpfUlJBR0hFcERJWDB3aFFCZ3BSV0xJdWI0STdwQVVZMlFqeE5Tb01ONC10QXZhZXdKbXdPUkpMYURtVkxKSTgySEtzT25iSF9RMFEwejNsODNQaTBkNzI5NFJKd2pVbWM?oc=5",
-          "d": "2026-09-28T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
 
@@ -2577,21 +2599,6 @@
 
           ],
           "result": false
-        },
-        {
-          "h": "Pirates vs Sundowns: Fans reject Moses Mabhida for MTN8 final",
-          "src": "The South African",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1U1OEQ0R0xfNndLem13bTRNQ09iUUl3SDlaVm9UblZoc2ZVb25ROWRBTnB3cmNGZnh2WWxCcWdzWnprajhuQUtHY1R3eXVtVl9JLTM3S3hoelk1bmJsMXhfdE5sWlRzVGxjNGlqUjJabF9tY2JCZi1FVEE1dVd1WmVmejY3eUxQNHFHcVMxYXl0bnJYSnVvMWpCaFNpaHdDUm9nNHFOMWh4c3BEQzd1ZUI4Y3FEcUZyTzNCVHBuWnE?oc=5",
-          "d": "2026-08-30T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "SUN",
-            "ORL"
-          ],
-          "who": [
-
-          ],
-          "result": false
         }
       ],
       "written_by": "editor",
@@ -2599,14 +2606,13 @@
         "Sowetan",
         "Goal.com",
         "Durban University of Technology",
-        "The South African",
         "IOL",
         "Flashscore.co.za",
         "Soccer Laduma",
         "KickOff"
       ],
       "date": "2026-10-02T07:00:00Z",
-      "first": "2026-08-30T07:00:00Z",
+      "first": "2026-08-31T07:00:00Z",
       "clubs": [
         "SUN",
         "ORL"
@@ -2789,6 +2795,584 @@
       ]
     },
     {
+      "id": "sf-pirates-beat-sekhukhune",
+      "round": "Semi-finals",
+      "h": "Pirates beat Sekhukhune 4–0 to reach a fifth straight MTN8 final",
+      "dek": "Deon Hotto’s goal won the first leg 1–0 in Polokwane. In the second leg in Soweto, Mokobodi, Lungu and Sebelebele scored in a 3–0 win, with Yanela Mbuthuma setting up the first two.",
+      "brief": [
+        "Hotto scored the first-leg winner at Old Peter Mokaba Stadium (SuperSport)",
+        "Mbuthuma made two assists in the second leg (TimesLIVE, Soccer Laduma)",
+        "Pirates are the first PSL side to reach five finals in a row (The Citizen)",
+        "Ouaddou says Mbuthuma is “the future of Pirates” (Goal.com)",
+        "Sekhukhune coach Cedric Kaze watched from the stands after a red card (TimesLIVE, SABC News)"
+      ],
+      "reports": [
+        {
+          "h": "Orlando Pirates coach Abdeslam Ouaddou explains Mpho Padime's late introduction in MTN8 semi-final",
+          "src": "Vodacom Soccer",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYy04QkROcFA5NlRvYWdMV1FaRnR4R0lkWktZb250anZBdUVnUXZpT0d3dUZrSG5hMFgxRzlHRnAwSzZ5aXp2aWNsbTFPd2I5YWpkU0Z6N1BmeEx4ZU1aVFVuQlVTcUxKRTREMFF3c0g2ZTh1OXNNN2xwd1BRSlVKRm5FLWxlZGZzcG50SUVBaFNPZlNEOEcxbC0wazBmRjhTTTl4WVY0NnpWa2lwVGZZYnZCTUVvazlVemluRHllN0ZuMXNCdVJwUjlMQQ?oc=5",
+          "d": "2026-08-31T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+            "ouaddou",
+            "padime",
+            "padime"
+          ],
+          "result": false
+        },
+        {
+          "h": "History makers Pirates rout Shkhukhunh to RHACH MTN8 fifinal",
+          "src": "PressReader",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUW5CUjRGTEtCVFRmQUcyTmdSSHg0UTFIb1h6WDFlZkN3UTdyaDlHZDJZdHNmWHRSczBDSTlwUk0xMlFQUlZabU5VN0RLSXFVNjZQZ05PNUtmcXVpVWlVRTZGRHpOcDhlS3hPMF9TajJJLXQ1UjI0ZjdWWHVZandtc2lCYw?oc=5",
+          "d": "2026-08-30T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": true
+        },
+        {
+          "h": "Ouaddou praises Lungu impact after Orlando Pirates reach MTN8 final",
+          "src": "Vodacom Soccer",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeUdHZXpWaFVzYjJHRExTRDJfa2QyWDdzNWRqbEVWS0w1SHpGM3NWMVhlQzdWcmhmYm9jbE1PY3NjNDVXWnl3VkZzRi1jbUZiRG5nUTFJUDFDYk5Da20zeU93TGx1WTFmRGxwdFg5ZVVBT1pTZ1lFTTNjLW9wTGF1aV9HTGVsZTRMd3BBVnlMMkRVank1c0ZZMjNYdDhhZDJV?oc=5",
+          "d": "2026-08-30T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+            "ouaddou",
+            "lungu"
+          ],
+          "result": true
+        },
+        {
+          "h": "Orlando Pirates coach Abdeslam Ouaddou reveals his message to Mpho Padime during Bucs 3-0 victory - 'Enjoy your football'",
+          "src": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMzhvU3p0SEN4SWdVazNSYkpYMkwybjZVV2szQnYydU9EbC1ONUgxd2VsNGwtWmJKZzBxd2loYmxjNkVkZGxSelA3eHQ1Ymh1UFVVeERrNG9SU2Y5Q0IyUFhOREt4Mmp0eHFxUWVSVUd5WWhtbnZmLUQxbUFzRTJhWVdRTVhlZFFwcjZCd2dIVHVkd3l2cE9QSUhOUzY4eGVmdjlhdFlDRU1IOW9XYVFFcWxkd1N5Q2djQ0NiUUdDUU1IdndTVWs2RE1wcGFXa0paSm9qSHZETm1wVWIzSHFCY3RzX1dkUDhVUDdSRkJrVVJtUHhrQnVUUVp4WVpVNTA?oc=5",
+          "d": "2026-08-30T07:00:00Z",
+          "scope": "International",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+            "ouaddou",
+            "padime",
+            "padime"
+          ],
+          "result": true
+        },
+        {
+          "h": "Orlando Pirates coach singles out Yanela Mbuthuma after booking MTN8 final spot against Sekhukhune United - 'We have to give him confidence'",
+          "src": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSWlhVWRXRWJua2pHb3FtTVpVdTgwUmdJMkV4UzBLelNKUUZOTEdlMHZ2YTI5NktBT2wtN3RGbEl2YS0yaXFjTWpSbHBLcFZ1bjZ4WFZhYTVNR3AtS2FpLWFHTkMtenR0bjdvNmVkQlJnVGN2eV9aM3dYZk91a3Bfbm5BMVVUUHE0elljR2ZlMlkzSDNMZzFUcVVXclM4QWJ4Vi1xVXNGQ0E0MnRUQXNSa1RtdzBIYmtzSFRNNXhOclh6bkpYcjhGQWFuM1pZd0IwRFBJQzNzV1NBUC00RW1lQk8yd3NzYlRxQ2djWjhFWUx1UDNjcXgwVU1aU05HRG9QZkE1SUdZR0RIOFMxZW4yN0h5SFphTVpD?oc=5",
+          "d": "2026-08-30T07:00:00Z",
+          "scope": "International",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+            "mbuthuma",
+            "ouaddou"
+          ],
+          "result": false,
+          "by": "Samuel Nkosi"
+        },
+        {
+          "h": "Orlando Pirates 3-0 Sekhukhune United: 'Yanela Mbuthuma is misprofiled; We're tired of Bucs lifting this MTN8 cup, Mamelodi Sundowns must win; Kaizer Chiefs should call Cedric Kaze & fire him again'",
+          "src": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOc0xLM0lmMElXb3NDcU05akRHUGd2ZzR2SWZNdEk4d2J2aUxySTI4S0I4LXQ0VHF4WENtblZ1bnFhQlJFaExGTUUxQUpGUVBvdUpsZV9tdEQ0dlFTc081bWNGQW1yS05wdWVka2dpWXZ2Yl9TQVlDakk2V0xhOU5WQWZ4QkhENndtOFhlSmIzRVJ0LXpZcFV4UkJKQlBJLXctVkp4YnMzRi1rc1ZsMFUtQTBSY1hCR3ZkWTNYN1VWZXF3Q1l3emxWV3p0WnhxczdveUVQc0c1dXhQTFhlcl9RVmYyLXJEaVVKNkpkZ3oyZ3N4ZGxRYmN0eWJpYjVodVZCWWQ3WVVveW9Mb0V3RDNKWjY3LVczdURZNmkxdHpfOVk4eC14RFpoSkc5OEV2QXk5T1ljbmNLaHFjMlE4TW5rZWZMSHgzV0NnY0NDVEV5Rm5rRkh1d2JvbWdVNW1jZE5GWlprTVJB?oc=5",
+          "d": "2026-08-30T07:00:00Z",
+          "scope": "International",
+          "clubs": [
+            "SUN",
+            "ORL",
+            "KAI",
+            "SEK"
+          ],
+          "who": [
+            "mbuthuma",
+            "kaze"
+          ],
+          "result": true
+        },
+        {
+          "h": "Pirates cruise past Sekhukhune to book MTN8 final berth",
+          "src": "PSL.co.za",
+          "url": "https://psl.co.za/news/article/5615814-pirates-cruise-past-sekhukhune-to-boo",
+          "d": "2026-08-29T18:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+            "mokobodi",
+            "lungu",
+            "mbuthuma",
+            "sebelebele",
+            "chaine",
+            "ndaba",
+            "seema",
+            "moremi"
+          ],
+          "result": true,
+          "by": null
+        },
+        {
+          "h": "Mbuthuma leads Pirates to fifth straight MTN8 final",
+          "src": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/sport/soccer/2026-08-29-mbuthuma-leads-pirates-to-fifth-straight-mtn8-final/",
+          "d": "2026-08-29T15:30:49Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+            "mbuthuma",
+            "mokobodi",
+            "lungu",
+            "sebelebele",
+            "ouaddou",
+            "kaze",
+            "moremi"
+          ],
+          "result": false,
+          "by": "Sazi Hadebe"
+        },
+        {
+          "h": "Mbuthuma Makes His Mark As Bucs Advance To MTN8 Final",
+          "src": "Soccer Laduma",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdGNDdDU4ODZpSTRoSE1ISWd5ZkllSTFELU8yRWZTV2FsTzkwWDduT1V4c3IwYklCYklEa3Y0U1NWMERwREVva0hZZ2xxUl9HNHBjUVFQcThFY2RCV01xNVB2Qml4TWZzdVJYOHhJcXBhdTZ4NHp1N3pxbThqb0xwZzl2dmhZT2JldHNOeEwxRlIwSXpGM2U1dXRkZzdvUmJBQXBpeV84eGhKTWtWTExEWDctVQ?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+            "mbuthuma",
+            "mokobodi",
+            "lungu",
+            "sebelebele",
+            "ouaddou",
+            "padime",
+            "seema",
+            "moremi"
+          ],
+          "result": false,
+          "by": null
+        },
+        {
+          "h": "Abdeslam Ouaddou hails Yanela Mbuthuma after MTN8 semi-final show",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTC1NWFd3TVNKRzRpTml6RGdDUk5jRVZqYXN0WUgzWkxxeE5VTGk5aExKTUZBRVRzbDFFM1V6ZzZfcUJwM01ic2RtSzByckVjUTBtcXNVSDR5U1ZEa1kwUFE3LXdYb09mc1UwT0VnbXdfdS0xTWdoY0lMcjVjODFOWXZvNnBSN1VlS0dydEJXcXhpSEsyQ0M1bmVPSkRxSE1UYUMzOXZJSDN6cXRwMEVwNjd3?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+
+          ],
+          "who": [
+            "ouaddou",
+            "mbuthuma"
+          ],
+          "result": false
+        },
+        {
+          "h": "Orlando Pirates blow away Sekhukhune United to book MTN8 final Spot",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdC1mTVg3YUVaTk13R09RSzlmWjd6UERDcG1lREExVGY1VmF5a3ZFeEtDYzRzYjdaZXN3Xy1PVmRzRHZydW9EcTdnbDl0WWNNWk9qa2VDYUctWVNRWllRMEZ4eldRbzRyRTBKWU9vZTNwYnBhYUhHcWM0NURzRW5tQUdwSkFGRE9yVG01Skloa1pyS2dVWnRmQzFOWHlFN2VlMkFEWjhHSW5IVms5YXRyUGRneDk?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+
+          ],
+          "result": true
+        },
+        {
+          "h": "Pirates reach another MTN 8 final",
+          "src": "SABC News",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ST0pmMWpCeldnR0ZYbHkyTFNCbXNNa1VYTC1ybmtjdVBGbkFmMjFKOExuMEhnMzI3eEVzZnN4T2lTb3NOSEhPY3FPSExuWG9YT2FjZEJIa3hGOUxibjJtMmMtSGg3WTZMU0YwbjZjeEx4aHRNdDFB?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+            "mokobodi",
+            "lungu",
+            "sebelebele",
+            "chaine",
+            "kaze"
+          ],
+          "result": true,
+          "by": "Thabiso Malesele"
+        },
+        {
+          "h": "Orlando Pirates march into fifth consecutive MTN8 final",
+          "src": "SABC Sport",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUHNOMHdLX2d5UFU4T2NjczFtVVhKYU1hd0pOb0x5ejZVMTY0cm4zOTlMNzI0S191ZmdVbFN4emtFTzlvNDZQX3E0NlBaTkZLTGRfTnpybUMwWmo3OEJZbl85ZzhHVHhPY1o0SkozbWZQVHphRVVGUnF2aGdVbUZyTDRObmdkTDA4Qzl0Q0VqcHBLTXVhVmxXTg?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": true
+        },
+        {
+          "h": "Bucs Through to MTN8 Final",
+          "src": "Orlando Pirates FC",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50cXk5aE1STUpLSEtDeUtGZnM5QzlKQ2hocUV3YzBWSHBoLVl2R1NnbC1tUS02Z2NzQThlLVhjOHB1cmNOM21JTUJwc2pwbmFNZ0V1VTJ1VjExWnpFSGxFZFdMY29wYjNXZzJ0dXZFU2NhWGs?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "Pirates storm into MTN8 final",
+          "src": "EWN",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkQWdOdW9vZS1FRnZkdVdqbkdicktwUnZ4Rlc2RVBfY3ZPTHk1ZFI4b3dad1lZWU1md2h0RFhJakdQQ09HZEdfOEQ1SlNXRWtVTFk3b05jQV8wM3hPVWdzY3BR?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": true
+        },
+        {
+          "h": "History makers Pirates rout Sekhukhune to reach MTN8 final",
+          "src": "The Citizen",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbURLSGVxMmpYcnRvLUk4X0RXdHk5R3UwTno2SGpiVmp2OTRRd0tlOUFqTm5jbUt3bXJPQlVfYXBtdzMwbkpJRVR6dUh2cWFpbTdXTWJiWm1hZkdJa29EMWpMNVZyOHFFaDVweDhCUlk0MWNIY2IydUQ2WWo1U1g2Y2lYbUlEZ2hJMlFYU3pKbWJKYWd4aENPbUpHbm5HcVU1ZEk3YWtaYUpkX2FWeXFPTA?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+            "mokobodi",
+            "lungu",
+            "mbuthuma",
+            "sebelebele",
+            "chaine"
+          ],
+          "result": true,
+          "by": "Khaya Ndubane"
+        },
+        {
+          "h": "Seven takeaways as Pirates reach historic fifth straight MTN8 final",
+          "src": "FARPost ZA",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM25tYmhJUnhnMU0td3JfbnJjTnZjMkh6UjQxWTdfdkxSUmUwdDNQSFJVbEs5N1FCTkNSQWNGZ1hBWFpheVBoTkc1ZWFQa1hORGRLcGFrdE5UcFlFdW1JWWVTLVc3dnNJX2Y0NDBHV1pGZk43Z2Uwb196NE01elUtbVR1bG1vdVBmdzlDdXRzc0hGNWRRZ24w?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+
+          ],
+          "result": true
+        },
+        {
+          "h": "Pirates cruise past Sekhukhune to book MTN8 final berth",
+          "src": "SuperSport",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd0tMTE0tOTFKSElfOERPb1V6bFlDUjlqS1N2WXgxODgyTVQyMS1QVThEUE85NHNFSzNyX0tZNTdBdDFZelIxRl9MRjFGUDczM3hMVGhUamYtSnZyT28zenlOTUZDRWdON2xmOFF5R1RrTXV3Z2VUUHhrNkw3Y0tiQ1oyeGJCMFluZG9jMDZtT1JYcmZOZUJLZzk4MTI1ZlloY2FBZDljOXQzQ0hSMXlwTEJxVVJ5bVdGNllISmxUQ0V1Y2RoLXBKTg?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+
+          ],
+          "result": true
+        },
+        {
+          "h": "Orlando Pirates ease into fifth successive MTN8 final with win over Sekhukhune",
+          "src": "Flashscore.co.za",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcHBJeVVjWGlmZ29YamtkeFJtdlZPc1BrQk9TQnp1dHV0aVduNTN1TnVNSy1yMjNfM2M5Z0NTWkhXVXMxTGtqWkM0UVktcVF5eEdndG1xanZ2b3FyMWMyeGVuZGprVjd3X2tmaUFBZ1YwZWdwbDRpNzVQN2hBekVvc0NQakxfN0w5TTlCWlhfcFRmN0ZUN3ROYmJERzVyU1NseFd6NEtlNENuNzVYenJrOVBWaFBVSlh0YXk0Zl9VQ1N4X1dZemNBa0JZT09IZzZXa291M2Z3?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+
+          ],
+          "result": true
+        },
+        {
+          "h": "Sekhukhune United 0-1 Orlando Pirates: 'This team doesn't want the second star; How is Yanela Mbuthuma going to score when Kamogelo Sebelebele becomes greedy? Baby Haaland is a scam'",
+          "src": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQUlplbkxRUm5Td0pYZW9oVFdRRzcyYWZIblMtX0tnN0FDLXRVc2paR2xneEoyWGd4VnFfR2Zmb2FScUVIcTFNLXdyYzg1R3Q0UUFTYlZYbk5SMUw0M0ZmRGtSV1ljVXg2dE9aTXJhTjlGVDB0YlExMjVTQzg5MVZ0MkNyU0ZCZGdHZ1dycFA5aklSWEN5RUV3Qm1teG9uS1BmVDBrcnhRR2lVLTQzRURUR1VmLVNBYV8tb183SWtoU1FrTnBQTkF6WFlsUEZIeGdMc1BWQS0yQzMyaWM3VWM2c3ZQLUtXdElJWmtGQS1OS1RWTC1XY3Y1Tk44ZGdlSkE4QVRqM2x0cXdTbDkwaExhS1V3MTVseXJwRDNDcU1laTdIODhVWXEzYmR2QzhMUmJHeFo4TVhLaXItaXBjOXlUeWsxLVd0Y3BwX1hQaWFQbw?oc=5",
+          "d": "2026-08-23T07:00:00Z",
+          "scope": "International",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+            "mbuthuma",
+            "sebelebele"
+          ],
+          "result": true
+        },
+        {
+          "h": "Orlando Pirates coach Abdeslam Ouaddou lauds disciplined display after edging Sekhukhune United in MTN8 semi-final - 'They responded very well'",
+          "src": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNdjhZRG5PWEdqWXZER3o3Y2lWU29kUXdWOEVSUUQ4Y1UxajhwdUdZaVFrZ1JfRzNaWDV3bFZaUDUzVGhiZXExR1B0YUl1ODhlY0VVSklsZnZJRmVFUWxVMnh0OHFwTE55VXpQaUJPNmtBQmN2RW1LcXgzUWVqa2drdl9IOWJISmN1VjduM1Q2RC1lRkVYSmZVY2djTnlBeXlBd1JDc1VYc2tUbmpDdHJBQWJxYlZWQXBGUGh4SWRIRzZ6d3BhMWtXTWEyVDFiRjVTVEpSck1XbC1tbEltYUhOeDZha2JJeE8yajJhUGREaXFDYzFNUXBNeHF3c2JVN3pLSFRZaHFCMXVBbDhZeEZWLURLQm95RzNLWGs5aQ?oc=5",
+          "d": "2026-08-23T07:00:00Z",
+          "scope": "International",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+            "ouaddou"
+          ],
+          "result": false
+        },
+        {
+          "h": "Pirates secure first-leg advantage",
+          "src": "SuperSport",
+          "url": "https://supersport.com/football/news/754024fd-4986-4978-986e-122b60bc2d60/too-hotto-handle-buccaneers-beat-sekhukhune-in-mtn8-semi-first-leg",
+          "d": "2026-08-22T15:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+            "hotto",
+            "lungu",
+            "sibisi",
+            "seema",
+            "rapoo"
+          ],
+          "result": false,
+          "by": null
+        },
+        {
+          "h": "Pedersen Arrives As Pirates Secure MTN8 First-Leg Win",
+          "src": "Soccer Laduma",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcGJuLS1uUjFWVlYtazhPQ0RjdnN3TjFISDMzWlliTWlTSjYxc3ZoTTk2S1Jkb0xVZVI2R3pvQ3A3VXIwR01DQ1JkWDJjN2NBNFhOY2piZzEtUDNnaVU4VUstdm1wQk9mS3hkUC00ZEdFY2IzV3FSRTJKdGs1UUQxWTVUY3ZoeU5Rc2hDTW50VFJYanA1ZWlpWFJXUVNWQ1VJREVEV3dSX2xnN1pVRDU3Sy1RRQ?oc=5",
+          "d": "2026-08-22T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+            "pedersen"
+          ],
+          "result": true
+        },
+        {
+          "h": "Hotto gives Pirates slender advantage in MTN8 semi-final as new star gets first minutes",
+          "src": "Flashscore.co.za",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRllYNGVtOUpnQi1rNmZoYmVZQXFiZnZfMXI3TmV1NDNfZTVhU0tOdDBRQlpWc3haUWlISDZ3YkZBM3JOYzlqR19EUWg1dGQyM0RjUUFRRGxVbzdIVVhoN21Xa3A3TkYtOFJqUGVaQWhSeFVxNV8wN3QtWnpkQW91TDNneTRwaTg3WXJEVURzemVPSFRiRnpBREppbE92MFRPUF9TXzZRNDBoQ2FlSHQtUF9GQ1JhZ1k5RE9GMTl5c0p1cW9EYjZ0d09CYw?oc=5",
+          "d": "2026-08-22T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL"
+          ],
+          "who": [
+            "hotto"
+          ],
+          "result": false
+        }
+      ],
+      "written_by": "editor",
+      "outlets": [
+        "Vodacom Soccer",
+        "PressReader",
+        "Goal.com",
+        "PSL.co.za",
+        "TimesLIVE",
+        "Soccer Laduma",
+        "IOL",
+        "SABC News",
+        "SABC Sport",
+        "Orlando Pirates FC",
+        "EWN",
+        "The Citizen",
+        "FARPost ZA",
+        "SuperSport",
+        "Flashscore.co.za"
+      ],
+      "date": "2026-08-31T07:00:00Z",
+      "first": "2026-08-22T07:00:00Z",
+      "clubs": [
+        "ORL",
+        "SEK",
+        "SUN",
+        "KAI"
+      ],
+      "people": [
+        {
+          "k": "mbuthuma",
+          "n": "Yanela Mbuthuma",
+          "club": "ORL",
+          "role": "Striker",
+          "img": "assets/sports/players/orlando-pirates/yanela-mbuthuma.jpg",
+          "reports": 8
+        },
+        {
+          "k": "ouaddou",
+          "n": "Abdeslam Ouaddou",
+          "club": "ORL",
+          "role": "Coach",
+          "reports": 8
+        },
+        {
+          "k": "lungu",
+          "n": "Gamphani Lungu",
+          "club": "ORL",
+          "role": "Forward",
+          "img": "assets/sports/players/orlando-pirates/gamphani-lungu.jpg",
+          "reports": 7
+        },
+        {
+          "k": "sebelebele",
+          "n": "Kamogelo Sebelebele",
+          "club": "ORL",
+          "role": "Right-back",
+          "img": "assets/sports/players/orlando-pirates/kamogelo-sebelebele.jpg",
+          "reports": 6
+        },
+        {
+          "k": "mokobodi",
+          "n": "Thapelo Mokobodi",
+          "club": "ORL",
+          "role": "Midfielder",
+          "img": "assets/sports/players/orlando-pirates/thapelo-mokobodi.jpg",
+          "reports": 5
+        },
+        {
+          "k": "padime",
+          "n": "Mpho Padime",
+          "club": "ORL",
+          "role": "Winger",
+          "img": "assets/sports/players/orlando-pirates/mpho-padime.jpg",
+          "reports": 5
+        },
+        {
+          "k": "chaine",
+          "n": "Sipho Chaine",
+          "club": "ORL",
+          "role": "Goalkeeper",
+          "img": "assets/sports/players/orlando-pirates/sipho-chaine.jpg",
+          "reports": 3
+        },
+        {
+          "k": "kaze",
+          "n": "Cedric Kaze",
+          "club": "SEK",
+          "role": "Coach",
+          "reports": 3
+        },
+        {
+          "k": "moremi",
+          "n": "Tshepang Moremi",
+          "club": "ORL",
+          "role": "Winger",
+          "img": "assets/sports/players/orlando-pirates/tshepang-moremi.jpg",
+          "reports": 3
+        },
+        {
+          "k": "seema",
+          "n": "Lebone Seema",
+          "club": "ORL",
+          "role": "Defender",
+          "img": "assets/sports/players/orlando-pirates/lebone-seema.jpg",
+          "reports": 3
+        },
+        {
+          "k": "hotto",
+          "n": "Deon Hotto",
+          "club": "ORL",
+          "role": "Defender",
+          "img": "assets/sports/players/orlando-pirates/deon-hotto.jpg",
+          "reports": 2
+        },
+        {
+          "k": "ndaba",
+          "n": "Nkosikhona Ndaba",
+          "club": "ORL",
+          "role": "Player",
+          "img": "assets/sports/players/orlando-pirates/nkosikhona-ndaba.jpg",
+          "reports": 1
+        },
+        {
+          "k": "pedersen",
+          "n": "Sebastian Pedersen",
+          "club": "ORL",
+          "role": "Forward",
+          "img": "assets/sports/players/orlando-pirates/sebastian-pedersen.jpg",
+          "reports": 1
+        },
+        {
+          "k": "rapoo",
+          "n": "Neo Rapoo",
+          "club": "ORL",
+          "role": "Defender",
+          "img": "assets/sports/players/orlando-pirates/neo-rapoo.jpg",
+          "reports": 1
+        },
+        {
+          "k": "sibisi",
+          "n": "Nkosinathi Sibisi",
+          "club": "ORL",
+          "role": "Captain",
+          "img": "assets/sports/players/orlando-pirates/nkosinathi-sibisi.jpg",
+          "reports": 1
+        }
+      ],
+      "voices": [
+        {
+          "n": "Samuel Nkosi",
+          "o": "Goal.com",
+          "reports": 1
+        },
+        {
+          "n": "Sazi Hadebe",
+          "o": "TimesLIVE",
+          "reports": 1
+        },
+        {
+          "n": "Thabiso Malesele",
+          "o": "SABC News",
+          "reports": 1
+        },
+        {
+          "n": "Khaya Ndubane",
+          "o": "The Citizen",
+          "reports": 1
+        }
+      ]
+    },
+    {
       "id": "sf-sundowns-beat-arrows",
       "round": "Semi-finals",
       "h": "Sundowns beat Arrows 3–2 and reach the final on away goals",
@@ -2827,6 +3411,21 @@
           ],
           "who": [
             "cardoso"
+          ],
+          "result": true
+        },
+        {
+          "h": "Mamelodi Sundowns reach MTN8 final after thrilling Golden Arrows comeback",
+          "src": "KickOff",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb2ZkSURLSHU0OG8yMHdPVEx2RDlRdThXSF9xWllXV05yZG5STF84dUt5UDVfcThXMk84R29BUlNZYlluRmY0YktjVHNTWm9XUFZyZWl5MVhUeW0xVjBwQ25UelAyeXJtXzFpTkk3b2pnNVltd0FrRk1jSjdCUDBzUXJuTHFqOURXd0hOb2cyb3lQTmZZamdWaHpSc2tMZVNJT2ExeUFrdHZRS2VWRExKQllWcjZVMURWcFBUSU5nZjREQ0ZKZGtxWnJGUVdmNlk?oc=5",
+          "d": "2026-08-31T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN",
+            "ARR"
+          ],
+          "who": [
+
           ],
           "result": true
         },
@@ -3020,22 +3619,6 @@
           "result": true
         },
         {
-          "h": "Arrows’ defence finally breached as Sundowns set up MTN8 final date with Pirates",
-          "src": "FARPost ZA",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaE1SWDc4SUxQbFBMZy1VUmFOUjBKTzZQdzdlNHBYbE9zcTlqZFBRdTQ1MEZ0R0U5TllzY20yMW44aWpvalRmdDBETmZKOEE3Z3JrM243WWlKQ0p5WjlNSGdRVEhLYlMtOW1FQUZhcGFLanZwZGNyOW1aR2JJTVpTX1J0SG1JaFJpSkFXZ1NrRGRvYzJsVHZaUXlLVQ?oc=5",
-          "d": "2026-08-30T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "SUN",
-            "ORL",
-            "ARR"
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
           "h": "Sundowns reach MTN8 final after dramatic fightback",
           "src": "Daily Sun",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVNLalM5cGJndjhwZW9wOFdVMGR0X2FMWDByZ2RtcjFiR1AwMFpDOU01NnVDcllSQXAyWXVtNi1IcTRMbEZLdmRESEdWYjVSejBvN2dPSE8tcWxvSnZwaXlQZmNtS0pKc2t2Z18tM1ZQTVVfdFE3bjF2X1I4TE5DRk1BeXlxeTZYSUFidmVwX2RPLW1PWnExUTdub05rWmlhZklva3RKdW80Szhi?oc=5",
@@ -3101,9 +3684,9 @@
           "result": true
         },
         {
-          "h": "Stunning goal helps Sundowns set up MTN8 final against Pirates with win at Arrows",
-          "src": "Flashscore.co.za",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmxZZEYyN1Vjb0ZQQTFTUTg1ZUxFMzJhZmZSNDVDUGF2cVd3bENNVm5jVlBMaHZ4NXlPN2xQRG1yUEhndWpXWTQwU1JoZ3lYYmZCVW43cmtmSUtxc09Xa3ZnclUxTTR5RW1oaVNrS2ZlbkdWVGo2QjRacWkwX1l2Z3UtOUhyTzZyOExIRDZVM1BoMUtNVWpLZ0NWbXBvWEMtc0ZGWjFaaGFjSlZtcmdoS1djMmV5THZubndndEtfOHI5c0U?oc=5",
+          "h": "Arrows’ defence finally breached as Sundowns set up MTN8 final date with Pirates",
+          "src": "FARPost ZA",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaE1SWDc4SUxQbFBMZy1VUmFOUjBKTzZQdzdlNHBYbE9zcTlqZFBRdTQ1MEZ0R0U5TllzY20yMW44aWpvalRmdDBETmZKOEE3Z3JrM243WWlKQ0p5WjlNSGdRVEhLYlMtOW1FQUZhcGFLanZwZGNyOW1aR2JJTVpTX1J0SG1JaFJpSkFXZ1NrRGRvYzJsVHZaUXlLVQ?oc=5",
           "d": "2026-08-30T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
@@ -3114,7 +3697,7 @@
           "who": [
 
           ],
-          "result": true
+          "result": false
         },
         {
           "h": "Mamelodi Sundowns beat Golden Arrows 3-2 to book MTN8 final spot",
@@ -3139,6 +3722,22 @@
           "by": "Thabiso Malesele"
         },
         {
+          "h": "Stunning goal helps Sundowns set up MTN8 final against Pirates with win at Arrows",
+          "src": "Flashscore.co.za",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmxZZEYyN1Vjb0ZQQTFTUTg1ZUxFMzJhZmZSNDVDUGF2cVd3bENNVm5jVlBMaHZ4NXlPN2xQRG1yUEhndWpXWTQwU1JoZ3lYYmZCVW43cmtmSUtxc09Xa3ZnclUxTTR5RW1oaVNrS2ZlbkdWVGo2QjRacWkwX1l2Z3UtOUhyTzZyOExIRDZVM1BoMUtNVWpLZ0NWbXBvWEMtc0ZGWjFaaGFjSlZtcmdoS1djMmV5THZubndndEtfOHI5c0U?oc=5",
+          "d": "2026-08-30T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN",
+            "ORL",
+            "ARR"
+          ],
+          "who": [
+
+          ],
+          "result": true
+        },
+        {
           "h": "Sundowns Survive Arrows Thriller to Reach MTN8 Final on Away Goals",
           "src": "PSL.co.za",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMXhob051LXNwQVVuZ0R5ck4xMnpLd2l1Y1BObWZVejFGOVZnZU5rT09NWjlXM0JxWk5CYWtmUUZyZE1sWHhyYzRWVjhwNmx0VTRjTmlEY3RueF9ZUGZaQU5JTTFnZTBidkVVelI0dkV2UjVqTlRnRk9MNFZRdjRMM0hlUWwwV0U?oc=5",
@@ -3158,21 +3757,21 @@
       "outlets": [
         "Central News South Africa",
         "Goal.com",
+        "KickOff",
         "Daily Sun",
         "eNCA",
         "SuperSport",
         "The South African",
         "Afrik-Foot",
-        "KickOff",
         "Soccer Laduma",
         "Flashscore.com",
         "The Citizen",
         "Vow FM",
-        "FARPost ZA",
         "IOL",
         "Business Day",
-        "Flashscore.co.za",
+        "FARPost ZA",
         "SABC News",
+        "Flashscore.co.za",
         "PSL.co.za"
       ],
       "date": "2026-08-31T07:00:00Z",
@@ -3267,15 +3866,14 @@
       ]
     },
     {
-      "id": "sf-sundowns-comeback-preview",
+      "id": "sf2-sundowns-arrows-preview",
       "round": "Semi-finals",
       "h": "Sundowns chase comeback against Arrows",
-      "dek": "Trailing 1–0, Sundowns prepared for the second leg against Arrows.",
+      "dek": "Trailing 1–0 from the first leg, Sundowns prepared to overturn Arrows' lead in the second leg.",
       "brief": [
-        "Arrows held a 1–0 lead (Soccer Laduma)",
-        "Siyanda Ndlovu said Sundowns aim to \"score as many goals as we can\" (Goal.com)",
-        "Cardoso was realistic about final hopes (Vodacom Soccer)",
-        "Majoro weighed in on how Arrows can frustrate Sundowns (FARPost ZA)"
+        "Arrows held a 1–0 lead over Sundowns (Soccer Laduma)",
+        "Siyanda Ndlovu said Sundowns would 'score as many goals as we can' (Goal.com)",
+        "Cardoso was realistic about Sundowns' final hopes (Vodacom Soccer)"
       ],
       "reports": [
         {
@@ -3324,20 +3922,6 @@
           "result": false
         },
         {
-          "h": "Miguel Cardoso realistic about Mamelodi Sundowns’ MTN8 final hopes",
-          "src": "Vodacom Soccer",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1ZiUU9BZWtCSklTdC1tcGlHSTgyOFN2dVZid2hES3NlSGZ3aFU2NnBRcnF5cEpoREZvbk4xQzNINkM2R3FRbUNHenQtU2RqbmdBcmVDeHBLSE1Vd2ttSk9JeHFGMW5YNllLczdJRDRzam5oaThXLXFWX3RrODY5T0pINEJXRUVhZnpwb01qSE9rTXVtMzhhQi1fRHZUQQ?oc=5",
-          "d": "2026-08-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "SUN"
-          ],
-          "who": [
-            "cardoso"
-          ],
-          "result": false
-        },
-        {
           "h": "Pirates look to drive home advantage, Sundowns face tough test against sharp Arrows",
           "src": "TribalFootball",
           "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQay1jR1J4Y3BoYjRHRV96N3FxZ1pvVkNxcU9GS0stSllkUFFfNXpRckRhUkoydGxiS3ZXX2FiX3VlSGRmZ3c2NHdjQzF6bjNSejlweHVhVjdfOERmSU1OQWp6SFdHbmYzWjFwZERuT3hncl96VHZ6UUdpcDI4cXdFZkF2SmRNaFZnaDd4ZEo0MkNnSUVyNHg5R3pDVE9qRmFpUFp0VkdodkVrQ3JXZmE1ZjZ0MHlSOEljTXFuaXdJVUFOazMzR0xueWxUMERIb1AwNUlQRlZKcXFpRGl4UXBfV2wtcEJFX2p2MGZtam9CSnZTZFIwRWdmbEpQZDFtbGx1Y1gwU2Jn?oc=5",
@@ -3350,6 +3934,20 @@
           ],
           "who": [
 
+          ],
+          "result": false
+        },
+        {
+          "h": "Miguel Cardoso realistic about Mamelodi Sundowns’ MTN8 final hopes",
+          "src": "Vodacom Soccer",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1ZiUU9BZWtCSklTdC1tcGlHSTgyOFN2dVZid2hES3NlSGZ3aFU2NnBRcnF5cEpoREZvbk4xQzNINkM2R3FRbUNHenQtU2RqbmdBcmVDeHBLSE1Vd2ttSk9JeHFGMW5YNllLczdJRDRzam5oaThXLXFWX3RrODY5T0pINEJXRUVhZnpwb01qSE9rTXVtMzhhQi1fRHZUQQ?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN"
+          ],
+          "who": [
+            "cardoso"
           ],
           "result": false
         },
@@ -3384,6 +3982,21 @@
           "result": true
         },
         {
+          "h": "MTN8 final spot up for grabs as Mamelodi Sundowns plan Golden Arrows downfall",
+          "src": "Vodacom Soccer",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSXdLREl4UjF3blpzWXVwanY3U05sNGpWZ2JYTWQzeUlCTTNWOGNESGE3cjBSSVVackNfZFZjR0tRVGU4cE9xOXRXblpQbXBpNzd2MVJORUwwR2RaSElMT01YWTVJUHM2N1RHczRnNFkxbFBXRmdvQWxjSnlGTHpoMElNRk1yMnlmdnotX0RxczF6dmM2WjJzNVVHdnNHcDlKYklIWS1fb1dyRFZPcFE?oc=5",
+          "d": "2026-08-28T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "SUN",
+            "ARR"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
           "h": "MTN8 final beckons as Pirates defend lead, Sundowns chase comeback",
           "src": "eNCA",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTWw3TndHMlM0bFUzRVYxNENMREJPRlZmQ0ZBMmxoX2JEaUdOeWxRTUFKZmtjNGpWUm5Ba04tRzJpczFjS09sb1JOdEF2bFpBQWVMdC1SQm9RaHhYelRzcVczZ05sZ2hlRllRWWZWUW5OY2JTZHI5Y3ZWUHNTQlAxZFhOTlM0aGlkU3NJUWhKazktQkk?oc=5",
@@ -3404,8 +4017,8 @@
         "Goal.com",
         "FARPost ZA",
         "Mamelodi Sundowns",
-        "Vodacom Soccer",
         "TribalFootball",
+        "Vodacom Soccer",
         "Soccer Laduma",
         "eNCA"
       ],
@@ -3438,558 +4051,73 @@
       ]
     },
     {
-      "id": "sf-pirates-beat-sekhukhune",
+      "id": "sf2-pirates-sekhukhune-preview",
       "round": "Semi-finals",
-      "h": "Pirates beat Sekhukhune 4–0 to reach a fifth straight MTN8 final",
-      "dek": "Deon Hotto’s goal won the first leg 1–0 in Polokwane. In the second leg in Soweto, Mokobodi, Lungu and Sebelebele scored in a 3–0 win, with Yanela Mbuthuma setting up the first two.",
-      "brief": [
-        "Hotto scored the first-leg winner at Old Peter Mokaba Stadium (SuperSport)",
-        "Mbuthuma made two assists in the second leg (TimesLIVE, Soccer Laduma)",
-        "Pirates are the first PSL side to reach five finals in a row (The Citizen)",
-        "Ouaddou says Mbuthuma is “the future of Pirates” (Goal.com)",
-        "Sekhukhune coach Cedric Kaze watched from the stands after a red card (TimesLIVE, SABC News)"
-      ],
-      "reports": [
-        {
-          "h": "Orlando Pirates coach Abdeslam Ouaddou reveals his message to Mpho Padime during Bucs 3-0 victory - 'Enjoy your football'",
-          "src": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMzhvU3p0SEN4SWdVazNSYkpYMkwybjZVV2szQnYydU9EbC1ONUgxd2VsNGwtWmJKZzBxd2loYmxjNkVkZGxSelA3eHQ1Ymh1UFVVeERrNG9SU2Y5Q0IyUFhOREt4Mmp0eHFxUWVSVUd5WWhtbnZmLUQxbUFzRTJhWVdRTVhlZFFwcjZCd2dIVHVkd3l2cE9QSUhOUzY4eGVmdjlhdFlDRU1IOW9XYVFFcWxkd1N5Q2djQ0NiUUdDUU1IdndTVWs2RE1wcGFXa0paSm9qSHZETm1wVWIzSHFCY3RzX1dkUDhVUDdSRkJrVVJtUHhrQnVUUVp4WVpVNTA?oc=5",
-          "d": "2026-08-30T07:00:00Z",
-          "scope": "International",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-            "ouaddou",
-            "padime",
-            "padime"
-          ],
-          "result": true
-        },
-        {
-          "h": "Orlando Pirates coach singles out Yanela Mbuthuma after booking MTN8 final spot against Sekhukhune United - 'We have to give him confidence'",
-          "src": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSWlhVWRXRWJua2pHb3FtTVpVdTgwUmdJMkV4UzBLelNKUUZOTEdlMHZ2YTI5NktBT2wtN3RGbEl2YS0yaXFjTWpSbHBLcFZ1bjZ4WFZhYTVNR3AtS2FpLWFHTkMtenR0bjdvNmVkQlJnVGN2eV9aM3dYZk91a3Bfbm5BMVVUUHE0elljR2ZlMlkzSDNMZzFUcVVXclM4QWJ4Vi1xVXNGQ0E0MnRUQXNSa1RtdzBIYmtzSFRNNXhOclh6bkpYcjhGQWFuM1pZd0IwRFBJQzNzV1NBUC00RW1lQk8yd3NzYlRxQ2djWjhFWUx1UDNjcXgwVU1aU05HRG9QZkE1SUdZR0RIOFMxZW4yN0h5SFphTVpD?oc=5",
-          "d": "2026-08-30T07:00:00Z",
-          "scope": "International",
-          "clubs": [
-            "ORL",
-            "SEK"
-          ],
-          "who": [
-            "mbuthuma",
-            "ouaddou"
-          ],
-          "result": false,
-          "by": "Samuel Nkosi"
-        },
-        {
-          "h": "Orlando Pirates 3-0 Sekhukhune United: 'Yanela Mbuthuma is misprofiled; We're tired of Bucs lifting this MTN8 cup, Mamelodi Sundowns must win; Kaizer Chiefs should call Cedric Kaze & fire him again'",
-          "src": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOc0xLM0lmMElXb3NDcU05akRHUGd2ZzR2SWZNdEk4d2J2aUxySTI4S0I4LXQ0VHF4WENtblZ1bnFhQlJFaExGTUUxQUpGUVBvdUpsZV9tdEQ0dlFTc081bWNGQW1yS05wdWVka2dpWXZ2Yl9TQVlDakk2V0xhOU5WQWZ4QkhENndtOFhlSmIzRVJ0LXpZcFV4UkJKQlBJLXctVkp4YnMzRi1rc1ZsMFUtQTBSY1hCR3ZkWTNYN1VWZXF3Q1l3emxWV3p0WnhxczdveUVQc0c1dXhQTFhlcl9RVmYyLXJEaVVKNkpkZ3oyZ3N4ZGxRYmN0eWJpYjVodVZCWWQ3WVVveW9Mb0V3RDNKWjY3LVczdURZNmkxdHpfOVk4eC14RFpoSkc5OEV2QXk5T1ljbmNLaHFjMlE4TW5rZWZMSHgzV0NnY0NDVEV5Rm5rRkh1d2JvbWdVNW1jZE5GWlprTVJB?oc=5",
-          "d": "2026-08-30T07:00:00Z",
-          "scope": "International",
-          "clubs": [
-            "SUN",
-            "ORL",
-            "KAI",
-            "SEK"
-          ],
-          "who": [
-            "mbuthuma",
-            "kaze"
-          ],
-          "result": true
-        },
-        {
-          "h": "Pirates cruise past Sekhukhune to book MTN8 final berth",
-          "src": "PSL.co.za",
-          "url": "https://psl.co.za/news/article/5615814-pirates-cruise-past-sekhukhune-to-boo",
-          "d": "2026-08-29T18:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL",
-            "SEK"
-          ],
-          "who": [
-            "mokobodi",
-            "lungu",
-            "mbuthuma",
-            "sebelebele",
-            "chaine",
-            "ndaba",
-            "seema",
-            "moremi"
-          ],
-          "result": true,
-          "by": null
-        },
-        {
-          "h": "Mbuthuma leads Pirates to fifth straight MTN8 final",
-          "src": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/sport/soccer/2026-08-29-mbuthuma-leads-pirates-to-fifth-straight-mtn8-final/",
-          "d": "2026-08-29T15:30:49Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-            "mbuthuma",
-            "mokobodi",
-            "lungu",
-            "sebelebele",
-            "ouaddou",
-            "kaze",
-            "moremi"
-          ],
-          "result": false,
-          "by": "Sazi Hadebe"
-        },
-        {
-          "h": "Mbuthuma Makes His Mark As Bucs Advance To MTN8 Final",
-          "src": "Soccer Laduma",
-          "url": "https://www.soccerladuma.co.za/psl/orlando-pirates/mtn8-report-orlando-pirates-v-sekhukhune-united-29-august-2026",
-          "d": "2026-08-29T13:50:03Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-            "mbuthuma",
-            "mokobodi",
-            "lungu",
-            "sebelebele",
-            "ouaddou",
-            "padime",
-            "seema",
-            "moremi"
-          ],
-          "result": false,
-          "by": null
-        },
-        {
-          "h": "Bucs Through to MTN8 Final",
-          "src": "Orlando Pirates FC",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50cXk5aE1STUpLSEtDeUtGZnM5QzlKQ2hocUV3YzBWSHBoLVl2R1NnbC1tUS02Z2NzQThlLVhjOHB1cmNOM21JTUJwc2pwbmFNZ0V1VTJ1VjExWnpFSGxFZFdMY29wYjNXZzJ0dXZFU2NhWGs?oc=5",
-          "d": "2026-08-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
-          "h": "Orlando Pirates march into fifth consecutive MTN8 final",
-          "src": "SABC Sport",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUHNOMHdLX2d5UFU4T2NjczFtVVhKYU1hd0pOb0x5ejZVMTY0cm4zOTlMNzI0S191ZmdVbFN4emtFTzlvNDZQX3E0NlBaTkZLTGRfTnpybUMwWmo3OEJZbl85ZzhHVHhPY1o0SkozbWZQVHphRVVGUnF2aGdVbUZyTDRObmdkTDA4Qzl0Q0VqcHBLTXVhVmxXTg?oc=5",
-          "d": "2026-08-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-
-          ],
-          "result": true
-        },
-        {
-          "h": "Orlando Pirates blow away Sekhukhune United to book MTN8 final Spot",
-          "src": "IOL",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdC1mTVg3YUVaTk13R09RSzlmWjd6UERDcG1lREExVGY1VmF5a3ZFeEtDYzRzYjdaZXN3Xy1PVmRzRHZydW9EcTdnbDl0WWNNWk9qa2VDYUctWVNRWllRMEZ4eldRbzRyRTBKWU9vZTNwYnBhYUhHcWM0NURzRW5tQUdwSkFGRE9yVG01Skloa1pyS2dVWnRmQzFOWHlFN2VlMkFEWjhHSW5IVms5YXRyUGRneDk?oc=5",
-          "d": "2026-08-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL",
-            "SEK"
-          ],
-          "who": [
-
-          ],
-          "result": true
-        },
-        {
-          "h": "Abdeslam Ouaddou hails Yanela Mbuthuma after MTN8 semi-final show",
-          "src": "IOL",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTC1NWFd3TVNKRzRpTml6RGdDUk5jRVZqYXN0WUgzWkxxeE5VTGk5aExKTUZBRVRzbDFFM1V6ZzZfcUJwM01ic2RtSzByckVjUTBtcXNVSDR5U1ZEa1kwUFE3LXdYb09mc1UwT0VnbXdfdS0xTWdoY0lMcjVjODFOWXZvNnBSN1VlS0dydEJXcXhpSEsyQ0M1bmVPSkRxSE1UYUMzOXZJSDN6cXRwMEVwNjd3?oc=5",
-          "d": "2026-08-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-
-          ],
-          "who": [
-            "ouaddou",
-            "mbuthuma"
-          ],
-          "result": false
-        },
-        {
-          "h": "Pirates reach another MTN 8 final",
-          "src": "SABC News",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ST0pmMWpCeldnR0ZYbHkyTFNCbXNNa1VYTC1ybmtjdVBGbkFmMjFKOExuMEhnMzI3eEVzZnN4T2lTb3NOSEhPY3FPSExuWG9YT2FjZEJIa3hGOUxibjJtMmMtSGg3WTZMU0YwbjZjeEx4aHRNdDFB?oc=5",
-          "d": "2026-08-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-            "mokobodi",
-            "lungu",
-            "sebelebele",
-            "chaine",
-            "kaze"
-          ],
-          "result": true,
-          "by": "Thabiso Malesele"
-        },
-        {
-          "h": "History makers Pirates rout Sekhukhune to reach MTN8 final",
-          "src": "The Citizen",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbURLSGVxMmpYcnRvLUk4X0RXdHk5R3UwTno2SGpiVmp2OTRRd0tlOUFqTm5jbUt3bXJPQlVfYXBtdzMwbkpJRVR6dUh2cWFpbTdXTWJiWm1hZkdJa29EMWpMNVZyOHFFaDVweDhCUlk0MWNIY2IydUQ2WWo1U1g2Y2lYbUlEZ2hJMlFYU3pKbWJKYWd4aENPbUpHbm5HcVU1ZEk3YWtaYUpkX2FWeXFPTA?oc=5",
-          "d": "2026-08-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL",
-            "SEK"
-          ],
-          "who": [
-            "mokobodi",
-            "lungu",
-            "mbuthuma",
-            "sebelebele",
-            "chaine"
-          ],
-          "result": true,
-          "by": "Khaya Ndubane"
-        },
-        {
-          "h": "Pirates storm into MTN8 final",
-          "src": "EWN",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkQWdOdW9vZS1FRnZkdVdqbkdicktwUnZ4Rlc2RVBfY3ZPTHk1ZFI4b3dad1lZWU1md2h0RFhJakdQQ09HZEdfOEQ1SlNXRWtVTFk3b05jQV8wM3hPVWdzY3BR?oc=5",
-          "d": "2026-08-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-
-          ],
-          "result": true
-        },
-        {
-          "h": "Seven takeaways as Pirates reach historic fifth straight MTN8 final",
-          "src": "FARPost ZA",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM25tYmhJUnhnMU0td3JfbnJjTnZjMkh6UjQxWTdfdkxSUmUwdDNQSFJVbEs5N1FCTkNSQWNGZ1hBWFpheVBoTkc1ZWFQa1hORGRLcGFrdE5UcFlFdW1JWWVTLVc3dnNJX2Y0NDBHV1pGZk43Z2Uwb196NE01elUtbVR1bG1vdVBmdzlDdXRzc0hGNWRRZ24w?oc=5",
-          "d": "2026-08-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-
-          ],
-          "result": true
-        },
-        {
-          "h": "Pirates cruise past Sekhukhune to book MTN8 final berth",
-          "src": "SuperSport",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd0tMTE0tOTFKSElfOERPb1V6bFlDUjlqS1N2WXgxODgyTVQyMS1QVThEUE85NHNFSzNyX0tZNTdBdDFZelIxRl9MRjFGUDczM3hMVGhUamYtSnZyT28zenlOTUZDRWdON2xmOFF5R1RrTXV3Z2VUUHhrNkw3Y0tiQ1oyeGJCMFluZG9jMDZtT1JYcmZOZUJLZzk4MTI1ZlloY2FBZDljOXQzQ0hSMXlwTEJxVVJ5bVdGNllISmxUQ0V1Y2RoLXBKTg?oc=5",
-          "d": "2026-08-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL",
-            "SEK"
-          ],
-          "who": [
-
-          ],
-          "result": true
-        },
-        {
-          "h": "Orlando Pirates ease into fifth successive MTN8 final with win over Sekhukhune",
-          "src": "Flashscore.co.za",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcHBJeVVjWGlmZ29YamtkeFJtdlZPc1BrQk9TQnp1dHV0aVduNTN1TnVNSy1yMjNfM2M5Z0NTWkhXVXMxTGtqWkM0UVktcVF5eEdndG1xanZ2b3FyMWMyeGVuZGprVjd3X2tmaUFBZ1YwZWdwbDRpNzVQN2hBekVvc0NQakxfN0w5TTlCWlhfcFRmN0ZUN3ROYmJERzVyU1NseFd6NEtlNENuNzVYenJrOVBWaFBVSlh0YXk0Zl9VQ1N4X1dZemNBa0JZT09IZzZXa291M2Z3?oc=5",
-          "d": "2026-08-29T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL",
-            "SEK"
-          ],
-          "who": [
-
-          ],
-          "result": true
-        },
-        {
-          "h": "Sekhukhune United 0-1 Orlando Pirates: 'This team doesn't want the second star; How is Yanela Mbuthuma going to score when Kamogelo Sebelebele becomes greedy? Baby Haaland is a scam'",
-          "src": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQUlplbkxRUm5Td0pYZW9oVFdRRzcyYWZIblMtX0tnN0FDLXRVc2paR2xneEoyWGd4VnFfR2Zmb2FScUVIcTFNLXdyYzg1R3Q0UUFTYlZYbk5SMUw0M0ZmRGtSV1ljVXg2dE9aTXJhTjlGVDB0YlExMjVTQzg5MVZ0MkNyU0ZCZGdHZ1dycFA5aklSWEN5RUV3Qm1teG9uS1BmVDBrcnhRR2lVLTQzRURUR1VmLVNBYV8tb183SWtoU1FrTnBQTkF6WFlsUEZIeGdMc1BWQS0yQzMyaWM3VWM2c3ZQLUtXdElJWmtGQS1OS1RWTC1XY3Y1Tk44ZGdlSkE4QVRqM2x0cXdTbDkwaExhS1V3MTVseXJwRDNDcU1laTdIODhVWXEzYmR2QzhMUmJHeFo4TVhLaXItaXBjOXlUeWsxLVd0Y3BwX1hQaWFQbw?oc=5",
-          "d": "2026-08-23T07:00:00Z",
-          "scope": "International",
-          "clubs": [
-            "ORL",
-            "SEK"
-          ],
-          "who": [
-            "mbuthuma",
-            "sebelebele"
-          ],
-          "result": true
-        },
-        {
-          "h": "Orlando Pirates coach Abdeslam Ouaddou lauds disciplined display after edging Sekhukhune United in MTN8 semi-final - 'They responded very well'",
-          "src": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNdjhZRG5PWEdqWXZER3o3Y2lWU29kUXdWOEVSUUQ4Y1UxajhwdUdZaVFrZ1JfRzNaWDV3bFZaUDUzVGhiZXExR1B0YUl1ODhlY0VVSklsZnZJRmVFUWxVMnh0OHFwTE55VXpQaUJPNmtBQmN2RW1LcXgzUWVqa2drdl9IOWJISmN1VjduM1Q2RC1lRkVYSmZVY2djTnlBeXlBd1JDc1VYc2tUbmpDdHJBQWJxYlZWQXBGUGh4SWRIRzZ6d3BhMWtXTWEyVDFiRjVTVEpSck1XbC1tbEltYUhOeDZha2JJeE8yajJhUGREaXFDYzFNUXBNeHF3c2JVN3pLSFRZaHFCMXVBbDhZeEZWLURLQm95RzNLWGs5aQ?oc=5",
-          "d": "2026-08-23T07:00:00Z",
-          "scope": "International",
-          "clubs": [
-            "ORL",
-            "SEK"
-          ],
-          "who": [
-            "ouaddou"
-          ],
-          "result": false
-        },
-        {
-          "h": "Pirates secure first-leg advantage",
-          "src": "SuperSport",
-          "url": "https://supersport.com/football/news/754024fd-4986-4978-986e-122b60bc2d60/too-hotto-handle-buccaneers-beat-sekhukhune-in-mtn8-semi-first-leg",
-          "d": "2026-08-22T15:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-            "hotto",
-            "lungu",
-            "sibisi",
-            "seema",
-            "rapoo"
-          ],
-          "result": false,
-          "by": null
-        },
-        {
-          "h": "Pedersen Arrives As Pirates Secure MTN8 First-Leg Win",
-          "src": "Soccer Laduma",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcGJuLS1uUjFWVlYtazhPQ0RjdnN3TjFISDMzWlliTWlTSjYxc3ZoTTk2S1Jkb0xVZVI2R3pvQ3A3VXIwR01DQ1JkWDJjN2NBNFhOY2piZzEtUDNnaVU4VUstdm1wQk9mS3hkUC00ZEdFY2IzV3FSRTJKdGs1UUQxWTVUY3ZoeU5Rc2hDTW50VFJYanA1ZWlpWFJXUVNWQ1VJREVEV3dSX2xnN1pVRDU3Sy1RRQ?oc=5",
-          "d": "2026-08-22T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-            "pedersen"
-          ],
-          "result": true
-        },
-        {
-          "h": "Hotto gives Pirates slender advantage in MTN8 semi-final as new star gets first minutes",
-          "src": "Flashscore.co.za",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRllYNGVtOUpnQi1rNmZoYmVZQXFiZnZfMXI3TmV1NDNfZTVhU0tOdDBRQlpWc3haUWlISDZ3YkZBM3JOYzlqR19EUWg1dGQyM0RjUUFRRGxVbzdIVVhoN21Xa3A3TkYtOFJqUGVaQWhSeFVxNV8wN3QtWnpkQW91TDNneTRwaTg3WXJEVURzemVPSFRiRnpBREppbE92MFRPUF9TXzZRNDBoQ2FlSHQtUF9GQ1JhZ1k5RE9GMTl5c0p1cW9EYjZ0d09CYw?oc=5",
-          "d": "2026-08-22T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL"
-          ],
-          "who": [
-            "hotto"
-          ],
-          "result": false
-        }
-      ],
-      "written_by": "editor",
-      "outlets": [
-        "Goal.com",
-        "PSL.co.za",
-        "TimesLIVE",
-        "Soccer Laduma",
-        "Orlando Pirates FC",
-        "SABC Sport",
-        "IOL",
-        "SABC News",
-        "The Citizen",
-        "EWN",
-        "FARPost ZA",
-        "SuperSport",
-        "Flashscore.co.za"
-      ],
-      "date": "2026-08-30T07:00:00Z",
-      "first": "2026-08-22T07:00:00Z",
-      "clubs": [
-        "ORL",
-        "SEK",
-        "SUN",
-        "KAI"
-      ],
-      "people": [
-        {
-          "k": "mbuthuma",
-          "n": "Yanela Mbuthuma",
-          "club": "ORL",
-          "role": "Striker",
-          "img": "assets/sports/players/orlando-pirates/yanela-mbuthuma.jpg",
-          "reports": 8
-        },
-        {
-          "k": "lungu",
-          "n": "Gamphani Lungu",
-          "club": "ORL",
-          "role": "Forward",
-          "img": "assets/sports/players/orlando-pirates/gamphani-lungu.jpg",
-          "reports": 6
-        },
-        {
-          "k": "ouaddou",
-          "n": "Abdeslam Ouaddou",
-          "club": "ORL",
-          "role": "Coach",
-          "reports": 6
-        },
-        {
-          "k": "sebelebele",
-          "n": "Kamogelo Sebelebele",
-          "club": "ORL",
-          "role": "Right-back",
-          "img": "assets/sports/players/orlando-pirates/kamogelo-sebelebele.jpg",
-          "reports": 6
-        },
-        {
-          "k": "mokobodi",
-          "n": "Thapelo Mokobodi",
-          "club": "ORL",
-          "role": "Midfielder",
-          "img": "assets/sports/players/orlando-pirates/thapelo-mokobodi.jpg",
-          "reports": 5
-        },
-        {
-          "k": "chaine",
-          "n": "Sipho Chaine",
-          "club": "ORL",
-          "role": "Goalkeeper",
-          "img": "assets/sports/players/orlando-pirates/sipho-chaine.jpg",
-          "reports": 3
-        },
-        {
-          "k": "kaze",
-          "n": "Cedric Kaze",
-          "club": "SEK",
-          "role": "Coach",
-          "reports": 3
-        },
-        {
-          "k": "moremi",
-          "n": "Tshepang Moremi",
-          "club": "ORL",
-          "role": "Winger",
-          "img": "assets/sports/players/orlando-pirates/tshepang-moremi.jpg",
-          "reports": 3
-        },
-        {
-          "k": "padime",
-          "n": "Mpho Padime",
-          "club": "ORL",
-          "role": "Winger",
-          "img": "assets/sports/players/orlando-pirates/mpho-padime.jpg",
-          "reports": 3
-        },
-        {
-          "k": "seema",
-          "n": "Lebone Seema",
-          "club": "ORL",
-          "role": "Defender",
-          "img": "assets/sports/players/orlando-pirates/lebone-seema.jpg",
-          "reports": 3
-        },
-        {
-          "k": "hotto",
-          "n": "Deon Hotto",
-          "club": "ORL",
-          "role": "Defender",
-          "img": "assets/sports/players/orlando-pirates/deon-hotto.jpg",
-          "reports": 2
-        },
-        {
-          "k": "ndaba",
-          "n": "Nkosikhona Ndaba",
-          "club": "ORL",
-          "role": "Player",
-          "img": "assets/sports/players/orlando-pirates/nkosikhona-ndaba.jpg",
-          "reports": 1
-        },
-        {
-          "k": "pedersen",
-          "n": "Sebastian Pedersen",
-          "club": "ORL",
-          "role": "Forward",
-          "img": "assets/sports/players/orlando-pirates/sebastian-pedersen.jpg",
-          "reports": 1
-        },
-        {
-          "k": "rapoo",
-          "n": "Neo Rapoo",
-          "club": "ORL",
-          "role": "Defender",
-          "img": "assets/sports/players/orlando-pirates/neo-rapoo.jpg",
-          "reports": 1
-        },
-        {
-          "k": "sibisi",
-          "n": "Nkosinathi Sibisi",
-          "club": "ORL",
-          "role": "Captain",
-          "img": "assets/sports/players/orlando-pirates/nkosinathi-sibisi.jpg",
-          "reports": 1
-        }
-      ],
-      "voices": [
-        {
-          "n": "Samuel Nkosi",
-          "o": "Goal.com",
-          "reports": 1
-        },
-        {
-          "n": "Sazi Hadebe",
-          "o": "TimesLIVE",
-          "reports": 1
-        },
-        {
-          "n": "Thabiso Malesele",
-          "o": "SABC News",
-          "reports": 1
-        },
-        {
-          "n": "Khaya Ndubane",
-          "o": "The Citizen",
-          "reports": 1
-        }
-      ]
-    },
-    {
-      "id": "sf-pirates-second-leg-preview",
-      "round": "Semi-finals",
-      "h": "Pirates aim to defend lead for a fifth straight final",
-      "dek": "Pirates prepared to protect their first-leg lead over Sekhukhune in a sold-out return leg.",
+      "h": "Sekhukhune eye comeback against Pirates",
+      "dek": "Before the second leg, Sekhukhune vowed to overturn their deficit while Pirates targeted a fifth straight MTN8 final.",
       "brief": [
         "Pirates targeted a fifth straight MTN8 final (IOL)",
-        "Pirates were wary of the Sekhukhune threat (Vodacom Soccer)",
-        "Tickets for the semi-final sold out (Orlando Pirates FC)"
+        "Ouaddou warned against complacency (Pretoria News)",
+        "Sekhukhune's assistant coach vowed to turn it around (Goal.com)"
       ],
       "reports": [
         {
-          "h": "Tickets to MTN8 Semifinal Sold Out",
-          "src": "Orlando Pirates FC",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lem9RMVluUi1feHkwRGRyLTNDQzMtNU93aW0xOUdESkZhUThRVUJGUWFybXhaQTVVQmdacmhId1FyS2FZZkZ1QmZsQ3B5WE9DdmVKbjRMeTlYcWxwTHNjTnlRQTZDenRpMHZwZUpHcXhSRmo1TTAtZThuSER2UQ?oc=5",
+          "h": "Majoro warns Orlando Pirates ahead of Sekhukhune MTN8 clash",
+          "src": "The Citizen",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckVtLVlZOEpVc0ZlWXNMdUFNMWpOLU5BLTVhVGlnLWhKT3ZCejhJd2twSU1MVko2NHZ3M1FBeTBRY3RwZDRqQzRvVWpXQTdmOTg4QlltcjJKLUtsRUE1STFGc0VuSlFPdnFSWURVU1I2MDNjWEJmVEw0NnAxamZ5ZGtQVGRQdy05U0FkMlpHb3F6RkZVTDg1WUZETXJUaFVPOGRMNC00cWY4dUJKSzluYlJ3?oc=5",
           "d": "2026-08-29T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
-
+            "ORL",
+            "SEK"
           ],
           "who": [
 
+          ],
+          "result": false
+        },
+        {
+          "h": "Sekhukhune United eye redemption against Orlando Pirates in MTN8 decider",
+          "src": "Vodacom Soccer",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQelZNNU9UWVhGMWxKcXJXb2s5WkIya1o2SDVyWU1VQThGS25KbzlGNVJ6OUE1U01VdENWZTJoRTFGSkFEb3J1V21FS2w4TFhpdDNkaWl4THZFN2NsOERQUUJ0WjB5WnpwZFRkbXlQSHl0bzBqUnp1RVJyQ0JBLWlhRGhnQUJUYnUzSnlyOGZPckk2RzdCbDAzQUVIS1BRT2s2WmRIanAwSQ?oc=5",
+          "d": "2026-08-29T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "MTN8: Sekhukhune United remain confident despite back-to-back Orlando pirates defeats",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONEUzajJ5M2NOSXhzWlUtb09HSjBVWURSR3BmRUFYUEpZb0N5MVNYSVUybGFCUDZ0RHdjQVpDNG1uR0UzXzZpWFV0WDJLTEotbHR2TjdKb1VNLVowcUZQMWxLMlNIbnJ6NkVwamYydlJYR3duc3ZtQ0NJNVJjQTJkLWlCZTdad1I3SkFIcGRJZVAtbU5hTG1fN1lVeUQ5UXE4X2loMkJHbTJUVEZZM28ySkR5TUVxOFIybGxubWNTZ211VHRFNGlDN29LVQ?oc=5",
+          "d": "2026-08-28T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "Orlando Pirates' Abdeslam Ouaddou warns against complacency ahead of Sekhukhune semi-final",
+          "src": "Pretoria News",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQclZXdm9XVlVEUHlTUVJHTUZDUU9US09VbXNyNjZ6cU9kLWxYUEh6LWx6QVAxaGQ3WE9pXzE2RFdMRTcyZGFMX0xTUzJHZzZwbldCM3I5WmFXdmZUZUNuTzRKWGVnbDRNV01lbFl3eHJ5MXRFdGt3cE5SS3lOb3otQWR4RmpzRG1hVVZqMGpKbmNPMWFqaklKYkVUOEFpUWZwZDZkOWNtQjlxT3RFbFdjbXE5WkFub2lMZV9ETmp4TWNJVE1ZUG1PZUNDaEl2cFlZaWVxZ21TZmo2UEFyaldNd25hakd4ZXhwLU13?oc=5",
+          "d": "2026-08-28T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+            "ouaddou"
           ],
           "result": false
         },
@@ -3997,6 +4125,21 @@
           "h": "Orlando Pirates wary of Sekhukhune threat ahead of MTN8 semi-final decider",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDI0VUN1aTRzSHBtMWVIV1FFcVI4LW15NVlicm9DeGhIX2JNNWI1Y0pqaGk3UkZ0OHNnN3lZSEZ0c2c3NkxObU93bE5LQVN2dDlINGJUdm9ib0p6MDR3Z3RCb2ZOSVAzbTlhdnNWZVJoalhhX3NwVkYyUlF0MVA0dmRBN0xoX2pWVkhSODVpUi1rd2RoaWltQWRSRXRpNll5cjJscUMtWGFzRnll?oc=5",
+          "d": "2026-08-28T07:00:00Z",
+          "scope": "South Africa",
+          "clubs": [
+            "ORL",
+            "SEK"
+          ],
+          "who": [
+
+          ],
+          "result": false
+        },
+        {
+          "h": "Key match-ups as Orlando Pirates target fifth straight MTN8 final against Sekhukhune",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUHhZWnA3YWtCZHFicm9iUWpIOU5KRkhneTZfNjA2YS1KN2lTaUxac01reng3MU5rTnNTdG5DSWJpcklYR0s1ejQ5WHNHbUJkeklEQ010dFRMT2U2U0FMVW5VNkFiczlXOHJDVWNyaE1ZQWRDZk1hNDVHSXozM2QwbFB4QkFENUhUMGdmbUwycGJNTW9mT0FvTFhyenJIUW5VQWlQS2NaV21vMmxmdURvNlhRNWFUeXNVRnY0U1Q5YlZZTjdMX056ek9MWQ?oc=5",
           "d": "2026-08-28T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
@@ -4023,82 +4166,6 @@
           "result": false
         },
         {
-          "h": "Key match-ups as Orlando Pirates target fifth straight MTN8 final against Sekhukhune",
-          "src": "IOL",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUHhZWnA3YWtCZHFicm9iUWpIOU5KRkhneTZfNjA2YS1KN2lTaUxac01reng3MU5rTnNTdG5DSWJpcklYR0s1ejQ5WHNHbUJkeklEQ010dFRMT2U2U0FMVW5VNkFiczlXOHJDVWNyaE1ZQWRDZk1hNDVHSXozM2QwbFB4QkFENUhUMGdmbUwycGJNTW9mT0FvTFhyenJIUW5VQWlQS2NaV21vMmxmdURvNlhRNWFUeXNVRnY0U1Q5YlZZTjdMX056ek9MWQ?oc=5",
-          "d": "2026-08-28T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL",
-            "SEK"
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
-          "h": "MTN8 semi-final: Orlando Pirates expected starting XI vs Sekhukhune United",
-          "src": "The South African",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdXpUSTZ5dVBodkNlSUhIWWRoN0lSUldZNzk2d1JNMFZSd21GZm1mWThGcG1kLVhtZ0lTcVFWV0FBMnRmclNtclNvaDRzZHp6dnBvcHQ5Y01Oek0zelhEM0l0YnBQVHk3VVFTRVgzRkxKSlpkRHp4NTZHTlQ2NTUwXzM0cms0dFJXVFNJSlg3di1DYUppbi1SS1M3RGJ1WXMtZWJRYXRkTEQtRlVUeE5EaktFNjN4Z1dxRHMxUDVwVEd3Uk9tTWswWXFGbm9zeUdTbmc?oc=5",
-          "d": "2026-08-28T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL",
-            "SEK"
-          ],
-          "who": [
-
-          ],
-          "result": false
-        }
-      ],
-      "written_by": "claude",
-      "outlets": [
-        "Orlando Pirates FC",
-        "Vodacom Soccer",
-        "IOL",
-        "The South African"
-      ],
-      "date": "2026-08-29T07:00:00Z",
-      "first": "2026-08-28T07:00:00Z",
-      "clubs": [
-        "ORL",
-        "SEK"
-      ],
-      "people": [
-
-      ],
-      "voices": [
-
-      ]
-    },
-    {
-      "id": "sf-sekhukhune-vow",
-      "round": "Semi-finals",
-      "h": "Sekhukhune vow to turn the tie around",
-      "dek": "Sekhukhune said they remained confident of overturning the first-leg deficit against Pirates.",
-      "brief": [
-        "The assistant coach vowed to turn it around (Goal.com)",
-        "Sekhukhune remained confident despite back-to-back defeats to Pirates (IOL)"
-      ],
-      "reports": [
-        {
-          "h": "MTN8: Sekhukhune United remain confident despite back-to-back Orlando pirates defeats",
-          "src": "IOL",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONEUzajJ5M2NOSXhzWlUtb09HSjBVWURSR3BmRUFYUEpZb0N5MVNYSVUybGFCUDZ0RHdjQVpDNG1uR0UzXzZpWFV0WDJLTEotbHR2TjdKb1VNLVowcUZQMWxLMlNIbnJ6NkVwamYydlJYR3duc3ZtQ0NJNVJjQTJkLWlCZTdad1I3SkFIcGRJZVAtbU5hTG1fN1lVeUQ5UXE4X2loMkJHbTJUVEZZM28ySkR5TUVxOFIybGxubWNTZ211VHRFNGlDN29LVQ?oc=5",
-          "d": "2026-08-28T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "ORL",
-            "SEK"
-          ],
-          "who": [
-
-          ],
-          "result": false
-        },
-        {
           "h": "Sekhukhune United assistant coach vows to turn it around against Orlando Pirates in MTN8 semi-final return leg - ‘We’re professionals we have to do this’",
           "src": "Goal.com",
           "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNOEpDSFFwM1Q5TmJZZy1kU1pERjlVWmN0QVRuczVycXdDUzFOaWNSUUlzMGxXTkFpM041dTdkMGNtRzBJLWtEQ0N0Q3J0SVRGMElwVW1LM0VQVHVPNkxvUW9NaGRDRFlWcGIxSE9ROEpqUlQxYXc1dmtVSU9wbUUyM0dyTGdIdTBZdG9ENllHZldYVlNEREJnNmxHRzJtdFVWR0JKOVZIUlYzc2p0TWpIR25HMnhkdTJuSFFUbFFhVnZZTlk2eEhhenM0WXdWU2c5TTRFM2xxd3dhbDFNYUtiZkNyMTEwM1BPbE9VdjRST1ZBNkk0T0pyejRtZDg4R3B0cEh4NlQ3T3JpMFVQcDYzdTVmUTl3TXhMdm9kaXRXTXF3OXNDbFZYMg?oc=5",
@@ -4116,30 +4183,40 @@
       ],
       "written_by": "claude",
       "outlets": [
+        "The Citizen",
+        "Vodacom Soccer",
         "IOL",
+        "Pretoria News",
+        "Orlando Pirates FC",
         "Goal.com"
       ],
-      "date": "2026-08-28T07:00:00Z",
+      "date": "2026-08-29T07:00:00Z",
       "first": "2026-08-27T07:00:00Z",
       "clubs": [
         "ORL",
         "SEK"
       ],
       "people": [
-
+        {
+          "k": "ouaddou",
+          "n": "Abdeslam Ouaddou",
+          "club": "ORL",
+          "role": "Coach",
+          "reports": 1
+        }
       ],
       "voices": [
 
       ]
     },
     {
-      "id": "sf-kaze-suspension",
+      "id": "kaze-suspension",
       "round": "Semi-finals",
-      "h": "Kaze suspension called a blessing in disguise",
-      "dek": "Sekhukhune coach Cedric Kaze's suspension for the return leg against Pirates was described as a blessing in disguise.",
+      "h": "Kaze ban called a blessing in disguise",
+      "dek": "Sekhukhune coach Cedric Kaze was suspended for the second leg, which Linda Mntambo called a 'blessing in disguise'.",
       "brief": [
         "Mntambo called Sekhukhune's coaching situation a 'blessing in disguise' (Soccer Laduma)",
-        "Kaze was suspended for the semi-final, with the remark \"It might save them\" (Goal.com)"
+        "Kaze was suspended for the semi-final clash (Goal.com)"
       ],
       "reports": [
         {
@@ -4663,21 +4740,19 @@
       ]
     },
     {
-      "id": "sf-sundowns-arrows-first-leg-preview",
+      "id": "dladla-wants-more",
       "round": "Semi-finals",
-      "h": "Sundowns prepare for giant-slayers Arrows",
-      "dek": "Before the first leg, Sundowns faced questions over defence and absences against an Arrows side that knocked out Chiefs.",
+      "h": "Dladla wants Arrows to raise the bar",
+      "dek": "Arrows coach Pitso Dladla demanded more from his team in the semi-final against Sundowns.",
       "brief": [
-        "Defensive concerns loomed for Sundowns (Soccer Laduma)",
-        "Sundowns' key absences could leave the door ajar for Arrows (Goal.com)",
-        "Cardoso said Arrows gave Sundowns one of their toughest matches last year (Goal.com)",
-        "Dladla wanted Arrows to raise the bar (SABC Sport)"
+        "Dladla wanted Arrows to raise the bar for the Sundowns test (SABC Sport)",
+        "Dladla demanded more despite Arrows' advantage (IOL)"
       ],
       "reports": [
         {
-          "h": "Arrows to pierce Downs!",
-          "src": "Daily Sun",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sOEt6OU1PU0xnZU1sYkx0R0g3X1FuMWtsNmRNM1lHSmVDWnFqMGFMOTZwZ0ZLamRTVjVqUnY3anNnR0NuWHk4QmZia1VHNDB2amFOcXJZV1o2cTVLVXVlSTRRWndsSmlERFhZVzlB?oc=5",
+          "h": "Pitso Dladla demands more from Goldens Arrows despite Mamelodi Sundowns advantage",
+          "src": "IOL",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQm1fTW1SU0hsNnBHVUtvTmQ4eUNUa0JaT2NMenVUaGF0N1lQeW5lanRwVURBRi1xX1d5WkF5MHZzSFZUWklaLWx3THVVMUNhckhabVR3VGlTTG5PTXpxVGRaXzIza1lvdkVDVlRVdUtTYnA2bm5hS3VRQUR1WV84ZUhZd2hDWVM4d3daSmpQamV2dnZoaTQ4OWhqVkFhQmRnUHpUYnY2NFh6Rk9NNEU2SVFGRXhzQ1ZVRjlQVnVQY0ppcVVjdzlj?oc=5",
           "d": "2026-08-24T07:00:00Z",
           "scope": "South Africa",
           "clubs": [
@@ -4685,7 +4760,7 @@
             "ARR"
           ],
           "who": [
-
+            "dladla"
           ],
           "result": false
         },
@@ -4703,7 +4778,43 @@
             "dladla"
           ],
           "result": false
-        },
+        }
+      ],
+      "written_by": "claude",
+      "outlets": [
+        "IOL",
+        "SABC Sport"
+      ],
+      "date": "2026-08-24T07:00:00Z",
+      "first": "2026-08-23T07:00:00Z",
+      "clubs": [
+        "SUN",
+        "ARR"
+      ],
+      "people": [
+        {
+          "k": "dladla",
+          "n": "Pitso Dladla",
+          "club": "ARR",
+          "role": "Coach",
+          "reports": 2
+        }
+      ],
+      "voices": [
+
+      ]
+    },
+    {
+      "id": "sf1-sundowns-arrows-preview",
+      "round": "Semi-finals",
+      "h": "Sundowns face giant-slayers Arrows in first leg",
+      "dek": "Before the first leg, Sundowns looked to end their MTN8 drought against Golden Arrows, who had knocked out Chiefs.",
+      "brief": [
+        "Sundowns were out to end their MTN8 drought (Vodacom Soccer)",
+        "Key absences could leave the door ajar for Arrows (Goal.com)",
+        "Cardoso warned that Arrows gave Sundowns one of their toughest matches last year (Goal.com)"
+      ],
+      "reports": [
         {
           "h": "Golden Arrows worried as Sundowns return to form",
           "src": "Johannesburg Sunday World",
@@ -4765,21 +4876,6 @@
           "result": false
         },
         {
-          "h": "Kaizer Chiefs’ slayers told how to beat Sundowns in MTN8 semi-final - Afrik-Foot",
-          "src": "Afrik-Foot",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wV0N1WnZmOUE4bjRtUmtIU2RENzJFbEJGbU1IWTZ3Z2dHRUQzME1pOFZXU0VDWi0xMnd6RXB5LWNqeTdxa0NfSnBHT09lM3Z4ZzZpSE5tOE5yNk90TVBORmprUmFiRW54ZDRhdW83UGhqTjhzeEhUb0dVSGQ?oc=5",
-          "d": "2026-08-22T07:00:00Z",
-          "scope": "South Africa",
-          "clubs": [
-            "SUN",
-            "KAI"
-          ],
-          "who": [
-
-          ],
-          "result": true
-        },
-        {
           "h": "Mamelodi Sundowns out to end MTN8 drought ahead of semi-final clash against Arrows",
           "src": "Vodacom Soccer",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdHNjWUFqN2hkRUU5d1J6cHBtd0VNMnhqRVZkbnEyM0VuZklBN09pTm5aUkIzVVdiM2Vibk9JZ08wcnNubzBsbU0tc3lRY3R2MDJHbDBxQ1pQLW5faFV2VjZtT1laRWpxQksyNU5LVUpnMWRzOGFMMkZUZk14NF9uMEswR0ZSRDhHdFlpSTd1TFFlOHBodUxqc2xHZkZiRW1iRFkySV9GVVJfX2RfYzVfQl9temZWc0k?oc=5",
@@ -4812,34 +4908,23 @@
       ],
       "written_by": "claude",
       "outlets": [
-        "Daily Sun",
-        "SABC Sport",
         "Johannesburg Sunday World",
         "Goal.com",
         "IOL",
-        "Afrik-Foot",
         "Vodacom Soccer",
         "Soccer Laduma"
       ],
-      "date": "2026-08-24T07:00:00Z",
+      "date": "2026-08-23T07:00:00Z",
       "first": "2026-08-21T07:00:00Z",
       "clubs": [
         "SUN",
-        "ARR",
-        "KAI"
+        "ARR"
       ],
       "people": [
         {
           "k": "cardoso",
           "n": "Miguel Cardoso",
           "club": "SUN",
-          "role": "Coach",
-          "reports": 1
-        },
-        {
-          "k": "dladla",
-          "n": "Pitso Dladla",
-          "club": "ARR",
           "role": "Coach",
           "reports": 1
         }
@@ -4849,13 +4934,13 @@
       ]
     },
     {
-      "id": "sf-stats-preview",
+      "id": "semis-stats-preview",
       "round": "Semi-finals",
-      "h": "Records and stats ahead of the semi-finals",
-      "dek": "Outlets looked at the history and statistics behind the two semi-final ties.",
+      "h": "Stats preview the semi-final first legs",
+      "dek": "Outlets looked at history, records and statistics ahead of the MTN8 semi-final first legs.",
       "brief": [
-        "History and records set up two blockbuster battles (EWN)",
-        "Remarkable statistics surround the first legs (Flashscore.co.za)"
+        "History and records set up two blockbuster semi-finals (EWN)",
+        "Remarkable statistics surrounded the first legs (Flashscore.co.za)"
       ],
       "reports": [
         {

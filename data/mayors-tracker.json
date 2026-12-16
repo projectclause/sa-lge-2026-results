@@ -66,6 +66,34 @@
   ],
   "reports": [
     {
+      "id": "m287",
+      "d": "2026-12-15",
+      "t": "2026-12-15T11:47:38Z",
+      "scope": "South Africa",
+      "src": "Daily Maverick",
+      "logo": "dailymaverick",
+      "h": "Should SARS solve Mashaba’s municipal collection problem?",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVEJQa3NWY2t3b1JZTm50cmdqV0NJdDFXM3FlTjFPZjJuWTR6YlJzLVBiTlVxeFVORHcyVXFYYU5fSk9lTG9qV25ycE1NT0F5S19Gckd0c1FqRTdhZ0VodTlTQ0poSzRzVmZhNDJyVzZSemVyRlR4T25FRXhRcmRGZTM4MF9iaUNrM09PdUhwTUp2clBGZnhkamI4eGpaaU1qZHFmZUxoWlk3NEhjSW5oZw?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m286",
+      "d": "2026-12-15",
+      "t": "2026-12-15T12:53:48Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "Out of favour under ANC, in favour under MK Party: eThekwini mayor’s comeback hires",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObDdSalJPck5ELXZGUVp6Mm50akNSakgweGZTdjdHYXU3TTVGUlpVY2dVZkd0RVRuVXpDY2t0a0dmb3hjTmJUY2I5MkQ0WVViZTRJRmUtYzdiQ2JOa2dieW4tZXZVcnJCdlhyQm8taGg4ZUxTb0xGV3ZMLVpFWlB3bjBMWDQ5cnl3d1EzaHFNTEMtTEI4TjA1SHJnQUZNcDQyS3Z4QlhhWFhFNjlfRXhONnVUMnRxMXNXNEloVTdkUQ?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
+    {
       "id": "m285",
       "d": "2026-12-14",
       "t": "2026-12-14T06:00:00Z",
@@ -3903,6 +3931,7 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m287",
         "m285",
         "m280",
         "m279",
@@ -4164,6 +4193,7 @@
         "IOL reports the city is owed R50 billion as the council debates a new R2 billion loan"
       ],
       "r": [
+        "m286",
         "m276",
         "m271",
         "m270",

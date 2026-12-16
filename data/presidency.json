@@ -9,6 +9,62 @@
   },
   "reports": [
     {
+      "id": "p191",
+      "d": "2026-12-16",
+      "t": "2026-12-16T04:20:49Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Ramaphosa mourns poet and freedom fighter Wally Serote aged 82",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZm1vaVBLMW9MbEpiTHRqY2ZiNHRUeFNTTE02LVFrLXQxdmFsQk9icWJlMVNXQ0xsNHUzdkczRTh4WWV5R0c4NW5NZ3V5VXZzVndaRldCVDlZZkxiSk83MHZVRkRpUVhSZUk1blIwNnNCd2oxMEF1V3VRa0ZCRkdjTDQ5clltUjFBdzloelh4X0RfRjNKMXRKUHV4Y0VqQQ?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p190",
+      "d": "2026-12-16",
+      "t": "2026-12-16T11:01:14Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "‘I was a spy at 14’: Thabo Bester demands classified files from Cyril Ramaphosa",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0VHT1VnUzAzUjZGcFFoU3FFbnVQOWZKdGp0WUk0NHhpVHFKRjM2bHA5bjkwQlpiYTJmVVVndEFmbU9sNHFoUGU2TnlRaGEwSlItUEIxdlVQMTBaZWRRUW1oOW1fLUpiYVNfenZubG1HLWxpaDJpSG93LXFNWkxFYUt0Tk9ZaU5TajFlbUx4bjR5Tl9jUDM5NXJValU0emo1SUF3dFdzaldVVG14eVlmS1I5Q2poMkNURy12bA?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p189",
+      "d": "2026-12-16",
+      "t": "2026-12-16T11:02:55Z",
+      "scope": "South Africa",
+      "src": "BusinessTech",
+      "logo": "businesstech",
+      "h": "Two new laws sitting on Ramaphosa’s desk, waiting to be signed",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbHp0dHBXLVozM0R2eWVMMkkxS1ZXaWNyNl9hanM4b2ttOGhTQmsyOEk1bG9raDdyMlM0VFIyRmFLNDVvalZ5VU01TkpJLWtmVE5DNUg2T3YtVjNZVEU3aGNEMG9yZTNWME5mX0J2VE5wWjJ3UW10RG9LVGhENEpEeDdJTTdRSXdSSlc1eHQ2UWF6T2hEOVFiUGIzVnFnWldidTljc3JNeE16NmViRUd6Ng?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p188",
+      "d": "2026-12-16",
+      "t": "2026-12-16T11:31:13Z",
+      "scope": "South Africa",
+      "src": "TimesLIVE",
+      "logo": "timeslive",
+      "h": "Mashatile calls for accountability and economic justice to strengthen reconciliation",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWdWY1MzdE5ueUtUckljWE84NWVMLVFnTU9sbEFKV2JHLTVlLUxLQWFXNDVkdDJYVjRibEdwRWJXU3ZqbGlROXNnbXVfR1JNb3E2V21lTlBiRGJ0WVNPQXZYQlh0TlFWV1hYd2R2RmNvSFZpcGNKSGp6WVp2M09NRFp6bFdFNHlDcGdKZU0wcDY0Ml9UUDdFOHVTZ29qZEt0c050bDA1YW1TVE92Q2VxdllMbFZlTWNWT3RKWVQ5UVJFUlI3SF9QbA?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
       "id": "p187",
       "d": "2026-12-16",
       "t": "2026-12-16T07:38:42Z",
@@ -2485,6 +2541,19 @@
   ],
   "stories": [
     {
+      "id": "bills-awaiting-signature",
+      "cat": "Government",
+      "h": "Two new laws await Ramaphosa’s signature",
+      "dek": "Two new laws are sitting on President Cyril Ramaphosa’s desk waiting to be signed, BusinessTech reports.",
+      "brief": [
+        "Two bills passed by Parliament are awaiting President Cyril Ramaphosa’s signature, BusinessTech reports."
+      ],
+      "auto": true,
+      "r": [
+        "p189"
+      ]
+    },
+    {
       "id": "kikwete-visit",
       "cat": "International",
       "h": "Ramaphosa hosts former Tanzanian President Jakaya Kikwete",
@@ -2501,13 +2570,15 @@
       "id": "bester-court-bid",
       "cat": "Presidency",
       "h": "Bester implicates Ramaphosa and Ntshavheni in a new court bid, claiming he has been a state agent since 14",
-      "dek": "Convicted rapist and murderer Thabo Bester claims in his latest court bid that he has been a ‘state agent’ since the age of 14, and implicates President Cyril Ramaphosa and ministers including Khumbudzo Ntshavheni, eNCA reports.",
+      "dek": "Convicted rapist and murderer Thabo Bester claims in his latest court bid that he has been a ‘state agent’ since the age of 14, and implicates President Cyril Ramaphosa and ministers including Khumbudzo Ntshavheni, eNCA reports. IOL reports he is demanding classified files from Ramaphosa.",
       "brief": [
-        "Bester claims he has been a ‘state agent’ since he was 14, eNCA reports.",
-        "His court papers implicate President Cyril Ramaphosa, Ronald Lamola’s successor at Correctional Services Pieter Groenewald, Angie Motshekga and Minister in the Presidency Khumbudzo Ntshavheni, according to eNCA."
+        "Bester claims he has been a ‘state agent’ since the age of 14, eNCA reports.",
+        "His court bid implicates President Cyril Ramaphosa and ministers including Khumbudzo Ntshavheni, eNCA reports.",
+        "IOL reports Bester is demanding classified files from Ramaphosa."
       ],
       "auto": true,
       "r": [
+        "p190",
         "p182"
       ]
     },
@@ -2515,14 +2586,14 @@
       "id": "serote-tributes",
       "cat": "Heritage",
       "h": "Ramaphosa pays tribute to poet laureate Wally Serote, who has died at 82",
-      "dek": "President Cyril Ramaphosa has paid tribute to poet, freedom fighter and former MP Dr Mongane Wally Serote, who has died at 82, Central News South Africa and Sunday World report, and The Presidency says he has sent condolences to Serote’s family.",
+      "dek": "President Cyril Ramaphosa has paid tribute to poet, freedom fighter and former MP Dr Mongane Wally Serote, who has died at 82, Central News South Africa, Sunday World and SABC News report, and The Presidency says he has sent condolences to Serote’s family.",
       "brief": [
-        "Serote, a poet, freedom fighter and former MP, has died at 82, Central News South Africa reports.",
-        "The Presidency says Ramaphosa has expressed condolences to the Serote family.",
-        "Sunday World reports Ramaphosa led Reconciliation Day tributes to the late poet laureate."
+        "Poet, freedom fighter and former MP Dr Mongane Wally Serote has died at 82, Central News South Africa, Sunday World and SABC News report.",
+        "Ramaphosa has paid tribute to Serote and sent condolences to his family, The Presidency says."
       ],
       "auto": true,
       "r": [
+        "p191",
         "p187",
         "p186",
         "p180"
@@ -2532,13 +2603,14 @@
       "id": "mashatile-reconciliation-day",
       "cat": "Deputy President",
       "h": "Mashatile leads the national Reconciliation Day commemoration in Robert Sobukwe Town",
-      "dek": "Deputy President Paul Mashatile has led the 2026 national Reconciliation Day commemoration at Robert Sobukwe Town in the Eastern Cape, EWN and Central News South Africa report.",
+      "dek": "Deputy President Paul Mashatile has led the 2026 national Reconciliation Day commemoration at Robert Sobukwe Town in the Eastern Cape, EWN and Central News South Africa report. TimesLIVE reports he called for accountability and economic justice to strengthen reconciliation.",
       "brief": [
-        "Mashatile led the national commemoration at Robert Sobukwe Town in the Eastern Cape, EWN and Central News South Africa report.",
-        "eNCA had reported he would deliver the keynote address, and Central News South Africa that he would speak on national unity and social cohesion."
+        "Mashatile led the national Reconciliation Day commemoration at Robert Sobukwe Town in the Eastern Cape, EWN and Central News South Africa report.",
+        "He called for accountability and economic justice to strengthen reconciliation, TimesLIVE reports."
       ],
       "auto": true,
       "r": [
+        "p188",
         "p185",
         "p184",
         "p181",
