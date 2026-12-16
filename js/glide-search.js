@@ -108,7 +108,7 @@
 
   const bar = document.createElement("div");
   bar.className = "gb";
-  bar.innerHTML = `<nav class="gb-gl gb-glass" aria-label="Preamble sections"><span class="gb-th" aria-hidden="true"></span>${SECTIONS.map((s) => `<a href="${s.url}" data-k="${s.k}"${s.k === ACTIVE ? ' aria-current="page"' : ""}>${s.name}${s.k === "biz" ? '<i class="gb-beta" aria-label="(beta)">Beta</i>' : ""}</a>`).join("")}</nav>
+  bar.innerHTML = `<nav class="gb-gl gb-glass" aria-label="Preamble sections"><span class="gb-th" aria-hidden="true"></span>${SECTIONS.map((s) => `<a href="${s.url}" data-k="${s.k}"${s.k === ACTIVE ? ' aria-current="page"' : ""}>${s.name}${s.k === "biz" || s.k === "sport" ? '<i class="gb-beta" aria-label="(beta)">Beta</i>' : ""}</a>`).join("")}</nav>
     <div class="gb-s gb-glass" role="search"><span class="gb-orb" aria-hidden="true"><i></i><i></i><i></i></span>${SV}<input class="gb-in" type="search" placeholder="Search news, business, sports" aria-label="Search news, business and sports" tabindex="-1" autocomplete="off"><button type="button" class="gb-x" aria-label="Close search">×</button></div>`;
   const res = document.createElement("div");
   res.className = "gb-r gb-glass";
