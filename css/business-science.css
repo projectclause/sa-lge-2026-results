@@ -661,3 +661,7 @@ body.bs-docked .bs-castsheet > div { padding-bottom: 120px; }
 @media (max-width: 700px) { .bs-castsheet .bs-ctabs { padding-right: 6px; } .bs-soonaud-in i { display: none; } .bs-soonaud { margin-left: auto; margin-right: 4px; } }
 
 /* ---- phones: the "Email us to get started" sheet (same design as the News Tracker's) ---- */
+
+/* Transcript tools (copy, download, auto-scroll, Q&A, find) are blurred and switched off for now; the transcript itself stays readable */
+.bs-txbar.bs-txsoon { pointer-events: none; user-select: none; -webkit-user-select: none; }
+.bs-txbar.bs-txsoon > * { filter: blur(4px); opacity: .75; }
