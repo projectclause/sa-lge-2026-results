@@ -730,3 +730,8 @@ body.bs-docked .bs-castsheet > div { padding-bottom: 120px; }
 .bs-fp-tx { margin-top: 14px; height: 40px; border-radius: 999px; background: #3a3f47 !important; padding: 0 16px !important; font-weight: 600 !important; display: inline-flex; align-items: center; gap: 8px; }
 .bs-fp-tx b { font-size: 17px; }
 @media (prefers-reduced-motion: reduce) { .bs-fp, .bs-fp.open { transition: none; } }
+@media (max-width: 760px) {
+  /* the mini player always sits above the News / Business / Sports bar, also over an open transcript */
+  .bs-dock, body:has(.bs-castsheet:not([hidden])) .bs-dock { bottom: calc(84px + env(safe-area-inset-bottom)) !important; z-index: 96 !important; width: min(380px, calc(100vw - 28px)) !important; }
+  body.bs-docked .bs-castsheet > div { padding-bottom: 180px !important; }
+}
