@@ -307,8 +307,19 @@
     .sp-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
 
     /* mobile chrome (hidden on desktop) */
-    .sp-mhead, .sp-tabbar, .sp-mnext { display: none; }
+    .sp-mhead, .sp-tabbar, .sp-mnext, .sp-circs { display: none; }
+    .sp-toast { position: fixed; left: 50%; top: 18px; transform: translate(-50%, -20px); max-width: min(360px, calc(100vw - 32px)); background: #121212; color: #fff; padding: 12px 16px; border-radius: 10px; font: 500 14.5px/1.35 var(--font); z-index: 100; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; }
+    .sp-toast.on { opacity: 1; transform: translate(-50%, 0); }
     @media (max-width: 760px) {
+      /* phone: shortcut circles like a sports app home: Edit, MTN 8, Pirates, Chiefs, then the other clubs in random order. About 7 fit across. */
+      .sp-circs { display: flex; gap: calc((100vw - 16px) / 7.25 * .27); overflow-x: auto; scrollbar-width: none; padding: 14px 16px 14px; background: #fff; border-bottom: 1px solid var(--sp-line); }
+      .sp-circs::-webkit-scrollbar { display: none; }
+      .sp-circs a, .sp-circs button { flex: none; display: grid; justify-items: center; gap: 7px; width: calc((100vw - 16px) / 7.25 * .73); color: var(--sp-ink); text-decoration: none; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; }
+      .sp-circs .ci { width: 100%; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; overflow: hidden; background: #efefef; }
+      .sp-circs .ci img { width: 72%; height: 72%; object-fit: contain; }
+      .sp-circs .ci .bdg { width: 66%; height: 66%; box-shadow: none; }
+      .sp-circs .ci svg { width: 52%; height: 52%; }
+      .sp-circs b { font: 500 12.5px/1 var(--font); letter-spacing: .02em; white-space: nowrap; }
       .sp-top, .sp-sub, .sp-strip-w, .sp-thead, .sp-lhead { display: none; }
       .sp-main { padding: 0 0 160px; }
       .sp-mhead { display: block; background: var(--mh, #262626); color: #fff; position: sticky; top: 0; z-index: 20; }
@@ -1196,6 +1207,18 @@
     POL: { est: "2012", hq: "Polokwane" },
     SEK: { est: "2019", hq: "Burgersfort, Limpopo" },
   };
+  const EDIT_ICO = `<svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round"><path d="M3 7h11M3 17h5"/><circle cx="17.5" cy="7" r="3"/><circle cx="11.5" cy="17" r="3"/><path d="M15 17h6"/></svg>`;
+  const circsH = () => { const rest = TEAMS.map((t) => t.id).filter((id) => id !== "ORL" && id !== "KAI"); for (let i = rest.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [rest[i], rest[j]] = [rest[j], rest[i]]; }
+    return `<nav class="sp-circs" aria-label="Your shortcuts"><button type="button" data-edit-circs><span class="ci">${EDIT_ICO}</span><b>Edit</b></button><a href="samples/sports.html#/" aria-current="page"><span class="ci"><img src="assets/sports/mtn8.png" alt=""></span><b>MTN 8</b></a>${["ORL", "KAI", ...rest].map((id) => `<a href="samples/sports.html#/team/${id}"><span class="ci" style="background:${T[id].c1}">${bdg(id, "b40")}</span><b>${id}</b></a>`).join("")}</nav>`; };
+  // Edit: choosing your own circles is for Preamble subscribers (free), using the site's sign-up box
+  document.addEventListener("click", async (e) => { const b = e.target.closest && e.target.closest("[data-edit-circs]"); if (!b) return;
+    const me = window.PRE ? PRE.me() : {};
+    if (me.email) { let t = document.querySelector(".sp-toast"); if (!t) { t = document.createElement("div"); t.className = "sp-toast"; t.setAttribute("role", "status"); document.body.appendChild(t); } t.textContent = "You’re subscribed. Picking your own clubs for this row is coming soon."; t.classList.add("on"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("on"), 3200); return; }
+    if (!window.PRE) return;
+    const v = await PRE.ask({ title: "Subscribe to pick your clubs", note: "Choose which clubs and competitions sit in this row. It’s for Preamble subscribers, and it’s free.", fields: [{ name: "email", label: "Email address", type: "email", auto: "email" }], button: "Subscribe" });
+    if (!v) return;
+    PRE.send({ email: v.email, page: location.pathname + "#edit-circles" }).catch(() => {}); PRE.remember({ email: v.email }); try { localStorage.setItem("pre-signed", "1"); } catch (err) {}
+  });
   const teamsV = () => `<h1 class="sp-h1">MTN 8 clubs</h1><table class="sp-clist"><thead><tr><th>Club</th><th>Est.</th><th>Home</th></tr></thead><tbody>${TEAMS.slice().sort((a, b) => a.n.localeCompare(b.n)).map((t) => { const i = CLUB_INFO[t.id] || {}; return `<tr><td><a href="samples/sports.html#/team/${t.id}">${bdg(t.id, "b36")}<span>${esc(t.n)}${i.note ? `<small>${esc(i.note)}</small>` : ""}</span></a></td><td>${esc(i.est || "–")}</td><td>${esc(i.hq || "–")}</td></tr>`; }).join("")}</tbody></table>
     <p class="sqr-src sqr-foot">Year founded and home base from each club’s Wikipedia page and its own website. Sekhukhune play home games at Peter Mokaba Stadium in Polokwane.</p>`;
 
@@ -1347,7 +1370,7 @@
       else if (page === "bracket") { html = `<h1 class="sp-h1">MTN 8 bracket</h1>${bracketH(null)}${recordH(null)}`; cur = "bracket"; }
       else if (page === "fixtures") { html = fixturesV(a); cur = "fixtures"; }
       else if (page === "teams") { html = teamsV(); cur = "teams"; }
-      else { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
+      else { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div>${circsH()}<div class="sp-mnext sp-mstrip" id="mstrip" aria-label="MTN 8 scores">${STRIP}</div>${newsH()}`; cur = "home"; }
       if (page !== "match" && page !== "player") mh = lgHead(cur === "home" ? "" : cur); dn = top(cur);
     }
     view.innerHTML = html; mhead.innerHTML = mh; document.getElementById("dnav").innerHTML = dn;
@@ -1368,6 +1391,7 @@
 })();
 </script>
   <script src="js/beta-data.js?v=20261215cc"></script>
+  <script src="js/signup.js?v=20261212rs"></script>
   <script src="js/glide-search.js?v=20261216spo" data-section="sport"></script>
 </body>
 </html>
