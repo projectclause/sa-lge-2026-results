@@ -345,6 +345,7 @@
     "March and March pushed back when government opened asylum applications in October, the Berea Mail reports"
    ],
    "r": [
+    "m14",
     "m1",
     "m2"
    ]
@@ -469,6 +470,18 @@
   }
  ],
  "reports": [
+  {
+   "id": "m14",
+   "d": "2026-12-15",
+   "t": "2026-12-15T08:00:00Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "WATCH: 52 foreign nationals arrested during eThekwini building operation",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFlqd2hoOXk0c1AtQnpqWTB2a0dfalVMQ3VmdjdLSDBXSllMY0pfNV9SU256MFpvOHpYM2JCd0ZhQVl5NV9vLVZONHQ3cGlkRVo1ZEZlYXIwZldmNmtySXQ4OVFEdFJDbkMwYjV1elNTUU1zTUFmZnI2UjFmRllyQ08zc1VmSlFiRmw4VzN0Q3pQVUVlVUpUOFlUQklBc1Zwci1rM1FOdkNVcjA1ZDdsZ3dMaUNxazdzQmFvbUl4MA?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "m13",
    "d": "2026-12-14",
@@ -771,5 +784,5 @@
    "who": []
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-16"
 }

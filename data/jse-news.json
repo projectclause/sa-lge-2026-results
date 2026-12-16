@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:58:07+02:00",
+  "updated": "2026-12-16T22:10:51+02:00",
   "companies": {
     "ABG": [
       {
@@ -32,9 +32,9 @@
       },
       {
         "h": "National Bank of Commerce agrees to buy Absa Bank Tanzania operations",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcVpsejBpaS1nWXEzR1hCZjUxWkloaERCanhGcnAzV3huckxORVJIME1UZHpTX0ozQzlkOTNhY2M4TlY0Zm12RUc1dGotNHZHemg1X0FkNU8xVUZ5a2VnSU5uZndMdWl1YlFHSGZKSE9yX015SWJzUkRHUGZIZ2poUzJlVzN4QQ?oc=5",
-        "src": "Yahoo Finance",
-        "t": "2026-12-14T13:54:35+02:00",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVc0a0ctaEN5Skd5bk1kR3NjajJVdk8zd3l3eXVMdmdCT2pyWW5sdXNJaU82ejdhbGlTRFE1M0kzSmFzQXp6bG9OQ1pPSW0zdmYxY2dud2NVLXkxczdPam9MLUVjeVNnczlwamZXV0tucG9IV0VSTUJmOWxwVUtPa3dzX1lmUlJyMWE5UWYtczZ5b05pbV9zR0dWN3FiVUU?oc=5",
+        "src": "Retail Banker International",
+        "t": "2026-12-14T14:02:34+02:00",
         "k": "Deal"
       }
     ],
@@ -44,13 +44,6 @@
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZU13Wjh4bmFXTUYzRHVXQXR2RWVFV3FDSllMUS1FbHdPWndLeWJCWmpYM3VtTnJQSGpLN0szWGI1Ny1rX3pQMHZydVh0eHpVZkZBbUxobE8zT1lIVXRvLS1FOUlZdXMtLXNUejRiR051eWpNUHBwV1g2LWRZanFIOU1ubm0?oc=5",
         "src": "MiningMX",
         "t": "2026-12-16T17:31:37+02:00",
-        "k": "News"
-      },
-      {
-        "h": "Anglo American PLC (NGL0.SG) analyst ratings, estimates and forecasts",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWS2Nzcm5qWFdLa3dYM3o5N3NLQTkyOFZ0dGFvY1JELUV0WTAyNXRzaTNCLTZMOVAtaWthODFwWkpacWFzRVh0OE1oeEZJamEzVGdrUXdvYnNQOEI5TERjN0xn?oc=5",
-        "src": "Yahoo Finance UK",
-        "t": "2026-12-16T07:54:30+02:00",
         "k": "News"
       },
       {
@@ -72,6 +65,13 @@
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPak1IZHlzX0RVOWJHdF9nVjJ2VEJXaklpa2RtVFZJcUVsMkZwdVoxV1dnMktyZk1ST3ljY2MtYWZGdjlLYTN5YmZIM3p5dWJMZlhDU3ZhNHJseEhPQ2hsdVBqaUJtM3lPaEhySjk4X1NGNkpoRWx5ODE0SUI2WF9KYzhyNDZLU2tTNHBvSldzS3oySURBVmRRMzBXa3lDVGNoOXREeGd6Ni1vbVU1V2NHU2d6ME9qaXZQU2RnUGZTVmFCUy1LMllCVHVsREE1Mmp1RDVGNWlrcnhPUQ?oc=5",
         "src": "Nature World News",
         "t": "2026-12-15T03:06:18+02:00",
+        "k": "News"
+      },
+      {
+        "h": "Anglo American slides Monday, underperforms market",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa1d0djNVMEd3NlBIOVJNb2RyZ0xjZHJmR0lxNnczWkN2X1FudDhhV1lzdy1LMkh1S1FYMFdDXzBLZ2VQRFRGWGFfdmtLS2xGYmRJUy1BQjdlcnpQZWV1OWFsSDR3aEpQTklMbnktdWFwUk5LSkZLdFhhTS1fVmFFUWRmbWh5eVdjTWVfbHJoSTNGRWFLYmZvYUZKeDdyeVlsWHhwZ3ZJYWV4RlB5VXFGbndtZFhtTlFsOC1LMWdoTy1qWGJhZkE?oc=5",
+        "src": "MarketWatch",
+        "t": "2026-12-14T19:05:00+02:00",
         "k": "News"
       }
     ],
@@ -302,7 +302,7 @@
         "h": "Financial Inclusion: NALA and Capitec Rewire Remittances",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb2RnVWRTcVB6SHJRZGN2LW9CLUFhNFNqMGNCbG9objRxQ2tCUGc3cl9OMWs3a1ZMMm9xb2d4Y2QtbDdrNWxCYTJRVHhFbEwzREMxYS1vMHE3a3lXUlB0MjUzMVhHb3BGTFM2SXhkMG5rVW12TGRWbEFkOEhQeXk1VFQtNFZEbVkwVjJONjMxb2g3dm1mR1o2UjAxM0ExWl9LRnVkLVBjNkc2M3plTDY4?oc=5",
         "src": "FinanceX Magazine",
-        "t": "2026-12-16T15:00:35+02:00",
+        "t": "2026-12-16T16:03:35+02:00",
         "k": "News"
       },
       {
@@ -401,10 +401,10 @@
         "k": "News"
       },
       {
-        "h": "MIGA guarantee to free FirstRand capital for Ghana SME loans",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Dc0lXTko4YTNJZG5PVGp1UHNRaW1sem9RNkZES1JjdGtfcHFKYmFiSHplTEY4Q1VkNDlzcHNPUTBycE5KVGRVbXlmRDM2UkxPSUlFYk0xR01TQzc1X0hLaERBcVRma2l2ejE5d3o1NVVJbmJFOTVpMTlyV2tKanM?oc=5",
-        "src": "NewsGhana",
-        "t": "2026-12-09T16:45:00+02:00",
+        "h": "FirstRand Namibia Foundation donates N$1 million to subsidize 7,000 pairs of school shoes.",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXEwdi0xUzdlSTA2Qlh5b1FuQk9fS3dpSU1Hb19MLVVtUFczc0tQRjFMTE9tTWh0Y0ZWTThYT3NQRFRJVXpuSkhBRW9uM2FaMmVsY0hlbjJYc0FNSWVwOXh6dGRBSHRDTkFYNF9LeEg1ekZGM0ZfVlBrZ2xiS0dpMzBJbjlxNGVLa2FOU0RvOVJhbllzc202Szd6Rm5ZT1JtUmlQSjZJbFlZVUVqYXMtZkFFTQ?oc=5",
+        "src": "Namibia Economist",
+        "t": "2026-12-09T10:49:52+02:00",
         "k": "News"
       }
     ],
@@ -417,13 +417,6 @@
         "k": "News"
       },
       {
-        "h": "Gold Fields lease uncertainty could undermine mining investment confidence – Chamber of Mines",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSlhHeWpMdHlVazJPMWg2Y2ZvMDRhQ1I3OE5aZEZQeklGa1RLcjJpbFhhdUg2VXJkVlJGdDNwZm5WZ0djcENkYUl6OTNBelI5NExYZUdmbkw4TzRJWmpoNUx0eXV4MmhEZDlkbnBOZS1WM1U0VFhCTzFFTEZPQS1rMTdOUmlpUlhnUTJRLVpsMFpLQUZVN0haMWtPcjZaMmlPaEp1ME4yd3h2a242a2VCS1doRDc4WjZINzBXYlVHbEVELXhha1dqVA?oc=5",
-        "src": "CitiNewsroom.com",
-        "t": "2026-12-16T10:42:06+02:00",
-        "k": "News"
-      },
-      {
         "h": "Weekly Recap: Northern Star bid withdrawn and Gold Fields target cut",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaW5ucVkxYWJOVFNMbHZTQzZhZ2tFYm5TUFNXLUxWWk1vUk5BY2pHYjNvTF90ZGxtUkxpa3RwQ0hMa1ExRTFQQkw2SVF4aDAtLTRYNUI4X2drU2Y0UklSZ3MtQ3FfczVIMTRvWndQSnZPYnM5OGZBWG1abzBZeWEzWFhOU3ZCN0lKc0ExYXVrTzFadFV4Rk8wZjJMeUNQQTItazBILWdxUEJ4M2doYThwS1ZkQkNLRlJ5dkQzVTRQVzVudnczODJDcA?oc=5",
         "src": "TradingView",
@@ -431,11 +424,11 @@
         "k": "Deal"
       },
       {
-        "h": "Why Has Northern Star Resources (ASX:NST) Turned Down Gold Fields Again?",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHRtamVBclYwMHpUdXhwM1lJM3NtemlZMDhscUlNbDdQNVY4NTQ0MVhST21fQURJMHlyakVWbHVyYjQxR2J0aEhrQWNreTBVbUt2SzdmZm0wajlqSjI2RDBoZ2F4YmI2aWVINlFGOU03OHZiUUlxX2dRRVlwZFRtUmN6bHA0cmRRZ2FYcDYyZFdqTUo3anZhWmlEZnVabURpUTNLeHU1SmJNQlBnQ1pvUmE0VQ?oc=5",
-        "src": "Kalkine",
-        "t": "2026-12-11T04:54:00+02:00",
-        "k": "News"
+        "h": "Citi Maintains Gold Fields(GFI.US) With Buy Rating",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZWlXNzd5ZTlaLWlfWFYwVjlVQjVZQ3QzbjREU0dIM1N0eVVGUFdhYU1HSTk1UGZTclhSVUVSRUQzS0VxdThPOTY0Y1ViQUZUaENxWi1xeVIyam9OM3dxcm9obzY3QXAtWHJGVWdPRmpRUjBiWHJfdy1rbkF0RHZ5RzM4WDhQNzZPei1ialVCaGRBdUY1cWJv?oc=5",
+        "src": "Moomoo",
+        "t": "2026-12-11T13:34:00+02:00",
+        "k": "Deal"
       },
       {
         "h": "Gold Fields Withdraws Proposal to Acquire Northern Star",
@@ -443,16 +436,16 @@
         "src": "E & MJ",
         "t": "2026-12-11T00:57:17+02:00",
         "k": "Deal"
+      },
+      {
+        "h": "Gold Fields withdraws northern star bid amid global expansion plans",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1hHRGtsRHRtV1JzdzFEb1dPQ09tYzA0VVJjNEd3NmF6dzR3MUVodzhSbG02YndrZHBWbEZ6QjBjQXpQRmFNNG1FcmJwV295dnF6SGl3QllrVDNlNFo4Vmp5LWtyVURZNUM4OVZpa2hMbG9UdzZWTUhGVWN3MnVNTllHVXotSjJnY0JQSGt4OWpZaG1tcklCaF9vRmFLNWQtWTNhTXc0VUVtNGdBSkVmQw?oc=5",
+        "src": "African Mining Online",
+        "t": "2026-12-10T09:35:33+02:00",
+        "k": "Deal"
       }
     ],
     "GLN": [
-      {
-        "h": "New Caledonia’s Koniambo Nickel has four bidders to replace Glencore, owner says",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb0YtOWlLWFVGYWtrNzQ5eUlSdW5GeUxmRW1mOUwyUy1xbGt6dFhMdEpvTDAzbVQwbkhUVGp5SHBHRjRSeG80NTFvNDBtdU5KR0VtYzZCa2NzeU9RZ1JHclRWS0VEY08wOFZqYUhXVmFscGd5dDE0R1lYMWttTklDa21fY1M0Y0ctcm80aFplVFRMVE91NEh1NmNsdzZ2MFR3TnRHOTR2enhXUQ?oc=5",
-        "src": "Mining.com",
-        "t": "2026-12-16T19:25:12+02:00",
-        "k": "News"
-      },
       {
         "h": "New Caledonia Nickel Producer Lines Up Glencore Replacements",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNalFUa0VsRE5Ma0pFOUVvUDFJVWdBOFM2ZVJIdGtBdDVsMGlXeUotM0Z0Slp6a1dwWk45RUE1WF92TmlKQTZtNEJoS0wyY2ZORl9xOHYxSEV0dlFOVi1qaFNIT19KV2FWM1RJYnRXb3BxVXlKZDlOV3RGY0w1T09iZnYzemwycDQ?oc=5",
@@ -479,6 +472,13 @@
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUQ3YzlCdDB0V0xKUlU4Zi1iQ1ZsbG05Q1o3ektIX3h6MkJRd0dNUENDQl9KN25vbnctcld4NHd1TkN0RzN2ODdOdGJ1RnQ4X3Nqc1JES0JPWEZRT3l4SkIza29COU1ic01yTmcycXpUcFowSXFIT21yWC1jSl9LczZVaUthclZhcVdSd3UwakVuMTRUUnA1cy1mcHhDT1NsX2w1ZUlHNFB4MWFQd3NvVXhsaTQ?oc=5",
         "src": "Bloomberg.com",
         "t": "2026-12-16T10:02:23+02:00",
+        "k": "News"
+      },
+      {
+        "h": "What’s next for the Glencore share price?",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1MGxHWXZ2SF9fYkxVMVltdW1wX21saUZvLWdiUVdWaC1SOUhaZTNXS2FMVUdJcUhRclpzTk5UNzg2WWZnYklSZ19kV0J0VWc2UnJnNExma2pEdGpoNDNTYzRuZDE2d280Y3VCa20zNk9xRnpIRWh1UmNJbEhyeVE?oc=5",
+        "src": "Yahoo Finance UK",
+        "t": "2026-12-16T09:11:00+02:00",
         "k": "News"
       }
     ],
@@ -588,18 +588,18 @@
         "k": "Results"
       },
       {
+        "h": "Investec Bank Limited Announces Appointment of Pieter Jacobus Grové as Executive Director, Effective December 11, 2026",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOEFYMnJ3YVBkRC1rUlJPc0xwMC14QVdTbUhlZ3hKdHplLVBMSUJnN0VpbG92LUlaSm9XTm9qdWduT2xsbzRHNmxGRGV2NUl3SGVxcjVPckNHNXVWcmd1a0JjcDlsNERDdFJuUzd1a2dMTnlQSDRmYzFZVUg4T3VRN29pdmdfeVlTUXJ0NjBfRjJoN1VSbGhuMzZJNkVKbjkyZnI4WXJDYk5paE8zdkpqX3lOMnFhVjF2MVBCek5OZmp5MnMtYktOUGQweHFOUUdiUGRTSnA5R2QyVWtsWUtEU2hqX2VBejA?oc=5",
+        "src": "www.marketscreener.com",
+        "t": "2026-12-11T20:07:45+02:00",
+        "k": "Leadership"
+      },
+      {
         "h": "Investec, IG Prime Launch White Label Offering",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOVNGdGRkMENmZFdfX250OUQxRFJaQWk0MXpvNnJtSENOQTJCN2NmLW9mcHFMcnktOEFaVW9PQjVFOFpkOW92MmpiSVpDV2VtNFgyMDNyUWl2VVJoMTNwdXdzOWQ1dFA5NWp5MTlOWi16YXB5b3ViSTU4Q180TTZFag?oc=5",
         "src": "Markets Media",
         "t": "2026-12-10T10:00:00+02:00",
         "k": "News"
-      },
-      {
-        "h": "Shoprite in R3.6bn Banking Deal with Investec, Coris Bank Ivory Coast to List on BRVM",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZElZSUNjendqS1dMdFl3cmxEaHJWamJFa1N2c0JOVWpUdnEta0ZaTWpfNUlnR1NWb09FM3FyaGh2eFo2enZtRTQ3cVJSeE9VUUFBWVVVOWJJNGtQbWZQX0hWbkppc296YWNwNXFlOE0zVjJWVkREWktNMW5ITmVNSVNYU3FGVlNZczlScjh3?oc=5",
-        "src": "Frontier Africa Reports",
-        "t": "2026-12-03T15:10:27+02:00",
-        "k": "Deal"
       }
     ],
     "MRP": [
@@ -627,10 +627,17 @@
     ],
     "MTN": [
       {
+        "h": "What MTN Nigeria Communications Bulls Got Right",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS1BCZGNKblNYOWs0bHRvbDdRLU9jc1hVRXVPdk1mMzBrdnZJV1g2R0V5VGZpeWVKRkdQRS0xdmNhOEhJUmhRTDNnMWp0QmhwNHRJa2I3cVJYdHpvdy0yVW5XaktUcTlScTV3dFBmSmc2a1dkekh0WjIwekcwbUhoZ0tGVGhzNHE4VkpQcnVVN0lVTExyZl9saXZNdjZaMzFoT01RLUFQWllpb3BfdFNmdGQydEtlSTdfQlFoRXFRTURTXzc4TFJDTUFtd0JwRndrd3c?oc=5",
+        "src": "Simply Wall St",
+        "t": "2026-12-16T20:11:04+02:00",
+        "k": "News"
+      },
+      {
         "h": "MTN Ghana Foundation sensitises Diaspora Girls SHS students on gender-based violence",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV1phbDVGdHJPZFlZclFtcUttTVBkd2RjbzdJU3QxSnFyVmdYSFdxNEc3MWVNQXo2bVdOeFdHNlhIVnhqVFhLbGg1cXZNYXdMRzZWUi1ybmFrb2RDR3RLd2JTOGVlQWNLeU81RkJfS2hLUlMtTkpSY0lRTGxJSHd0X1NZUTlDODNhZ09ZdGlZSkNZMTNQb3o0aWJ2Yncwc0R0YTRGZnFSZXpzNVliVlRiX0tyT1QzaGNr?oc=5",
         "src": "Business & Financial Times",
-        "t": "2026-12-16T14:26:34+02:00",
+        "t": "2026-12-16T14:29:34+02:00",
         "k": "News"
       },
       {
@@ -645,13 +652,6 @@
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tTXNOQ01XZS1BSm9QY045aXF4YkVLcnpZbE5oRE50YVZhNHJXT25VdDUtYVZVTWRhRWQ2YW9INUNLbW9kZUIxRFE4Y1pXOUhRdkhNTU1FZ0RkVk1KUzBWZ1BzbTkta0d5aDB3RQ?oc=5",
         "src": "CIO Africa",
         "t": "2026-12-16T12:16:37+02:00",
-        "k": "News"
-      },
-      {
-        "h": "Ark Foundation, MTN Ghana strengthen fight against gender-based violence through school sensitisation",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY1Y0cWFMMzZTTWRXZlBVZ1BYUk9hYkxMYi16QkFVWEF2MVhiTEZpLWt2NDBPSldhNzdLeFJHcXVrRHV2VnUyMy1NYnRxZG5rTEg0NDcteHU1aWFIckFYZFFOdnhJSjh2azRsck1JdU5MbHNHRTJpSm0zLUVSc2Fva2RHQmpMUVJONWpEbHJaZGkwajc2RHVWUHlJRdIBmgFBVV95cUxQeko0MGdRNkthSDJkQWJaNUI2VXZubk4weTBVZk5FNFhETDJSMEJJTUFtTzc3alZXRnBoblFuUDNyM29TazE0b015WkJEb2NvYkYzQko2b2dzYnh2NWlia0E3VUlRdHVkRmxnOHNDclNSTGtHMjdMZWhXNGFuRE45UXVhWTRNUU9tS2pkaTBncG8tRS1rdk5mMVBB?oc=5",
-        "src": "Modern Ghana",
-        "t": "2026-12-15T21:08:00+02:00",
         "k": "News"
       },
       {
@@ -717,25 +717,18 @@
     ],
     "NPN": [
       {
+        "h": "Naspers Stock Price Forecast. Should You Buy NPSNY?",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zN1VtVUN2Wm1uRjNqbUZfVlBjTk5TR3Vpa2FWdXR4QXduRDhTX05hbU9rRlRBTFRuZndOUnIwWHJBT2hvQVpqcE1R?oc=5",
+        "src": "StockInvest.us",
+        "t": "2026-12-14T10:00:00+02:00",
+        "k": "Deal"
+      },
+      {
         "h": "Naspers and Prosus lose R1.32 trillion in market value as Tencent and AI spending weigh",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYVV6VThpSXgxZjZjLVpfMVZKUnJGRzhHX1dVVGdraHZKanBZbXBJXzVKekRINFJnamF1VUdHRGY1UEtuenBQeW05cS13V1pXX0VOWnJvU3dnZW1RdlcyczRFQTJXRDBmYnhpLVNYaVEzTFpKUHZqZWJ0dmxfYnNoYnkxN0ZZY1dmRjdUdk9pazBlS19jUUJRS29OUl9DVkxTN01aOWFkTmZOYkl2dUM1eW1rRGZrcW1xblZDRTM2N3loOXpqOGVWM3dR?oc=5",
         "src": "thenational.co.za",
         "t": "2026-12-13T04:00:00+02:00",
         "k": "News"
-      },
-      {
-        "h": "Naspers: a success story of one of the largest technology investors in Africa and the world",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPclZVVi03bHliTzdmRU9LT1pUc3JYTS12eDZFLWZQdTd2NXEwN243ZERLbmpKX2FHQTJfbHRLQ2FnRlc1WHBjQmlJbUNGOW43eGpqbnVpNFJnOVkzZFdrOWdUMzkzN2JwZ2ZQc1phQ3J6Z2FHMzliWVZYQTNnWkc1NDFuRnRkSW5DWkowcmg3THlLbjVWTzNKVW44U1VhVFlaWTlHZHhUT3lCd1FrV2VBZlphTXZUdXhfZHI5SDM3WEt3VUdP?oc=5",
-        "src": "IntelliNews",
-        "t": "2026-12-12T13:36:02+02:00",
-        "k": "News"
-      },
-      {
-        "h": "Naspers Stock Price Forecast. Should You Buy NPSNY?",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zN1VtVUN2Wm1uRjNqbUZfVlBjTk5TR3Vpa2FWdXR4QXduRDhTX05hbU9rRlRBTFRuZndOUnIwWHJBT2hvQVpqcE1R?oc=5",
-        "src": "StockInvest.us",
-        "t": "2026-12-10T10:00:00+02:00",
-        "k": "Deal"
       },
       {
         "h": "Has Naspers (JSE:NPN) Fallen Far Enough To Be A Bargain?",
@@ -750,6 +743,13 @@
         "src": "businessnewssouthafrica.co.za",
         "t": "2026-12-04T10:00:00+02:00",
         "k": "Results"
+      },
+      {
+        "h": "Own Naspers? Tencent’s cash test just got harder",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdDU0NnFVTjlYZVZuUWYtNWwzUndFMThOM3U4a0dpdkRsZEEyYnRILVZzQ1NWMlhuOHFXSGNyU29RXzFGcHZzekV0azctYlNHdkxuUTdpa00tMWYzM0w4U2ZfaWN1c3YtWklzbDhDd0Z6WTBjcGZIZFI4WGFqakk2QmJaNUl2ZHg3OV9QaTlBSndiT0lWbnJTc3VLRlR3TVk?oc=5",
+        "src": "Moneyweb",
+        "t": "2026-12-04T10:00:00+02:00",
+        "k": "News"
       }
     ],
     "NRP": [
@@ -925,10 +925,10 @@
         "k": "News"
       },
       {
-        "h": "Cyril Amarchand Mangaldas advises BVP, Prosus on Oolka’s Series B investment",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbFpES3Yzd2NnSkswZ1VRUTItb2NxeVZSd0trUUIweUlmaXV3WVNKRmlpQkVlcmZma3hYaXpUUHBsZXgxejF5UVhaQU9ORno2b3dEaDRENDBwYXhDM1JPS2k0RTB2RGo1ZkhGNXVsa0pzU1lySEF2QnRRd2Y1TjRMS3VVNFJ1Y3FZLU5SSXRSQXFNMnh3TV9LbFdrLWRnYkU5aG1pWlBQWUoyQ3g0dUwxVmNpMWZ6THBYN0daX2V6RkxOdTZwVFFud2JhejZ3OS1EUXpTcWt3TzRRcXQ0QmlF0gHkAUFVX3lxTE5uZE9WOXFJY21LUV81dWVtYTFlNWR4Q2hQdkt1ZndoNHhOdTBtSGVLclFBYWRrd2w0T05WU3hwZl9wZURNeHozNXI0ejRDai1xcDF6aG1qMW53ZGt1WWRrdUtyYnh4ZFdnRHNaWGVwRjNTcjBsTWVsajFmZTB4S202OVNpMFJxWEtfY3IwMFhsVlBfdHlZbEJEVVo3RWo1eE1aOGJtdmNlbDRLeVh3UlFUWGY5Unk5SzY2cFloSmV2MEF6N1djdW5tQUtRb1I3Q2E4TDlRX2UtNWtQVnBpSE1zT1prWA?oc=5",
-        "src": "ETLegalWorld",
-        "t": "2026-12-15T15:18:04+02:00",
+        "h": "Prosus names AI and technology leaders building the next chapter",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZXZHZzFNYkMtUUhVelgtVXFoaWxteGdBUVNmdFlJTmxIOGdmeGdmWnJwdXpyN2ZiNGtjcmpCQ0p3SmlVS1gwOUJSb19iYlpSNzRZaFpQSUVieG5ORFFMSGxyS1p0TkRNZW84LVQ4UmNBeWkwUzBZZ1NWMTY4ZktvSEZPRS04QllEbGFRbVFHa0pkbUE?oc=5",
+        "src": "London School of Business and Research (LSBR)",
+        "t": "2026-12-16T02:30:20+02:00",
         "k": "News"
       }
     ],
@@ -1024,6 +1024,13 @@
     ],
     "SHP": [
       {
+        "h": "Shoprite assesses Phoenix Plaza fire damage as reopening date remains uncertain",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmxTYnpRa2lBQkdxd0JPMTBva1ZvS2JUTFUybFE4MTlTZktXUmdfMFZRSFFISnc2Q1p0VzNObDVKNHpWbnF5WVZkcW5qMWdESE5lSEd5TjgzR29ycXhWUHBON0ZPY213c3I1bGxWQ0RRNFFaZEFpWmk4dzI1emVSTWhReVM1amhvQ1VTQ3B4WQ?oc=5",
+        "src": "ECR",
+        "t": "2026-12-16T12:29:00+02:00",
+        "k": "News"
+      },
+      {
         "h": "BREAKING: Fire Guts Shoprite Supermarket at Phoenix Plaza North of Durban",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNV94a1g1M0JBODhxRU9uUnRLMTJ4RzI5UjNmVDNXMjZ6c1l5cXpmVnppand6VEMwTWxlRjh4RmJITEw5VVdaNFhiS09DOXlYeFNmVEx4bmVBWkdPNnhzQjhvWk1YZ0NPcFIzRjBOWGZidGthbmZTTVhHeGxrc2g2cHBTQ1ZuT0hGUjcya08zdHhhT1RzOHBOZDd1cTUyNmdC?oc=5",
         "src": "Central News South Africa",
@@ -1035,13 +1042,6 @@
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXRNa3IteExGQjVtdVQyMmlwQWhOY241OGJOZEFSdTdMeE9aS0h1ZWZUWG9ydHZyNFFBRE90UllGd1JTclE3M1ZWM0p3Z2pRYWswY01DbldxTXVJSjRTTVVMTGxuTTMyLWE3RVdTbnNrNmJOTnBOV1BCQnNkci1faExrWndOMTRZQXcwcHFybEtjbVVRVGhSTFNhQnJWRGJjRGZiQUxCRTBTMVZmSVpwdVF2cFFZUjc1RXc?oc=5",
         "src": "IOL",
         "t": "2026-12-15T11:30:00+02:00",
-        "k": "News"
-      },
-      {
-        "h": "A Fire broke out at Shoprite in Phoenix Plaza",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjd1a0xPNTJ2VWZKdXFNMlJtbUFsdFNQTC0tcWNsb1k5MXFxSV9EUXVaTkNMOVpOUTk1cm5TWTNPWHpuc0pXUHFLMkJ3R1RFVFFpX0VNSlZ4b254VVBCbTNKMDdtZGdDUjhUVEM5T24xZFRaN3VDa2tzZnZ3Skl2eXgxR3UzVWhCaFgyVUs2V0g2NTZjM1E?oc=5",
-        "src": "ECR",
-        "t": "2026-12-15T10:54:00+02:00",
         "k": "News"
       },
       {
@@ -1172,6 +1172,13 @@
     ],
     "VAL": [
       {
+        "h": "Valterra Platinum (JSE:VAL) Stock Faces Mixed Analyst Target Changes After Fair Value Trim",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2t6OUMzSWQ3cmdxZ1BLTzR3cWhrVUZKYVdsMUZndmpyaHJycnYzVU0yNmNVeGxPV0xNVXgwektoR01BQnV4SmFmNXhOdjRMLXhOYjVIQVFzNVI0Z2NGYnVtMkpFMmx3SzZ0VS0ycjBVcTJSMlh2UTBfejIxQllDMHJaNEl6NTFUbmtrLWxqSjR6MF9JN1ZBZ1E4M3E?oc=5",
+        "src": "Yahoo Finance",
+        "t": "2026-12-15T20:08:14+02:00",
+        "k": "News"
+      },
+      {
         "h": "How Platinum Snapped Higher on Fed Day, and What It Means for Valterra Platinum (LSE:VALT)",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWllBc3g0SUNmNmI5cWJaNnBPWGRLdzY0V1VnYjU3UmVicUdGX1VndElJQzJhRDlLRmtSVmZrcWFxd1FzajBsV05JR1dwUUVNRHJsaFFYdWJBS2E3bExObTBnYzZmVnpPbm5icG1LV3RmUnpVNFBYazhZUjRIRU12SnA4ekJMeHA2QmRld2pGMjFQSGdEZDdPOU1TeXBKV3N3T014Qm9ZTVR0YnhrSDRNLXlNdzdMNWNmRUFUTlJtTUdMekp4?oc=5",
         "src": "kalkine.co.uk",
@@ -1219,11 +1226,11 @@
   },
   "counts": {
     "ABG": {
-      "co": 91,
+      "co": 90,
       "ceo": 8
     },
     "AGL": {
-      "co": 63,
+      "co": 64,
       "ceo": 8
     },
     "ANG": {
@@ -1239,7 +1246,7 @@
       "ceo": 2
     },
     "BHG": {
-      "co": 74,
+      "co": 71,
       "ceo": 10
     },
     "BID": {
@@ -1247,15 +1254,15 @@
       "ceo": 0
     },
     "BTI": {
-      "co": 79,
+      "co": 80,
       "ceo": 10
     },
     "BVT": {
-      "co": 6,
+      "co": 5,
       "ceo": 2
     },
     "CFR": {
-      "co": 43,
+      "co": 45,
       "ceo": 9
     },
     "CLS": {
@@ -1263,7 +1270,7 @@
       "ceo": 9
     },
     "CPI": {
-      "co": 77,
+      "co": 76,
       "ceo": 0
     },
     "DSY": {
@@ -1271,19 +1278,19 @@
       "ceo": 11
     },
     "FSR": {
-      "co": 13,
+      "co": 12,
       "ceo": 3
     },
     "GFI": {
-      "co": 82,
+      "co": 83,
       "ceo": 12
     },
     "GLN": {
-      "co": 83,
-      "ceo": 8
+      "co": 82,
+      "ceo": 9
     },
     "GRT": {
-      "co": 31,
+      "co": 30,
       "ceo": 6
     },
     "HAR": {
@@ -1295,7 +1302,7 @@
       "ceo": 0
     },
     "INP": {
-      "co": 41,
+      "co": 42,
       "ceo": 10
     },
     "MRP": {
@@ -1303,11 +1310,11 @@
       "ceo": 7
     },
     "MTN": {
-      "co": 97,
+      "co": 96,
       "ceo": 11
     },
     "NED": {
-      "co": 96,
+      "co": 94,
       "ceo": 1
     },
     "NPH": {
@@ -1315,7 +1322,7 @@
       "ceo": 0
     },
     "NPN": {
-      "co": 36,
+      "co": 34,
       "ceo": 10
     },
     "NRP": {
@@ -1324,7 +1331,7 @@
     },
     "OMU": {
       "co": 60,
-      "ceo": 5
+      "ceo": 6
     },
     "OUT": {
       "co": 2,
@@ -1335,15 +1342,15 @@
       "ceo": 1
     },
     "PPH": {
-      "co": 35,
+      "co": 37,
       "ceo": 8
     },
     "PRX": {
-      "co": 83,
+      "co": 85,
       "ceo": 10
     },
     "REM": {
-      "co": 13,
+      "co": 14,
       "ceo": 4
     },
     "RNI": {
@@ -1355,23 +1362,23 @@
       "ceo": 9
     },
     "SHP": {
-      "co": 54,
+      "co": 56,
       "ceo": 10
     },
     "SLM": {
-      "co": 37,
+      "co": 38,
       "ceo": 9
     },
     "SOL": {
-      "co": 50,
+      "co": 48,
       "ceo": 8
     },
     "SSW": {
-      "co": 24,
+      "co": 25,
       "ceo": 8
     },
     "VAL": {
-      "co": 9,
+      "co": 10,
       "ceo": 6
     },
     "VOD": {
