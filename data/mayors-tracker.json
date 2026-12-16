@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m283",
+      "d": "2026-12-16",
+      "t": "2026-12-16T07:22:55Z",
+      "scope": "South Africa",
+      "src": "HeraldLIVE",
+      "logo": null,
+      "h": "Odendaal makes a promising start as mayor",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXNBcEUyQUFIUHNleEFpWFphbkZ0b3FJM01pVGk4YU93NzlfQk5IemkwTGtMTnRQSzNwTjF1dWpBVlJQamFULW4xUGM4cW1GQjlMbkpmdGhZazZlNUNPa0x2RDduNGNiT203U0U1d09HYUttM191WS01XzNhdlc2WkNWUS03MTJOV1Q3Q2RQM1lQT1VUanRyMA?oc=5",
+      "who": [
+        "nma"
+      ],
+      "auto": true
+    },
+    {
       "id": "m282",
       "d": "2026-12-14",
       "t": "2026-12-14T08:00:00Z",
@@ -4182,6 +4196,7 @@
         "HeraldLIVE reports the metro secured a R7.2bn investment amid severe job losses, and eNCA that a “jobs bloodbath” looms in Gqeberha"
       ],
       "r": [
+        "m283",
         "m281",
         "m257",
         "m256",

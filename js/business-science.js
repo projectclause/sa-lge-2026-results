@@ -18,6 +18,8 @@
 
   let follow = []; try { follow = JSON.parse(localStorage.getItem("bs-follow") || "[]"); } catch (e) { /* private mode */ }
   const saveFollow = () => { try { localStorage.setItem("bs-follow", JSON.stringify(follow)); } catch (e) { /* ignore */ } };
+  // signed-in readers: a company they follow here also shows in My Preamble (js/auth.js, window.PreMe)
+  const syncFollow = (t, name, on) => { const M = window.PreMe; if (!M || !M.user || !M.user()) return; const n = new Date().toISOString(); M.set({ follows: { [`business-science.html#${t}`]: on ? { n: name, at: n, seen: n } : null } }).catch(() => {}); };
   const isF = (t) => follow.includes(t);
 
   // a steady colour per company for its monogram
@@ -213,7 +215,7 @@
       const list = Object.keys(WC).filter((t) => BY[t] && WC[t].audio && (AB || WC[t].paras)).sort((a, b) => ((last && b === last.t) - (last && a === last.t)) || (WC[b].approx_dur > 300) - (WC[a].approx_dur > 300) || BY[a].short.localeCompare(BY[b].short));
       $("#bs-listen").innerHTML = list.length ? `<h2 class="bs-h bs-pad">${last && WC[last.t] ? "Continue listening" : "Results webcasts"}</h2><p class="bs-hs bs-pad">${AB ? "Listen to results calls right here, with live transcripts" : "Read the transcripts now · listening coming soon"}</p>
         <div class="bs-list bs-casts">${list.slice(0, st.allCasts ? 99 : 4).map((t) => { const w = WC[t], pos = last && last.t === t ? last.at : 0; return `<button class="bs-cast" data-cast="${esc(t)}">${logo(BY[t])}<span class="tx"><b>${esc(BY[t].short)}</b><small><i>T</i> ${esc(shortLabel(w.label))} · ${fmtT(w.approx_dur)}</small>${pos ? `<span class="bs-cprog"><i style="width:${Math.min(100, pos / w.approx_dur * 100).toFixed(1)}%"></i></span>` : ""}</span>${AB ? `<span class="bs-cplay">${playI}</span>` : SOONP()}</button>`; }).join("")}</div>
-        ${list.length > 4 ? `<button class="bs-more bs-pad" id="bs-allcasts">${st.allCasts ? "Show fewer" : `All ${list.length} webcasts`}</button>` : ""}${soonCasts(list)}` : "";
+        ${list.length > 4 ? `<button class="bs-more bs-pad${st.allCasts ? " op" : ""}" id="bs-allcasts" aria-expanded="${st.allCasts ? "true" : "false"}">${st.allCasts ? "Show fewer" : `All ${list.length} webcasts`}</button>` : ""}${soonCasts(list)}` : "";
     }
 
     function drawGrid() {
@@ -414,6 +416,9 @@
       save() { if (this.t) try { localStorage.setItem("bs-cast", JSON.stringify({ t: this.t, at: Math.round(au.currentTime || 0) })); } catch (e) { /* private mode */ } } };
     const pauseI = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h3v12H8zM13 6h3v12h-3z" fill="currentColor"/></svg>';
     const skipI = (d) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="${d < 0 ? "M9 9a10 10 0 1 1-3 8" : "M23 9a10 10 0 1 0 3 8"}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="${d < 0 ? "M9 3v6h6" : "M23 3v6h-6"}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="16" y="21" text-anchor="middle" font-size="9" font-weight="700" fill="currentColor">15</text></svg>`;
+    const BMK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.2-6 4.2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+    function toggleCo(t) { follow = isF(t) ? follow.filter((x) => x !== t) : [...follow, t]; saveFollow(); syncFollow(t, (BY[t] || {}).short || t, isF(t)); drawAll(); }
+    const flSv = (t, fol) => { const c = BY[t], w = WC[t] || {}; return `${fol ? followBtn(t, "bs-fp-fol") : ""}<button type="button" class="sv-g bs-sv" data-id="wc-${esc(t)}" data-h="${esc(c.short)} · ${esc(w.label || "Results webcast")}" data-cat="Webcast" data-href="business-science.html#${esc(t)}/listen" aria-label="Save">${BMK}</button>`; };
     async function openCast(t, at) {
       const c = BY[t], w = WC[t]; if (!c || !w) return openCo(t);
       if (cast.t !== t) {
@@ -426,7 +431,7 @@
       const tabA = (u, l) => u ? `<a href="${esc(u.url)}" target="_blank" rel="noopener">${l}</a>` : `<span class="off" title="Not available for this event">${l}</span>`;
       show(`<div class="bs-ch"><button class="bs-round bs-back" data-close="1" aria-label="Close transcript">${back}</button>${logo(c)}
           <div class="bs-ch-t"><b><button class="bs-linkbtn" data-t="${esc(t)}">${esc(c.short)}</button></b><span><i>›</i> ${esc(shortLabel(w.label))}${p && p.date ? ` · ${esc(fmtDay(p.date))}` : ""}</span></div>
-          <div class="bs-ch-a"><button class="bs-round" data-pc="share" aria-label="Copy link to this transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${followBtn(t, "dark")}</div></div>
+          <div class="bs-ch-a">${flSv(t)}<button class="bs-round" data-pc="share" aria-label="Copy link to this transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${followBtn(t, "dark")}</div></div>
         <nav class="bs-ctabs" aria-label="Event">${pi >= 0 ? `<button data-ev="${esc(t)}" data-i="${pi}">Overview</button>` : ""}<button class="on" aria-current="page" id="bs-sh-n">Transcript</button>${tabA(sl, "Slides")}${tabA(rep, "Report")}
           <span class="sep" aria-hidden="true"></span>${AB ? `<button class="bs-playaud" data-pc="play" ${AB ? "" : "disabled"}><span class="bs-cplay">${playI}</span><b>${AB ? "Play audio" : "Audio coming soon"}</b><small>${fmtT(w.approx_dur)}</small></button>` : `<span class="bs-soonaud" aria-label="Listening coming soon"><span class="bs-soonaud-in" aria-hidden="true"><span class="bs-cplay">${playI}</span><i></i></span><b>Soon</b></span>`}${w.qa != null ? `<button class="bs-qa" data-pc="qa" aria-label="Jump to the Q&A, at ${fmtT(w.qa)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Q&amp;A</b></button>` : ""}</nav>
         <div class="bs-txbar bs-txsoon" inert aria-hidden="true"><button class="bs-pc" data-pc="copy" aria-label="Copy transcript" title="Copy transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button class="bs-pc" data-pc="dl" aria-label="Download transcript" title="Download transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="bs-pc" data-pc="follow" aria-pressed="${cast.follow}" aria-label="Follow along with the audio" title="Follow along with the audio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -486,19 +491,87 @@
       const c = BY[cast.t], w = WC[cast.t], d = isFinite(au.duration) ? au.duration : w.approx_dur, x = au.currentTime || 0;
       if (!m) {
         m = document.createElement("div"); m.id = "bs-dock"; m.className = "bs-dock"; document.body.appendChild(m);
-        m.addEventListener("click", (ev) => { const b = ev.target.closest("[data-pc],[data-cast]"); if (!b) return; if (b.dataset.cast) return openCast(b.dataset.cast); castCtl(b); });
+        m.addEventListener("click", (ev) => { const b = ev.target.closest("[data-pc],[data-cast],[data-fp]"); if (!b) return; if (b.dataset.fp) return openFull(); if (b.dataset.cast) return openCast(b.dataset.cast); castCtl(b); });
         m.addEventListener("input", (ev) => { if (ev.target.matches(".bs-seek")) au.currentTime = +ev.target.value; });
-        m.innerHTML = `<button class="bs-dock-o" data-cast=""></button><div class="bs-dock-bar"><input class="bs-seek" type="range" min="0" step="1" aria-label="Position in the webcast"><span class="bs-dock-tm"></span></div>
+        m.innerHTML = `<button class="bs-dock-o" data-fp="1" aria-label="Open player"></button><button class="bs-mini-pp" data-pc="play"><svg class="r" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><circle class="v" cx="24" cy="24" r="21" pathLength="100"/></svg><span></span></button><div class="bs-dock-bar"><input class="bs-seek" type="range" min="0" step="1" aria-label="Position in the webcast"><span class="bs-dock-tm"></span></div>
           <div class="bs-dock-c"><button class="bs-pc" data-pc="-15" aria-label="Back 15 seconds">${skipI(-1)}</button><button class="bs-pc bs-dock-pp" data-pc="play"></button><button class="bs-pc" data-pc="15" aria-label="Forward 15 seconds">${skipI(1)}</button><button class="bs-pc bs-spd" data-pc="speed" aria-label="Playback speed"></button><button class="bs-qa bs-dock-qa" data-pc="qa" aria-label="Jump to the Q&A"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Q&amp;A</b></button><button class="bs-pc bs-dock-tx" data-cast="" aria-label="Open transcript" title="Transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M12 6v13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button><button class="bs-pc" data-pc="stop" aria-label="Close player">✕</button></div>`;
       }
       m.hidden = false; document.body.classList.add("bs-docked");
       m.querySelectorAll("[data-cast]").forEach((b) => { b.dataset.cast = cast.t; });
-      const o = m.querySelector(".bs-dock-o"); if (o.dataset.k !== cast.t) { o.dataset.k = cast.t; o.innerHTML = `${logo(c)}<span><b>${esc(c.short)}</b><small>${esc(shortLabel(w.label))}</small></span>`; }
+      const o = m.querySelector(".bs-dock-o"); if (o.dataset.k !== cast.t) { o.dataset.k = cast.t; o.innerHTML = `${logo(c)}<span><b><i class="bs-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></i>${esc(c.short)}</b><small>${esc(shortLabel(w.label))}</small></span>`; }
+      m.classList.toggle("playing", !au.paused); const mp = m.querySelector(".bs-mini-pp"); mp.querySelector("span").innerHTML = au.paused ? playI : pauseI; mp.setAttribute("aria-label", au.paused ? "Play" : "Pause"); mp.querySelector(".v").style.strokeDashoffset = 100 - (d ? Math.min(1, x / d) * 100 : 0);
       const sk = m.querySelector(".bs-seek"); if (!sk.matches(":active")) { sk.max = Math.round(d); sk.value = Math.round(x); sk.style.setProperty("--p", (d ? x / d * 100 : 0) + "%"); }
       const qa = w.qa; m.querySelector(".bs-dock-qa").hidden = qa == null; m.querySelector(".bs-seek").style.setProperty("--qa", qa != null && d ? (qa / d * 100) + "%" : "-10%"); m.classList.toggle("has-qa", qa != null);
       m.querySelector(".bs-dock-tm").textContent = `${fmtT(x)} / ${fmtT(d)}`;
       const pp = m.querySelector(".bs-dock-pp"); pp.innerHTML = au.paused ? playI : pauseI; pp.setAttribute("aria-label", au.paused ? "Play" : "Pause");
       m.querySelector(".bs-spd").textContent = au.playbackRate + "×";
+      drawFull();
+    }
+
+    /* ---- full-screen player: opens from the docked player ---- */
+    const fp = { el: null, chOpen: false };
+    function chapters() {
+      const w = WC[cast.t] || {}, P = cast.paras || [], d = isFinite(au.duration) ? au.duration : +w.approx_dur || 0, qa = w.qa != null ? +w.qa : null, out = [];
+      const cut = (a, b, n, name) => { const ps = P.filter((p) => p[0] >= a && p[0] < b); if (!ps.length) { if (b > a) for (let i = 0; i < n; i++) out.push({ t: a + (b - a) * i / n, name: n > 1 ? `${name} ${i + 1}` : name }); return; } n = Math.min(n, ps.length); for (let i = 0; i < n; i++) out.push({ t: i ? ps[Math.floor(i * ps.length / n)][0] : a, name: n > 1 ? `${name} ${i + 1}` : name }); };
+      if (qa != null && qa > 0) { cut(0, qa, 5, "Presentation"); cut(qa, Math.max(d, qa + 1), 6, "Q&A"); } else cut(0, Math.max(d, 1), 8, "Part");
+      return { list: out, d };
+    }
+    const chAt = (L, x) => { let i = 0; L.forEach((c, k) => { if (c.t <= x + 0.3) i = k; }); return i; };
+    function openFull() {
+      if (!cast.t) return;
+      if (!fp.el) {
+        fp.el = document.createElement("section"); fp.el.className = "bs-fp"; fp.el.setAttribute("role", "dialog"); fp.el.setAttribute("aria-modal", "true"); fp.el.setAttribute("aria-label", "Webcast player"); document.body.appendChild(fp.el);
+        fp.el.addEventListener("click", (ev) => {
+          const b = ev.target.closest("button,[data-seekbar]"); if (!b) return;
+          const L = chapters().list, x = au.currentTime || 0, c = chAt(L, x);
+          if (b.dataset.seekbar != null) { const r = b.getBoundingClientRect(), d = chapters().d; if (d) au.currentTime = Math.max(0, Math.min(1, (ev.clientX - r.left) / r.width)) * d; }
+          else if (b.dataset.f === "down") closeFull();
+          else if (b.dataset.f === "tx") { closeFull(); openCast(cast.t); }
+          else if (b.dataset.f === "prev") au.currentTime = x - L[c].t > 3 || !c ? L[c].t : L[c - 1].t;
+          else if (b.dataset.f === "next") { if (L[c + 1]) au.currentTime = L[c + 1].t; }
+          else if (b.dataset.f === "chs") { fp.chOpen = !fp.chOpen; drawFull(true); }
+          else if (b.dataset.ch != null) au.currentTime = +b.dataset.ch;
+          else if (b.dataset.pc) castCtl(b);
+          else if (b.classList.contains("bs-fp-fol")) { const t = b.dataset.f; toggleCo(t); b.classList.toggle("on", isF(t)); b.textContent = isF(t) ? "Following" : "Follow"; }
+          drawFull(true);
+        });
+        document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && fp.el && fp.el.classList.contains("open")) closeFull(); });
+      }
+      const c = BY[cast.t], w = WC[cast.t];
+      fp.el.style.setProperty("--tint", c.logo_bg || "#1a2b3d");
+      fp.el.innerHTML = `<div class="bs-fp-in"><div class="bs-fp-bar"><button class="bs-fp-r" data-f="down" aria-label="Close player"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <span class="bs-fp-act">${flSv(cast.t, 1)}</span><button class="bs-fp-r bs-fp-sh" data-pc="share" aria-label="Share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+        <div class="bs-fp-art">${logo(c)}</div>
+        <div class="bs-fp-meta"><div><h2>${esc(shortLabel(w.label))}</h2><p>${esc(c.short)}</p></div>${w.qa != null ? `<button class="bs-fp-qa" data-pc="qa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Q&amp;A</button>` : ""}</div>
+        <div class="bs-fp-prog"><div class="bs-fp-segs" data-seekbar="1" role="slider" aria-label="Position in the webcast" tabindex="0"></div><div class="bs-fp-tl"><span class="bs-fp-now"></span><em class="bs-fp-dur"></em></div></div>
+        <div class="bs-fp-ctl"><button data-f="prev" aria-label="Previous section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z" fill="currentColor"/></svg></button><button class="sk" data-pc="-15" aria-label="Back 15 seconds">${skipI(-1)}<b>15</b></button><button class="bs-fp-pp" data-pc="play"></button><button class="sk" data-pc="15" aria-label="Forward 15 seconds">${skipI(1)}<b>15</b></button><button data-f="next" aria-label="Next section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" fill="currentColor"/></svg></button></div>
+        <div class="bs-fp-row"><button class="bs-fp-spd" data-pc="speed" aria-label="Playback speed"></button><button data-f="chs" aria-label="Sections"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h12M4 12h8M4 18h8M15 14v6l5-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+        <div class="bs-fp-chs" hidden></div>
+        <div class="bs-fp-live"><p class="bs-fp-lh"></p><p class="bs-fp-lp"></p><button class="bs-fp-tx" data-f="tx"><b>T</b> Transcript</button></div></div>`;
+      fp.chOpen = false; fp.el.classList.add("open"); document.documentElement.style.overflow = "hidden";
+      const need = !cast.paras.length && w.paras ? fetch(`data/webcasts/${cast.t}.json`).then((r) => r.json()).then((dd) => { if (!cast.paras.length) { cast.paras = dd.paras || []; cast.speakers = dd.speakers || []; } }).catch(() => {}) : Promise.resolve();
+      need.then(() => drawFull(true));
+    }
+    function closeFull() { if (!fp.el) return; fp.el.classList.remove("open"); if ($("#bs-sheet").hidden) document.documentElement.style.overflow = ""; }
+    function drawFull(force) {
+      if (!fp.el || !fp.el.classList.contains("open") || !cast.t) return;
+      const { list: L, d } = chapters(), x = au.currentTime || 0, c = chAt(L, x), el = fp.el;
+      const sg = el.querySelector(".bs-fp-segs");
+      if (force || sg.childElementCount !== L.length + 1) sg.innerHTML = L.map((h, i) => `<i style="flex:${Math.max(1, (L[i + 1] ? L[i + 1].t : d) - h.t)}"><b></b></i>`).join("") + '<span class="k"></span>';
+      sg.querySelectorAll("i").forEach((e, i) => { const a = L[i].t, b = L[i + 1] ? L[i + 1].t : d; e.firstChild.style.width = Math.max(0, Math.min(1, (x - a) / Math.max(1, b - a))) * 100 + "%"; });
+      sg.querySelector(".k").style.left = (d ? Math.min(1, x / d) * 100 : 0) + "%"; sg.setAttribute("aria-valuetext", `${fmtT(x)} of ${fmtT(d)}`);
+      el.querySelector(".bs-fp-now").textContent = `${fmtT(x)} · ${L[c] ? L[c].name : ""}`; el.querySelector(".bs-fp-dur").textContent = fmtT(d);
+      const pp = el.querySelector(".bs-fp-pp"); pp.innerHTML = au.paused ? playI : pauseI; pp.setAttribute("aria-label", au.paused ? "Play" : "Pause");
+      el.querySelector("[data-f=prev]").classList.toggle("dim", x < 3); el.querySelector("[data-f=next]").classList.toggle("dim", c >= L.length - 1);
+      el.querySelector(".bs-fp-spd").textContent = au.playbackRate + "x";
+      const ch = el.querySelector(".bs-fp-chs"); ch.hidden = !fp.chOpen;
+      if (fp.chOpen) ch.innerHTML = L.map((h, i) => `<button data-ch="${h.t}"${i === c ? ' class="on" aria-current="true"' : ""}><span>${fmtT(h.t)}</span>${esc(h.name)}</button>`).join("");
+      const P = cast.paras, lp = el.querySelector(".bs-fp-lp"), lh = el.querySelector(".bs-fp-lh");
+      if (!P.length) { lh.textContent = ""; lp.textContent = (WC[cast.t] || {}).paras ? "Loading transcript…" : "Transcript coming soon."; return; }
+      const k = paraAt(x), q = (WC[cast.t] || {}).qa; lh.textContent = `${q != null && P[k][0] >= q ? "Question & answer" : "Presentation"} · ${fmtT(P[k][0])}`;
+      const end = P[k + 1] ? P[k + 1][0] : P[k][0] + 30, wd = P[k][1].split(" "), n = Math.max(0, Math.min(wd.length, Math.round((x - P[k][0]) / Math.max(1, end - P[k][0]) * wd.length)));
+      lp.innerHTML = `${esc(wd.slice(0, n).join(" "))} <span class="up">${esc(wd.slice(n).join(" "))}</span>`;
+      if (n > 40) lp.scrollTop = lp.scrollHeight * (n - 30) / wd.length; else lp.scrollTop = 0;
     }
     let lastSave = 0;
     au.addEventListener("timeupdate", () => { paintCast(); if (Date.now() - lastSave > 5000) { lastSave = Date.now(); cast.save(); } });
@@ -547,7 +620,7 @@
       if (el.dataset.ev) return openEv(el.dataset.ev, +el.dataset.i);
       if (el.dataset.tab) return openCo(el.dataset.co, el.dataset.tab);
       if (el.dataset.fk) { fst.kind = el.dataset.fk; const t = (location.hash.slice(1).split("/")[0] || "").toUpperCase(); return openCo(t, "financials"); }
-      if (el.dataset.f) { const t = el.dataset.f; follow = isF(t) ? follow.filter((x) => x !== t) : [...follow, t]; saveFollow(); drawAll(); $("#bs-sheet").querySelectorAll(`[data-f="${t}"]`).forEach((b) => { b.classList.toggle("on", isF(t)); b.textContent = isF(t) ? "Following" : "Follow"; }); return; }
+      if (el.dataset.f) { const t = el.dataset.f; toggleCo(t); $("#bs-sheet").querySelectorAll(`[data-f="${t}"]`).forEach((b) => { b.classList.toggle("on", isF(t)); b.textContent = isF(t) ? "Following" : "Follow"; }); return; }
       if (el.dataset.t) return openCo(el.dataset.t);
       if (el.dataset.s) { st.scope = el.dataset.s; st.day = null; return drawAll(); }
       if (el.dataset.k) { st.kind = el.dataset.k; return drawAct(); }

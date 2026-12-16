@@ -96,6 +96,18 @@
  ],
  "reports": [
   {
+   "id": "u127",
+   "d": "2026-12-15",
+   "t": "2026-12-15T07:07:50Z",
+   "scope": "South Africa",
+   "src": "Business Day",
+   "logo": "businessday",
+   "h": "G20 summit opens with clash over South Africa’s exclusion",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDdKT3k0YnFjbU5PS2NsM2ZQS2VpbHpEdE1ITlF2b1FLQ19HMGJiU05rRjJaZFNySDFvMEVkWWxrT3h4R2U4TTR5d1pUVTRySHdLNlB5bXN2MEpBSHFERy16eXZES25tTm9Qc3E0ejdDNVZaNEJiUHJESHpIYUIwdDA1TzBFMk0tdXpoQ3NKdTQxaTVneVpNOURCS3RneS1kV1FTS0tR?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
    "id": "u126",
    "d": "2026-12-15",
    "t": "2026-12-15T18:09:47Z",
@@ -1845,6 +1857,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u127",
     "u126",
     "u124",
     "u123",

@@ -20,7 +20,7 @@
   @media (min-width:721px){.c-head .fl-b{order:3;margin-left:14px;margin-right:0}}
   html.dark .fl-b{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff}
   html.dark .fl-b[aria-pressed="true"]{background:#fff;color:#0c1724;border-color:#fff}
-  .sv-btn[aria-pressed="true"] svg path{fill:currentColor}
+  .sv-btn[aria-pressed="true"] svg path,.sv-g[aria-pressed="true"] svg path{fill:currentColor}
   .fl-t{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,12px);opacity:0;z-index:9998;padding:11px 16px;border-radius:14px;background:#0c1724;color:#fff;font:500 14px/1.35 "DM Sans",system-ui,sans-serif;box-shadow:0 12px 30px rgba(0,0,0,.25);transition:.25s;max-width:calc(100vw - 32px)}
   .fl-t.on{opacity:1;transform:translate(-50%,0)}.fl-t a{color:#c8f06c;font-weight:700;margin-left:6px}
   </style>`);
@@ -94,6 +94,12 @@
     if (root) placeTracker();
     placeCards();
     document.querySelectorAll(".fl-b").forEach(paintBtn);
+    document.querySelectorAll(".sv-g").forEach((b) => {
+      const on = !!saves()[b.dataset.id];
+      if (b.dataset.on === String(on)) return;
+      b.dataset.on = on; b.setAttribute("aria-pressed", on);
+      b.setAttribute("aria-label", on ? "Saved. Tap to remove" : "Save"); b.title = on ? "Saved" : "Save";
+    });
     if (root) root.querySelectorAll(".sv-btn").forEach((b) => {
       const on = !!saves()[b.dataset.id];
       if (b.dataset.on === String(on)) return;
@@ -105,6 +111,7 @@
 
   document.addEventListener("click", (e) => {
     const f = e.target.closest(".fl-b"); if (f) { e.preventDefault(); e.stopPropagation(); toggleFollow(f.dataset.fk, f.dataset.fn); return; }
+    const g = e.target.closest(".sv-g"); if (g) { e.preventDefault(); e.stopPropagation(); toggleSave(g); return; }
     const s = root && e.target.closest(".pr-root .sv-btn"); if (s) { e.preventDefault(); toggleSave(s); }
   }, true);
   document.addEventListener("preme:change", paint);
