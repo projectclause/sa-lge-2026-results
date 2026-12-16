@@ -248,6 +248,10 @@
       .sp-mstrip .sp-day { width: 64px; font-size: 12px; text-align: center; padding: 0 4px; border-radius: 0; }
       .sp-mstrip > :first-child { margin-left: 8px; }
       .sc-list { display: block; }
+      /* seven match days across the screen, like a weekly schedule */
+      .sc-weeks a { flex: 0 0 calc(100% / 7); min-width: 0; padding: 11px 0 10px; }
+      .sc-weeks a b { font-size: 12.5px; }
+      .sc-weeks a small { font-size: 11px; white-space: nowrap; }
       .sc-weeks { margin: 0 -0px 0; }
       /* phone: score boxes the same size as the home page's results boxes (136 x 72, 4px gaps) */
       .sp-mstrip .sp-gm.sc { width: 136px; height: 72px; box-sizing: border-box; column-gap: 6px; padding: 7px 8px; }
