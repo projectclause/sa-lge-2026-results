@@ -659,7 +659,7 @@
 
 </head>
 <body class="sp">
-  <div class="sp-sample"><b>Beta.</b> News, scores, the bracket and all eight clubs’ squads are real, with sources linked. Player stats are goals from match reports; more detail arrives with our own data feed.</div>
+  <div class="sp-sample"><b>Beta.</b> News, scores, the bracket and all 16 Premiership clubs’ squads are real, with sources linked. Player stats are goals from match reports; more detail arrives with our own data feed.</div>
 
   <!-- desktop chrome -->
   <header class="sp-top"><div class="sp-top-in">
@@ -696,10 +696,10 @@
     ["ARR", "Golden Arrows", "Arrows", "#1e7d3a", "#f5d90a", "#fff", "King Zwelithini Stadium"],
   ].map(([id, n, s, c1, c2, ink, ground]) => ({ id, n, s, c1, c2, ink, ground }));
   const T = Object.fromEntries(TEAMS.map((t) => [t.id, t]));
-  // the other Betway Premiership clubs: no crest file yet, so a plain dark badge with the club code (no guessed colours)
-  [["STE", "Stellenbosch FC", "Stellenbosch"], ["TSG", "TS Galaxy", "TS Galaxy"], ["CHI", "Chippa United", "Chippa"], ["RIC", "Richards Bay", "Richards Bay"],
-   ["MAR", "Marumo Gallants", "Marumo Gallants"], ["SIW", "Siwelele", "Siwelele"], ["MIL", "Milford FC", "Milford"], ["KRU", "Kruger United", "Kruger United"]]
-    .forEach(([id, n, sh]) => { T[id] = { id, n, s: sh, c1: "#2b3440", c2: "#2b3440", ink: "#fff", ground: "" }; });
+  // the other Betway Premiership clubs; colours are the main colours of each club's crest
+  [["STE", "Stellenbosch FC", "Stellenbosch", "#9a7020", "#ffffff"], ["TSG", "TS Galaxy", "TS Galaxy", "#c8102e", "#181818"], ["CHI", "Chippa United", "Chippa", "#00005e", "#e00000"], ["RIC", "Richards Bay", "Richards Bay", "#1b2a5c", "#60a8d8"],
+   ["MAR", "Marumo Gallants", "Marumo Gallants", "#2e3a5a", "#787890"], ["SIW", "Siwelele", "Siwelele", "#007a33", "#ffffff"], ["MIL", "Milford FC", "Milford", "#0000b4", "#ffffff"], ["KRU", "Kruger United", "Kruger United", "#005fa8", "#90c0d8"]]
+    .forEach(([id, n, sh, c1, c2]) => { T[id] = { id, n, s: sh, c1, c2, ink: "#fff", ground: "" }; });
   const isMtn8Club = (id) => TEAMS.some((t) => t.id === id);
   // squads and bios live in data/sports/squads.js, loaded only when a club, player or match page needs them
   let BIO = {}, REAL_SQUAD = {}, squadsP = null;
@@ -1359,7 +1359,12 @@
     const c = SP_COMPS[cid], ms = cOf(c, id), nm = esc(cname(id)), cn = esc(c.name), hasG = ms.some((m) => m.gh);
     if (tab === "schedule") {
       const up = (c.fixtures || []).filter((m) => m.h === id || m.a === id);
-      return `<h1 class="sp-h1 sp-dsk">${nm} schedule</h1>${ms.length || up.length ? [...ms, ...up].map((m) => cCard(m, cLabel(c, m))).join("") : `<p class="cm-plain">${nm} haven’t played in the ${cn} yet.</p>`}`;
+      const all = [...ms, ...up]; if (!all.length) return `<p class="cm-plain">${nm} haven’t played in the ${cn} yet.</p>`;
+      const months = [...new Set(all.map((m) => m.date.slice(0, 7)))].sort(), want = location.hash.split("/")[6], now = todaySA().slice(0, 7);
+      const mo = months.includes(want) ? want : months.includes(now) ? now : months.find((x) => x > now) || months[months.length - 1];
+      const label = (ym) => { const d = new Date(ym + "-15T12:00:00"), yr = d.getFullYear() !== new Date(todaySA()).getFullYear() ? ` ’${String(d.getFullYear()).slice(2)}` : ""; return d.toLocaleDateString("en-GB", { month: "short" }).toUpperCase() + yr; };
+      const tabs = months.length > 1 ? `<nav class="sc-weeks sc-months" aria-label="Months">${months.map((ym) => { const n = all.filter((m) => m.date.startsWith(ym)).length; return `<a href="${ccHref(cid, id, "schedule")}/${ym}"${ym === mo ? ' aria-current="true"' : ""}><b>${label(ym)}</b><small>${n} ${n === 1 ? "GAME" : "GAMES"}</small></a>`; }).join("")}</nav>` : "";
+      return `<h1 class="sp-h1 sp-dsk">${nm} schedule</h1>${tabs}${all.filter((m) => months.length < 2 || m.date.startsWith(mo)).map((m) => cCard(m, cLabel(c, m))).join("")}`;
     }
     if (tab === "stats") {
       const r = cRec(c, id), all = c.clubs.map((x) => cRec(c, x)).filter((x) => x.gp), rank = (f, low) => all.length > 1 ? ord(1 + all.filter((x) => (low ? f(x) < f(r) : f(x) > f(r))).length) : "";
