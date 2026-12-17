@@ -659,7 +659,7 @@
 
 </head>
 <body class="sp">
-  <div class="sp-sample"><b>Beta.</b> News, scores, the bracket and all eight clubs’ squads are real, with sources linked. Player stats are goals from match reports; more detail arrives with our own data feed.</div>
+  <div class="sp-sample"><b>Beta.</b> News, scores, the bracket and all 16 Premiership clubs’ squads are real, with sources linked. Player stats are goals from match reports; more detail arrives with our own data feed.</div>
 
   <!-- desktop chrome -->
   <header class="sp-top"><div class="sp-top-in">
@@ -696,10 +696,10 @@
     ["ARR", "Golden Arrows", "Arrows", "#1e7d3a", "#f5d90a", "#fff", "King Zwelithini Stadium"],
   ].map(([id, n, s, c1, c2, ink, ground]) => ({ id, n, s, c1, c2, ink, ground }));
   const T = Object.fromEntries(TEAMS.map((t) => [t.id, t]));
-  // the other Betway Premiership clubs: no crest file yet, so a plain dark badge with the club code (no guessed colours)
-  [["STE", "Stellenbosch FC", "Stellenbosch"], ["TSG", "TS Galaxy", "TS Galaxy"], ["CHI", "Chippa United", "Chippa"], ["RIC", "Richards Bay", "Richards Bay"],
-   ["MAR", "Marumo Gallants", "Marumo Gallants"], ["SIW", "Siwelele", "Siwelele"], ["MIL", "Milford FC", "Milford"], ["KRU", "Kruger United", "Kruger United"]]
-    .forEach(([id, n, sh]) => { T[id] = { id, n, s: sh, c1: "#2b3440", c2: "#2b3440", ink: "#fff", ground: "" }; });
+  // the other Betway Premiership clubs; colours are the main colours of each club's crest
+  [["STE", "Stellenbosch FC", "Stellenbosch", "#9a7020", "#ffffff"], ["TSG", "TS Galaxy", "TS Galaxy", "#c8102e", "#181818"], ["CHI", "Chippa United", "Chippa", "#00005e", "#e00000"], ["RIC", "Richards Bay", "Richards Bay", "#1b2a5c", "#60a8d8"],
+   ["MAR", "Marumo Gallants", "Marumo Gallants", "#2e3a5a", "#787890"], ["SIW", "Siwelele", "Siwelele", "#007a33", "#ffffff"], ["MIL", "Milford FC", "Milford", "#0000b4", "#ffffff"], ["KRU", "Kruger United", "Kruger United", "#005fa8", "#90c0d8"]]
+    .forEach(([id, n, sh, c1, c2]) => { T[id] = { id, n, s: sh, c1, c2, ink: "#fff", ground: "" }; });
   const isMtn8Club = (id) => TEAMS.some((t) => t.id === id);
   // squads and bios live in data/sports/squads.js, loaded only when a club, player or match page needs them
   let BIO = {}, REAL_SQUAD = {}, squadsP = null;
@@ -1240,8 +1240,8 @@
   };
   const cLabel = (c, m) => c.kind === "league" ? (m.mw ? `Matchweek ${m.mw}` : "Betway Premiership") : m.round;
   const cGroups = (c) => { const all = [...c.matches, ...(c.fixtures || [])], key = (m) => c.kind === "league" ? String(m.mw || "?") : m.round; const ks = []; all.forEach((m) => { if (!ks.includes(key(m))) ks.push(key(m)); }); if (c.kind === "league") ks.sort((x, y) => (+x || 99) - (+y || 99)); else ks.sort((x, y) => c.rounds.indexOf(x) - c.rounds.indexOf(y)); return { ks, of: (k) => all.filter((m) => key(m) === k).sort((x, y) => x.date.localeCompare(y.date) || String(x.ko || "").localeCompare(String(y.ko || ""))) }; };
-  const cTable = (c, mini) => {
-    const rows = (mini ? c.table.slice(0, 6) : c.table).map((r) => `<tr><td class="pos">${r.pos}</td><td class="tm">${clubA(r.club, `${bdg(r.club, "b28")}<b>${r.club}</b>`, c.id)}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf}</td><td>${r.ga}</td><td class="${r.gd > 0 ? "gd-p" : r.gd < 0 ? "gd-n" : ""}">${r.gd > 0 ? "+" : ""}${r.gd}</td><td><b>${r.pts}</b></td>${mini ? "" : `<td class="fm"><span class="mt-form">${(r.form || "").split("").map((x) => `<i class="f-${x}">${x}</i>`).join("")}</span></td>`}</tr>`).join("");
+  const cTable = (c, mini, me) => {
+    const rows = (mini ? c.table.slice(0, 6) : c.table).map((r) => `<tr${r.club === me ? ` class="me" style="--me:${clubCol(me)}"` : ""}><td class="pos">${r.pos}</td><td class="tm">${clubA(r.club, `${bdg(r.club, "b28")}<b>${r.club}</b>`, c.id)}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf}</td><td>${r.ga}</td><td class="${r.gd > 0 ? "gd-p" : r.gd < 0 ? "gd-n" : ""}">${r.gd > 0 ? "+" : ""}${r.gd}</td><td><b>${r.pts}</b></td>${mini ? "" : `<td class="fm"><span class="mt-form">${(r.form || "").split("").map((x) => `<i class="f-${x}">${x}</i>`).join("")}</span></td>`}</tr>`).join("");
     return `<div class="lg-wrap"><div class="lg-scroll"><table class="lg"><thead><tr><th></th><th class="tm">Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>Pts</th>${mini ? "" : `<th class="fm">Form</th>`}</tr></thead><tbody>${rows}</tbody></table></div>
       <p class="lg-note">${esc(c.table_as_of || "")}. ${(c.table_src || []).map(srcA).filter(Boolean).length ? `Source: ${(c.table_src || []).map(srcA).filter(Boolean).join(" · ")}.` : ""} Form reads oldest to newest.</p></div>`;
   };
@@ -1335,7 +1335,7 @@
   };
   // ---------------- a club inside one competition (its results, stats and squad for that competition only) ----------------
   // One player can have different numbers in different competitions, so every stat here comes from that competition's matches alone.
-  const CCTABS = [["", "Home"], ["schedule", "Schedule"], ["stats", "Stats"], ["squad", "Squad"]];
+  const ccTabs = (c) => [["", "Home"], ["schedule", "Schedule"], ...(c.kind === "cup" ? (c.matches || []).length ? [["bracket", "Bracket"]] : [] : [["table", "Table"]]), ["stats", "Stats"], ["squad", "Squad"]];
   const cOf = (c, id) => (c.matches || []).filter((m) => m.h === id || m.a === id).sort((x, y) => x.date.localeCompare(y.date));
   const CUP_STAGE = { "Final": "finalists", "Semi-finals": "semi-finalists", "Quarter-finals": "quarter-finalists", "Round of 16": "round of 16" };
   const cStage = (c, id) => {
@@ -1359,7 +1359,12 @@
     const c = SP_COMPS[cid], ms = cOf(c, id), nm = esc(cname(id)), cn = esc(c.name), hasG = ms.some((m) => m.gh);
     if (tab === "schedule") {
       const up = (c.fixtures || []).filter((m) => m.h === id || m.a === id);
-      return `<h1 class="sp-h1 sp-dsk">${nm} schedule</h1>${ms.length || up.length ? [...ms, ...up].map((m) => cCard(m, cLabel(c, m))).join("") : `<p class="cm-plain">${nm} haven’t played in the ${cn} yet.</p>`}`;
+      const all = [...ms, ...up]; if (!all.length) return `<p class="cm-plain">${nm} haven’t played in the ${cn} yet.</p>`;
+      const months = [...new Set(all.map((m) => m.date.slice(0, 7)))].sort(), want = location.hash.split("/")[6], now = todaySA().slice(0, 7);
+      const mo = months.includes(want) ? want : months.includes(now) ? now : months.find((x) => x > now) || months[months.length - 1];
+      const label = (ym) => { const d = new Date(ym + "-15T12:00:00"), yr = d.getFullYear() !== new Date(todaySA()).getFullYear() ? ` ’${String(d.getFullYear()).slice(2)}` : ""; return d.toLocaleDateString("en-GB", { month: "short" }).toUpperCase() + yr; };
+      const tabs = months.length > 1 ? `<nav class="sc-weeks sc-months" aria-label="Months">${months.map((ym) => { const n = all.filter((m) => m.date.startsWith(ym)).length; return `<a href="${ccHref(cid, id, "schedule")}/${ym}"${ym === mo ? ' aria-current="true"' : ""}><b>${label(ym)}</b><small>${n} ${n === 1 ? "GAME" : "GAMES"}</small></a>`; }).join("")}</nav>` : "";
+      return `<h1 class="sp-h1 sp-dsk">${nm} schedule</h1>${tabs}${all.filter((m) => months.length < 2 || m.date.startsWith(mo)).map((m) => cCard(m, cLabel(c, m))).join("")}`;
     }
     if (tab === "stats") {
       const r = cRec(c, id), all = c.clubs.map((x) => cRec(c, x)).filter((x) => x.gp), rank = (f, low) => all.length > 1 ? ord(1 + all.filter((x) => (low ? f(x) < f(r) : f(x) > f(r))).length) : "";
@@ -1394,15 +1399,18 @@
         : `<p class="cm-plain">We don’t have ${nm}’s squad list yet.</p>${sc.length ? `<h2 class="sp-h2">${cn} scorers</h2>${sc.map(([n, g]) => lr(n, g, g === 1 ? "Goal" : "Goals")).join("")}` : ""}`;
       return `<div class="sp-seg" role="group"><button type="button" data-seg="team" aria-pressed="true">Team</button><button type="button" data-seg="player" aria-pressed="false">Player</button></div><div data-pane="team">${team}</div><div data-pane="player" hidden>${player}</div>`;
     }
+    if (tab === "table") return c.kind === "league" ? `<div class="lg-wrap"><h2 class="lg-h">${cn} ${esc(c.season)}</h2></div>${cTable(c, false, id)}` : compV(cid, "table");
+    if (tab === "bracket") return `<h2 class="sp-h2">${cn} bracket</h2>${cBracket(c)}`;
     if (tab === "squad") return REAL_SQUAD[id] ? squadH(id) : `<p class="cm-plain">We don’t have ${nm}’s squad list yet.</p>`;
-    // home: the club's latest results in this competition, next game, then its stories in this competition
-    const last = ms.filter((m) => m.hs != null).slice(-3).reverse(), nx = (c.fixtures || []).filter((m) => m.h === id || m.a === id).slice(0, 1);
+    // home, like the Pirates page: the club's last two games in this competition (next game if there is one) as small cards, then its stories
     const hasN = hasNews(cid);
     if (!hasN && cid !== "nedbank") needNews(cid).then(() => { const pg = (location.hash.replace(/^#\/?/, "") || "").split("/"); if (pg[0] === "c" && pg[1] === cid && pg[2] === "club" && !pg[4]) render(); });
-    const st = cid === "nedbank" ? "" : newsH(id, cid);
-    return `${nx.length ? `<h2 class="sp-h2">Next up</h2>${nx.map((m) => cCard(m, cLabel(c, m))).join("")}` : ""}
-      ${last.length ? `<h2 class="sp-h2">Latest results</h2>${last.map((m) => cCard(m, cLabel(c, m))).join("")}` : `<p class="cm-plain">${nm} haven’t played in the ${cn} yet.</p>`}
-      ${st}`;
+    const played = ms.filter((m) => m.hs != null), nx = (c.fixtures || []).filter((m) => m.h === id || m.a === id).slice(0, 1);
+    const card = (m) => { const w = m.hs != null ? cWin(m) : null, sc = (v, top) => m.hs != null ? `<span class="s">${v}</span>` : top && m.ko ? `<span class="s">${esc(m.ko)}</span>` : "";
+      const when = dShort(m.date);
+      return `<a class="sp-gm" href="${ccHref(cid, id, "schedule")}"><div class="t">${esc(c.kind === "league" && m.mw ? "MW " + m.mw : cLabel(c, m))}, ${esc(when)}</div><div class="r${w && w !== m.h ? " lose" : ""}">${bdg(m.h)} ${m.h}${sc(m.hs, true)}</div><div class="r${w && w !== m.a ? " lose" : ""}">${bdg(m.a)} ${m.a}${sc(m.as)}</div></a>`; };
+    const cards = [...played.slice(nx.length ? -1 : -2), ...nx];
+    return `${cards.length ? `<div class="sp-mnext">${cards.map(card).join("")}</div>` : `<p class="cm-plain">${nm} haven’t played in the ${cn} yet.</p>`}${cid === "nedbank" ? "" : newsH(id, cid)}`;
   };
   const compHead = (cid, tab) => { const c = SP_COMPS[cid], tabs = CTABS[ckind(c)];
     return `${NAVROW}<div class="sp-mh-mid">${FILLS.includes(cid) ? `<span class="lg-fill"${fillA(cid)}><img class="cm-logo" src="${esc(c.logo)}" alt=""></span>` : `<img class="cm-logo" src="${esc(c.logo)}" alt="">`}<b>${esc(c.name)}</b><small>${esc(c.season)}</small></div><nav class="sp-mtabs">${tabs.map(([k2, l]) => `<a href="samples/sports.html#/c/${cid}${k2 ? "/" + k2 : ""}"${k2 === (tab || "") ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`; };
@@ -1449,10 +1457,10 @@
       else if (page === "teams") { html = teamsV(); cur = "teams"; }
       else if (page === "c" && window.SP_COMPS && SP_COMPS[a] && b === "club" && T[c]) { const cc = SP_COMPS[a], t = T[c], tab = (location.hash.split("/")[5] || "");
         document.documentElement.style.setProperty("--mh", t.ink === "#111" ? t.c2 : t.c1); document.documentElement.style.setProperty("--av", clubCol(c));
-        const tabs = CCTABS.map(([k2, l]) => `<a href="${ccHref(a, c, k2)}"${k2 === tab ? ' aria-current="page"' : ""}>${l}</a>`).join(""), sub = `<img class="cm-logo cm-sub" src="${esc(cc.logo)}" alt="">${esc(cStage(cc, c))}`;
-        mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/c/${a}/clubs" aria-label="Back" data-back>‹</a>${tab ? `<span class="sp-mh-id">${bdg(c, "b40")}<b>${esc(t.n)}</b><small>${sub}</small></span>` : ""}<span class="sp-circ" style="visibility:hidden"></span></div>
+        const tabs = ccTabs(cc).map(([k2, l]) => `<a href="${ccHref(a, c, k2)}"${k2 === tab ? ' aria-current="page"' : ""}>${l}</a>`).join(""), sub = `<img class="cm-logo cm-sub" src="${esc(cc.logo)}" alt="">${esc(cStage(cc, c))}`;
+        mh = `<div class="sp-mh-row"><a class="sp-circ" href="samples/sports.html#/c/${a}/clubs" aria-label="Back" data-back>‹</a>${tab ? `<span class="sp-mh-id">${bdg(c, "b40")}<b>${esc(t.n)}</b><small>${sub}</small></span>` : ""}<button class="sp-circ" type="button" aria-label="More">•••</button></div>
           ${tab ? "" : `<div class="sp-mh-mid">${bdg(c, "b64")}<b>${esc(t.n)}</b><small>${sub}</small></div>`}<nav class="sp-mtabs">${tabs}</nav>`;
-        html = `<div class="sp-thead"><div class="sp-tid">${bdg(c, "b64")}<div><b>${esc(t.n)}</b><small>${sub}</small></div></div><nav class="sp-ttabs">${tabs}</nav></div>${compClubV(a, c, tab)}`; cur = "comp"; }
+        html = `<div class="sp-thead"><div class="sp-tid">${bdg(c, "b64")}<div><b>${esc(t.n)}</b><small>${sub}</small></div></div><nav class="sp-ttabs">${tabs}</nav><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow ${esc(t.s)}</button></div>${compClubV(a, c, tab)}`; cur = "comp"; }
       else if (page === "c" && window.SP_COMPS && SP_COMPS[a]) { const cc = SP_COMPS[a], tb = CTABS[ckind(cc)];
         html = `<div class="cm-dhead">${FILLS.includes(a) ? `<span class="lg-fill"${fillA(a)}><img class="cm-logo" src="${esc(cc.logo)}" alt=""></span>` : `<img class="cm-logo" src="${esc(cc.logo)}" alt="">`}<h1>${esc(cc.name)}</h1><nav>${tb.map(([k2, l]) => `<a href="samples/sports.html#/c/${a}${k2 ? "/" + k2 : ""}"${k2 === (b || "") ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav></div>` + compV(a, b || "", c ? decodeURIComponent(c) : undefined);
         mh = compHead(a, b); cur = "comp"; }
