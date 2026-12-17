@@ -306,6 +306,16 @@
     .hm-pill { display: inline-flex; align-items: center; gap: 9px; padding: 7px 16px 7px 10px; border: 1.5px solid #9a9a9a; border-radius: 999px; font: 700 15px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; color: #333; text-decoration: none; background: #fff; }
     .hm-pill img { height: 18px; width: auto; }
     .hm-sec .hm-pill { margin-bottom: 16px; }
+    /* competition carousel on the Sports home */
+    .hm-carousel { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; padding: 18px 0 4px; }
+    .hm-carousel::-webkit-scrollbar { display: none; }
+    .hm-carousel .hm-pill { flex: none; cursor: pointer; position: relative; }
+    .hm-carousel .hm-pill.on { background: #121212; color: #fff; border-color: #121212; }
+    .hm-carousel .hm-pill img { background: #fff; border-radius: 3px; }
+    .hm-live { width: 8px; height: 8px; border-radius: 50%; background: #d4232a; margin-left: 2px; }
+    .hm-panel .hm-sec > .hm-pill { display: none; }
+    .hm-panel .hm-sec:first-child { padding-top: 14px; }
+    @media (max-width: 760px) { .hm-carousel { padding: 18px 16px 4px; } }
     .hm-h { font: 800 30px/1.1 var(--font); letter-spacing: -.01em; margin: 16px 0 16px; color: var(--sp-ink); }
     .hm-more { display: inline-block; margin: 6px 0 6px; font: 600 15.5px/1.3 var(--font); color: var(--sp-ink); text-decoration: underline; text-underline-offset: 3px; }
     @media (max-width: 760px) { .hm-feed { background: #f4f4f4; padding: 0 0 6px; } .hm-sec { padding: 18px 16px 4px; border-top: 0; } .hm-sec .hm-pill { margin-bottom: 15px; } .hm-sec .nw-grid { margin: 0; } .hm-more { margin: 12px 6px 4px; } }
@@ -812,14 +822,21 @@
       return `<section class="hm-sec">${pill}<h2 class="sp-h1">${esc(c.name)}</h2>${w ? `<p class="hm-sub">${esc(cname(w))} won the ${esc(c.name)}</p>` : ""}<div class="sc-list sc-clist cm-list">${(fin ? [fin] : c.matches.slice(-3)).map((m) => cCard(m, m.round)).join("")}</div><a class="hm-more" href="samples/sports.html#/c/${c.id}/bracket">Full bracket ›</a></section>`; }
     return `<section class="hm-sec">${pill}<h2 class="sp-h1">${esc(c.name)}</h2><div class="cm-box"><b>Starts in January</b><p>All 32 clubs are confirmed; the round of 32 draw is expected in January 2027. The final is on ${esc((c.round_dates || {}).final || "1 May 2027")}.</p></div><a class="hm-more" href="samples/sports.html#/c/${c.id}">See the clubs and dates ›</a></section>`;
   };
-  const homeNewsH = () => {
+  // Sports home: a carousel of competition pills (the one being played first, then by latest match; not started last).
+  // Tap a pill to show that competition below; the first one is shown to start with.
+  let homeSel = null;
+  const homeItems = () => {
     const nowD = todaySA(), mtnLast = M.map((m) => m.d).sort().pop();
-    const items = [{ id: "mtn8", last: mtnLast, live: false, soon: false, html: mtn8FeedH }];
+    const items = [{ id: "mtn8", name: "MTN 8", short: "MTN 8", logo: "assets/sports/mtn8.webp", last: mtnLast, live: false, soon: false, html: mtn8FeedH }];
     Object.values(window.SP_COMPS || {}).forEach((c) => { const ds = c.matches.map((m) => m.date).sort(), up = (c.fixtures || []).some((m) => m.date >= nowD);
-      items.push({ id: c.id, last: ds[ds.length - 1] || "", live: up && ds.length > 0, soon: !ds.length, html: () => compFeedH(c) }); });
-    items.sort((a, b) => (b.live - a.live) || (a.soon - b.soon) || b.last.localeCompare(a.last));
-    return items.map((x) => x.html()).join("");
+      items.push({ id: c.id, name: c.name, short: c.short, logo: c.logo, last: ds[ds.length - 1] || "", live: up && ds.length > 0, soon: !ds.length, html: () => compFeedH(c) }); });
+    return items.sort((a, b) => (b.live - a.live) || (a.soon - b.soon) || b.last.localeCompare(a.last));
   };
+  const homeNewsH = () => {
+    const items = homeItems(), cur = items.find((x) => x.id === homeSel) || items[0];
+    return `<nav class="hm-carousel" aria-label="Competitions">${items.map((x) => `<button type="button" class="hm-pill${x === cur ? " on" : ""}" data-hm="${x.id}" aria-pressed="${x === cur}" aria-label="${esc(x.name)}"><img src="${esc(x.logo)}" alt="">${esc(x.short)}${x.live ? `<i class="hm-live" title="Being played now"></i>` : ""}</button>`).join("")}</nav><div class="hm-panel">${cur.html()}</div>`;
+  };
+  document.addEventListener("click", (e) => { const b = e.target.closest && e.target.closest("[data-hm]"); if (!b) return; homeSel = b.dataset.hm; const f = document.querySelector(".hm-feed"); if (!f) return; const x = document.querySelector(".hm-carousel").scrollLeft; f.innerHTML = homeNewsH(); const c = document.querySelector(".hm-carousel"); c.scrollLeft = x; const on = c.querySelector(".on"); if (on) on.scrollIntoView({ inline: "nearest", block: "nearest" }); });
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".nw-rounds button"); if (!b) return;
     newsRound = b.dataset.round;
