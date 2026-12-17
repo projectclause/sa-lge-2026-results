@@ -70,7 +70,7 @@ PEOPLE = [
   { "k" => "modiba", "n" => "Aubrey Modiba", "club" => "SUN", "role" => "Defender", "img" => "assets/sports/players/mamelodi-sundowns/aubrey-modiba.jpg", "re" => /\bModiba\b/ },
   { "k" => "ndlovu", "n" => "Siyanda Ndlovu", "club" => "SUN", "role" => "Player", "img" => "assets/sports/players/mamelodi-sundowns/siyanda-ndlovu.jpg", "re" => /\bSiyanda Ndlovu\b|\bNdlovu:/ },
   { "k" => "cardoso", "n" => "Miguel Cardoso", "club" => "SUN", "role" => "Coach", "re" => /(?<!Daniel )\bCardoso\b/ },
-  { "k" => "ouaddou", "n" => "Abdeslam Ouaddou", "club" => "ORL", "role" => "Coach", "re" => /\bOuaddou\b/ },
+  { "k" => "ouaddou", "n" => "Abdeslam Ouaddou", "club" => "ORL", "role" => "Coach", "img" => "assets/sports/staff/orlando-pirates/abdeslam-ouaddou.jpg", "re" => /\bOuaddou\b/ },
   { "k" => "chaine", "n" => "Sipho Chaine", "club" => "ORL", "role" => "Goalkeeper", "img" => "assets/sports/players/orlando-pirates/sipho-chaine.jpg", "re" => /\bChaine\b/ },
   { "k" => "lungu", "n" => "Gamphani Lungu", "club" => "ORL", "role" => "Forward", "img" => "assets/sports/players/orlando-pirates/gamphani-lungu.jpg", "re" => /\bLungu\b/ },
   { "k" => "mbuthuma", "n" => "Yanela Mbuthuma", "club" => "ORL", "role" => "Striker", "img" => "assets/sports/players/orlando-pirates/yanela-mbuthuma.jpg", "re" => /\bMbuthuma\b/ },
