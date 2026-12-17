@@ -747,7 +747,7 @@
 
   // ---------------- helpers ----------------
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-  const CREST = new Set(["DUR", "SEK", "SUN", "ORL", "KAI", "AMA", "POL", "ARR"]); // clubs whose crest file is in assets/sports
+  const CREST = new Set(["DUR", "SEK", "SUN", "ORL", "KAI", "AMA", "POL", "ARR", "STE", "TSG", "CHI", "RIC", "MAR", "SIW", "MIL", "KRU"]); // clubs whose crest file is in assets/sports
   // player photos sit on the club's header colour, like the Athletic: cut-outs are .webp beside each .jpg (the .jpg is the fallback)
   // the header colour, unless it is black (Pirates, Chiefs, Polokwane): then the club's other colour, so faces stand out
   const clubCol = (id) => { const t = T[id]; if (!t) return "#ddd"; const h = t.ink === "#111" ? t.c2 : t.c1, o = h === t.c1 ? t.c2 : t.c1; return h === "#111111" && o !== "#ffffff" ? o : h; };
