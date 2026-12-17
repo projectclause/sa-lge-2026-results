@@ -155,13 +155,14 @@
    "id": "leave-to-appeal",
    "cat": "Appeal",
    "h": "Mendelsohn applies for leave to appeal the UCT Gaza ruling",
-   "dek": "Professor Adam Mendelsohn has lodged an application for leave to appeal the Western Cape High Court ruling on UCT’s Gaza resolutions, Politicsweb and News24 report.",
+   "dek": "Professor Adam Mendelsohn has lodged an application for leave to appeal the Western Cape High Court ruling on UCT’s Gaza resolutions, Politicsweb and News24 report. TimesLIVE reports that the bid comes amid claims of a R660m funding risk.",
    "brief": [
-    "An application for leave to appeal the Western Cape High Court ruling on UCT’s Gaza resolutions has been lodged, Politicsweb reports.",
-    "News24 reports that Mendelsohn claims a R200m donor risk was hidden from UCT’s council."
+    "Mendelsohn has applied for leave to appeal the Western Cape High Court’s ruling upholding UCT’s Gaza resolutions, Politicsweb and News24 report.",
+    "TimesLIVE reports the appeal bid comes amid claims that the resolutions put R660m in funding at risk."
    ],
    "auto": true,
    "r": [
+    "u26",
     "u25",
     "u23"
    ]
@@ -260,6 +261,20 @@
   }
  ],
  "reports": [
+  {
+   "id": "u26",
+   "d": "2026-12-17",
+   "t": "2026-12-17T02:30:00Z",
+   "scope": "South Africa",
+   "src": "TimesLIVE",
+   "logo": "timeslive",
+   "h": "UCT professor seeks appeal over Gaza resolutions amid claims of R660m funding risk",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZEs3Zk16ajhRWnE0QmNFd2pHV0NIeEViY0ViM2tYclBoWjQyR1R2bzVrdzQwM2V6TGJIU3d6Y1lPR0t1NzZDN2NveU16RE5pWFdwTlFmUFphaE1ud3FUY1VOelkyYzh2X05jU1dGczVmQkZGcWVjcTlaandRdE5rbHkyY3BhNVZPVFF4UHZjWF9xWXpIci1aay1UZTdVQ0NzR2tRMWtFLXgzSlNqcFdGZ0E4andxNW9DWVdxNnlJamJQTFUtdDNFU05xV3hadElSY0RXenJR?oc=5",
+   "who": [
+    "mendelsohn"
+   ],
+   "auto": true
+  },
   {
    "id": "u25",
    "d": "2026-12-15",
@@ -601,5 +616,5 @@
    ]
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
