@@ -585,6 +585,10 @@
     .nw-outs { display: flex; flex-wrap: wrap; gap: 8px; }
     .nw-o { display: inline-flex; align-items: center; gap: 7px; font: 500 13px/1 var(--font); background: #f4f4f4; border-radius: 10px; padding: 5px 10px 5px 5px; max-width: 100%; }
     .nw-o i { width: 24px; height: 24px; border-radius: 7px; background: #121212; color: #fff; display: grid; place-items: center; font: 800 9.5px/1 var(--font); font-style: normal; flex: none; }
+    .nw-o i.oi { background: #fff; box-shadow: inset 0 0 0 1px #e2e2e2; overflow: hidden; }
+    .nw-o i.oi img, .nw-ow img { filter: grayscale(1); opacity: .75; }
+    .nw-o i.oi img { width: 84%; height: 84%; object-fit: contain; }
+    .nw-ow { padding: 5px 12px; height: 34px; box-sizing: border-box; } .nw-ow img { height: 16px; width: auto; max-width: 110px; display: block; }
     .nw-all { margin-top: 12px; }
     .nw-vs { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
     .nw-v { display: flex; align-items: center; gap: 10px; min-width: 0; }
@@ -806,6 +810,10 @@
   const ini = (n) => String(n).split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
   const sur = (n) => { const w = String(n).split(" "); return w.length > 2 ? w.slice(1).join(" ") : w[w.length - 1]; }; // "Da Cruz", "van Wyk"
   const oInit = (o) => String(o).replace(/^The /, "").replace(/\.(com|co\.za)$/i, "").split(/[\s.]+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+  // outlet logos, shown in grey: a square icon in place of the letters, or the wordmark on its own when the outlet has no icon
+  const OUTLET_LOGO = {"IOL": ["iol.svg", "i"], "Goal.com": ["goal.svg", "w"], "Soccer Laduma": ["soccer-laduma.webp", "i"], "KickOff": ["kickoff.webp", "i"], "SABC News": ["sabc-news.webp", "i"], "The South African": ["the-south-african.webp", "i"], "Vodacom Soccer": ["vodacom-soccer.webp", "i"], "EWN": ["ewn.svg", "w"], "The Citizen": ["the-citizen.webp", "w"], "FARPost ZA": ["farpost.webp", "i"], "SuperSport": ["supersport.webp", "i"], "SABC Sport": ["sabc-sport.webp", "i"], "TimesLIVE": ["timeslive.svg", "w"], "Sowetan": ["sowetan.svg", "w"], "iDiski Times": ["idiski-times.webp", "i"]};
+  const oChip = (o) => { const L = OUTLET_LOGO[o]; if (L && L[1] === "w") return `<span class="nw-o nw-ow" title="${esc(o)}"><img src="assets/sports/outlets/${L[0]}" alt="${esc(o)}" loading="lazy"></span>`;
+    return `<span class="nw-o" title="${esc(o)}">${L ? `<i class="oi"><img src="assets/sports/outlets/${L[0]}" alt="" loading="lazy"></i>` : `<i>${esc(oInit(o))}</i>`}${esc(o)}</span>`; };
   const pbdg = (p) => p.club ? bdg(p.club, "b16") : ""; // police and other officials have no club badge
   const pring = (p, max) => { const t = T[p.club] || { c1: "#5a6573", ink: "#fff" }; return `<span class="nw-ring" style="--p:${Math.max(8, Math.round(p.reports / max * 100))}%">${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy" decoding="async">` : `<i style="background:${t.c1};color:${t.ink}">${esc(ini(p.n))}</i>`}<span class="n">${p.reports}</span></span>`; };
   const repA = (r) => `${isPSL(r.url) ? '<div class="nw-rep">' : `<a class="nw-rep" href="${esc(r.url)}" target="_blank" rel="noopener">`}<span class="nw-sc${r.scope === "International" ? " intl" : ""}">${r.scope === "International" ? "International" : "South Africa"} · ${esc(r.src)}</span><b>${esc(r.h)}</b><small>${esc(fmtN(r.d))}</small>${isPSL(r.url) ? "</div>" : "</a>"}`;
@@ -814,7 +822,7 @@
   const coverH = (t) => {
     const vs = t.voices || [], named = new Set(vs.map((v) => v.o)), rest = t.outlets.filter((o) => !named.has(o));
     const vH = vs.map((v) => `<span class="nw-v"><i>${esc(ini(v.n))}</i><span><b>${esc(v.n)}</b><small>${esc(v.o)}${v.reports > 1 ? ` · ${v.reports} reports` : ""}</small></span></span>`).join("");
-    const oH = rest.map((o) => `<span class="nw-o" title="${esc(o)}"><i>${esc(oInit(o))}</i>${esc(o)}</span>`).join("");
+    const oH = rest.map(oChip).join("");
     return vs.length ? `<p class="clbl">People covering this story</p><div class="nw-vs">${vH}</div>${rest.length ? `<p class="nw-sub">Also reported by (no named reporter)</p><div class="nw-outs">${oH}</div>` : ""}`
       : `<p class="clbl">Outlets covering this story</p><div class="nw-outs">${oH}</div>`;
   };
