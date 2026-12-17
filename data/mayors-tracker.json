@@ -66,6 +66,34 @@
   ],
   "reports": [
     {
+      "id": "m291",
+      "d": "2026-12-15",
+      "t": "2026-12-15T11:04:05Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Joburg City and Ekurhuleni settle a portion of their municipal debt",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFZYVXFEQ3J6QVdNV0xjRkFCMmlxSHBHVmZ3cEdnemxEVHVTbGpyNTNWY3dBeEc2SHVTODJxOG9mUDlHc1dQRUppelFRRkstYXdFRWQ2QkltS0MyY2xyZ2J6MjlfZHdBS3d0LWJoUzNhdVMxVEc3UGpVYnZDX3NSMzlJaFU0aWdIRnpDLU1CRzhNeks3UlEwMDlrb2Rud1JWRTNVYQ?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m290",
+      "d": "2026-12-17",
+      "t": "2026-12-17T09:05:41Z",
+      "scope": "International",
+      "src": "Reuters",
+      "logo": "reuters",
+      "h": "New Johannesburg mayor's ANC alliance complicates his campaign to fix the city",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0ROcmVhWmdOOXh6V2MwWWNYTmNmeGVFY0dtVWp3c0w1Mmo2THhjTWJLbjJGZVR3TkR6a0Y3eWR0VnVyOXZ6S2JtY2dJbGM5WlpaYTJwUUk3YTNpd3kxSXEzSE51QW1qeFU3SUxXT1ZmWjRxT28wZUdWWjhJYUNsUE4yaWZiQ0RNbzEyMUllLWVoNEo2VHJnTDRTM3hpMWVTdnd5dzNQQkhNbWgtR2FDd3ZpLUF0U2FlN3Vr?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
       "id": "m289",
       "d": "2026-12-17",
       "t": "2026-12-17T04:45:34Z",
@@ -3959,6 +3987,8 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m291",
+        "m290",
         "m287",
         "m285",
         "m280",

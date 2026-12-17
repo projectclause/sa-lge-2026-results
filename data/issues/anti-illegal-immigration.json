@@ -318,6 +318,20 @@
  ],
  "stories": [
   {
+   "id": "eff",
+   "cat": "Politics",
+   "h": "EFF accuses March and March of exploiting poor South Africans to fuel xenophobia",
+   "dek": "The Economic Freedom Fighters have accused the March and March movement of exploiting poor South Africans to fuel xenophobia, Sunday World reports.",
+   "brief": [
+    "The EFF accuses March and March of using poor South Africans to stoke xenophobia, according to Sunday World.",
+    "The report gives no further detail of the EFF's claims or any response from March and March."
+   ],
+   "auto": true,
+   "r": [
+    "m15"
+   ]
+  },
+  {
    "id": "latest",
    "cat": "Latest",
    "h": "WATCH: eThekwini fails to have judge removed from foreign nationals’ accommodation case",
@@ -470,6 +484,18 @@
   }
  ],
  "reports": [
+  {
+   "id": "m15",
+   "d": "2026-12-17",
+   "t": "2026-12-17T08:39:05Z",
+   "scope": "South Africa",
+   "src": "Johannesburg Sunday World",
+   "logo": "sundayworld",
+   "h": "EFF accuses March and March of exploiting poor South Africans to fuel xenophobia",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcHdsaGdZckhlcE1qX0FoTTZjZXJ3d3FNLW9PckI2TmhYalJ1S1ZDbExmOG9naGV3MUN1YV9yN2M1VTZxamluMlV0QkFBUm5kdjBzYXBuQkZ6dWlZMWVZWnBHTkFlYTRPcndSRVJuOF8xMC1LclFfTlZuN2xRcjZ0RkFfZGJoOF9vMlZVX3ZXdmZKSzNkRUppdlBHeU9STFBFU1YwOGk5UzJmVFUxYlJuRUNLNnB6NXc?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "m14",
    "d": "2026-12-15",
@@ -784,5 +810,5 @@
    "who": []
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

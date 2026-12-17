@@ -96,6 +96,30 @@
  ],
  "reports": [
   {
+   "id": "u142",
+   "d": "2026-12-17",
+   "t": "2026-12-17T08:37:35Z",
+   "scope": "International",
+   "src": "BBC",
+   "logo": "bbc",
+   "h": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMYklZQnc4Sm5CLXc1MnhpU0U1TWxVTHlYTkJYbmhKQ0htc3JmS25pWWxzWUpwWWFEdlEweUh4NjRjX09kaVVRdGlvLWdWeVowZ2o3aF9JVm5WX1U?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u141",
+   "d": "2026-12-17",
+   "t": "2026-12-17T10:25:30Z",
+   "scope": "South Africa",
+   "src": "SABC News",
+   "logo": "sabcnews",
+   "h": "MPs slam ministers’ absence at SA–US AGOA emergency briefing",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNTNzczBCMVNWVGhNeGhMR2NQVnBwRUdpeVBndzlTVndqZ0JOb1psV0NqX3Qtc1dVR2hETjRtQ2NSRmk4RUZ4WU5YZ0o1Tk5FV3JiZk13ZnJFclV0eklMX2RvS2FPMl9CRjZiVWQzeTlWYUdSSU9TWV81emN1ZnBTS0t0bjBweEJUWGRBUDVxeEg5blVuVGhfWGlR?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
    "id": "u140",
    "d": "2026-12-17",
    "t": "2026-12-17T06:59:47Z",
@@ -2053,6 +2077,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u142",
     "u140",
     "u139",
     "u137",
@@ -2123,6 +2148,7 @@
     "In November, Ramaphosa said he was “not really holding any hope” of saving AGOA and that South Africa is turning to new markets, News24 reported"
    ],
    "r": [
+    "u141",
     "u138",
     "u116",
     "u75",

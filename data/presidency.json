@@ -9,6 +9,48 @@
   },
   "reports": [
     {
+      "id": "p211",
+      "d": "2026-12-17",
+      "t": "2026-12-17T10:13:26Z",
+      "scope": "South Africa",
+      "src": "South African Government News Agency",
+      "logo": null,
+      "h": "President Ramaphosa mourns passing of Minister Nyhontso’s son",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHhrc0Qyd05GeGJMSHZ1di1xUW9fZjRaLWV2d2FQbTRLYks3Y3dvcVU2bS1JOHpIRFFNanNvVTVNNmx2ZEEzeVZicVZnMmNiYnJtUEVZUDd2RVdrSTlUNV9xWERLUGdKSTZxcTRsUEZqbjA5MkxYSUw3NVJHQXFOTmZFTGQzckdMYWtVTnBUb3BTNVRxeDVzdVV5ZXE?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p210",
+      "d": "2026-12-17",
+      "t": "2026-12-17T10:33:04Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "President Ramaphosa extends condolences to the Nyhontso family",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSVY5VndnZ0hpWG90OVU5MjFla2J5c1UyelRhSVMtZGgwVXY3Q0RQNnd6WHIwMGItb1JCTFBKMU5Tdk0yTW95cF9XVU9Lc1RLazlndVJ1S3FuenU3OVZCRnJsVGZUakM1M01rN1RVVDNaWWh0NW9ZUGxhLUtEaHpMQW5WWFRCczhMajREN2pVN1FJWVNaT21VcV80M0FDdw?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p209",
+      "d": "2026-12-17",
+      "t": "2026-12-17T10:49:19Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "Ramaphosa mourns Nyhontso’s 11-year-old son after tragic pool death",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeHNiV3kydEJnbDZYc3E2XzFKSnlMM19xQjFnUG1maFZyenZSeHl2eXZuSUFBSGJzcUlOQnpfVWo3N1hTNTJ6MGwyNUJfeWRvV2tUQUhBTEhLNEx2TEVEOWszU2ZoZFhWWEwxR0ZIbDhBem5TeUR4el9Qd0hGampDXzAyNTl6WjZLMnl1My1SQ3pkNTdMRGRnb2xpNWdSN2s?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p208",
       "d": "2026-12-17",
       "t": "2026-12-17T06:40:50Z",
@@ -2778,6 +2820,23 @@
     }
   ],
   "stories": [
+    {
+      "id": "nyhontso-condolences",
+      "cat": "Presidency",
+      "h": "Ramaphosa mourns the death of Minister Nyhontso’s son",
+      "dek": "President Cyril Ramaphosa has extended condolences to the family of Minister Mzwanele Nyhontso after the death of his 11-year-old son in a pool, The Citizen, SABC News and the South African Government News Agency report.",
+      "brief": [
+        "Ramaphosa has mourned the death of Minister Nyhontso’s son, the South African Government News Agency reports.",
+        "The Citizen reports the boy was 11 and died in a pool.",
+        "SABC News reports the President extended condolences to the Nyhontso family."
+      ],
+      "auto": true,
+      "r": [
+        "p211",
+        "p210",
+        "p209"
+      ]
+    },
     {
       "id": "gbvf-golf-day",
       "cat": "Government",
