@@ -9,6 +9,62 @@
   },
   "reports": [
     {
+      "id": "p215",
+      "d": "2026-12-17",
+      "t": "2026-12-17T11:48:50Z",
+      "scope": "South Africa",
+      "src": "Briefly News",
+      "logo": "briefly",
+      "h": "“The nation mourns with you”: Ramaphosa pays tribute to Azania Nyhontso",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMURpdk00X0NVR0RKMkxtYzl3YWpVbWhINnFEWDJfV0F4LVVqTDNMbmN6XzlIVi04NXVoOW9IM1Z5cHNidzdKTXhWS0x2VlpQRmdCTFRLZDVVNVJvcmkzYkhUTHVVSHZnbzVnZzQ3Z3llQU96NlBGOGJTUmM1aVRWWjNMMXlEWHNjZmhtelU0QWtyLVhrTTNwOXJiWVlvNzhEcDNsdXZXcGllcDd0?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p214",
+      "d": "2026-12-17",
+      "t": "2026-12-17T12:16:29Z",
+      "scope": "South Africa",
+      "src": "The South African",
+      "logo": "thesouthafrican",
+      "h": "‘Words escape us’: Ramaphosa mourns Minister Nyhontso’s son, 11",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjhqcmFwWWZIcWI3VS1iY1NxTVZKNC1SSEpSaHRhNjlpSlRPcTJYbDlvZ1EyNXRtODUzZWk0Q2RmWGlHbkN3Wi1XZUVaTWJ3Q3psZTdNSXh4TEV6Y1UwRHBpOUFhdkVyYldraWdKVmNvUUhJX2h0aXVtUlk0WV9Md3RSTVZrMm1rNXk3R1hlOVVUc3lyMDZ1LTkteG0?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p213",
+      "d": "2026-12-17",
+      "t": "2026-12-17T12:22:13Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "‘Words escape us’: Ramaphosa, political leaders comfort Nyhontso after son’s death",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOUY1VEZob0xJQ1lmWGs3LW5pUHNsSGd6UEk2M1dKQzI1ekRWWVNFcFQ1cF90ZUJsTzZCOHJqQ2JLbnYyWWxJeUNBZGNoakxBRjRCZWNvZFRBOHRZMVlLbDdmVzQyX1hBekR5NUp5V0hFOXhBWHNtVG11TUZ3RW1FRWVsdTNxM0N6ZjVjSm9aN1JBdFBod1kzLXIxQXlTTkxtNllDcXYwRHB4cXZ3RHRUeHBWckcydU94MFNv?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p212",
+      "d": "2026-12-17",
+      "t": "2026-12-17T12:51:35Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "WATCH | Mashatile and Gayton McKenzie Meet Robert Sobukwe’s Family Ahead of Reconciliation Day",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR0diMkYwUDB5em5ZRU5SXzJ4UnZxR05ISlFZRFhmb2kySFk2b0ExZk5Pd1BiQTE2VkZHb3JYZGZKOFI5N3NUZEdaajJ5OUxOVWpTSGk5eVcxWGh6TUlHU2tNUFN6ZzJkN1BtRzQzdmp0SGxzS2VveHBDQnh2LTdGY25KcmJhMV9MM29JTkV1NkhQXzVSeDJPbjBKNldGbmRiRGlYMHNQOGVvQ1BjR0hfdWpjd2d4M3pmaVE?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
       "id": "p211",
       "d": "2026-12-17",
       "t": "2026-12-17T10:13:26Z",
@@ -2824,14 +2880,17 @@
       "id": "nyhontso-condolences",
       "cat": "Presidency",
       "h": "Ramaphosa mourns the death of Minister Nyhontso’s son",
-      "dek": "President Cyril Ramaphosa has extended condolences to the family of Minister Mzwanele Nyhontso after the death of his 11-year-old son in a pool, The Citizen, SABC News and the South African Government News Agency report.",
+      "dek": "President Cyril Ramaphosa has extended condolences to the family of Minister Mzwanele Nyhontso after the death of his 11-year-old son, Azania, in a pool, The Citizen, SABC News, the South African Government News Agency and Briefly News report. News24 and The South African quote him saying “words escape us”.",
       "brief": [
-        "Ramaphosa has mourned the death of Minister Nyhontso’s son, the South African Government News Agency reports.",
-        "The Citizen reports the boy was 11 and died in a pool.",
-        "SABC News reports the President extended condolences to the Nyhontso family."
+        "Ramaphosa has sent condolences to Minister Mzwanele Nyhontso after the death of his 11-year-old son in a pool, several outlets report.",
+        "Briefly News names the boy as Azania Nyhontso and reports Ramaphosa said “the nation mourns with you”.",
+        "News24 reports Ramaphosa and other political leaders comforted Nyhontso, quoting the words “words escape us”."
       ],
       "auto": true,
       "r": [
+        "p215",
+        "p214",
+        "p213",
         "p211",
         "p210",
         "p209"
@@ -2932,13 +2991,14 @@
       "h": "Mashatile leads the national Reconciliation Day commemoration in Robert Sobukwe Town",
       "dek": "Deputy President Paul Mashatile has led the 2026 national Reconciliation Day commemoration at Robert Sobukwe Town in the Eastern Cape, calling for unity, EWN and Central News South Africa report, and urging South Africans to reject racism and division, News24 reports. IOL, TimesLIVE and the South African Government News Agency report he said reconciliation cannot replace justice, and IOL reports he condemned attacks on Robert Sobukwe’s grave.",
       "brief": [
-        "Mashatile led the national Reconciliation Day commemoration at Robert Sobukwe Town in the Eastern Cape, EWN and Central News South Africa report.",
-        "He urged South Africans to reject racism and division, News24 reports.",
-        "He said reconciliation cannot replace justice, IOL, TimesLIVE and the South African Government News Agency report.",
-        "IOL reports he condemned attacks on Robert Sobukwe’s grave, saying “we cannot celebrate reconciliation” amid them."
+        "Mashatile led the national Reconciliation Day commemoration at Robert Sobukwe Town in the Eastern Cape, calling for unity, EWN and Central News South Africa report.",
+        "Ahead of the event, Mashatile and Gayton McKenzie met Robert Sobukwe’s family, Central News South Africa reports.",
+        "IOL, TimesLIVE and SAnews report he said reconciliation cannot replace justice.",
+        "IOL reports he condemned attacks on Sobukwe’s grave."
       ],
       "auto": true,
       "r": [
+        "p212",
         "p207",
         "p205",
         "p204",

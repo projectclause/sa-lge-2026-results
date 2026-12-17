@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m292",
+      "d": "2026-12-17",
+      "t": "2026-12-17T11:09:53Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "No more DStv and bring your own lunch: Nelson Mandela Bay mayor cuts councillors' perks",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzJaWTBTX3BmbGFTcEdXQ2htQmhucVU0Q3V0OFNEbHQ1R0hLWjJWaTM1WHZOVnhjME1ZelB2WWJoSHMwOWc2WHNTVldYcTV3S2NZNkZhdXctSG1zeE9LZ1ZVc19uU1ctY1FFY3pnV3RTN2JIVzV5N1RUR3IxRnJpNmU4cHZ6Uk9WbU5JUzIzeGxySnhhRExBT2xnTVM3a1drWWNfT29idzdMZWIzVXZJQXhvT1htWDJhNFE?oc=5",
+      "who": [
+        "nma"
+      ],
+      "auto": true
+    },
+    {
       "id": "m291",
       "d": "2026-12-15",
       "t": "2026-12-15T11:04:05Z",
@@ -4316,6 +4330,7 @@
         "HeraldLIVE reports the metro secured a R7.2bn investment amid severe job losses, and eNCA that a “jobs bloodbath” looms in Gqeberha"
       ],
       "r": [
+        "m292",
         "m283",
         "m281",
         "m257",
