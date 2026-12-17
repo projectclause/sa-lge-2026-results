@@ -307,6 +307,14 @@
     .hm-pill img { height: 18px; width: auto; }
     .hm-sec .hm-pill { margin-bottom: 16px; }
     /* competition carousel on the Sports home */
+    /* date and league pills on the Sports home, like Business: round logo, name, selected pill filled */
+    .hm-date { font: 700 18px/1.2 var(--font); color: var(--sp-ink); margin: 22px 0 0; }
+    .hm-carousel .hm-lg { flex: none; display: inline-flex; align-items: center; gap: 10px; padding: 6px 18px 6px 6px; border: 1.5px solid #d6d6d6; border-radius: 999px; background: transparent; color: #6a6a6a; font: 600 16px/1 var(--font); cursor: pointer; white-space: nowrap; }
+    .hm-carousel .hm-lg.on { background: #121212; border-color: #121212; color: #fff; }
+    .hm-lg-i { width: 32px; height: 32px; border-radius: 50%; background: #fff; display: grid; place-items: center; overflow: hidden; box-shadow: inset 0 0 0 1px #e6e6e6; }
+    .hm-lg-i img { width: 78%; height: 78%; object-fit: contain; }
+    .hm-carousel { padding-top: 12px; }
+    @media (max-width: 760px) { .hm-date { margin: 18px 16px 0; font-size: 17px; } .hm-carousel { padding-top: 12px; } }
     .hm-carousel { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; padding: 18px 0 4px; }
     .hm-carousel::-webkit-scrollbar { display: none; }
     .hm-carousel .hm-pill { flex: none; cursor: pointer; position: relative; }
@@ -839,7 +847,8 @@
   };
   const homeNewsH = () => {
     const items = homeItems(), cur = items.find((x) => x.id === homeSel) || items[0];
-    return `<nav class="hm-carousel" aria-label="Competitions">${items.map((x) => `<button type="button" class="hm-pill${x === cur ? " on" : ""}" data-hm="${x.id}" aria-pressed="${x === cur}" aria-label="${esc(x.name)}"><img src="${esc(x.logo)}" alt="">${esc(x.short)}${x.live ? `<i class="hm-live" title="Being played now"></i>` : ""}</button>`).join("")}</nav><div class="hm-panel">${cur.html()}</div>`;
+    const today = new Date(todaySA() + "T12:00:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).replace(/^(\w+),?/, "$1,");
+    return `<p class="hm-date">${esc(today)}</p><nav class="hm-carousel" aria-label="Leagues and cups">${items.map((x) => `<button type="button" class="hm-lg${x === cur ? " on" : ""}" data-hm="${x.id}" aria-pressed="${x === cur}" aria-label="${esc(x.name)}"><span class="hm-lg-i"><img src="${esc(x.logo)}" alt=""></span>${esc(x.short)}${x.live ? `<i class="hm-live" title="Being played now"></i>` : ""}</button>`).join("")}</nav><div class="hm-panel">${cur.html()}</div>`;
   };
   document.addEventListener("click", (e) => { const b = e.target.closest && e.target.closest("[data-hm]"); if (!b) return; homeSel = b.dataset.hm; const f = document.querySelector(".hm-feed"); if (!f) return; const x = document.querySelector(".hm-carousel").scrollLeft; f.innerHTML = homeNewsH(); const c = document.querySelector(".hm-carousel"); c.scrollLeft = x; const on = c.querySelector(".on"); if (on) on.scrollIntoView({ inline: "nearest", block: "nearest" }); });
   document.addEventListener("click", (e) => {
