@@ -17,10 +17,30 @@ require "time"
 require "cgi"
 
 ROOT = File.expand_path("..", __dir__)
-OUT = File.join(ROOT, "data/sports/mtn8-news.json")
-EDITS = File.join(ROOT, "data/sports/mtn8-news-edits.json")
-SEASON = { from: "2026-07-15", to: "2026-10-25" } # the 2026 MTN 8, with a little room either side
-QUERIES = ["MTN8 semi-final", "MTN8 Golden Arrows", "MTN8 final", "MTN8 quarter-final", "MTN8"]
+# One run per competition: SPORTS_COMP=mtn8 (default), prem, carling or derby. Each writes its own stories file.
+COMP = (ENV["SPORTS_COMP"] || "mtn8").downcase
+TODAY = Time.now.utc.strftime("%F")
+CFG = {
+  "mtn8" => { name: "MTN 8", season: { from: "2026-07-15", to: "2026-10-25" },
+              queries: ["MTN8 semi-final", "MTN8 Golden Arrows", "MTN8 final", "MTN8 quarter-final", "MTN8"],
+              must: /\bMTN ?8\b/i, rounds: ["Quarter-finals", "Semi-finals", "Final"] },
+  "prem" => { name: "Betway Premiership", season: { from: "2026-08-01", to: TODAY },
+              queries: ["Betway Premiership", "Betway Premiership result", "Betway Premiership Sundowns", "Betway Premiership Orlando Pirates", "Betway Premiership Kaizer Chiefs", "PSL log"],
+              must: /\b(Betway Premiership|Premiership)\b/i, rounds: :months },
+  "carling" => { name: "Carling Knockout", season: { from: "2026-10-10", to: "2026-12-20" },
+                 queries: ["Carling Knockout", "Carling Knockout final", "Carling Knockout semi-final", "Carling Knockout quarter-final", "Carling Knockout last 16"],
+                 must: /\b(Carling|Knockout|CKO)\b/i, rounds: ["Round of 16", "Quarter-finals", "Semi-finals", "Final"] },
+  "derby" => { name: "Soweto Derby", season: { from: "2026-10-20", to: TODAY },
+               queries: ["Soweto Derby", "Soweto derby Pirates Chiefs", "Pirates Chiefs derby"],
+               must: /\b(Soweto derby|derby)\b/i, rounds: :months }
+}.fetch(COMP) { abort "SPORTS_COMP must be one of mtn8, prem, carling, derby" }
+OUT = File.join(ROOT, "data/sports/#{COMP}-news.json")
+EDITS = File.join(ROOT, "data/sports/#{COMP}-news-edits.json")
+SEASON = CFG[:season]
+QUERIES = CFG[:queries]
+MUST = CFG[:must]
+ROUNDS = CFG[:rounds] == :months ? nil : CFG[:rounds]
+round_of = ->(d) { ROUNDS ? nil : Time.parse(d).strftime("%B %Y") } # leagues: stories by month
 
 CLUBS = {
   "SUN" => /\b(Mamelodi Sundowns|Sundowns|Downs|Masandawana)\b/i,
@@ -30,7 +50,10 @@ CLUBS = {
   "AMA" => /\b(AmaZulu|Usuthu)\b/i,
   "DUR" => /\b(Durban City)\b/i,
   "POL" => /\b(Polokwane City|Rise and Shine)\b/i,
-  "ARR" => /\b(Golden Arrows|Arrows|Abafana Bes.?thende)\b/i
+  "ARR" => /\b(Golden Arrows|Arrows|Abafana Bes.?thende)\b/i,
+  "STE" => /\b(Stellenbosch)\b/i, "TSG" => /\b(TS Galaxy|Rockets)\b/i, "CHI" => /\b(Chippa United|Chippa|Chilli Boys)\b/i,
+  "RIC" => /\b(Richards Bay|Natal Rich Boyz)\b/i, "MAR" => /\b(Marumo Gallants|Gallants)\b/i, "SIW" => /\b(Siwelele)\b/i,
+  "MIL" => /\b(Milford)\b/i, "KRU" => /\b(Kruger United)\b/i
 }.freeze
 
 # People are added only with the club and role a report states; "img" is a photo Preamble supplied (a person's tags in data/sports/mtn8-found-reports.json
@@ -234,8 +257,8 @@ PEOPLE = [
 # Outlets based outside South Africa. Everything else counts as South African.
 INTERNATIONAL = /\A(ESPN|Goal\.com|Flashscore\.com|TribalFootball|BBC|Reuters|AFP|Associated Press|The Guardian|Al Jazeera)\b/i
 # Not news: bookmakers' blogs and preview pages written to sell bets, and template pages.
-SKIP_SRC = /Hollywoodbets|Bet\.co\.za|Betway|Supabets|Inside Politic/i
-SKIP_HEAD = /NEWS TEMPLATE|\bprediction\b|how to watch|players to watch/i
+SKIP_SRC = /Hollywoodbets|Bet\.co\.za|Betway|Supabets|Inside Politic|Afrik-Foot|Flashscore|Sofascore|LiveScore|FotMob|Besoccer|AiScore|Sportskeeda/i
+SKIP_HEAD = /NEWS TEMPLATE|\bprediction\b|how to watch|players to watch|betting tips|\bodds\b|live score|scores? & highlights|\blive -|\blive stream|cricket|Pakistan Super League|Hyderabad|Karachi|Lahore|Peshawar|Quetta|Islamabad|Multan/i
 RESULT = /\b(beat|beats|stun|stuns|stunned|edge|edges|survive|survives|rout|routs|win|wins|won|triumph|exit|fall|falls|march|storm|ease|cruise|book|books|reach|reaches|seize|end|ends|\d\s*-\s*\d|\d\s*–\s*\d)\b/i
 
 def get(url)
@@ -280,12 +303,12 @@ feeds.each do |xml|
     x = all_items[key] ||= { "h" => h, "src" => src, "url" => it[%r{<link>(.*?)</link>}m, 1].to_s.strip, "d" => d.iso8601,
                      "scope" => src =~ INTERNATIONAL ? "International" : "South Africa", "clubs" => clubs,
                      "who" => PEOPLE.select { |p| h =~ p["re"] }.map { |p| p["k"] }, "result" => !!(h =~ RESULT) }
-    items[key] ||= x if h =~ /\bMTN ?8\b/i || clubs.size >= 2 # league games between the same clubs are dropped further down
+    items[key] ||= x if h =~ MUST || clubs.size >= 2 # league games between the same clubs are dropped further down
   end
 end
 # Reports found by searching the web for each match (data/sports/mtn8-found-reports.json): added, or merged into the
 # same headline from Google News, with the reporter and the people each article names.
-FOUND = File.join(ROOT, "data/sports/mtn8-found-reports.json")
+FOUND = File.join(ROOT, "data/sports/#{COMP}-found-reports.json")
 found = (JSON.parse(File.read(FOUND)) rescue {})
 keyof = ->(h, src) { "#{src.downcase}|#{h.downcase.gsub(/[^a-z0-9]+/, " ").strip}" }
 (found["reports"] || []).each do |r|
@@ -294,7 +317,7 @@ keyof = ->(h, src) { "#{src.downcase}|#{h.downcase.gsub(/[^a-z0-9]+/, " ").strip
                                  "scope" => r["src"] =~ INTERNATIONAL ? "International" : "South Africa", "clubs" => clubs,
                                  "who" => PEOPLE.select { |p| h =~ p["re"] }.map { |p| p["k"] }, "result" => !!(h =~ RESULT) }
   x["by"] ||= r["by"]; x["who"] |= r["who"].to_a
-  items[keyof.(h, r["src"])] ||= x if h =~ /\bMTN ?8\b/i || clubs.size >= 2
+  items[keyof.(h, r["src"])] ||= x if h =~ MUST || clubs.size >= 2
 end
 (found["bylines"] || []).each do |r|
   x = all_items[keyof.(r["h"], r["src"])] or (warn("  byline for a headline not in the feeds: #{r["h"][0, 70]}"); next)
@@ -324,17 +347,17 @@ rest.each do |x|
   day = Time.parse(x["d"])
   t = topics.reverse.find do |tp|
     (day - Time.parse(tp["last"])) <= 2 * 86_400 && tp["result"] == x["result"] &&
-      (x["clubs"].empty? ? x["h"] =~ /\bMTN ?8\b/i && tp["clubs"].empty? : (x["clubs"] & tp["clubs"]).any? && (x["clubs"].size < 2 || (x["clubs"] - tp["clubs"]).empty? || tp["clubs"].size < 2))
+      (x["clubs"].empty? ? x["h"] =~ MUST && tp["clubs"].empty? : (x["clubs"] & tp["clubs"]).any? && (x["clubs"].size < 2 || (x["clubs"] - tp["clubs"]).empty? || tp["clubs"].size < 2))
   end
   t ||= (topics << { "clubs" => [], "reports" => [], "result" => x["result"] }).last
   t["reports"] << x; t["last"] = x["d"]; t["clubs"] |= x["clubs"]
 end
-topics.select! { |t| t["reports"].any? { |r| r["h"] =~ /\bMTN ?8\b/i } } # a group must name the MTN 8 at least once
+topics.select! { |t| t["reports"].any? { |r| r["h"] =~ MUST } } # a group must name the competition at least once
 
 topics.each do |t|
   t["id"] = "#{t["last"][0, 10]}-#{t["clubs"].sort.join("-").downcase}#{t["result"] ? "-result" : ""}".sub(/-\z/, "")
   first = t["reports"].find { |r| r["result"] } || t["reports"].first
-  t["h"] = first["h"]; t["brief"] = []; t["written_by"] = "rules"
+  t["h"] = first["h"]; t["brief"] = []; t["written_by"] = "rules"; t["round"] ||= round_of.(t["last"]) unless ROUNDS
   %w[last result clubs].each { |k| t.delete(k) }
 end
 
@@ -344,14 +367,14 @@ if ENV["ANTHROPIC_API_KEY"].to_s != ""
     require "anthropic"
     schema = { type: "object", additionalProperties: false, required: %w[topics],
                properties: { topics: { type: "array", items: { type: "object", additionalProperties: false, required: %w[id round h dek brief reports],
-                 properties: { id: { type: "string" }, round: { type: "string", enum: ["Quarter-finals", "Semi-finals", "Final", "Other"] }, h: { type: "string" }, dek: { type: "string" },
+                 properties: { id: { type: "string" }, round: { type: "string", enum: (ROUNDS || (0..6).map { |i| (Time.now.utc - i * 30 * 86_400).strftime("%B %Y") }.uniq) + ["Other"] }, h: { type: "string" }, dek: { type: "string" },
                                brief: { type: "array", items: { type: "string" } }, reports: { type: "array", items: { type: "integer" } } } } } } }
     system = <<~SYS
-      You write topic summaries for Preamble's South African Sports Data pages about the 2026 MTN 8 football cup.
+      You write topic summaries for Preamble's South African Sports Data pages about the #{CFG[:name]} (South African football, 2026/27).
       You get numbered headlines and a rough suggested grouping. Group the headlines that report the same story (the same
       match result, the same row, the same announcement) into topics; previews of a match are a different story from its result.
       Leave out headlines that fit no story reported by at least two outlets. For each topic return:
-      - id: short lowercase words with hyphens; round: the MTN 8 round it belongs to; reports: the numbers of its headlines;
+      - id: short lowercase words with hyphens; round: #{ROUNDS ? "the round it belongs to" : "the month of the story"}; reports: the numbers of its headlines;
       - h: a short headline in sentence case, in your own words;
       - dek: one or two sentences saying what happened;
       - brief: 2 to 4 key details, each ending with the outlet that reported it in brackets, e.g. "(IOL)".
@@ -406,16 +429,16 @@ end
 topics.select! { |t| t["written_by"] == "editor" || t["outlets"].size >= 2 }
 topics.sort_by! { |t| [t["lead"] ? 1 : 0, t["date"]] }.reverse! # a topic marked "lead" by a person comes first, then newest
 
-out = { "updated" => Time.now.utc.iso8601, "competition" => "MTN 8", "season" => 2026,
+out = { "updated" => Time.now.utc.iso8601, "competition" => CFG[:name], "comp" => COMP, "season" => COMP == "mtn8" ? 2026 : "2026/27",
         "note" => "Grouped from Google News headlines. Every topic links to the original reports; summaries use only what those reports say.",
         "topics" => topics }
 # Save only when the stories changed, so the hourly job does not publish a new copy just for a new "updated" time.
 old = (JSON.parse(File.read(OUT)) rescue {})
 if old["topics"] == JSON.parse(JSON.generate(topics))
-  puts "No change in the MTN 8 stories; files left as they are."
+  puts "No change in the #{CFG[:name]} stories; files left as they are."
   exit 0
 end
 File.write(OUT, JSON.pretty_generate(out) + "\n")
-File.write(OUT.sub(/\.json\z/, ".js"), "// Made by tools/sports-news.rb from #{File.basename(OUT)}; loaded by samples/sports.html.\nwindow.MTN8_NEWS = #{JSON.generate(out)};\n")
+File.write(OUT.sub(/\.json\z/, ".js"), "// Made by tools/sports-news.rb from #{File.basename(OUT)}; loaded by samples/sports.html.\n#{COMP == "mtn8" ? "window.MTN8_NEWS" : "(window.SP_NEWS = window.SP_NEWS || {}).#{COMP}"} = #{JSON.generate(out)};\n")
 used = (list + editor_topics.flat_map { |t| t["reports"] }).uniq.size
 puts "#{topics.size} topics from #{used} headlines (#{topics.sum { |t| t["reports"].size }} grouped) -> #{OUT.sub(ROOT + "/", "")}"
