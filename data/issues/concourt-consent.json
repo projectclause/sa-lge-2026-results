@@ -221,6 +221,7 @@
     "The case was brought by the Embrace Project and Inge Holzträger, whose alleged attacker was acquitted after she froze during the assault, IOL reports"
    ],
    "r": [
+    "k21",
     "k20",
     "k19",
     "k18",
@@ -274,6 +275,18 @@
   }
  ],
  "reports": [
+  {
+   "id": "k21",
+   "d": "2026-12-15",
+   "t": "2026-12-15T10:56:00Z",
+   "scope": "South Africa",
+   "src": "Jacaranda FM",
+   "logo": "jacarandafm",
+   "h": "Constitutional Court declares gap in rape laws unconstitutional",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXVoaUVXdklRN3o4WWY0VnhZeHVVLWVaLUhZZkVIMjl4LVVEMHJPZTNtR3RCLXVzQUVkd0pLSVRWRDJxdU94TklBaVpaWG1tZHF3Y2hPRlA1UVVTNDVvdDMxbWo3cXB0elItb09TVHg1MG9uTTY5cG9MOS1xeFdHdkRFeUh4SDRDeDV6Y0hyQS0zZjNWTDRv?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "k20",
    "d": "2026-12-16",
@@ -533,5 +546,5 @@
    ]
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
