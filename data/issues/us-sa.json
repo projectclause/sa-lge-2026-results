@@ -1,6 +1,6 @@
 {
  "note": "US–SA Relations (preview): reporting on relations between the United States and South Africa. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "page": {
   "key": "us-sa",
   "title": "US–SA Relations",
@@ -95,6 +95,33 @@
   }
  ],
  "reports": [
+  {
+   "id": "u138",
+   "d": "2026-12-17",
+   "t": "2026-12-17T04:00:00Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "AGOA ends 2027: what steps South African exporters must take now",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQelEybXFLdVpRdkw5TFhDTXBYMnl1STJ3Mm9xSGRndjB6b2M1YXhBaGloS3NSa3BBWEItNjRfLW5USGVMdGZmUWRQTUg3M3JtTDJuQW5VNlBFODJoc2hRVW9CV203dk84emNDa2paYjhKdmR5OUNOcUI2ZWdHYjJUTjNuRC14RWt3VFFPU1R3cmJVU21sQ1Rwb05FZlN5LWJVcWZEdjdKeV9TTUxKOVMwWjRMZUpDbUJBNWc4dA?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u137",
+   "d": "2026-12-17",
+   "t": "2026-12-17T04:24:09Z",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "Lamola disappointed by African nations’ silence over Trump’s G20 snub",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdFQ3YlZvNmZjUmVoa3VsNmUzVDdXRndkWEI5OHEzRXlnMTdyaTdEOG9IVlhtWmRrZWN6S0xkNS1hZ3MydGVVTjNBbHBNeWpfeEhzU205Mzh1cmx1cWdnWktVQ2FXUjc4MEJXSzVycTRGQURObFV2U2ZpUWVvT3pLQnkzWTlBd00xSWVnRjBtNTAyejlDR0xVU1BxLXFTYVNNRGtCY0tFT00?oc=5",
+   "who": [
+    "lamola",
+    "trump"
+   ],
+   "auto": true
+  },
   {
    "id": "u136",
    "d": "2026-12-16",
@@ -1998,6 +2025,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u137",
     "u132",
     "u130",
     "u129",
@@ -2065,6 +2093,7 @@
     "In November, Ramaphosa said he was “not really holding any hope” of saving AGOA and that South Africa is turning to new markets, News24 reported"
    ],
    "r": [
+    "u138",
     "u116",
     "u75",
     "u59",
