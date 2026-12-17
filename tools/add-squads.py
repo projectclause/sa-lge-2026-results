@@ -45,3 +45,16 @@ block = ("\n// >>> other clubs (tools/add-squads.py from data/sports/research/sq
          f"Object.assign(window.SP_BIO, {json.dumps(bio, ensure_ascii=False)});\n// <<< other clubs\n")
 open(p, "w", encoding="utf-8").write(s.rstrip("\n") + "\n" + block)
 print({k: len(v["players"]) for k, v in sq.items()})
+
+# technical staff with photos (data/sports/research/staff.json): current staff only, shown under each club's squad
+st = os.path.join(ROOT, "data/sports/research/staff.json")
+if os.path.exists(st):
+    S = {}
+    for x in json.load(open(st, encoding="utf-8"))["staff"]:
+        if x["current"]:
+            S.setdefault(x["club"], []).append({"n": x["n"], "role": x["role"], "img": x["img"], "src": x["src"]})
+    s = open(p, encoding="utf-8").read()
+    s = re.sub(r"\n// >>> staff.*?// <<< staff\n", "\n", s, flags=re.S)
+    open(p, "w", encoding="utf-8").write(s.rstrip("\n") + "\n\n// >>> staff (tools/add-squads.py from data/sports/research/staff.json)\n"
+        f"window.SP_STAFF = {json.dumps(S, ensure_ascii=False)};\n// <<< staff\n")
+    print("staff", {k: len(v) for k, v in S.items()})

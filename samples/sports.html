@@ -295,6 +295,12 @@
     .sp-mh-mid .cm-logo { height: 54px; padding: 4px; }
     .cm-logo.cm-sub, .sp-mh-mid .cm-logo.cm-sub { height: 16px; width: auto; padding: 1px 2px; border-radius: 3px; vertical-align: -3px; margin-right: 5px; }
     .pl-stats h2 a { color: inherit; text-decoration: none; }
+    .stf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 14px 10px; padding: 4px 16px 6px; }
+    .stf { text-align: center; display: grid; justify-items: center; align-content: start; gap: 3px; }
+    .stf-av { width: 72px; height: 72px; border-radius: 50%; overflow: hidden; background: var(--av, #2b3440); display: grid; place-items: center; margin-bottom: 4px; }
+    .stf-av img { width: 100%; height: 100%; object-fit: cover; }
+    .stf-av i { font: 700 20px/1 var(--font); color: #fff; font-style: normal; }
+    .stf b { font: 600 13.5px/1.2 var(--font); } .stf small { font: 400 12px/1.2 var(--font); color: var(--sp-ink2); }
     .cm-card .sc-lbl { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .cm-goals, .cm-srcs { margin: 8px 0 0; font: 400 13px/1.4 var(--font); color: var(--sp-ink2); } .cm-srcs a { color: inherit; }
     .cm-home .sp-h2 { margin-top: 26px; } .cm-champ { margin: 18px 0 0; }
@@ -1112,6 +1118,13 @@
     return `<nav class="sc-weeks sc-months" aria-label="Months">${tabs}</nav><div class="sc-list sc-clist">${games.filter((m) => m.date.startsWith(mo)).map(card).join("")}</div>`;
   };
   // the club’s real squad list (club site or the sources its note names), shared by club and competition pages
+  // technical team: photos and roles from the club's own staff page; else the head coach named in the squad research
+  const staffH = (id) => {
+    const S = (window.SP_STAFF || {})[id], R = REAL_SQUAD[id] || {};
+    const card = (x) => `<div class="stf"><span class="av stf-av">${x.img ? cutImg(x.img) : `<i>${esc(x.n.split(" ").map((w) => w[0]).slice(0, 2).join(""))}</i>`}</span><b>${esc(x.n)}</b><small>${esc(x.role)}</small></div>`;
+    if (S && S.length) return `<h2 class="sp-h2">Technical team</h2><div class="stf-grid">${S.map(card).join("")}</div><p class="sqr-src">From ${isPSL(S[0].src) ? "the club site" : `<a href="${esc(S[0].src)}" target="_blank" rel="noopener">the club’s technical staff page</a>`}.</p>`;
+    return R.coach ? `<h2 class="sp-h2">Technical team</h2><div class="stf-grid">${card({ n: R.coach, role: "Head Coach" })}</div>` : "";
+  };
   const squadH = (id) => {
       // a real squad: the club's own squad page, with shirt numbers from the club's 2026/27 numbers list
       const R = REAL_SQUAD[id];
@@ -1135,6 +1148,7 @@
         ${R.loan && R.loan.length ? `<h2 class="sp-h2">Out on loan</h2>${tbl(R.loan)}` : ""}
         ${R.gone && R.gone.length ? `<h2 class="sp-h2">On the July numbers list, not on the squad page now</h2><p class="sqr-src">These players had 2026/27 numbers on 30 July but the club’s squad page no longer lists them.</p>
         ${tbl(R.gone)}` : ""}
+        ${staffH(id)}
         <p class="sqr-src sqr-foot">${note}</p>`;
   };
   const teamV = (id, tab, month) => {
