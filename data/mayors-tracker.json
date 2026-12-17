@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m293",
+      "d": "2026-12-17",
+      "t": "2026-12-17T15:02:40Z",
+      "scope": "International",
+      "src": "The Economist",
+      "logo": "theeconomist",
+      "h": "Does Johannesburg’s new mayor have a plan for the city?",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkZoc1RnU3poNldXSXdVZjN6LTRaM1o3WE9xYkZseXVmNVN2QXY5VmZSRVhwS0lEQm9UOXVKZ2htU1hXdWdabFpNTzdHczFFc2s4WXBXUlIySWRSTnlabjVEaWFZcnRMdllVaXUwbzRYNTNJTzBNY0ZZNElKUGhOeGhraFBKZXFPQy1BdUF6dzNVenFNNF9ZbjdnQzlBNmg5Ry1PWmpFb3NRSjBKbXo0empNNA?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
       "id": "m292",
       "d": "2026-12-17",
       "t": "2026-12-17T11:09:53Z",
@@ -4001,6 +4015,7 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m293",
         "m291",
         "m290",
         "m287",

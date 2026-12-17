@@ -96,6 +96,30 @@
  ],
  "reports": [
   {
+   "id": "u149",
+   "d": "2026-12-17",
+   "t": "2026-12-17T17:23:42Z",
+   "scope": "South Africa",
+   "src": "Los Angeles Times",
+   "logo": null,
+   "h": "South Africa laments Kenya and Nigeria’s silence on its exclusion from G20 summit",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWDA4eHpHLWRod003MVYybTN4YWg5NGhNbVR6NW1aU0FDUXN2WFNuYzJsRWJtLTItYzRaOFRFNG4tUG82bGFkS1ptT2haOTNJeVFGSlV5bDNxcllEY093eEJubHRZbkw0NTM2MF9fTWdsajlORFhMcHlFQWpHLVNNTExWaWxha21fbVNSaWtRQ3hhSmVDaGl0LXBxZmhseXBPZFdjaUZBdzJleWNZQVFvUVFCaU9QOUxDTXptRmRrdkF2Z0QwejN5SGdB?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u148",
+   "d": "2026-12-17",
+   "t": "2026-12-17T18:24:54Z",
+   "scope": "South Africa",
+   "src": "Briefly News",
+   "logo": "briefly",
+   "h": "\"Deeply discourteous\": Kenya defends silence over South Africa's G20 exclusion",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1ZmRWhCZ1g1QUw5eDE4YVJ3djMwcjd0X2ViX1k2b2RJbHZBVlMwakc1R3VZZnFPdnZHVUdVS1lwSGw5NzlRVExzVGdRMGw2MTFHUThHdnh0eVpWN3kwSmlFWm9iMktuTG9pS2RjdGlwOUZ1U1BsMVA4blFLeTg2RHY1NjZGSEdhczk2RHlsdm1oUlhlU1ZKRlR6M0RvZV80U3J1aEdkNFptUzRzZjJTYm5IUUxXbVFrQWRfb05jX0xBT3I4?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
    "id": "u147",
    "d": "2026-12-17",
    "t": "2026-12-17T05:08:41Z",
@@ -2151,6 +2175,8 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u149",
+    "u148",
     "u145",
     "u142",
     "u140",

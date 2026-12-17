@@ -9,6 +9,48 @@
   },
   "reports": [
     {
+      "id": "p218",
+      "d": "2026-12-17",
+      "t": "2026-12-17T15:35:10Z",
+      "scope": "South Africa",
+      "src": "The Presidency",
+      "logo": null,
+      "h": "President Ramaphosa saddened by the passing of Azania Nyhontso",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSlNBaGJNdm02b0VNeHVmM1JJa1NkSWJ3Z2s4TmIyWlF2ZHRDZlRLU1lRSllFMVpaWFE0aGU5SE9CcU1hMzFoQ3dVRnVnYzgxUG9tRC11eHlzTi1zQV9RV0lYbTducDhMNGZZc3pxSDBGdXNSNEYzU0duVXh5eUtYbWNvb3llR014Q3hqWVN3?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p217",
+      "d": "2026-12-17",
+      "t": "2026-12-17T15:52:12Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "Phala Phala saga: Opposition parties claim Ramaphosa hid $580k farm theft",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHNiRm10cFJJYXVVdWdMX1NMOFJmbFpIVjhSVGxIVGJaU3NhYUx5VVQyRXZLRGMyRG9aNXBxY3NyakVUUGZTb3FKQ3VCdWhDaGk0S19EUGQ3dkRweDhrUDJaWHB4QWo0YWQza0dxYkJYZGpKdGVTU3dxU3dBUER0U0pGX2pMQmVMbThOcllTNVZtWG5obWRDMEVB?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p216",
+      "d": "2026-12-17",
+      "t": "2026-12-17T18:15:12Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "In case you missed it: Bester comes for Ramaphosa | More than 100 000 teen births | Hawks probe weight-loss-related death",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yenZ0ZXJ0T2FjWGxzbmFGdXJyc29fUXJLVHUtWUhIRVVhWEVnaVprc0dXb2FnTHhrcXNjVzY3a2FTTkU1ekVEbGhfb084TGQ4M2JxdFZJaUlqakUtZHpNNFVCcUpzUjBQakpYTDRSUUxSc0NJTURGQVlR?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p215",
       "d": "2026-12-17",
       "t": "2026-12-17T11:48:50Z",
@@ -2880,14 +2922,15 @@
       "id": "nyhontso-condolences",
       "cat": "Presidency",
       "h": "Ramaphosa mourns the death of Minister Nyhontso’s son",
-      "dek": "President Cyril Ramaphosa has extended condolences to the family of Minister Mzwanele Nyhontso after the death of his 11-year-old son, Azania, in a pool, The Citizen, SABC News, the South African Government News Agency and Briefly News report. News24 and The South African quote him saying “words escape us”.",
+      "dek": "President Cyril Ramaphosa has extended condolences to the family of Minister Mzwanele Nyhontso after the death of his 11-year-old son, Azania, in a pool, The Presidency, The Citizen, SABC News, the South African Government News Agency and Briefly News report. News24 and The South African quote him saying “words escape us”.",
       "brief": [
-        "Ramaphosa has sent condolences to Minister Mzwanele Nyhontso after the death of his 11-year-old son in a pool, several outlets report.",
-        "Briefly News names the boy as Azania Nyhontso and reports Ramaphosa said “the nation mourns with you”.",
-        "News24 reports Ramaphosa and other political leaders comforted Nyhontso, quoting the words “words escape us”."
+        "The Presidency says President Ramaphosa is saddened by the passing of Azania Nyhontso.",
+        "Azania, the 11-year-old son of Minister Mzwanele Nyhontso, died in a pool, The Citizen, SABC News and others report.",
+        "News24 and The South African quote Ramaphosa saying “words escape us”."
       ],
       "auto": true,
       "r": [
+        "p218",
         "p215",
         "p214",
         "p213",
@@ -2961,6 +3004,7 @@
       ],
       "auto": true,
       "r": [
+        "p216",
         "p206",
         "p202",
         "p190",
@@ -3436,6 +3480,7 @@
         "EWN reports MK and the UAT have asked the Constitutional Court to let them bypass the Supreme Court of Appeal in challenging the ruling"
       ],
       "r": [
+        "p217",
         "p177",
         "p175",
         "p119",
