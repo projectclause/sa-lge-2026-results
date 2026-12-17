@@ -377,7 +377,12 @@
       .sp-hbrand { font: 400 22px/1 var(--font); color: #111; text-decoration: none; letter-spacing: .02em; }
       .sp-hico { color: #111; display: grid; place-items: center; width: 40px; height: 40px; }
       body.sp-shome .sp-tabbar { display: none !important; }
-      body.sp-shome .sp-circs { border-top: 1px solid var(--sp-line); }
+      /* the same circles and strip as the News home: 44px circles 2px apart, the strip straight under them, a line below it */
+      .sp-nh + .sp-circs { border-top: 0; padding: 10px 8px 8px; gap: 2px; }
+      .sp-nh + .sp-circs a, .sp-nh + .sp-circs button { width: 49px; gap: 5px; }
+      .sp-nh + .sp-circs .ci { width: 44px; }
+      .sp-nh + .sp-circs b { font: 500 9.75px/1.15 var(--font); letter-spacing: 0; }
+      body.sp-shome .sp-h1 + .sp-mstrip { margin-top: 0; border-bottom: 1px solid #e3e3e3; }
       /* phone: shortcut circles like a sports app home: Edit, MTN 8, Pirates, Chiefs, then the other clubs in random order. About 7 fit across. */
       .sp-circs { display: flex; gap: calc((100vw - 16px) / 7.25 * .27); overflow-x: auto; scrollbar-width: none; padding: 14px 16px 14px; background: #fff; border-bottom: 1px solid var(--sp-line); }
       .sp-circs::-webkit-scrollbar { display: none; }
