@@ -804,7 +804,7 @@
     ...Object.entries(window.SP_NEWS || {}).flatMap(([cid, d]) => (d.topics || []).map((t) => Object.assign(t, { comp: cid })))];
   let NEWS = buildNews();
   const newsP = {};
-  const needNews = (cid) => cid === "mtn8" ? Promise.resolve() : newsP[cid] || (newsP[cid] = new Promise((res) => { const sc = document.createElement("script"); sc.src = `data/sports/${cid}-news.js?v=${NEWS_V}`; sc.onload = () => { NEWS = buildNews(); res(); }; sc.onerror = res; document.head.appendChild(sc); }));
+  const needNews = (cid) => cid === "mtn8" ? Promise.resolve() : newsP[cid] || (newsP[cid] = new Promise((res) => { const sc = document.createElement("script"); sc.src = `data/sports/${cid}-news.js?v=${NEWS_V}`; sc.onload = () => { NEWS = buildNews(); res(); }; sc.onerror = () => { (window.SP_NEWS = window.SP_NEWS || {})[cid] = { topics: [] }; res(); }; document.head.appendChild(sc); })); // no stories file (e.g. Nedbank Cup): an empty list, so the page doesn't keep asking
   const hasNews = (cid) => cid === "mtn8" ? !!window.MTN8_NEWS : !!(window.SP_NEWS && window.SP_NEWS[cid]);
   window.spNewsReady = () => { NEWS = buildNews(); const pg = (location.hash.replace(/^#\/?/, "") || "").split("/")[0]; if (["", "mtn8", "team"].includes(pg)) render(); };
   const fmtN = (iso) => new Date(iso).toLocaleDateString("en-ZA", { day: "numeric", month: "short", timeZone: "Africa/Johannesburg" });
@@ -1288,7 +1288,7 @@
     else if (c.matches.length) { const fin = c.matches.find((m) => m.round === "Final"), w = fin ? cWin(fin) : null; standings = `${w ? `<h2 class="sp-h2">Winners</h2><div class="bk-champ cm-champ">${bdg(w, "b36")}<span><small>Winners</small>${esc(cname(w))}</span></div>` : ""}<a class="hm-more" href="samples/sports.html#/c/${cid}/bracket">Full bracket ›</a>`; }
     else { const lf = c.last_final || {}, rd = c.round_dates || {};
       standings = `<div class="cm-box"><b>Not started yet</b><p>All 32 clubs are confirmed. The round of 32 draw is expected in January 2027${c.draw_date ? ` (${esc(c.draw_date)})` : ""}.</p><dl class="cm-dl">${Object.entries(rd).filter(([, v]) => v).map(([r, v]) => `<dt>${esc(r.replace(/_/g, " ").replace(/^./, (x) => x.toUpperCase()))}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>${lf.winner ? `<div class="cm-box"><b>Last season’s final</b><p>${esc(lf.winner)} beat ${esc(lf.runner_up)} ${esc(lf.score)} on ${esc(dShort(lf.date))} ${esc(lf.date.slice(0, 4))} at ${esc(lf.venue)}.</p>${lf.source ? `<p class="cm-srcs">Source: ${srcA(lf.source)}</p>` : ""}</div>` : ""}<a class="hm-more" href="samples/sports.html#/c/${cid}/clubs">The 32 clubs ›</a>`; }
-    if (!hasNews(cid)) needNews(cid).then(() => { const pg = (location.hash.replace(/^#\/?/, "") || "").split("/"); if (pg[0] === "c" && pg[1] === cid && !pg[2]) render(); });
+    if (!hasNews(cid) && cid !== "nedbank") needNews(cid).then(() => { const pg = (location.hash.replace(/^#\/?/, "") || "").split("/"); if (pg[0] === "c" && pg[1] === cid && !pg[2]) render(); });
     return leagueHome({ strip: cStrip(c), next, latest, standings, stories: cid === "nedbank" ? "" : newsH(undefined, cid) });
   };
   // MTN 8 home, in the same layout as every league: strip, (Next up), stories, Latest results, Winners and the bracket
