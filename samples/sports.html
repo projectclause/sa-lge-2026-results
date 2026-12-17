@@ -1198,6 +1198,19 @@
       const side = (id, sc) => `<div class="r${w && w !== id ? " lose" : ""}">${bdg(id)}<span class="c">${id}</span><span class="s">${played ? sc : ""}</span></div>`;
       return `${day}<div class="sp-gm sc${played ? "" : " up"}"><div class="rs">${side(m.h, m.hs)}${side(m.a, m.as)}</div><div class="w"><span>${esc(dd)}</span><span>${played ? (m.pens ? "Pens" : m.aet ? "AET" : "FT") : esc(m.ko || "")}</span></div></div>`; }).join("");
   };
+  // Sports home strip: the leagues being played now (latest results, then the upcoming games), labelled by competition
+  const homeStrip = () => {
+    const nowD = todaySA(), live = Object.values(window.SP_COMPS || {}).filter((c) => (c.fixtures || []).some((m) => m.date >= nowD) && c.matches.length);
+    if (!live.length) return STRIP;
+    const tag = (c, m) => Object.assign({}, m, { _c: c.kind === "league" ? c.short : c.short });
+    const past = live.flatMap((c) => c.matches.map((m) => tag(c, m))).sort((x, y) => x.date.localeCompare(y.date)).slice(-4);
+    const next = live.flatMap((c) => (c.fixtures || []).filter((m) => m.date >= nowD).map((m) => tag(c, m))).sort((x, y) => x.date.localeCompare(y.date) || String(x.ko || "").localeCompare(String(y.ko || ""))).slice(0, 10);
+    let last = "";
+    return [...past, ...next].map((m) => { const day = m._c !== last ? `<div class="sp-day">${esc(m._c)}</div>` : ""; last = m._c;
+      const played = m.hs != null, w = played ? cWin(m) : null, dt = dD(m.date), dd = `${dt.getDate()} ${dt.toLocaleDateString("en-GB", { month: "short" })}`;
+      const side = (id, sc) => `<div class="r${w && w !== id ? " lose" : ""}">${bdg(id)}<span class="c">${id}</span><span class="s">${played ? sc : ""}</span></div>`;
+      return `${day}<div class="sp-gm sc${played ? "" : " up"}"><div class="rs">${side(m.h, m.hs)}${side(m.a, m.as)}</div><div class="w"><span>${esc(dd)}</span><span>${played ? (m.pens ? "Pens" : m.aet ? "AET" : "FT") : esc(m.ko || "")}</span></div></div>`; }).join("");
+  };
   const leagueHome = ({ strip, next, stories, latest, standings }) => `${strip ? `<div class="sp-mnext sp-mstrip" id="mstrip" aria-label="Scores">${strip}</div>` : ""}<div class="cm-home">
     ${stories || ""}
     ${standings || ""}</div>`; // the score strip already shows the next games and latest results, so no match cards here
@@ -1305,8 +1318,9 @@
         mh = compHead(a, b); cur = "comp"; }
       else if (page === "mtn8") { html = `<div class="sp-lhead">${LOGO}<h1>MTN 8</h1><button class="sp-follow" type="button" aria-pressed="false"><i>+</i>Follow MTN 8</button></div>${mtn8Home()}`; cur = "home"; }
       else { // Preamble Sports home: shortcuts, latest scores and stories. MTN 8 for now; other competitions join when our data feed has them.
-        if (!window.SP_COMPS) needComps().then(() => { const f = document.querySelector(".hm-feed"); if (f && window.MTN8_NEWS) f.innerHTML = homeNewsH(); });
-        html = `<h1 class="sp-h1">Preamble Sports</h1><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="Latest scores">${STRIP}</div><div class="hm-feed">${window.MTN8_NEWS ? homeNewsH() : `<p class="nw-empty">Loading stories…</p>`}</div>`; cur = "shome";
+        const fillHomeStrip = () => { const ms = document.getElementById("mstrip"); if (!ms || !window.SP_COMPS) return; ms.innerHTML = homeStrip(); const up = ms.querySelector(".sp-gm.up"); ms.scrollLeft = up ? Math.max(0, up.offsetLeft - ms.clientWidth * 0.55) : ms.scrollWidth; };
+        if (!window.SP_COMPS) needComps().then(() => { const f = document.querySelector(".hm-feed"); if (f && window.MTN8_NEWS) f.innerHTML = homeNewsH(); fillHomeStrip(); }); else setTimeout(fillHomeStrip, 0);
+        html = `<h1 class="sp-h1">Preamble Sports</h1><div class="sp-mnext sp-mstrip" id="mstrip" aria-label="Latest scores and upcoming games">${window.SP_COMPS ? homeStrip() : STRIP}</div><div class="hm-feed">${window.MTN8_NEWS ? homeNewsH() : `<p class="nw-empty">Loading stories…</p>`}</div>`; cur = "shome";
         mh = `${NAVROW}${circsH()}`;
         document.documentElement.style.setProperty("--mh", "#fff"); }
       if (page !== "match" && page !== "player" && cur !== "shome" && cur !== "comp") mh = lgHead(cur === "home" ? "mtn8" : cur); dn = top(cur);
