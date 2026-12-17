@@ -306,7 +306,7 @@
     .hm-pill { display: inline-flex; align-items: center; gap: 9px; padding: 7px 16px 7px 10px; border: 1.5px solid #9a9a9a; border-radius: 999px; font: 700 15px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; color: #333; text-decoration: none; background: #fff; }
     .hm-pill img { height: 18px; width: auto; }
     .hm-sec .hm-pill { margin-bottom: 16px; }
-    /* sport tabs above the league pills (Soccer only for now; rugby, cricket and others join this row later) */
+    /* sport tabs (kept for the site navigation later; assets/sports/soccer.webp is the Soccer icon) */
     .hm-sports { display: flex; gap: 18px; padding: 8px 0 0; }
     .hm-st { display: inline-flex; align-items: center; gap: 7px; font: 700 15px/1 var(--font); padding: 6px 0 9px; color: #8a8a8a; border-bottom: 2.5px solid transparent; }
     .hm-st.on { color: var(--sp-ink); border-color: var(--sp-ink); }
@@ -857,7 +857,7 @@
     // pills: leagues being played, then those starting soon, then finished ones (most recent first); each opens its league page
     const items = homeItems().sort((a, b) => (b.live - a.live) || (b.soon - a.soon) || b.last.localeCompare(a.last));
     const today = new Date(todaySA() + "T12:00:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).replace(/^(\w+),?/, "$1,");
-    return `<p class="hm-date">${esc(today)}</p><nav class="hm-sports" aria-label="Sports"><span class="hm-st on" aria-current="true"><img src="assets/sports/soccer.webp" alt="">Soccer</span></nav><nav class="hm-carousel" aria-label="Soccer leagues and cups">${items.map((x) => `<a class="hm-lg" href="samples/sports.html#/${x.id === "mtn8" ? "mtn8" : "c/" + x.id}" aria-label="${esc(x.name)}${x.live ? ", being played now" : x.soon ? ", starts soon" : ""}"><span class="hm-lg-i"><img src="${esc(x.logo)}" alt=""></span>${esc(x.short)}${x.live ? `<i class="hm-live" title="Being played now"></i>` : x.soon ? `<i class="hm-soon">Soon</i>` : ""}</a>`).join("")}</nav><div class="hm-panel">${mtn8FeedH()}</div>`;
+    return `<p class="hm-date">${esc(today)}</p><nav class="hm-carousel" aria-label="Leagues and cups">${items.map((x) => `<a class="hm-lg" href="samples/sports.html#/${x.id === "mtn8" ? "mtn8" : "c/" + x.id}" aria-label="${esc(x.name)}${x.live ? ", being played now" : x.soon ? ", starts soon" : ""}"><span class="hm-lg-i"><img src="${esc(x.logo)}" alt=""></span>${esc(x.short)}${x.live ? `<i class="hm-live" title="Being played now"></i>` : x.soon ? `<i class="hm-soon">Soon</i>` : ""}</a>`).join("")}</nav><div class="hm-panel">${mtn8FeedH()}</div>`;
   };
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".nw-rounds button"); if (!b) return;
