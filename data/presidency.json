@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p204",
+      "d": "2026-12-17",
+      "t": "2026-12-17T05:32:00Z",
+      "scope": "South Africa",
+      "src": "Jacaranda FM",
+      "logo": "jacarandafm",
+      "h": "Mashatile urges unity, healing and renewal on National Day of Reconciliation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT2ZWVGFYdUdkNG1mNGJkX3U1Wmk1WlhqRm10ZUs2N3I5RXNiMWlWaXZoY2tmbEpmUlNUaWxiSFFhMDhOODhyY3plRE94aVRvdDVYODUweUtqVzA2NC1HcGtXbEswU0NBOW03ZHVaM1hONy1xMHNjaGRYMDZmWG41RjNyanpEZ1had0czejNoSXF6NnRPTnc?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
       "id": "p203",
       "d": "2026-12-17",
       "t": "2026-12-17T03:50:00Z",
@@ -2795,6 +2809,7 @@
       ],
       "auto": true,
       "r": [
+        "p204",
         "p203",
         "p201",
         "p199",
