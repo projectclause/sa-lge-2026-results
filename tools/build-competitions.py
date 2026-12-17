@@ -67,6 +67,28 @@ def build(folder):
                        "kind": "league", "season": d.get("season", "2026/27"), "table_as_of": d.get("table_as_of"),
                        "table_src": d.get("table_sources", [])[:2], "table": tbl, "matches": sorted(res, key=lambda r: r["date"]),
                        "fixtures": sorted(fx, key=lambda r: (r["date"], r.get("ko") or "")), "clubs": sorted(r["club"] for r in tbl)}
+    p = os.path.join(folder, "soweto-derby.json")
+    if os.path.exists(p):
+        d = json.load(open(p, encoding="utf-8"))
+        comp = lambda c: "League" if (c or "").lower().startswith("league") else (c or "Cup")
+        season = lambda x: (x or "").replace("-", "/")
+        ms = [{"date": m["date"], "comp": comp(m.get("competition")) + (f" · {m['round']}" if m.get("round") else ""), "season": season(m.get("season")),
+               "h": code(m["home"]), "a": code(m["away"]), "hs": m["hs"], "as": m["as"], "aet": bool(m.get("aet")),
+               "pens": m.get("pens") if isinstance(m.get("pens"), list) else None, "venue": m.get("venue"), "gh": [], "ga": [],
+               "scorers": [x.split(" (")[0] + (" (" + x.split(" (")[1].split(";")[0].rstrip(")") + ")" if " (" in x else "") for x in (m.get("scorers") or [])],
+               "src": srcs(m.get("source"))}
+              for m in d.get("matches", []) if m.get("hs") is not None and "ABANDON" not in (m.get("note") or "").upper()]
+        ms = [m for m in ms if m["season"] == "2026/27"]  # this season only (the full history stays in data/sports/research/soweto-derby.json)
+        ms.sort(key=lambda m: m["date"])
+        # head-to-head: only the club's own stated records (the others disagree or don't add up; see data/sports/research/soweto-derby.json)
+        keep = {"All official competitions, 24 Jan 1970 to 26 Apr 2026 (before the 31 Oct 2026 match)": "All competitions since 1970 (to 26 Apr 2026)",
+                "PSL-era league only, 1996-97 to 26 Apr 2026": "PSL-era league games (1996/97 to 26 Apr 2026)"}
+        h2h = [dict(h, period=keep[h["period"]]) for h in d.get("head_to_head", []) if h.get("period") in keep]
+        out["derby"] = {"id": "derby", "name": "Soweto Derby", "short": "Soweto Derby", "logo": "assets/sports/soweto-derby.webp",
+                        "kind": "derby", "season": "2026/27 · Orlando Pirates v Kaizer Chiefs", "matches": ms,
+                        "fixtures": [{"date": f["date"], "ko": (f.get("kickoff") or f.get("ko") or "").replace(" SAST", "") or None, "comp": comp(f.get("competition")),
+                                      "h": code(f["home"]), "a": code(f["away"]), "venue": f.get("venue"), "src": srcs(f.get("source"))} for f in d.get("upcoming", []) if f.get("date") and f.get("home")],
+                        "h2h": [], "facts": [], "clubs": ["KAI", "ORL"]}
     return out
 
 if __name__ == "__main__":
