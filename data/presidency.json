@@ -9,6 +9,62 @@
   },
   "reports": [
     {
+      "id": "p208",
+      "d": "2026-12-17",
+      "t": "2026-12-17T06:40:50Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "Ramaphosa backs GBVF Response Fund at Royal Johannesburg golf day",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMXJaUjlhVElTV3V6ZGNHR0FnbjdFNXd6NHlJSVJZWmdYQUV2UDRqUFVjMEZ5TGt4MUwwb2t6ZzRfTHJtRkJZcmlEczlsYlJjZEtOR3BtWUlvYTRIWV80a2VBYnEwMHY5Y2pjS2hjREY5UkI3WGFwdzVXZDdTbnpwc0Q0TGNEMUUtYmR0alZQYlkzMWx2b1BJbkJ4SWhuZmpQNFNlM1VzVWZGdDc3MWdaeU4zNnktVU9LNFhqdGNzSUJ4ZnRQWVNNelJnLXhXWktTV0l4dTBudmdpQnNTX1pJXzRTSWQtNjI1SHNmMw?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p207",
+      "d": "2026-12-17",
+      "t": "2026-12-17T07:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Mashatile says reconciliation cannot exist without economic justice",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUm16bVExM2ZmN3Z5MFpfOFp1WkkxWkhyanZsSkJCTGtseHZUbF9qYmEwMUh6NVpjN2ZxV2I3VVBFQXFhTldRWmdKTVZXQVRMVU5lMFUtT25NWFpVbFF0cWM1SlhSYTgwd01UZ0E5cXF5NHQ3WWRwZUxsQjBERnFnWGFqRHpIbFB2emhzOHhiNnpJNTRBMHMxdEtDQnB0cnF2ZEhydFdJYnpKaWdjY2tfNGpR?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p206",
+      "d": "2026-12-17",
+      "t": "2026-12-17T07:53:03Z",
+      "scope": "South Africa",
+      "src": "African Times",
+      "logo": null,
+      "h": "Thabo Bester Drags Ramaphosa and Ministers to Court Over Alleged Secret Agent Identity",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObFpKNFljTWZXZzVValFGZEZhc0VyQ3JxbHdKdjVZajlkWmI1YnB2OHkzaFhoWXZKdDNmSXd2dENjZFVlMkNVUlIxUF9MdjM2ZWxlYWtYbFFUbTFBcnBUZGJRanNkemNoNnF5aHdGd2tSU3VKRmdCYzZyS3hRLXZYNW1QRVhnYmpsTzlHNTRBbU1UeEhLb293LXlMcmhsdDQ2Ykx3blU5TlRpTTNlRklrNDN3?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p205",
+      "d": "2026-12-17",
+      "t": "2026-12-17T08:03:31Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Mashatile, Gayton McKenzie and Mxenge Family Share Moment Ahead of Reconciliation Day Commemoration",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQemlxVkdmRVpmZl9Jd1d1Wk44TXdlSXVZWUJRRDNPaEJaTUVIdmlyekZQZU5JUXJhVElFTzNaNWtaNUhpeGxUMkFyMDlFSF9FT1pzWUZHMFNJaXBYNko5d2xncDJ6QkNlbjZfdVA2RGxHeDdla2NqbzJQTVktUk5wTGZKeHhHVGRLLU9CQUJpcEQxZXRibGZVR1B1R1REZUZwVjBNTzdQblJrdTMtbXlUZnpRM1lDMEJXTE1oVjQ1OEFzUVU?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
       "id": "p204",
       "d": "2026-12-17",
       "t": "2026-12-17T05:32:00Z",
@@ -2723,6 +2779,19 @@
   ],
   "stories": [
     {
+      "id": "gbvf-golf-day",
+      "cat": "Government",
+      "h": "Ramaphosa backs the GBVF Response Fund at a Royal Johannesburg golf day",
+      "dek": "President Cyril Ramaphosa has backed the Gender-Based Violence and Femicide Response Fund at a golf day at Royal Johannesburg, The Citizen reports.",
+      "brief": [
+        "Ramaphosa lent his support to the GBVF Response Fund at a golf day at Royal Johannesburg, The Citizen reports."
+      ],
+      "auto": true,
+      "r": [
+        "p208"
+      ]
+    },
+    {
       "id": "anc-decline-blame",
       "cat": "ANC",
       "h": "Ramaphosa rejects blame for the ANC’s electoral decline",
@@ -2765,14 +2834,16 @@
       "id": "bester-court-bid",
       "cat": "Presidency",
       "h": "Bester implicates Ramaphosa and Ntshavheni in a new court bid, claiming he has been a state agent since 14",
-      "dek": "Convicted rapist and murderer Thabo Bester claims in his latest court bid that he has been a ‘state agent’ since the age of 14, and implicates President Cyril Ramaphosa and ministers including Khumbudzo Ntshavheni, eNCA reports. IOL reports he is demanding classified files from Ramaphosa, and The Citizen reports he is taking Ramaphosa to court.",
+      "dek": "Convicted rapist and murderer Thabo Bester claims in his latest court bid that he has been a ‘state agent’ since the age of 14, and implicates President Cyril Ramaphosa and ministers including Khumbudzo Ntshavheni, eNCA reports. IOL reports he is demanding classified files from Ramaphosa, while The Citizen and African Times report he is taking Ramaphosa and ministers to court.",
       "brief": [
-        "Thabo Bester claims he has been a secret ‘state agent’ since the age of 14, eNCA and The Citizen report.",
+        "Thabo Bester claims he has been a ‘state agent’ since the age of 14, eNCA reports.",
         "His court bid implicates President Cyril Ramaphosa and ministers including Khumbudzo Ntshavheni, eNCA reports.",
-        "IOL reports Bester is demanding classified files from Ramaphosa."
+        "IOL reports he is demanding classified files from Ramaphosa.",
+        "African Times reports he is taking Ramaphosa and ministers to court over his alleged secret agent identity."
       ],
       "auto": true,
       "r": [
+        "p206",
         "p202",
         "p190",
         "p182"
@@ -2809,6 +2880,8 @@
       ],
       "auto": true,
       "r": [
+        "p207",
+        "p205",
         "p204",
         "p203",
         "p201",

@@ -96,6 +96,34 @@
  ],
  "reports": [
   {
+   "id": "u140",
+   "d": "2026-12-17",
+   "t": "2026-12-17T06:59:47Z",
+   "scope": "South Africa",
+   "src": "SAPeople",
+   "logo": null,
+   "h": "Lamola laments two African countries’ silence over G20 summit snub",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDk0eGhxbUJYcVBMUkxKNkI1T2VNY0MyMkQwV3JyOFdhWjJPVG1waE1ER0xQbUFYSV9IY3I0RnRsdmJUbC11R2t2bkRhNTU4QlpZRXpPemx3RHJDdnlOT1h1dTMtMURINXRrTnJjU243RGstMFYteUVkYlpOWnJ2VUhHLUNoYmNSZXkyRHpydWl2MWNXUWV4V3AzVlM1UQ?oc=5",
+   "who": [
+    "lamola"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u139",
+   "d": "2026-12-17",
+   "t": "2026-12-17T07:40:19Z",
+   "scope": "South Africa",
+   "src": "Central News South Africa",
+   "logo": null,
+   "h": "Lamola Expresses Disappointment with Kenya and Nigeria Over South Africa’s G20 Exclusion",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGdlYjhNWWF3WXVTM0h5WlQ1RW90RHZaRDZDeXZfZkQzRERzd25KUGFxRkJuWEEyME0zUU5BU25QbnprNEhyUUFmNGh1bnpUTnFXZDIwR0ZIdFZjekxRVjBRdGNKVTlPRU5oLVZKb1g1SnRoREU0dldmbzI4Q2pTU1kwdThFTDlzTXR5ZVNybmZsNG1neUp0b1o4d1hRcmNxSF82YWdxSUJiOFllbTZkV1RqelE?oc=5",
+   "who": [
+    "lamola"
+   ],
+   "auto": true
+  },
+  {
    "id": "u138",
    "d": "2026-12-17",
    "t": "2026-12-17T04:00:00Z",
@@ -2025,6 +2053,8 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u140",
+    "u139",
     "u137",
     "u132",
     "u130",
