@@ -514,13 +514,13 @@
     .mtn8.sm { height: 26px; } .mtn8.sm b { font-size: 9px; line-height: 26px; padding: 0 5px; } .mtn8.sm i { font-size: 17px; line-height: 26px; padding: 0 6px; }
     .mtn8-img { height: 44px; width: auto; border-radius: 3px; flex: none; display: block; }
     /* league fill colours: each competition's logo sits on its own colour (MTN 8 yellow #f7d514); more to come */
-    :root { --fill-mtn8: #f7d514; --fill-prem: #111111; --fill-carling: #bf1a22; }
-    .sp-circs .ci.ci-fill { background: var(--fill); box-shadow: none; }
+    :root { --fill-mtn8: #f7d514; --fill-prem: #111111; --fill-carling: #bf1a22; --fill-nedbank: #ffffff; }
+    .sp-circs .ci.ci-fill { background: var(--fill); box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); }
     .lg-fill { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--fill); flex: none; }
     .lg-fill .mtn8-img, .sp-mh-mid .lg-fill .mtn8-img { height: auto; width: 74%; margin: 0; box-shadow: none; border-radius: 2px; }
     .sp-mh-mid .lg-fill { width: 64px; height: 64px; margin: 0 auto 10px; }
     .sp-lhead .lg-fill { width: 88px; height: 88px; }
-    .hm-lg-i.i-fill { background: var(--fill); box-shadow: none; }
+    .hm-lg-i.i-fill { background: var(--fill); box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); }
     .lg-fill .cm-logo, .sp-mh-mid .lg-fill .cm-logo { height: auto; width: 70%; padding: 0; background: none; border-radius: 0; }
     .cm-dhead .lg-fill { width: 64px; height: 64px; }
     .sp-mh-mid .lg-fill { box-shadow: 0 0 0 1px rgba(255,255,255,.28); }
@@ -752,7 +752,7 @@
   const rname = (m) => ({ qf: "Quarter-final", sf: `Semi-final, leg ${m.leg}`, f: "Final" })[m.round];
   const pensT = (m) => m.pens ? ` (${m.pens[0]}–${m.pens[1]} pens)` : m.aet ? " (after extra time)" : m.away ? " (through on away goals)" : "";
   const view = document.getElementById("view"), mhead = document.getElementById("mhead");
-  const FILLS = ["mtn8", "prem", "carling"], fillA = (cid) => FILLS.includes(cid) ? ` style="--fill:var(--fill-${cid})"` : "";
+  const FILLS = ["mtn8", "prem", "carling", "nedbank"], fillA = (cid) => FILLS.includes(cid) ? ` style="--fill:var(--fill-${cid})"` : "";
   const LOGO = `<span class="lg-fill" style="--fill:var(--fill-mtn8)"><img class="mtn8-img" src="assets/sports/mtn8.webp" alt="MTN 8"></span>`;
   // We host our own data: never send readers to the PSL website. PSL sources are named but not linked.
   const isPSL = (u) => { try { return /(^|\.)psl\.co\.za$/i.test(new URL(u).hostname); } catch (e) { return false; } };
