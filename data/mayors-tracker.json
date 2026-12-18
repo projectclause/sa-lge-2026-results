@@ -1,6 +1,6 @@
 {
   "note": "Mayors Tracker (preview): reports on the eight metro mayors. Headlines are each outlet’s own; summaries Preamble’s.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "mayors": [
     {
       "k": "jhb",
@@ -65,6 +65,20 @@
     }
   ],
   "reports": [
+    {
+      "id": "m294",
+      "d": "2026-12-17",
+      "t": "2026-12-17T12:53:25Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "New police boss, new mayor, same target: Nelson Mandela Bay vows war on violent crime",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM2xDSDdlbXhiZXl4eU9wN1l1NDJDUTJVSzVJR2F5ZHdta0MwOHNYRlo2bG5XdVdYa2ZOak5mMDZsVkc4UTFhNC0ycXlaS2tkUHJSRExWWERiN255RVdmNDRMaHJ2c1hXa3lTNlQycUtmUGlqczFlMGJvbFJOOXFaSnMzR1ItNHMwWXpXTTR6c0trSUo2cmR0UDhVLXJaQ202czRWNFkycmdNeXBUaDk2Qkk4VVI5Y2RIR2EteHAyYWs5T1VQcEo0MGtHXzZNUnhZckQ0NzZ3LXhGNGVv?oc=5",
+      "who": [
+        "nma"
+      ],
+      "auto": true
+    },
     {
       "id": "m293",
       "d": "2026-12-17",
@@ -4345,6 +4359,7 @@
         "HeraldLIVE reports the metro secured a R7.2bn investment amid severe job losses, and eNCA that a “jobs bloodbath” looms in Gqeberha"
       ],
       "r": [
+        "m294",
         "m292",
         "m283",
         "m281",
