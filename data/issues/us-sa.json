@@ -1,6 +1,6 @@
 {
  "note": "US–SA Relations (preview): reporting on relations between the United States and South Africa. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "page": {
   "key": "us-sa",
   "title": "US–SA Relations",
@@ -95,6 +95,21 @@
   }
  ],
  "reports": [
+  {
+   "id": "u150",
+   "d": "2026-12-18",
+   "t": "2026-12-18T02:19:33Z",
+   "scope": "South Africa",
+   "src": "The Citizen",
+   "logo": "citizen",
+   "h": "‘Recall Roelf Meyer!’ MPs lash out at Lamola over unauthorised US minerals proposal",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcENMVWFtbENfZndRSVJuV3dIQXhSSUE5UU9aSFdxN1dqZmxMNElHMlMxUm1IdkgzT3l3X2lkS1JjZ1hFTTdPQ205dDUxX19sOFVTT1VXZWh1MHc4T2JDdUx2dk9uRWF2Y0ZzU1VoRFlHWnRFajYzNWNMWElJWUlmcjlDekNVYUlnQ0FsMUlVaHFhVHptMWtjX3h6U1N2djBLU1dVaHBPUQ?oc=5",
+   "who": [
+    "meyer",
+    "lamola"
+   ],
+   "auto": true
+  },
   {
    "id": "u149",
    "d": "2026-12-17",
@@ -2088,6 +2103,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u150",
     "u146",
     "u144",
     "u143",

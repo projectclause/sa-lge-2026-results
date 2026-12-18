@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-18T04:04:30+02:00",
+  "updated": "2026-12-18T04:59:21+02:00",
   "people": {
     "elon-musk": [
+      {
+        "h": "Elon Musk says SpaceX and he will donate incremental shares monthly",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5",
+        "src": "Reuters",
+        "t": "2026-12-18T04:41:17+02:00"
+      },
       {
         "h": "Pollution from Elon Musk’s Data Center Can Be Seen from Space",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOekZBd09NbXdsUjgxRUxxcGxDTFFFd1Vyci0tTGt4TllmT1dmM2tPVmlTVHhlVG5hTk5mUm1GUHhMdUhQVTVaN2tlRmRmMy1DRnBwVXVOdHRLNFFKUmFkVXA3eVNtb2R6MlZEYTdJblFpWUFLamlJdHlNZnpLUFlsUUp4cjI1MFVjc0JOX1JLUFdEdkNLOTU1SA?oc=5",
@@ -13,12 +19,6 @@
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY053MzYtZ1lpMUJreGltZkdPUl9PS0NpYnl6TFJyOWRVcnRZZmJnNGZtc1Y3ck42a3lVOGxSNUJ4RXM5QnUzS2RsQ0gwYUpTdEVmSWYzYmFjQXFQcklDWXZRM3BkYm9sTzg3LVIzRTlJeEduR3V2YnU0d3VWWkpsVXBLQmZSVWhKUGZZVHJzeGVQMWRfQ0dpWm50U3ZTeGc5M3Z2bmpRQWFNSTc5WjRYRkdrZm5PUHM?oc=5",
         "src": "Billionaires.Africa",
         "t": "2026-12-18T01:45:26+02:00"
-      },
-      {
-        "h": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWmZiaDhLbVJZZTk1ZXpWS0NMSlp4UGFxTmI1a3lDVm1LZWtoclVDTldVX1UzcXJ4YkdRdnduaVFWTlo4RkxBQkZ3RjZoV20zTmVPcmdVWmFHVDBzVEpWdXJ1YkF4blVIcFkxV1h0WkJFZENjRWpKMHc5NU4xZkl6bNIBhgFBVV95cUxOQ1JxRHJSNGFOckRSWE4zSGoxQW8za3ExVWtmSHRGS0lrRkFmVlktWjA2bllUcGpDNThuMWNDd0owRFc0VU9helB4UmVWTUEybzRVSVFCVFlaRGMtM3FpWlB6bHhYRjJMZHdHOURLRmZuMGpDQ2VnbWF2bkdEaERXcHNPb3hBUQ?oc=5",
-        "src": "CNBC",
-        "t": "2026-12-18T00:08:18+02:00"
       }
     ],
     "trevor-noah": [
@@ -227,16 +227,16 @@
     ],
     "patrick-soon-shiong": [
       {
-        "h": "Patrick Soon-Shiong’s Blockchain Stock Trading Push Has IBRX Bulls Excited",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNb3AwRkxmclkzRnZzUTYzU21MZVR2UkVVdjlYWUNqM3RoVDNfdXI2anNKNzNieEhPQ1o0NERfdUxud2hRSmNRZDlMNENxTTFScDlFZGVXMU8zNzVBM0pLNmhsaTBudkQtTTNJZGFCZnI3djBwVXNBaTVZR01YX1RfZUQ4QTdJaWI1RDd1VUNCY0liYUFRVUx0WDREU2o0YXRzSG1YTEd2TTdoX2FNSDN6QUtyZWF6aVRZVGZMeEg5MWttYUNRSko4WmpBS1p3di1ncGxYWURmZFNPZHpfeGRadFRRWlhRbE5SRjJaOEhn?oc=5",
-        "src": "Stocktwits",
-        "t": "2026-12-17T19:08:51+02:00"
-      },
-      {
         "h": "Billionaire Patrick Soon-Shiong's firm wins stock venue nod",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ2xZX2ExZnlrRWFpanRsN2pLYzJYalNXWVp5V3doWklKcXVfMTdad3A1THMtUGVmRGYwbjB6aHRJelI3MGhVRGJOdnhUYW1IN0hFRVFBSHVMUWl3a2FtaUNVaDc5VTVDTzlMV0R5dmNBYjZ1bFM5Nk1nWlNZZ3UwajJLb09weVNzWnFSOUg1clNwNW03aUFrMnkxMUZ5ekJIUVNRNGFTWDhmM2NBZ2NhSEZCZW9QdS1LVEhDam13THNhamlRa3phXzdQT1preVpmc1ZuMWpuaGFCMWhZeDRnTFhKVFlVMDVCaldDbQ?oc=5",
         "src": "Billionaires.Africa",
         "t": "2026-12-16T16:39:41+02:00"
+      },
+      {
+        "h": "IBRX Bulls See Blockchain Trading As A Potential Game-Changer As Founder Patrick Soon-Shiong’s NantX Gets FINRA Approval",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdm9mdE9jUUdoMDJadUh0b21BVHE2b0txWGNXWmxiUW1lb1FoRnpueXFiR002dUswNnBLOGNyOGNKdVlVcVFkWHZXcDUtRy04cXFfVy1Rd2VyZFlZRkN3M3o3UjJMTk5zbWswYXJtZlYtSFNuLWFsenRUXzhzS3VWU0szSk1UbUdsdDNKZlZud2JYSWQ3V3NhX0tycTY0RWM?oc=5",
+        "src": "Yahoo Finance",
+        "t": "2026-12-16T09:09:00+02:00"
       },
       {
         "h": "Blockchain Stock Trading Gains Ground as Patrick Soon-Shiong’s Fintech Firm Secures FINRA Approval While Velocity Exits Solana Perpetuals Market",
@@ -253,16 +253,16 @@
         "t": "2026-12-15T10:00:00+02:00"
       },
       {
-        "h": "Le Clos through to final",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LOTFtRl9oTlRJT3ltY253MG5XbUw2VkRCc1g2OWVnNEl1M0FaSDJ6d1lyd2hWUDNXaXNCQmJhbWUwUi1xaDdDNnNjcjFvVHFfRW95ZS0wMkZUcWZFR1FTU1ZMUGNZS2QxLVBOdDhuNHV3alFkRExkaA?oc=5",
-        "src": "News24",
-        "t": "2026-12-09T10:00:00+02:00"
-      },
-      {
         "h": "BLAST FROM THE PAST | Le Clos smashes 100m butterfly world record",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYVUzb1dIaXA5d2M0bTlJbGE4enQwTWh6aXE2WkRrenRwLWJqakV3TW8wWU1XQ09Edm13MG1wMHdOVmZqcWFUNXlxYmNZVEdNYkVNTGFycWV5b1ctRkxlZ1oybm53bWZOQXNFeUxHRHE5ZFBHWHJTdDFrT0VfX1lfbFhIVWMwSGhNRWxDcVBwV2FOMkhUWEd3S1A0VVJTeW5SSzRTYzhPc1NUUzZJUXdNMGVSek9KT3JIaGQ2Yl9n?oc=5",
         "src": "TimesLIVE",
         "t": "2026-12-08T10:00:00+02:00"
+      },
+      {
+        "h": "Chad le Clos Chases Swimming History at World Short Course Championships in Beijing",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWlc1SkRqLVNBUlo4dzVweGdLeGJWQ2N0M2VrMElVX3I5eFlCYTZsS1FFMGNOMFBTNFRMSFotSGtTNU9aWWRraVIzMlBpQVh5R0VHYUZEbzR5OWRfancydTE3b2trclZ4QzFNQ3QwSXFyUEx3WWQzeWIyZDFkN1NFeU5aZTB4azJhVFdNQ3N5Qy1CSmIwUHpUcmJUNW8xY0w0UHV1ZTBIMmhSV051VWVCWlBSTXA3eEp1S1E?oc=5",
+        "src": "Sportzhub",
+        "t": "2026-11-29T10:00:00+02:00"
       }
     ],
     "neil-sandilands": [
@@ -315,12 +315,6 @@
     ],
     "charlize-theron": [
       {
-        "h": "Photos: Top celebrity shots of the week, with Katy Perry, Charlize Theron, Maria Sharapova and other stars",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdm45VFFnd1NSUEtEcUJ3R2N4S2VJVWhGNkNZaEUwbzZ2bnh6TzI5SWwxRzRQMG94WDMySVQya01NdnJsb21pdGdpSHA4TjRSdW51cElXWVNXUjZJRDNuNElENGg1aDZtb0xENjYtbW1Fa1Z6QzNidXgzN1Bxbnl2bWROMnZzQXBKWVg1VU9TZkZxcEZKWTl0NE9ZWDBEOVo5czkzVEwwTUN0QjR5ckF0OFU5RFUwLTNsdVlXazEwWGhYZHdoSzBJX2lZbGtIMHBna1diX3ktbFFxaWJ4WjVySUR3?oc=5",
-        "src": "Vancouver Sun",
-        "t": "2026-12-17T10:50:16+02:00"
-      },
-      {
         "h": "Charlize Theron Questions Female Action Heroes Overpowering Men Despite Her Brutal 'Atomic Blonde' Legacy",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSjBoVjhGTWkzLWpzZzBMeWtHVGpQcTBVc1BTN0hWYnVfeEQzNUFOS25DSnJ5MFBzZDFVSkdGTDVMWHN5ZjFmUzZvYUJUU3FGSGNpTzlBWDBVaTdvMHotQ1J4NVdTLTZSZzJIQlNmd1I5T1U4eVNpTklTU01WS0JwM2tpT0Z0QzlmNVpqeUZiNmhtYjdmeFE?oc=5",
         "src": "Fashion Times UK",
@@ -331,6 +325,12 @@
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2szbnRISHFETVpUZ3ptTTY0TXp0bXpZZG9SMV85bm1SWS1Na3BMa2NWTGxDRkpJQkNZbFowbmtCRHk5VHliNFZrYnFIbHR3Q3VGVUl1bGRqUjR1WnNpV1VCaEJUZHpQOGttaENSTG84VWEzR3FRcWtzTXBrS1pvM2I0NjJ4YlpZR19FRFB3?oc=5",
         "src": "FandomWire",
         "t": "2026-12-15T15:28:19+02:00"
+      },
+      {
+        "h": "Charlize Theron and Julianne Moore’s Sleek Yet Roomy Bags Look Like the Rich Styles I’ve Been Eyeing at Quince",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQTJUUUp1cGJ5cmQ1VnVhcGFiQ3FZM1RmM0tEUmU5alFvdHRFc1RmcWxqNUFXVG5RMFpyTndidDJzMWJaS1hWOW9ZTlRCMjBLaVFJQXBHQWhqakxpMzlWRWdOX09IQTVkNjRPR3g4bHotSjBwb2xFQTZrbE9Ba3FnendxVFl2SldraFVPOHJHenN0WTRs?oc=5",
+        "src": "People.com",
+        "t": "2026-12-15T13:00:00+02:00"
       }
     ],
     "lyndon-rive": [
@@ -383,12 +383,6 @@
     ],
     "jm-coetzee": [
       {
-        "h": "Life and Times of Michael K: Coetzee's 1983 Booker winner",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9scGZPYVZrcjFkR2hDZDhoM1V3Z2lMaUtUcDhDWUwyc1VDMnFaRjZuMlh5OVRXTm1OY09zZnhIRnlHUUlsZ2NIcXpmaEFJNmZDb0ctQk1KN002MEtSX3A1cmt6QldlSlVManFuZDVDVUZUSWhWcjk0OG13?oc=5",
-        "src": "DNE Africa",
-        "t": "2026-12-10T12:40:15+02:00"
-      },
-      {
         "h": "The uncomfortable genius of J. M. Coetzee",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14YnVlWk16Uks1aUZBOHBFNTMzZ0NtR1J6Y3V4MThOdUZielBESXJDY2lTd0ZxWFdTUWF2Qjh0bjJzcE1FWU5fdXhFVzRLcWVRQW5mSWpJNU11TC1UbDNCXzB1TjJqbUhqTXUzVFpaaGhLTW1icXg5a05B?oc=5",
         "src": "Meer | English edition",
@@ -399,6 +393,12 @@
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZGpfdWRna004ZGZ0d1JINmdna3dwMERla2dteWlrc0NDUGtpWG5KZXJTRWowcUZ2ckQtYzJmMXl5N091a01jSFpsVG05bkdodjZPNlhXNFMzUGJkTGZxSHV4dUZWX0xzS1lYMGxoYjNhaVJyeEM1VmgwU28tanFKQ08yWGM0YUtoSHN1a2lLTGtSclVIMnFKMWxzZkVsNFQ4QXFDLVZldlRqQzlRQ3pBd1QxaEpvZGFfV2xEdFVR?oc=5",
         "src": "Daily Maverick",
         "t": "2026-09-21T09:00:00+02:00"
+      },
+      {
+        "h": "‘We demand the truth’: Olga Tokarczuk and JM Coetzee lead calls for proof of life of disappeared Eritrean writers",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUWI1aFRYT2V5ZGdSa3YxZWo0NzcwWTVGUEItT1ZhV01jUjAwZ1Z0TW5QdlgyX1BqMXQybjg3aURnZG16U0JQN1luU0pYeC1tTDZ5RDlqdW1ZLXIyMU1OUXZnNlNkRjljWWl6UWFIa2Q0WFZNRUgxejVLd0VTMklvejFhUl9Ock5LS3loNHhiNUJLLXdtLTVjS2x2WXFfOTlESFF1OWUzQnNpcVhYanpWOGhRM0tQMHBBaWt0b1AyVjVnaEMtV1E?oc=5",
+        "src": "The Guardian",
+        "t": "2026-09-18T09:00:00+02:00"
       }
     ],
     "arnold-vosloo": [
@@ -429,16 +429,16 @@
         "t": "2026-12-15T12:44:53+02:00"
       },
       {
-        "h": "See Dua Lipa Bring Out Troye Sivan to Perform 'Rush' at Melbourne Concert",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVnRzWU5ickVlZjBVd2Vic0otTzd2QThiTlpROUVxcXVKbW1HUWNvMnNYeFc3NGRGSkpZNVRXemZlaHVwU1dISUIzLXFza0ZkdDZ1SUxtdmhoaTM1aXNXel95OTNtSXBOTXRaaWdHSUdtQW1md1pIS1BSTGZlaGtQVDRfY25hOWVpd1JNVTdfaFZPMkFDSUFzQWt3?oc=5",
-        "src": "Rolling Stone Australia",
-        "t": "2026-12-13T10:00:00+02:00"
-      },
-      {
         "h": "Troye Sivan Says Working on Lifestyle Brand Side Venture 'Built My Confidence'",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU0FubWU2T3dFMmZaNVNWVEJRNUlwMjdEbWVMWE01Qk9UeDRuUktSYkwtUlgwMWY4c0ZMUGN3XzJFYkhQeXlIdXVia3B3QWh5R0VQY0kxZk8xclhfUHRYUFJPTmJ0U3RaUUhKU0hZZDVOZ3c2WnRGbmxva3lRSDlOXzBQTVE4WDc3ZE5iamt1Wlp0TU5hYmdSd0RQVTA1V2hfVExHcUt0bXA1VnpWV0RvaUt4c01UeUJMRE5tWHV0NHBLNEtMQ2c?oc=5",
         "src": "Rolling Stone",
         "t": "2026-12-10T16:00:00+02:00"
+      },
+      {
+        "h": "Troye Sivan & Coach Take on a New Neighborhood",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VU0FwX1lLYUxPVjZvN1FIUjlFR1hUYUlFTWVibVVsZzlOVDRHVjdnck5wVWM3UzZMUWNQMWVtcWFoUDYtb3NyUzN1cm90c1dVNXJWcVNHY1AyLTVtdHVqa1hseXJGblMySWR3aXhOdjFNUkJ6SjRWQmxR?oc=5",
+        "src": "vman.com",
+        "t": "2026-12-10T15:00:00+02:00"
       }
     ],
     "cariba-heine": [
@@ -617,7 +617,7 @@
         "h": "Caspar Lee’s guide to working with creators: PMW Peak Season Playbook 2026",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ2VtZ0FSMzN0U2ROOU1Ha2VYV1hqd2ZfanZ2STMyVEdnTnhiNWtJckI2UjNaVTlMY2JTUTI0bjAwQnZjOUZkRUk5bVg0Y2w5Uk5taXdodi1NLU5OU2JiR1k2cXExeGV5VGlESDIwS3ZvdjRHQV9rY3BBalh0Rm1aN1ZQdEZ4NnR4NTlhNktVRUN1dkJwam9mbkpvWHdfM0NPa2VYaWZuZWx2aVFqdmRxVGFxT1pRSk9saHdydEtROA?oc=5",
         "src": "Performance Marketing World",
-        "t": "2026-11-23T10:00:00+02:00"
+        "t": "2026-11-23T14:37:47+02:00"
       }
     ],
     "liam-pedersen": [
@@ -800,13 +800,13 @@
     "charlize-theron": 6,
     "lyndon-rive": 0,
     "kandyse-mcclure": 0,
-    "navi-pillay": 89,
+    "navi-pillay": 91,
     "jm-coetzee": 0,
     "arnold-vosloo": 0,
-    "troye-sivan": 2,
+    "troye-sivan": 1,
     "cariba-heine": 2,
     "dean-geyer": 0,
-    "marnus-labuschagne": 13,
+    "marnus-labuschagne": 12,
     "maxine-fassberg": 0,
     "brian-joffe": 0,
     "morris-kahn": 0,
@@ -817,7 +817,7 @@
     "caspar-lee": 1,
     "liam-pedersen": 0,
     "nureldin-mohamed": 0,
-    "jrr-tolkien": 33,
+    "jrr-tolkien": 32,
     "kelly-hoppen": 0,
     "manfred-gorvy": 0,
     "douw-steyn": 0,
