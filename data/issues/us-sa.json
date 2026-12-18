@@ -96,6 +96,20 @@
  ],
  "reports": [
   {
+   "id": "u152",
+   "d": "2026-12-18",
+   "t": "2026-12-18T08:02:37Z",
+   "scope": "South Africa",
+   "src": "Johannesburg Sunday World",
+   "logo": "sundayworld",
+   "h": "Lamola questions Kenya, Nigeria over silence on South Africa’s G20 exclusion",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDlzTDc0SEZPdkVPMUMwNjhfZGROb01JbGF5QXh6cE56UUxGMFZERWtpdTFOVU96MlN3bHF5a3VnMHk0YUlISUlZQzAyTm1TdjQ0Mlg3UmJhOG1MVXM5RWtfMHdWamRKT0FtRW4tTmRQTDN6TXZmZURtWkVCSGl4azZyX2ozYW5OYUZRWlFjSWU0NnFxbnBtb05ud25ocE9oUHMyWWZsQjNhQ1Nsd0Fr?oc=5",
+   "who": [
+    "lamola"
+   ],
+   "auto": true
+  },
+  {
    "id": "u151",
    "d": "2026-12-18",
    "t": "2026-12-18T05:51:24Z",
@@ -2203,6 +2217,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u152",
     "u149",
     "u148",
     "u145",
