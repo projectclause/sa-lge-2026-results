@@ -13,7 +13,7 @@
     if (!document.body || document.querySelector(".pre-banner")) return !!document.body;
     var d = document.createElement("div");
     d.className = "pre-banner"; d.setAttribute("role", "status");
-    d.innerHTML = "Site and web testing under construction &middot; <b>Full launch January 01, 2027</b>";
+    d.innerHTML = "Business and Sports section under construction &middot; <b>Full launch January 01, 2027</b>";
     document.body.insertBefore(d, document.body.firstChild);
     return true;
   }
