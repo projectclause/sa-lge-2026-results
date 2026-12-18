@@ -96,6 +96,34 @@
  ],
  "reports": [
   {
+   "id": "u160",
+   "d": "2026-12-15",
+   "t": "2026-12-15T19:35:15Z",
+   "scope": "South Africa",
+   "src": "Politicsweb",
+   "logo": null,
+   "h": "Joint committee on Roelf Meyer’s US trade offer is performative - DA",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZzhXdjVLd3ZtVWNKZ3FIeF9vZHBQVmhVcWh0X0ZfN0J5YS1DNHhaX2J2VzgzWF9fNG1sSDFnME5kSWEtU2xmWUl3UDc2SWcyTHBfZ0FLQlZSMjBJc3B6SzRjcU8zS2p4X1MyTlF2dGo1eWdBbnYtRXo0SWxtWDJ0TWc4MVNJdVBfeXhqYXlwREwxMEd6NmJrVVcyS3RXNGJVRVE?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u159",
+   "d": "2026-12-18",
+   "t": "2026-12-18T14:56:00Z",
+   "scope": "International",
+   "src": "Semafor",
+   "logo": "semafor",
+   "h": "South Africa’s ambassador in Washington blindsided Pretoria",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdjRGTkVTVTRZTEZ5ZGhHanlER1g1dm84ZmJrYzF3Z25DZk1oazczcmlSdDBSSV9mdF9NRDdqMktJdnNuMmpLMmhtUlVrd0ZnZEl2enVoaWJIMFZBWTBlbElhMzRuaXUtM003Q2gtS1FKb2NNVnhpZ2dXNHJNLVNwb3JLSmtGM3B5Uno5aDBleDFjajdyTVh4TGNacnRWd1ZmdUxV?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
    "id": "u158",
    "d": "2026-12-18",
    "t": "2026-12-18T14:30:58Z",
@@ -2220,6 +2248,8 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u160",
+    "u159",
     "u158",
     "u150",
     "u146",

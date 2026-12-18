@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p225",
+      "d": "2026-12-18",
+      "t": "2026-12-18T15:36:08Z",
+      "scope": "South Africa",
+      "src": "TimesLIVE",
+      "logo": "timeslive",
+      "h": "Suspended intelligence watchdog boss challenges Ramaphosa’s powers",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVkZzUFVYeC1wdkdUSm9xNklvb0tiVnNOTG1qVTQ5SkVyYk5vTGcxcm5GOS1ZbVQ1RE55TXhzN0JtQ3ZQOV9ZU1JjWklORDhFSEpLXzlFXzlPRGswc3JIa0RYdnRxRzUyTUF2dmk0UDUwcS02LVBCVWcxSEpuajZ6clRNUzdubUpmRVVyWWJvdHNNZkpXMEE0Xzk2a3E0MWkzU0gtQ0l1MUZfNkJfWHNvMmZKSnhEa2dvaV9QWkhJNks?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p224",
       "d": "2026-12-18",
       "t": "2026-12-18T11:52:11Z",
@@ -3002,6 +3016,19 @@
     }
   ],
   "stories": [
+    {
+      "id": "igi-challenge",
+      "cat": "Presidency",
+      "h": "Suspended intelligence watchdog head challenges Ramaphosa’s powers",
+      "dek": "The suspended head of South Africa’s intelligence watchdog is challenging President Cyril Ramaphosa’s powers, TimesLIVE reports.",
+      "brief": [
+        "The suspended intelligence watchdog head is challenging President Cyril Ramaphosa’s powers, TimesLIVE reports."
+      ],
+      "auto": true,
+      "r": [
+        "p225"
+      ]
+    },
     {
       "id": "mg-report-cards",
       "cat": "Analysis",
