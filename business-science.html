@@ -30,8 +30,21 @@
   <!-- Business keeps you in Business: menu and PREAMBLE stay on this section; jumps land below the sticky header -->
   <style>#bs-cr, #bs-trk, #bs-listen, #bs-cal-h, #explore { scroll-margin-top: 130px; } #bs-act-s { scroll-margin-top: 170px; } html { scroll-behavior: smooth; }</style>
   <script>document.addEventListener("click", (e) => { const l = e.target.closest && e.target.closest(".secsheet a"); if (l) { const d = l.closest("details"); if (d) d.open = false; } });</script>
+  <style>
+    /* Business Science is not open yet: the page sits blurred behind the same "Coming soon" card as Sports; the top menu and the bottom bar stay usable */
+    body.bs-soon > *:not(.masthead):not(.pre-banner):not(.cs-soon):not(.gb-dk):not(script):not(style) { filter: blur(10px); pointer-events: none; user-select: none; }
+    body.bs-soon { overflow: hidden; height: 100vh; }
+    body.bs-soon .masthead { position: relative; z-index: 90; }
+    .cs-soon { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: 24px; background: rgba(12,23,36,.35); }
+    .cs-soon div { text-align: center; background: rgba(255,255,255,.88); backdrop-filter: blur(20px) saturate(170%); -webkit-backdrop-filter: blur(20px) saturate(170%); border: 1px solid rgba(255,255,255,.7); box-shadow: 0 18px 48px rgba(0,0,0,.16); border-radius: 24px; padding: 28px 32px; max-width: 340px; }
+    .cs-soon p { margin: 0 0 6px; font: 600 11px/1 "DM Sans", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #6b6b6b; }
+    .cs-soon h1 { margin: 0 0 8px; font: 700 30px/1.1 "DM Sans", sans-serif; color: #121212; letter-spacing: -.01em; }
+    .cs-soon span { display: block; font: 400 14.5px/1.45 "DM Sans", sans-serif; color: #555; }
+  </style>
 </head>
-<body class="rs-page bs-page">
+<body class="rs-page bs-page bs-soon">
+  <div class="cs-soon" role="status"><div><p>Preamble Business Science</p><h1>Coming soon</h1><span>Results, webcasts and the people behind the JSE Top 40.</span></div></div>
+  <script>/* test link: ?audio=<where the recordings are> (or ?preview) opens the page without the Coming soon cover */ (function(){var q=new URLSearchParams(location.search);if(q.has("audio")||q.has("preview")){document.body.classList.remove("bs-soon");var c=document.querySelector(".cs-soon");if(c)c.remove();}})();</script>
   <header class="masthead">
     <div class="wrap masthead-row">
       <details class="secmenu"><summary aria-label="Sections"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><div class="secsheet"><p class="secsheet-h">Business</p><ul><li class="sm-beta"><a class="sm-sec" href="business-science.html" aria-current="true">JSE Top 40</a><button type="button" class="beta-i" aria-label="Business Science is in beta"><span aria-hidden="true">i</span><span class="beta-tip" role="tooltip">BETA · Business Science is new and still being built</span></button><ul><li><a href="business-science.html#bs-cr">Share price &amp; CEO reports</a></li><li><a href="business-science.html#bs-trk">Companies</a></li><li><a href="business-science.html#bs-listen">Results webcasts</a></li><li><a href="business-science.html#bs-cal-h">Calendar</a></li><li><a href="business-science.html#bs-act-s">Latest activities</a></li><li><a href="business-science.html#explore">Explore the Top 40</a></li></ul></li></ul></div></details>
