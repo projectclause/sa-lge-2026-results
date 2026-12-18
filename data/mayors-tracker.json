@@ -1,6 +1,6 @@
 {
   "note": "Mayors Tracker (preview): reports on the eight metro mayors. Headlines are each outlet’s own; summaries Preamble’s.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "mayors": [
     {
       "k": "jhb",
@@ -65,6 +65,146 @@
     }
   ],
   "reports": [
+    {
+      "id": "m293",
+      "d": "2026-12-17",
+      "t": "2026-12-17T15:02:40Z",
+      "scope": "International",
+      "src": "The Economist",
+      "logo": "theeconomist",
+      "h": "Does Johannesburg’s new mayor have a plan for the city?",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkZoc1RnU3poNldXSXdVZjN6LTRaM1o3WE9xYkZseXVmNVN2QXY5VmZSRVhwS0lEQm9UOXVKZ2htU1hXdWdabFpNTzdHczFFc2s4WXBXUlIySWRSTnlabjVEaWFZcnRMdllVaXUwbzRYNTNJTzBNY0ZZNElKUGhOeGhraFBKZXFPQy1BdUF6dzNVenFNNF9ZbjdnQzlBNmg5Ry1PWmpFb3NRSjBKbXo0empNNA?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m292",
+      "d": "2026-12-17",
+      "t": "2026-12-17T11:09:53Z",
+      "scope": "South Africa",
+      "src": "EWN",
+      "logo": "ewn",
+      "h": "No more DStv and bring your own lunch: Nelson Mandela Bay mayor cuts councillors' perks",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzJaWTBTX3BmbGFTcEdXQ2htQmhucVU0Q3V0OFNEbHQ1R0hLWjJWaTM1WHZOVnhjME1ZelB2WWJoSHMwOWc2WHNTVldYcTV3S2NZNkZhdXctSG1zeE9LZ1ZVc19uU1ctY1FFY3pnV3RTN2JIVzV5N1RUR3IxRnJpNmU4cHZ6Uk9WbU5JUzIzeGxySnhhRExBT2xnTVM3a1drWWNfT29idzdMZWIzVXZJQXhvT1htWDJhNFE?oc=5",
+      "who": [
+        "nma"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m291",
+      "d": "2026-12-15",
+      "t": "2026-12-15T11:04:05Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Joburg City and Ekurhuleni settle a portion of their municipal debt",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFZYVXFEQ3J6QVdNV0xjRkFCMmlxSHBHVmZ3cEdnemxEVHVTbGpyNTNWY3dBeEc2SHVTODJxOG9mUDlHc1dQRUppelFRRkstYXdFRWQ2QkltS0MyY2xyZ2J6MjlfZHdBS3d0LWJoUzNhdVMxVEc3UGpVYnZDX3NSMzlJaFU0aWdIRnpDLU1CRzhNeks3UlEwMDlrb2Rud1JWRTNVYQ?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m290",
+      "d": "2026-12-17",
+      "t": "2026-12-17T09:05:41Z",
+      "scope": "International",
+      "src": "Reuters",
+      "logo": "reuters",
+      "h": "New Johannesburg mayor's ANC alliance complicates his campaign to fix the city",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0ROcmVhWmdOOXh6V2MwWWNYTmNmeGVFY0dtVWp3c0w1Mmo2THhjTWJLbjJGZVR3TkR6a0Y3eWR0VnVyOXZ6S2JtY2dJbGM5WlpaYTJwUUk3YTNpd3kxSXEzSE51QW1qeFU3SUxXT1ZmWjRxT28wZUdWWjhJYUNsUE4yaWZiQ0RNbzEyMUllLWVoNEo2VHJnTDRTM3hpMWVTdnd5dzNQQkhNbWgtR2FDd3ZpLUF0U2FlN3Vr?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m289",
+      "d": "2026-12-17",
+      "t": "2026-12-17T04:45:34Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "Ekurhuleni chief whip targets councillor accountability and youth development",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPeW9tNVdPUzBHbXlPSmRULTMwUk1RbVdSNXk2QkxHUWRHeGVCcTEwQks4UmFzdFRfU2c4MW5HSlVWUkczdVptVmJMNG9DQWI3QmhwVWZuaTBNc2YyZmtLRVBoenZwNG5iRk1vYUw5Wjh1RzNnbUljVENtMHNza1p1U1BRdU1ZUGZUaWpWLXlFc1ZxdTB0VHoxMHAxb1JCWTl1U0dBNWo4by1nQU9zSnJZTTY3aUdhdE1UdzFkbVFEQldmdDBLeFltYUZIZkpZS045REhrV183ZUlvQVV5MVhFclRvTkQ3VFJ6RUk2c3F3QVJoNmtHcG1BdmJ4TXZVZXVtMmc1bjNmSnM?oc=5",
+      "who": [
+        "eku"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m288",
+      "d": "2026-12-15",
+      "t": "2026-12-15T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "EFF’s Nthabiseng Tshivhenga re-elected as Ekurhuleni council speaker",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWlRPY1hzVEFuVk5sTzdDYjlPUXZJTkdGMF9hSHZvcFhkWlcxN1JXZjBiNXVuTzJVd3RBOV9FRWR6Mlo0MGhJWWlrbHBldFRfLXFFbWNqS2ptWFdNWkpzLWxZOEhZeWN2ajFhSFdpY0cyb3VrSzZWMlNPd21ZMFZCOURTdzBTalFzLXBVR0NlaThhMHhpdlZvNFlFVlFJQzc0RUE?oc=5",
+      "who": [
+        "eku"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m287",
+      "d": "2026-12-15",
+      "t": "2026-12-15T11:47:38Z",
+      "scope": "South Africa",
+      "src": "Daily Maverick",
+      "logo": "dailymaverick",
+      "h": "Should SARS solve Mashaba’s municipal collection problem?",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVEJQa3NWY2t3b1JZTm50cmdqV0NJdDFXM3FlTjFPZjJuWTR6YlJzLVBiTlVxeFVORHcyVXFYYU5fSk9lTG9qV25ycE1NT0F5S19Gckd0c1FqRTdhZ0VodTlTQ0poSzRzVmZhNDJyVzZSemVyRlR4T25FRXhRcmRGZTM4MF9iaUNrM09PdUhwTUp2clBGZnhkamI4eGpaaU1qZHFmZUxoWlk3NEhjSW5oZw?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m286",
+      "d": "2026-12-15",
+      "t": "2026-12-15T12:53:48Z",
+      "scope": "South Africa",
+      "src": "News24",
+      "logo": "news24",
+      "h": "Out of favour under ANC, in favour under MK Party: eThekwini mayor’s comeback hires",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObDdSalJPck5ELXZGUVp6Mm50akNSakgweGZTdjdHYXU3TTVGUlpVY2dVZkd0RVRuVXpDY2t0a0dmb3hjTmJUY2I5MkQ0WVViZTRJRmUtYzdiQ2JOa2dieW4tZXZVcnJCdlhyQm8taGg4ZUxTb0xGV3ZMLVpFWlB3bjBMWDQ5cnl3d1EzaHFNTEMtTEI4TjA1SHJnQUZNcDQyS3Z4QlhhWFhFNjlfRXhONnVUMnRxMXNXNEloVTdkUQ?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m285",
+      "d": "2026-12-14",
+      "t": "2026-12-14T06:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Mashaba rejects Zille’s claim of sexist bullying over council name dispute",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOGt0eVpzZXJYYVp3c2dEZGlmR0lZblN5WU9ZNGs0VXJIeFoxTExyTUFQSVJabEFtRFdEbEpsMHg1Y1Z0MlVlZ3BDaHhmMnJmMTFTVkZRcFZKR2hHcXNxcWE1RGZITTZMV2lUbGFYdVZ3Y2ctM2NwSWRwSlQ2YV9nUGUwdGlpTkNLaWJtOTExa0pJa2Ztc0xsWFJZLWNiZmNlODVaeW9GWWUyVW9icmhLVUxZTmtQVWxuVmpaYkdBTnc?oc=5",
+      "who": [
+        "jhb"
+      ],
+      "auto": true
+    },
+    {
+      "id": "m284",
+      "d": "2026-12-16",
+      "t": "2026-12-16T09:14:58Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Cape Town Moves Closer to Taking Over Passenger Rail as Mayor Welcomes Draft National Rail Bill",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYjJ2VmNvbkM5clAtTnlWUjUzaDZPd0pOdVgweFE1NXk2SXNiU0F2emFSOVpHNDhXSVJIaklqQlI4WnNlakpleHdpWTQ0dk5sUUM2d3UwdG55TXUyTFhGdHZPRkoyVWE4NHFod1NnYmJRTW9JN1Izck9FZFJGNUNMdl9malNSYXpaVzlwc0J6Zi11dlE0ZURSSm54T0tDTXcyOWc4NzJnRUw0UXN5RjhHamUwTjVGZ2NSbk5BRkE0Zw?oc=5",
+      "who": [
+        "cpt"
+      ],
+      "auto": true
+    },
     {
       "id": "m283",
       "d": "2026-12-16",
@@ -3875,6 +4015,11 @@
         "EWN reports new water MMC Bongani Baloyi warns the city’s troubled finances have left water projects abandoned; The South African reports low pressure and outages persist despite Level 2 restrictions"
       ],
       "r": [
+        "m293",
+        "m291",
+        "m290",
+        "m287",
+        "m285",
         "m280",
         "m279",
         "m278",
@@ -4049,6 +4194,8 @@
         "Central News reports he promised 30, 60 and 100-day performance updates"
       ],
       "r": [
+        "m289",
+        "m288",
         "m282",
         "m277",
         "m249",
@@ -4095,6 +4242,7 @@
         "Cape Business News reports Cape Town sets its sights on doubling job gains as James Vos returns to the economic growth portfolio"
       ],
       "r": [
+        "m284",
         "m264",
         "m250",
         "m244",
@@ -4134,6 +4282,7 @@
         "IOL reports the city is owed R50 billion as the council debates a new R2 billion loan"
       ],
       "r": [
+        "m286",
         "m276",
         "m271",
         "m270",
@@ -4196,6 +4345,7 @@
         "HeraldLIVE reports the metro secured a R7.2bn investment amid severe job losses, and eNCA that a “jobs bloodbath” looms in Gqeberha"
       ],
       "r": [
+        "m292",
         "m283",
         "m281",
         "m257",

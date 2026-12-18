@@ -58,722 +58,7 @@
   "Ndlozi": "Siyabonga Ndlozi — already have, Pirates kit (assets/sports/players/ndlozi.jpg); now at Sekhukhune",
   "Mpho Phadime": "Same player as Mpho Padime (club spelling) — already have (assets/sports/players/padime.jpg)"
  },
- "still_need_photo": [
-  {
-   "name": "Melusi Buthelezi",
-   "club": "Sekhukhune United",
-   "no": 30,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Manuel Sapunga",
-   "club": "Sekhukhune United",
-   "no": 23,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Toaster Nsabata",
-   "club": "Sekhukhune United",
-   "no": 16,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Khumoetsile Rathokolo",
-   "club": "Sekhukhune United",
-   "no": 1,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Nyiko Mobbie",
-   "club": "Sekhukhune United",
-   "no": 2,
-   "position": "Defender"
-  },
-  {
-   "name": "Tsepo Matsimbi",
-   "club": "Sekhukhune United",
-   "no": 28,
-   "position": "Defender"
-  },
-  {
-   "name": "Samba O'Neil",
-   "club": "Sekhukhune United",
-   "no": 14,
-   "position": "Defender"
-  },
-  {
-   "name": "Athenkosi Mcaba",
-   "club": "Sekhukhune United",
-   "no": 26,
-   "position": "Defender"
-  },
-  {
-   "name": "D'Angelo Kazeem",
-   "club": "Sekhukhune United",
-   "no": 29,
-   "position": "Defender"
-  },
-  {
-   "name": "Bright Ndlovu",
-   "club": "Sekhukhune United",
-   "no": 3,
-   "position": "Defender"
-  },
-  {
-   "name": "Medupi Thokolo",
-   "club": "Sekhukhune United",
-   "no": 19,
-   "position": "Defender"
-  },
-  {
-   "name": "Mpho Rammala",
-   "club": "Sekhukhune United",
-   "no": 11,
-   "position": "Defender"
-  },
-  {
-   "name": "Givemore Khuphe",
-   "club": "Sekhukhune United",
-   "no": 33,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Thato Khiba",
-   "club": "Sekhukhune United",
-   "no": 12,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Karabo Tlaka",
-   "club": "Sekhukhune United",
-   "no": 45,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Sydney Malivha",
-   "club": "Sekhukhune United",
-   "no": 24,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Siphesihle Sangweni",
-   "club": "Sekhukhune United",
-   "no": 35,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Tshepo Mokoane",
-   "club": "Sekhukhune United",
-   "no": 31,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Thabang Makubo",
-   "club": "Sekhukhune United",
-   "no": 27,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Oageng Phiri",
-   "club": "Sekhukhune United",
-   "no": 8,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Mokibelo Ramabu",
-   "club": "Sekhukhune United",
-   "no": 7,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Thabo Nkwana",
-   "club": "Sekhukhune United",
-   "no": 5,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Mcedi Vandala",
-   "club": "Sekhukhune United",
-   "no": 13,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Gomolemo Khoto",
-   "club": "Sekhukhune United",
-   "no": 42,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Olerato Mandi",
-   "club": "Sekhukhune United",
-   "no": 22,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Malekgene Mampuru",
-   "club": "Sekhukhune United",
-   "no": 20,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Tidiane Diomandé",
-   "club": "Sekhukhune United",
-   "no": null,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Lehlohonolo Mojela",
-   "club": "Sekhukhune United",
-   "no": 21,
-   "position": "Forward"
-  },
-  {
-   "name": "Bethuel Muzeu",
-   "club": "Sekhukhune United",
-   "no": 41,
-   "position": "Forward"
-  },
-  {
-   "name": "Thabang Mahlangu",
-   "club": "Sekhukhune United",
-   "no": 9,
-   "position": "Forward"
-  },
-  {
-   "name": "Olwethu Mzimela",
-   "club": "AmaZulu",
-   "no": 1,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Darren Johnson",
-   "club": "AmaZulu",
-   "no": 16,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Faveur Kouassi",
-   "club": "AmaZulu",
-   "no": 24,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Siphelele Zulu",
-   "club": "AmaZulu",
-   "no": 31,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Keegan Allan",
-   "club": "AmaZulu",
-   "no": 5,
-   "position": "Defender"
-  },
-  {
-   "name": "Riaan Hanamub",
-   "club": "AmaZulu",
-   "no": 4,
-   "position": "Defender"
-  },
-  {
-   "name": "Omega Mdaka",
-   "club": "AmaZulu",
-   "no": 3,
-   "position": "Defender"
-  },
-  {
-   "name": "Taariq Fielies",
-   "club": "AmaZulu",
-   "no": 12,
-   "position": "Defender"
-  },
-  {
-   "name": "Nkosikhona Radebe",
-   "club": "AmaZulu",
-   "no": 14,
-   "position": "Defender"
-  },
-  {
-   "name": "Mlondi Mbanjwa",
-   "club": "AmaZulu",
-   "no": 15,
-   "position": "Defender"
-  },
-  {
-   "name": "Keenan Phillips",
-   "club": "AmaZulu",
-   "no": 33,
-   "position": "Defender"
-  },
-  {
-   "name": "Zouzou Landry",
-   "club": "AmaZulu",
-   "no": 34,
-   "position": "Defender"
-  },
-  {
-   "name": "Asanda Mzobe",
-   "club": "AmaZulu",
-   "no": 35,
-   "position": "Defender"
-  },
-  {
-   "name": "Minenhle Ngcobo",
-   "club": "AmaZulu",
-   "no": 36,
-   "position": "Defender"
-  },
-  {
-   "name": "Sandile Mthethwa",
-   "club": "AmaZulu",
-   "no": 42,
-   "position": "Defender"
-  },
-  {
-   "name": "Athini Maqokolo",
-   "club": "AmaZulu",
-   "no": 2,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Siyanda Hlangabeza",
-   "club": "AmaZulu",
-   "no": 6,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Kgomotjo Lekoloane",
-   "club": "AmaZulu",
-   "no": 8,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Liam Bern",
-   "club": "AmaZulu",
-   "no": 17,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Neo Mokoena",
-   "club": "AmaZulu",
-   "no": 18,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Sphamandla Zikhali",
-   "club": "AmaZulu",
-   "no": 19,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Tebogo Mashigo",
-   "club": "AmaZulu",
-   "no": 20,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Bayanda Thabede",
-   "club": "AmaZulu",
-   "no": 22,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Hendrick Ekstein",
-   "club": "AmaZulu",
-   "no": 27,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Gape Moralo",
-   "club": "AmaZulu",
-   "no": 38,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Luyolo Slatsha",
-   "club": "AmaZulu",
-   "no": 44,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Langelihle Mhlongo",
-   "club": "AmaZulu",
-   "no": 50,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Siphesihle Maduna",
-   "club": "AmaZulu",
-   "no": 10,
-   "position": "Forward"
-  },
-  {
-   "name": "Andiswa Sithole",
-   "club": "AmaZulu",
-   "no": 11,
-   "position": "Forward"
-  },
-  {
-   "name": "Thandolwenkosi Ngwenya",
-   "club": "AmaZulu",
-   "no": 23,
-   "position": "Forward"
-  },
-  {
-   "name": "Moses Shumah",
-   "club": "AmaZulu",
-   "no": 45,
-   "position": "Forward"
-  },
-  {
-   "name": "Thapelo Matlhoko",
-   "club": "AmaZulu",
-   "no": 21,
-   "position": "Forward"
-  },
-  {
-   "name": "Oscarine Masuluke",
-   "club": "Polokwane City",
-   "no": 50,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Lindokuhle Mathebula",
-   "club": "Polokwane City",
-   "no": 40,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Ayanda Ngwenya",
-   "club": "Polokwane City",
-   "no": 60,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Mashudu Makhavhu",
-   "club": "Polokwane City",
-   "no": 30,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Mpho Mvundlela",
-   "club": "Polokwane City",
-   "no": 5,
-   "position": "Defender"
-  },
-  {
-   "name": "Edwin Ramaja",
-   "club": "Polokwane City",
-   "no": 22,
-   "position": "Defender"
-  },
-  {
-   "name": "Bulelani Nikani",
-   "club": "Polokwane City",
-   "no": 4,
-   "position": "Defender"
-  },
-  {
-   "name": "Lebohang Nkaki",
-   "club": "Polokwane City",
-   "no": 34,
-   "position": "Defender"
-  },
-  {
-   "name": "Tlou Nkwe",
-   "club": "Polokwane City",
-   "no": 3,
-   "position": "Defender"
-  },
-  {
-   "name": "Malebogo Modise",
-   "club": "Polokwane City",
-   "no": 27,
-   "position": "Defender"
-  },
-  {
-   "name": "Ayabonga Gwangqa",
-   "club": "Polokwane City",
-   "no": 43,
-   "position": "Defender"
-  },
-  {
-   "name": "Lucas Mosotho",
-   "club": "Polokwane City",
-   "no": 37,
-   "position": "Defender"
-  },
-  {
-   "name": "Surprise Manthosi",
-   "club": "Polokwane City",
-   "no": 42,
-   "position": "Defender"
-  },
-  {
-   "name": "Abram Mashele",
-   "club": "Polokwane City",
-   "no": 48,
-   "position": "Defender"
-  },
-  {
-   "name": "Sapholwethu Kelepu",
-   "club": "Polokwane City",
-   "no": 6,
-   "position": "Defender"
-  },
-  {
-   "name": "Manuel Kambala",
-   "club": "Polokwane City",
-   "no": 21,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Tshepang Matube",
-   "club": "Polokwane City",
-   "no": 46,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Sthabiso Ngwenya",
-   "club": "Polokwane City",
-   "no": null,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Ndamulelo Maphangule",
-   "club": "Polokwane City",
-   "no": 14,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Juan Mutudza",
-   "club": "Polokwane City",
-   "no": 36,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Monty Batlhabane",
-   "club": "Polokwane City",
-   "no": 47,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Banele Mnguni",
-   "club": "Polokwane City",
-   "no": 35,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Puleng Marema",
-   "club": "Polokwane City",
-   "no": 10,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Giovanni Philander",
-   "club": "Polokwane City",
-   "no": 18,
-   "position": "Forward"
-  },
-  {
-   "name": "Bonginkosi Dlamini",
-   "club": "Polokwane City",
-   "no": 17,
-   "position": "Forward"
-  },
-  {
-   "name": "Siyabonga Mashini",
-   "club": "Polokwane City",
-   "no": 16,
-   "position": "Forward"
-  },
-  {
-   "name": "Keorapetse Sebone",
-   "club": "Polokwane City",
-   "no": 25,
-   "position": "Forward"
-  },
-  {
-   "name": "Lucky Malatsi",
-   "club": "Polokwane City",
-   "no": 28,
-   "position": "Forward"
-  },
-  {
-   "name": "Tidimalo Molokwane",
-   "club": "Polokwane City",
-   "no": 44,
-   "position": "Forward"
-  },
-  {
-   "name": "Raymond Daniels",
-   "club": "Polokwane City",
-   "no": 20,
-   "position": "Forward"
-  },
-  {
-   "name": "Msindisi Khosa",
-   "club": "Polokwane City",
-   "no": 29,
-   "position": "Forward"
-  },
-  {
-   "name": "Vuyo Kopamotse",
-   "club": "Polokwane City",
-   "no": 39,
-   "position": "Forward"
-  },
-  {
-   "name": "Salim Magoola",
-   "club": "Durban City",
-   "no": 1,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Fredrick Asare",
-   "club": "Durban City",
-   "no": 33,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Aden Dreyer",
-   "club": "Durban City",
-   "no": 34,
-   "position": "Goalkeeper"
-  },
-  {
-   "name": "Fezile Gcaba",
-   "club": "Durban City",
-   "no": 4,
-   "position": "Defender"
-  },
-  {
-   "name": "Kabelo Mofokeng",
-   "club": "Durban City",
-   "no": 12,
-   "position": "Defender"
-  },
-  {
-   "name": "Kyle Jurgens",
-   "club": "Durban City",
-   "no": 17,
-   "position": "Defender"
-  },
-  {
-   "name": "Liam de Kock",
-   "club": "Durban City",
-   "no": 22,
-   "position": "Defender"
-  },
-  {
-   "name": "John Mokone",
-   "club": "Durban City",
-   "no": 24,
-   "position": "Defender"
-  },
-  {
-   "name": "Siyabonga Msomi",
-   "club": "Durban City",
-   "no": 27,
-   "position": "Defender"
-  },
-  {
-   "name": "Alou Doumbia",
-   "club": "Durban City",
-   "no": 29,
-   "position": "Defender"
-  },
-  {
-   "name": "Mfanafuthi Mkhize",
-   "club": "Durban City",
-   "no": 30,
-   "position": "Defender"
-  },
-  {
-   "name": "Bongani Mthembu",
-   "club": "Durban City",
-   "no": 3,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Haashim Domingo",
-   "club": "Durban City",
-   "no": 7,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Lifa Makua",
-   "club": "Durban City",
-   "no": 16,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Brooklyn Poggenpoel",
-   "club": "Durban City",
-   "no": 18,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Tylo Sanger",
-   "club": "Durban City",
-   "no": 23,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Mxolisi Bhengu",
-   "club": "Durban City",
-   "no": 25,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Thabo Nodada",
-   "club": "Durban City",
-   "no": 26,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Ethan Brooks",
-   "club": "Durban City",
-   "no": 28,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Junior Papier",
-   "club": "Durban City",
-   "no": 40,
-   "position": "Midfielder"
-  },
-  {
-   "name": "Samkelo Maseko",
-   "club": "Durban City",
-   "no": 10,
-   "position": "Forward"
-  },
-  {
-   "name": "Saziso Magawana",
-   "club": "Durban City",
-   "no": 11,
-   "position": "Forward"
-  },
-  {
-   "name": "Seth Green",
-   "club": "Durban City",
-   "no": 13,
-   "position": "Forward"
-  },
-  {
-   "name": "Trevor Mokwena",
-   "club": "Durban City",
-   "no": 15,
-   "position": "Forward"
-  },
-  {
-   "name": "Jean Lwamba",
-   "club": "Durban City",
-   "no": 20,
-   "position": "Forward"
-  }
- ],
+ "still_need_photo": [],
  "photos_added_13dec": {
   "source": "Archive.zip sent by the user on 13 Dec 2026 (club headshots), cropped to 320×320 face squares",
   "players": {
@@ -864,6 +149,11 @@
     "img": "assets/sports/players/mamelodi-sundowns/brayan-leon.jpg",
     "team": "Mamelodi Sundowns",
     "no": 12
+   },
+   "Brooklyn Poggenpoel": {
+    "img": "assets/sports/players/durban-city/brooklyn-poggenpoel.jpg",
+    "team": "Durban City",
+    "from": "saved-pages.zip 16 Dec: user’s upscaled cut-out, checked against SuperSport’s own 96px photo (same face)"
    },
    "Bruce Bvuma": {
     "img": "assets/sports/players/kaizer-chiefs/bruce-bvuma.jpg",
@@ -967,6 +257,11 @@
     "img": "assets/sports/players/mamelodi-sundowns/grant-kekana.jpg",
     "team": "Mamelodi Sundowns",
     "no": 20
+   },
+   "Haashim Domingo": {
+    "img": "assets/sports/players/durban-city/haashim-domingo.jpg",
+    "team": "Durban City",
+    "from": "saved-pages.zip 16 Dec: user’s upscaled cut-out, checked against SuperSport’s own 96px photo (same face)"
    },
    "Hlumelo Mandla": {
     "img": "assets/sports/players/golden-arrows/hlumelo-mandla.jpg",
@@ -1369,6 +664,11 @@
     "team": "Kaizer Chiefs",
     "no": 42
    },
+   "Thabo Nodada": {
+    "img": "assets/sports/players/durban-city/thabo-nodada.jpg",
+    "team": "Durban City",
+    "from": "saved-pages.zip 16 Dec: user’s upscaled cut-out, checked against SuperSport’s own 96px photo (same face)"
+   },
    "Thakasani Mbanjwa": {
     "img": "assets/sports/players/golden-arrows/thakasani-mbanjwa.jpg",
     "team": "Golden Arrows",
@@ -1472,7 +772,7 @@
   ],
   "Renaldo Leaner": "Sent for both Chiefs and Sekhukhune; the sheet has him at Chiefs (#16), so the Chiefs photo is used",
   "AmaZulu (no_bg.zip)": "The 4 AmaZulu files (Maqokolo, Lekoloane, Zikhali, Zouzou Landry) are again half-face promo graphics; none used",
-  "Durban City (16 Dec)": "Haashim Domingo sent twice as two different-looking faces, so neither is used until the user picks one. The unnamed Gemini file was later confirmed by the user as Tashreeq Morris and replaced the first Morris photo."
+  "Durban City (16 Dec)": "Resolved: SuperSport’s own photo shows Haashim Domingo bearded, so the clean-shaven file was the wrong person. Tashreeq Morris’s corrected photo matches SuperSport."
  },
  "still_need_photo_note": "Rebuilt 13 Dec 2026: exactly the players on the real Squad tabs (Sundowns, Chiefs, Arrows, Sekhukhune, AmaZulu, Polokwane City, Durban City) who have no photo yet; every Pirates player has one. Names, numbers and positions as on the Squad tab. Players who have left these clubs are no longer listed.",
  "photos_not_used_left_club": {
@@ -1579,5 +879,162 @@
    "team": "Durban City",
    "why": "Photo sent 16 Dec, but he is not in the current Durban City squad; not saved"
   }
+ },
+ "photos_added_16dec_amazulu": {
+  "note": "AmaZulu cut-outs sent by the owner (transparent PNG), cropped on white",
+  "players": [
+   "Andiswa Sithole",
+   "Asanda Mzobe",
+   "Athini Maqokolo",
+   "Bayanda Thabede",
+   "Darren Johnson",
+   "Faveur Kouassi",
+   "Gape Moralo",
+   "Hendrick Ekstein",
+   "Keegan Allan",
+   "Keenan Phillips",
+   "Kgomotjo Lekoloane",
+   "Langelihle Mhlongo",
+   "Liam Bern",
+   "Luyolo Slatsha",
+   "Minenhle Ngcobo",
+   "Mlondi Mbanjwa",
+   "Moses Shumah",
+   "Neo Mokoena",
+   "Nkosikhona Radebe",
+   "Olwethu Mzimela",
+   "Omega Mdaka",
+   "Riaan Hanamub",
+   "Sandile Mthethwa",
+   "Siphelele Zulu",
+   "Siphesihle Maduna",
+   "Siyanda Hlangabeza",
+   "Sphamandla Zikhali",
+   "Taariq Fielies",
+   "Tebogo Mashigo",
+   "Thandolwenkosi Ngwenya",
+   "Thapelo Matlhoko",
+   "Zouzou Landry"
+  ]
+ },
+ "photos_added_16dec_durban_city": {
+  "note": "Durban City cut-outs sent by the owner, cropped on white",
+  "players": [
+   "Aden Dreyer",
+   "Alou Doumbia",
+   "Bongani Mthembu",
+   "Ethan Brooks",
+   "Fezile Gcaba",
+   "Fredrick Asare",
+   "Jean Lwamba",
+   "John Mokone",
+   "Junior Papier",
+   "Kabelo Mofokeng",
+   "Kyle Jurgens",
+   "Liam de Kock",
+   "Lifa Makua",
+   "Mfanafuthi Mkhize",
+   "Mxolisi Bhengu",
+   "Salim Magoola",
+   "Samkelo Maseko",
+   "Saziso Magawana",
+   "Seth Green",
+   "Siyabonga Msomi",
+   "Trevor Mokwena",
+   "Tylo Sanger"
+  ]
+ },
+ "photos_added_16dec_sekhukhune": {
+  "note": "Sekhukhune cut-outs sent by the owner, cropped on white",
+  "players": [
+   "Athenkosi Mcaba",
+   "Bethuel Muzeu",
+   "Bright Ndlovu",
+   "D'Angelo Kazeem",
+   "Givemore Khuphe",
+   "Gomolemo Khoto",
+   "Karabo Tlaka",
+   "Khumoetsile Rathokolo",
+   "Lehlohonolo Mojela",
+   "Malekgene Mampuru",
+   "Manuel Sapunga",
+   "Mcedi Vandala",
+   "Medupi Thokolo",
+   "Melusi Buthelezi",
+   "Mokibelo Ramabu",
+   "Mpho Rammala",
+   "Nyiko Mobbie",
+   "Oageng Phiri",
+   "Olerato Mandi",
+   "Samba O'Neil",
+   "Siphesihle Sangweni",
+   "Sydney Malivha",
+   "Thabang Mahlangu",
+   "Thabang Makubo",
+   "Thabo Nkwana",
+   "Thato Khiba",
+   "Tidiane Diomandé",
+   "Toaster Nsabata",
+   "Tsepo Matsimbi",
+   "Tshepo Mokoane"
+  ]
+ },
+ "photos_added_16dec_polokwane": {
+  "note": "Polokwane City cut-outs sent by the owner, cropped on white. Siyabonga Mashini uses the file named siyabonga-mashinini.",
+  "players": [
+   "Abram Mashele",
+   "Ayabonga Gwangqa",
+   "Ayanda Ngwenya",
+   "Banele Mnguni",
+   "Bonginkosi Dlamini",
+   "Bulelani Nikani",
+   "Edwin Ramaja",
+   "Giovanni Philander",
+   "Juan Mutudza",
+   "Keorapetse Sebone",
+   "Lebohang Nkaki",
+   "Lindokuhle Mathebula",
+   "Lucas Mosotho",
+   "Lucky Malatsi",
+   "Malebogo Modise",
+   "Manuel Kambala",
+   "Mashudu Makhavhu",
+   "Monty Batlhabane",
+   "Mpho Mvundlela",
+   "Msindisi Khosa",
+   "Ndamulelo Maphangule",
+   "Oscarine Masuluke",
+   "Puleng Marema",
+   "Raymond Daniels",
+   "Sapholwethu Kelepu",
+   "Siyabonga Mashini",
+   "Sthabiso Ngwenya",
+   "Surprise Manthosi",
+   "Tidimalo Molokwane",
+   "Tlou Nkwe",
+   "Tshepang Matube",
+   "Vuyo Kopamotse"
+  ]
+ },
+ "photo_notes": {
+  "Bayanda Thabede": "Owner-supplied portrait (16 Dec); appears AI-reconstructed from a half-face promo graphic. Used at the owner's request. Replace if a real headshot is found.",
+  "Neo Mokoena": "Owner-supplied portrait (16 Dec), background removed.",
+  "Siphelele Zulu": "Owner-supplied portrait (16 Dec), background removed.",
+  "Zouzou Landry": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Kabelo Mofokeng": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Siyabonga Msomi": "Owner-supplied photo (16 Dec), national-team kit, background removed.",
+  "Bongani Mthembu": "Owner-supplied portrait (16 Dec), background removed.",
+  "Mxolisi Bhengu": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Mashudu Makhavhu": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Edwin Ramaja": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Khumoetsile Rathokolo": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Tsepo Matsimbi": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Abram Mashele": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Lucky Malatsi": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Msindisi Khosa": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Gomolemo Khoto": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Tidiane Diomandé": "Owner-supplied portrait (16 Dec); appears AI-generated. Used at the owner's request. Replace if a real headshot is found.",
+  "Junior Papier": "Owner-supplied portrait (16 Dec); appears AI-generated, original shows a Magesi FC shirt (cropped out). Used at the owner's request. Replace if a real headshot is found.",
+  "Samkelo Maseko": "Owner-supplied portrait (16 Dec), background removed."
  }
 }

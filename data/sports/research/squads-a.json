@@ -1,0 +1,1075 @@
+{
+ "read": "2026-12-17",
+ "clubs": {
+  "Stellenbosch FC": {
+   "coach": "Gavin Hunt",
+   "coach_src": "https://www.stellenboschfc.com/about/management/",
+   "src": "https://www.stellenboschfc.com/team/squad/psl",
+   "srcName": "Stellenbosch FC official site (PSL squad page)",
+   "players": [
+    {
+     "n": "Solomon Agbasi",
+     "no": 16,
+     "pos": "Goalkeeper",
+     "nat": "Ghana",
+     "dob": "2000-10-13"
+    },
+    {
+     "n": "Nathan Garrow",
+     "no": 1,
+     "pos": "Goalkeeper",
+     "nat": "New Zealand",
+     "dob": "2004-11-29"
+    },
+    {
+     "n": "Sage Stephens",
+     "no": 17,
+     "pos": "Goalkeeper",
+     "nat": "South Africa",
+     "dob": "1991-04-08"
+    },
+    {
+     "n": "Thabiso Lebitso",
+     "no": 37,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1996-06-28"
+    },
+    {
+     "n": "Mosa Lebusa",
+     "no": 5,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1992-10-10"
+    },
+    {
+     "n": "Terrence Mashego",
+     "no": 27,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1996-06-28"
+    },
+    {
+     "n": "Given Msimango",
+     "no": 30,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1997-05-04"
+    },
+    {
+     "n": "Tlakusani Mthethwa",
+     "no": 6,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1993-05-16"
+    },
+    {
+     "n": "Surprise Nhlabathi",
+     "no": 3,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2006-09-27"
+    },
+    {
+     "n": "Siviwe Nkwali",
+     "no": 26,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2005-06-15"
+    },
+    {
+     "n": "Kgaogelo Ramushu",
+     "no": 2,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2001-06-08"
+    },
+    {
+     "n": "Qobolwakhe Sibande",
+     "no": 22,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2000-04-17"
+    },
+    {
+     "n": "Gopolang Taunyana",
+     "no": 21,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2005-11-30"
+    },
+    {
+     "n": "Luthando Vena",
+     "no": 4,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2007-01-06"
+    },
+    {
+     "n": "Vuyolwethu Andrieas",
+     "no": 8,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2005-03-10"
+    },
+    {
+     "n": "Njabulo Blom",
+     "no": 35,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "1999-12-11"
+    },
+    {
+     "n": "Chumani Butsaka",
+     "no": 33,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2001-10-03"
+    },
+    {
+     "n": "Keanan Johannessen",
+     "no": 20,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2005-05-13"
+    },
+    {
+     "n": "Lateef Kazeem Adeyanju",
+     "no": 29,
+     "pos": "Midfielder",
+     "nat": "Nigeria",
+     "dob": "2006-04-23"
+    },
+    {
+     "n": "George Matlou",
+     "no": 28,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "1998-07-12"
+    },
+    {
+     "n": "Darrel Matsheke",
+     "no": 31,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "1999-01-04"
+    },
+    {
+     "n": "Avuzwa Mbembe",
+     "no": 24,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2006-08-20"
+    },
+    {
+     "n": "Genino Palace",
+     "no": 19,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "1998-12-19"
+    },
+    {
+     "n": "Roger Willemse",
+     "no": 13,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2007-04-26"
+    },
+    {
+     "n": "Shakeel April",
+     "no": 12,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "2005-12-01"
+    },
+    {
+     "n": "Obus Arigo",
+     "no": 18,
+     "pos": "Forward",
+     "nat": "Nigeria",
+     "dob": null
+    },
+    {
+     "n": "Ntando Bunyula",
+     "no": 52,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "2006-01-03"
+    },
+    {
+     "n": "Raoul Daniels",
+     "no": 32,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "2007-04-13"
+    },
+    {
+     "n": "Ashley Du Preez",
+     "no": 10,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "1997-07-16"
+    },
+    {
+     "n": "Bradley Grobler",
+     "no": 67,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Sinoxolo Kwayiba",
+     "no": 14,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "1999-02-15"
+    },
+    {
+     "n": "Quwan Plaatjies",
+     "no": 11,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "2006-04-07"
+    }
+   ]
+  },
+  "TS Galaxy": {
+   "coach": "Admir Adžem",
+   "coach_src": "https://www.idiskitimes.co.za/betway-premiership/ts-galaxy-coach-we-dont-need-him/",
+   "src": "https://tsgalaxyfc.com/team/",
+   "srcName": "TS Galaxy FC official site (numbers/positions); nationality from ESPN 2026-27 squad",
+   "players": [
+    {
+     "n": "Sipho Gift Maseti",
+     "no": 1,
+     "pos": "Goalkeeper",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Melusi Mathebula",
+     "no": 32,
+     "pos": "Goalkeeper",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Nkosingabele Madela",
+     "no": 38,
+     "pos": "Goalkeeper",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "MacBeth Mahlangu",
+     "no": 4,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Veluyeke Zulu",
+     "no": 45,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Siyanda Xulu",
+     "no": 42,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Igor Salatiel",
+     "no": 5,
+     "pos": "Defender",
+     "nat": "Brazil",
+     "dob": null
+    },
+    {
+     "n": "Mpho Mvelase",
+     "no": 2,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Sifiso Ngobeni",
+     "no": 33,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Patrick Fisher",
+     "no": 23,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Katekani Mhlongo",
+     "no": null,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Mondli Mncwango",
+     "no": 35,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Lennol Mathebula",
+     "no": null,
+     "pos": "Defender",
+     "nat": null,
+     "dob": null
+    },
+    {
+     "n": "Simthandile Sishi",
+     "no": 43,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Lentswe Motaung",
+     "no": 22,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Mlungisi Mbunjana",
+     "no": 8,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Ntandoyenkosi Nkosi",
+     "no": 26,
+     "pos": "Midfielder",
+     "nat": null,
+     "dob": null
+    },
+    {
+     "n": "Anslin Williams",
+     "no": 11,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Camagu Mdevulana",
+     "no": 36,
+     "pos": "Midfielder",
+     "nat": null,
+     "dob": null
+    },
+    {
+     "n": "Zuko Gxabusa",
+     "no": 12,
+     "pos": "Midfielder",
+     "nat": null,
+     "dob": null
+    },
+    {
+     "n": "Tshepo Kakora",
+     "no": 24,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Siphamandla Ngwenya",
+     "no": 30,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Siphesihle Tati",
+     "no": 10,
+     "pos": "Midfielder",
+     "nat": null,
+     "dob": null
+    },
+    {
+     "n": "Katlego Maake",
+     "no": null,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Mpho Maoke",
+     "no": 18,
+     "pos": "Midfielder",
+     "nat": null,
+     "dob": null
+    },
+    {
+     "n": "Ezra van der Heiden",
+     "no": 27,
+     "pos": "Midfielder",
+     "nat": null,
+     "dob": null
+    },
+    {
+     "n": "Makhama Rantoa",
+     "no": 36,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Edson Khumalo",
+     "no": null,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null,
+     "src": "https://www.espn.com/soccer/team/squad/_/id/19298/ts-galaxy-fc"
+    },
+    {
+     "n": "Thulani Zandamela",
+     "no": null,
+     "pos": "Midfielder",
+     "nat": null,
+     "dob": null,
+     "src": "https://fbref.com/en/squads/417af3f7/2026-2027/roster/TS-Galaxy-Roster-Details"
+    },
+    {
+     "n": "Victor Letsoalo",
+     "no": 17,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Junior Zindoga",
+     "no": 9,
+     "pos": "Forward",
+     "nat": "Zimbabwe",
+     "dob": null
+    },
+    {
+     "n": "Seluleko Mahlambi",
+     "no": 27,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Sedwyn George",
+     "no": 19,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Thabelo Tshikweta",
+     "no": 29,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Azola Jakalashe",
+     "no": 20,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null
+    }
+   ]
+  },
+  "Chippa United": {
+   "coach": "Brandon Truter",
+   "coach_src": "https://theherald.co.za/sport/soccer/2026-12-16-chippa-s-offensive-woes-may-prompt-tapping-into-transfer-market/",
+   "src": "https://www.transfermarkt.com/chippa-united/startseite/verein/31283/saison_id/2026",
+   "srcName": "Transfermarkt 26/27 (numbers, DOB, nationality); gaps filled from FotMob",
+   "players": [
+    {
+     "n": "Stanley Nwabali",
+     "no": 23,
+     "pos": "Goalkeeper",
+     "nat": "Nigeria",
+     "dob": "1996-06-10",
+     "src": "https://www.fotmob.com/en-GB/teams/316438/squad/chippa-united"
+    },
+    {
+     "n": "Kewen Prince",
+     "no": null,
+     "pos": "Goalkeeper",
+     "nat": "South Africa",
+     "dob": "2001-01-20"
+    },
+    {
+     "n": "Elson Sithole",
+     "no": 1,
+     "pos": "Goalkeeper",
+     "nat": "South Africa",
+     "dob": "2000-10-02"
+    },
+    {
+     "n": "Abbubaker Mobara",
+     "no": 22,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1994-02-18"
+    },
+    {
+     "n": "Thabang Molaoa",
+     "no": 30,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2000-03-15"
+    },
+    {
+     "n": "Seun Ndlovu",
+     "no": 5,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1998-04-26"
+    },
+    {
+     "n": "Harold Majadibodu",
+     "no": 35,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1995-02-13"
+    },
+    {
+     "n": "Isheanesu Mauchi",
+     "no": 66,
+     "pos": "Defender",
+     "nat": "Zimbabwe",
+     "dob": "2002-11-28"
+    },
+    {
+     "n": "Tshepang Makara",
+     "no": 37,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Bongani Sam",
+     "no": 50,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1997-07-30"
+    },
+    {
+     "n": "Kerwin Peters",
+     "no": 19,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2000-09-02"
+    },
+    {
+     "n": "Imraan Jones",
+     "no": 31,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Sirgio Kammies",
+     "no": 25,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1998-02-07"
+    },
+    {
+     "n": "Boy Madingwane",
+     "no": 28,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Obakhe Tshaya",
+     "no": 33,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2003-07-18"
+    },
+    {
+     "n": "Muhammad Carrim",
+     "no": 6,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2001-09-06"
+    },
+    {
+     "n": "Daba Diakite",
+     "no": 27,
+     "pos": "Midfielder",
+     "nat": "Mali",
+     "dob": "2004-04-23"
+    },
+    {
+     "n": "Goodman Mosele",
+     "no": 20,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "1999-11-18",
+     "src": "https://www.fotmob.com/en-GB/teams/316438/squad/chippa-united"
+    },
+    {
+     "n": "Ibrahim Bance",
+     "no": 44,
+     "pos": "Midfielder",
+     "nat": "Burkina Faso",
+     "dob": "2001-01-15",
+     "src": "https://www.fotmob.com/en-GB/teams/316438/squad/chippa-united"
+    },
+    {
+     "n": "Sammy Seabi",
+     "no": 21,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "1994-11-21"
+    },
+    {
+     "n": "Leeyogan Saville",
+     "no": 42,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null,
+     "src": "https://www.transfermarkt.com/chippa-united/kader/verein/31283/saison_id/2026"
+    },
+    {
+     "n": "Azola Matrose",
+     "no": 10,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2003-03-27"
+    },
+    {
+     "n": "Ayabulela Konqobe",
+     "no": 24,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "1996-01-12"
+    },
+    {
+     "n": "Azola Tshobeni",
+     "no": 15,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2002-06-07"
+    },
+    {
+     "n": "Banele Hlophe",
+     "no": 11,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2001-03-02"
+    },
+    {
+     "n": "Asanele Bonani",
+     "no": 36,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Lebohang Tshabalala",
+     "no": 34,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null,
+     "src": "https://www.fotmob.com/en-GB/teams/316438/squad/chippa-united"
+    },
+    {
+     "n": "Somila Ntsundwana",
+     "no": 45,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "1996-11-26"
+    },
+    {
+     "n": "Xolani Sithole",
+     "no": 47,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "1998-10-28"
+    },
+    {
+     "n": "Bandile Dlamini",
+     "no": 26,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "2003-09-18"
+    },
+    {
+     "n": "Sisanda Mbhele",
+     "no": 4,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null,
+     "src": "https://www.fotmob.com/en-GB/teams/316438/squad/chippa-united"
+    },
+    {
+     "n": "Thulani Mini",
+     "no": 13,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null,
+     "src": "https://www.fotmob.com/en-GB/teams/316438/squad/chippa-united"
+    },
+    {
+     "n": "Khaya Mfecane",
+     "no": 8,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "2001-07-08"
+    },
+    {
+     "n": "Justice Figuareido",
+     "no": 9,
+     "pos": "Forward",
+     "nat": "Eswatini",
+     "dob": "1998-07-28"
+    },
+    {
+     "n": "Muzomuhle Khanyi",
+     "no": 40,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "1999-03-30"
+    },
+    {
+     "n": "Bienvenu Eva Nga",
+     "no": 7,
+     "pos": "Forward",
+     "nat": "Cameroon",
+     "dob": "1993-02-17"
+    },
+    {
+     "n": "Ntuthuko Mlotshwa",
+     "no": 29,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null
+    }
+   ]
+  },
+  "Richards Bay FC": {
+   "coach": "Simo Dladla",
+   "coach_src": "https://www.thesouthafrican.com/sport/soccer/psl-south-africa/richards-bay-fc-announce-new-head-coach/",
+   "src": "https://www.transfermarkt.com/richards-bay-fc/startseite/verein/12668",
+   "srcName": "Transfermarkt 26/27 (numbers, DOB); nationality and missing numbers from worldfootball.net / ESPN 2026-27",
+   "players": [
+    {
+     "n": "Ian Otieno",
+     "no": 1,
+     "pos": "Goalkeeper",
+     "nat": "Kenya",
+     "dob": "1993-08-09"
+    },
+    {
+     "n": "Nhlakanipho Ngcobo",
+     "no": 16,
+     "pos": "Goalkeeper",
+     "nat": "South Africa",
+     "dob": "2003-02-01"
+    },
+    {
+     "n": "Siphesihle Mtshali",
+     "no": 32,
+     "pos": "Goalkeeper",
+     "nat": "South Africa",
+     "dob": "2004-06-30"
+    },
+    {
+     "n": "Simphiwe Mcineka",
+     "no": 25,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1996-10-08"
+    },
+    {
+     "n": "Thabani Zuke",
+     "no": 8,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1998-09-11"
+    },
+    {
+     "n": "Mehluleli Ndelu",
+     "no": 40,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2004-08-06"
+    },
+    {
+     "n": "Samkelo Jali",
+     "no": 2,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2000-03-08"
+    },
+    {
+     "n": "Siyabonga Gumede",
+     "no": 24,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2003-03-13"
+    },
+    {
+     "n": "Sanele Zulu",
+     "no": 37,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2004-12-13"
+    },
+    {
+     "n": "Ntokozo Nzama",
+     "no": 15,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Sbani Khumalo",
+     "no": 47,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2002-06-28"
+    },
+    {
+     "n": "Tshepo Mabua",
+     "no": 72,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1994-09-01"
+    },
+    {
+     "n": "Sphamandla Gwele",
+     "no": 37,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Lwandile Mabuya",
+     "no": 22,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "2000-05-29"
+    },
+    {
+     "n": "Thembela Sikhakhane",
+     "no": 5,
+     "pos": "Defender",
+     "nat": "South Africa",
+     "dob": "1993-01-24"
+    },
+    {
+     "n": "Baggio Tuli-Ngenovali Nashixwa",
+     "no": 45,
+     "pos": "Midfielder",
+     "nat": "Namibia",
+     "dob": "2002-05-23"
+    },
+    {
+     "n": "Banele Nomvete",
+     "no": 43,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Olwethu Mbambo",
+     "no": 31,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2006-02-26"
+    },
+    {
+     "n": "Khayelihle Mncube",
+     "no": null,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Nikolay Pantev",
+     "no": 73,
+     "pos": "Midfielder",
+     "nat": null,
+     "dob": "2001-11-28"
+    },
+    {
+     "n": "Moses Mthembu",
+     "no": 20,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2001-07-02"
+    },
+    {
+     "n": "Lindokuhle Zikhali",
+     "no": 36,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2005-04-04"
+    },
+    {
+     "n": "Siyabonga Nzama",
+     "no": 19,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2003-11-06"
+    },
+    {
+     "n": "Thabisa Ndelu",
+     "no": 35,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2005-03-16"
+    },
+    {
+     "n": "Sazi Gumbi",
+     "no": 12,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2000-11-22"
+    },
+    {
+     "n": "Nkosiyethu Mkhabela",
+     "no": 49,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": null,
+     "src": "https://www.espn.com/soccer/team/squad/_/id/18825/sort/position/dir/asc/richards-bay-fc"
+    },
+    {
+     "n": "Sanele Simelane",
+     "no": 53,
+     "pos": "Midfielder",
+     "nat": "South Africa",
+     "dob": "2006-01-10",
+     "src": "https://www.espn.com/soccer/team/squad/_/id/18825/sort/position/dir/asc/richards-bay-fc"
+    },
+    {
+     "n": "Vincent Oburu",
+     "no": null,
+     "pos": "Forward",
+     "nat": "Kenya",
+     "dob": "1997-09-14"
+    },
+    {
+     "n": "Sanele Barns",
+     "no": 30,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "1997-04-02"
+    },
+    {
+     "n": "Thulani Gumede",
+     "no": 17,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "2001-06-15"
+    },
+    {
+     "n": "Wandile Ngema",
+     "no": 33,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Philani Sithebe",
+     "no": 21,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "2002-06-16"
+    },
+    {
+     "n": "Wandile Ngidi",
+     "no": 26,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null
+    },
+    {
+     "n": "Nqaba Xulu",
+     "no": 27,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "2003-08-13"
+    },
+    {
+     "n": "Lundi Mahala",
+     "no": 14,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "2003-11-27"
+    },
+    {
+     "n": "Gabadinho Mhango",
+     "no": 7,
+     "pos": "Forward",
+     "nat": "Malawi",
+     "dob": "1992-09-27"
+    },
+    {
+     "n": "Ntlonelo Bomelo",
+     "no": 9,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": "2005-09-28"
+    },
+    {
+     "n": "Joel Madondo",
+     "no": null,
+     "pos": "Forward",
+     "nat": "Uganda",
+     "dob": "1998-03-26"
+    },
+    {
+     "n": "Luyanda Khumalo",
+     "no": 77,
+     "pos": "Forward",
+     "nat": "South Africa",
+     "dob": null,
+     "src": "https://www.espn.com/soccer/team/squad/_/id/18825/sort/position/dir/asc/richards-bay-fc"
+    }
+   ]
+  }
+ },
+ "gaps": [
+  "Network: club sites and Transfermarkt could not be fetched directly (proxy); data was read via Exa search/fetch of the same URLs on 2026-12-17.",
+  "Position mapping: Transfermarkt wingers (LW/RW) are filed as Forward, attacking/central/defensive midfielders as Midfielder, full-backs/centre-backs as Defender.",
+  "Stellenbosch: club page gives Bradley Grobler DOB as 1998-01-25, which conflicts with his long career (widely recorded as 1988-01-25); dob left null.",
+  "Stellenbosch: club page gives Terrence Mashego the same DOB as Thabiso Lebitso (1996-06-28); possibly a copy error, not verified.",
+  "Stellenbosch: Obus Arigo has no DOB on the club page.",
+  "TS Galaxy: official site has no DOBs and no nationalities; nationality from ESPN, null where ESPN is blank (Lennol Mathebula, Nkosi, Mdevulana, Gxabusa, Tati, Maoke, van der Heiden, Zandamela). No DOBs collected for Galaxy.",
+  "TS Galaxy: Ira Tape (GK, #16, Ivory Coast) still on the official page but his contract was terminated (confirmed by Adžem, 15-16 Dec 2026); excluded.",
+  "TS Galaxy: official page shows an unnamed defender with initials 'EK' - taken as Edson Khumalo (ESPN lists him as a midfielder); position Midfielder per ESPN.",
+  "TS Galaxy: number clashes on the official page: #27 for both Seluleko Mahlambi and Ezra van der Heiden; #36 for both Camagu Mdevulana and Makhama Rantoa. Other sources: Siyanda Xulu #13 (Exa roster) vs #42 (club); Ntandoyenkosi Nkosi #6 vs #26 (club); Mahlambi #7 vs #27.",
+  "TS Galaxy: name variants - 'Ezra' vs 'Bongani' van der Heiden; 'Mondli' (club) vs 'Mlondi' Mncwango; 'Lennol' vs 'Lennon' Mathebula; 'Gxabusa' vs 'Gxabuza'. Katlego Maake listed Midfielder by the club, Defender (#46) by ESPN.",
+  "TS Galaxy: Thulani Zandamela added from FBref 2026-27 roster (not on club page). Others seen only on ESPN/FotMob and not included: Kayode Bankole (GK), Nhlakanipho Ngwenya, Owethu Khumalo, Ntiyiso Bombi, Onke Moletshe, Mpumelelo Ndaba, Siyabonga Nguessan, Sihle Doyiza, Thiago Walters, Lakham Gqongo, Danyaal Daya, Abdel Bamba, Paulo Gutemberg Martins Filho, Kutlwano Mokoena.",
+  "TS Galaxy coach: FotMob still shows Bernard Parker; Admir Adžem took over in late Nov 2026 (SABC, Goal, FBref).",
+  "Chippa United: official site senior-team page is stale (old players, coach Kwanele Kopo); not used.",
+  "Chippa: Stanley Nwabali marked 'career break' on Transfermarkt; kept as FotMob lists him at #23.",
+  "Chippa number conflicts: Xolani Sithole #47 (TM) vs #3 (FotMob); Asanele Bonani #36 (TM) vs #9 (FotMob); Justice Figuareido #9 (TM) vs #7 (FotMob); Thulani Mini #13 (FotMob) vs #12 (Exa); Leeyogan Saville #42 (TM) vs #49 (Exa); Kewen Prince #30 on FotMob clashes with Thabang Molaoa #30, left null.",
+  "Chippa: no DOB for Makara, Jones, Madingwane, Bonani, Tshabalala, Saville, Mbhele, Mini, Mlotshwa. Ibrahim Bance has dual Burkina Faso/Ivory Coast nationality on TM.",
+  "Chippa: FotMob-only names not on Transfermarkt 26/27 and not included: Eric Mbangossoum (Chad), Azola Ntsabo, Lonwabo Magugwana, Ridwaan Cerfonteyn, Lukhanyo July.",
+  "Richards Bay: official site squad list is from 2025/26 and not used. Coach changed twice this season: Ronnie Gabriel (left Sept 2026), Dimitar Pantev (sacked Nov 2026), Simo Dladla appointed 21 Nov 2026.",
+  "Richards Bay number conflicts: Sbani Khumalo #47 (TM) vs #3 (ESPN/starting11); Sanele Zulu #37 (TM) vs #44 (ESPN/FotMob); Sphamandla Gwele #37 (ESPN); Mehluleli Ndelu #40 (ESPN) vs #15 (worldfootball); Lindokuhle Zikhali #36 (TM) vs #8 (ESPN); Sazi Gumbi #12 from ESPN only.",
+  "Richards Bay position conflicts: Ntokozo Nzama CB (TM) vs Midfielder (ESPN); Banele Nomvete Midfielder (TM) vs Defender (ESPN/FotMob); Thabisa Ndelu AM (TM) vs Defender (ESPN).",
+  "Richards Bay: Nikolay Pantev (#73, TM) nationality not given (probably Bulgarian, son of the former coach; not verified). Gabadinho Mhango is on the TM list but 'not in squad during this season'.",
+  "Richards Bay: not on TM 26/27 and not included: Salim Magoola, Knox Mutizwa, Kitso/Benson Mangolo, Austin/Thabani Dube, Siyethemba Sithebe, Mnqobi Mzobe, Siphesihle Kunene, Asimbonge Mdunge, Olwethu Nzimande, Sithembiso Makhaye, Mbulelo Nombengula, Khayalethu Ndlangamandla, Sinethemba Mdluli. Luyanda Khumalo, Nkosiyethu Mkhabela and Sanele Simelane are included from ESPN because they have 2026-27 appearances.",
+  "Some nationality values for squad players outside Stellenbosch come from ESPN/worldfootball/FotMob rather than the club."
+ ]
+}
