@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m295",
+      "d": "2026-12-18",
+      "t": "2026-12-18T09:34:26Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Zandile Gumede’s political comeback: Former eThekwini mayor tipped for KZN Legislature",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWlAtU3VGUE50LU5ZdmJFSnVteUVmd0FrQVZ4V3dIbGd2YnRYdlYyWTlXa3VjSjZKbzRkUVdfT1N6OFVlQWxmX0ZVdDJLMXZITm1EQ3BqNTlERUlpX2kxN1liU1FXVVlZbHJSUDFSLW5mMkRMTGU3aVkxYWx6MjR6WW54aXJNcDJHN2pUWFVibnRrWXJsanZObTRGVGNuWWQwanJSd0ZvUFpWc3R6aXcybkFabmc4TmpaeGlLRmsyR1h5bmxPdGtYZw?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
+    {
       "id": "m294",
       "d": "2026-12-17",
       "t": "2026-12-17T12:53:25Z",
@@ -4296,6 +4310,7 @@
         "IOL reports the city is owed R50 billion as the council debates a new R2 billion loan"
       ],
       "r": [
+        "m295",
         "m286",
         "m276",
         "m271",

@@ -9,6 +9,48 @@
   },
   "reports": [
     {
+      "id": "p224",
+      "d": "2026-12-18",
+      "t": "2026-12-18T11:52:11Z",
+      "scope": "South Africa",
+      "src": "Johannesburg Sunday World",
+      "logo": "sundayworld",
+      "h": "ANCYL wants Ramaphosa, ministers to take pay cuts as NSFAS announces austerity",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQm8tMDU4YXYzN052OTJGOHYyb2tCOXhqSXVfUmpmY05ib2NCb19hbXlSeFowaWc0RzJjWk5GWmdJN0tRS0Z5cDB2YU0wZDVPdmVuaWN4MEhvRVJUR0o5S0RScDRfc1FCWlM3ajhTc0NNaW1YVWRkWWpyaXZQZmN4MDM2NjZ5ZVBrYTBJeVlPbDA3UWd4bEdxeGtUUERxZmhpVHY3VlFyTHZISzg?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p223",
+      "d": "2026-12-18",
+      "t": "2026-12-18T07:07:46Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "President Ramaphosa Mourns the Passing of Minister Nyhontso’s 11-Year-Old Son",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcVg0R3hXNGVDTnJCOEJWN0RfVlFmUW9yeDBXLV8yMTVxdXN3c1BfSmJiTktIUmQxOEM3cFNCZ1R6bmlON1Q3dzUwbGVwRzNLcFhyTHh5ZmdMbGNKaTVBdHcxelZ2cTlzXzd3YjZ4WGl0dDFsc3FoN054dHhuSTlFMkVmZGNROXZFbmhMQWpwaGpiT2tsVGtObHM3eEVnOXhCWEFmSGxB?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p222",
+      "d": "2026-12-18",
+      "t": "2026-12-18T07:14:13Z",
+      "scope": "South Africa",
+      "src": "Central News South Africa",
+      "logo": null,
+      "h": "Deputy President Mashatile Visits Family of Late Dr Mongane Wally Serote",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2RmMU5FcVdYM1lFR1RQamJaczh0U3lEQVNaaEpLbnV6SkVaZmNjZXRKUFZtR1hXcEZfVnVZZFdsYV95Q1ZvOS1vdW9FTlNiWThhU2pGSk11OGVEc250N09XUVo2RUQwTUZxQklTRkZtSjNPTXpaX2Rkd2tqalFNRHB3RHJ5Ry1BdklkV2t6ZnY0UjlUa2tBNldQTnRIY3Ez?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
       "id": "p221",
       "d": "2026-12-15",
       "t": "2026-12-15T08:00:00Z",
@@ -2987,6 +3029,7 @@
       ],
       "auto": true,
       "r": [
+        "p223",
         "p218",
         "p215",
         "p214",
@@ -3073,14 +3116,16 @@
     {
       "id": "serote-tributes",
       "cat": "Heritage",
-      "h": "Ramaphosa pays tribute to poet laureate Wally Serote, who has died at 82",
-      "dek": "President Cyril Ramaphosa has paid tribute to poet, freedom fighter and former MP Dr Mongane Wally Serote, who has died at 82, Central News South Africa, Sunday World and SABC News report, and The Presidency says he has sent condolences to Serote’s family.",
+      "h": "Ramaphosa pays tribute to poet laureate Wally Serote as Mashatile visits his family",
+      "dek": "President Cyril Ramaphosa has paid tribute to poet, freedom fighter and former MP Dr Mongane Wally Serote, who has died at 82, Central News South Africa, Sunday World and SABC News report, and The Presidency says he has sent condolences to Serote’s family. Deputy President Paul Mashatile has visited the Serote family, Central News South Africa reports.",
       "brief": [
-        "Poet, freedom fighter and former MP Dr Mongane Wally Serote has died at 82, Central News South Africa, Sunday World and SABC News report.",
-        "Ramaphosa has paid tribute to Serote and sent condolences to his family, The Presidency says."
+        "Dr Mongane Wally Serote, poet, freedom fighter and former MP, has died at 82, according to Central News South Africa, Sunday World and SABC News.",
+        "The Presidency says President Cyril Ramaphosa has sent condolences to Serote’s family.",
+        "Deputy President Paul Mashatile has visited the family of the late Dr Serote, Central News South Africa reports."
       ],
       "auto": true,
       "r": [
+        "p222",
         "p198",
         "p191",
         "p187",
@@ -3396,6 +3441,7 @@
         "EWN reports parties reject the increase"
       ],
       "r": [
+        "p224",
         "p167",
         "p118",
         "p107",
