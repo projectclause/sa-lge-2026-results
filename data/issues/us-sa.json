@@ -96,6 +96,44 @@
  ],
  "reports": [
   {
+   "id": "u155",
+   "d": "2026-12-18",
+   "t": "2026-12-18T05:27:06Z",
+   "scope": "South Africa",
+   "src": "allAfrica.com",
+   "logo": null,
+   "h": "South Africa Criticises Nigeria, Kenya for Silence Over G20 Exclusion",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84LThRaTJKZHZ5TFp2Nk9hck5GTExSSHRjbXV4aGRKTGFOR1Z0RnY5MFdXTXRHd0pQc1VWTDFyR2E2dllRTjVJQk40SDBKaGlwajJxbzBYUm5PWUk?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u154",
+   "d": "2026-12-18",
+   "t": "2026-12-18T06:47:07Z",
+   "scope": "South Africa",
+   "src": "allAfrica.com",
+   "logo": null,
+   "h": "South African Refugees in US Live Between Hope and Regret",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FWXRvQWhJaENfaFlpeUY0M21TUmZ6MFA4VDNDRkNXcXFxOHNPSEhvZEV1NlBYd200QXIwSTdOTm1zZU1LYXpuaVZ3b19MYWdsWkpnR0V0OHpzQzA?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
+   "id": "u153",
+   "d": "2026-12-18",
+   "t": "2026-12-18T08:52:29Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "Trump excluded South Africa from the G20. Here's what happens next",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMmpFWXBxRUU4Wk9CdVVaNkEzRE5Ec2k5VHJNZDI0UlhQVzVoOUJOU29OM3RJNzVhclVLOGxBejBKdGljb1ptQzE0N3kyazkxUDB1ZGRoRWRjaUdOalB0Qk5PVTdmdU9BUmN2T3gtaE8xcXNsSkIyNGtRVldMVVo2MVNLc2ZXYS1HSXVYd25Cc2pJNE91TnluRXdkdHFmVWZERi1aaURB?oc=5",
+   "who": [
+    "trump"
+   ],
+   "auto": true
+  },
+  {
    "id": "u152",
    "d": "2026-12-18",
    "t": "2026-12-18T08:02:37Z",
@@ -2217,6 +2255,8 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u155",
+    "u153",
     "u152",
     "u149",
     "u148",
@@ -2379,6 +2419,7 @@
    "dek": "Texas has resettled more white South African refugees than any other state, Dallas News reports, and The New York Times reports some say they are being mistaken for white nationalists.",
    "brief": [],
    "r": [
+    "u154",
     "u12",
     "u11"
    ]
