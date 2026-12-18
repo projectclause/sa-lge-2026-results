@@ -66,6 +66,20 @@
   ],
   "reports": [
     {
+      "id": "m296",
+      "d": "2026-12-17",
+      "t": "2026-12-17T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "WATCH: Durban mayor leads operation at hijacked building as 371 occupants are profiled",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSWdCX2kwT3FHY0tQX0RSeXdwOFB0OWU3QVFXNlF5RVBzV09ZT3M1Q2xkeHFSSk5zYXZlWDNKTkROMmVxZWppVjd4Q3RzalZzaWpzUlVQWE9MMFF2dUY2a1lCOHpuVHUzVHNaeXREWW9wblZEZGZma09Rdnc3bkFCWWdxRV9HNTdnLS1RUlU0b1VGZVZhb1U3TVZWYzQ5VXNySW55WEhKWnhFS2FZcXRLX0d5R3FrTWpZbDdHYklfazhPZkVndFQ2NTN0Rk5hZEJO?oc=5",
+      "who": [
+        "eth"
+      ],
+      "auto": true
+    },
+    {
       "id": "m295",
       "d": "2026-12-18",
       "t": "2026-12-18T09:34:26Z",
@@ -4310,6 +4324,7 @@
         "IOL reports the city is owed R50 billion as the council debates a new R2 billion loan"
       ],
       "r": [
+        "m296",
         "m295",
         "m286",
         "m276",
