@@ -4,7 +4,7 @@
 (() => {
   const me = document.currentScript;
   const ACTIVE = (me && me.dataset.section) || "news";
-  const SPORTS_SOON = false; // Sports is open (beta): its stories are searchable and the Sports filter shows
+  const SPORTS_SOON = true, BIZ_SOON = true; // Business and Sports are not served yet: search covers News only
   const DARK = !!(me && me.dataset.theme === "dark"); // pages with their own dark design (Business Science) get the navy glass
   const SECTIONS = [
     { k: "news", name: "News", url: "index.html" },
@@ -109,7 +109,7 @@
   const bar = document.createElement("div");
   bar.className = "gb";
   bar.innerHTML = `<nav class="gb-gl gb-glass" aria-label="Preamble sections"><span class="gb-th" aria-hidden="true"></span>${SECTIONS.map((s) => `<a href="${s.url}" data-k="${s.k}"${s.k === ACTIVE ? ' aria-current="page"' : ""}>${s.name}${s.k === "biz" || s.k === "sport" ? '<i class="gb-beta" aria-label="(beta)">Beta</i>' : ""}</a>`).join("")}</nav>
-    <div class="gb-s gb-glass" role="search"><span class="gb-orb" aria-hidden="true"><i></i><i></i><i></i></span>${SV}<input class="gb-in" type="search" placeholder="Search news, business, sports" aria-label="Search news, business and sports" tabindex="-1" autocomplete="off"><button type="button" class="gb-x" aria-label="Close search">×</button></div>`;
+    <div class="gb-s gb-glass" role="search"><span class="gb-orb" aria-hidden="true"><i></i><i></i><i></i></span>${SV}<input class="gb-in" type="search" placeholder="Search the news" aria-label="Search the news" tabindex="-1" autocomplete="off"><button type="button" class="gb-x" aria-label="Close search">×</button></div>`;
   const res = document.createElement("div");
   res.className = "gb-r gb-glass";
   res.setAttribute("role", "listbox");
@@ -137,10 +137,10 @@
     if (idx) return idx;
     const [home, top, news, sport, trk] = await Promise.all([
       (window.HomeData ? window.HomeData() : Promise.resolve(null)).catch(() => null),
-      fetch("data/jse-top40.json").then((r) => r.json()).catch(() => null),
-      fetch("data/jse-news.json").then((r) => r.json()).catch(() => null),
-      fetch("data/sports/mtn8-news.json").then((r) => r.json()).catch(() => null),
-      fetch("data/jse-trackers.json").then((r) => r.json()).catch(() => null),
+      BIZ_SOON ? null : fetch("data/jse-top40.json").then((r) => r.json()).catch(() => null),
+      BIZ_SOON ? null : fetch("data/jse-news.json").then((r) => r.json()).catch(() => null),
+      SPORTS_SOON ? null : fetch("data/sports/mtn8-news.json").then((r) => r.json()).catch(() => null),
+      BIZ_SOON ? null : fetch("data/jse-trackers.json").then((r) => r.json()).catch(() => null),
     ]);
     const out = [];
     if (home) {
@@ -194,7 +194,7 @@
     else pool = pool.filter((d) => d.w >= 3);
     const per = filter === "all" ? 3 : 8;
     hits = [];
-    let html = `<div class="gb-ch" role="group" aria-label="Search in">${["all", "news", "biz", "sport"].filter((k) => !(SPORTS_SOON && k === "sport")).map((k) => `<button type="button" data-f="${k}" aria-pressed="${filter === k}">${k === "all" ? "All" : NAMES[k]}</button>`).join("")}</div>`;
+    let html = `<div class="gb-ch" role="group" aria-label="Search in">${["all", "news", "biz", "sport"].filter((k) => !(SPORTS_SOON && k === "sport") && !(BIZ_SOON && k === "biz")).map((k) => `<button type="button" data-f="${k}" aria-pressed="${filter === k}">${k === "all" ? "All" : NAMES[k]}</button>`).join("")}</div>`;
     ["news", "biz", "sport"].forEach((sec) => {
       const g = pool.filter((d) => d.sec === sec).slice(0, per);
       if (!g.length) return;
@@ -208,7 +208,7 @@
     sel = 0; mark0();
   };
   // ---- Business: a written answer above the results (js/biz-answer.js), typed out like a chat reply
-  const BIZ = ACTIVE === "biz", RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const BIZ = ACTIVE === "biz" && !BIZ_SOON, RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let ansEl = null, ansKey = "", ansA = null, ansTimer = 0, ansRaf = 0, ansState = 0; // 0 none, 1 thinking, 2 typing, 3 done
   const loadAns = () => {
     if (!BIZ || loadAns.on) return; loadAns.on = 1;
