@@ -1,6 +1,6 @@
 {
   "note": "Presidency Tracker (preview): reporting on President Cyril Ramaphosa from South African and international outlets, grouped into stories. Headlines are each outlet's own; summaries are Preamble's.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "president": {
     "n": "Cyril Ramaphosa",
     "role": "President of South Africa",
@@ -8,6 +8,48 @@
     "k": "cyril"
   },
   "reports": [
+    {
+      "id": "p221",
+      "d": "2026-12-15",
+      "t": "2026-12-15T08:00:00Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Ramaphosa hits back at Mbeki over ANC’s electoral decline",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWl95UllwQTZjTTJSXzhYVmlmTDBXa0x4cDR2ZS00T1AxVFZOUWdQOGV6WjlValdLSkNzOWRSWFhRS0NuaEJGRG56QW5vckgxUGhhWkpuVk4xUFFsUG9mdXV3aWJ4MksyeDEwNERwUjA4V01jQTdSTEh4RU4wdHdQaFpMdjE0eElKMXVUcGg0d0hDQlM1Q3pCWGF5d284MDdUSkpv?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p220",
+      "d": "2026-12-18",
+      "t": "2026-12-17T23:36:14Z",
+      "scope": "South Africa",
+      "src": "Mail & Guardian",
+      "logo": "mailguardian",
+      "h": "Cabinet report cards 2026: Paul Mashatile",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvVWlfaXZPWm9QMHBJc3VHY0tTc3NGTzc2RzVKWGpGMjNCNVh3UzZ3b0c4MjNjeDVpTm9iYTZvUTJYOGltVGgyQWpDQ0prV0hPc0Q0UGN0MVFHLVJhcW9sT2hfMkI0MEZzX0E?oc=5",
+      "who": [
+        "paul"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p219",
+      "d": "2026-12-18",
+      "t": "2026-12-18T00:16:17Z",
+      "scope": "South Africa",
+      "src": "Mail & Guardian",
+      "logo": "mailguardian",
+      "h": "Cabinet report cards 2026: Cyril Ramaphosa",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FLUwyNEx3Rl92eWw0alY2QlcyS3ZzVVk2U3F3bllNYU50cjJXalZkdWlWai1jenRIYjBITzEwelpwdGRIaGVrOTFibUpxR0UwRE1PWVRaWUlMUm5WYjJHMGw3ZDFrZl96eEdz?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
     {
       "id": "p218",
       "d": "2026-12-17",
@@ -2919,6 +2961,21 @@
   ],
   "stories": [
     {
+      "id": "mg-report-cards",
+      "cat": "Analysis",
+      "h": "Mail & Guardian grades Ramaphosa and Mashatile in its 2026 Cabinet report cards",
+      "dek": "The Mail & Guardian has published its 2026 Cabinet report cards, including assessments of President Cyril Ramaphosa and Deputy President Paul Mashatile.",
+      "brief": [
+        "The Mail & Guardian’s 2026 Cabinet report cards include an entry on President Cyril Ramaphosa.",
+        "A separate report card assesses Deputy President Paul Mashatile."
+      ],
+      "auto": true,
+      "r": [
+        "p220",
+        "p219"
+      ]
+    },
+    {
       "id": "nyhontso-condolences",
       "cat": "Presidency",
       "h": "Ramaphosa mourns the death of Minister Nyhontso’s son",
@@ -2955,13 +3012,15 @@
     {
       "id": "anc-decline-blame",
       "cat": "ANC",
-      "h": "Ramaphosa rejects blame for the ANC’s electoral decline",
-      "dek": "President Cyril Ramaphosa has rejected blame for the ANC’s electoral decline, IOL reports.",
+      "h": "Ramaphosa rejects blame for the ANC’s electoral decline and hits back at Mbeki",
+      "dek": "President Cyril Ramaphosa has rejected blame for the ANC’s electoral decline and hit back at former President Thabo Mbeki over it, IOL reports.",
       "brief": [
-        "President Cyril Ramaphosa has rejected blame for the ANC’s falling electoral support, IOL reports."
+        "Ramaphosa has rejected blame for the ANC’s electoral decline, IOL reports.",
+        "IOL reports he has hit back at former President Thabo Mbeki over the party’s falling support."
       ],
       "auto": true,
       "r": [
+        "p221",
         "p200"
       ]
     },
