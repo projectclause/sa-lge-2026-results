@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p224",
+      "d": "2026-12-18",
+      "t": "2026-12-18T11:52:11Z",
+      "scope": "South Africa",
+      "src": "Johannesburg Sunday World",
+      "logo": "sundayworld",
+      "h": "ANCYL wants Ramaphosa, ministers to take pay cuts as NSFAS announces austerity",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQm8tMDU4YXYzN052OTJGOHYyb2tCOXhqSXVfUmpmY05ib2NCb19hbXlSeFowaWc0RzJjWk5GWmdJN0tRS0Z5cDB2YU0wZDVPdmVuaWN4MEhvRVJUR0o5S0RScDRfc1FCWlM3ajhTc0NNaW1YVWRkWWpyaXZQZmN4MDM2NjZ5ZVBrYTBJeVlPbDA3UWd4bEdxeGtUUERxZmhpVHY3VlFyTHZISzg?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p223",
       "d": "2026-12-18",
       "t": "2026-12-18T07:07:46Z",
@@ -3427,6 +3441,7 @@
         "EWN reports parties reject the increase"
       ],
       "r": [
+        "p224",
         "p167",
         "p118",
         "p107",

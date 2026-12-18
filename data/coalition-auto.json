@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-18",
-    "time": "13:46"
+    "time": "15:58"
   },
   "items": [
     {
@@ -5607,6 +5607,18 @@
       "src": "ECR",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3c1ZkFQY0p5LXpxN1dXRVRHbU5wZGFqaTM3ZEw2TEV2VUNUUGJYRFBaakw2ZEFERlVZZVVac2RtdkV0T0x5dGJTcURNVDBWdWxWZ0NnS1lrS2sxR19uSnVPS3l2NDlXLUdoZW83di1VME85OVNPc1pNZUZmUU9yYVVvWXEtcFg1X1pPQjZjU3A?oc=5",
       "auto": true
+    },
+    {
+      "id": "a-e42a265b0c",
+      "j": "herman",
+      "d": "2026-12-18",
+      "kind": "Article",
+      "place": "Johannesburg",
+      "h": "Mashaba says Joburg exploring electricity buy-back scheme as City Power faces pressure",
+      "s": "IOL reports Mashaba says Johannesburg is exploring an electricity buy-back scheme as City Power faces pressure.",
+      "src": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQkMyTzVEVmhLMjJxTGVGNW5rR0pQbU84QVhucTg2bTR0bTdlWGJvVlh4Q2cwSE1GUGFaRGhWbDF2VW9CSVI0bUgzR1lyX240OWotWl9WbTlhY2U3QVdESS1VTm9mWEtnUmtXeWRtVEI0ZFQyWXFUaXVkZ3FLWXd2c1VobkViSWVhQlhkbER2YmI3OEJnUjVqMjRWNzJBTnJDWjY0Q1phX1lEc1hFRjU0LW04cjJmTXZMRDBaQ2ZEQjFqeVdKaUtzU3NB?oc=5",
+      "auto": true
     }
   ],
   "attach": {
@@ -11090,6 +11102,12 @@
           "h": "New police boss, new mayor, same target: Nelson Mandela Bay vows war on violent crime",
           "d": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM2xDSDdlbXhiZXl4eU9wN1l1NDJDUTJVSzVJR2F5ZHdta0MwOHNYRlo2bG5XdVdYa2ZOak5mMDZsVkc4UTFhNC0ycXlaS2tkUHJSRExWWERiN255RVdmNDRMaHJ2c1hXa3lTNlQycUtmUGlqczFlMGJvbFJOOXFaSnMzR1ItNHMwWXpXTTR6c0trSUo2cmR0UDhVLXJaQ202czRWNFkycmdNeXBUaDk2Qkk4VVI5Y2RIR2EteHAyYWs5T1VQcEo0MGtHXzZNUnhZckQ0NzZ3LXhGNGVv?oc=5"
+        },
+        {
+          "src": "https://www.accord.org.za/",
+          "h": "Is this the Future of South African Governance? A Look at the Nelson Mandela Bay Coalition Framework",
+          "d": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV2l5WkU2NlYtLXFRVG9jcllPQTVQbm5PVXlyQS1WU1JQOG5INlV1MExNU1EyUHdOdENRTXBsWmVTM2dPSWRDZWh0UlFSOGg5V3c0UXRqNWpFT2tKZnJmdTF2RFQxZnRaUDlMcDJEeGlhTkIxNmJxenpXbXZ2WkZRYjRLZWNlcHlPZ0lDbzF4OF8xTzV1akU5MVJTWXlmN2dxODN3NXRtWExVMVg0NWtXcA?oc=5"
         }
       ],
       "sec": [
@@ -14121,7 +14139,8 @@
         "a-7b7730bd93",
         "a-dba87a134c",
         "a-cee2743ba7",
-        "a-4551b014b0"
+        "a-4551b014b0",
+        "a-e42a265b0c"
       ],
       "coverage": [
         {
@@ -20684,6 +20703,10 @@
     "4551b014b0e9",
     "dbe9b5ee24e5",
     "965f456051eb",
-    "478e01ed0b1f"
+    "478e01ed0b1f",
+    "2b96ab324be6",
+    "e42a265b0ca5",
+    "4bbf719ac05c",
+    "a3644fb6459d"
   ]
 }

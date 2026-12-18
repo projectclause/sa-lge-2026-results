@@ -96,6 +96,32 @@
  ],
  "reports": [
   {
+   "id": "u157",
+   "d": "2026-12-18",
+   "t": "2026-12-18T12:51:10Z",
+   "scope": "South Africa",
+   "src": "Central News South Africa",
+   "logo": null,
+   "h": "MK Party MPs Demand Recall of South Africa’s Ambassador to the US Roelf Meyer",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT1pnbVJjbUtMdXVPempMUnAxYjZXOVlnbk9jMjB1OUdwZHFvMXk2VG80d3BIWkpSWkp1OGN5VnFiUmR0NnctS2NWZkh1dTN5ZDVOLTVUcmU1TWs0Y1dDZ2dEUUJBTkEzNERoRENFa0tXc0IzbXByTm9QODFERDBMZzdlaVI5MTBrVlE4S0R5aElFVG5QRGtsYjlRRU5ZcXNpdnF0Um1R?oc=5",
+   "who": [
+    "meyer"
+   ],
+   "auto": true
+  },
+  {
+   "id": "u156",
+   "d": "2026-12-18",
+   "t": "2026-12-18T13:41:31Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "South Africa’s G20 exclusion by Washington and the fragility of multilateralism",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcFlUeVhSZEczaTRkSFUzY3FaNUJaVmlWY3otZ0pHZ3JVTzB5c1dxUUNqYVMyRldHcHpQLTZWQ2czU1FFVzlHQ1J4MDllSlpfZHFkb1BLRVA5eXptdUdBdU5lU3Awb2kwbENxWjhpdHdLci1DUUZsNnhVYjUyeExNNU9jTS1FRHVRWnZsdjFXbzNZS3pUTGxBRXI3YjJUb0hDcFJtc0RxNTVxdWtkMWhOQnBHaVdQcUE?oc=5",
+   "who": [],
+   "auto": true
+  },
+  {
    "id": "u155",
    "d": "2026-12-18",
    "t": "2026-12-18T05:27:06Z",
@@ -2155,6 +2181,19 @@
  ],
  "stories": [
   {
+   "id": "meyer-recall",
+   "cat": "Diplomacy",
+   "h": "MK Party MPs demand the recall of Ambassador Roelf Meyer",
+   "dek": "MK Party MPs have demanded the recall of Roelf Meyer, South Africa’s ambassador to the US, Central News South Africa reports.",
+   "brief": [
+    "MK Party MPs are calling for Roelf Meyer to be recalled from Washington, Central News South Africa reports."
+   ],
+   "auto": true,
+   "r": [
+    "u157"
+   ]
+  },
+  {
    "id": "doral",
    "cat": "Trade",
    "h": "Ambassador Meyer offers the US minerals and LNG deals; Lamola says he had no mandate",
@@ -2255,6 +2294,7 @@
     "Al Jazeera lists who is not on Trump’s G20 invite list"
    ],
    "r": [
+    "u156",
     "u155",
     "u153",
     "u152",
