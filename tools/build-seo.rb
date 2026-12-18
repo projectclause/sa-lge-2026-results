@@ -151,7 +151,7 @@ STORIES.each do |s|
       <meta name="twitter:title" content="#{esc(s[:h])}">
       <meta name="twitter:description" content="#{esc(s[:dek])}">
       <meta name="twitter:image" content="#{SITE}/assets/share-preview.jpg">
-      <script src="/js/speed.js?v=1"></script>
+      <script src="/js/speed.js?v=1"></script><script src="/js/banner.js?v=2"></script>
       #{css}
       #{jsonld(ld)}
       #{jsonld(crumbs)}
@@ -221,7 +221,7 @@ PEOPLE.each do |q|
       <meta property="og:url" content="#{url}">
       <meta property="og:image" content="#{q[:img] ? "#{SITE}/#{q[:img]}" : "#{SITE}/assets/share-card.png"}">
       <meta name="twitter:card" content="summary">
-      <script src="/js/speed.js?v=1"></script>
+      <script src="/js/speed.js?v=1"></script><script src="/js/banner.js?v=2"></script>
       #{css}
       #{jsonld(ld)}
       #{jsonld(crumbs)}
@@ -254,7 +254,7 @@ File.write(File.join(ROOT, "people/index.html"), <<~HTML)
     <meta name="description" content="Profiles of the key players negotiating South Africa’s 2026 coalition deals and the journalists and commentators covering them, with what each has said and published.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <link rel="canonical" href="#{SITE}/people/">
-    <script src="/js/speed.js?v=1"></script>
+    <script src="/js/speed.js?v=1"></script><script src="/js/banner.js?v=2"></script>
     #{css}
     #{jsonld(plist)}
   </head>
