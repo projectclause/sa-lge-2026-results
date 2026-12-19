@@ -1,6 +1,6 @@
 {
   "note": "Mayors Tracker (preview): reports on the eight metro mayors. Headlines are each outlet’s own; summaries Preamble’s.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "mayors": [
     {
       "k": "jhb",
@@ -65,6 +65,20 @@
     }
   ],
   "reports": [
+    {
+      "id": "m297",
+      "d": "2026-12-19",
+      "t": "2026-12-19T16:57:10Z",
+      "scope": "South Africa",
+      "src": "The Citizen",
+      "logo": "citizen",
+      "h": "City of Tshwane vows to strengthen resort safety after nine-year-old drowns at Moretele",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEFQSS0xZGNmUlc2STVQc1JSMFRzNF9lZm5RRHB2WWRZTjFtcDlrUFE3c3ZFSktFZngxc2hPMkZsa2ZxZXNQcUxxdVI2SU4xVnhfSmQ3WC1IQlRKekxzdmxOY3Uydk51WnF5UVF1eTJOM3ltLU1MUjRkYk54WDJ2SlNWN0d0cGtUYUZZLUpVTHQ2a0NwQ1FIdTY5RTRKMEV6R252Y2o4OV9YeG0wUGJKMi1Jd0hWQjEzLTYw?oc=5",
+      "who": [
+        "tsh"
+      ],
+      "auto": true
+    },
     {
       "id": "m296",
       "d": "2026-12-17",
@@ -4172,6 +4186,7 @@
         "EWN, SABC News, IOL and Jacaranda FM report the EFF has pulled out of the coalition after a week; Business Day reports it was over the ANC’s committee roles"
       ],
       "r": [
+        "m297",
         "m267",
         "m252",
         "m233",
