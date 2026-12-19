@@ -1,6 +1,6 @@
 {
   "note": "Presidency Tracker (preview): reporting on President Cyril Ramaphosa from South African and international outlets, grouped into stories. Headlines are each outlet's own; summaries are Preamble's.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "president": {
     "n": "Cyril Ramaphosa",
     "role": "President of South Africa",
@@ -8,6 +8,20 @@
     "k": "cyril"
   },
   "reports": [
+    {
+      "id": "p227",
+      "d": "2026-12-16",
+      "t": "2026-12-16T08:00:00Z",
+      "scope": "South Africa",
+      "src": "eNCA",
+      "logo": "enca",
+      "h": "Ramaphosa pays tribute to Wally Serote",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd25aclFxaXZfZklXSnVNV3c1WldTRHJsT2dSeXNDbWYyUzFSWmlGRzhNaC1PZ3V6aDJvdkh0MGlfU1Zsbk1uamRtY3lQV1VLT2l1MktKUVRPelo4ZWROOXVxY0UxOGRIMjJwOHBNeHduWkNKOFAzSXdodXprQ3o2Qkx1OWQ?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
     {
       "id": "p226",
       "d": "2026-12-18",
@@ -3160,14 +3174,15 @@
       "id": "serote-tributes",
       "cat": "Heritage",
       "h": "Ramaphosa pays tribute to poet laureate Wally Serote as Mashatile visits his family",
-      "dek": "President Cyril Ramaphosa has paid tribute to poet, freedom fighter and former MP Dr Mongane Wally Serote, who has died at 82, Central News South Africa, Sunday World and SABC News report, and The Presidency says he has sent condolences to Serote’s family. Deputy President Paul Mashatile has visited the Serote family, Central News South Africa reports.",
+      "dek": "President Cyril Ramaphosa has paid tribute to poet, freedom fighter and former MP Dr Mongane Wally Serote, who has died at 82, Central News South Africa, Sunday World, SABC News and eNCA report, and The Presidency says he has sent condolences to Serote’s family. Deputy President Paul Mashatile has visited the Serote family, Central News South Africa reports.",
       "brief": [
-        "Dr Mongane Wally Serote, poet, freedom fighter and former MP, has died at 82, according to Central News South Africa, Sunday World and SABC News.",
-        "The Presidency says President Cyril Ramaphosa has sent condolences to Serote’s family.",
-        "Deputy President Paul Mashatile has visited the family of the late Dr Serote, Central News South Africa reports."
+        "Poet, freedom fighter and former MP Dr Mongane Wally Serote has died at 82, Central News South Africa, Sunday World and SABC News report.",
+        "President Cyril Ramaphosa has paid tribute to Serote, eNCA and others report, and The Presidency says he has sent condolences to the family.",
+        "Deputy President Paul Mashatile has visited the Serote family, Central News South Africa reports."
       ],
       "auto": true,
       "r": [
+        "p227",
         "p222",
         "p198",
         "p191",

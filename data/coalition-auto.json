@@ -2,7 +2,7 @@
   "note": "Written every hour by tools/auto-update.rb. Do not edit by hand: copy what you want to keep into coalition-feed.json instead.",
   "edition": {
     "date": "2026-12-19",
-    "time": "04:50"
+    "time": "08:54"
   },
   "items": [
     {
@@ -5618,6 +5618,18 @@
       "s": "IOL reports Mashaba says Johannesburg is exploring an electricity buy-back scheme as City Power faces pressure.",
       "src": "IOL",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQkMyTzVEVmhLMjJxTGVGNW5rR0pQbU84QVhucTg2bTR0bTdlWGJvVlh4Q2cwSE1GUGFaRGhWbDF2VW9CSVI0bUgzR1lyX240OWotWl9WbTlhY2U3QVdESS1VTm9mWEtnUmtXeWRtVEI0ZFQyWXFUaXVkZ3FLWXd2c1VobkViSWVhQlhkbER2YmI3OEJnUjVqMjRWNzJBTnJDWjY0Q1phX1lEc1hFRjU0LW04cjJmTXZMRDBaQ2ZEQjFqeVdKaUtzU3NB?oc=5",
+      "auto": true
+    },
+    {
+      "id": "a-f5d5b7ca50",
+      "j": "herman",
+      "d": "2026-12-16",
+      "kind": "Reported",
+      "place": "Johannesburg",
+      "h": "No mercy for defaulters: Herman Mashaba defends aggressive Joburg disconnection campaign",
+      "s": "DailyNews reports Herman Mashaba has defended Johannesburg's aggressive disconnection campaign against defaulters.",
+      "src": "dailynews.co.za",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaHNGNkZwU3RsUHh4WERMd3NPLTk3SVppUHNZdkFHakJLOVp3RnVSZXd0OXhyUGYycjg5T2NETlgzM3ozWWVwNnBwTHlkWFgwWVNRcWRkaVE3dG41Ml9FdXBhRXJpTkdKcTVDOFBaMUVlR1R5d2dJaDNfUjkxeVRGSldyeDFNTDhVZHRHWlduc3NFYXdyNVJxTEhTMjBKTE84NFF2dzRxcHd4WFNDb2RrRnp0VTYycDNFX2lVZ2dsVF9BSHJfMTJ5X2lhXzVxSlRqUzU0RnFHQ20?oc=5",
       "auto": true
     }
   ],
@@ -14152,7 +14164,8 @@
         "a-dba87a134c",
         "a-cee2743ba7",
         "a-4551b014b0",
-        "a-e42a265b0c"
+        "a-e42a265b0c",
+        "a-f5d5b7ca50"
       ],
       "coverage": [
         {
@@ -20766,6 +20779,9 @@
     "c78f44674cce",
     "19f896d255d2",
     "29194463322e",
-    "9a884ca0c90c"
+    "9a884ca0c90c",
+    "779fa47874a1",
+    "6f02ca769e2e",
+    "f5d5b7ca5088"
   ]
 }
