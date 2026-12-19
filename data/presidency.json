@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p231",
+      "d": "2026-12-19",
+      "t": "2026-12-19T10:59:42Z",
+      "scope": "South Africa",
+      "src": "The Presidency",
+      "logo": null,
+      "h": "President Ramaphosa expresses condolences on the passing of The Most Rev. Makhulu",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUVB3LTZiOGp0Q01YSUJwUUNfUHlMeGVkMkZQTGVXOVg4bHJ2eFVDVzdpZVBsY3JYZ1JSWVEyUk10R00zeVBoNjVVc28weHlSNFRxbHh6MzRXM1AtcTN2M1hJNHd4T0t1cDJNNGh5R3lHaUF3YUNwSFBWNUViVUttOThkSUZXNDlDaVJQWEk2NDRtcUVJVWxLWkhrRU91MUsy?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p230",
       "d": "2026-12-19",
       "t": "2026-12-19T03:09:17Z",
@@ -3090,13 +3104,15 @@
       "id": "makhulu-tribute",
       "cat": "Presidency",
       "h": "Ramaphosa pays tribute to Archbishop Walter Makhulu",
-      "dek": "President Cyril Ramaphosa has paid tribute to Archbishop Walter Makhulu, SABC News reports, and IOL reports he said Makhulu “embodied ubuntu”.",
+      "dek": "President Cyril Ramaphosa has paid tribute to Archbishop Walter Makhulu, SABC News reports, and IOL reports he said Makhulu “embodied ubuntu”. The Presidency says he has expressed condolences on Makhulu’s passing.",
       "brief": [
         "President Cyril Ramaphosa has paid tribute to Archbishop Walter Makhulu, SABC News reports.",
-        "IOL reports Ramaphosa is mourning Makhulu, saying he “embodied ubuntu” and that his “ministry was living the Gospel”."
+        "IOL reports Ramaphosa said Makhulu “embodied ubuntu”.",
+        "The Presidency says Ramaphosa has expressed condolences on the passing of the Most Rev. Makhulu."
       ],
       "auto": true,
       "r": [
+        "p231",
         "p229",
         "p228"
       ]
