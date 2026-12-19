@@ -9,6 +9,20 @@
   },
   "reports": [
     {
+      "id": "p230",
+      "d": "2026-12-19",
+      "t": "2026-12-19T03:09:17Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Senior politicians linked to criminal underworld, Ntshavheni tells Madlanga inquiry",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOC1xSzlWem5IckE1QUYwclAxWnVnb1JlTVJfMFR2SnFaWThtSlNaWjhWMzB3LW9fZVVOTjlKRlQ4ZWZ2MkRPMzlxVV81U0JJTFFnUUhTRm9ERkxyX3FUVGFwWG1ka1R5alFSWXZBTEVCT0dXVHNtcWs4X2xuN3dPZnNBQk80aTNkd09VZDNrRi1la0hoTzlxcXEwbmFweV9Pd0Z4YTNHTFhHNnRrTHlQcGVvX3ljd1BIUjBLU0REU2ZzNUha?oc=5",
+      "who": [
+        "ntshavheni"
+      ],
+      "auto": true
+    },
+    {
       "id": "p229",
       "d": "2026-12-18",
       "t": "2026-12-18T20:50:42Z",
@@ -3383,6 +3397,7 @@
       ],
       "auto": true,
       "r": [
+        "p230",
         "p176",
         "p173",
         "p147"

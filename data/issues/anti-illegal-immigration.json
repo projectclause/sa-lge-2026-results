@@ -333,15 +333,17 @@
   },
   {
    "id": "latest",
-   "cat": "Latest",
-   "h": "WATCH: eThekwini fails to have judge removed from foreign nationals’ accommodation case",
+   "cat": "Courts",
+   "h": "eThekwini seeks Judge Pitman’s recusal over order to accommodate foreign nationals",
    "dek": "Latest coverage from IOL, SABC News, Channel Africa. Preamble’s editors have not yet summarised this story; the newest reports are listed below.",
    "brief": [
+    "IOL: eThekwini seeks Judge Pitman’s recusal over order to accommodate foreign nationals",
     "IOL: WATCH: eThekwini fails to have judge removed from foreign nationals’ accommodation case",
     "SABC News: Overloaded vehicle carrying 15 foreign nationals impounded in Limpopo",
     "Channel Africa: Overloaded vehicle carrying 15 foreign nationals impounded in SA’s Limpopo province"
    ],
    "r": [
+    "m16",
     "m12",
     "m11",
     "m10"
@@ -484,6 +486,18 @@
   }
  ],
  "reports": [
+  {
+   "id": "m16",
+   "d": "2026-12-18",
+   "t": "2026-12-18T10:58:58Z",
+   "scope": "South Africa",
+   "src": "IOL",
+   "logo": "iol",
+   "h": "eThekwini seeks Judge Pitman’s recusal over order to accommodate foreign nationals",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVBaYkdhMlhGaU1FdlNfdzIyZUV2bWo0Zm9ITG9CMGVfcUJIVFR4bHpnVHRqVjVuTlZ6aVk2dEVkaEZ2SHpCS3RzdEZFeFFqa2pqTTBSY1hwQTlmSVE1dkktZnN0enE3dUZhRTFRVEhkS2FJTUc5ZkZwS082dWk1dW9Fb3FXUDdkTm9OSW0tQlRWREpETnFNNnJlaF9veU5HVFYwYzBhd2xvdU5mTGVRN0cwRUhqa1FiOGt5ZWJla09RUQ?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "m15",
    "d": "2026-12-17",
@@ -810,5 +824,5 @@
    "who": []
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-19"
 }
