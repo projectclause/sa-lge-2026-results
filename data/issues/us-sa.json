@@ -1,6 +1,6 @@
 {
  "note": "US–SA Relations (preview): reporting on relations between the United States and South Africa. Headlines are each outlet’s own; summaries Preamble’s.",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "page": {
   "key": "us-sa",
   "title": "US–SA Relations",
@@ -95,6 +95,21 @@
   }
  ],
  "reports": [
+  {
+   "id": "u161",
+   "d": "2026-12-19",
+   "t": "2026-12-19T05:35:09Z",
+   "scope": "South Africa",
+   "src": "African Times",
+   "logo": null,
+   "h": "‘The Minerals Betrayal’: President Cyril Ramaphosa, Ambassador Roelf Meyer and the Continuing ‘Theft’ of South Africa’s Wealth",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV19PbktoTEJ0SFZiSlI5bHZjSVBzMFNpdHdWLS0tWGFhUmFzdERSNWJFWHg4TnpRcTREcm1YNzd6a3dQSXZCVmdKTDJtVUtYdDlIbDVyR0pNUy1MU193ZWxaajJobjNMWVBPY0Z6aldnLTFBakU0Rk5pLWprVXZRZ0FCcjNRV2RFX2lTa2tXZnI5S2c1OE5peFU2TmJjWFVKNm5hc0Rja3NGckk3alhiU1NBT0U0akppUGZobDN5UkdIZFBGTGQ5Ny1UTVlLWmtDN3c4ZXhnWkRDVWotZ2c?oc=5",
+   "who": [
+    "cyril",
+    "meyer"
+   ],
+   "auto": true
+  },
   {
    "id": "u160",
    "d": "2026-12-15",
@@ -2248,6 +2263,7 @@
     "The offer comes as the US pushes for more of Africa’s minerals, with an American firm to lead rare-earth exploration in Kenya and US-backed companies developing tungsten mines in Uganda and Rwanda, Semafor reports"
    ],
    "r": [
+    "u161",
     "u160",
     "u159",
     "u158",
