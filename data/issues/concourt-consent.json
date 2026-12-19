@@ -210,6 +210,20 @@
  ],
  "stories": [
   {
+   "id": "chikunga-praise",
+   "cat": "Reaction",
+   "h": "Chikunga praises the ConCourt consent ruling in her festive season GBVF message",
+   "dek": "Chikunga has praised the Constitutional Court’s ruling on consent as landmark in a festive season message on gender-based violence and femicide, EWN reports.",
+   "brief": [
+    "Chikunga called the Constitutional Court’s ruling on consent a landmark, EWN reports.",
+    "The praise came in a festive season message on gender-based violence and femicide (GBVF)."
+   ],
+   "auto": true,
+   "r": [
+    "k28"
+   ]
+  },
+  {
    "id": "ruling",
    "cat": "Ruling",
    "h": "ConCourt rules an unreasonable belief in consent can no longer excuse rape, and gives Parliament 24 months to fix the law",
@@ -281,6 +295,18 @@
   }
  ],
  "reports": [
+  {
+   "id": "k28",
+   "d": "2026-12-19",
+   "t": "2026-12-19T13:00:40Z",
+   "scope": "South Africa",
+   "src": "EWN",
+   "logo": "ewn",
+   "h": "Chikunga praises landmark ConCourt ruling on consent in festive season GBVF message",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV29JdUdtaVJfMHVEWGFDRlBFRmRxd2ZxNmVKSTYzRXdzbGNacEs1SThrWkVBdTZCdHRJS1RrOUZ1QktPRklYN25hZ1lWallyTFVCWGVydHk5MmlVUjBIdFEtQ3VCZm9zS052ZkxleGcydHJiNlQxWF8yLVFKR1lweDhSS21EQTd0ZElaMzhQRi1yN0dKSDJMdnZ4bjhPQ1dNVHQtNlFxVFRoV18zUDY0MC04enZpMjA?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "k27",
    "d": "2026-12-16",
@@ -624,5 +650,5 @@
    ]
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
