@@ -9,6 +9,34 @@
   },
   "reports": [
     {
+      "id": "p229",
+      "d": "2026-12-18",
+      "t": "2026-12-18T20:50:42Z",
+      "scope": "South Africa",
+      "src": "SABC News",
+      "logo": "sabcnews",
+      "h": "Ramaphosa pays tribute to Archbishop Walter Makhulu",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVERfZXJ2ekZFcElCNlN6Wmx5Q1VtaTFjdDAyWVBlbzNnODBwakVIbUJJZ05MVUZoUUlrdE9QSTRMRzJ1UFM1Sm1xRWtFWDMtSmxDcS05cmFSdGgwcVdQU0swRHMyN28xbFZqZUticS1GN21fYllvd3pvdVBzeGhqcHg1bkQxSlBqYzMycGlDOA?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
+      "id": "p228",
+      "d": "2026-12-19",
+      "t": "2026-12-19T07:35:13Z",
+      "scope": "South Africa",
+      "src": "IOL",
+      "logo": "iol",
+      "h": "Cyril Ramaphosa mourns Archbishop Makhulu: “He embodied ubuntu, ministry was living the Gospel”",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbWZaNFNkNm1VYmxlWGdWR1FySEhQY243dE1HcU1jdFlMaEhXTTRtNVVSOEV5dUJmblJTR3BXQXZ2YlMwYlN4eVVaakRScUlRZ19PVU40aEVMaVRlTnY5R21ReTZxRWtZdXdCalRRd0RwUWp1Vms4Z0ZOX1FCcjRQWXVKMnIxUVluTWg4c1NJWlpYenVibDd4WDhFU0VwM3BJdFVnWDZKWHltYklGeF90REFnQmJMbGZWYlNSWm9jaHlTTVZBblVKdQ?oc=5",
+      "who": [
+        "cyril"
+      ],
+      "auto": true
+    },
+    {
       "id": "p227",
       "d": "2026-12-16",
       "t": "2026-12-16T08:00:00Z",
@@ -3044,6 +3072,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "makhulu-tribute",
+      "cat": "Presidency",
+      "h": "Ramaphosa pays tribute to Archbishop Walter Makhulu",
+      "dek": "President Cyril Ramaphosa has paid tribute to Archbishop Walter Makhulu, SABC News reports, and IOL reports he said Makhulu “embodied ubuntu”.",
+      "brief": [
+        "President Cyril Ramaphosa has paid tribute to Archbishop Walter Makhulu, SABC News reports.",
+        "IOL reports Ramaphosa is mourning Makhulu, saying he “embodied ubuntu” and that his “ministry was living the Gospel”."
+      ],
+      "auto": true,
+      "r": [
+        "p229",
+        "p228"
+      ]
+    },
     {
       "id": "igi-challenge",
       "cat": "Presidency",
