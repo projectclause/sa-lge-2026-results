@@ -221,6 +221,7 @@
     "Anadolu Agency reports the ruling internationally"
    ],
    "r": [
+    "u27",
     "u13",
     "u1",
     "u2",
@@ -261,6 +262,18 @@
   }
  ],
  "reports": [
+  {
+   "id": "u27",
+   "d": "2026-12-18",
+   "t": "2026-12-18T14:32:50Z",
+   "scope": "South Africa",
+   "src": "Daily Maverick",
+   "logo": "dailymaverick",
+   "h": "Inside UCT Gaza Resolutions judgment — Lack of process but, ultimately, morally justified",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMmk4aVVUb1lscGhkS2VDVnZPOEllMlFrZ3dfWmstd3hDVDltRkdWblpRZDdRSkNhRlhsaHpZaEhLLVVkTVBwT1lmSTZVZzRIaUhKcXIzVXlyaHRlckVqVWlXU2FnUGYwSFVsa083aTcwR21EeW5CZ05CRlcwWWZnZHZXalV2SGhzZzRJb05HQ2ZTZ045cmdYalpkSE5OZk4wZ29aM19xelR4MDFZWGJRS3FWZHU4TjBRQ0Y2TjR0RDdDNEw3aTZ1QWlCTGR2X1oxcTJ1bWpkOWs?oc=5",
+   "who": [],
+   "auto": true
+  },
   {
    "id": "u26",
    "d": "2026-12-17",
@@ -616,5 +629,5 @@
    ]
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-19"
 }
